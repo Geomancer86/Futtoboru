@@ -1,0 +1,16 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,distillery,2,2,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1,,bohemians,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1,,derry-guilds,st-columbs-hall-celtic,3,2,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1,,dublin-university,st-jamess-gate,2,3,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1,,glenavon,glentoran,1,2,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1,,linfield,cliftonville,4,0,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1r,,distillery,belfast-celtic,1,1,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+R1r2,,belfast-celtic,distillery,1,0,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+QF,,glentoran,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+QF,,linfield,derry-guilds,4,0,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+QF,,tritonville,st-jamess-gate,5,1,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+QFr,,shelbourne,glentoran,0,1,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+SF,,glentoran,belfast-celtic,5,1,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+SF,,linfield,tritonville,4,1,,,https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup
+F,1913-03-29,linfield,glentoran,2,0,20000,"Celtic Park, Belfast","https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup;page: goals McNeill and McEwan (both Linfield), referee G. H. MacKenzie (Glasgow); scorers not copied"

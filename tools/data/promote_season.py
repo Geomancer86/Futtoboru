@@ -12,7 +12,10 @@ Exit code 1 when the copy has validator errors or a needed record is missing fro
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
+import random
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -20,6 +23,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import fill_squad  # noqa: E402
+import gen_fill  # noqa: E402
 import season_rules  # noqa: E402
 import validate  # noqa: E402
 
@@ -29,12 +34,26 @@ KIND_FILE = {"club": "clubs.json", "ground": "grounds.json", "person": "people.j
              "competition": "competitions.json"}
 
 
+# PROMO-01: seasons that are also start seasons (D61 Q-6 B): the copy's pack.json lists them in `startSeasons`, so the
+# start-season rule (every League member has an XI) is checked on them too.
+START_SEASONS = ("1893-94",)
+# Era parameters the copy needs that core lacks (proposed/league_1892_reference.json); baseline values are the 1888 ones.
+DRYRUN_BASELINE = {"league": {"secondDivisionClubs": 0}}
+# Staged era events applied to the copy: those with effects, not in core, effective by the end of the promoted season.
+DRYRUN_ERA_FILES = ("era/events.json", "era/promotion_events.json")
+PLACEHOLDER_ID = re.compile(r"^(?P<stem>.+?)-1865(?:-\d+)?$")
+MAP_FILE = "person_id_map.json"
+
+
 class Result:
     def __init__(self):
+        self.renamed: dict[str, str] = {}
+        self.era_events: list[str] = []
         self.added: dict[str, list[str]] = {k: [] for k in KIND_FILE}
         self.files: list[str] = []
         self.blockers: list[str] = []
         self.numbered = 0
+        self.generated = {"births": 0, "men": 0, "ratings": 0, "positions": 0, "capacities": 0}
         self.errors: list[str] = []
         self.warnings: list[str] = []
 
@@ -109,8 +128,81 @@ def _drop_packs_with(gamedata: Path, season: str) -> None:
     index.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
+def _season_end(season: str) -> datetime.date:
+    return datetime.date(int(season[:4]) + 1, 6, 30)
+
+
+def _apply_era(core: Path, staging: Path, season: str, res: Result) -> None:
+    """Add the staged era events (with effects) the season needs to the copy's era/events.json, and the baseline
+    parameters core lacks. The real core is not touched."""
+    base_path = core / "era" / "baseline.json"
+    base = _read(base_path)
+    changed = False
+    for group, table in DRYRUN_BASELINE.items():
+        for k, v in table.items():
+            if k not in base["parameters"].setdefault(group, {}):
+                base["parameters"][group][k] = v
+                changed = True
+    if changed:
+        _write(base_path, base)
+    ev_path = core / "era" / "events.json"
+    events = _read(ev_path)
+    have = _ids(events)
+    params = {f"{g}.{k}" for g, t in base["parameters"].items() for k in t}
+    end = _season_end(season)
+    added = []
+    for rel in DRYRUN_ERA_FILES:
+        sp = staging / rel
+        for ev in (_read(sp) if sp.exists() else []):
+            try:
+                eff = datetime.date.fromisoformat(ev.get("effective", ""))
+            except ValueError:
+                continue
+            effects = ev.get("effects") or []
+            if (ev.get("id") in have or eff > end or not effects
+                    or any(e.get("param") not in params for e in effects)):
+                continue
+            events.append(ev)
+            have.add(ev["id"])
+            added.append(ev["id"])
+    if added:
+        _write(ev_path, sorted(events, key=lambda e: e.get("effective", "")))
+        res.era_events += added
+
+
+def _rewrite_ids(node, mapping: dict):
+    if isinstance(node, str):
+        return mapping.get(node, node)
+    if isinstance(node, list):
+        return [_rewrite_ids(x, mapping) for x in node]
+    if isinstance(node, dict):
+        return {mapping.get(k, k): _rewrite_ids(v, mapping) for k, v in node.items()}
+    return node
+
+
+def _plan_renames(staged: dict, ids: list, taken: set) -> dict:
+    """Non-dated ids for staged men with a `-1865` placeholder id: `stem-u`, `stem-u2`...; a man with a sourced birth
+    year other than 1865 gets that year (`stem-1866`, then `-2`). Unique against `taken` (core + staging + new)."""
+    out = {}
+    for old in sorted(ids):
+        m = PLACEHOLDER_ID.match(old)
+        if not m:
+            continue
+        stem = m.group("stem")
+        born = str(staged.get(old, {}).get("born") or "")
+        yr = born[:4] if re.match(r"\d{4}", born) and born[:4] != "1865" else None
+        base = f"{stem}-{yr}" if yr else f"{stem}-u"
+        cand, n = base, 1
+        while cand in taken:
+            n += 1
+            cand = f"{base}{n}" if not yr else f"{base}-{n}"
+        taken.add(cand)
+        out[old] = cand
+    return out
+
+
 def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
-                   fresh: bool = True) -> Result:
+                   fresh: bool = True, generate: bool = True) -> Result:
     """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
     `fresh=False` (chained runs) promotes into the copy a previous season already built, copying nothing from `root`."""
     res = Result()
@@ -140,19 +232,42 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     _write(core / "pack.json", manifest)
 
     need = _needs(season_dir)
+    map_path = out / MAP_FILE
+    mapping: dict[str, str] = _read(map_path) if (not fresh and map_path.exists()) else {}
     for kind, fname in KIND_FILE.items():
         core_recs = _read(core / fname)
         have = _ids(core_recs)
         sp = staging / fname
         staged = {r["id"]: r for r in (_read(sp) if sp.exists() else []) if isinstance(r, dict) and r.get("id")}
-        for rid in sorted(need[kind] - have):
+        todo = sorted(r for r in need[kind] if mapping.get(r, r) not in have)
+        if kind == "person":
+            taken = have | set(staged) | set(mapping.values())
+            fresh_map = _plan_renames(staged, [r for r in todo if r in staged and r not in mapping], taken)
+            mapping.update(fresh_map)
+            res.renamed.update(fresh_map)
+        for rid in todo:
             if rid in staged:
-                core_recs.append(staged[rid])
+                rec = dict(staged[rid])
+                if kind == "person" and rid in mapping:
+                    rec["id"] = mapping[rid]
+                core_recs.append(rec)
                 res.added[kind].append(rid)
             else:
                 res.blockers.append(f"{kind} `{rid}` is used by seasons/{season} but is in neither core nor staging")
         if res.added[kind]:
             _write(core / fname, core_recs)
+    if mapping:
+        _write(map_path, dict(sorted(mapping.items())))
+        for name in SEASON_FILES:  # the copied season files point at the new ids; the staged ones are untouched
+            f = core / "seasons" / season / name
+            if f.exists():
+                _write(f, _rewrite_ids(_read(f), mapping))
+    _apply_era(core, staging, season, res)
+    if season in START_SEASONS:
+        manifest = _read(core / "pack.json")
+        if season not in manifest.setdefault("startSeasons", []):
+            manifest["startSeasons"].append(season)
+            _write(core / "pack.json", manifest)
     # staged English history text for the records just added
     tp = staging / "text" / "en" / "history.json"
     if tp.exists():
@@ -161,9 +276,12 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
             for rid in res.added[kind]:
                 body = staged_text.get(kind, {}).get(rid)
                 if body is not None:
-                    core_text.setdefault(kind, {})[rid] = body
+                    core_text.setdefault(kind, {})[mapping.get(rid, rid) if kind == "person" else rid] = body
         _write(core / "text" / "en" / "history.json", core_text)
 
+    if generate:
+        _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res)
+        _generate_capacity(core, staging, season, res)
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
     before = season_rules.STRICT_SQUAD_DUPLICATES
     season_rules.STRICT_SQUAD_DUPLICATES = before or strict  # --strict: the PACK-89 flip, tried on the copy only
@@ -175,10 +293,114 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     return res
 
 
+def _generate(core: Path, season: str, added: set, res: Result) -> None:
+    """GATE-GEN (D65): label-and-fill the promoted season. A man added by this promotion without an exact birth gets a
+    generated one (`generated: true`), a squad man without a rating gets a generated rating, and a squad with fewer than
+    11 sourced men is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten."""
+    people = _read(core / "people.json")
+    by_id = {p["id"]: p for p in people}
+    sq_path = core / "seasons" / season / "squads.json"
+    if not sq_path.exists():
+        return
+    squads = _read(sq_path)
+    clubs = {c["id"]: c for c in _read(core / "clubs.json")}
+    taken = set(by_id)
+    for sq in squads:
+        # men counted toward the 11: those not already generated, taken BEFORE a generated birth marks a real man
+        sourced = [pid for pid in sq.get("players") or [] if not (by_id.get(pid) or {}).get("generated")]
+        for pid in sq.get("players") or []:
+            p = by_id.get(pid)
+            b = gen_fill.birth_for(p, season) if p and pid in added else None
+            if b:
+                p["born"] = b
+                p["generated"] = True
+                p["notes"] = (p.get("notes", "") + " " + gen_fill.BIRTH_NOTE).strip()
+                res.generated["births"] += 1
+        need = gen_fill.topup_count(len(sourced))
+        crec = clubs.get(sq.get("club")) or {}
+        country = crec.get("country", "england")
+        try:
+            firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
+        except SystemExit:
+            need = 0
+        rng = random.Random(f"gen_topup|{sq.get('club')}|{season}")
+        for _ in range(need):
+            while True:
+                first, last = rng.choice(firsts), rng.choice(lasts)
+                pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-g{len(taken)}"
+                if pid not in taken:
+                    break
+            taken.add(pid)
+            rec = {"id": pid, "firstName": first, "lastName": last, "born": "1865", "country": country,
+                   "confidence": "placeholder", "generated": True,
+                   "sources": [u for u in crec.get("sources", []) if u][:1]
+                              or ["https://en.wikipedia.org/wiki/Football_League_(1888-89)"],
+                   "notes": f"Generated filler for {sq.get('club')} {season} (D65, tools/data/gen_fill.py): not a real man."}
+            rec["born"] = gen_fill.birth_for(rec, season)
+            people.append(rec)
+            by_id[pid] = rec
+            sq.setdefault("players", []).append(pid)
+            res.generated["men"] += 1
+        # positions: the squad's needs first (2-3-5 via fill_squad.shortest_slot); a sourced position is never overwritten
+        positions = sq.setdefault("positions", {})
+        count = {slot: 0 for slot in fill_squad.ORDER}
+        for pid, spec in positions.items():
+            if spec.get("position") in count:
+                count[spec["position"]] += 1
+        for pid in sq.get("players") or []:
+            if pid not in positions:
+                slot = fill_squad.shortest_slot(count)
+                count[slot] += 1
+                positions[pid] = {"position": slot, "source": gen_fill.POSITION_SOURCE}
+                res.generated["positions"] += 1
+        ratings = sq.setdefault("ratings", {})
+        for pid in sq.get("players") or []:
+            if pid not in ratings:
+                ratings[pid] = gen_fill.rating_for(pid, season)
+                res.generated["ratings"] += 1
+    _write(core / "people.json", people)
+    _write(sq_path, squads)
+
+
+def _generate_capacity(core: Path, staging: Path, season: str, res: Result) -> None:
+    """D67: a ground the season's squads use that has no sourced capacity (no core `capacity`, no ground-history capacity
+    for the season, no earlier capacityHistory step) gets a generated `capacityHistory` step (confidence `placeholder`,
+    notes starting `generated`): from the dated record attendance, else stand figures, else the era baseline."""
+    sq_path = core / "seasons" / season / "squads.json"
+    if not sq_path.exists():
+        return
+    used = {sq.get("ground") for sq in _read(sq_path) if sq.get("ground")}
+    grounds = _read(core / "grounds.json")
+    proposed = staging / "proposed"
+    rows = []
+    for f in sorted(proposed.glob("ground_history_*.json")) if proposed.exists() else []:
+        d = _read(f)
+        rows += [r for r in (d.get("rows", []) if isinstance(d, dict) else d) if isinstance(r, dict)]
+    sourced_gh = {r.get("ground") for r in rows if r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
+    year, changed = int(season[:4]), False
+    for g in grounds:
+        if g.get("id") not in used or g["id"] in sourced_gh or isinstance(g.get("capacity"), (int, float)):
+            continue
+        hist = g.get("capacityHistory") or []
+        if hist:  # a step (sourced, or generated by an earlier chained season) already applies
+            continue
+        g["capacityHistory"] = hist
+        cap, basis = gen_fill.capacity_for(g["id"], season, gen_fill.record_attendance(rows, g["id"], season, g),
+                                           gen_fill.stand_total(rows, g["id"], season))
+        hist.append({"from": year, "capacity": cap, "confidence": "placeholder",
+                     "notes": f"{gen_fill.CAP_NOTE} Basis: {basis}."})
+        res.generated["capacities"] += 1
+        changed = True
+    if changed:
+        _write(core / "grounds.json", grounds)
+
+
 def render(season: str, res: Result, out: Path) -> list[str]:
     lines = [f"PACK dry run {season} -> {out}",
              f"  season files copied: {', '.join(res.files) or 'none'}",
              "  records added from staging: " + ", ".join(f"{len(v)} {k}" for k, v in res.added.items()),
+             f"  placeholder person ids renamed: {len(res.renamed)}; era events applied: {', '.join(res.era_events) or 'none'}",
+             f"  generated (D65): {res.generated['births']} births, {res.generated['men']} men, {res.generated['ratings']} ratings, {res.generated['positions']} positions, {res.generated['capacities']} ground capacities",
              f"  runtime numbers assigned on the copy: {res.numbered}"]
     lines += [f"BLOCKER {b}" for b in res.blockers]
     lines += [f"ERROR   {e}" for e in res.errors]
@@ -190,12 +412,12 @@ def render(season: str, res: Result, out: Path) -> list[str]:
     return lines
 
 
-def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False) -> int:
+def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False, generate: bool = True) -> int:
     """`season` may be one season or a comma list (`1889-90,1890-91,1892-93`): chained in order on ONE copy."""
     seasons = [x.strip() for x in season.split(",") if x.strip()]
     bad = 0
     for i, s in enumerate(seasons):
-        res = promote_season(s, staging, root, out, strict, fresh=(i == 0))
+        res = promote_season(s, staging, root, out, strict, fresh=(i == 0), generate=generate)
         print("\n".join(render(s, res, out)))
         bad |= 1 if res.blockers or res.errors else 0
     if (out / "core" / "clubs.json").exists():
@@ -211,8 +433,9 @@ def main(argv=None) -> int:
     ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT, help="the gamedata folder holding core")
     ap.add_argument("--strict", action="store_true", help="STRICT_SQUAD_DUPLICATES on for the validation")
+    ap.add_argument("--no-generate", action="store_true", help="skip the D65 generated fill (births, ratings, 11 men)")
     a = ap.parse_args(argv)
-    return run(a.season, a.staging, a.root, a.out, a.strict)
+    return run(a.season, a.staging, a.root, a.out, a.strict, not a.no_generate)
 
 
 if __name__ == "__main__":

@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -32,6 +33,7 @@ DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
 XI = 11
 LEAGUE_CAPACITY, OTHER_CAPACITY = 10000, 3000  # generated placeholders (finances/rules.json default-ground-capacity)
 FILL_SEED = 1889
+SEASON_ID = re.compile(r"^\d{4}-(\d{2}|\d{4})$")  # an English season; calendar-year ids (1893) are other countries
 STRIP = ("amateurDual",)  # validate.py knows it, the Java loader's schema does not (promote_season.JAVA_UNKNOWN)
 
 
@@ -76,6 +78,16 @@ def registered(squads: list, start: datetime.date) -> dict:
             men.append(pid)
         out[club] = men
     return out
+
+
+def earlier_packs(root: Path, pack: str) -> list:
+    """PACK-92: the pack folders loaded before `pack` (gamedata/index.txt order; every listed pack when `pack` is not
+    listed yet). A build reads only these, so rebuilding an earlier start pack never depends on a later one."""
+    names = [l.strip() for l in (root / "index.txt").read_text(encoding="utf-8").splitlines()
+             if l.strip() and not l.lstrip().startswith("#")]
+    if pack in names:
+        names = names[:names.index(pack)]
+    return [root / n for n in names if (root / n).is_dir()]
 
 
 LEAGUE_COST_PER_MAN = 26  # START-89b: pounds a League man costs from 1 Apr to the first League Saturday, all in (placeholder, D30)
@@ -134,7 +146,7 @@ def free_agents(season: str, league: set, taken: set, root: Path, staging: Path)
                "confidence": "placeholder", "generated": True,
                "sources": [src or "https://en.wikipedia.org/wiki/Football_League_(1888-89)"],
                "notes": f"Generated free man for the {season} start (START-89b, D65, placeholder D30): released at "
-                        f"a 1889 retained list, from the {(region or {}).get('id', 'england')} pool region; not a "
+                        f"a {year} retained list, from the {(region or {}).get('id', 'england')} pool region; not a "
                         f"real man; name from the game's pool, birth year estimated."}
         if area:
             rec["birthArea"] = area
@@ -191,11 +203,130 @@ def thinnest(squads: list, start: datetime.date, until: datetime.date) -> dict:
 
 def other_packs_people(root: Path, pack: str) -> set:
     ids = set()
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            for r in _read(p / "people.json") or []:
-                ids.add(r.get("id"))
+    for p in earlier_packs(root, pack):
+        for r in _read(p / "people.json") or []:
+            ids.add(r.get("id"))
     return ids
+
+
+def keep_ids(staging: Path, have_people: set) -> dict:
+    """{staged id: id a loaded pack has} for every dedupe.json merge whose kept man is already loaded (chains
+    followed). R-726's core-id rows (`core: true`, both ids loaded) are left to PROMO-PEOPLE."""
+    pairs = {}
+    for d in _read(staging / "proposed" / "dedupe.json") or []:
+        if not isinstance(d, dict) or d.get("core") or d.get("mode") == "remove-squad-entries-only":
+            continue
+        if d.get("keep") and d.get("drop") and d["keep"] != d["drop"]:
+            pairs[d["drop"]] = d["keep"]
+    out = {}
+    for drop in pairs:
+        k, seen = pairs[drop], 0
+        while k in pairs and seen < 16:
+            k, seen = pairs[k], seen + 1
+        if k in have_people and drop not in have_people:
+            out[drop] = k
+    return out
+
+
+def _remap_squad(sq: dict, keep: dict) -> dict:
+    if not keep:
+        return sq
+    sq = dict(sq)
+    men = []
+    for pid in sq.get("players") or []:
+        pid = keep.get(pid, pid)
+        if pid not in men:
+            men.append(pid)
+    sq["players"] = men
+    for key in ("positions", "ratings"):
+        if isinstance(sq.get(key), dict):
+            sq[key] = {keep.get(k, k): v for k, v in sq[key].items()}
+    if sq.get("moves"):
+        sq["moves"] = [dict(m, person=keep.get(m.get("person"), m.get("person"))) for m in sq["moves"]]
+    return sq
+
+
+def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
+    """Staged seasons after the latest one a loaded pack declares and before `season` (PACK-92)."""
+    declared = set()
+    for p in earlier_packs(root, pack):
+        m = _read(p / "pack.json")
+        if isinstance(m, dict):
+            declared |= set(m.get("seasons") or [])
+    last = max((s for s in declared if s < season), default=None)
+    return [d.name for d in sorted((staging / "seasons").iterdir())
+            if d.is_dir() and SEASON_ID.match(d.name) and (last is None or d.name > last) and d.name < season
+            and (d / "season.json").exists()]
+
+
+def season_results(season: str, root: Path, editions: set) -> list:
+    """The season's real results (reference, D17) from the docs/data CSVs in results_csv_to_json's shape: the League
+    (one file, or `_first` + `_second` divisions) and the cup's proper rounds; only editions the season declares."""
+    import csv
+    import results_csv_to_json as rc
+    aliases = (_read(root / "core" / "aliases.json") or {}).get("club", {})
+    out = []
+    files = [(f"results_{season}.csv", f"football-league-{season}", False),
+             (f"results_{season}_first.csv", f"football-league-{season}", False),
+             (f"results_{season}_second.csv", f"football-league-second-{season}", False),
+             (f"facup_{season}.csv", f"fa-cup-{season}", True)]
+    for name, edition, cup in files:
+        path = rc.DOCS / name
+        if edition not in editions or not path.exists():
+            continue
+        with open(path, encoding="utf-8") as f:
+            rows = [r for r in csv.DictReader(f) if not (cup and r["round"].startswith("Q"))]
+        # a played match the CSV gives no day for cannot be a result record (validate.check_results), and a League
+        # missing one does not add up: the whole edition is left out until research dates it
+        if any(not r["date"] and r["home_goals"] != "" for r in rows):
+            print(f"note: {name} has played matches without a date; {edition} results left out")
+            continue
+        out += [rc.record(r, edition, aliases, cup) for r in rows]
+    return out
+
+
+def add_results(root: Path, pack: str) -> int:
+    """PACK-92: give an already built pack the real results of its seasons (reference, D17) without rebuilding it,
+    so a later start season shows them as history. An edition with a club no loaded pack has is left out whole."""
+    out = root / pack
+    manifest = _read(out / "pack.json")
+    clubs = set()
+    for p in root.iterdir():
+        if p.is_dir():
+            clubs |= {r.get("id") for r in _read(p / "clubs.json") or [] if isinstance(r, dict)}
+    n = 0
+    for s in manifest.get("seasons") or []:
+        rel = f"seasons/{s}/results.json"
+        rec = _read(out / "seasons" / s / "season.json") or {}
+        recs = season_results(s, root, {e["id"] for e in rec.get("editions", [])})
+        bad = {r["edition"] for r in recs if r["home"] not in clubs or r["away"] not in clubs}
+        recs = [r for r in recs if r["edition"] not in bad]
+        if recs:
+            _write(out / rel, recs)
+            if rel not in manifest["files"]:
+                manifest["files"] = sorted(set(manifest["files"]) - {"ids.json"} | {rel}) + ["ids.json"]
+            n += len(recs)
+    _write(out / "pack.json", manifest)
+    return n
+
+
+def league_era_events(staging: Path, root: Path, pack: str, season: str) -> list:
+    """PACK-92: staged League events with effects (size, divisions) in force by the season's end that no loaded pack
+    has and whose parameters the core baseline knows. They ride in the start pack (core era is PROMO-LAWS' lane)."""
+    base = _read(root / "core" / "era" / "baseline.json") or {}
+    params = {f"{g}.{k}" for g, t in (base.get("parameters") or {}).items() for k in t}
+    have = set()
+    for p in earlier_packs(root, pack):
+        have |= {e.get("id") for e in _read(p / "era" / "events.json") or [] if isinstance(e, dict)}
+    end = f"{int(season[:4]) + 1}-06-30"
+    out = []
+    for rel in promote_season.DRYRUN_ERA_FILES:
+        for ev in _read(staging / rel) or []:
+            effects = ev.get("effects") or []
+            if (str(ev.get("id", "")).startswith("league-") and ev.get("id") not in have and effects
+                    and str(ev.get("effective", "9999")) <= end and all(e.get("param") in params for e in effects)):
+                out.append(ev)
+    return sorted(out, key=lambda e: e.get("effective", ""))
 
 
 def build(season: str, pack: str, root: Path, staging: Path) -> dict:
@@ -216,11 +347,35 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
 
     # records the season needs that no other loaded pack has, from staging (promote_season's rule)
     have = {k: set() for k in promote_season.KIND_FILE}
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            for kind, fname in promote_season.KIND_FILE.items():
-                have[kind] |= {r.get("id") for r in _read(p / fname) or [] if isinstance(r, dict)}
+    for p in earlier_packs(root, pack):
+        for kind, fname in promote_season.KIND_FILE.items():
+            have[kind] |= {r.get("id") for r in _read(p / fname) or [] if isinstance(r, dict)}
+    # PACK-92: a staged man that dedupe.json merged into a man a loaded pack has takes that pack's id (one man, one id)
+    keep = keep_ids(staging, have["person"])
+    squads = [_remap_squad(sq, keep) for sq in squads]
     need = promote_season._needs(sdir)
+    need["person"] = {keep.get(r, r) for r in need["person"]}
+    # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
+    # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
+    hist_recs = {}
+    for hs in history_seasons(season, root, pack, staging):
+        hdir = staging / "seasons" / hs
+        hrec = _read(hdir / "season.json")
+        hrec["description"] = (f"The {hs} season, history for a career that starts in {season} (PACK-92): its "
+                               f"editions and real results are reference only (D17).")
+        for k in ("calendar", "scripts"):  # history seasons give no rules: careers keep the calendars they had
+            hrec.pop(k, None)
+        hist_recs[hs] = (hrec, _read(hdir / "history.json"))
+        for ed in hrec.get("editions", []):
+            need["competition"].add(ed.get("competition"))
+            need["club"].update(ed.get("participants") or [])
+        for h in hist_recs[hs][1] or []:
+            need["club"].update(h.get("clubs") or [])
+    results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])})
+               for s, rec in [*((hs, r[0]) for hs, r in hist_recs.items()), (season, season_rec)]}
+    for recs in results.values():
+        for r in recs:
+            need["club"].update((r["home"], r["away"]))
     added = {k: [] for k in promote_season.KIND_FILE}
     missing = []
     for kind, fname in promote_season.KIND_FILE.items():
@@ -318,11 +473,10 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
             g["notes"] = (str(g.get("notes", "")) + " START-89: capacity generated (placeholder, D67); no source "
                           "gave one.").strip()
     ground_ids = {g.get("id") for g in added["ground"]} | {
-        r.get("id") for p in root.iterdir() if p.is_dir() and p.name != pack for r in _read(p / "grounds.json") or []}
+        r.get("id") for p in earlier_packs(root, pack) for r in _read(p / "grounds.json") or []}
     club_recs = {r["id"]: r for r in added["club"]}
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            club_recs.update({r["id"]: r for r in _read(p / "clubs.json") or [] if isinstance(r, dict)})
+    for p in earlier_packs(root, pack):
+        club_recs.update({r["id"]: r for r in _read(p / "clubs.json") or [] if isinstance(r, dict)})
     for sq in squads:
         if sq.get("ground"):
             continue
@@ -377,10 +531,20 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     for name in ("contracts.json", "economy.json"):
         staged = _read(sdir / name)
         put(f"seasons/{season}/{name}", staged if staged is not None else _inherit(core, season, name))
-    if (sdir / "results.json").exists():
+    for hs, (hrec, hhist) in hist_recs.items():
+        put(f"seasons/{hs}/season.json", hrec)
+        if hhist is not None:
+            put(f"seasons/{hs}/history.json", hhist)
+    for s, recs in results.items():
+        if recs:
+            put(f"seasons/{s}/results.json", recs)
+    if (sdir / "results.json").exists() and not results.get(season):
         put(f"seasons/{season}/results.json", _read(sdir / "results.json"))
+    era = league_era_events(staging, root, pack, season)
+    if era:
+        put("era/events.json", era)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
-                "seasons": [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
+                "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     _write(out / "pack.json", manifest)
     if kept_ids is None:
         # a shipped start pack numbers from the top block down (800 000 for the first), so the blocks from 100 000 up
@@ -402,7 +566,8 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
         index.write_text("\n".join(lines + [pack]) + "\n", encoding="utf-8", newline="\n")
     numbered = assign_ids.assign(root, write=True, strict=False)
     return {"clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
-            "generated": len(generated), "numbered": len(numbered)}
+            "generated": len(generated), "numbered": len(numbered), "history seasons": len(hist_recs),
+            "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
 
 
 def _name_pool(country: str):
@@ -451,7 +616,16 @@ def main(argv=None) -> int:
     ap.add_argument("--pack", help="pack folder/id (default season-<season>)")
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT)
     ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
+    ap.add_argument("--results-only", action="store_true",
+                    help="only add the seasons' real results (docs/data CSVs) to the existing pack")
     a = ap.parse_args(argv)
+    if a.results_only:
+        print(f"{a.pack or 'season-' + a.season}: {add_results(a.root, a.pack or f'season-{a.season}')} results")
+        rep = validate.validate(a.root)
+        print(f"validate: {len(rep.errors)} errors, {len(rep.warnings)} warnings")
+        for e in rep.errors[:40]:
+            print("ERROR", e)
+        return 1 if rep.errors else 0
     res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)

@@ -1,0 +1,80 @@
+[
+  {
+    "standing": "league",
+    "startingBalance": 300,
+    "leagueAdmissionPence": 6,
+    "cupAdmissionPence": 4,
+    "friendlyAdmissionPence": 3,
+    "friendlyCrowd": 0.3,
+    "friendlyCrowdMax": 5000,
+    "subscriptions": 40,
+    "overheads": 1.0,
+    "friendlyChance": 0.7,
+    "friendlyGuarantee": 60,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx"
+    ],
+    "notes": "1932-33: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "other",
+    "startingBalance": 50,
+    "leagueAdmissionPence": 3,
+    "cupAdmissionPence": 3,
+    "friendlyAdmissionPence": 3,
+    "friendlyCrowd": 0.6,
+    "friendlyCrowdMax": 1500,
+    "subscriptions": 60,
+    "overheads": 0.25,
+    "friendlyChance": 0.85,
+    "friendlyGuarantee": 20,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",
+      "docs/data/history/clubs/south-shore.md: South Shore paid players half-a-crown a match"
+    ],
+    "notes": "1932-33: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "amateur",
+    "startingBalance": 30,
+    "leagueAdmissionPence": 2,
+    "cupAdmissionPence": 2,
+    "friendlyAdmissionPence": 2,
+    "friendlyCrowd": 0.2,
+    "friendlyCrowdMax": 600,
+    "subscriptions": 75,
+    "overheads": 0.1,
+    "friendlyChance": 0.7,
+    "friendlyGuarantee": 10,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
+    ],
+    "notes": "1932-33: no staged money row; every field inherited (see provenance)."
+  }
+]

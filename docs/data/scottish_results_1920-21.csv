@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,aberdeen,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,albion-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,ayr-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-08-28,aberdeen,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,aberdeen,clyde,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,clydebank,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,hamilton-academical,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,heart-of-midlothian,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,hibernian,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,greenock-morton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,partick-thistle,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,queens-park,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-09-25,aberdeen,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,aberdeen,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,aberdeen,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,aberdeen,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,albion-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,ayr-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-30,airdrieonians,celtic,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,airdrieonians,clyde,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,clydebank,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,hamilton-academical,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,heart-of-midlothian,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,hibernian,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,greenock-morton,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,queens-park,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,raith-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-29,airdrieonians,rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,airdrieonians,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,airdrieonians,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,aberdeen,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,airdrieonians,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,ayr-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-08-21,albion-rovers,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,albion-rovers,clyde,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,clydebank,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,dundee,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,falkirk,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,hamilton-academical,3,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,greenock-morton,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,partick-thistle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,queens-park,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,raith-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-11-27,albion-rovers,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,albion-rovers,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,albion-rovers,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,aberdeen,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,albion-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-03-12,ayr-united,celtic,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,ayr-united,clyde,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,clydebank,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,falkirk,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,heart-of-midlothian,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,kilmarnock,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,greenock-morton,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,motherwell,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,queens-park,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-12-18,ayr-united,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,ayr-united,st-mirren,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,ayr-united,third-lanark,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-29,celtic,aberdeen,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-12-18,celtic,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-10-26,celtic,albion-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-09-25,celtic,ayr-united,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-01-03,celtic,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-04-20,celtic,clydebank,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-04-02,celtic,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-03-09,celtic,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-10-12,celtic,falkirk,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-09-11,celtic,hamilton-academical,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-03-19,celtic,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-04-23,celtic,hibernian,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-11-13,celtic,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-09-01,celtic,greenock-morton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-09-07,celtic,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-12-11,celtic,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-10-09,celtic,queens-park,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-11-27,celtic,raith-rovers,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-10-23,celtic,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-02-12,celtic,st-mirren,6,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1920-09-27,celtic,third-lanark,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,clyde,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,airdrieonians,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,albion-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,ayr-united,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-11-20,clyde,celtic,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,clyde,clydebank,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,dumbarton,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,dundee,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,kilmarnock,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,greenock-morton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,queens-park,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,raith-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-12-25,clyde,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,clyde,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clyde,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,albion-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,ayr-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-08,clydebank,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,clydebank,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,dumbarton,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,dundee,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,falkirk,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,heart-of-midlothian,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,hibernian,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,kilmarnock,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,motherwell,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,queens-park,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,raith-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-11-13,clydebank,rangers,2,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,clydebank,st-mirren,3,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,clydebank,third-lanark,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,aberdeen,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,albion-rovers,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,ayr-united,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-11-06,dumbarton,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,dumbarton,clyde,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,clydebank,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,falkirk,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,hamilton-academical,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,heart-of-midlothian,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,hibernian,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,kilmarnock,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,greenock-morton,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,queens-park,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,raith-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-10-09,dumbarton,rangers,2,5,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,dumbarton,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dumbarton,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,airdrieonians,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,albion-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,ayr-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-10-16,dundee,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,dundee,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,dumbarton,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,hamilton-academical,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,kilmarnock,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,greenock-morton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,raith-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-02-12,dundee,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,dundee,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,dundee,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,aberdeen,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,airdrieonians,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,albion-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,ayr-united,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-12-04,falkirk,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,falkirk,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,clydebank,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,dumbarton,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,dundee,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,hamilton-academical,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,heart-of-midlothian,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,hibernian,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,greenock-morton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,queens-park,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,raith-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-03-02,falkirk,rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,falkirk,st-mirren,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,falkirk,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,aberdeen,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,albion-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,ayr-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-08-18,hamilton-academical,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,hamilton-academical,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,clydebank,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,heart-of-midlothian,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,greenock-morton,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,motherwell,1,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,queens-park,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,raith-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-15,hamilton-academical,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,hamilton-academical,st-mirren,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hamilton-academical,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,aberdeen,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,ayr-united,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-10-30,heart-of-midlothian,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,heart-of-midlothian,clyde,6,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,dumbarton,6,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,dundee,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,falkirk,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,hamilton-academical,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,hibernian,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,kilmarnock,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,greenock-morton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,queens-park,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,raith-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-09-20,heart-of-midlothian,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,heart-of-midlothian,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,heart-of-midlothian,third-lanark,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,aberdeen,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,airdrieonians,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,albion-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,ayr-united,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-09-20,hibernian,celtic,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,hibernian,clyde,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,clydebank,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,hamilton-academical,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,kilmarnock,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,greenock-morton,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,motherwell,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,partick-thistle,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,queens-park,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,raith-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-09,hibernian,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,hibernian,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,hibernian,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,airdrieonians,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,albion-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-03-26,kilmarnock,celtic,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,kilmarnock,clyde,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,clydebank,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,dumbarton,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,dundee,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,hamilton-academical,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,heart-of-midlothian,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,hibernian,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,motherwell,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-08-28,kilmarnock,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,kilmarnock,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,kilmarnock,third-lanark,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,aberdeen,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,albion-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,ayr-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-15,greenock-morton,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,greenock-morton,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,clydebank,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,dumbarton,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,hamilton-academical,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,kilmarnock,9,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,motherwell,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,partick-thistle,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,queens-park,4,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,raith-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-02,greenock-morton,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,greenock-morton,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,greenock-morton,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,aberdeen,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,ayr-united,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-22,motherwell,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,motherwell,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,clydebank,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,dumbarton,8,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,falkirk,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,hamilton-academical,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,heart-of-midlothian,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,hibernian,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,kilmarnock,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,greenock-morton,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,partick-thistle,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,queens-park,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,raith-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-09-01,motherwell,rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,motherwell,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,motherwell,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,aberdeen,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,albion-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,ayr-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-03-28,partick-thistle,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,partick-thistle,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,clydebank,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,heart-of-midlothian,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,hibernian,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,greenock-morton,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,motherwell,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,queens-park,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,raith-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-01-03,partick-thistle,rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,partick-thistle,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,partick-thistle,third-lanark,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,aberdeen,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,airdrieonians,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,ayr-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-02-26,queens-park,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,queens-park,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,hamilton-academical,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,kilmarnock,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,greenock-morton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,motherwell,0,6,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,raith-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-03-28,queens-park,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,queens-park,st-mirren,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,queens-park,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,airdrieonians,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,albion-rovers,2,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-09,raith-rovers,celtic,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,raith-rovers,clyde,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,clydebank,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,dumbarton,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,falkirk,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,greenock-morton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,motherwell,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,queens-park,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-30,raith-rovers,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,raith-rovers,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,raith-rovers,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-08-24,rangers,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-08-17,rangers,airdrieonians,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-09-07,rangers,albion-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-03-09,rangers,ayr-united,7,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-01-01,rangers,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+1921-04-19,rangers,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-03-19,rangers,clydebank,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-01-22,rangers,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-11-06,rangers,dundee,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-12-11,rangers,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-11-20,rangers,hamilton-academical,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-04-27,rangers,heart-of-midlothian,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-09-27,rangers,hibernian,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-01-08,rangers,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-09-11,rangers,greenock-morton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-08-21,rangers,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-10-16,rangers,partick-thistle,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-12-04,rangers,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1921-02-09,rangers,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-10-02,rangers,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+1920-10-30,rangers,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,st-mirren,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,airdrieonians,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,albion-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,ayr-united,1,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1920-12-25,st-mirren,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,st-mirren,clyde,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,clydebank,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,dumbarton,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,dundee,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,falkirk,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,heart-of-midlothian,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,kilmarnock,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,greenock-morton,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,motherwell,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,partick-thistle,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,queens-park,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,st-mirren,raith-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-21,st-mirren,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,st-mirren,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,aberdeen,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,airdrieonians,7,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,albion-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,ayr-united,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-02-23,third-lanark,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Celtic_F.C._season
+,third-lanark,clyde,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,clydebank,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,dumbarton,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,dundee,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,falkirk,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,kilmarnock,4,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,greenock-morton,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,motherwell,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,queens-park,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+,third-lanark,raith-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League
+1921-04-23,third-lanark,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League date:https://en.wikipedia.org/wiki/1920%E2%80%9321_Rangers_F.C._season
+,third-lanark,st-mirren,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Scottish_Football_League

@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1930-12-20,ardwick,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-03,ardwick,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-03,ardwick,blackpool,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+,ardwick,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-21,ardwick,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+,ardwick,derby-county,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-10-25,ardwick,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-04,ardwick,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-17,ardwick,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-06,ardwick,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-03-07,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-11-08,ardwick,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-12-06,ardwick,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-10-04,ardwick,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-10-11,ardwick,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-12-25,ardwick,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-20,ardwick,sheffield-united,0,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-02-21,ardwick,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-01-17,ardwick,small-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-12-27,ardwick,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-18,ardwick,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-25,aston-villa,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-11-01,aston-villa,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-03-28,aston-villa,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-01-17,aston-villa,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-12-26,aston-villa,chelsea,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-11-15,aston-villa,derby-county,4,6,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-09-15,aston-villa,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-10-04,aston-villa,huddersfield-town,6,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-12-13,aston-villa,leeds-united,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-02-28,aston-villa,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-09-20,aston-villa,liverpool,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-01-31,aston-villa,middlesbrough,8,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-04-07,aston-villa,newcastle-united,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-12-27,aston-villa,newton-heath,7,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-12-03,aston-villa,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-03-14,aston-villa,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-04-11,aston-villa,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-09-01,aston-villa,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-10-18,aston-villa,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-02-18,aston-villa,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1930-09-06,aston-villa,west-ham-united,6,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+1931-01-01,blackburn-rovers,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-03-07,blackburn-rovers,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,blackburn-rovers,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,huddersfield-town,5,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,middlesbrough,4,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-06,blackburn-rovers,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,blackburn-rovers,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-15,blackburn-rovers,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,blackburn-rovers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackburn-rovers,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-05-02,blackpool,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-11-22,blackpool,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,blackpool,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,leeds-united,3,7,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,leicester-fosse,5,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-21,blackpool,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,blackpool,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-08-30,blackpool,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,blackpool,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,sheffield-wednesday,0,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,blackpool,west-ham-united,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-28,bolton-wanderers,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-13,bolton-wanderers,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,bolton-wanderers,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-25,bolton-wanderers,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,bolton-wanderers,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-01,bolton-wanderers,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,bolton-wanderers,sheffield-united,6,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,bolton-wanderers,west-ham-united,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-15,chelsea,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-12-25,chelsea,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,chelsea,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-06,chelsea,newton-heath,6,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,chelsea,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-29,chelsea,royal-arsenal,1,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,chelsea,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,sunderland,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,chelsea,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-27,derby-county,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-03-21,derby-county,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,derby-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,chelsea,6,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,newcastle-united,1,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-18,derby-county,newton-heath,6,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,derby-county,portsmouth,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-10-11,derby-county,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,derby-county,sheffield-united,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,derby-county,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-28,grimsby-town,ardwick,3,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-09,grimsby-town,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,grimsby-town,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,blackpool,6,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,derby-county,5,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,leicester-fosse,8,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-01-31,grimsby-town,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,grimsby-town,portsmouth,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-11,grimsby-town,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,grimsby-town,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,grimsby-town,west-ham-united,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-07,huddersfield-town,aston-villa,1,6,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,huddersfield-town,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,blackpool,10,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-15,huddersfield-town,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,huddersfield-town,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-01,huddersfield-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,huddersfield-town,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,huddersfield-town,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-08,leeds-united,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-18,leeds-united,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,leeds-united,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,middlesbrough,7,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-20,leeds-united,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,leeds-united,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-11,leeds-united,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,leeds-united,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leeds-united,west-ham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-01-03,leicester-fosse,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-10-25,leicester-fosse,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,leicester-fosse,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,blackpool,6,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,leeds-united,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,middlesbrough,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-08,leicester-fosse,newton-heath,5,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,leicester-fosse,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-05,leicester-fosse,royal-arsenal,2,7,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,leicester-fosse,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,sheffield-wednesday,2,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,leicester-fosse,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-01,liverpool,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-01-24,liverpool,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,liverpool,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,blackpool,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,bolton-wanderers,7,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,huddersfield-town,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,newcastle-united,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-03,liverpool,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,liverpool,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-13,liverpool,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,liverpool,sheffield-united,6,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,liverpool,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-14,middlesbrough,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-09-27,middlesbrough,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,middlesbrough,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,leeds-united,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-03,middlesbrough,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,middlesbrough,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-28,middlesbrough,royal-arsenal,2,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,middlesbrough,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,middlesbrough,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-11,newcastle-united,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-01-01,newcastle-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,newcastle-united,blackburn-rovers,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,derby-county,2,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,leicester-fosse,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,liverpool,0,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,middlesbrough,0,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-01-17,newcastle-united,newton-heath,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,newcastle-united,portsmouth,4,7,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-25,newcastle-united,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,newcastle-united,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,newcastle-united,west-ham-united,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-07,newton-heath,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-08-30,newton-heath,aston-villa,3,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-04-11,newton-heath,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-11-15,newton-heath,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-12-26,newton-heath,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-01-03,newton-heath,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-12-13,newton-heath,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-09-27,newton-heath,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-09-10,newton-heath,huddersfield-town,0,6,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-01-01,newton-heath,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-03-25,newton-heath,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-04-06,newton-heath,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-05-02,newton-heath,middlesbrough,4,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-09-13,newton-heath,newcastle-united,4,7,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-03-16,newton-heath,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-10-18,newton-heath,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-03-28,newton-heath,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-01-28,newton-heath,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-11-01,newton-heath,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1930-11-29,newton-heath,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-02-14,newton-heath,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-02-18,portsmouth,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-04-04,portsmouth,aston-villa,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,portsmouth,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,blackpool,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,liverpool,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-10-25,portsmouth,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+1931-04-03,portsmouth,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,portsmouth,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,sheffield-wednesday,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,portsmouth,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-26,royal-arsenal,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-11-08,royal-arsenal,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-09-10,royal-arsenal,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-12-27,royal-arsenal,blackpool,7,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-05-02,royal-arsenal,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-04-04,royal-arsenal,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-02-14,royal-arsenal,derby-county,6,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-01-28,royal-arsenal,grimsby-town,9,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-03-07,royal-arsenal,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-09-06,royal-arsenal,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-09-20,royal-arsenal,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-04-18,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-11-22,royal-arsenal,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-12-20,royal-arsenal,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-02-21,royal-arsenal,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-04-06,royal-arsenal,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-10-04,royal-arsenal,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-03-21,royal-arsenal,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-01-31,royal-arsenal,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-01-17,royal-arsenal,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1930-10-25,royal-arsenal,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+1931-01-28,sheffield-united,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-12-06,sheffield-united,aston-villa,3,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,derby-county,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-22,sheffield-united,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,sheffield-united,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-07,sheffield-united,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,sheffield-united,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,sunderland,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-united,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-10-18,sheffield-wednesday,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-05-02,sheffield-wednesday,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,sheffield-wednesday,blackburn-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,blackpool,7,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,liverpool,3,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-20,sheffield-wednesday,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,sheffield-wednesday,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-11-15,sheffield-wednesday,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,sheffield-wednesday,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,small-heath,9,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,sunderland,7,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sheffield-wednesday,west-ham-united,5,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-13,small-heath,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-02-21,small-heath,aston-villa,0,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,small-heath,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,chelsea,6,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-03-07,small-heath,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,small-heath,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-27,small-heath,royal-arsenal,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,small-heath,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,small-heath,west-ham-united,0,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-08-30,sunderland,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1930-10-11,sunderland,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,sunderland,blackburn-rovers,8,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,blackpool,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,leeds-united,4,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,leicester-fosse,2,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,liverpool,6,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,newcastle-united,5,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-04-04,sunderland,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,sunderland,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-09-13,sunderland,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,sunderland,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,sunderland,west-ham-united,6,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-12-13,west-ham-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_City_F.C._season
+1931-01-03,west-ham-united,aston-villa,5,5,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.thevillablog.co.uk/results/1930-31/
+,west-ham-united,blackburn-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,bolton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,grimsby-town,3,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,liverpool,7,0,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,middlesbrough,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-10-11,west-ham-united,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://en.wikipedia.org/wiki/1930%E2%80%9331_Manchester_United_F.C._season
+,west-ham-united,portsmouth,4,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1931-02-28,west-ham-united,royal-arsenal,2,4,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League date:https://www.dailyafc.com/results/1930-31/
+,west-ham-united,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,sheffield-wednesday,3,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+,west-ham-united,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1926-27,1,stoke,42,27,9,6,92,40,63,champions; promoted,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,2,rochdale,42,26,6,10,105,65,58,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,3,bradford-park-avenue,42,24,7,11,101,59,55,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,4,halifax-town,42,21,11,10,70,53,53,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,5,nelson,42,22,7,13,104,75,51,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,6,stockport-county,42,22,7,13,93,69,49,two points deducted (as printed),SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,7,chesterfield-fc,42,21,5,16,92,68,47,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,8,doncaster-rovers,42,18,11,13,81,65,47,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,9,tranmere-rovers,42,19,8,15,85,67,46,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,10,new-brighton,42,18,10,14,79,67,46,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,11,lincoln-city,42,15,12,15,90,78,42,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,12,southport-central,42,15,9,18,80,85,39,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,13,wrexham,42,14,10,18,65,73,38,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,14,walsall,42,14,10,18,68,81,38,transferred to Third Division South,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,15,crewe-alexandra,42,14,9,19,71,81,37,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,16,ashington,42,12,12,18,60,90,36,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,17,hartlepools-united,42,14,6,22,66,81,34,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,18,wigan-borough,42,11,10,21,66,83,32,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,19,rotherham-united,42,10,12,20,70,92,32,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,20,durham-city,42,12,6,24,58,105,30,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,21,accrington-stanley,42,10,7,25,62,98,27,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,22,barrow,42,7,8,27,34,117,22,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League

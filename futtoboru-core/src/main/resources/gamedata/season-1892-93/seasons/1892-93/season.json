@@ -1,0 +1,226 @@
+{
+  "id": "1892-93",
+  "name": "1892-93 Season",
+  "description": "The 1892-93 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
+  "start": "1892-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1892-93",
+      "competition": "football-league",
+      "name": "1892-93 Football League First Division",
+      "participants": [
+        "sunderland",
+        "preston-north-end",
+        "everton",
+        "aston-villa",
+        "bolton-wanderers",
+        "burnley",
+        "stoke",
+        "west-bromwich-albion",
+        "blackburn-rovers",
+        "nottingham-forest",
+        "wolverhampton-wanderers",
+        "sheffield-wednesday",
+        "derby-county",
+        "notts-county",
+        "accrington",
+        "newton-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1892-93.html"
+      ],
+      "notes": "16 members from the reference final table (docs/data/league_table_1892-93_first.csv): the 14 of 1891-92 minus Darwen (failed re-election) plus Sheffield Wednesday, Nottingham Forest and Newton Heath (elected at the May 1892 meeting); the vote decides who sits in a running career (SEASON_PACKS design choice 3). Era `league.topDivisionClubs` 16 comes from the staged event league-1892-first-division-sixteen (core from 16 Dec)."
+    },
+    {
+      "id": "football-league-second-1892-93",
+      "competition": "football-league-second",
+      "name": "1892-93 Football League Second Division",
+      "participants": [
+        "small-heath",
+        "sheffield-united",
+        "darwen",
+        "grimsby-town",
+        "ardwick",
+        "burton-swifts",
+        "northwich-victoria",
+        "bootle",
+        "lincoln-city",
+        "crewe-alexandra",
+        "burslem-port-vale",
+        "walsall"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+      ],
+      "notes": "12 members from the reference final table (docs/data/league_table_1892-93_second.csv); how each got in: docs/data/staging/proposed/league_1892-93_reference.json. `football-league-second` is a new competition (LG-1892a, core from 16 Dec)."
+    },
+    {
+      "id": "fa-cup-1892-93",
+      "competition": "fa-cup",
+      "name": "1892-93 FA Cup",
+      "participants": [
+        "blackpool",
+        "sheffield-united",
+        "darwen",
+        "aston-villa",
+        "burnley",
+        "small-heath",
+        "preston-north-end",
+        "burton-swifts",
+        "middlesbrough-ironopolis",
+        "notts-county",
+        "nottingham-forest",
+        "casuals",
+        "blackburn-rovers",
+        "newton-heath",
+        "sheffield-wednesday",
+        "derby-county",
+        "bolton-wanderers",
+        "wolverhampton-wanderers",
+        "accrington",
+        "stoke",
+        "grimsby-town",
+        "stockton",
+        "sunderland",
+        "royal-arsenal",
+        "everton",
+        "west-bromwich-albion",
+        "northwich-victoria",
+        "newcastle-united",
+        "middlesbrough",
+        "marlow",
+        "shankhouse",
+        "loughborough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 5,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1892-93 FA Cup): the First Division clubs plus Darwen, Small Heath and Sheffield United of the Second were exempt to round 1 proper, and Middlesbrough Ironopolis, Middlesbrough and Newcastle East End had byes: 16 + 3 + 3 = 22 exempt of the 32. The previous-run round that earned an exemption is not sourced: the `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 5 = a preliminary round (1 Oct 1892) and four qualifying rounds (15 Oct, 29 Oct, 19 Nov, 10 Dec 1892), from the Wikipedia page. Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3 (quarter-finals, 4 ties), SF, F."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1892-93.csv (reference, D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-03",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "notes": "The first League Saturday of both divisions was 1892-09-03 (results_1892-93_first.csv and _second.csv)."
+      },
+      "closes": {
+        "onOrBefore": "04-15",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "notes": "The last League Saturday was 1893-04-15; the very last matches were played on Easter Monday 1893-04-17 (both divisions)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1892-93.html",
+        "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+      ],
+      "notes": "SJ-91 (Q-4 A): rules read off the real fixture dates in results_1892-93_first.csv (58 match days) and _second.csv (44): both divisions share one Saturday calendar. First Division days off a Saturday: monday 14, thursday 8, tuesday 4, wednesday 1, friday 1; Second Division: monday 9, wednesday, tuesday, friday 1 each. The only December holiday dated is Boxing Day (Monday 1892-12-26); Christmas Day 1892 was a Sunday with no match, so 12-25 stays barred. `midweek` stays the 1888-89 Wednesday (placeholder). The April 1893 test matches (22 and 27 April, after the last League day) are reference only (docs/data/staging/proposed/league_1892-93_reference.json), see history.json. The Second Division plays 22 rounds, the First 30."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+          "notes": "The preliminary round was Saturday 1892-10-01 (Wikipedia 1892-93 FA Cup)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+          "notes": "The final was on Saturday 1893-03-25 at Fallowfield Stadium, Manchester (facup_1892-93.csv)."
+        },
+        "properFrom": "01-21",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+          "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+        ],
+        "notes": "SJ-91 (Q-4 A): preliminary round Sat 1892-10-01, qualifying rounds 10-15, 10-29, 11-19, 12-10; proper rounds in the real file: R1 1893-01-21 (void ties and replays 01-28 to 02-02), R2 02-04, R3 02-18, SF 03-04 (replays 03-16 and 03-20), F 03-25. Rounds run two weeks apart. The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "SJ-91: the 1892-93 calendar rules from the real dates."
+  },
+  "freeAgents": [
+    "morris-allen-1868",
+    "david-brown-1874",
+    "francis-roberts-1871",
+    "luke-hall-1870",
+    "tom-lewis-1864",
+    "caleb-harris-1868",
+    "ephraim-morgan-1862",
+    "jesse-clarke-1868",
+    "jabez-harris-1867",
+    "frederic-phillips-1872",
+    "levi-smith-1866",
+    "david-smith-1867",
+    "rees-hill-1865",
+    "thomas-wood-1871",
+    "isaiah-davies-1868",
+    "robert-smith-1866",
+    "christopher-green-1869",
+    "dennis-taylor-1864",
+    "owen-green-1874",
+    "edgar-davies-1872",
+    "alexander-walker-1868",
+    "mark-cooper-1867",
+    "horace-hill-1865",
+    "caleb-lee-1869",
+    "evan-king-1866",
+    "owen-clarke-1864",
+    "charles-cooper-1867",
+    "philip-jackson-1866",
+    "luke-thomas-1861",
+    "mark-allen-1871",
+    "andrew-wright-1869",
+    "stephen-martin-1861",
+    "william-walker-1872",
+    "griffith-wilson-1873"
+  ]
+}

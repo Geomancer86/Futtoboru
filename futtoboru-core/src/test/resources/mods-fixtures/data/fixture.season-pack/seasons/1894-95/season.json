@@ -1,0 +1,36 @@
+{
+  "id": "1894-95",
+  "name": "1894-1895 Season (test fixture)",
+  "description": "MOD-01b test fixture: a later season from a mod pack (rules only), never shipped.",
+  "start": "1894-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      },
+      "closes": {
+        "onOrBefore": "04-20",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      ]
+    }
+  }
+}

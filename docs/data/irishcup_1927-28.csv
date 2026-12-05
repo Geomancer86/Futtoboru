@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,barn,bangor-ni,3,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,cliftonville,glenavon,3,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,coleraine,linfield,5,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,distillery,glentoran,2,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,linfield-rangers,larne,3,3,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,newry-town,willowfield,1,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,portadown,ards,1,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1,,queens-island,belfast-celtic,1,7,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1r,,larne,linfield-rangers,3,3,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+R1r2,,larne,linfield-rangers,2,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+QF,,cliftonville,belfast-celtic,1,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+QF,,larne,distillery,2,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+QF,,portadown,coleraine,2,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+QF,,willowfield,barn,4,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+SF,,larne,portadown,2,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+SF,,willowfield,belfast-celtic,1,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+SFr,,willowfield,belfast-celtic,2,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup
+F,1928-03-31,willowfield,larne,1,1,,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup; page: Kimlin 41; Crooks 84; referee W. McLean; crowd not printed
+Fr,1928-04-25,willowfield,larne,1,0,12000,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_Cup; page: Aiken 30 (pen.); referee W. McLean

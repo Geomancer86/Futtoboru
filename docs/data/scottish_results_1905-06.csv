@@ -1,0 +1,241 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1905-08-19,celtic,motherwell,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-08-19,heart-of-midlothian,third-lanark,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-08-19,rangers,kilmarnock,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-08-26,kilmarnock,celtic,2,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-08-26,rangers,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-08-26,st-mirren,heart-of-midlothian,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-02,airdrieonians,rangers,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-09-02,celtic,hibernian,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-09-02,heart-of-midlothian,motherwell,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-09,port-glasgow-athletic,heart-of-midlothian,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-11,heart-of-midlothian,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-11,hibernian,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-09-16,falkirk,celtic,0,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-09-16,heart-of-midlothian,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-16,rangers,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-09-18,hibernian,heart-of-midlothian,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-09-25,rangers,heart-of-midlothian,0,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-09-25,third-lanark,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-09-30,celtic,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-09-30,queens-park,heart-of-midlothian,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-10-07,port-glasgow-athletic,rangers,1,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-10-14,celtic,queens-park,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-10-14,heart-of-midlothian,partick-thistle,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-10-14,rangers,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-10-21,dundee,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-10-21,rangers,celtic,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-10-28,celtic,dundee,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-10-28,falkirk,rangers,1,6,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-10-28,heart-of-midlothian,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-11-04,heart-of-midlothian,hibernian,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-11-04,partick-thistle,celtic,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-11-04,queens-park,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-11-11,celtic,port-glasgow-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-11-11,heart-of-midlothian,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-11-11,rangers,third-lanark,2,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-11-18,greenock-morton,celtic,0,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-11-18,kilmarnock,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-11-18,motherwell,rangers,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-11-25,celtic,st-mirren,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-11-25,heart-of-midlothian,falkirk,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-11-25,rangers,greenock-morton,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-12-02,aberdeen,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-12-02,port-glasgow-athletic,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-12-02,rangers,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-12-09,celtic,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-12-09,greenock-morton,rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-12-09,heart-of-midlothian,port-glasgow-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-12-16,aberdeen,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-12-16,greenock-morton,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-12-16,motherwell,celtic,0,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-12-23,celtic,greenock-morton,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-12-23,heart-of-midlothian,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-12-23,rangers,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1905-12-30,hibernian,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1905-12-30,motherwell,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1905-12-30,rangers,airdrieonians,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-01-01,celtic,rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-01-02,celtic,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-01-02,rangers,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-01-02,third-lanark,heart-of-midlothian,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-01-06,airdrieonians,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-01-06,celtic,falkirk,7,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-01-06,kilmarnock,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-01-13,heart-of-midlothian,dundee,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-01-13,st-mirren,rangers,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-01-20,celtic,partick-thistle,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-01-20,falkirk,heart-of-midlothian,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-01-20,rangers,port-glasgow-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-02-03,dundee,celtic,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-02-03,partick-thistle,heart-of-midlothian,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-02-03,third-lanark,rangers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-02-17,dundee,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-02-17,st-mirren,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-03-03,aberdeen,celtic,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-03-03,rangers,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-03-10,heart-of-midlothian,greenock-morton,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-03-10,queens-park,celtic,0,6,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+1906-03-17,partick-thistle,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-03-24,rangers,falkirk,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-04-07,heart-of-midlothian,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+1906-04-21,celtic,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+1906-05-07,celtic,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+,aberdeen,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,greenock-morton,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,motherwell,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,port-glasgow-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,queens-park,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,aberdeen,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,celtic,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,falkirk,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,greenock-morton,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,partick-thistle,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,port-glasgow-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,queens-park,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,st-mirren,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,airdrieonians,third-lanark,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,aberdeen,6,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,falkirk,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,kilmarnock,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,port-glasgow-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,queens-park,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,dundee,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,kilmarnock,7,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,greenock-morton,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,motherwell,6,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,port-glasgow-athletic,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,queens-park,3,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,falkirk,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,heart-of-midlothian,queens-park,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,airdrieonians,0,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,falkirk,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,kilmarnock,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,greenock-morton,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,motherwell,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,port-glasgow-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,queens-park,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,st-mirren,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,hibernian,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,dundee,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,port-glasgow-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,queens-park,7,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,st-mirren,5,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,kilmarnock,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,aberdeen,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,airdrieonians,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,falkirk,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,hibernian,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,port-glasgow-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,queens-park,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,greenock-morton,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,aberdeen,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,dundee,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,falkirk,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,kilmarnock,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,greenock-morton,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,partick-thistle,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,port-glasgow-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,queens-park,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,motherwell,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,aberdeen,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,hibernian,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,kilmarnock,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,motherwell,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,port-glasgow-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,queens-park,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,partick-thistle,third-lanark,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,aberdeen,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,airdrieonians,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,hibernian,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,kilmarnock,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,greenock-morton,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,motherwell,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,queens-park,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,port-glasgow-athletic,third-lanark,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,aberdeen,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,airdrieonians,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,falkirk,0,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,hibernian,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,kilmarnock,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,greenock-morton,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,port-glasgow-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,queens-park,third-lanark,0,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,aberdeen,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,airdrieonians,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,kilmarnock,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,port-glasgow-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,st-mirren,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,hibernian,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,kilmarnock,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,greenock-morton,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,motherwell,6,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,port-glasgow-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,queens-park,6,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One
+,third-lanark,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Division_One

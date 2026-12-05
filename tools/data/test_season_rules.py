@@ -357,6 +357,25 @@ def test_second_division_edition_is_complete_and_disjoint():
     assert "League edition `football-league-second-1892-93` has 1 results, 3 clubs play 6" in out
 
 
+def test_calendar_year_season_id_only_for_inverted_countries():
+    """2026-12-04 (D61 PM, Argentina 1893): a `YYYY` season id is valid when every country of the season has an inverted
+    countryCalendars entry; YYYY-YY stays required elsewhere, and a YYYY id for a non-inverted country names the rule."""
+    def run(season_id, countries, inverted):
+        season = {"id": season_id, "start": f"{season_id[:4]}-01-01T04:00:00", "countries": countries,
+                  "countryCalendars": [{"country": "argentina", "inverted": inverted}],
+                  "editions": [{"id": f"argentine-primera-division-{season_id}", "competition": "argentine-primera-division",
+                                "participants": ["a", "b"]}]}
+        rep = Rep()
+        sr.check_season_packs(rep, {season_id: season}, [], {}, [], [], [])
+        return "\n".join(rep.errors)
+    assert "season id" not in run("1893", ["argentina"], True)
+    assert "calendar-year id" in run("1893", ["argentina"], False)
+    assert "calendar-year id" in run("1893", ["argentina", "england"], True)  # england has no inverted calendar
+    assert "calendar-year id" in run("1893", [], True)                          # no countries listed
+    assert "is not a season id (YYYY-YY)" in run("93", ["argentina"], True)
+    assert sr.calendar_year_start("1893-94", {}) is None and sr.start_year("1893-94") == 1893
+
+
 def test_second_division_size_follows_the_era_when_it_defines_it():
     seasons = {"1892-93": {"id": "1892-93", "start": "1892-04-01T04:00:00", "editions": [
         {"id": "football-league-second-1892-93", "competition": "football-league-second", "participants": ["b1", "b2"]}]}}

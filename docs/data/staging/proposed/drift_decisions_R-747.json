@@ -1,0 +1,858 @@
+[
+  {
+    "id": "james-weir-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "superseded",
+    "reason": "id now holds a Middlesbrough 1910-14 man (R-545); the correction is for the 1889-90 man (John Weir, b. 1865), who was merged away; age 45-48 if restored. History: the original record was dropped as a duplicate in 49e4dde4d (Fold R-445 on research) into john-weir-1865 and the id was minted again in 29c61fe58 (Fold R-545).",
+    "evidence": "49e4dde4d"
+  },
+  {
+    "id": "james-weir-1865",
+    "field": "born",
+    "correction_new": "1865-01-10",
+    "decision": "superseded",
+    "reason": "id now holds a Middlesbrough 1910-14 man (R-545); the correction is for the 1889-90 man (John Weir, b. 1865), who was merged away; age 45-48 if restored. History: the original record was dropped as a duplicate in 49e4dde4d (Fold R-445 on research) into john-weir-1865 and the id was minted again in 29c61fe58 (Fold R-545).",
+    "evidence": "49e4dde4d"
+  },
+  {
+    "id": "harry-marshall-1865-2",
+    "field": "born",
+    "correction_new": "1872-11-24",
+    "decision": "restore",
+    "reason": "id holds the Celtic 1898-1903 man capped for Scotland 1899-1900 as a Celtic player; Harry Marshall (b. 1872, Hearts then Celtic) is that man; age 26-30. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into harry-marshall-1865 and the id was minted again in e1f47ecdb (Fold R-50 into staging). The restored id stays a duplicate of harry-marshall-1865: a re-merge is advised.",
+    "evidence": "b181bfebe"
+  },
+  {
+    "id": "harry-marshall-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Celtic 1898-1903 man capped for Scotland 1899-1900 as a Celtic player; Harry Marshall (b. 1872, Hearts then Celtic) is that man; age 26-30. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into harry-marshall-1865 and the id was minted again in e1f47ecdb (Fold R-50 into staging). The restored id stays a duplicate of harry-marshall-1865: a re-merge is advised.",
+    "evidence": "b181bfebe"
+  },
+  {
+    "id": "geordie-anderson-1865",
+    "field": "born",
+    "correction_new": "1870-04-16",
+    "decision": "restore",
+    "reason": "id holds the Blackburn Rovers 1898-99 man; the source page: rejoined Blackburn midway through 1898-99 (spell 1898-1901); age 28. History: the original record was dropped as a duplicate in 5fe4b6d02 (Fold R-190) into george-anderson-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of george-anderson-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Geordie_Anderson"
+  },
+  {
+    "id": "george-alexander-bowman-1865",
+    "field": "born",
+    "correction_new": "1872-06-27",
+    "decision": "superseded",
+    "reason": "id holds a Dundee 1900-01 man (R-50, kept apart from george-bowman-1872); the source page names only Montrose, Third Lanark and Scotland, no Dundee. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into george-bowman-1872 and the id was minted again in e1f47ecdb (Fold R-50 into staging).",
+    "evidence": "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+  },
+  {
+    "id": "george-alexander-bowman-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id holds a Dundee 1900-01 man (R-50, kept apart from george-bowman-1872); the source page names only Montrose, Third Lanark and Scotland, no Dundee. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into george-bowman-1872 and the id was minted again in e1f47ecdb (Fold R-50 into staging).",
+    "evidence": "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+  },
+  {
+    "id": "james-cleland-1865",
+    "field": "born",
+    "correction_new": "1869-10-07",
+    "decision": "superseded",
+    "reason": "id now holds a Hull City 1914-15 man (R-554); the source man (b. 1869, Third Lanark/St Bernard's 1890s) would be 45; the correction notes already doubted the match. History: the original record was dropped as a duplicate in 5fe4b6d02 (Fold R-190) into james-cleland-1865-2 and the id was minted again in c8f83c52b (Fold R-554).",
+    "evidence": "5fe4b6d02"
+  },
+  {
+    "id": "alex-king-1865",
+    "field": "born",
+    "correction_new": "1871-07-27",
+    "decision": "superseded",
+    "reason": "id now holds a QPR 1911-12 man (R-93); the source man (b. 1871) played for Hearts 1895-96 and Celtic 1896-1900, nothing that covers QPR 1911-12. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into alexander-king-1865 and the id was minted again in 8483b1d4a (Fold R-93).",
+    "evidence": "a3c2f72e2"
+  },
+  {
+    "id": "alex-king-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id now holds a QPR 1911-12 man (R-93); the source man (b. 1871) played for Hearts 1895-96 and Celtic 1896-1900, nothing that covers QPR 1911-12. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into alexander-king-1865 and the id was minted again in 8483b1d4a (Fold R-93).",
+    "evidence": "a3c2f72e2"
+  },
+  {
+    "id": "richard-boyle-1865",
+    "field": "born",
+    "correction_new": "1869-09-24",
+    "decision": "restore",
+    "reason": "id holds the Everton 1898-1900 man; Dickie Boyle (Scottish, b. 1869) was with Everton through the 1890s to 1901; age 29-30. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into dickie-boyle-1869 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of dickie-boyle-1869: a re-merge is advised.",
+    "evidence": "a3c2f72e2"
+  },
+  {
+    "id": "richard-boyle-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Everton 1898-1900 man; Dickie Boyle (Scottish, b. 1869) was with Everton through the 1890s to 1901; age 29-30. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into dickie-boyle-1869 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of dickie-boyle-1869: a re-merge is advised.",
+    "evidence": "a3c2f72e2"
+  },
+  {
+    "id": "jeremiah-reynolds-1865",
+    "field": "born",
+    "correction_new": "1867-04-15",
+    "decision": "restore",
+    "reason": "id holds the Burnley 1898-99 man; the source page lists Celtic then Burnley (107 league apps, spell to 1899); age 31. History: the original record was dropped as a duplicate in 2f3d107da (Fold R-85) into jerry-reynolds-1867 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of jerry-reynolds-1867: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
+  },
+  {
+    "id": "robert-houston-1865-2",
+    "field": "born",
+    "correction_new": "1877-01-09",
+    "decision": "superseded",
+    "reason": "id holds a Partick Thistle 1912-13 man (R-88); the source page (Bob Houston b. 1877) ends at Tottenham 1902-03 and East Fife, no Partick Thistle. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into robert-houston-1865 and the id was minted again in 460f26005 (Fold R-88).",
+    "evidence": "https://en.wikipedia.org/wiki/Bob_Houston"
+  },
+  {
+    "id": "robert-houston-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id holds a Partick Thistle 1912-13 man (R-88); the source page (Bob Houston b. 1877) ends at Tottenham 1902-03 and East Fife, no Partick Thistle. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into robert-houston-1865 and the id was minted again in 460f26005 (Fold R-88).",
+    "evidence": "https://en.wikipedia.org/wiki/Bob_Houston"
+  },
+  {
+    "id": "thomas-henry-atherton-1865-2",
+    "field": "born",
+    "correction_new": "1879-01-08",
+    "decision": "restore",
+    "reason": "id holds the Motherwell 1904-05 man; the source page lists Tommy Atherton (English, b. 1879) at Motherwell in 1904-05; age 25. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into thomas-henry-atherton-1865 and the id was minted again in 460f26005 (Fold R-88). The restored id stays a duplicate of thomas-henry-atherton-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Tommy_Atherton"
+  },
+  {
+    "id": "thomas-henry-atherton-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Motherwell 1904-05 man; the source page lists Tommy Atherton (English, b. 1879) at Motherwell in 1904-05; age 25. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into thomas-henry-atherton-1865 and the id was minted again in 460f26005 (Fold R-88). The restored id stays a duplicate of thomas-henry-atherton-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Tommy_Atherton"
+  },
+  {
+    "id": "thomas-henry-atherton-1865-2",
+    "field": "country",
+    "correction_new": "england",
+    "decision": "restore",
+    "reason": "id holds the Motherwell 1904-05 man; the source page lists Tommy Atherton (English, b. 1879) at Motherwell in 1904-05; age 25. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into thomas-henry-atherton-1865 and the id was minted again in 460f26005 (Fold R-88). The restored id stays a duplicate of thomas-henry-atherton-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Tommy_Atherton"
+  },
+  {
+    "id": "willie-wardrope-1865",
+    "field": "born",
+    "correction_new": "1874-09-09",
+    "decision": "restore",
+    "reason": "id holds the Newcastle United 1898-1900 man; Willie Wardrope (b. 1874) was at Newcastle 1895-1900; age 24-25. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into william-wardrope-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of william-wardrope-1865: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "alex-raisbeck-1865-2",
+    "field": "born",
+    "correction_new": "1878-12-26",
+    "decision": "restore",
+    "reason": "id holds the Partick Thistle 1909-14 man; Alex Raisbeck (b. 1878) joined Partick Thistle from Liverpool in 1909; age 31-35. History: the original record was dropped as a duplicate in d374b5788 (Fold R-71) into alex-raisbeck-1865 and the id was minted again in b14f6a44e (Fold R-83). The restored id stays a duplicate of alex-raisbeck-1865: a re-merge is advised.",
+    "evidence": "d374b5788"
+  },
+  {
+    "id": "alex-raisbeck-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Partick Thistle 1909-14 man; Alex Raisbeck (b. 1878) joined Partick Thistle from Liverpool in 1909; age 31-35. History: the original record was dropped as a duplicate in d374b5788 (Fold R-71) into alex-raisbeck-1865 and the id was minted again in b14f6a44e (Fold R-83). The restored id stays a duplicate of alex-raisbeck-1865: a re-merge is advised.",
+    "evidence": "d374b5788"
+  },
+  {
+    "id": "bob-birkett-1865",
+    "field": "born",
+    "correction_new": "1874-11-17",
+    "decision": "restore",
+    "reason": "id holds the Blackpool 1900-07 man; Bob Birket (b. 1874) was at Blackpool 1896-1906; age 26-32. History: the original record was dropped as a duplicate in d374b5788 (Fold R-71) into bob-birket-1865 and the id was minted again in 71348e515 (Fold R-82). The restored id stays a duplicate of bob-birket-1865: a re-merge is advised.",
+    "evidence": "d374b5788"
+  },
+  {
+    "id": "bob-birkett-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Blackpool 1900-07 man; Bob Birket (b. 1874) was at Blackpool 1896-1906; age 26-32. History: the original record was dropped as a duplicate in d374b5788 (Fold R-71) into bob-birket-1865 and the id was minted again in 71348e515 (Fold R-82). The restored id stays a duplicate of bob-birket-1865: a re-merge is advised.",
+    "evidence": "d374b5788"
+  },
+  {
+    "id": "tom-robertson-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Newton Heath 1903-04 man whose birth 1873-10-17 (R-90, Tommy Robertson of Renton) is already in people.json; the R-90 half of the row describes this man, so confidence unverified fits him. History: the original record was dropped as a duplicate in d374b5788 (Fold R-71) into thomas-robertson-1865-2 and the id was minted again in 71348e515 (Fold R-82). The restored id stays a duplicate of thomas-robertson-1865-2: a re-merge is advised.",
+    "evidence": "d374b5788"
+  },
+  {
+    "id": "fred-priest-1865",
+    "field": "born",
+    "correction_new": "1875-07-24",
+    "decision": "restore",
+    "reason": "id holds the Middlesbrough 1906-07 man; the source page: Middlesbrough 1906-08 after Sheffield United; age 31. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into fred-priest-1875 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of fred-priest-1875: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Fred_Priest"
+  },
+  {
+    "id": "steve-smith-1865",
+    "field": "born",
+    "correction_new": "1874-01-14",
+    "decision": "restore",
+    "reason": "id holds the Aston Villa 1898-1901 man; Steve Smith (b. 1874) was at Villa 1893-1901; age 24-26. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into steve-smith-1874 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of steve-smith-1874: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "joe-bache-1865",
+    "field": "born",
+    "correction_new": "1880-02-08",
+    "decision": "restore",
+    "reason": "id holds the Aston Villa 1900-15 man; Joe Bache (b. 1880) was a Villa player 1900-1915; age 20-34. History: the original record was dropped as a duplicate in 851acf583 (Fold R-79) into joe-bache-1880 and the id was minted again in 9749f9abd (Fold R-89). The restored id stays a duplicate of joe-bache-1880: a re-merge is advised.",
+    "evidence": "851acf583"
+  },
+  {
+    "id": "joe-bache-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Aston Villa 1900-15 man; Joe Bache (b. 1880) was a Villa player 1900-1915; age 20-34. History: the original record was dropped as a duplicate in 851acf583 (Fold R-79) into joe-bache-1880 and the id was minted again in 9749f9abd (Fold R-89). The restored id stays a duplicate of joe-bache-1880: a re-merge is advised.",
+    "evidence": "851acf583"
+  },
+  {
+    "id": "billy-brawn-1865",
+    "field": "born",
+    "correction_new": "1878-08-01",
+    "decision": "restore",
+    "reason": "id holds the Middlesbrough 1906-07 man; Billy Brawn (b. 1878) went Aston Villa -> Middlesbrough 1906 -> Chelsea 1907; age 28. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into billy-brawn-1878 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of billy-brawn-1878: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "john-joyce-1865",
+    "field": "born",
+    "correction_new": "1877-06-26",
+    "decision": "restore",
+    "reason": "id holds the Tottenham 1909-14 man; goalkeeper John Joyce (b. 1877) was at Tottenham 1909-1915 after Southampton/Burton/Millwall; age 32-36. History: the original record was dropped as a duplicate in f669fc73c (Fold R-517) into john-joyce-1877 and the id was minted again in a5392de20 (Fold R-542). The restored id stays a duplicate of john-joyce-1877: a re-merge is advised.",
+    "evidence": "f669fc73c"
+  },
+  {
+    "id": "alf-common-1865",
+    "field": "born",
+    "correction_new": "1880-05-25",
+    "decision": "restore",
+    "reason": "id holds the Woolwich Arsenal 1910-13 man; Alf Common (b. 1880) joined Arsenal from Middlesbrough in 1910; age 30-32. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into alf-common-1880 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of alf-common-1880: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "willie-foulke-1865",
+    "field": "born",
+    "correction_new": "1874-04-12",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1906-07 man; William Foulke (b. 1874) moved Chelsea -> Bradford City in 1906; age 32. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into william-foulke-1874 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of william-foulke-1874: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "jack-darroch-1865",
+    "field": "born",
+    "correction_new": "1871-01-28",
+    "decision": "restore",
+    "reason": "id holds the Bury 1898-1901 man; the source page: Bury spell 1896-1901 incl. the 1900 FA Cup win; age 27-29. History: the original record was dropped as a duplicate in 2f3d107da (Fold R-85) into johnny-darroch-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of johnny-darroch-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Johnny_Darroch"
+  },
+  {
+    "id": "tommy-davidson-1865",
+    "field": "born",
+    "correction_new": "1873-04-30",
+    "decision": "restore",
+    "reason": "id holds the Bury 1898-1900 man; Tommy Davidson (Scottish, b. 1873) is the Bury player of the source page; age 25-26. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into tommy-davidson-1873 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of tommy-davidson-1873: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "tommy-davidson-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Bury 1898-1900 man; Tommy Davidson (Scottish, b. 1873) is the Bury player of the source page; age 25-26. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into tommy-davidson-1873 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of tommy-davidson-1873: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "johnny-may-1865",
+    "field": "born",
+    "correction_new": "1878-04-15",
+    "decision": "restore",
+    "reason": "id holds the Derby County 1898-1904 man; John May (Scottish, b. 1878) was at Derby 1898-1904 before Rangers; age 20-25. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into john-may-1878 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of john-may-1878: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "johnny-may-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Derby County 1898-1904 man; John May (Scottish, b. 1878) was at Derby 1898-1904 before Rangers; age 20-25. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into john-may-1878 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of john-may-1878: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "john-mctavish-1865",
+    "field": "born",
+    "correction_new": "1885-06-07",
+    "decision": "restore",
+    "reason": "id holds the Hearts 1917-18 man (londonhearts 29 Sep 1917); the source page lists a Hearts loan in 1917 (5 apps) for John Kay McTavish b. 1885; age 32. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into john-kay-mctavish-1865 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of john-kay-mctavish-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+  },
+  {
+    "id": "john-mctavish-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Hearts 1917-18 man (londonhearts 29 Sep 1917); the source page lists a Hearts loan in 1917 (5 apps) for John Kay McTavish b. 1885; age 32. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into john-kay-mctavish-1865 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of john-kay-mctavish-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+  },
+  {
+    "id": "jimmy-low-1865",
+    "field": "born",
+    "correction_new": "1894-03-09",
+    "decision": "restore",
+    "reason": "id holds the Hearts 1912-15 man; James Low (b. 1894) began at Hearts before Newcastle; age 18-20. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into james-low-1894 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of james-low-1894: a re-merge is advised.",
+    "evidence": "053f3725c"
+  },
+  {
+    "id": "jimmy-low-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Hearts 1912-15 man; James Low (b. 1894) began at Hearts before Newcastle; age 18-20. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into james-low-1894 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of james-low-1894: a re-merge is advised.",
+    "evidence": "053f3725c"
+  },
+  {
+    "id": "john-anderson-1865-4",
+    "field": "born",
+    "correction_new": "1881",
+    "decision": "superseded",
+    "reason": "id now holds the Leicester City goalkeeper capped for Scotland in 1954 (R-158); the source man (b. 1881, Dunfermline/Hearts/Falkirk) was merged into john-anderson-1865-3. History: the original record was dropped as a duplicate in 460f26005 (Fold R-88) into john-anderson-1865-3 and the id was minted again in 6b224070f (Fold R-158).",
+    "evidence": "460f26005"
+  },
+  {
+    "id": "robert-templeton-1865-2",
+    "field": "born",
+    "correction_new": "1880-03-29",
+    "decision": "superseded",
+    "reason": "id holds the Clyde 1892-93 Robert Templeton, whose own note says he is not Bobby Templeton b. 1880 (age 12 then). History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into bobby-templeton-1865-2 and the id was minted again in 77454c9d7 (Fold R-257).",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "robert-templeton-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id holds the Clyde 1892-93 Robert Templeton, whose own note says he is not Bobby Templeton b. 1880 (age 12 then). History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into bobby-templeton-1865-2 and the id was minted again in 77454c9d7 (Fold R-257).",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "alec-craig-1865",
+    "field": "born",
+    "correction_new": "1886-04-02",
+    "decision": "restore",
+    "reason": "id holds the Rangers 1913-14/1914-15 man; the source page: back at Rangers in May 1914 (Charity Cup final) and a regular in 1914-15; age 27-28. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into alexander-craig-1865 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of alexander-craig-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+  },
+  {
+    "id": "alec-craig-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Rangers 1913-14/1914-15 man; the source page: back at Rangers in May 1914 (Charity Cup final) and a regular in 1914-15; age 27-28. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into alexander-craig-1865 and the id was minted again in bc9cb2896 (Fold R-281). The restored id stays a duplicate of alexander-craig-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+  },
+  {
+    "id": "bert-morley-1865",
+    "field": "born",
+    "correction_new": "1882-10-01",
+    "decision": "restore",
+    "reason": "id holds the Notts County 1913-14 man; the source page: Notts County 1907-1915 after Grimsby; age 31. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into bert-morley-1882 and the id was minted again in 4e63201a7 (Fold R-559). The restored id stays a duplicate of bert-morley-1882: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Bert_Morley"
+  },
+  {
+    "id": "bob-crompton-1865",
+    "field": "born",
+    "correction_new": "1879-09-26",
+    "decision": "restore",
+    "reason": "id holds the Blackburn Rovers 1898-1915 man; Bob Crompton (b. 1879) spent his whole career at Blackburn; age 19-35. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into bob-crompton-1879 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of bob-crompton-1879: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "charlie-roberts-1865",
+    "field": "born",
+    "correction_new": "1883-04-06",
+    "decision": "restore",
+    "reason": "id holds the Oldham 1913-15 man; Charlie Roberts (b. 1883) moved Manchester United -> Oldham in 1913; age 30-31. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into charles-roberts-1883 and the id was minted again in 49ee930c4 (Fold R-549). The restored id stays a duplicate of charles-roberts-1883: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "fred-blackburn-1865",
+    "field": "born",
+    "correction_new": "1878-07-20",
+    "decision": "restore",
+    "reason": "id holds the Blackburn Rovers 1898-1904 man; Fred Blackburn (b. 1878) was at Blackburn until 1905; age 20-25. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into fred-blackburn-1878 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of fred-blackburn-1878: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "george-thompson-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Burnley 1919-20 man whose birth 1895 (R-713) is already in people.json; the R-713 half of the row describes this man, so confidence unverified fits him. History: the original record was dropped as a duplicate in a5392de20 (Fold R-542) into george-thompson-1884 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of george-thompson-1884: a re-merge is advised.",
+    "evidence": "a5392de20"
+  },
+  {
+    "id": "jack-hall-1865",
+    "field": "born",
+    "correction_new": "1883-07-03",
+    "decision": "restore",
+    "reason": "id holds the Middlesbrough 1908-10 man; the source page: Middlesbrough 1908-1910, top scorer both seasons; age 25-26. History: the original record was dropped as a duplicate in 5fe4b6d02 (Fold R-190) into jack-hall-1865-2 and the id was minted again in a5392de20 (Fold R-542). The restored id stays a duplicate of jack-hall-1865-2: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1883)"
+  },
+  {
+    "id": "jack-sharp-1865",
+    "field": "born",
+    "correction_new": "1878-02-15",
+    "decision": "superseded",
+    "reason": "id holds a Hearts 1916-19 man (R-279); the source man (Everton/England, b. 1878) retired in 1910 and was never at Hearts. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into jack-sharp-1878 and the id was minted again in bc9cb2896 (Fold R-281).",
+    "evidence": "053f3725c"
+  },
+  {
+    "id": "jack-sharp-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id holds a Hearts 1916-19 man (R-279); the source man (Everton/England, b. 1878) retired in 1910 and was never at Hearts. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into jack-sharp-1878 and the id was minted again in bc9cb2896 (Fold R-281).",
+    "evidence": "053f3725c"
+  },
+  {
+    "id": "jimmy-ashcroft-1865",
+    "field": "born",
+    "correction_new": "1878-09-12",
+    "decision": "restore",
+    "reason": "id holds the Blackburn Rovers 1908-11 goalkeeper; Jimmy Ashcroft (b. 1878) moved Woolwich Arsenal -> Blackburn in 1908; age 30-32. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-ashcroft-1878 and the id was minted again in a5392de20 (Fold R-542). The restored id stays a duplicate of james-ashcroft-1878: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "jimmy-watson-1865",
+    "field": "born",
+    "correction_new": "1877-10-04",
+    "decision": "restore",
+    "reason": "id holds the Middlesbrough 1907-10 man; Jimmy Watson (b. 1877) moved Sunderland -> Middlesbrough in 1907; age 30-32. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-watson-1865 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of james-watson-1865: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "jimmy-sharp-1865",
+    "field": "born",
+    "correction_new": "1880-10-11",
+    "decision": "restore",
+    "reason": "id holds the Chelsea 1912-14 man; James Sharp (b. 1880) joined Chelsea from Fulham in 1912; age 32-33. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-sharp-1865-3 and the id was minted again in 49ee930c4 (Fold R-549). The restored id stays a duplicate of james-sharp-1865-3: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "lot-jones-1865",
+    "field": "born",
+    "correction_new": "1882-06-28",
+    "decision": "restore",
+    "reason": "id holds the Manchester City (ardwick) 1907-15 man; Lot Jones (b. 1882) played for City 1903-1915; age 25-32. History: the original record was dropped as a duplicate in 5fe4b6d02 (Fold R-190) into lot-jones-1882 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of lot-jones-1882: a re-merge is advised.",
+    "evidence": "5fe4b6d02"
+  },
+  {
+    "id": "tim-coleman-1865",
+    "field": "born",
+    "correction_new": "1881-10-26",
+    "decision": "restore",
+    "reason": "id holds the Everton 1907-10 man; Tim Coleman (b. 1881) joined Everton from Woolwich Arsenal in early 1908; age 26-28. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into tim-coleman-1881 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of tim-coleman-1881: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "andy-davidson-1865",
+    "field": "born",
+    "correction_new": "1878-02-24",
+    "decision": "restore",
+    "reason": "id holds the Bury 1907-08 man; Andrew Davidson (b. 1878) went Middlesbrough -> Bury (keep record holds Bury too); age 29. History: the original record was dropped as a duplicate in 15dd368ea (Fold R-536) into andrew-davidson-1878 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of andrew-davidson-1878: a re-merge is advised.",
+    "evidence": "15dd368ea"
+  },
+  {
+    "id": "jimmy-bradley-1865",
+    "field": "born",
+    "correction_new": "1881-05-05",
+    "decision": "restore",
+    "reason": "id holds the Stoke 1898-1904 man; James Bradley (b. 1881) was at Stoke until 1905, then Liverpool; age 17-22. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-bradley-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of james-bradley-1865: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "jimmy-blair-1865",
+    "field": "born",
+    "correction_new": "1883-08-08",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1910-12 man; the source page: Bradford City 1910-1912, born Dumfries; age 27-28. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-blair-1865 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of james-blair-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/James_Blair_(footballer)"
+  },
+  {
+    "id": "jimmy-blair-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1910-12 man; the source page: Bradford City 1910-1912, born Dumfries; age 27-28. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into james-blair-1865 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of james-blair-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/James_Blair_(footballer)"
+  },
+  {
+    "id": "billy-maxwell-1865",
+    "field": "born",
+    "correction_new": "1876-09-21",
+    "decision": "restore",
+    "reason": "id holds the Stoke 1898-1901 man; William Maxwell (b. 1876, Arbroath) was at Stoke 1895-1901; age 22-24. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into willie-maxwell-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of willie-maxwell-1865: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "billy-maxwell-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Stoke 1898-1901 man; William Maxwell (b. 1876, Arbroath) was at Stoke 1895-1901; age 22-24. History: the original record was dropped as a duplicate in f16b43d41 (Fold R-90) into willie-maxwell-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of willie-maxwell-1865: a re-merge is advised.",
+    "evidence": "f16b43d41"
+  },
+  {
+    "id": "billy-leech-1865",
+    "field": "born",
+    "correction_new": "1875-07-15",
+    "decision": "restore",
+    "reason": "id holds the Leicester Fosse 1906-07 man; the source page: Leicester Fosse 1906-1910, 36 apps in 1906-07; age 31. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into billy-leech-1865-2 and the id was minted again in ba09ca8c6 (Fold R-539). The restored id stays a duplicate of billy-leech-1865-2: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Billy_Leech"
+  },
+  {
+    "id": "john-fraser-1865-2",
+    "field": "born",
+    "correction_new": "1876-11-10",
+    "decision": "superseded",
+    "reason": "id now holds the Hibernian 1957-58 outside-right (R-163); the source man (b. 1876, St Mirren/Dundee) was merged into john-fraser-1865-4; age 81 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-fraser-1865-4 and the id was minted again in d6e42f848 (Fold R-163).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "charles-sagar-1865",
+    "field": "born",
+    "correction_new": "1878-03-28",
+    "decision": "restore",
+    "reason": "id holds the Bury 1898-1904 man; Charlie Sagar (b. 1878) was at Bury until 1905; age 20-25. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into charlie-sagar-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of charlie-sagar-1865: a re-merge is advised.",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "hugh-wilson-1865",
+    "field": "born",
+    "correction_new": "1869-03-18",
+    "decision": "restore",
+    "reason": "id holds the Sunderland 1898-99 man; Hughie Wilson (b. 1869) was at Sunderland 1890-1899; age 29. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into hughie-wilson-1869 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of hughie-wilson-1869: a re-merge is advised.",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "alex-hall-1865-2",
+    "field": "born",
+    "correction_new": "1880-12-03",
+    "decision": "superseded",
+    "reason": "id now holds a Sunderland 1930-38 full-back (R-121); the source man (b. 1880, St Bernard's/Dunfermline) was merged into alexander-hall-1880; age 50-57 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into alexander-hall-1880 and the id was minted again in 309f02857 (Fold R-121).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "alex-hall-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id now holds a Sunderland 1930-38 full-back (R-121); the source man (b. 1880, St Bernard's/Dunfermline) was merged into alexander-hall-1880; age 50-57 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into alexander-hall-1880 and the id was minted again in 309f02857 (Fold R-121).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "jimmy-turnbull-1865",
+    "field": "born",
+    "correction_new": "1884-05-23",
+    "decision": "restore",
+    "reason": "id holds the Bradford Park Avenue 1910-12 man; Jimmy Turnbull (b. 1884, Scottish) moved Manchester United -> Bradford PA in 1910; age 26-27. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into james-turnbull-1865 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of james-turnbull-1865: a re-merge is advised.",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "jimmy-turnbull-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Bradford Park Avenue 1910-12 man; Jimmy Turnbull (b. 1884, Scottish) moved Manchester United -> Bradford PA in 1910; age 26-27. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into james-turnbull-1865 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of james-turnbull-1865: a re-merge is advised.",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "joe-smith-1865",
+    "field": "born",
+    "correction_new": "1886-06-17",
+    "decision": "superseded",
+    "reason": "id holds a Derby County 1914-15 man (R-554); the source page (Joe Smith b. 1886) has Hull, Everton, Distillery, Bury 1913-14, West Stanley 1914-: no Derby. History: the original record was dropped as a duplicate in 49ee930c4 (Fold R-549) into joe-smith-1886 and the id was minted again in c8f83c52b (Fold R-554).",
+    "evidence": "https://en.wikipedia.org/wiki/Joe_Smith_(footballer,_born_1886)"
+  },
+  {
+    "id": "danny-steel-1865",
+    "field": "born",
+    "correction_new": "1884-05-02",
+    "decision": "restore",
+    "reason": "id holds the Clapton Orient 1914-15 man; the source page: joined Clapton Orient December 1914, born Newmilns; age 30. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into daniel-steel-1865-2 and the id was minted again in c8f83c52b (Fold R-554). The restored id stays a duplicate of daniel-steel-1865-2: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Danny_Steel"
+  },
+  {
+    "id": "danny-steel-1865",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Clapton Orient 1914-15 man; the source page: joined Clapton Orient December 1914, born Newmilns; age 30. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into daniel-steel-1865-2 and the id was minted again in c8f83c52b (Fold R-554). The restored id stays a duplicate of daniel-steel-1865-2: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Danny_Steel"
+  },
+  {
+    "id": "fred-pentland-1865",
+    "field": "born",
+    "correction_new": "1883-07-29",
+    "decision": "restore",
+    "reason": "id holds the Middlesbrough 1908-11 man; Fred Pentland (b. 1883) moved QPR -> Middlesbrough in 1908; age 25-27. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into fred-pentland-1865-2 and the id was minted again in a5392de20 (Fold R-542). The restored id stays a duplicate of fred-pentland-1865-2: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "george-waddell-1865",
+    "field": "born",
+    "correction_new": "1888-11-29",
+    "decision": "restore",
+    "reason": "id holds the Preston 1920-21 man; the source page: joined Preston September 1920 for two seasons (page notes conflicting births; the row keeps 1888-11-29, one of them); age 32. History: the original record was dropped as a duplicate in c8f83c52b (Fold R-554) into george-waddell-1888 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of george-waddell-1888: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/George_Waddell_(footballer)"
+  },
+  {
+    "id": "george-waddell-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Preston 1920-21 man; the source page: joined Preston September 1920 for two seasons (page notes conflicting births; the row keeps 1888-11-29, one of them); age 32. History: the original record was dropped as a duplicate in c8f83c52b (Fold R-554) into george-waddell-1888 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of george-waddell-1888: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/George_Waddell_(footballer)"
+  },
+  {
+    "id": "john-hunter-1865-5",
+    "field": "born",
+    "correction_new": "1878-04-06",
+    "decision": "superseded",
+    "reason": "id now holds the Kilmarnock goalkeeper of the 1938 final (R-125); the source man (b. 1878, Liverpool/Hearts/Dundee/Clyde) was merged into john-hunter-1865-2; age 59 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-hunter-1865-2 and the id was minted again in 8ec74b284 (Fold R-125).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "john-hunter-1865-5",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id now holds the Kilmarnock goalkeeper of the 1938 final (R-125); the source man (b. 1878, Liverpool/Hearts/Dundee/Clyde) was merged into john-hunter-1865-2; age 59 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-hunter-1865-2 and the id was minted again in 8ec74b284 (Fold R-125).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "frank-thompson-1865",
+    "field": "born",
+    "correction_new": "1885-10-02",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1911-13 man; Frank Thompson (b. 1885, Irish) was at Bradford City 1910-13; age 26-27. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into frank-thompson-1885 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of frank-thompson-1885: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "frank-thompson-1865",
+    "field": "country",
+    "correction_new": "ireland",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1911-13 man; Frank Thompson (b. 1885, Irish) was at Bradford City 1910-13; age 26-27. History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into frank-thompson-1885 and the id was minted again in 29c61fe58 (Fold R-545). The restored id stays a duplicate of frank-thompson-1885: a re-merge is advised.",
+    "evidence": "f9e1bab0c"
+  },
+  {
+    "id": "andrew-aitken-1865",
+    "field": "born",
+    "correction_new": "1877-04-27",
+    "decision": "restore",
+    "reason": "id holds the Newcastle United 1898-1904 man; Andy Aitken (b. 1877) was at Newcastle 1895-1906; age 21-26. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into andy-aitken-1865 and the id was minted again in 58711e0b4 (Fold R-503). The restored id stays a duplicate of andy-aitken-1865: a re-merge is advised.",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "george-reid-1865-3",
+    "field": "born",
+    "correction_new": "1882-01-30",
+    "decision": "superseded",
+    "reason": "id now holds the Kilmarnock inside right of the 1938 final (R-125); the source man (b. 1882, Clyde/St Mirren) was merged into george-reid-1865-2; age 55 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into george-reid-1865-2 and the id was minted again in 8ec74b284 (Fold R-125).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "george-reid-1865-3",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "id now holds the Kilmarnock inside right of the 1938 final (R-125); the source man (b. 1882, Clyde/St Mirren) was merged into george-reid-1865-2; age 55 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into george-reid-1865-2 and the id was minted again in 8ec74b284 (Fold R-125).",
+    "evidence": "e12e7971f"
+  },
+  {
+    "id": "charlie-thomson-1865-2",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Sunderland 1936-38 half-back; the R-126 half of these rows (Charles Morgan Thomson b. 1910 Glasgow, Sunderland 1931-40, birth already in people.json) describes this man. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into charlie-thomson-1865 and the id was minted again in 309f02857 (Fold R-121). The restored id stays a duplicate of charlie-thomson-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1910)"
+  },
+  {
+    "id": "charlie-thomson-1865-2",
+    "field": "country",
+    "correction_new": "scotland",
+    "decision": "restore",
+    "reason": "id holds the Sunderland 1936-38 half-back; the R-126 half of these rows (Charles Morgan Thomson b. 1910 Glasgow, Sunderland 1931-40, birth already in people.json) describes this man. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into charlie-thomson-1865 and the id was minted again in 309f02857 (Fold R-121). The restored id stays a duplicate of charlie-thomson-1865: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1910)"
+  },
+  {
+    "id": "stan-fazackerley-1865",
+    "field": "born",
+    "correction_new": "1891-10-03",
+    "decision": "restore",
+    "reason": "id holds the Everton 1920-21 man; Stan Fazackerley (b. 1891) moved Sheffield United -> Everton in 1920; age 29. History: the original record was dropped as a duplicate in 49ee930c4 (Fold R-549) into stan-fazackerley-1891 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of stan-fazackerley-1891: a re-merge is advised.",
+    "evidence": "49ee930c4"
+  },
+  {
+    "id": "stan-fazackerley-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "id holds the Everton 1920-21 man; Stan Fazackerley (b. 1891) moved Sheffield United -> Everton in 1920; age 29. History: the original record was dropped as a duplicate in 49ee930c4 (Fold R-549) into stan-fazackerley-1891 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of stan-fazackerley-1891: a re-merge is advised.",
+    "evidence": "49ee930c4"
+  },
+  {
+    "id": "james-mcconnell-1865",
+    "field": "born",
+    "correction_new": "2004-09-13",
+    "decision": "superseded",
+    "reason": "deliberate PM split: R-351 set the 2004 birth of the modern namesake; the modern man now lives at james-mcconnell-2004 and this id is the 1889-90 Burnley placeholder.",
+    "evidence": "b6b539115"
+  },
+  {
+    "id": "james-mcconnell-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "deliberate PM split: R-351 set the 2004 birth of the modern namesake; the modern man now lives at james-mcconnell-2004 and this id is the 1889-90 Burnley placeholder.",
+    "evidence": "b6b539115"
+  },
+  {
+    "id": "james-wright-1865",
+    "field": "born",
+    "correction_new": "2004-12-02",
+    "decision": "superseded",
+    "reason": "deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder.",
+    "evidence": "b6b539115"
+  },
+  {
+    "id": "james-wright-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "superseded",
+    "reason": "deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder.",
+    "evidence": "b6b539115"
+  },
+  {
+    "id": "james-wright-1865",
+    "field": "country",
+    "correction_new": "england",
+    "decision": "superseded",
+    "reason": "deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder.",
+    "evidence": "b6b539115"
+  },
+  {
+    "id": "joe-dorrington-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "same Blackpool 1900-05 man since R-82 (never dropped); the R-508 row arrived from the lane already flagged applied:true, so it was never applied.",
+    "evidence": "fac3532b1"
+  },
+  {
+    "id": "edward-threlfall-1865",
+    "field": "confidence",
+    "correction_new": "unverified",
+    "decision": "restore",
+    "reason": "same Blackpool 1900-11 man since R-82 (never dropped); the R-508 row arrived from the lane already flagged applied:true, so it was never applied.",
+    "evidence": "fac3532b1"
+  },
+  {
+    "id": "harry-linacre-nottingham-forest-1865",
+    "field": "born",
+    "correction_new": "1880-06-20",
+    "decision": "restore",
+    "reason": "id holds the Nottingham Forest 1905-09 man; Harry Linacre (b. 1880) kept goal for Forest 1899-1909; age 25-28. History: the original record was dropped as a duplicate in c41dbd899 (Fold R-525) into harry-linacre-1880 and the id was minted again in cd9dec2c8 (Fold R-534). The restored id stays a duplicate of harry-linacre-1880: a re-merge is advised.",
+    "evidence": "c41dbd899"
+  },
+  {
+    "id": "danny-shea-1865",
+    "field": "born",
+    "correction_new": "1887-11-06",
+    "decision": "restore",
+    "reason": "id holds the Blackburn Rovers 1919-20 man; the source page: Blackburn 1913-1920; age 32. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into danny-shea-1887 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of danny-shea-1887: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Danny_Shea"
+  },
+  {
+    "id": "peter-quinn-1865",
+    "field": "born",
+    "correction_new": "1892-12-03",
+    "decision": "superseded",
+    "reason": "id holds a Bradford City 1919-20 man (R-571); the Peter Quinn b. 1892 of the correction (Wikidata, Blackpool) has no Bradford City on his Wikipedia page (Spennymoor 1910-20). History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into peter-quinn-1892 and the id was minted again in 9b23d2418 (Fold R-571).",
+    "evidence": "https://en.wikipedia.org/wiki/Peter_Quinn_(footballer,_born_1892)"
+  },
+  {
+    "id": "ted-vizard-1865",
+    "field": "born",
+    "correction_new": "1889-06-07",
+    "decision": "restore",
+    "reason": "id holds the Bolton 1919-21 man; Ted Vizard (b. 1889) played for Bolton 1910-1931; age 30-31. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into ted-vizard-1889 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of ted-vizard-1889: a re-merge is advised.",
+    "evidence": "a0935fe36"
+  },
+  {
+    "id": "max-woosnam-1865",
+    "field": "born",
+    "correction_new": "1892-09-06",
+    "decision": "restore",
+    "reason": "id holds the Manchester City (ardwick) 1919-21 man; Max Woosnam (b. 1892) joined City in 1919; age 27-28. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into max-woosnam-1892 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of max-woosnam-1892: a re-merge is advised.",
+    "evidence": "a0935fe36"
+  },
+  {
+    "id": "harry-leonard-1865",
+    "field": "born",
+    "correction_new": "1886-07-01",
+    "decision": "restore",
+    "reason": "id holds the Manchester United (newton-heath) 1920-21 man; the source page: Manchester United 1920-21, 10 apps; age 34. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into harry-leonard-1886 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of harry-leonard-1886: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Harry_Leonard_(footballer,_born_1886)"
+  },
+  {
+    "id": "tommy-mayson-1865",
+    "field": "born",
+    "correction_new": "1886-12-08",
+    "decision": "restore",
+    "reason": "id holds the Everton 1919-20 man; the source page: Everton 1919-20, 1 app; age 33. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into tommy-mayson-1886 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of tommy-mayson-1886: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Tommy_Mayson"
+  },
+  {
+    "id": "john-mcdonald-1865",
+    "field": "born",
+    "correction_new": "1886",
+    "decision": "superseded",
+    "reason": "id holds the Newcastle 1895-96 / Rangers 1902-09 man; the 1886 birth belongs to another man (PM note in the R-553 fold, McDonald split); age 9 in 1895-96 if restored.",
+    "evidence": "a0935fe36"
+  },
+  {
+    "id": "billy-halligan-1865",
+    "field": "born",
+    "correction_new": "1886-02-18",
+    "decision": "restore",
+    "reason": "id holds the Preston 1919-20 man; the source page: joined Preston for 1919-20 (16 apps); age 33. History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into billy-halligan-1886 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of billy-halligan-1886: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Billy_Halligan"
+  },
+  {
+    "id": "billy-hibbert-1865",
+    "field": "born",
+    "correction_new": "1884-09-21",
+    "decision": "restore",
+    "reason": "id holds the Bradford City 1920-21 man; the source page: signed for Bradford City 12 May 1920; age 36. History: the original record was dropped as a duplicate in e6cb5ee9d (Fold R-557) into billy-hibbert-1884 and the id was minted again in 9b23d2418 (Fold R-571). The restored id stays a duplicate of billy-hibbert-1884: a re-merge is advised.",
+    "evidence": "https://en.wikipedia.org/wiki/Billy_Hibbert"
+  }
+]

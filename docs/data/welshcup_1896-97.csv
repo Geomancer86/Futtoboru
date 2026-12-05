@@ -1,33 +1,33 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R1,1896-10-24,flint,portmadoc,,,,Flint,"https://www.rsssf.org/tablesw/wal1897.html;Division 1; walkover Portmadoc scratched; Flint played a friendly away to Bangor, losing 1-7"
-R1,1896-10-24,holywell,llandudno-swifts,2,1,,Holywell,https://www.rsssf.org/tablesw/wal1897.html;Division 1
-R1,1896-10-24,rhyl,carnarvon-ironopolis,3,2,,Rhyl,https://www.rsssf.org/tablesw/wal1897.html;Division 1
-R1,1896-10-24,brymbo-institute,rhos,,,,Brymbo,https://www.rsssf.org/tablesw/wal1897.html;Division 2; walkover Rhos scratched
-R1,1896-10-24,chirk,druids,2,4,,Chirk,https://www.rsssf.org/tablesw/wal1897.html;Division 2
-R1,1896-10-24,rhostyllen-victoria,westminster-rovers,2,0,,Rhostyllen,https://www.rsssf.org/tablesw/wal1897.html;Division 2
-R1,1896-10-24,ironbridge,market-drayton,5,2,,Ironbridge,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R1,1896-10-24,llanidloes,oswestry-united,0,1,,Llanidloes,https://www.rsssf.org/tablesw/wal1897.html;Division 3; after extra time
-R1,1896-10-24,towyn-rovers,welshpool-united,1,6,,Towyn,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R1,1896-10-24,wellington-town-1892,wrockwardine-wood,1,0,,Wellington,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R1,1896-10-24,builth,rhayader,0,0,,Builth,https://www.rsssf.org/tablesw/wal1897.html;Division 4; page also reports 2-2
-R1,1896-10-24,knighton,aberdare-1889,7,1,,Knighton,https://www.rsssf.org/tablesw/wal1897.html;Division 4
-R1,1896-10-24,rogerstone-1895,swansea,5,0,,Rogerstone,https://www.rsssf.org/tablesw/wal1897.html;Division 4
-R1r,,builth,rhayader,,,,,"https://www.rsssf.org/tablesw/wal1897.html;Division 4; Rhayader w/o Builth scratched, Rhayader advanced; venue not stated"
-R2,1896-11-28,rhyl,holywell,2,2,,"Victoria Park, Rhyl",https://www.rsssf.org/tablesw/wal1897.html;Division 1; Rhyl suspended and disqualified because the referee was mobbed at the end of the match; Holywell advanced
-R2,1896-11-28,druids,rhostyllen-victoria,8,0,,Ruabon,https://www.rsssf.org/tablesw/wal1897.html;Division 2
-R2,1896-11-28,oswestry-united,ironbridge,3,0,,Oswestry,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R2,1896-11-28,wellington-town-1892,welshpool-united,0,2,,Wellington,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R2,1896-11-28,knighton,rhayader,2,1,,Knighton,https://www.rsssf.org/tablesw/wal1897.html;Division 4
-R3,1896-12-12,holywell,flint,2,3,,Holywell,https://www.rsssf.org/tablesw/wal1897.html;Division 1
-R3,1896-12-19,druids,brymbo-institute,3,1,,Ruabon,https://www.rsssf.org/tablesw/wal1897.html;Division 2
-R3,1896-12-19,welshpool-united,oswestry-united,0,2,,Welshpool,https://www.rsssf.org/tablesw/wal1897.html;Division 3
-R3,,knighton,rogerstone-1895,7,2,,Knighton,https://www.rsssf.org/tablesw/wal1897.html;Division 4; date not stated
+R1,1896-10-24,flint,portmadoc,,,,Flint,https://www.rsssf.org/tablesw/wal1897.html;walkover Portmadoc scratched; Flint played a friendly at Bangor instead (lost 1-7)
+R1,1896-10-24,holywell,llandudno-swifts,2,1,,Holywell,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,rhyl,carnarvon-ironopolis,3,2,,Rhyl,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,brymbo-institute,rhos,,,,Brymbo,https://www.rsssf.org/tablesw/wal1897.html;walkover Rhos scratched
+R1,1896-10-24,chirk,druids,2,4,,Chirk,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,rhostyllen-victoria,westminster-rovers,2,0,,Rhostyllen,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,ironbridge,market-drayton,5,2,,Ironbridge,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,llanidloes,oswestry-united,0,1,,Llanidloes,https://www.rsssf.org/tablesw/wal1897.html;after extra time
+R1,1896-10-24,towyn-rovers,welshpool-united,1,6,,Towyn,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,wellington-town-1892,wrockwardine-wood,1,0,,Wellington,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,builth,rhayader,0,0,,Builth,https://www.rsssf.org/tablesw/wal1897.html;also reported as 2-2
+R1,1896-10-24,knighton,aberdare-1889,7,1,,Knighton,https://www.rsssf.org/tablesw/wal1897.html
+R1,1896-10-24,rogerstone,swansea,5,0,,Rogerstone,https://www.rsssf.org/tablesw/wal1897.html
+R1r,,rhayader,builth,,,,Rhayader,https://www.rsssf.org/tablesw/wal1897.html;walkover Builth scratched
+R2,1896-11-28,rhyl,holywell,2,2,,"Victoria Park, Rhyl",https://www.rsssf.org/tablesw/wal1897.html;Rhyl suspended and disqualified after the referee was mobbed at the end; Holywell advanced
+R2,1896-11-28,druids,rhostyllen-victoria,8,0,,Ruabon,https://www.rsssf.org/tablesw/wal1897.html
+R2,1896-11-28,oswestry-united,ironbridge,3,0,,Oswestry,https://www.rsssf.org/tablesw/wal1897.html
+R2,1896-11-28,wellington-town-1892,welshpool-united,0,2,,Wellington,https://www.rsssf.org/tablesw/wal1897.html
+R2,1896-11-28,knighton,rhayader,2,1,,Knighton,https://www.rsssf.org/tablesw/wal1897.html
+R3,1896-12-12,holywell,flint,2,3,,Holywell,https://www.rsssf.org/tablesw/wal1897.html
+R3,1896-12-19,druids,brymbo-institute,3,1,,Ruabon,https://www.rsssf.org/tablesw/wal1897.html
+R3,1896-12-19,welshpool-united,oswestry-united,0,2,,Welshpool,https://www.rsssf.org/tablesw/wal1897.html
+R3,,knighton,rogerstone,7,2,,Knighton,https://www.rsssf.org/tablesw/wal1897.html
 R4,1897-01-23,bangor,wrexham,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1897.html
 R4,1897-01-23,flint,knighton,1,1,,Flint,https://www.rsssf.org/tablesw/wal1897.html
 R4,1897-01-23,newtown,aberystwyth-town,3,0,,Newtown,https://www.rsssf.org/tablesw/wal1897.html
 R4,1897-01-23,druids,oswestry-united,1,3,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1897.html
-R4r,1897-01-30,knighton,flint,3,2,,Knighton,https://www.rsssf.org/tablesw/wal1897.html
-R4r,1897-02-15,wrexham,bangor,6,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1897.html
+R4r,1897-01-30,knighton,flint,3,2,,Knighton,https://www.rsssf.org/tablesw/wal1897.html;replay
+R4r,1897-02-15,wrexham,bangor,6,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1897.html;replay
 SF,1897-02-27,newtown,knighton,1,0,,Shrewsbury,https://www.rsssf.org/tablesw/wal1897.html
 SF,1897-03-13,wrexham,oswestry-united,3,2,,Chirk,https://www.rsssf.org/tablesw/wal1897.html
-F,1897-04-19,wrexham,newtown,2,0,,Oswestry,https://www.rsssf.org/tablesw/wal1897.html;Easter Monday
+F,1897-04-19,wrexham,newtown,2,0,6000,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1897.html;Easter Monday; crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals

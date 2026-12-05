@@ -1,0 +1,175 @@
+[
+  {
+    "id": "history-league-table-1892-93-first",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "sunderland",
+      "preston-north-end",
+      "everton",
+      "aston-villa",
+      "bolton-wanderers",
+      "burnley",
+      "stoke",
+      "west-bromwich-albion",
+      "blackburn-rovers",
+      "nottingham-forest",
+      "wolverhampton-wanderers",
+      "sheffield-wednesday",
+      "derby-county",
+      "notts-county",
+      "accrington",
+      "newton-heath"
+    ],
+    "summary": "Final 1892-93 First Division table (position, club, points): 1 sunderland 48; 2 preston-north-end 37; 3 everton 36; 4 aston-villa 35; 5 bolton-wanderers 32; 6 burnley 30; 7 stoke 29; 8 west-bromwich-albion 29; 9 blackburn-rovers 29; 10 nottingham-forest 28; 11 wolverhampton-wanderers 28; 12 sheffield-wednesday 27; 13 derby-county 27; 14 notts-county 24; 15 accrington 23; 16 newton-heath 18. Champions: Sunderland.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_one_1892-93.html"
+    ],
+    "notes": "Reference only (D17). Full table in docs/data/league_table_1892-93_first.csv."
+  },
+  {
+    "id": "history-league-table-1892-93-second",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "small-heath",
+      "sheffield-united",
+      "darwen",
+      "grimsby-town",
+      "ardwick",
+      "burton-swifts",
+      "northwich-victoria",
+      "bootle",
+      "lincoln-city",
+      "crewe-alexandra",
+      "burslem-port-vale",
+      "walsall"
+    ],
+    "summary": "Final 1892-93 Second Division table (position, club, points): 1 small-heath 36; 2 sheffield-united 35; 3 darwen 30; 4 grimsby-town 23; 5 ardwick 21; 6 burton-swifts 20; 7 northwich-victoria 20; 8 bootle 19; 9 lincoln-city 17; 10 crewe-alexandra 15; 11 burslem-port-vale 15; 12 walsall 13. Champions: Small Heath.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+    ],
+    "notes": "Reference only (D17). Full table in docs/data/league_table_1892-93_second.csv; Bootle were liquidated at the end of the season."
+  },
+  {
+    "id": "history-fa-cup-final-1892-93",
+    "kind": "other",
+    "date": "1893-03-25",
+    "clubs": [
+      "wolverhampton-wanderers",
+      "everton"
+    ],
+    "summary": "1892-93 FA Cup winners: Wolverhampton Wanderers 1-0 Everton, Fallowfield Stadium, Manchester, 1893-03-25 (45,000).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+      "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+    ],
+    "notes": "Reference only (D17); docs/data/facup_1892-93.csv."
+  },
+  {
+    "id": "history-agm-1892",
+    "kind": "agm",
+    "date": "1892-05",
+    "clubs": [
+      "sheffield-wednesday",
+      "nottingham-forest",
+      "newton-heath",
+      "accrington",
+      "stoke",
+      "sheffield-united",
+      "darwen"
+    ],
+    "summary": "May 1892 annual meeting: First Division 14 -> 16 clubs and a Second Division of 12, all elected by ballot. First Division places went to Sheffield Wednesday (10 votes), Nottingham Forest (9), Accrington (7), Stoke (6) and Newton Heath (6); Sheffield United (5) and Darwen (4) missed out and went to the Second Division.",
+    "confidence": "medium",
+    "sources": [
+      "https://playupliverpool.com/1892/05/13/the-football-league-the-annual-meeting-of-1892",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Reference only (D17). The League meeting of 23 Mar 1892 (Birmingham) had resolved the Alliance would form the Second Division. Day and place of the May meeting, proposers and Second Division vote figures not found (docs/data/history/SEASON_1892-93.md, LEAGUE_1892.md)."
+  },
+  {
+    "id": "history-test-match-1893-small-heath-newton-heath",
+    "kind": "other",
+    "date": "1893-04-22",
+    "clubs": [
+      "small-heath",
+      "newton-heath"
+    ],
+    "summary": "Test match 1893-04-22, Victoria Ground, Stoke (4,000): Small Heath (Second Division champions) 1-1 Newton Heath (16th in the First). Replay 1893-04-27, Olive Grove, Sheffield (6,000): Newton Heath 5-2 Small Heath. Newton Heath stayed in the First Division; Small Heath stayed down.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+    ],
+    "notes": "Reference only (D17); test match. See docs/data/staging/proposed/league_1892-93_reference.json."
+  },
+  {
+    "id": "history-test-match-1893-darwen-notts-county",
+    "kind": "other",
+    "date": "1893-04-22",
+    "clubs": [
+      "darwen",
+      "notts-county"
+    ],
+    "summary": "Test match 1893-04-22, Hyde Road, Manchester (5,000): Darwen (3rd in the Second Division) 3-2 Notts County (14th in the First). Darwen elected to the First Division; Notts County went down.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+    ],
+    "notes": "Reference only (D17); test match. See docs/data/staging/proposed/league_1892-93_reference.json."
+  },
+  {
+    "id": "history-test-match-1893-accrington-sheffield-united",
+    "kind": "other",
+    "date": "1893-04-22",
+    "clubs": [
+      "accrington",
+      "sheffield-united"
+    ],
+    "summary": "Test match 1893-04-22, Nottingham (5,000-6,000; Trent Bridge or Castle Ground, sources differ): Accrington (15th in the First, nominal home side) 0-1 Sheffield United (2nd in the Second Division; Drummond 55'). Sheffield United elected to the First Division; Accrington resigned from the League.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+    ],
+    "notes": "Reference only (D17); test match. See docs/data/staging/proposed/league_1892-93_reference.json; the venue conflict is in docs/data/history/SEASON_1892-93.md."
+  },
+  {
+    "id": "history-preston-limited-company-1893",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "preston-north-end"
+    ],
+    "summary": "In 1893 William Sudell lost his control of Preston North End and the club was established as a limited liability company.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
+  },
+  {
+    "id": "history-notts-county-board-resigns-1893",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "notts-county"
+    ],
+    "summary": "After Notts County's relegation at the end of 1892-93 the chairman and four directors resigned (unnamed on the page); the club considered the Midland Football League instead of the Second Division.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
+  }
+]

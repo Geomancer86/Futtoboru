@@ -1,0 +1,255 @@
+[
+ {
+  "season": "1888-89",
+  "club": "bootle",
+  "item": "wage-top",
+  "amount": "45s per week for two matches a week (printed '45sw per week')",
+  "source": [
+   "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Cricket and Football Field, 4 Aug 1888, letter from William Jackson, 'Bootle Football Club', offer to Holt (Everton); 'sw' as printed, likely a typo."
+ },
+ {
+  "season": "1888-89",
+  "club": "bootle",
+  "item": "summer-wage-max",
+  "amount": "20s per week during the summer",
+  "source": [
+   "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Same letter, Cricket and Football Field, 4 Aug 1888."
+ },
+ {
+  "season": "1889-90",
+  "club": "unspecified",
+  "item": "wage-top",
+  "amount": "£3 per week",
+  "source": [
+   "https://bluecorrespondent.co.uk/1889-90/august1889.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 5 Aug 1889 ('Chips'): 'certainly £3 per week, besides big lump sums, is a fair figure for playing football'. A columnist's view, not a club's wage; club unspecified."
+ },
+ {
+  "season": "1889-90",
+  "club": "hibernian",
+  "item": "wage-top",
+  "amount": "£3 per week",
+  "source": [
+   "https://bluecorrespondent.co.uk/1889-90/august1889.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 26 Aug 1889: Groves 'to forego £3 per week' by playing as an amateur for Celtic. Club id and attribution unverified."
+ },
+ {
+  "season": "1889-90",
+  "club": "everton",
+  "item": "season-ticket",
+  "amount": "12s 6d (ground and unreserved stand)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1889-90/june1890.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 16 June 1890, annual meeting report; season of the ticket (1889-90 or 1890-91) not stated."
+ },
+ {
+  "season": "1889-90",
+  "club": "everton",
+  "item": "season-ticket",
+  "amount": "£1 1s (north reserve stands)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1889-90/june1890.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Daily Post, 10 June 1890, annual meeting."
+ },
+ {
+  "season": "1889-90",
+  "club": "everton",
+  "item": "member-subscription",
+  "amount": "15s per annum, with 15s entrance fee for new members",
+  "source": [
+   "https://bluecorrespondent.co.uk/1889-90/june1890.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 16 June 1890."
+ },
+ {
+  "season": "1891-92",
+  "club": "everton",
+  "item": "wage-top",
+  "amount": "over £3 per week (Doyle and Brady)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1891-92/august1891.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Lancashire Evening Post, 1 Aug 1891: 'over £3 per week from the Everton Club'; Athletic News 3 Aug 1891: 'leave good situations of £3 a week, summer and winter'."
+ },
+ {
+  "season": "1891-92",
+  "club": "everton",
+  "item": "wage-top",
+  "amount": "£3 a week winter and summer (Milward, two-year engagement)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1891-92/august1891.html"
+  ],
+  "confidence": "unverified",
+  "notes": "South Bucks Standard, 7 Aug 1891."
+ },
+ {
+  "season": "1891-92",
+  "club": "everton",
+  "item": "wage-top",
+  "amount": "£2 10s per week, a present of £30, and 10s for each match won (Collins)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1891-92/august1891.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 10 Aug 1891, Everton Notes. Another report on the page gives '£50 down, £2 10s a week, and an extra 10s for every win'."
+ },
+ {
+  "season": "1891-92",
+  "club": "unspecified",
+  "item": "wage-top",
+  "amount": "£50 down and £3 a week, with a gratuity for every win",
+  "source": [
+   "https://bluecorrespondent.co.uk/1891-92/august1891.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Dundee Courier, 14 Aug 1891; terms said to match those given to Donald Gow; club not named in the extract."
+ },
+ {
+  "season": "1892-93",
+  "club": "everton",
+  "item": "admission",
+  "amount": "1s (League matches)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1892-93/june1893.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Liverpool Mercury, 27 Jun 1893 and Liverpool Daily Post, 29 Jun 1893: 'pay a shilling to see the League matches'. Everton only; the League minimum is R-411."
+ },
+ {
+  "season": "1892-93",
+  "club": "everton",
+  "item": "club-balance",
+  "amount": "£1,967 balance in hand (surplus 'of nearly £2,000')",
+  "source": [
+   "https://bluecorrespondent.co.uk/1893-94/july1893.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Cricket and Football Field, 1 Jul 1893; Athletic News, 3 Jul 1893. Receipts £10,892 13s 10d and wages and bonuses £3539 1s 6d (Liverpool Mercury, 17 Jun 1893) are printed on the 1892-93 page; accounts for this season may overlap R-418."
+ },
+ {
+  "season": "1893-94",
+  "club": "everton",
+  "item": "transfer-fee",
+  "amount": "£25 (W. Stewart from Preston North End)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1893-94/july1893.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Athletic News, 10 Jul 1893: 'was only £25'."
+ },
+ {
+  "season": "1893-94",
+  "club": "aston-villa",
+  "item": "transfer-fee",
+  "amount": "£100 (Willie Groves from West Bromwich Albion)",
+  "source": [
+   "https://en.wikipedia.org/wiki/Willie_Groves"
+  ],
+  "confidence": "unverified",
+  "notes": "Wikipedia: 'for exactly £100', 1893; secondary."
+ },
+ {
+  "season": "1893-94",
+  "club": "fa-cup-final",
+  "item": "cup-final-receipts",
+  "amount": "£1189 (1894 final)",
+  "source": [
+   "https://gottfriedfuchs.blogspot.com/2014/10/the-crystal-palace.html"
+  ],
+  "confidence": "low",
+  "notes": "Blog: Crystal Palace Company guaranteed the FA a sum equal to the 1894 final receipts (£1189); blog, no primary cited."
+ },
+ {
+  "season": "1894-95",
+  "club": "fa-cup-final",
+  "item": "cup-final-receipts",
+  "amount": "£1545 (1895 final)",
+  "source": [
+   "https://gottfriedfuchs.blogspot.com/2014/10/the-crystal-palace.html"
+  ],
+  "confidence": "low",
+  "notes": "Same blog; secondary."
+ },
+ {
+  "season": "1894-95",
+  "club": "everton",
+  "item": "transfer-fee",
+  "amount": "£60 (Geary to Liverpool, 'it is said')",
+  "source": [
+   "https://bluecorrespondent.co.uk/1894-95/june1895.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Lancashire Evening Post, 22 Jun 1895."
+ },
+ {
+  "season": "1894-95",
+  "club": "everton",
+  "item": "gate-receipts",
+  "amount": "£8266 (Mercury) or £8,255 (Post)",
+  "source": [
+   "https://bluecorrespondent.co.uk/1895-96/june1896.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Previous-year figure printed in the 3 Jun 1896 reports; the two papers differ. Season inferred as 1894-95."
+ },
+ {
+  "season": "1895-96",
+  "club": "everton",
+  "item": "gate-receipts",
+  "amount": "£8093",
+  "source": [
+   "https://bluecorrespondent.co.uk/1895-96/june1896.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Liverpool Mercury and Liverpool Daily Post, 3 Jun 1896."
+ },
+ {
+  "season": "1895-96",
+  "club": "sheffield-united",
+  "item": "wage-top",
+  "amount": "£3 a week (William Foulke)",
+  "source": [
+   "https://www.spartacus-educational.com/Fwages.htm"
+  ],
+  "confidence": "unverified",
+  "notes": "Spartacus Educational, secondary; also 10s bonus for an away win, 5s for a home win or away draw, £5 for a win in key games."
+ },
+ {
+  "season": "1897-98",
+  "club": "everton",
+  "item": "club-balance",
+  "amount": "£736 surplus; credit balance £5,677 'not a true one'",
+  "source": [
+   "https://bluecorrespondent.co.uk/1897-98/may1898.html"
+  ],
+  "confidence": "unverified",
+  "notes": "Liverpool Daily Post, 4 Jun 1898: new stand cost £4,106 (estimate £3,200); ground valued £7,390; gate receipts down about £500."
+ },
+ {
+  "season": "1898-99",
+  "club": "blackburn-rovers",
+  "item": "transfer-fee",
+  "amount": "£150 (Kirwan, Everton kept him; text reads 'concert', probably 'consent')",
+  "source": [
+   "https://bluecorrespondent.co.uk/1897-98/may1898.html"
+  ],
+  "confidence": "low",
+  "notes": "Liverpool Mercury, 8 Jul 1898; OCR doubtful, July 1898 falls in season 1898-99."
+ }
+]

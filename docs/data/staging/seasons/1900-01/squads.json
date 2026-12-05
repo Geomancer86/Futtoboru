@@ -35,7 +35,7 @@
       "alexander-hood-1865",
       "walter-fairgrieve-1865-2",
       "robert-houston-1865",
-      "mark-bell-1865",
+      "mark-bell-1881",
       "john-cameron-1865-4",
       "noble-mcpherson-1865",
       "william-wallace-1865",
@@ -128,21 +128,23 @@
       "john-mcpherson-1865",
       "alec-smith-1865",
       "james-stark-1865",
-      "davie-crawford-1865",
+      "david-crawford-1865",
       "jim-brown-1865",
       "andrew-sharp-1865-2",
       "finlay-speedie-1865",
       "john-robertson-1865",
-      "john-campbell-1865-2"
+      "john-campbell-1865-2",
+      "james-graham-1865",
+      "james-tutty-rangers-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190008251.html, https://londonhearts.com/scores/games/190009241.html, https://londonhearts.com/scores/games/190103021.html, https://londonhearts.com/scores/games/190104271.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190008251.html, https://londonhearts.com/scores/games/190009241.html, https://londonhearts.com/scores/games/190103021.html, https://londonhearts.com/scores/games/190104271.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1900–01_Rangers_F.C._season"
   },
   {
     "club": "dundee",
     "players": [
       "thomas-stewart-1865",
       "william-urquhart-baird-1865-3",
-      "james-sharp-1865-3",
+      "jimmy-sharp-royal-arsenal-1865",
       "hugh-goldie-1865-3",
       "william-longair-1865",
       "alexander-lowson-keillor-1865",
@@ -157,9 +159,17 @@
       "james-robertson-1865-3",
       "david-thomas-mcdonald-1865",
       "james-steven-1865",
-      "john-halkett-1865"
+      "john-halkett-1865",
+      "bob-boyd-dundee-1865",
+      "willie-johnstone-dundee-1865",
+      "william-james-macdonald-1865",
+      "dave-mackay-1865",
+      "william-robertson-dundee-1865",
+      "david-steven-dundee-1865",
+      "eddie-tarbart-dundee-1865",
+      "archie-taylor-dundee-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009081.html, https://londonhearts.com/scores/games/190009291.html, https://londonhearts.com/scores/games/190103161.html, https://londonhearts.com/scores/games/190105041.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009081.html, https://londonhearts.com/scores/games/190009291.html, https://londonhearts.com/scores/games/190103161.html, https://londonhearts.com/scores/games/190105041.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1900–01_Dundee_F.C._season"
   },
   {
     "club": "greenock-morton",
@@ -202,9 +212,10 @@
       "william-donnelly-1865-4",
       "john-gray-1865-4",
       "jimmy-quinn-1865",
-      "davie-russell-1871"
+      "davie-russell-1871",
+      "barney-battles-celtic-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009171.html, https://londonhearts.com/scores/games/190011171.html, https://londonhearts.com/scores/games/190101021.html, https://londonhearts.com/scores/games/190102231.html, https://londonhearts.com/scores/games/190104061.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009171.html, https://londonhearts.com/scores/games/190011171.html, https://londonhearts.com/scores/games/190101021.html, https://londonhearts.com/scores/games/190102231.html, https://londonhearts.com/scores/games/190104061.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1901_Scottish_Cup_final"
   },
   {
     "club": "queens-park",
@@ -272,9 +283,23 @@
       "ronald-orr-1865-2",
       "james-diamond-1865",
       "william-cowden-1865",
-      "james-wilson-1865-2"
+      "james-wilson-1865-2",
+      "david-lindsay-1865",
+      "thomas-alexander-jackson-1865",
+      "alex-wylie-1865",
+      "willie-welsh-st-mirren-1865",
+      "gavin-maxwell-st-mirren-1865",
+      "david-hamilton-1865",
+      "james-mcneilly-1865",
+      "robert-robertson-1865",
+      "william-mcmillan-st-mirren-1865",
+      "james-stark-1865-2",
+      "norman-hay-st-mirren-1865",
+      "harry-houston-st-mirren-1865",
+      "robert-mcdonald-st-mirren-1865",
+      "william-steel-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190010201.html, https://londonhearts.com/scores/games/190012011.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190010201.html, https://londonhearts.com/scores/games/190012011.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/04/27/1900-01/"
   },
   {
     "club": "third-lanark",
@@ -349,9 +374,17 @@
       "tommy-niblo-1865",
       "fred-heywood-1865",
       "jim-littlefair-1865",
-      "andy-aitken-1865"
+      "andy-aitken-1877",
+      "ned-allen-newcastle-united-1865",
+      "tommy-ghee-1865",
+      "alec-gardner-newcastle-united-1865",
+      "james-laidlaw-newcastle-united-1865",
+      "charles-burgess-newcastle-united-1865",
+      "wilfred-innerd-newcastle-united-1865",
+      "jack-fraser-newcastle-united-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190104301.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190104301.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4088, https://www.lfchistory.net/games/4103). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "arbroath",
@@ -383,7 +416,7 @@
       "john-hunter-1865-2",
       "andrew-mcguigan-1865",
       "maurice-parry-1865",
-      "bill-perkins-1865",
+      "bill-perkins-1876",
       "alex-raisbeck-1865",
       "sam-raybould-1865",
       "jack-robertson-1865",
@@ -417,14 +450,17 @@
       "peter-meechan-1865-3",
       "bobby-moffatt-1865",
       "thomas-read-1865",
-      "jimmy-ross-1865",
+      "jimmy-ross-1866",
       "jimmy-scotson-1865",
       "percy-slater-1865",
       "buxton-smith-1865",
-      "fred-threlfall-1865"
+      "fred-threlfall-1865",
+      "william-smith-ardwick-1865",
+      "billy-gillespie-ardwick-1865",
+      "james-scotson-ardwick-1865"
     ],
     "ground": "hyde-road",
-    "notes": "R-74: 1900-01 Manchester City squad table (First Division 11th, 32 points; manager Sam Ormerod; top scorer Joe Cassidy 14); staged under the club id ardwick as in R-70. Nationality given only where the page shows a flag, otherwise the club country. Skipped: \"Davies\" (first name not given). Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): charlie-williams-1873, di-jones-1865, joe-cassidy-1865-2, billie-gillespie-1865, howard-harvey-1865, frank-hesham-1865, billy-meredith-1874, fred-williams-1865, herbert-dartnell-1865, alex-davidson-1865, george-dougal-1865-2, billy-holmes-1865, bobby-moffatt-1865, thomas-read-1865, jimmy-ross-1865, buxton-smith-1865, fred-threlfall-1865. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Manchester_City_F.C._season"
+    "notes": "R-74: 1900-01 Manchester City squad table (First Division 11th, 32 points; manager Sam Ormerod; top scorer Joe Cassidy 14); staged under the club id ardwick as in R-70. Nationality given only where the page shows a flag, otherwise the club country. Skipped: \"Davies\" (first name not given). Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): charlie-williams-1873, di-jones-1865, joe-cassidy-1865-2, billie-gillespie-1865, howard-harvey-1865, frank-hesham-1865, billy-meredith-1874, fred-williams-1865, herbert-dartnell-1865, alex-davidson-1865, george-dougal-1865-2, billy-holmes-1865, bobby-moffatt-1865, thomas-read-1865, jimmy-ross-1865, buxton-smith-1865, fred-threlfall-1865. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Manchester_City_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4090, https://www.lfchistory.net/games/4105). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
   },
   {
     "club": "stoke",
@@ -437,7 +473,7 @@
       "john-bowman-1865-3",
       "james-bradley-1865",
       "tom-holford-1865",
-      "billy-leech-1865-2",
+      "billy-leech-1875",
       "edward-parsons-1865",
       "alf-wood-1865-2",
       "len-benbow-1865-2",
@@ -448,21 +484,22 @@
       "arthur-lockett-1865",
       "william-maxwell-1865-2",
       "mart-watkins-1865",
-      "frank-whitehouse-1865-2"
+      "frank-whitehouse-1865-2",
+      "billy-capewell-stoke-1865"
     ],
     "ground": "victoria-ground",
-    "notes": "R-74: 1900-01 Stoke squad table (First Division 16th, 27 points; manager Horace Austerberry; top scorer William Maxwell 16). Men with at least one appearance; nationalities from the page flags. Skipped (0 appearances): Tom Simpson. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): arthur-cartlidge-1865, tom-wilkes-1865, bill-capewell-1865, peter-durber-1865, jack-eccles-1865, john-bowman-1865-3, james-bradley-1865, tom-holford-1865, edward-parsons-1865, alf-wood-1865-2, sam-higginson-1865, freddie-johnson-1865, jimmy-jones-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season"
+    "notes": "R-74: 1900-01 Stoke squad table (First Division 16th, 27 points; manager Horace Austerberry; top scorer William Maxwell 16). Men with at least one appearance; nationalities from the page flags. Skipped (0 appearances): Tom Simpson. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): arthur-cartlidge-1865, tom-wilkes-1865, bill-capewell-1865, peter-durber-1865, jack-eccles-1865, john-bowman-1865-3, james-bradley-1865, tom-holford-1865, edward-parsons-1865, alf-wood-1865-2, sam-higginson-1865, freddie-johnson-1865, jimmy-jones-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4077, https://www.lfchistory.net/games/4095). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
   },
   {
     "club": "southampton",
     "players": [
       "arthur-blackburn-1865",
-      "sid-cavendish-1865",
+      "sid-cavendish-1876",
       "arthur-chadwick-1865-2",
       "edgar-chadwick-1869",
       "joe-french-1865",
       "c-b-fry-1872",
-      "fred-harrison-1865",
+      "fred-harrison-1880",
       "ted-killean-1865",
       "bert-lee-1865",
       "samuel-meston-1865",
@@ -475,7 +512,7 @@
       "wilf-toman-1865",
       "archie-turner-1877",
       "wilf-waller-1865",
-      "harry-wood-1865",
+      "harry-wood-1868",
       "jimmy-yates-1865-2"
     ],
     "ground": "the-dell-southampton",
@@ -492,7 +529,7 @@
       "willie-wragg-1865",
       "george-adey-1865",
       "george-layton-1865",
-      "alex-leake-1865",
+      "alex-leake-1871",
       "billy-walton-1865",
       "walter-wigmore-1865-2",
       "jack-aston-1865",
@@ -501,7 +538,7 @@
       "alfred-gard-1865",
       "jock-henderson-1865",
       "jack-higginson-1865",
-      "john-mcmillan-1865",
+      "johnny-mcmillan-1871",
       "bob-mcroberts-1865",
       "walter-main-1865",
       "james-tebbs-1865",
@@ -525,7 +562,7 @@
       "w-h-machin-1865",
       "robert-seaton-1865",
       "thomas-wainwright-1865",
-      "adrian-capes-1865-2",
+      "adrian-capes-1873",
       "bert-eardley-1865",
       "billy-heames-1865",
       "john-henshall-1865",
@@ -555,9 +592,9 @@
       "jimmy-crabtree-1871",
       "tommy-bowman-1865-2",
       "george-johnson-1865",
-      "charlie-aston-1865",
+      "charlie-aston-burton-united-1865",
       "albert-wilkes-1875",
-      "bobby-templeton-1865-2",
+      "bobby-templeton-1880",
       "chris-mann-1865",
       "micky-noon-1865",
       "william-mcaulay-1865-2",
@@ -570,9 +607,11 @@
       "tom-gilson-1865",
       "jack-whitley-1865",
       "tommy-wilson-1865",
-      "arthur-millar-1865"
+      "arthur-millar-1865",
+      "michael-noon-aston-villa-1865",
+      "jack-devey-1866"
     ],
-    "notes": "R-74: 1900-01 Aston Villa player list (First Division 15th, 30 points); every man with an appearance; nationalities from the page flags; positions and goals not on the page. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): jack-devey-1866, albert-evans-1865, jimmy-cowan-1868, charlie-athersmith-1865, howard-spencer-1875, jimmy-crabtree-1865, albert-brown-1862. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
+    "notes": "R-74: 1900-01 Aston Villa player list (First Division 15th, 30 points); every man with an appearance; nationalities from the page flags; positions and goals not on the page. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): jack-devey-1866, albert-evans-1865, jimmy-cowan-1868, charlie-athersmith-1865, howard-spencer-1875, jimmy-crabtree-1865, albert-brown-1862. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4086, https://www.lfchistory.net/games/4101). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "villa-park"
   },
   {
@@ -590,7 +629,7 @@
       "jack-jones-1865-2",
       "robert-stormont-1865",
       "tom-pangborn-1865",
-      "len-hyde-1865",
+      "len-hyde-1876",
       "james-moles-1865",
       "james-mcnaught-1870",
       "tom-smith-1865",
@@ -611,7 +650,7 @@
     "players": [
       "william-foulke-1874",
       "harry-thickett-1865",
-      "peter-boyle-1865-2",
+      "peter-boyle-1876",
       "harry-johnson-1876",
       "tommy-morren-1865",
       "ernest-needham-1873",
@@ -619,9 +658,478 @@
       "oakey-field-1865",
       "george-hedley-1865",
       "fred-priest-1875",
-      "bert-lipsham-1865"
+      "bert-lipsham-1865",
+      "harry-johnson-sheffield-united-1865",
+      "billy-beer-1865",
+      "jack-almond-1865",
+      "bernard-wilkinson-1878",
+      "billy-barnes-1865"
     ],
     "ground": "bramall-lane",
-    "notes": "R-74: The 1901 FA Cup final XI of Sheffield United (First Division 14th, 31 points; captain Ernest Needham, secretary John Nicholson); the page names only these eleven for 1900-01; nationalities not on the page, club country used. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): harry-thickett-1865, peter-boyle-1865-2, harry-johnson-1865, tommy-morren-1865, ernest-needham-1873, walter-bennett-1865, george-hedley-1865, fred-priest-1865, bert-lipsham-1865. Sources: https://en.wikipedia.org/wiki/1901_FA_Cup_final"
+    "notes": "R-74: The 1901 FA Cup final XI of Sheffield United (First Division 14th, 31 points; captain Ernest Needham, secretary John Nicholson); the page names only these eleven for 1900-01; nationalities not on the page, club country used. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): harry-thickett-1865, peter-boyle-1865-2, harry-johnson-1865, tommy-morren-1865, ernest-needham-1873, walter-bennett-1865, george-hedley-1865, fred-priest-1865, bert-lipsham-1865. Sources: https://en.wikipedia.org/wiki/1901_FA_Cup_final R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4089, https://www.lfchistory.net/games/4107). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "bob-birket-1865",
+      "harry-stirzaker-1865",
+      "jack-parkinson-1865",
+      "jack-scott-1865",
+      "jack-birchall-1876",
+      "alfred-boulton-1879",
+      "harold-hardman-1882",
+      "lorenzo-evans-1878",
+      "joe-dorrington-1865",
+      "john-burden-blackpool-1865",
+      "edward-threlfall-1865",
+      "jack-leadbetter-1865",
+      "james-baxendale-blackpool-1865",
+      "richard-howson-1865",
+      "geordie-anderson-blackpool-1865",
+      "thomas-speight-blackpool-1865",
+      "thomas-taylor-blackpool-1865",
+      "john-jones-1865"
+    ],
+    "notes": "R-508: blackpool first (re)entry season 1900-01: men printed with full names and placed at the club in 1900-01 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season, https://en.wikipedia.org/wiki/Alfred_Boulton, https://en.wikipedia.org/wiki/Bob_Birket, https://en.wikipedia.org/wiki/Harold_Hardman, https://en.wikipedia.org/wiki/Harry_Stirzaker, https://en.wikipedia.org/wiki/Jack_Birchall, https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1869), https://en.wikipedia.org/wiki/Jack_Scott_(footballer,_born_1875), https://en.wikipedia.org/wiki/Lorenzo_Evans, https://query.wikidata.org/"
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "william-smith-1865-7",
+      "joe-butler-1879",
+      "tom-chorlton-1882",
+      "joe-butler-1865",
+      "joe-foster-1865"
+    ],
+    "notes": "R-508: stockport-county first (re)entry season 1900-01: men printed with full names and placed at the club in 1900-01 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Joe_Butler_(footballer,_born_1879), https://en.wikipedia.org/wiki/Stockport_Smith, https://en.wikipedia.org/wiki/Tom_Chorlton, https://query.wikidata.org/ R-524: men placed at stockport-county in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q8018549, https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php)"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "arnie-whittaker-1865",
+      "bob-crompton-1879",
+      "allan-hardy-blackburn-rovers-1865",
+      "james-hosie-blackburn-rovers-1865",
+      "bob-haworth-1865",
+      "kelly-houlker-blackburn-rovers-1865",
+      "william-bryant-blackburn-rovers-1865",
+      "peter-somers-1865",
+      "wilfred-oldham-blackburn-rovers-1865",
+      "hugh-morgan-1865",
+      "michael-kelly-blackburn-rovers-1865",
+      "jimmy-moir-blackburn-rovers-1865",
+      "sammy-mcclure-1865",
+      "walter-whittaker-1878",
+      "jack-dewhurst-blackburn-rovers-1865",
+      "fred-blackburn-1878"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4076, https://www.lfchistory.net/games/4094). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "ewood-park"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "joe-reader-1866",
+      "amos-adams-west-bromwich-albion-1865",
+      "billy-williams-1876",
+      "archibald-dunn-1865",
+      "abraham-jones-1875",
+      "harry-hadley-1877",
+      "john-chadburn-west-bromwich-albion-1865",
+      "thomas-pickering-west-bromwich-albion-1865",
+      "charlie-simmons-west-bromwich-albion-1865",
+      "fred-wheldon-west-bromwich-albion-1865",
+      "william-richards-1865",
+      "tom-perry-1871",
+      "jim-stevenson-west-bromwich-albion-1865",
+      "ben-garfield-1871"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4078, https://www.lfchistory.net/games/4109). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "the-hawthorns"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "willie-muir-1865",
+      "william-balmer-1865",
+      "john-watson-everton-1865",
+      "sam-wolstenholme-1878",
+      "tom-booth-1874",
+      "walter-abbott-1865",
+      "jack-sharp-1878",
+      "alex-mcdonald-everton-1865",
+      "john-proudfoot-everton-1865",
+      "jimmy-settle-1875",
+      "joe-turner-everton-1865",
+      "george-eccles-everton-1865",
+      "jack-crelley-1865",
+      "jack-taylor-1872"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4079, https://www.lfchistory.net/games/4096). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "goodison-park"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "ned-doig-1866",
+      "andy-mccombie-sunderland-1865",
+      "james-watson-1865",
+      "matthew-ferguson-1865",
+      "sandy-mcallister-1865",
+      "billy-farquhar-sunderland-1865",
+      "william-hogg-1879",
+      "alf-common-1880",
+      "jimmy-millar-1871",
+      "george-livingstone-sunderland-1865",
+      "colin-mclatchie-1865",
+      "dicky-jackson-sunderland-1865",
+      "jimmy-gemmell-1880"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4080, https://www.lfchistory.net/games/4098). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "roker-park"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "harry-bromage-derby-county-1865",
+      "jimmy-methven-1868",
+      "joe-blackett-derby-county-1865",
+      "john-may-1878",
+      "archie-goodall-derby-county-1865",
+      "charles-leckie-1865",
+      "james-crawford-derby-county-1865",
+      "steve-bloomer-1874",
+      "john-boag-1865",
+      "dick-wombwell-1865",
+      "hugh-mcqueen-1865",
+      "jack-fryer-1865",
+      "charlie-morris-derby-county-1865",
+      "benjamin-warren-1879"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4081, https://www.lfchistory.net/games/4093). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "baseball-ground-derby"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "john-sutcliffe-1868",
+      "william-halley-bolton-wanderers-1865",
+      "thomas-woolfall-bolton-wanderers-1865",
+      "jack-fitchett-1879",
+      "thomas-mcateer-bolton-wanderers-1865",
+      "archie-freebairn-1865",
+      "laurie-bell-bolton-wanderers-1865",
+      "john-picken-bolton-wanderers-1865",
+      "james-mckie-bolton-wanderers-1865",
+      "tom-barlow-1865",
+      "william-tracey-bolton-wanderers-1865",
+      "john-somerville-1865",
+      "walter-brown-bolton-wanderers-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4082, https://www.lfchistory.net/games/4097). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "burnden-park"
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "harry-pennington-1865",
+      "thomas-prescott-1865",
+      "george-lewis-1865",
+      "william-ball-notts-county-1865",
+      "walter-bull-1871",
+      "ted-mcdonald-notts-county-1865",
+      "arthur-hadley-1865",
+      "alf-warner-notts-county-1865",
+      "william-ross-1874",
+      "jack-morris-notts-county-1865",
+      "ellis-gee-notts-county-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4083, https://www.lfchistory.net/games/4104). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "trent-bridge"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "ralph-james-preston-north-end-1865",
+      "hugh-dunn-1865",
+      "richard-orrell-preston-north-end-1865",
+      "jack-elliott-preston-north-end-1865",
+      "peter-mcintyre-preston-north-end-1865",
+      "george-tod-preston-north-end-1865",
+      "george-smith-preston-north-end-1865",
+      "frank-becton-1873",
+      "tom-pratt-preston-north-end-1865",
+      "jackie-pierce-preston-north-end-1865",
+      "ellis-green-preston-north-end-1865",
+      "peter-mcbride-1877",
+      "johnny-mcmahon-preston-north-end-1865",
+      "joe-rogers-preston-north-end-1865",
+      "andrew-gara-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4084, https://www.lfchistory.net/games/4099). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "deepdale"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "tom-baddeley-1865",
+      "george-walker-wolverhampton-wanderers-1865",
+      "harry-davies-1876",
+      "william-annis-wolverhampton-wanderers-1865",
+      "ted-pheasant-1877",
+      "george-fleming-1865",
+      "george-bowen-wolverhampton-wanderers-1865",
+      "james-poppitt-wolverhampton-wanderers-1865",
+      "william-beats-wolverhampton-wanderers-1865",
+      "george-harper-1877",
+      "jack-miller-1865",
+      "george-barker-wolverhampton-wanderers-1865",
+      "billy-wooldridge-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4085, https://www.lfchistory.net/games/4100). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "molineux"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jimmy-massey-1869",
+      "willie-layton-1865",
+      "ambrose-langley-1870",
+      "robert-ferrier-1865",
+      "tommy-crawshaw-1865",
+      "herrod-ruddlesdin-1865",
+      "harry-davis-1873",
+      "andrew-wilson-1879",
+      "frank-stubbs-sheffield-wednesday-1865",
+      "william-gosling-sheffield-wednesday-1865",
+      "harry-chapman-1865",
+      "harry-millar-sheffield-wednesday-1865",
+      "fred-spiksley-1870"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4087, https://www.lfchistory.net/games/4102). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "owlerton-hillsborough"
+  },
+  {
+    "club": "bury",
+    "players": [
+      "fred-thompson-1865-3",
+      "joe-leeming-1865",
+      "jimmy-mcewen-bury-1865",
+      "willie-wood-1865",
+      "jack-pray-1872",
+      "george-ross-1865",
+      "billy-richards-1865",
+      "jasper-mcluckie-1865",
+      "charlie-sagar-1865",
+      "jack-plant-1871",
+      "archie-montgomery-1865",
+      "johnny-darroch-1865",
+      "john-berry-bury-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4091, https://www.lfchistory.net/games/4106). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "gigg-lane"
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "harry-linacre-1880",
+      "ted-peers-nottingham-forest-1865",
+      "jim-iremonger-1865",
+      "frank-forman-1875",
+      "john-mcpherson-1863",
+      "bob-norris-1865",
+      "fred-forman-1873",
+      "arthur-capes-1865-2",
+      "jack-calvey-nottingham-forest-1865",
+      "grenville-morris-1877",
+      "alf-spouncer-1877",
+      "billy-mccurdy-nottingham-forest-1865",
+      "george-robinson-nottingham-forest-1865",
+      "sammy-timmins-1865",
+      "alf-dean-nottingham-forest-1865",
+      "tom-forman-nottingham-forest-1865"
+    ],
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4092, https://www.lfchistory.net/games/4108). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "city-ground-nottingham"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "charlie-richards-1875",
+      "harry-mellor-1865",
+      "harry-fletcher-1865",
+      "ben-hall-1865"
+    ],
+    "notes": "R-524: men placed at grimsby-town in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484201, https://www.wikidata.org/wiki/Q21061846, https://www.wikidata.org/wiki/Q4885773, https://www.wikidata.org/wiki/Q5085457)"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "joe-taylor-1865",
+      "jack-hillman-1871",
+      "tommy-morrison-1865",
+      "fred-barron-1865",
+      "harry-ross-1881",
+      "james-sutherland-1881",
+      "william-howarth-1875",
+      "james-savage-1876",
+      "jimmy-davidson-1873",
+      "john-miller-1878",
+      "billy-bannister-1865",
+      "george-lockhart-1877",
+      "jimmy-lindsay-1865-2",
+      "barney-mole-1865"
+    ],
+    "notes": "R-524: men placed at burnley in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10487256, https://www.wikidata.org/wiki/Q10490389, https://www.wikidata.org/wiki/Q4861760, https://www.wikidata.org/wiki/Q4912149, https://www.wikidata.org/wiki/Q5494548, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q6113105, https://www.wikidata.org/wiki/Q6142802, https://www.wikidata.org/wiki/Q6199956, https://www.wikidata.org/wiki/Q6200647, https://www.wikidata.org/wiki/Q6212619, https://www.wikidata.org/wiki/Q6248789, https://www.wikidata.org/wiki/Q7819720, https://www.wikidata.org/wiki/Q8012591)"
+  },
+  {
+    "club": "new-brighton-tower",
+    "players": [
+      "tommy-allison-1875",
+      "jack-farrell-1865",
+      "frank-barrett-1872",
+      "bert-dainty-1879-new-brighton-tower",
+      "bob-petrie-1874",
+      "dan-cunliffe-1875",
+      "archie-goldie-1865"
+    ],
+    "notes": "R-524: men placed at new-brighton-tower in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10394711, https://www.wikidata.org/wiki/Q4078479, https://www.wikidata.org/wiki/Q4895030, https://www.wikidata.org/wiki/Q4933651, https://www.wikidata.org/wiki/Q5213328, https://www.wikidata.org/wiki/Q633823, https://www.wikidata.org/wiki/Q7819167)"
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "george-colville-1865",
+      "arthur-goddard-1865",
+      "john-goodall-1863",
+      "jack-kennedy-1865",
+      "herbert-birchenough-1865"
+    ],
+    "notes": "R-524: men placed at glossop-north-end in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1028592, https://www.wikidata.org/wiki/Q10484254, https://www.wikidata.org/wiki/Q1608071, https://www.wikidata.org/wiki/Q4798830, https://www.wikidata.org/wiki/Q5538072)"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "andrew-davidson-1878",
+      "joe-frail-1869",
+      "jimmy-millar-1865",
+      "frank-piercy-1880"
+    ],
+    "notes": "R-524: men placed at middlesbrough in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16066898, https://www.wikidata.org/wiki/Q4756765, https://www.wikidata.org/wiki/Q5489005, https://www.wikidata.org/wiki/Q6209896)"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-anderson-1878",
+      "john-dick-1877",
+      "duncan-mcnichol-1876",
+      "jimmy-jackson-1865-2",
+      "ralph-gaudie-1865",
+      "sandy-main-1873",
+      "walter-place-1872",
+      "tom-grieve-1875",
+      "tommy-spicer-1876",
+      "jimmy-ashcroft-1878",
+      "john-blackwood-1865",
+      "william-bradshaw-1882",
+      "archie-cross-1865",
+      "peter-turner-1865"
+    ],
+    "notes": "R-524: men placed at royal-arsenal in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484358, https://www.wikidata.org/wiki/Q1380045, https://www.wikidata.org/wiki/Q1699344, https://www.wikidata.org/wiki/Q20807685, https://www.wikidata.org/wiki/Q21061675, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q4786666, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q7177419, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7287529, https://www.wikidata.org/wiki/Q7417362, https://www.wikidata.org/wiki/Q8005844)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "charlie-bannister-1865",
+      "frank-scott-1876",
+      "harry-pugh-1875",
+      "william-mcmillan-1865-2",
+      "tommy-mccairns-1873",
+      "jack-cowley-1877",
+      "alf-webb-1865",
+      "jimmy-hartley-1876",
+      "peter-proudfoot-1882",
+      "wally-smith-1874",
+      "john-crawford-1880",
+      "tom-mcinnes-1873",
+      "david-calderhead-1864"
+    ],
+    "notes": "R-524: men placed at lincoln-city in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10556409, https://www.wikidata.org/wiki/Q10556429, https://www.wikidata.org/wiki/Q10557292, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q16029349, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q5084488, https://www.wikidata.org/wiki/Q5489462, https://www.wikidata.org/wiki/Q5671750, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q7816826, https://www.wikidata.org/wiki/Q8015499, https://www.wikidata.org/wiki/Q967863)"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "fred-erentz-1865",
+      "jimmy-collinson-1865",
+      "harry-stafford-1869",
+      "billy-morgan-1878",
+      "william-jackson-1876",
+      "james-garvey-1878",
+      "wilson-greenwood-1871",
+      "frank-thorpe-1865",
+      "james-whitehouse-1865",
+      "william-booth-1880"
+    ],
+    "notes": "R-524: men placed at newton-heath in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1675860, https://www.wikidata.org/wiki/Q186208, https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q5489954, https://www.wikidata.org/wiki/Q558319, https://www.wikidata.org/wiki/Q6134520, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q8013397, https://www.wikidata.org/wiki/Q8023069)"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "george-swift-1870",
+      "thomas-allsopp-1880",
+      "harry-hammond-1868",
+      "jock-hamilton-1872",
+      "peter-kyle-1865-2",
+      "archie-brash-1873-leicester-fosse",
+      "billy-langham-1876"
+    ],
+    "notes": "R-524: men placed at leicester-fosse in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4786628, https://www.wikidata.org/wiki/Q4912880, https://www.wikidata.org/wiki/Q5544994, https://www.wikidata.org/wiki/Q5669429, https://www.wikidata.org/wiki/Q6207346, https://www.wikidata.org/wiki/Q7175307, https://www.wikidata.org/wiki/Q7787040)"
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "bernard-pumfrey-1873",
+      "charlie-howlett-1865",
+      "joe-raby-1873",
+      "jim-bagshaw-1865"
+    ],
+    "notes": "R-524: men placed at gainsborough-trinity in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q4893551, https://www.wikidata.org/wiki/Q5085049, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php)"
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "bill-gooing-1865",
+      "isaac-tomlinson-1865",
+      "harry-thorpe-1880"
+    ],
+    "notes": "R-524: men placed at chesterfield-town in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10507420, https://www.wikidata.org/wiki/Q2899411, https://www.wikidata.org/wiki/Q6077221)"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "don-lees-1873",
+      "george-morris-1879",
+      "andrew-swann-1865-2",
+      "general-stevenson-1877",
+      "ned-lake-1865"
+    ],
+    "notes": "R-524: men placed at barnsley in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10557351, https://www.wikidata.org/wiki/Q15220497, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5532216, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php)"
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "caesar-jenkyns-1866",
+      "alf-dean-1877",
+      "joe-connor-1877",
+      "walter-bunch-1865",
+      "billy-tuft-1865"
+    ],
+    "notes": "R-524: men placed at walsall in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1025420, https://www.wikidata.org/wiki/Q4721655, https://www.wikidata.org/wiki/Q4913401, https://www.wikidata.org/wiki/Q6209197, https://www.wikidata.org/wiki/Q7964418)"
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "frank-burton-burton-swifts-1865"
+    ],
+    "notes": "R-524: men placed at burton-swifts in 1900-01 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php)"
   }
 ]

@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1933-04-01,royal-arsenal,aston-villa,5,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/ date:https://www.thevillablog.co.uk/results/1932-33/
+1932-12-31,royal-arsenal,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-02-25,royal-arsenal,blackburn-rovers,8,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-02-11,royal-arsenal,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-17,royal-arsenal,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-10,royal-arsenal,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-10-08,royal-arsenal,derby-county,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-24,royal-arsenal,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-29,royal-arsenal,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-26,royal-arsenal,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-10-29,royal-arsenal,leicester-fosse,8,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-03-04,royal-arsenal,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-01-21,royal-arsenal,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1932-33/
+1932-11-26,royal-arsenal,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-11-12,royal-arsenal,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-15,royal-arsenal,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-24,royal-arsenal,sheffield-united,9,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-14,royal-arsenal,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-03,royal-arsenal,sunderland,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-08-31,royal-arsenal,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-03-18,royal-arsenal,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-11-19,aston-villa,royal-arsenal,5,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/ date:https://www.thevillablog.co.uk/results/1932-33/
+1932-10-22,aston-villa,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-12-17,aston-villa,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-11-05,aston-villa,blackpool,6,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-09-03,aston-villa,bolton-wanderers,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-10-01,aston-villa,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-05-06,aston-villa,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-03-25,aston-villa,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-02-18,aston-villa,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-04-22,aston-villa,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-09-17,aston-villa,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-01-21,aston-villa,liverpool,5,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-04-08,aston-villa,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1932-33/
+1932-12-31,aston-villa,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-04-18,aston-villa,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-02-04,aston-villa,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-10-15,aston-villa,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-12-03,aston-villa,sheffield-wednesday,3,6,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-08-29,aston-villa,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1933-03-11,aston-villa,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-12-26,aston-villa,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+1932-08-27,small-heath,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-03-08,small-heath,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,small-heath,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,everton,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,leicester-fosse,0,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-09-07,small-heath,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,small-heath,middlesbrough,1,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,portsmouth,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,small-heath,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-15,blackburn-rovers,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-29,blackburn-rovers,aston-villa,0,5,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,blackburn-rovers,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,blackpool,6,5,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,derby-county,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-02-23,blackburn-rovers,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,blackburn-rovers,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,west-bromwich-albion,4,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackburn-rovers,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-01,blackpool,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-03-18,blackpool,aston-villa,6,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,blackpool,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-02-04,blackpool,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,blackpool,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,newcastle-united,0,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,portsmouth,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,sheffield-united,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,sheffield-wednesday,3,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,west-bromwich-albion,2,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,blackpool,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-02-01,bolton-wanderers,royal-arsenal,0,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-01-07,bolton-wanderers,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,bolton-wanderers,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,everton,2,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,leeds-united,5,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-22,bolton-wanderers,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,bolton-wanderers,middlesbrough,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,bolton-wanderers,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-04-22,chelsea,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-02-11,chelsea,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,chelsea,small-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,leeds-united,6,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-17,chelsea,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,chelsea,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,portsmouth,4,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,chelsea,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-02-22,derby-county,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-24,derby-county,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,derby-county,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,leeds-united,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-01,derby-county,ardwick,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,derby-county,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,derby-county,wolverhampton-wanderers,4,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-02-04,everton,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-11-12,everton,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,everton,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,blackburn-rovers,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,chelsea,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,derby-county,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,leicester-fosse,6,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-09-17,everton,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,everton,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,sunderland,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,everton,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-17,huddersfield-town,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-10-08,huddersfield-town,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,huddersfield-town,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,blackburn-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,leeds-united,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-05-06,huddersfield-town,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,huddersfield-town,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,huddersfield-town,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-27,leeds-united,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-10,leeds-united,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,leeds-united,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,bolton-wanderers,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,liverpool,5,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-15,leeds-united,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,leeds-united,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,newcastle-united,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,sheffield-wednesday,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leeds-united,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-03-11,leicester-fosse,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-02-09,leicester-fosse,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,leicester-fosse,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-03,leicester-fosse,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,leicester-fosse,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,west-bromwich-albion,6,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,leicester-fosse,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-10-22,liverpool,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-10,liverpool,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,liverpool,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,blackpool,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,derby-county,6,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,everton,7,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-03-11,liverpool,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,liverpool,middlesbrough,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,portsmouth,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,sunderland,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,liverpool,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-09-10,ardwick,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1932-33/
+1932-11-26,ardwick,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1932-33/
+1932-08-31,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-10-08,ardwick,blackburn-rovers,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-09-24,ardwick,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-03-08,ardwick,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-05-03,ardwick,chelsea,1,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-02-11,ardwick,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-02-01,ardwick,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-12-24,ardwick,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-04-05,ardwick,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-04-15,ardwick,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-10-29,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-09-03,ardwick,middlesbrough,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-04-01,ardwick,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-12-10,ardwick,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-03-22,ardwick,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-12-26,ardwick,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-12-31,ardwick,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-03-14,ardwick,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1932-11-12,ardwick,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+1933-04-08,middlesbrough,royal-arsenal,3,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-08-27,middlesbrough,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,middlesbrough,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,derby-county,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-01-07,middlesbrough,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,middlesbrough,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,portsmouth,5,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,middlesbrough,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-03-25,newcastle-united,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-17,newcastle-united,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,newcastle-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,liverpool,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-11-19,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,newcastle-united,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,newcastle-united,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-03,portsmouth,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-24,portsmouth,aston-villa,2,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,portsmouth,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,leeds-united,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-04-22,portsmouth,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,portsmouth,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,portsmouth,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-05-06,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-24,sheffield-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,sheffield-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,derby-county,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,leicester-fosse,5,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,liverpool,6,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-11-05,sheffield-united,ardwick,2,5,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,sheffield-united,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,portsmouth,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-united,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-01-02,sheffield-wednesday,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1933-04-15,sheffield-wednesday,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,sheffield-wednesday,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-12-27,sheffield-wednesday,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,sheffield-wednesday,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sheffield-wednesday,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-01-07,sunderland,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-09-07,sunderland,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,sunderland,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,bolton-wanderers,7,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-08-27,sunderland,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,sunderland,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,portsmouth,0,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,sunderland,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-09-14,west-bromwich-albion,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-10-29,west-bromwich-albion,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,west-bromwich-albion,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,blackburn-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,chelsea,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,leicester-fosse,4,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-04-17,west-bromwich-albion,ardwick,4,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,west-bromwich-albion,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,portsmouth,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,sunderland,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,west-bromwich-albion,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1932-11-05,wolverhampton-wanderers,royal-arsenal,1,7,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.dailyafc.com/results/1932-33/
+1932-12-27,wolverhampton-wanderers,aston-villa,2,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://www.thevillablog.co.uk/results/1932-33/
+,wolverhampton-wanderers,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,blackburn-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,blackpool,2,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,everton,4,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,huddersfield-town,6,4,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,leeds-united,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+1933-03-25,wolverhampton-wanderers,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League date:https://en.wikipedia.org/wiki/1932%E2%80%9333_Manchester_City_F.C._season
+,wolverhampton-wanderers,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,portsmouth,5,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,sheffield-wednesday,3,5,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League
+,wolverhampton-wanderers,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League

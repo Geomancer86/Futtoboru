@@ -54,7 +54,7 @@
       "frank-sugg-1862",
       "charlie-parry-1869",
       "bob-cain-1866",
-      "harry-hammond-1865",
+      "harry-hammond-1868",
       "jimmy-jamieson-1865",
       "daniel-kirkwood-1865",
       "willie-orr-1865",
@@ -294,7 +294,7 @@
       "john-brodie-1862",
       "david-wykes-1867",
       "charles-booth-1865",
-      "arthur-worrall-1865-2",
+      "arthur-worrall-1869",
       "joe-cooper-1865",
       "walter-perry-1865"
     ],
@@ -844,7 +844,7 @@
       "william-johnstone-1864",
       "robert-downie-1867",
       "james-clarkson-rae-1865",
-      "peter-mccracken-1865",
+      "peter-mccracken-1869",
       "robert-mcfarlane-1865",
       "alex-lochhead-1863",
       "william-johnston-1865",
@@ -967,7 +967,7 @@
       "walter-arnott-1861",
       "william-berry-1867",
       "george-gillespie-1858",
-      "bob-smellie-1865",
+      "robert-smellie-1867",
       "james-mcara-1865",
       "allan-stewart-1865",
       "tom-robertson-1865-3",
@@ -1120,10 +1120,13 @@
     "club": "burslem-port-vale",
     "players": [
       "joe-barr-1865",
-      "jack-shields-1865"
+      "jack-shields-1865",
+      "frank-mcginnes-port-vale-1865",
+      "billy-reynolds-port-vale-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields; Joe Barr. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
-    "ground": "athletic-ground-cobridge"
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields; Joe Barr. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Frank McGinnes (1889-92), Billy Reynolds (1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
   },
   {
     "club": "lincoln-city",

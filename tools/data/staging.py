@@ -44,6 +44,7 @@ DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
 LIST_FILES = ["clubs.json", "grounds.json", "people.json", "era/events.json", "competitions.json"]
 LINK_FILES = ["institutions.json", "club_links.json"]  # DATA-INST: new kinds; core has none yet, so only additions
 TEXT_FILE = "text/en/history.json"
+PROVENANCE_FILE = "economy_provenance.json"  # ECON-01 sidecar: per-field status/sources of the season economy and contracts
 PLACE_KINDS = {"city", "town", "village", "district"}
 PLACE_FIELDS = {"id", "name", "kind", "area", "country", "population", "lat", "lon", "confidence", "sources", "notes",
                 "replaces"}
@@ -92,7 +93,23 @@ def key_of(rec):
     # An official row is one role of one person at one body/club.
     if "person" in rec and "role" in rec:
         return (rec.get("person"), rec.get("club") or rec.get("body"), rec.get("role"), rec.get("from"))
-    return rec.get("id") or rec.get("club")
+    # A per-man-per-season sidecar row (D61 evidence, positions) is one man at one club in one season; without this the
+    # fallback below keyed it by club and the fold collapsed a whole squad into one row (R-702, 2026-12-04).
+    if "person" in rec and "season" in rec and "standing" not in rec:
+        return ("person-season", rec.get("person"), rec.get("club"), rec.get("season"),
+                rec.get("nameAsPrinted") or rec.get("name") or rec.get("printedName"))
+    # An economy evidence row (economy_R-*.json) is one item of one club in one season; keyed by club alone the fold kept
+    # one row per club (R-732 lost an Everton row; R-704 had to be placed by hand, 2026-12-04).
+    if "item" in rec and "season" in rec:
+        return ("economy-item", rec.get("season"), rec.get("club"), rec.get("item"),
+                json.dumps(rec.get("printed"), ensure_ascii=False))
+    # A field-value row of a record (bodies_R-*.json: {id, field, value, printed}) is one fact; keyed by id alone the fold
+    # kept one row per body (R-734: 21 rows became 3, 2026-12-04).
+    if "id" in rec and "field" in rec:
+        return ("field-value", rec.get("id"), rec.get("field"),
+                json.dumps(rec.get("value"), sort_keys=True, ensure_ascii=False),
+                json.dumps(rec.get("printed"), ensure_ascii=False))
+    return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
 def merge_record(top: dict, inc: dict, squad: bool = False) -> tuple[dict, bool]:
@@ -193,6 +210,18 @@ class Result:
         self.errors: list[str] = []
 
 
+def dropped_ids(staging: Path) -> dict:
+    """{drop: keep} for every applied merge in proposed/dedupe.json (not `remove-squad-entries-only`)."""
+    dpath = staging / "proposed" / "dedupe.json"
+    if not dpath.exists():
+        return {}
+    entries = read(dpath)
+    if isinstance(entries, dict):
+        entries = list(entries.get("pairs") or entries.get("dedupe") or entries.get("corrections") or entries.get("rows") or [])
+    return {e["drop"]: e.get("keep") for e in entries if isinstance(e, dict) and e.get("applied")
+            and e.get("mode") != "remove-squad-entries-only" and e.get("drop")}
+
+
 def fold(staging: Path, fid: str) -> Result:
     """Compute the fold of staging/incoming/<fid>; writes nothing."""
     res = Result()
@@ -200,6 +229,7 @@ def fold(staging: Path, fid: str) -> Result:
     if not inc.is_dir():
         res.errors.append(f"no incoming folder: {inc}")
         return res
+    dropped = dropped_ids(staging)
     for f in sorted(inc.rglob("*.json")):
         rel = f.relative_to(inc).as_posix()
         stats = res.stats[rel] = {"new": 0, "identical": 0, "differing": 0, "merged": 0}
@@ -216,6 +246,18 @@ def fold(staging: Path, fid: str) -> Result:
                 data = data["corrections"]
             if isinstance(top, dict) and isinstance(top.get("corrections"), list):
                 top = top["corrections"]
+            # An incoming correction is never applied yet: a lane copying "applied": true from its scratch run made
+            # `corrections` skip it (R-508, R-744; R-747 drift review, 2026-12-04).
+            if isinstance(data, list):
+                data = [{k: v for k, v in r.items() if k != "applied"} if isinstance(r, dict) and "field" in r and "new" in r
+                        else r for r in data]
+        # A person whose id an applied dedupe merge dropped must not come back: the fold used to append it as new,
+        # orphaning the merged man's corrections (105 of the 107 drifted rows, R-747). The lane must use the keep id.
+        if rel == "people.json" and isinstance(data, list):
+            for r in data:
+                if isinstance(r, dict) and r.get("id") in dropped:
+                    res.errors.append(f"people.json: `{r['id']}` was dropped by an applied dedupe merge; "
+                                      f"use the kept id `{dropped[r['id']]}`")
         if rel.startswith("text/") and isinstance(data, dict):
             new = fold_text(top if isinstance(top, dict) else {}, data, rel, res.conflicts, stats)
         elif isinstance(data, list):
@@ -673,7 +715,7 @@ def cmd_status(args) -> int:
 
 # ---------------------------------------------------------------------------------------------------------- validate
 def rec_key(rec):
-    return rec.get("id") or rec.get("club")
+    return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
 def founding_clubs(core: Path, season: str) -> set:
@@ -827,7 +869,7 @@ def build(staging: Path, core_root: Path, tmp: Path):
 
     sdir = staging / "seasons"
     for season in sorted(p for p in sdir.iterdir() if p.is_dir()) if sdir.exists() else []:
-        for sf in sorted(season.glob("*.json")):
+        for sf in sorted(p for p in season.glob("*.json") if p.name != PROVENANCE_FILE):  # the ECON-01 sidecar is not core data
             rel = f"seasons/{season.name}/{sf.name}"
             staged = read(sf)
             target = core / rel

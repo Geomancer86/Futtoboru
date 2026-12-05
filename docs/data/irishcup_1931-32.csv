@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ballymena,distillery,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,bangor-ni,broadway-united,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,cliftonville,belfast-celtic,1,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,coleraine,ards,2,3,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,derry-city,newry-town,0,0,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,glentoran,belfast-celtic-ii,6,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,larne,linfield,4,7,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1,,portadown,glenavon,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1r,,belfast-celtic,cliftonville,1,0,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1r,,newry-town,derry-city,1,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+R1r2,,derry-city,newry-town,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QF,,ballymena,glentoran,2,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QF,,bangor-ni,portadown,2,3,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QF,,derry-city,belfast-celtic,3,3,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QF,,linfield,ards,5,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QFr,,belfast-celtic,derry-city,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+QFr,,glentoran,ballymena,2,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+SF,,glentoran,portadown,2,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+SF,,linfield,belfast-celtic,2,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+SFr,,linfield,belfast-celtic,2,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+SFr2,,linfield,belfast-celtic,2,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup
+F,1932-03-26,glentoran,linfield,2,1,,"Celtic Park, Belfast","https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup; page: Lucas 72, Roberts 75 for Glentoran; Bambrick 58 for Linfield; referee J. Thompson; crowd not printed"

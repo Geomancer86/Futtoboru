@@ -1,29 +1,24 @@
-# R-494 Welsh Cup final dates 1894-98 and club records for the R-491 no-record slugs
+# R-494 (PACK A): club records for the Irish and Welsh cup clubs 1893-98 on slugs
 
-## (a) Welsh Cup final dates
-`proposed/staging_corrections.json` (18 rows). Source: RSSSF `tablesw/wal1894..wal1898.html`, each page fetched this session. Printed: 1894 Mar 26 (Easter Monday) Wynnstay Park, Ruabon, Chirk 2-0 Westminster Rovers; 1895 Apr 15 (Easter Monday) Welshpool, Wrexham 2-3 Newtown; 1896 Apr 6 (Easter Monday) Llandudno, Bangor 3-1 Wrexham; 1897 Apr 19 (Easter Monday) Oswestry, Wrexham 2-0 Newtown; 1898 Apr 10 Oswestry Wrexham 1-1 Druids, replay Apr 30 Oswestry Wrexham 1-2 Druids.
-- 1894-97 events: `announced` and `effective` set to the printed day (equal, so announced <= effective), `dateCertainty` season -> day, a note. `old` was copied from staging by script.
-- 1898 event: dates kept at 30 Apr (the replay that decided it); only `dateCertainty` -> day and a note naming the 10 Apr first game.
-- The fetch tool returns a model-made conversion of the page, not the bytes (as in R-491); the dates agree with the five dates the PM brief gave.
+Sources: Wikipedia club articles read through the fetch tool (page summaries by a small model, unverified): Carnarvon Ironopolis, Knighton Town, Market Drayton Town, Wem Town, Barry Town United, Welshpool Town, Dundalk F.C., Swansea City; Mountain Ash Town 404. Cup rows and printed venues from the CSV sources (R-491).
 
-## (b) Club records (36)
-All 36 slugs in RESEARCH_R_491.md's "No club record" list still had none in staging/core (checked in code). `clubs.json` holds one record per slug, id = the CSV slug, so no CSV change is needed. Notes list the cup seasons and rounds each slug appears in. Sources: Wikipedia club or regiment pages read this session, plus the cup page of each season used.
-- Sourced (founded year set): `knighton` (1887; the page lists the 1896-97 Welsh Cup semi-finalists), `carnarvon-ironopolis` (1891, De Wintens Iron Works, dissolved 1903; the page prints the 1894-98 cup ties).
-- Sourced notes, no link made, no year: `welshpool-united` (Welshpool FC 1877, one season "Welshpool United" before Powysland in Sep 1889; a later United after WWI; page does not say which side played 1896-98), `wem` (1883 Wem Town, nothing on the 1890s), `barry-district` (Barry and Cadoxton District 1892; Barry AFC 1912), `dundalk` (G.N.R. 1903, rugby from 1883-84; first Dundalk AFC 1904), `swansea` / `swansea-association` (Swansea Town 1912; no earlier club named), `newport` (Newport County 1912; which Newport is not stated), `rhyl-town` (page: Rhyl FC called "Rhyl or Rhyl Town" by 1894-95 - probably `rhyl`, kept apart as printed), `rhyl-amateurs` (joined Rhyl Town May 1898).
-- Army sides: `sherwood-foresters` (2nd Bn in India 1882-98; the page does not say which battalion played), `yorkshire-regiment` (Green Howards page: 1st Bn Jersey 1895, Ireland 1898; battalion not stated), `royal-west-kent-regiment`, `scots-guards-2nd-battalion`: sourced regiment notes, no football link, no founded year.
-- Placeholders (name as printed, no town or year): the other 21 (13th-hussars, belview, britannia, buckley-town, caergwrle-wanderers, derry-hibernians, derry-north-end, gpo, hibernians-dublin, kings-liverpool-regiment, lifford, market-drayton [Wikipedia page for Market Drayton Town gives 1969, no 1890s link: not used], mold-alyn-stars, mold-red-stars, montpelier, mountain-ash, new-tredegar, north-end, rogerstone-1895, st-helens, towyn-rovers).
-- Country is the cup's country, except `wem` and `market-drayton` (England, Shropshire towns on the Welsh Cup pages).
+## Result
+- `clubs.json`: 33 new records, id = the CSV slug (so the 15 irishcup/welshcup CSVs need no id change; irish_results had no missing slug; every id now resolves).
+- Sourced (Wikipedia, confidence low): `carnarvon-ironopolis` (Caernarfon, 1891, dissolved 1903), `knighton` (Knighton Town, 1887, linked: semi-finalists 1896-97 = the CSV semi-final).
+- Placeholders with a source note: `barry-district`, `dundalk`, `market-drayton`, `wem`, `welshpool-united`, `swansea` (articles read, no stated link to the 1890s side).
+- Name-only placeholders (27 more incl. regiment sides as `england`, as the R-431 precedent): town only where the name or a printed venue states it, in notes.
 
-## Gaps
-- No page found: Mountain Ash Town (404), Britannia, Montpelier, Belview, Lifford, GPO, Hibernians (Dublin), North End and the Derry clubs, the Mold Red/Alyn Stars, Caergwrle, Towyn, Buckley Town, New Tredegar, St Helens.
-- Army sides' station and battalion in the cup years are not printed on the regiment pages read.
+## Unsure pairs (R-491), decided from sources
+- `carnarvon-ironopolis` vs `carnarvon-athletic`: SEPARATE (1891-1903 factory team vs 1876-1893; neither page links them).
+- `knighton`: LINK to Knighton Town (name, town, 1896-97 semi-final).
+- `welshpool-united` vs `welshpool-town`: LEAVE (page names "Welshpool United" only for 1888-89 and post-WWI).
+- `swansea` / `swansea-association` / `swansea-town` (1912), `newport` / `newport-county` (1912), `dundalk` / `dundalk-gnr` (1903; page names no 1890s association club), `barry-district` / `barry`, `buckley-town` / `buckley`, `rhyl-town` / `rhyl-amateurs` / `rhyl`, `mold-alyn-stars` / `alyn-stars-gwersyllt`, `north-end` / `derry-north-end`, `hibernians-1895` / `derry-hibernians`, `royal-west-kent-regiment` / `2nd-west-kent-regiment`: LEAVE apart, each record's notes name the possible pair; no source states a link.
 
-## Next
-1. Wikipedia pass over the Welsh clubs with pages (Mold Alexandra, Buckley, Holywell, Caergwrle Town, Newport (Salop) etc.) and the Irish Cup "North End" / Derry clubs through Derry City histories.
-2. Decide `rhyl-town` = `rhyl` and `swansea` = `swansea-association` by a dedupe row once a source states it.
+## Gaps / next
+- `barry-district` may be the 1892 Barry and Cadoxton District of the Barry Town page (names undated): needs a dated source.
+- Remaining placeholders have no article found; Welsh/Irish newspaper sources are dead or unreached.
 
 ## Fold (R-494, 2026-12-04)
 - `incoming/R-494/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
-- `clubs.json`: 36 new, 0 identical, 0 differing, 0 squads unioned
-- `proposed/staging_corrections.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `clubs.json`: 33 new, 0 identical, 0 differing, 0 squads unioned
 - No conflicts.

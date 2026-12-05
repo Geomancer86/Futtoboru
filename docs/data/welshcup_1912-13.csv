@@ -1,0 +1,75 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP0,,johnstown,chirk,0,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,southsea-united,wrexham-nomads,3,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,eclusham-white-star,druids,4,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,newport-county,mardy,1,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,gilfach,risca-district,1,3,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,treharris,barry-district,1,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,aberdare-athletic,lysaghts-excelsior,8,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,cardiff-corinthians,newport-barbarians,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP0,,troedyrhiw-stars,abertillery,9,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,llanberis,llanrwst,5,0,,,https://www.rsssf.org/tablesw/wal1913.html;id llanberis-united -> llanberis: Wikipedia Llanberis F.C.: 'known as Llanberis United from the early 1900s until 1920' (R-550)
+RP1,,colwyn-bay-fc,llandudno-junction,3,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,carnarvon-united,llandudno-amateurs,,,,,"https://www.rsssf.org/tablesw/wal1913.html;printed abd (abandoned, no score kept);printed note: abandoned at 4-0"
+RP1,,green-united,southsea-united,2,2,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,rhos,chirk,2,2,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,summerhill,gwersyllt,0,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,frith,eclusham-white-star,2,2,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,rhyl-1900,connahs-quay-shotton,1,1,,,https://www.rsssf.org/tablesw/wal1913.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+RP1,,llanelli,morriston,9,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,swansea-town,milford-town,3,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,cardiff-corinthians,mid-rhondda,1,0,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,aberdare-athletic,newport-county,1,1,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,rhymney,troedyrhiw-stars,1,3,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1,,risca-district,treharris,2,3,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1r,,carnarvon-united,llandudno-amateurs,3,2,,,https://www.rsssf.org/tablesw/wal1913.html;printed note: aet
+RP1r,,green-united,southsea-united,1,2,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1r,,rhos,chirk,0,2,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1r,,frith,eclusham-white-star,2,5,,,https://www.rsssf.org/tablesw/wal1913.html
+RP1r,,rhyl-1900,connahs-quay-shotton,0,2,,,https://www.rsssf.org/tablesw/wal1913.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+RP1r,,aberdare-athletic,newport-county,,,,,"https://www.rsssf.org/tablesw/wal1913.html;printed abd (abandoned, no score kept);printed note: abandoned at 4-3 in extra time"
+RP1r2,,aberdare-athletic,newport-county,4,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,colwyn-bay-fc,llanberis,3,0,,,"https://www.rsssf.org/tablesw/wal1913.html;away printed ""Llanberis"", read as Llanberis United;id llanberis-united -> llanberis: Wikipedia Llanberis F.C.: 'known as Llanberis United from the early 1900s until 1920' (R-550)"
+R1,,holyhead-swifts,carnarvon-united,2,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,southsea-united,gwersyllt,2,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,eclusham-white-star,chirk,0,1,,,https://www.rsssf.org/tablesw/wal1913.html;printed note: replay ordered
+R1,,hadley-castle-cw,whitchurch,,,,,https://www.rsssf.org/tablesw/wal1913.html;printed w/o (walkover); Hadley Castle CW advance
+R1,,connahs-quay-shotton,northern-nomads,0,4,,,https://www.rsssf.org/tablesw/wal1913.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+R1,,denbigh-town,holywell,2,3,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,towyn-rovers,aberystwyth-town,2,3,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,newtown,barmouth,,,,,https://www.rsssf.org/tablesw/wal1913.html;printed w/o (walkover); Newtown advance
+R1,,builth,llanidloes,1,4,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,rhayader,llandrindod-wells-fc,2,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,llanelli,port-talbot,7,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,swansea-town,mond-nickel-works,5,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,troedyrhiw-stars,cardiff-corinthians,3,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R1,,treharris,aberdare-athletic,0,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R1r,,southsea-united,gwersyllt,1,4,,,https://www.rsssf.org/tablesw/wal1913.html
+R1r,,eclusham-white-star,chirk,0,4,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,colwyn-bay-fc,holyhead-swifts,3,1,,,"https://www.rsssf.org/tablesw/wal1913.html;away printed ""Holyhead S"", read as Holyhead Swifts"
+R2,,gwersyllt,chirk,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,hadley-castle-cw,wellington-st-georges,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,northern-nomads,holywell,5,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,aberystwyth-town,newtown,4,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,troedyrhiw-stars,aberdare-athletic,2,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,rhayader,llanidloes,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2,,swansea-town,llanelli,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R2r,,troedyrhiw-stars,aberdare-athletic,2,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,bangor,gwersyllt,3,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,wrexham,swansea-town,1,3,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,chester,oswestry-united,1,1,,,"https://www.rsssf.org/tablesw/wal1913.html;away printed ""Oswestry Town"", read as Oswestry United"
+R3,,aberystwyth-town,hadley-castle-cw,1,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,cardiff-city,ton-pentre,4,2,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,merthyr-town,northern-nomads,2,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,pontypridd,rhayader,9,0,,,https://www.rsssf.org/tablesw/wal1913.html
+R3,,troedyrhiw-stars,colwyn-bay-fc,1,1,,,https://www.rsssf.org/tablesw/wal1913.html
+R3r,,chester,oswestry-united,2,1,,,"https://www.rsssf.org/tablesw/wal1913.html;away printed ""Oswestry Town"", read as Oswestry United"
+R3r,,troedyrhiw-stars,colwyn-bay-fc,3,1,,,https://www.rsssf.org/tablesw/wal1913.html
+QF,,hadley-castle-cw,pontypridd,1,6,,,https://www.rsssf.org/tablesw/wal1913.html
+QF,,merthyr-town,swansea-town,0,3,,,https://www.rsssf.org/tablesw/wal1913.html
+QF,,chester,troedyrhiw-stars,1,0,,,https://www.rsssf.org/tablesw/wal1913.html
+QF,,bangor,cardiff-city,0,4,,,https://www.rsssf.org/tablesw/wal1913.html
+SF,,cardiff-city,swansea-town,2,4,,Merthyr,https://www.rsssf.org/tablesw/wal1913.html
+SF,,pontypridd,chester,3,0,,Cardiff,https://www.rsssf.org/tablesw/wal1913.html
+F,1913-04-19,swansea-town,pontypridd,0,0,9000,"Ninian Park, Cardiff",https://www.rsssf.org/tablesw/wal1913.html
+Fr,1913-04-24,swansea-town,pontypridd,1,0,8319,"Athletic Ground, Tonypandy",https://www.rsssf.org/tablesw/wal1913.html

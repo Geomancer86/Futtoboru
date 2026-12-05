@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1934-35,1,charlton-athletic,42,27,7,8,103,52,61,champions; promoted,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,2,reading,42,21,11,10,89,65,53,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,3,coventry-city,42,21,9,12,86,50,51,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,4,luton-town,42,19,12,11,92,60,50,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,5,crystal-palace,42,19,10,13,86,64,48,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,6,watford,42,19,9,14,76,49,47,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,7,northampton-town,42,19,8,15,65,67,46,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,8,bristol-rovers,42,17,10,15,73,77,44,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,9,brighton-and-hove-albion,42,17,9,16,69,62,43,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,10,torquay-united,42,18,6,18,81,75,42,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,11,exeter-city,42,16,9,17,70,75,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,12,millwall-athletic,42,17,7,18,57,62,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,13,queens-park-rangers,42,16,9,17,63,72,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,14,clapton-orient,42,15,10,17,65,65,40,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,15,bristol-city,42,15,9,18,52,68,39,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,16,swindon-town,42,13,12,17,67,78,38,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,17,afc-bournemouth,42,15,7,20,54,71,37,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,18,aldershot,42,13,10,19,50,75,36,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,19,cardiff-city,42,13,9,20,62,82,35,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,20,new-brompton,42,11,13,18,55,75,35,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,21,southend-united,42,11,9,22,65,78,31,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,22,newport-county,42,10,5,27,54,112,25,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League

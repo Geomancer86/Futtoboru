@@ -23,9 +23,11 @@
       "elisha-scott-1865",
       "danny-shone-1899",
       "harold-wadsworth-1898",
-      "walter-wadsworth-1865"
+      "walter-wadsworth-1865",
+      "elisha-scott-liverpool-1865",
+      "frank-checkland-liverpool-1865"
     ],
-    "notes": "R-104: the 22 men of the Wikipedia season page's squad table (all competitions); manager David Ashworth, champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season",
+    "notes": "R-104: the 22 men of the Wikipedia season page's squad table (all competitions); manager David Ashworth, champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man.",
     "ground": "anfield"
   },
   {
@@ -44,9 +46,18 @@
       "joe-barratt-1895",
       "charlie-brown-1898",
       "henry-johnson-1897",
-      "george-getgood-1892"
+      "george-getgood-1892",
+      "alastair-campbell-southampton-1890",
+      "michael-keeping-1902",
+      "ken-boyes-1895",
+      "charlie-bosbury-1897",
+      "ted-hough-1899",
+      "len-butt-1893",
+      "alf-jewett-1899",
+      "george-bradburn-1894",
+      "harry-hooper-1900"
     ],
-    "notes": "R-104: the 14 men of the Wikipedia season page's squad table (all competitions); manager Jimmy McIntyre, Third Division South champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season",
+    "notes": "R-104: the 14 men of the Wikipedia season page's squad table (all competitions); manager Jimmy McIntyre, Third Division South champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man.",
     "ground": "the-dell-southampton"
   },
   {
@@ -54,17 +65,25 @@
     "players": [
       "alex-mutch-1865",
       "sam-wadsworth-1896",
-      "james-wood-1865-2",
-      "charlie-slade-1865",
-      "tom-wilson-1865-2",
+      "james-wood-1893",
+      "charlie-slade-1891",
+      "tom-wilson-1896",
       "billy-watson-1865-2",
       "george-richardson-1865",
-      "frank-mann-1865",
-      "ernie-islip-1865",
+      "frank-mann-1891",
+      "ernie-islip-1892",
       "clem-stephenson-1865",
-      "billy-smith-1865-2"
+      "billy-smith-1865-2",
+      "ted-davis-1865",
+      "harry-brough-1896",
+      "billy-watson-huddersfield-town-1865",
+      "len-marlow-huddersfield-town-1865",
+      "george-brown-1903",
+      "billy-johnston-1901",
+      "colin-mckay-huddersfield-town-1865",
+      "ted-richardson-1902"
     ],
-    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); manager Herbert Chapman, captain Tom Wilson. Headings swapped on the page; assigned by the scorer Billy Smith (penalty) and the captain. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final",
+    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); manager Herbert Chapman, captain Tom Wilson. Headings swapped on the page; assigned by the scorer Billy Smith (penalty) and the captain. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man.",
     "ground": "leeds-road"
   },
   {
@@ -80,9 +99,16 @@
       "frank-jefferis-1884",
       "tommy-roberts-1865",
       "roland-woodhouse-1865",
-      "peter-quinn-1892"
+      "peter-quinn-1892",
+      "tom-duxbury-preston-north-end-1865",
+      "joseph-irving-preston-north-end-1865",
+      "tommy-roberts-burnley-1865",
+      "roland-woodhouse-preston-north-end-1865",
+      "fred-fox-preston-north-end-1865",
+      "billy-mercer-preston-north-end-1865",
+      "frank-jefferies-preston-north-end-1865"
     ],
-    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); captain Joe McCall. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final",
+    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); captain Joe McCall. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man.",
     "ground": "deepdale"
   },
   {
@@ -230,13 +256,13 @@
       "eddie-jenkins-1865",
       "ernie-anderson-1896",
       "fred-keenor-1894",
-      "fred-pagnam-1865",
+      "fred-pagnam-1891",
       "george-latham-1881",
       "george-west-1889",
       "harry-nash-1865",
       "herbert-kneeshaw-1883",
       "herbie-evans-1894",
-      "jack-h-evans-1865",
+      "jack-evans-1889",
       "jack-nock-1865",
       "jack-page-1865",
       "james-melville-1865",
@@ -249,9 +275,10 @@
       "len-davies-1899",
       "sidney-evans-1893",
       "tom-farquharson-1899",
-      "tommy-brown-1865"
+      "tommy-brown-1865",
+      "jimmy-evans-cardiff-city-1865"
     ],
-    "notes": "R-131: the 31 men of the squad-statistics table (league, FA Cup, Welsh Cup; Cardiff City's first First Division season, manager Fred Stewart) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season"
+    "notes": "R-131: the 31 men of the squad-statistics table (league, FA Cup, Welsh Cup; Cardiff City's first First Division season, manager Fred Stewart) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
   },
   {
     "club": "wiener-sport-club",
@@ -310,5 +337,1345 @@
       "raoul-delalande-1865"
     ],
     "notes": "R-279: Coupe de France final 7 May 1922 lost 2-0 to Red Star (reserves Hillion and Cormier printed by surname only: left out) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1921-1922"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "albert-hayes-1895",
+      "albert-pearson-1892",
+      "billy-fitchford-1896",
+      "alex-lauder-1899",
+      "alfred-bourne-1898",
+      "andrew-finlay-1901",
+      "billy-agnew-1898",
+      "billy-briscoe-1896",
+      "robert-firth-1887",
+      "billy-twemlow-1892",
+      "bob-connelly-1901",
+      "bob-pursell-1889",
+      "ernest-blackham-1898",
+      "ernest-collinge-1895",
+      "frank-cartledge-1899",
+      "len-birks-1896",
+      "jack-mellor-1896",
+      "james-wootton-1895",
+      "frank-simon-1899",
+      "peter-pursell-burslem-port-vale-1894",
+      "joe-brough-1865",
+      "walter-smith-1884",
+      "william-lavery-1887",
+      "tom-holford-1878",
+      "tom-page-1888",
+      "tom-lyons-1885",
+      "jack-hampson-1887"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "jack-tresadern-1890",
+      "ted-hufton-1892",
+      "billy-brown-1900",
+      "george-kay-1891",
+      "jimmy-ruffell-1900",
+      "vic-watson-1897",
+      "jack-young-1895",
+      "albert-barrett-west-ham-united-1903",
+      "john-gurkin-1895",
+      "syd-puddefoot-west-ham-united-1894",
+      "billy-thirlaway-west-ham-united-1896",
+      "billy-williams-1905",
+      "dick-leafe-1891",
+      "jack-hebden-1900",
+      "william-cope-1884",
+      "james-simmons-1889",
+      "tommy-hampson-west-ham-united-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "jack-harris-1891",
+      "albert-fairclough-1891",
+      "alex-torrance-1901",
+      "alf-matthews-1901",
+      "bert-neesam-1892",
+      "bill-pocock-1884",
+      "john-wren-1894",
+      "jonah-wilcox-1894",
+      "archie-bown-1882",
+      "laurie-banfield-1889",
+      "jack-thompson-1892",
+      "dick-hughes-1902",
+      "george-beare-bristol-city-1885",
+      "alonzo-poulton-1890",
+      "frank-vallis-1896"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "south-shields",
+    "players": [
+      "warney-cresswell-south-shields-1897",
+      "arthur-hawes-1895",
+      "billy-charlton-1900",
+      "dicky-merritt-1897",
+      "jim-metcalfe-1898",
+      "ted-richardson-south-shields-1902",
+      "joe-robson-1899"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "clapton-orient",
+    "players": [
+      "jack-galbraith-clapton-orient-1898",
+      "arthur-wood-1894",
+      "percy-whipp-1893",
+      "owen-williams-clapton-orient-1896",
+      "joe-nicholson-clapton-orient-1898",
+      "fred-parker-1886",
+      "jimmy-hugall-1865",
+      "john-townrow-clapton-orient-1901",
+      "archie-kean-1894"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "charlie-jones-stockport-county-1899",
+      "albert-walmsley-1885",
+      "harry-crossthwaite-1890",
+      "harry-hardy-stockport-county-1895",
+      "joseph-birds-stockport-county-1887"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "rochdale",
+    "players": [
+      "sid-hoad-1890",
+      "harry-dennison-1894",
+      "william-bradbury-1884",
+      "jim-tully-rochdale-1865",
+      "jimmy-nuttall-rochdale-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "tranmere-rovers",
+    "players": [
+      "george-moorhouse-tranmere-rovers-1901",
+      "edmund-baldwin-1902",
+      "denis-bullough-1895",
+      "james-ellison-1901",
+      "jimmy-moreton-1891",
+      "harry-bradshaw-1895",
+      "johnny-campbell-1894",
+      "tom-stuart-1893",
+      "joe-mercer-1889"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "nelson",
+    "players": [
+      "albert-turner-1901",
+      "david-wilson-1884",
+      "eddie-eastwood-1902",
+      "harry-heyes-1895",
+      "bob-lilley-1893",
+      "bob-wilde-1900",
+      "cecil-marsh-nelson-1895",
+      "robert-bruce-1895",
+      "wilfred-proctor-nelson-1893",
+      "william-mcgreevy-1899",
+      "william-waller-1898",
+      "joe-eddleston-1896",
+      "john-bennie-1896",
+      "john-steel-1895",
+      "john-walmsley-1903",
+      "thomas-garnett-1900",
+      "thomas-jacques-1890",
+      "billy-halligan-nelson-1886",
+      "harold-andrews-1897",
+      "harry-clegg-1898",
+      "harry-mellor-1895"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "wigan-borough",
+    "players": [
+      "bert-freeman-wigan-borough-1885",
+      "billy-chesser-wigan-borough-1893",
+      "frank-hodges-1891",
+      "fred-woodward-1899",
+      "billy-herbert-1888",
+      "james-twiss-1897",
+      "william-jenkinson-1892",
+      "leigh-collins-1901",
+      "haughton-ackroyd-1894"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "halifax-town",
+    "players": [
+      "maurice-wellock-1902",
+      "george-parkin-1903",
+      "percy-mackrill-halifax-town-1894",
+      "samuel-challinor-1890",
+      "bert-humpish-halifax-town-1902",
+      "jack-woods-1896",
+      "john-whalley-halifax-town-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "bury",
+    "players": [
+      "john-aitken-1897",
+      "john-callagher-1898",
+      "ralph-burkinshaw-1898",
+      "stan-woodhouse-1899",
+      "norman-bullock-bury-1900",
+      "bob-perry-1893",
+      "tom-adamson-1901",
+      "billy-stage-1893",
+      "fred-smith-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "andy-ducat-fulham-1886",
+      "peter-gavigan-1897",
+      "jimmy-torrance-1889",
+      "jimmy-croal-1885",
+      "danny-shea-fulham-1887",
+      "frank-osborne-fulham-1896",
+      "joe-edelston-fulham-1897",
+      "ernie-symes-1892"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "john-pearson-1892",
+      "matt-forster-1900",
+      "jimmy-seed-1895",
+      "jimmy-skinner-1898",
+      "jimmy-dimmock-1900",
+      "bert-smith-1865",
+      "mike-cosgrove-1901",
+      "andy-thompson-1899",
+      "arthur-grimsdell-1894",
+      "herbert-blake-1894",
+      "jimmy-cantrell-1865",
+      "jimmy-banks-1893",
+      "bert-bliss-1890",
+      "bill-jaques-1888",
+      "david-moir-1897",
+      "alex-hunter-1895",
+      "billy-sage-1893",
+      "bob-brown-1895",
+      "bob-mcdonald-1895",
+      "charlie-handley-1899",
+      "charlie-walters-1897",
+      "bill-jacques-tottenham-hotspur-1865",
+      "tommy-clay-1865",
+      "hugh-lorimer-1896",
+      "alex-lindsay-tottenham-hotspur-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "wally-clark-1896",
+      "len-armitage-1899",
+      "jim-baker-1891",
+      "jack-swann-1893",
+      "harold-jacklin-leeds-united-1897",
+      "jimmy-frew-1892",
+      "james-moore-1891",
+      "billy-boardman-1895",
+      "billy-down-1898",
+      "tommy-howarth-leeds-united-1890",
+      "jimmy-walton-1904"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "john-hammerton-1900",
+      "joe-halliwell-1892",
+      "oliver-tummon-barnsley-1884",
+      "george-page-1898",
+      "jimmy-armstrong-1899",
+      "tommy-thorpe-barnsley-1881",
+      "brough-fletcher-1893",
+      "tom-sayles-barnsley-1892",
+      "ernie-hine-barnsley-1901"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "jack-hacking-blackpool-1897",
+      "georgie-mee-1900",
+      "jimmy-leaver-1898",
+      "andy-curran-1898",
+      "archie-dyke-1886",
+      "bert-baverstock-1883",
+      "bert-tulloch-1889",
+      "billy-benton-1895",
+      "alfred-brown-1898",
+      "harold-keenan-1893",
+      "harry-bedford-blackpool-1899"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "coventry-city",
+    "players": [
+      "bert-millard-coventry-city-1898",
+      "billy-morgan-1891",
+      "george-allon-1899",
+      "george-chaplin-coventry-city-1888",
+      "sammy-stevens-coventry-city-1890",
+      "alick-mercer-coventry-city-1865",
+      "jimmy-dougall-coventry-city-1865",
+      "jerry-best-coventry-city-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "dai-nicholas-stoke-1897",
+      "arthur-watkin-1895",
+      "charlie-twemlow-1900",
+      "billy-tempest-1893",
+      "bob-mcgrory-stoke-1891",
+      "tommy-howe-1892",
+      "albert-moore-1898",
+      "albert-whitehurst-1898",
+      "alec-milne-1889",
+      "dickie-smith-1890",
+      "ewart-beswick-1897",
+      "jimmy-broad-1891",
+      "jimmy-lee-1892",
+      "victor-shore-1897",
+      "frederick-groves-stoke-1892",
+      "syd-mellor-1898",
+      "tom-brittleton-stoke-1882",
+      "tommy-broad-stoke-1887",
+      "louis-page-stoke-1899",
+      "george-clarke-1894",
+      "sam-spencer-1902"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "dennis-jones-1894",
+      "adam-black-1898",
+      "cliff-price-1900",
+      "jack-price-1900",
+      "alex-trotter-1893",
+      "harry-graham-1887",
+      "fred-price-1901",
+      "john-roxburgh-1901",
+      "sam-currie-1889",
+      "teddy-king-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "fred-parker-1893",
+      "peter-ronald-1889",
+      "sidney-gibson-1899"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "billy-taylor-1896",
+      "sam-taylor-1893",
+      "teddy-davison-1887",
+      "fred-kean-sheffield-wednesday-1898",
+      "james-lofthouse-1894",
+      "harry-armitage-1901",
+      "harry-hall-1893",
+      "george-kell-1896",
+      "oliver-levick-1899",
+      "arnold-birch-1891",
+      "arthur-lowdell-1897"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "bob-chambers-1899",
+      "bob-fenwick-1894",
+      "charlie-lemons-1887",
+      "fred-emery-1900",
+      "george-greaves-1897",
+      "bob-bainbridge-1897",
+      "john-boylen-1898",
+      "eddie-dwane-1896",
+      "yaffer-ward-1894",
+      "jack-bryan-1897",
+      "joe-lees-lincoln-city-1892",
+      "pip-rippon-lincoln-city-1888",
+      "arthur-atkin-1893"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "sammy-brooks-1890",
+      "george-bissett-1887",
+      "dick-richards-wolverhampton-wanderers-1890",
+      "noel-george-1897",
+      "george-edmonds-1893",
+      "harry-hargreaves-1896",
+      "joe-hodnett-1896",
+      "albert-kay-wolverhampton-wanderers-1895",
+      "maurice-woodward-1891",
+      "tommy-mayson-wolverhampton-wanderers-1886",
+      "val-gregory-1888",
+      "vic-rouse-1897"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "billy-flint-1865",
+      "william-ashurst-lincoln-city-1894",
+      "david-brown-1887",
+      "leonard-barry-notts-county-1901",
+      "horace-henshall-1889",
+      "albert-iremonger-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "billy-felton-sheffield-wednesday-1900",
+      "george-affleck-grimsby-town-1888",
+      "jack-bradford-1895",
+      "albert-smith-grimsby-town-1887",
+      "jimmy-carmichael-grimsby-town-1865",
+      "wilf-gillow-grimsby-town-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "rotherham-county",
+    "players": [
+      "billy-clarkson-1891",
+      "charles-elliott-1896",
+      "george-thompson-1895",
+      "howard-humphries-1888",
+      "joey-williams-rotherham-county-1902",
+      "albert-pape-1897"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "charlie-hannaford-1896",
+      "jack-fort-millwall-athletic-1888",
+      "james-hodge-1891",
+      "james-thompson-1898",
+      "charles-sutherland-1898",
+      "richard-hill-millwall-athletic-1893",
+      "george-taylor-1900",
+      "john-duffus-1901",
+      "robert-duffus-1891",
+      "george-pither-1899"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "crystal-palace",
+    "players": [
+      "bert-harry-1897",
+      "jack-alderson-crystal-palace-1891",
+      "andy-kennedy-crystal-palace-1897",
+      "john-conner-1896",
+      "fred-forward-crystal-palace-1899",
+      "dusty-rhodes-1882",
+      "bob-greener-1899",
+      "john-whibley-1892",
+      "ben-bateman-1892",
+      "bill-hand-1898",
+      "george-irwin-1891"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "arthur-chandler-1895",
+      "jack-bradshaw-1892",
+      "mick-obrien-1893",
+      "roy-faulkner-1897",
+      "len-hill-1899",
+      "tom-mcgovern-1888",
+      "herbert-lock-1887",
+      "reg-john-queens-park-rangers-1865",
+      "ben-marsden-queens-park-rangers-1865",
+      "jack-smith-queens-park-rangers-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "harold-fleming-swindon-town-1887",
+      "john-maconnachie-1885",
+      "bob-jefferson-swindon-town-1882",
+      "tom-phillipson-1898",
+      "arthur-metcalf-stockport-county-1889",
+      "billy-batty-1886",
+      "fred-hawley-1890",
+      "tober-weston-1888",
+      "bob-archer-swindon-town-1865",
+      "bertie-davies-swindon-town-1865",
+      "bertie-denyer-swindon-town-1865",
+      "jack-johnson-swindon-town-1865",
+      "ted-nash-swindon-town-1865",
+      "dave-rogers-swindon-town-1865",
+      "billy-wareing-swindon-town-1865",
+      "harry-kay-swindon-town-1865",
+      "len-skiller-swindon-town-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "watford",
+    "players": [
+      "fred-pagnam-watford-1891",
+      "james-bagshaw-1885",
+      "james-short-watford-1896",
+      "bert-bellamy-1896",
+      "fred-gregory-1886",
+      "fred-horsman-1889",
+      "ernie-wallington-1895",
+      "skilly-williams-1890",
+      "wilf-carter-watford-1865",
+      "joe-johnson-watford-1865",
+      "eddie-mummery-watford-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "plymouth-argyle",
+    "players": [
+      "moses-russell-plymouth-argyle-1888",
+      "patsy-corcoran-1893",
+      "jack-fowler-plymouth-argyle-1899",
+      "jimmy-dickinson-1899",
+      "jimmy-logan-1893",
+      "tommy-gallogley-1890",
+      "jack-hill-1897",
+      "bert-batten-1898",
+      "frank-richardson-1897",
+      "fred-cosgrove-1896",
+      "fred-craig-1893",
+      "jack-leslie-1901",
+      "harry-raymond-1887",
+      "bertie-bowler-1888",
+      "joe-little-1902",
+      "cecil-eastwood-1894"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "portsmouth",
+    "players": [
+      "arthur-knight-portsmouth-1887",
+      "jerry-mackie-1894",
+      "harry-abbott-portsmouth-1895",
+      "robert-blyth-1900",
+      "percy-cherrett-1899",
+      "shirley-abbott-1889"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "bristol-rovers",
+    "players": [
+      "joe-norton-1890",
+      "joe-walter-bristol-rovers-1895",
+      "jerry-morgan-1897",
+      "jesse-whatley-1895",
+      "jimmy-haydon-1901",
+      "david-steele-bristol-rovers-1894",
+      "john-thomson-1896",
+      "harold-rose-1900",
+      "stephen-sims-bristol-rovers-1895",
+      "syd-leigh-1893",
+      "joe-kissock-bristol-rovers-1893",
+      "billy-palmer-bristol-rovers-1888"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "george-butcher-1890",
+      "george-lennon-1889",
+      "louis-bookman-luton-town-1890",
+      "alf-tirrell-1894",
+      "ernie-simms-south-shields-1891",
+      "henry-bailey-1897",
+      "syd-hoar-luton-town-1895",
+      "ted-bassett-watford-1889",
+      "harry-higginbotham-1894",
+      "arthur-roe-1892",
+      "allan-mathieson-1897",
+      "jimmy-walker-luton-town-1865",
+      "rob-millar-luton-town-1865",
+      "bob-graham-luton-town-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "ivor-jones-swansea-town-1899",
+      "wilfred-milne-1899",
+      "willie-davies-swansea-town-1900",
+      "fred-hoyland-1898",
+      "george-gray-1894",
+      "james-crumley-1890"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "merthyr-town",
+    "players": [
+      "dai-evans-nelson-1902",
+      "bert-turner-merthyr-town-1899",
+      "ollie-thompson-1900",
+      "billy-walker-1893"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "exeter-city",
+    "players": [
+      "john-hinton-1892",
+      "ellis-crompton-1886",
+      "jimmy-mitton-exeter-city-1890",
+      "george-williams-1897"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "billy-jones-1881",
+      "eddie-fuller-1900",
+      "jack-doran-1896",
+      "tom-evans-brighton-and-hove-albion-1896",
+      "jim-rutherford-1894",
+      "billy-hayes-brighton-and-hove-albion-1895",
+      "bert-longstaff-1865",
+      "wally-little-brighton-and-hove-albion-1865",
+      "george-coomber-brighton-and-hove-albion-1865",
+      "jack-woodhouse-brighton-and-hove-albion-1865",
+      "jack-nightingale-brighton-and-hove-albion-1865",
+      "andy-neil-brighton-and-hove-albion-1865",
+      "jack-thompson-brighton-and-hove-albion-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "newport-county",
+    "players": [
+      "ernie-edwards-1892",
+      "jack-cooper-1889"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "northampton-town",
+    "players": [
+      "bob-hewison-northampton-town-1889",
+      "george-jobey-leicester-fosse-1885",
+      "george-whitworth-1896",
+      "william-lockett-northampton-town-1865",
+      "billy-pease-northampton-town-1865",
+      "charles-smith-northampton-town-1865",
+      "willie-watson-northampton-town-1865",
+      "billy-williams-northampton-town-1865",
+      "thomas-jeffs-northampton-town-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "southend-united",
+    "players": [
+      "jimmy-evans-1894",
+      "heneage-wileman-1888",
+      "harold-buddery-1889"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "brentford",
+    "players": [
+      "alf-amos-1893",
+      "archie-mitchell-1885",
+      "ralph-shields-1892",
+      "harry-anstiss-1899",
+      "john-bethune-bristol-rovers-1888",
+      "thomas-elliott-1890",
+      "george-pither-1899",
+      "edmund-wright-1902",
+      "thomas-howarth-brentford-1879",
+      "charles-alton-1891",
+      "bertie-rosier-1893",
+      "james-kerr-1894",
+      "horace-norton-1896",
+      "fred-howe-1895",
+      "william-young-1892",
+      "cyril-hunter-1898",
+      "charles-fisher-1899",
+      "george-bertram-brentford-1896"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "new-brompton",
+    "players": [
+      "stuart-mcmillan-wolverhampton-wanderers-1896",
+      "jim-mcalpine-1887",
+      "george-needham-1894",
+      "george-shaw-new-brompton-1899",
+      "tommy-hall-1891",
+      "tommy-waterall-watford-1884",
+      "wally-battiste-1892",
+      "joe-craddock-1902"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "sid-castle-1892",
+      "harold-halse-charlton-athletic-1886",
+      "alfred-bowers-1895",
+      "baden-herod-1900",
+      "bert-goodman-1890",
+      "walker-hampson-1889",
+      "ernest-bacon-1896",
+      "albert-purdy-1899",
+      "alex-steele-charlton-athletic-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "reading",
+    "players": [
+      "ted-hanney-1889",
+      "sam-jennings-1898",
+      "jimmy-carr-1893",
+      "george-sayles-1899"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "aberdare-athletic",
+    "players": [
+      "percy-brooke-1893",
+      "jack-rogers-1895",
+      "james-martin-1898",
+      "billy-kellock-1889",
+      "billy-tompkinson-1895",
+      "bob-barnshaw-1889",
+      "joe-duckworth-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "ernie-blenkinsop-hull-city-1902",
+      "charlie-flood-1896",
+      "daniel-mckinney-1898",
+      "jackie-crawford-1896",
+      "billy-mercer-hull-city-1892",
+      "paddy-mills-1900",
+      "joseph-kitchen-hull-city-1890",
+      "michael-gilhooley-1896",
+      "jimmy-lodge-1895",
+      "campbell-mcmurray-1893"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "accrington-stanley",
+    "players": [
+      "richard-cragg-1891"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "darlington",
+    "players": [
+      "billy-dinsdale-1903",
+      "george-malcolm-darlington-1889",
+      "arthur-wolstenholme-newport-county-1889",
+      "tommy-winship-1890",
+      "percy-sutcliffe-1889",
+      "bill-hooper-1894",
+      "tommy-greaves-1892",
+      "andy-greig-1893",
+      "billy-robinson-1903",
+      "bert-burridge-1898",
+      "hughie-dickson-1895",
+      "herbert-mcferran-1900",
+      "alex-rainnie-1891",
+      "bill-edmunds-1898",
+      "james-brown-1902",
+      "martin-joyce-1900",
+      "alf-dolphin-1890",
+      "dick-healey-darlington-1889"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "albert-groves-walsall-1886",
+      "alex-christie-1896",
+      "harry-beck-1901",
+      "george-reid-walsall-1896",
+      "john-evans-1900",
+      "william-wilson-1902",
+      "teddy-groves-1900",
+      "tommy-bowyer-1902"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "ernest-perry-1891",
+      "arthur-moss-crewe-alexandra-1887",
+      "billy-caulfield-1892"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "stalybridge-celtic",
+    "players": [
+      "fred-mace-1895",
+      "joseph-obeirne-1900",
+      "jimmy-carney-1891"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "hartlepools-united",
+    "players": [
+      "tommy-crilly-1895"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "wrexham",
+    "players": [
+      "jack-moorwood-1896",
+      "frank-blew-1902",
+      "matthew-burton-1897",
+      "bertram-goode-wrexham-1865",
+      "tommy-matthias-wrexham-1865",
+      "edward-roberts-wrexham-1865",
+      "noel-edwards-wrexham-1865",
+      "george-godding-1896",
+      "billy-cotton-wrexham-1865",
+      "ted-regan-wrexham-1865",
+      "bobby-simpson-wrexham-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "chesterfield-fc",
+    "players": [
+      "george-beel-1900",
+      "willis-edwards-chesterfield-fc-1903",
+      "joe-cooper-1899",
+      "percy-reed-1890",
+      "john-fisher-1897",
+      "tommy-broome-chesterfield-fc-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "barrow",
+    "players": [
+      "frank-mcpherson-1901",
+      "arthur-dixon-plymouth-argyle-1887",
+      "percy-smith-1880",
+      "tom-mckenna-barrow-1891",
+      "james-phizacklea-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "southport-central",
+    "players": [
+      "laurence-abrams-southport-central-1889",
+      "billy-glover-1896",
+      "joe-bainbridge-southport-central-1888"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "ashington",
+    "players": [
+      "patrick-oconnell-1887",
+      "steve-buxton-1888",
+      "bob-hutchinson-ashington-1894",
+      "jackie-foster-1903",
+      "william-relph-1900"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "durham-city",
+    "players": [
+      "bill-smith-1897",
+      "ernie-young-1892",
+      "harry-dobinson-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "jack-harrow-1865",
+      "george-smith-1901",
+      "tommy-meehan-chelsea-1865",
+      "harry-wilding-chelsea-1865",
+      "david-cameron-chelsea-1865",
+      "john-bell-chelsea-1865",
+      "frank-hoddinott-chelsea-1865",
+      "jack-cock-chelsea-1865",
+      "stephen-smith-chelsea-1865",
+      "harry-ford-1865",
+      "joseph-langton-chelsea-1865",
+      "buchanan-sharp-chelsea-1865",
+      "nils-middelboe-1887",
+      "james-ferris-chelsea-1865",
+      "benjamin-baker-chelsea-1865",
+      "fred-barrett-chelsea-1865",
+      "joseph-ward-chelsea-1865",
+      "george-dale-chelsea-1865",
+      "colin-hampton-1865",
+      "wilson-marsh-chelsea-1865",
+      "william-finlayson-chelsea-1865",
+      "frederick-linfoot-chelsea-1865",
+      "william-haywood-chelsea-1865",
+      "james-ashford-chelsea-1865",
+      "nils-middleboe-chelsea-1865",
+      "kenny-sharp-chelsea-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "ronnie-sewell-1865",
+      "tom-wylie-blackburn-rovers-1865",
+      "levy-thorpe-blackburn-rovers-1865",
+      "frank-reilly-blackburn-rovers-1865",
+      "tommy-heaton-blackburn-rovers-1865",
+      "bert-ralphs-blackburn-rovers-1865",
+      "norman-rodgers-blackburn-rovers-1865",
+      "percy-dawson-blackburn-rovers-1865",
+      "john-mcdonald-blackburn-rovers-1865",
+      "frank-crawley-blackburn-rovers-1865",
+      "harry-healless-1893",
+      "johnny-mcintyre-1895",
+      "joe-hodkinson-1889",
+      "archie-longmuir-blackburn-rovers-1865",
+      "ernest-hawksworth-blackburn-rovers-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "stan-hauser-1865",
+      "david-dixon-1898",
+      "jack-jones-small-heath-1865",
+      "george-getgood-small-heath-1865",
+      "percy-barton-1865",
+      "bill-harvey-small-heath-1865",
+      "harry-hampton-1885",
+      "eddie-cameron-small-heath-1865",
+      "jack-elkes-small-heath-1865",
+      "ted-linley-1894",
+      "dan-tremelling-small-heath-1897",
+      "frank-womack-1865",
+      "bill-hunter-1900",
+      "johnny-crosbie-1896",
+      "jimmy-daws-1898",
+      "george-liddell-1895",
+      "harry-deacon-1900",
+      "john-bradford-small-heath-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "jack-mew-newton-heath-1865",
+      "frank-brett-newton-heath-1865",
+      "jack-silcock-newton-heath-1865",
+      "frank-harris-newton-heath-1865",
+      "jack-grimwood-newton-heath-1865",
+      "jack-scott-newton-heath-1865",
+      "billy-harrison-newton-heath-1865",
+      "george-bissett-newton-heath-1865",
+      "george-sapsford-newton-heath-1865",
+      "james-robinson-newton-heath-1865",
+      "clarrie-hilditch-newton-heath-1865",
+      "arthur-lochhead-newton-heath-1865",
+      "neil-mcbain-newton-heath-1865",
+      "richard-gibson-newton-heath-1865",
+      "joe-myerscough-newton-heath-1865",
+      "ted-partridge-newton-heath-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "bill-bradley-1893",
+      "frank-hudspeth-1890",
+      "robert-mcintosh-newcastle-united-1865",
+      "willie-aitken-newcastle-united-1865",
+      "andy-smailes-newcastle-united-1865",
+      "neil-harris-1894",
+      "tommy-mcdonald-1895",
+      "tom-mitchell-newcastle-united-1865",
+      "tom-curry-newcastle-united-1865",
+      "alfie-hagan-newcastle-united-1865",
+      "james-low-1894",
+      "henry-paton-newcastle-united-1865",
+      "peter-mooney-1897",
+      "stan-dixon-newcastle-united-1865",
+      "stan-seymour-1895"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "len-moorwood-1888",
+      "len-smelt-1885",
+      "cliff-jones-burnley-1865",
+      "george-halley-1887",
+      "billy-watson-1890",
+      "billy-nesbitt-1891",
+      "bob-kelly-1893",
+      "joe-anderson-1895",
+      "benny-cross-1898",
+      "jerry-dawson-1888",
+      "billy-morgan-1896",
+      "james-astin-burnley-1865",
+      "william-emerson-burnley-1865",
+      "alf-basnett-1893",
+      "jackie-fisher-burnley-1865",
+      "george-richardson-burnley-1865",
+      "walter-weaver-1898"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "harold-gough-1890",
+      "albert-sturgess-1882",
+      "ernest-milton-1897",
+      "harry-pantling-1865",
+      "jimmy-mccourt-sheffield-united-1865",
+      "jimmy-harrop-sheffield-united-1865",
+      "david-mercer-1893",
+      "tommy-sampy-1899",
+      "albert-rawson-sheffield-united-1865",
+      "billy-gillespie-1891",
+      "fred-tunstall-1897",
+      "bill-brelsford-1865",
+      "harry-johnson-sheffield-united-1865",
+      "percy-oldacre-sheffield-united-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "bradford-city",
+    "players": [
+      "fred-potts-1865",
+      "willie-watson-bradford-city-1865",
+      "tommy-robb-bradford-city-1865",
+      "david-pratt-bradford-city-1865",
+      "don-duckett-bradford-city-1865",
+      "dickie-bond-bradford-city-1865",
+      "billy-hibbert-bradford-city-1865",
+      "william-shaw-bradford-city-1865",
+      "billy-howson-bradford-city-1865",
+      "norman-winn-bradford-city-1865",
+      "cecil-kilborn-bradford-city-1865",
+      "peter-logan-1865",
+      "arthur-rigby-bradford-city-1865",
+      "algernon-wilkinson-bradford-city-1865",
+      "samuel-cheetham-bradford-city-1865",
+      "john-carruthers-bradford-city-1865",
+      "joe-hargreaves-bradford-city-1865",
+      "oscar-fox-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "tim-williamson-1884",
+      "joe-davison-middlesbrough-1865",
+      "victor-fox-middlesbrough-1865",
+      "stewart-davidson-middlesbrough-1865",
+      "willie-carr-middlesbrough-1865",
+      "peter-donaghy-middlesbrough-1865",
+      "billy-birrell-middlesbrough-1865",
+      "george-elliott-1889",
+      "andy-wilson-middlesbrough-1865",
+      "george-carr-middlesbrough-1865",
+      "tommy-urwin-middlesbrough-1865",
+      "jackie-mordue-middlesbrough-1865",
+      "walter-holmes-middlesbrough-1865",
+      "robert-pender-middlesbrough-1865",
+      "jackie-carr-1892"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "ernest-williamson-royal-arsenal-1865",
+      "frank-bradshaw-1884",
+      "arthur-hutchins-royal-arsenal-1865",
+      "billy-milne-royal-arsenal-1865",
+      "alex-graham-1890",
+      "tom-whittaker-royal-arsenal-1865",
+      "billy-blyth-1895",
+      "bert-white-royal-arsenal-1865",
+      "reg-boreham-royal-arsenal-1865",
+      "joe-toner-royal-arsenal-1865",
+      "alf-baker-1898",
+      "walter-creegan-royal-arsenal-1865",
+      "francis-cownley-royal-arsenal-1865",
+      "bobby-turnbull-royal-arsenal-1865",
+      "jack-butler-1894",
+      "andrew-young-royal-arsenal-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "hubert-pearson-1865",
+      "joe-smith-west-bromwich-albion-1865",
+      "jesse-pennington-1883",
+      "sammy-richardson-west-bromwich-albion-1865",
+      "fred-reed-west-bromwich-albion-1865",
+      "tommy-magee-1899",
+      "jonathan-blagden-west-bromwich-albion-1865",
+      "stan-davies-west-bromwich-albion-1865",
+      "fred-morris-1893",
+      "jack-crisp-west-bromwich-albion-1865",
+      "sid-bowser-1891",
+      "alfred-smith-west-bromwich-albion-1865",
+      "howard-gregory-west-bromwich-albion-1865",
+      "charlie-wilson-1905",
+      "ernest-watson-west-bromwich-albion-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "dick-pym-1893",
+      "bob-haworth-1897",
+      "jimmy-jones-bolton-wanderers-1865",
+      "bruce-longworth-bolton-wanderers-1865",
+      "jimmy-seddon-1895",
+      "bert-cartman-bolton-wanderers-1865",
+      "tom-buchan-bolton-wanderers-1865",
+      "frank-roberts-bolton-wanderers-1893",
+      "joe-smith-1889-2",
+      "freddy-hinton-bolton-wanderers-1865",
+      "billy-butler-1900",
+      "jack-lowe-bolton-wanderers-1865",
+      "frank-chambers-bolton-wanderers-1865",
+      "harry-nuttall-1897",
+      "david-jack-1898",
+      "ted-vizard-bolton-wanderers-1865",
+      "charles-smith-bolton-wanderers-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "ted-taylor-1887",
+      "sam-wynne-oldham-athletic-1865",
+      "reg-freeman-oldham-athletic-1865",
+      "billy-broadbent-oldham-athletic-1865",
+      "jim-carrick-oldham-athletic-1865",
+      "alf-marshall-oldham-athletic-1865",
+      "charlie-wallace-oldham-athletic-1865",
+      "sandy-campbell-oldham-athletic-1865",
+      "fred-broadbent-oldham-athletic-1865",
+      "ike-bassindale-oldham-athletic-1865",
+      "bert-watson-oldham-athletic-1865",
+      "harry-grundy-oldham-athletic-1865",
+      "bill-taylor-oldham-athletic-1865",
+      "jack-tatton-oldham-athletic-1865",
+      "peter-bell-oldham-athletic-1865",
+      "jimmy-marshall-oldham-athletic-1865",
+      "william-wood-oldham-athletic-1865",
+      "reuben-butler-oldham-athletic-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "thomas-blair-ardwick-1865",
+      "sam-cookson-1896",
+      "eli-fletcher-1865",
+      "sammy-sharp-ardwick-1865",
+      "max-woosnam-ardwick-1865",
+      "mickey-hamill-ardwick-1865",
+      "alf-ford-ardwick-1865",
+      "paddy-kelly-ardwick-1865",
+      "thomas-ingham-ardwick-1865",
+      "tommy-johnson-1901",
+      "billy-murphy-ardwick-1865",
+      "tommy-browell-1865",
+      "horace-barnes-1865",
+      "jim-goodchild-1865",
+      "fred-fayers-ardwick-1865",
+      "john-leyland-ardwick-1865",
+      "jack-warner-ardwick-1865",
+      "george-albinson-ardwick-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "dickie-downs-everton-1865",
+      "louis-weller-everton-1865",
+      "william-brown-1897",
+      "joe-peacock-everton-1865",
+      "sam-chedgzoy-1889",
+      "bobby-irvine-everton-1865",
+      "john-blair-everton-1865",
+      "alec-wall-everton-1865",
+      "george-harrison-1892",
+      "duggie-livingstone-everton-1865",
+      "alan-grenyer-1892",
+      "henry-spencer-everton-1865",
+      "david-reid-everton-1865",
+      "tommy-fern-everton-1865",
+      "tom-fleetwood-1865",
+      "george-brewster-everton-1865",
+      "stan-fazackerley-everton-1865",
+      "stan-davies-everton-1865",
+      "charlie-crossley-everton-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "tommy-jackson-1898",
+      "tommy-smart-1865",
+      "ernie-blackburn-aston-villa-1865",
+      "frank-moss-1865",
+      "frank-barson-1891",
+      "george-blackburn-1899",
+      "dicky-york-1899",
+      "ian-dickson-aston-villa-1865",
+      "len-capewell-1895",
+      "billy-walker-1865-2",
+      "arthur-dorrell-1865",
+      "billy-kirton-1865",
+      "lew-price-aston-villa-1865",
+      "tommy-ball-aston-villa-1865"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "bill-harper-sunderland-1865",
+      "warney-cresswell-sunderland-1865",
+      "ernie-england-sunderland-1865",
+      "charlie-parker-sunderland-1865",
+      "jack-poole-sunderland-1865",
+      "jack-mitton-sunderland-1865",
+      "alex-donaldson-sunderland-1865",
+      "arthur-hawes-1895",
+      "billy-ellis-sunderland-1865",
+      "leslie-scott-1865",
+      "james-dempster-sunderland-1865",
+      "bert-hobson-1865",
+      "joe-kasher-sunderland-1865",
+      "jimmy-stephenson-sunderland-1865",
+      "paul-stannard-sunderland-1865",
+      "bobby-marshall-1903"
+    ],
+    "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "george-martin-norwich-city-1865",
+      "sam-austin-norwich-city-1865",
+      "robert-dennison-norwich-city-1865",
+      "reg-wilkinson-norwich-city-1865",
+      "charles-bradbrook-norwich-city-1865",
+      "joe-hannah-norwich-city-1865",
+      "phil-hope-norwich-city-1865",
+      "james-stoakes-norwich-city-1865"
+    ],
+    "notes": "R-576: men a fetched page places at this club in 1921-22 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
   }
 ]

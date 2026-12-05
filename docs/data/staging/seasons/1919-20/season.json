@@ -1,0 +1,233 @@
+{
+  "id": "1919-20",
+  "name": "1919-20 Season",
+  "description": "Staged pack for the 1919-20 season, the first after the First World War: the First and Second Divisions enlarged to 22 clubs each (44 members), Chelsea kept in the First Division, Arsenal elected to it by vote, Derby County and Preston North End promoted, Leeds City expelled after 8 games with Port Vale taking its place (start state stays 1888-89).",
+  "start": "1919-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1919-20",
+      "competition": "football-league",
+      "name": "1919-20 Football League First Division",
+      "participants": [
+        "west-bromwich-albion",
+        "burnley",
+        "chelsea",
+        "liverpool",
+        "sunderland",
+        "bolton-wanderers",
+        "ardwick",
+        "newcastle-united",
+        "aston-villa",
+        "royal-arsenal",
+        "bradford-park-avenue",
+        "newton-heath",
+        "middlesbrough",
+        "sheffield-united",
+        "bradford-city",
+        "everton",
+        "oldham-athletic",
+        "derby-county",
+        "preston-north-end",
+        "blackburn-rovers",
+        "notts-county",
+        "sheffield-wednesday"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1919-20_first.csv, rebuilt from the 462 results in code and equal on every row). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal` (plain Arsenal from November 1919 per the staged event). Arsenal and Chelsea (re-elected; the staged event says elected unanimously) entered the First Division by the March 1919 vote: history.json."
+    },
+    {
+      "id": "football-league-second-1919-20",
+      "competition": "football-league-second",
+      "name": "1919-20 Football League Second Division",
+      "participants": [
+        "tottenham-hotspur",
+        "huddersfield-town",
+        "small-heath",
+        "blackpool",
+        "bury",
+        "fulham",
+        "west-ham-united",
+        "bristol-city",
+        "south-shields",
+        "stoke",
+        "hull-city",
+        "barnsley",
+        "burslem-port-vale",
+        "leicester-fosse",
+        "clapton-orient",
+        "stockport-county",
+        "rotherham-county",
+        "nottingham-forest",
+        "wolverhampton-wanderers",
+        "coventry-city",
+        "lincoln-city",
+        "grimsby-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (docs/data/league_table_1919-20_second.csv, rebuilt from 462 results; the 13th row is \"Port Vale (Leeds City)\", 42 games including Leeds City's 8). Birmingham is `small-heath`, Leicester City `leicester-fosse`, Port Vale `burslem-port-vale`. Port Vale (staged `burslem-port-vale`) took over Leeds City's record and fixtures after 4 October 1919; Leeds City's 8 games are in docs/data/results_1919-20_second.csv under `leeds-city`. Leeds City is not a participant: it was expelled after 8 games. Stoke, West Ham United, Coventry City, South Shields and Rotherham County were the new members (history.json)."
+    },
+    {
+      "id": "fa-cup-1919-20",
+      "competition": "fa-cup",
+      "name": "1919-20 FA Cup",
+      "participants": [
+        "small-heath",
+        "everton",
+        "blackpool",
+        "derby-county",
+        "darlington",
+        "sheffield-wednesday",
+        "bury",
+        "stoke",
+        "preston-north-end",
+        "stockport-county",
+        "south-shields",
+        "liverpool",
+        "southampton",
+        "west-ham-united",
+        "notts-county",
+        "millwall-athletic",
+        "blackburn-rovers",
+        "wolverhampton-wanderers",
+        "aston-villa",
+        "queens-park-rangers",
+        "bolton-wanderers",
+        "chelsea",
+        "grimsby-town",
+        "bristol-city",
+        "middlesbrough",
+        "lincoln-city",
+        "west-bromwich-albion",
+        "barnsley",
+        "sunderland",
+        "hull-city",
+        "luton-town",
+        "coventry-city",
+        "sheffield-united",
+        "southend-united",
+        "newcastle-united",
+        "crystal-palace",
+        "ardwick",
+        "clapton-orient",
+        "fulham",
+        "swindon-town",
+        "bristol-rovers",
+        "tottenham-hotspur",
+        "plymouth-argyle",
+        "reading",
+        "bradford-city",
+        "portsmouth",
+        "west-stanley",
+        "new-brompton",
+        "castleford-town",
+        "hednesford-town",
+        "bradford-park-avenue",
+        "nottingham-forest",
+        "huddersfield-town",
+        "brentford",
+        "cardiff-city",
+        "oldham-athletic",
+        "burslem-port-vale",
+        "newton-heath",
+        "newport-county",
+        "leicester-fosse",
+        "royal-arsenal",
+        "rochdale",
+        "thornycrofts-woolston",
+        "burnley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 8,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia 1919-20 FA Cup: 42 of the 44 First and Second Division clubs entered at the first round proper, joined by the 12 winners of the sixth qualifying round (Port Vale and Rotherham County entered at that round; Rotherham lost to West Stanley); ten Southern League clubs had byes: Southampton, Millwall, Queens Park Rangers, Crystal Palace, Swindon Town, Plymouth Argyle, Reading, Portsmouth, Brentford, Cardiff City). Exempt count 52 = 42 + 10 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+        ],
+        "notes": "1919-20: extra preliminary round Sat 13 Sep 1919, preliminary round 27 Sep, six qualifying rounds 11 Oct to 20 Dec 1919, round 1 proper Sat 10 January 1920 (64 clubs). Individual ties carry their own printed dates in docs/data/facup_1919-20.csv."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1919-20.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Leicester City `leicester-fosse`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`. `west-stanley`, `castleford-town` and `thornycrofts-woolston` are minimal records added by R-564. Replays are rows R1R, R2R. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-30",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+        "notes": "Earliest dated league match in the results CSVs (club season pages, teams + score checked against the grid): Sat 30 August 1919; the Wikipedia page prints no first or last day. Placeholder rule."
+      },
+      "closes": {
+        "onOrBefore": "05-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+        "notes": "Last day: not printed; the date is the latest dated league match found (Sat 1 May 1920, placeholder)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+      ],
+      "notes": "R-564: both divisions on one calendar; Christmas Day 1919 (Thursday), Boxing Day and 1 January 1920 were match days (club season pages: Aston Villa v Chelsea 25 December), so no 12-25 bar. Easter 1920: Good Friday 2 April, Easter Monday 5 April and Tuesday 6 April were match days. Midweek stays Wednesday. The first season after the First World War. Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup",
+          "notes": "Extra preliminary round Sat 13 September 1919 (Wikipedia 1919-20 FA Cup calendar); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-24",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup",
+          "notes": "1919-20 FA Cup final: Aston Villa 1-0 Huddersfield Town after extra time, Stamford Bridge, London, Sat 24 April 1920 (50,018; Kirton 100). Semi-finals Sat 27 March 1920: Aston Villa 3-1 Chelsea at Bramall Lane, Huddersfield Town 2-1 Bristol City at Stamford Bridge."
+        },
+        "properFrom": "01-10",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "saturday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+        ],
+        "notes": "R-564: 1919-20: extra preliminary round Sat 13 Sep 1919, preliminary round 27 Sep, six qualifying rounds 11 Oct, 25 Oct, 8 Nov, 22 Nov, 6 Dec and 20 Dec 1919. Round 1 proper Sat 10 January 1920 (42 of the 44 League clubs + 12 sixth-round qualifiers + 10 Southern League clubs with byes), R2 Sat 31 Jan, R3 Sat 21 Feb, R4 Sat 6 Mar, semi-finals Sat 27 Mar 1920, final Sat 24 Apr 1920 at Stamford Bridge. Individual ties carry their own printed dates in docs/data/facup_1919-20.csv (the Darlington v The Wednesday tie and the Round 1 ties of Middlesbrough, Sunderland and Bradford City carry other days as printed). Dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-564: calendar rules of 1919-20 from the dates on the Wikipedia pages read and from dated club pages."
+  }
+}

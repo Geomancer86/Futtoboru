@@ -1,0 +1,113 @@
+"""GATE-GEN (ROADMAP D65): the generator's fill for unsourced values, shared by promote_season.py and pack_gate.py.
+
+Label (existing, no new schema): a man the generator made or completed carries `generated: true` on his person record
+(UI: `Provenance.madeUp`); a generated rating carries a `source` starting `generated` in the squad's `ratings`.
+Seeded and deterministic (same season and man give the same value); a sourced value is NEVER overwritten.
+"""
+from __future__ import annotations
+
+import random
+import re
+
+GENERATED = "generated"
+RATING_SOURCE = "generated D65: placeholder band (RAT-02)"
+BIRTH_NOTE = "Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
+MEN_TARGET = 11  # the L1/L2 gate: a squad is topped up to 11 men
+MIN_AGE, MAX_AGE = 20, 28
+TIERS = (2, 3)
+POSITION_SOURCE = "placeholder"  # the squad_position source the validator already knows for a generated slot
+
+
+def exact_birth(p: dict) -> bool:
+    b = p.get("born")
+    return isinstance(b, str) and len(b) == 10 and not b.endswith("-01-01")
+
+
+def is_generated(p: dict) -> bool:
+    return p.get("generated") is True or p.get("confidence") == GENERATED
+
+
+def birth_for(p: dict, season: str):
+    """A generated exact birth date for a man without one, else None (a sourced exact date is never replaced).
+    A real birth year (not the bare 1865 placeholder) is kept; only month and day are drawn."""
+    if exact_birth(p):
+        return None
+    rng = random.Random(f"gen_birth|{p.get('id')}|{season}")
+    b = str(p.get("born") or "")
+    m = re.match(r"^(\d{4})", b)
+    year = int(m.group(1)) if m and b[:4] != "1865" else int(season[:4]) - rng.randint(MIN_AGE, MAX_AGE)
+    month, day = rng.randint(1, 12), rng.randint(1, 28)
+    if (month, day) == (1, 1):
+        day = 2
+    return f"{year:04d}-{month:02d}-{day:02d}"
+
+
+def rating_for(pid: str, season: str) -> dict:
+    """A generated rating (band 2-3, the tier the game gives an unrated League man)."""
+    rng = random.Random(f"gen_rating|{pid}|{season}")
+    return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
+
+
+def topup_count(sourced: int, target: int = MEN_TARGET) -> int:
+    return max(0, target - sourced)
+
+
+def rating_is_generated(r: dict) -> bool:
+    return str((r or {}).get("source", "")).startswith(GENERATED)
+
+
+# --- D67: generated ground capacity -------------------------------------------------------------------------------
+# Label: a `capacityHistory` step (existing schema) with confidence `placeholder` and notes starting `generated`.
+# Order: a dated record attendance (capacity at least the record, rounded up), else stand figures, else an era baseline
+# by club size. Baselines are placeholder constants (D30). Seeded by ground and season; a sourced capacity is never replaced.
+CAP_NOTE = "generated D67 (tools/data/gen_fill.py): capacity not sourced for this season; replace when research finds it."
+CAP_BASELINE = {"small": 4000, "medium": 8000, "large": 15000}  # pre-1900 era baseline by club size (placeholder)
+CAP_ROUND = 500
+CAP_RECORD_MARGIN = (0.0, 0.25)  # a ground holds its record crowd plus a seeded 0-25 percent
+
+
+def _year(d):
+    m = re.match(r"^(\d{4})", str(d or ""))
+    return int(m.group(1)) if m else None
+
+
+def record_attendance(rows: list, ground: str, season: str, core_ground: dict | None = None):
+    """The largest record crowd of `ground` dated no later than the season's end year, from staged ground-history rows
+    (`recordGate`: [{crowd, date}]) and the core record (`recordGate: {attendance, date}`); None when none is dated."""
+    end = int(season[:4]) + 1
+    crowds = []
+    for r in rows:
+        if isinstance(r, dict) and r.get("ground") == ground:
+            for g in r.get("recordGate") or []:
+                y = _year(g.get("date")) if isinstance(g, dict) else None
+                if y and y <= end and isinstance(g.get("crowd"), (int, float)):
+                    crowds.append(int(g["crowd"]))
+    rg = (core_ground or {}).get("recordGate")
+    if isinstance(rg, dict) and isinstance(rg.get("attendance"), (int, float)) and (_year(rg.get("date")) or 9999) <= end:
+        crowds.append(int(rg["attendance"]))
+    return max(crowds) if crowds else None
+
+
+def stand_total(rows: list, ground: str, season: str):
+    """The sum of a row's `stands` figures (a list of numbers or a {name: number} map) for that ground and season."""
+    for r in rows:
+        if isinstance(r, dict) and r.get("ground") == ground and r.get("season") == season and r.get("stands"):
+            st = r["stands"]
+            vals = list(st.values()) if isinstance(st, dict) else list(st)
+            nums = [v for v in vals if isinstance(v, (int, float))]
+            if nums:
+                return int(sum(nums))
+    return None
+
+
+def capacity_for(ground: str, season: str, record=None, stands=None, size: str = "medium"):
+    """(capacity, basis) for a ground without a sourced capacity: basis is `record`, `stands` or `baseline`."""
+    rng = random.Random(f"gen_capacity|{ground}|{season}")
+    if record:
+        lo, hi = CAP_RECORD_MARGIN
+        raw, basis = record * (1 + rng.uniform(lo, hi)), "record"
+    elif stands:
+        raw, basis = stands, "stands"
+    else:
+        raw, basis = CAP_BASELINE.get(size, CAP_BASELINE["medium"]) * rng.uniform(0.8, 1.2), "baseline"
+    return -(-int(raw) // CAP_ROUND) * CAP_ROUND, basis  # rounded up: never below the record or the stands

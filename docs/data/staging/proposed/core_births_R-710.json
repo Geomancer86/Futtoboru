@@ -1,0 +1,22 @@
+[
+  {
+    "record": "core people johnny-hill-1860",
+    "field": "born",
+    "current": "1860",
+    "proposed": "1862-07-03",
+    "detail": "londonhearts page: Johnny Hill, born 3-Jul-1862 Plains; Queens Park 1888, Hearts 1891, sold to Airdrieonians 1-Jul-1893 (staged 1860 year-only replaced; age 30 in 1892-93)",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h00217.html"
+    ]
+  },
+  {
+    "record": "core people george-goodfellow-1865",
+    "field": "born",
+    "current": "1865",
+    "proposed": "1869-12-10",
+    "detail": "londonhearts page: George Goodfellow, born 10-Dec-1869 Scotland; Hearts 1889 to 1-Mar-1894",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h00242.html"
+    ]
+  }
+]

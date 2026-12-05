@@ -1,0 +1,24 @@
+[
+  {
+    "ground": "hyde-road",
+    "season": "1905-06",
+    "capacity": 40000,
+    "printed": "By 1904 the ground had developed into a 40,000-capacity venue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+    ],
+    "confidence": "medium",
+    "notes": "Manchester City (staged club ardwick). Chart caption: 'Hyde Road's capacity reached 40,000 by 1904'."
+  },
+  {
+    "ground": "st-james-park-newcastle",
+    "season": "1905-06",
+    "capacity": 60000,
+    "printed": "In 1905, a doubling of capacity to 60,000",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "medium",
+    "notes": "Page also prints 30,000 (standing) as the first official capacity in 1899."
+  }
+]

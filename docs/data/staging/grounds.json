@@ -81,12 +81,12 @@
     "id": "hyde-road",
     "name": "Hyde Road",
     "opened": 1887,
-    "capacity": 40000,
+    "capacity": null,
     "description": "Built for the club and opened 17 September 1887; home of Ardwick, then Manchester City, until 1923 (the main stand burnt down in 1920). The 40,000 capacity is the figure by 1904, not for 1891-92.",
     "sources": [
       "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
     ],
-    "notes": "R-07: the 40,000 capacity is a later-years figure: Wikipedia has the ground at 'less than 5,000' in 1887, a 1,000-seat stand in 1888 replaced in 1889 by a 1,500 pound Main Stand (capacity listed as 4,000, unclear if seated or total). Landlord the Manchester, Sheffield and Lincolnshire Railway; first lease seven months at 10 pounds, annual rent 500 pounds once the club was sole leaseholder (date not found). Official record 41,709 (1913). Capacity left unchanged pending a decision; for 1888-92 use about 5,000. Coordinates 53.4694, -2.2089. | R-80: Chesters Brewery paid for the first seating in 1888 for the sole alcohol rights; Main Stand (north) 1889 for 1,500 pounds; a stand bought for 1,500 pounds in 1898; 2,000 pounds of improvements gave stands on three sides and a 40,000 capacity by 1904 (so the staged 40,000 is a post-1904 figure, not 1888-92); 1910 roofing of the three open sides brought covered accommodation to 35,000. Official record 41,709 for a 1913 cup tie v Sunderland (believed much higher). The 500-pound rent belongs to the war years, no 1895-1914 rent given. | R-451: Wikipedia (Hyde Road): the ground was a rudimentary pitch with no changing rooms; Furniss and Chew negotiated a seven-month lease at 10 pounds from the Manchester, Sheffield and Lincolnshire Railway; 1,000-seat stand 1888 (Chesters Brewery, sole alcohol rights), Main Stand 1889 for 1,500 pounds (capacity 'most sources' 4,000, seated or total unclear); 600 pounds of improvements 1890; changing rooms 1896; stand bought for 1,500 pounds 1898. The page gives no capacity for any year between 1889 and 1904 (less than 5,000 in 1887, 40,000 by 1904), so the staged 40,000 stays a post-1904 figure. Earlier grounds of the club (St Mark's, West Gorton, Gorton AFC): ground-shared with Kirkmanshulme Cricket Club until turned out a year later, three wasteland pitches over four seasons, the fifth arrangement collapsed in 1887 when the Bulls Head Hotel landlord asked more rent; Clowes Street, Queens Road and Pink Bank Lane are not printed on the page."
+    "notes": "R-07: the 40,000 capacity is a later-years figure: Wikipedia has the ground at 'less than 5,000' in 1887, a 1,000-seat stand in 1888 replaced in 1889 by a 1,500 pound Main Stand (capacity listed as 4,000, unclear if seated or total). Landlord the Manchester, Sheffield and Lincolnshire Railway; first lease seven months at 10 pounds, annual rent 500 pounds once the club was sole leaseholder (date not found). Official record 41,709 (1913). Capacity left unchanged pending a decision; for 1888-92 use about 5,000. Coordinates 53.4694, -2.2089. | R-80: Chesters Brewery paid for the first seating in 1888 for the sole alcohol rights; Main Stand (north) 1889 for 1,500 pounds; a stand bought for 1,500 pounds in 1898; 2,000 pounds of improvements gave stands on three sides and a 40,000 capacity by 1904 (so the staged 40,000 is a post-1904 figure, not 1888-92); 1910 roofing of the three open sides brought covered accommodation to 35,000. Official record 41,709 for a 1913 cup tie v Sunderland (believed much higher). The 500-pound rent belongs to the war years, no 1895-1914 rent given. | R-451: Wikipedia (Hyde Road): the ground was a rudimentary pitch with no changing rooms; Furniss and Chew negotiated a seven-month lease at 10 pounds from the Manchester, Sheffield and Lincolnshire Railway; 1,000-seat stand 1888 (Chesters Brewery, sole alcohol rights), Main Stand 1889 for 1,500 pounds (capacity 'most sources' 4,000, seated or total unclear); 600 pounds of improvements 1890; changing rooms 1896; stand bought for 1,500 pounds 1898. The page gives no capacity for any year between 1889 and 1904 (less than 5,000 in 1887, 40,000 by 1904), so the staged 40,000 stays a post-1904 figure. Earlier grounds of the club (St Mark's, West Gorton, Gorton AFC): ground-shared with Kirkmanshulme Cricket Club until turned out a year later, three wasteland pitches over four seasons, the fifth arrangement collapsed in 1887 when the Bulls Head Hotel landlord asked more rent; Clowes Street, Queens Road and Pink Bank Lane are not printed on the page. | R-709: the 40,000 capacity is dated 1904 (page: 40,000 by 1904 after 2,000 pounds of improvements); moved out of `capacity` (set to null) so no season before 1904 shows it. The only earlier figures: under 5,000 (1887), about 4,000 after the 1889 Main Stand (most sources; seated or total unclear, year-level)."
   },
   {
     "id": "john-o-gaunts",
@@ -800,9 +800,11 @@
     "name": "Athletic Ground, Cobridge",
     "description": "Burslem Port Vale's home ground in 1892-93 (Wikipedia: Athletic Ground, Cobridge), their first League season. Highest home crowd 2,000 (v Darwen, 1 October 1892), lowest 500 (v Grimsby, 17 February 1893).",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)"
     ],
-    "notes": "Opening year, capacity, landlord and rent not on the page fetched. Staged moorland-road-burslem was the club's ground from 1884 (R-08); when the move happened is not established here."
+    "notes": "Opening year, capacity, landlord and rent not on the page fetched. Staged moorland-road-burslem was the club's ground from 1884 (R-08); when the move happened is not established here.",
+    "opened": 1886
   },
   {
     "id": "fallowfield-stadium",
@@ -27615,5 +27617,175 @@
       "https://en.wikipedia.org/wiki/Shepherd%27s_Bush_F.C."
     ],
     "notes": "R-407: ground name, opening and capacity not printed beyond the Green."
+  },
+  {
+    "id": "west-bromwich-road-walsall",
+    "name": "West Bromwich Road (Walsall)",
+    "opened": 1893,
+    "capacity": 4500,
+    "description": "Walsall's ground from 1893 to 1896, opened after local residents complained about matches at the Chuckery; capacity just over 4,500. The club then moved to Fellows Park (the page gives 1895 and 1896 for the move).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "R-703: read through the fetch tool (a small model summarised the page): unverified. Month of opening, ownership and rent not printed. Chuckery (chuckery-ground, core) was used until 1893; fellows-park-walsall is staged."
+  },
+  {
+    "id": "kingsway-bishop-auckland",
+    "name": "Kingsway",
+    "description": "Bishop Auckland's ground, shared with the town's cricket club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+    ],
+    "notes": "R-706: Wikipedia: 'Between the years of 1892 and 2002 Bishop Auckland played their home matches at Kingsway', shared with the cricket club. Capacity and opening not read."
+  },
+  {
+    "id": "chesnut-grove-darlington",
+    "name": "Chesnut Grove",
+    "description": "Darlington St Augustine's ground, off Chesnut Street.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darlington_St_Augustine%27s_F.C."
+    ],
+    "notes": "R-706: Wikipedia: 'The club's ground was Chesnut Grove, off Chesnut Street'; undated on the page. Capacity not read."
+  },
+  {
+    "id": "cow-gap-lane-south-shore",
+    "name": "Cow Gap Lane",
+    "description": "South Shore's ground in the South Shore area of Blackpool.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore_F.C."
+    ],
+    "notes": "R-706: Wikipedia: the club moved to a ground at Cow Gap Lane in 1885. Capacity not read."
+  },
+  {
+    "id": "copse-ground-fleetwood",
+    "name": "The Copse",
+    "description": "Fleetwood Rangers' ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood_Rangers_F.C."
+    ],
+    "notes": "R-706: Wikipedia names the 'Copse Ground'; undated; the page does not say outright that it is in Fleetwood. Capacity not read."
+  },
+  {
+    "id": "harlaxton-road-grantham",
+    "name": "Harlaxton Road",
+    "description": "Grantham Rovers' ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grantham_Rovers_F.C."
+    ],
+    "notes": "R-706: Wikipedia: 'The club played on the Harlaxton Road'; undated. Capacity not read."
+  },
+  {
+    "id": "recreation-ground-long-eaton",
+    "name": "Recreation Ground (Long Eaton)",
+    "description": "Long Eaton Rangers' ground from the club's opening in 1885.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "notes": "R-706: Wikipedia: the Recreation Ground in Long Eaton, used from the opening in 1885. Capacity not read."
+  },
+  {
+    "id": "caversham-cricket-ground-reading",
+    "name": "Caversham Cricket Ground",
+    "description": "Reading's ground 1889-1896, before Elm Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "notes": "R-706: Wikipedia: Reading played at Caversham Cricket Ground between 1889 and 1896; the first match at Elm Park was 5 September 1896. Capacity not read."
+  },
+  {
+    "id": "park-avenue-bradford",
+    "name": "Park Avenue",
+    "description": "Park Avenue, home of bradford-park-avenue (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "notes": "R-760 (unverified): club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973 Opened year as printed on the ground page infobox.",
+    "opened": 1872
+  },
+  {
+    "id": "belle-vue-doncaster",
+    "name": "Belle Vue",
+    "description": "Belle Vue, home of doncaster-rovers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "notes": "R-760 (unverified): Doncaster Rovers (1922-2006) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1922
+  },
+  {
+    "id": "gresty-road",
+    "name": "Gresty Road",
+    "description": "Gresty Road, home of crewe-alexandra (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "notes": "R-760 (unverified): Crewe Alexandra F.C. (1906-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1906
+  },
+  {
+    "id": "holiday-park-durham",
+    "name": "Holiday Park",
+    "description": "Holiday Park, home of durham-city (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-760 (unverified): \"relocated here [Holiday Park] in 1923\"; end year not printed before the next ground after the club was reformed Opened year not printed on the page read."
+  },
+  {
+    "id": "county-ground-swindon",
+    "name": "County Ground",
+    "description": "County Ground, home of swindon-town (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "notes": "R-760 (unverified): \"home to Swindon Town Football Club since 1896\" Opened year as printed on the ground page infobox.",
+    "opened": 1892
+  },
+  {
+    "id": "vicarage-road",
+    "name": "Vicarage Road",
+    "description": "Vicarage Road, home of watford (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "notes": "R-760 (unverified): Watford (1922-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1921
+  },
+  {
+    "id": "loftus-road",
+    "name": "Loftus Road",
+    "description": "Loftus Road, home of queens-park-rangers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "notes": "R-760 (unverified): Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1904
+  },
+  {
+    "id": "the-kursaal-southend",
+    "name": "The Kursaal",
+    "description": "The Kursaal, home of southend-united (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C."
+    ],
+    "notes": "R-760 (unverified): after the war Roots Hall was unusable so Southend moved to \"The Kursaal\"; moved from the Kursaal to the Southend Stadium in May 1934; no exact start year printed Opened year not printed on the page read."
+  },
+  {
+    "id": "athletic-ground-loughborough",
+    "name": "Athletic Ground (Loughborough)",
+    "description": "Athletic Ground (Loughborough), home of loughborough (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "R-760 (unverified): infobox names the Athletic Ground (Loughborough); page prints no years Opened year not printed on the page read."
+  },
+  {
+    "id": "old-recreation-ground-hanley",
+    "name": "Old Recreation Ground",
+    "description": "Old Recreation Ground, home of burslem-port-vale (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read."
   }
 ]

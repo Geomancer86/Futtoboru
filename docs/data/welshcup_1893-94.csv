@@ -1,25 +1,25 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R1,1893-10-28,bangor,flint,1,2,,Bangor,https://www.rsssf.org/tablesw/wal1894.html;Division 1
-R1,1893-10-28,holywell,portmadoc,3,4,,Holywell,https://www.rsssf.org/tablesw/wal1894.html;Division 1; aet
-R1,,rhos,brymbo-institute,2,5,,,https://www.rsssf.org/tablesw/wal1894.html;Division 2
-R1,,rhostyllen-victoria,westminster-rovers,0,3,,,https://www.rsssf.org/tablesw/wal1894.html;Division 2
-R1,1893-10-28,newtown,whitchurch-1892,4,1,,Newtown,https://www.rsssf.org/tablesw/wal1894.html;Division 3
-R1,1893-10-28,market-drayton,ironbridge,2,1,,,https://www.rsssf.org/tablesw/wal1894.html;Division 4; Market Drayton disqualified for using an ineligible player; Ironbridge advanced
-R1,1893-10-28,shrewsbury-town,wellington-st-georges,6,1,,,https://www.rsssf.org/tablesw/wal1894.html;Division 4 (printed Shreswbury Town)
-R1,1893-10-28,mountain-ash,cardiff,0,4,,Mountain Ash,https://www.rsssf.org/tablesw/wal1894.html;Division 4
-R2,,flint,portmadoc,,,,,https://www.rsssf.org/tablesw/wal1894.html;Division 1; walkover Portmadoc scratched
-R2,,westminster-rovers,brymbo-institute,3,2,,,https://www.rsssf.org/tablesw/wal1894.html;Division 2
-R2,1893-11-18,newtown,llanidloes,4,1,,Newtown,https://www.rsssf.org/tablesw/wal1894.html;Division 3
-R2,1893-11-18,oswestry-united,aberystwyth-town,7,2,,Oswestry,https://www.rsssf.org/tablesw/wal1894.html;Division 3
-R2,,shrewsbury-town,wellington-town-1892,,,,,https://www.rsssf.org/tablesw/wal1894.html;Division 4; walkover Wellington Town scratched
-R2,1893-11-25,ironbridge,cardiff,4,1,,Ironbridge,https://www.rsssf.org/tablesw/wal1894.html;Division 4
-R3,1893-12-09,oswestry-united,newtown,2,2,,Oswestry,"https://www.rsssf.org/tablesw/wal1894.html;Division 3; aet, only 15 minutes of extra time played due to darkness"
-R3,1893-12-09,ironbridge,shrewsbury-town,1,4,,Ironbridge,https://www.rsssf.org/tablesw/wal1894.html;Division 4
-R3r,1894-01-01,newtown,oswestry-united,0,2,,Newtown,https://www.rsssf.org/tablesw/wal1894.html;Division 3
+R1,1893-10-28,bangor,flint,1,2,,Bangor,https://www.rsssf.org/tablesw/wal1894.html
+R1,1893-10-28,holywell,portmadoc,3,4,,Holywell,https://www.rsssf.org/tablesw/wal1894.html;after extra time
+R1,,rhos,brymbo-institute,2,5,,,https://www.rsssf.org/tablesw/wal1894.html
+R1,,rhostyllen-victoria,westminster-rovers,0,3,,,https://www.rsssf.org/tablesw/wal1894.html
+R1,1893-10-28,newtown,whitchurch-1892,4,1,,Newtown,https://www.rsssf.org/tablesw/wal1894.html
+R1,1893-10-28,market-drayton,ironbridge,2,1,,,https://www.rsssf.org/tablesw/wal1894.html;Market Drayton disqualified for an ineligible player; Ironbridge advanced
+R1,1893-10-28,shrewsbury-town,wellington-st-georges,6,1,,,https://www.rsssf.org/tablesw/wal1894.html
+R1,1893-10-28,mountain-ash,cardiff,0,4,,Mountain Ash,https://www.rsssf.org/tablesw/wal1894.html
+R2,,flint,portmadoc,,,,,https://www.rsssf.org/tablesw/wal1894.html;walkover Portmadoc scratched
+R2,,westminster-rovers,brymbo-institute,3,2,,,https://www.rsssf.org/tablesw/wal1894.html
+R2,1893-11-18,newtown,llanidloes,4,1,,Newtown,https://www.rsssf.org/tablesw/wal1894.html
+R2,1893-11-18,oswestry-united,aberystwyth-town,7,2,,Oswestry,https://www.rsssf.org/tablesw/wal1894.html
+R2,,shrewsbury-town,wellington-town-1892,,,,,https://www.rsssf.org/tablesw/wal1894.html;walkover Wellington Town scratched
+R2,1893-11-25,ironbridge,cardiff,4,1,,Ironbridge,https://www.rsssf.org/tablesw/wal1894.html
+R3,1893-12-09,oswestry-united,newtown,2,2,,Oswestry,https://www.rsssf.org/tablesw/wal1894.html;after extra time; only 15 minutes played because of darkness
+R3,1893-12-09,ironbridge,shrewsbury-town,1,4,,Ironbridge,https://www.rsssf.org/tablesw/wal1894.html
+R3r,1894-01-01,newtown,oswestry-united,0,2,,Newtown,https://www.rsssf.org/tablesw/wal1894.html
 R4,1894-01-06,druids,westminster-rovers,3,4,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1894.html
 R4,1894-01-06,wrexham,flint,6,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1894.html
 R4,1894-01-20,chirk,llandudno-swifts,3,2,,Chirk,https://www.rsssf.org/tablesw/wal1894.html
 R4,1894-01-20,oswestry-united,shrewsbury-town,2,0,,Oswestry,https://www.rsssf.org/tablesw/wal1894.html
 SF,1894-02-17,wrexham,westminster-rovers,3,5,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1894.html
 SF,1894-03-03,chirk,oswestry-united,2,1,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1894.html
-F,1894-03-26,chirk,westminster-rovers,2,0,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1894.html;Easter Monday
+F,1894-03-26,chirk,westminster-rovers,2,0,3000,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1894.html;Easter Monday; crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals

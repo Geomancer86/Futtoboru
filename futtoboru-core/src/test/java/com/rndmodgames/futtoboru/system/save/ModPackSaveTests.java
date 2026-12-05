@@ -43,7 +43,7 @@ class ModPackSaveTests extends BaseTest {
         assertNotNull(modClub, "the mod's club is in the database");
         assertEquals(11, modClub.getPlayers().size());
         assertEquals("Fixture Lane", modClub.getStadium().getName());
-        assertTrue(CalendarRules.declares(1893), "the mod season's calendar applies");
+        assertTrue(CalendarRules.declares(1894), "the mod season's calendar applies"); // PACK-92: fixture on 1894-95
 
         SaveGame game = NewGameFixture.newGameInSession(application);
         assertTrue(game.getAllClubs().stream().anyMatch(c -> ModPacks.CLUB.equals(c.getDataId())),

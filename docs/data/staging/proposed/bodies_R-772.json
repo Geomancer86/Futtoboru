@@ -1,0 +1,48 @@
+[
+  {
+    "id": "argentine-association-football-league",
+    "name": "Argentine Association Football League",
+    "founded": "1893-02-21",
+    "dissolved": null,
+    "parents": [],
+    "seats": "Founding clubs (names as printed): Quilmes Rovers, Buenos Aires Railway, Buenos Aires English High School Athletic, Lomas Athletic, Flores Athletic. Seat counts and votes not printed: null.",
+    "majorityRule": "Not printed: null.",
+    "meetings": "Founding meeting 21 February 1893 (es Wikipedia infobox); headquarters Venezuela 1230, Buenos Aires, where the bases of the championship were agreed. Later meeting dates not read: null.",
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1893-04-23",
+        "to": null,
+        "text": "Ran the 1893 championship of five clubs, each to play the others three times (the third round was scratched by the association on 25 August 1893, RSSSF).",
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1893.html",
+          "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "season": "1893",
+        "members": [
+          "Lomas Athletic",
+          "Flores Athletic",
+          "Quilmes Rovers",
+          "Buenos Aires English High School",
+          "Buenos Aires and Rosario Railway"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1893.html",
+          "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "note": "names as printed, not club ids"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+    ],
+    "notes": "Alexander Watson Hutton is named founder and first president (es Wikipedia); en Wikipedia says the AFA was established that year by him. The es page gives the name 'Asociacion del Football Argentino' from 1934 and the definitive name from 1946 in the lead, but 10 October 1939 in its succession table (conflict, not resolved). Staged era events already hold the 1891 league (7 March 1891) and the 1893 refounding; no authority is in core, so no core id."
+  }
+]

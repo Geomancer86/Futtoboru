@@ -12,7 +12,7 @@
       "willie-michael-1865",
       "tom-chambers-1865",
       "bob-mclaren-1865",
-      "alexander-king-1865",
+      "alexander-king-darwen-1871",
       "johnny-walker-1865",
       "thomas-keir-1865-2",
       "william-crawford-1865",
@@ -87,7 +87,7 @@
       "james-russell-1865",
       "thomas-robertson-1865",
       "robert-laing-1865-2",
-      "robert-j-smellie-1865-2",
+      "robert-smellie-1867",
       "isaac-wark-1865",
       "william-muirhead-1865",
       "robert-peden-1865"
@@ -110,9 +110,21 @@
       "george-farquhar-hurry-1865",
       "andrew-campbell-brown-1865",
       "michael-murray-1865-3",
-      "james-milliken-1865"
+      "james-milliken-1865",
+      "david-bell-1865",
+      "david-brown-st-mirren-1865",
+      "george-cooke-st-mirren-1865",
+      "john-douglas-1865",
+      "william-finlay-st-mirren-1865",
+      "thomas-ghee-st-mirren-1865",
+      "john-hunter-1865",
+      "charlie-hurry-st-mirren-1865",
+      "hugh-morgan-1865",
+      "johnny-mullen-st-mirren-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189510261.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189510261.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1895-96/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "clyde",
@@ -151,7 +163,7 @@
       "david-mitchell-1866",
       "hugh-mccreadie-1874",
       "matthew-dickie-1865",
-      "davie-crawford-1865",
+      "david-crawford-1865",
       "john-pray-1865",
       "andrew-mccreadie-1863",
       "peter-mcintyre-1865",
@@ -159,12 +171,14 @@
       "alex-mathie-1865",
       "david-boyd-1865",
       "john-mcleod-1866",
-      "david-crawford-1865",
       "robert-burns-1865-2",
       "james-yuille-1865",
-      "james-mcallan-1865"
+      "james-mcallan-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189605021.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189605021.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "third-lanark",
@@ -241,7 +255,6 @@
       "walter-cowan-1865",
       "donald-gow-1868",
       "harry-johnston-1865",
-      "john-campbell-1865-3",
       "jimmy-hartley-1876"
     ],
     "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189604181.html R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-hartley-1876: infobox: Dumbarton 1894-95, Sunderland 1895-96",
@@ -271,9 +284,23 @@
       "david-thomas-mcdonald-1865",
       "alexander-lowson-keillor-1865",
       "george-reid-1865",
-      "william-thomson-1865"
+      "william-thomson-1865",
+      "alex-black-dundee-1865",
+      "bill-coventry-dundee-1865",
+      "charles-james-craig-1865",
+      "charles-dickson-1865",
+      "frank-ferrier-dundee-1865",
+      "willie-ford-dundee-1865",
+      "alexander-gilligan-1865",
+      "tom-lonie-dundee-1865",
+      "john-low-dundee-1865",
+      "george-philip-1865",
+      "william-richardson-1865",
+      "wilf-toman-dundee-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "dumbarton",
@@ -289,9 +316,21 @@
       "john-gillan-1865",
       "william-nash-1865",
       "hugh-mcilhany-1865",
-      "samuel-woods-1865"
+      "samuel-woods-1865",
+      "robert-colquhoun-dumbarton-1865",
+      "john-mcnicol-dumbarton-1865",
+      "henry-mitchell-dumbarton-1865",
+      "robert-hendry-dumbarton-1865",
+      "james-gracie-1865",
+      "james-hartley-1865",
+      "henry-malloy-dumbarton-1865",
+      "thomas-reid-dumbarton-1865",
+      "albert-saunderson-dumbarton-1865",
+      "hugh-weir-dumbarton-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189602151.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189602151.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "leith-athletic",
@@ -334,7 +373,7 @@
     "players": [
       "jack-hillman-1871",
       "jimmy-adams-1864",
-      "smart-arridge-1865",
+      "smart-arridge-1872",
       "hugh-goldie-1865-3",
       "dickie-boyle-1869",
       "jack-elliott-1865",
@@ -357,7 +396,6 @@
       "alf-schofield-1865",
       "john-tait-robertson-1877",
       "james-adams-1864",
-      "jack-bell-1869",
       "bob-kelso-1865",
       "william-stewart-1867"
     ],
@@ -389,7 +427,6 @@
       "fred-spiksley-1870",
       "archie-brash-1873",
       "bill-gooing-1874",
-      "alec-brady-1865-3",
       "bob-ferrier-1874",
       "lawrence-bell-1875",
       "albert-mumford-1865"
@@ -453,7 +490,7 @@
       "harry-bradshaw-1873",
       "ben-bull-1865",
       "thomas-cleghorn-1865",
-      "john-curran-1865",
+      "john-curran-liverpool-1864",
       "billy-dunlop-1865-2",
       "fred-geary-1868",
       "archie-goldie-1865",
@@ -461,7 +498,7 @@
       "johnny-holmes-1865",
       "bill-keech-1865",
       "john-mccartney-1865",
-      "john-mclean-1865",
+      "john-mclean-liverpool-1872",
       "joe-mcque-1873",
       "matthew-mcqueen-1865",
       "malcolm-mcvean-1871",
@@ -511,7 +548,7 @@
       "robert-mcdermid-1865-3",
       "john-warburton-1865-2",
       "george-adams-1865",
-      "andy-aitken-1865",
+      "andy-aitken-1877",
       "jack-carr-1865",
       "william-miller-1865",
       "james-collins-1865-3",
@@ -612,7 +649,7 @@
       "billy-ollis-1871",
       "jim-roach-1865",
       "jack-jones-1865",
-      "alex-leake-1865",
+      "alex-leake-1871",
       "bill-meates-1865",
       "thomas-farnall-1865",
       "jack-hallam-1865",
@@ -654,8 +691,8 @@
       "john-aitken-1865",
       "joe-cassidy-1872",
       "walter-cartwright-1865",
-      "john-clarkin-1865-2",
-      "bob-donaldson-1865",
+      "john-clarkin-1865",
+      "bob-donaldson-1868",
       "jimmy-collinson-1865",
       "john-dow-1865",
       "william-kennedy-1865-2",
@@ -664,7 +701,6 @@
       "dick-smith-1865",
       "robert-stephenson-1865",
       "james-vance-1865",
-      "bob-donaldson-1868",
       "fred-erentz-1865"
     ],
     "notes": "R-60: the 13 goalscorers named in the season page's match tables (no squad table; secretary A. H. Albut; Second Division 6th on 33 points): not a full squad. Reused ids: joe-cassidy-1872, john-clarkin-1865-2, bob-donaldson-1865, john-dow-1865, james-mcnaught-1870, dick-smith-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
@@ -685,7 +721,6 @@
       "harry-wood-1868",
       "david-black-1865-2",
       "william-rose-1861",
-      "harry-wood-1865",
       "ted-pheasant-1877",
       "walter-bunch-1865"
     ],
@@ -708,7 +743,7 @@
       "jack-barrett-1874",
       "tom-cain-1874",
       "walter-cox-1865-3",
-      "jimmy-dale-1869",
+      "jimmy-dale-1865",
       "jack-farrell-1865-2",
       "david-hamer-southampton-1865",
       "john-hodgkinson-1871",
@@ -803,8 +838,8 @@
       "jack-devey-1866",
       "john-cowan-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-crabtree-1871: text: in 1895; no month | john-campbell-1872: summer of 1895; no month",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-crabtree-1871: text: in 1895; no month | john-campbell-1872: summer of 1895; no month Ground source: https://en.wikipedia.org/wiki/Wellington_Road,_Perry_Barr",
+    "ground": "wellington-road",
     "moves": [
       {
         "person": "jimmy-crabtree-1871",
@@ -838,7 +873,8 @@
       "tom-brandon-1867",
       "thomas-cleghorn-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "bolton-wanderers",
@@ -851,9 +887,13 @@
       "robert-davies-1876",
       "jim-cassidy-1865",
       "jocky-wright-1865",
-      "john-somerville-1865"
+      "john-somerville-1865",
+      "william-joyce-1877",
+      "robert-neilson-brown-1870",
+      "alexander-patterson-gilligan-1872"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Joyce 1894-1897, R. N. Brown 1895-1902, A. P. Gilligan 1895-1900 at Bolton Wanderers. Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "burnley",
@@ -862,7 +902,7 @@
       "jimmy-hill-1865",
       "david-haddow-1869",
       "charlie-mceleny-1873",
-      "archie-livingstone-1872-2",
+      "archie-livingstone-1872",
       "walter-place-1865",
       "jerry-reynolds-1867",
       "jimmy-davidson-1873",
@@ -878,7 +918,8 @@
       "william-tattersall-burnley-1865",
       "willie-tatham-burnley-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "bury",
@@ -889,9 +930,14 @@
       "alexander-barbour-1862",
       "fred-nidd-1869",
       "george-ross-1865",
-      "jack-pray-1872"
+      "jack-pray-1872",
+      "harry-millar-1873",
+      "bernard-james-lee-1873",
+      "billy-barbour-1865",
+      "frederick-marginson-collinson-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Millar 1894-1898, B. J. Lee 1894-1896, W. Barbour 1894-1898, F. M. Collinson 1895-1896 at Bury. Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "darwen",
@@ -902,9 +948,13 @@
       "don-lees-1873",
       "harry-tyrer-1868",
       "james-haddow-1872",
-      "john-leach-1866"
+      "john-leach-1866",
+      "michael-mcavoy-1865",
+      "fergus-hunt-darwen-1876",
+      "henry-briggs-1865",
+      "alan-maxwell-darwen-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. don-lees-1873: infobox 1894-95 Lincoln, 1895-96 Darwen (Barnsley St Peter's listed between without years)",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. don-lees-1873: infobox 1894-95 Lincoln, 1895-96 Darwen (Barnsley St Peter's listed between without years) R-766: Wikipedia infobox rows McAvoy 1891-1896 and Hunt 1895-1897 at Darwen. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4538. Reused a staged id only where the exact name is unique and staged at this club.",
     "moves": [
       {
         "person": "don-lees-1873",
@@ -930,7 +980,8 @@
       "john-cox-1870",
       "johnny-mcmillan-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "gainsborough-trinity",
@@ -949,11 +1000,18 @@
     "players": [
       "tommy-mccairns-1873",
       "harry-fletcher-1865",
-      "jimmy-whitehouse-1865-2",
+      "james-whitehouse-1865",
       "billy-lindsay-1865",
-      "stuart-munn-1865"
+      "stuart-munn-1865",
+      "tom-frith-1866",
+      "sandy-higgins-1865",
+      "john-bell-grimsby-town-1865",
+      "tom-pratt-grimsby-town-1865",
+      "bob-gray-1865",
+      "felix-davis-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4518, https://www.lfchistory.net/games/4537. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "abbey-park"
   },
   {
     "club": "leicester-fosse",
@@ -963,9 +1021,12 @@
       "david-skea-1871",
       "harry-bailey-1865",
       "harry-davy-1872",
-      "james-thraves-1869"
+      "james-thraves-1869",
+      "harry-trainer-1865",
+      "william-mcarthur-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Trainer 1895-1897 and McArthur 1894-1896 at Leicester Fosse. Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "lincoln-city",
@@ -984,9 +1045,12 @@
       "geordie-neave-lincoln-city-1865",
       "billie-gillespie-1865",
       "mick-richardson-1874",
-      "slotch-shaw-1865"
+      "slotch-shaw-1865",
+      "john-burke-1865",
+      "fred-shearman-1865",
+      "jimmy-frettingham-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4521. Reused a staged id only where the exact name is unique and staged at this club."
   },
   {
     "club": "nottingham-forest",
@@ -998,15 +1062,19 @@
       "john-mcpherson-1863",
       "albert-carnelly-1865",
       "tom-mcinnes-1873",
-      "fred-forman-1873"
+      "fred-forman-1873",
+      "peter-mccracken-1869",
+      "james-iremonger-1865",
+      "neil-kerr-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows McCracken 1892-1899, Iremonger 1895-1910, Kerr 1895-1896 at Nottingham Forest. Ground source: https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)",
+    "ground": "town-ground-nottingham"
   },
   {
     "club": "notts-county",
     "players": [
       "charlie-bramley-1865",
-      "charlie-richards-1865-2",
+      "charlie-richards-1875",
       "david-russell-1862",
       "jack-hendry-1865",
       "jack-chadburn-1873",
@@ -1014,10 +1082,12 @@
       "elijah-allsopp-1865",
       "robert-crone-1870",
       "john-allan-1872",
-      "david-calderhead-1864"
+      "david-calderhead-1864",
+      "neil-mccallum-1868",
+      "walter-bull-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary R-766: Wikipedia infobox rows McCallum 1895-1896 and Bull 1894-1904 at Notts County. Ground source: https://en.wikipedia.org/wiki/Trent_Bridge",
+    "ground": "trent-bridge",
     "moves": [
       {
         "person": "robert-crone-1870",
@@ -1041,13 +1111,14 @@
       "bob-holmes-1867",
       "sandy-tait-1873"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
     "players": [
       "caesar-jenkyns-1866",
-      "gavin-crawford-1867",
+      "gavin-crawford-1865",
       "joe-powell-1870",
       "charles-ambler-1868",
       "charlie-hare-1865-2",
@@ -1058,8 +1129,8 @@
       "robert-buchanan-1867",
       "samuel-mills-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: released March 1895, moved to London April 1895",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: released March 1895, moved to London April 1895 Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead",
     "moves": [
       {
         "person": "caesar-jenkyns-1866",
@@ -1078,7 +1149,7 @@
       "jimmy-yates-1865-2",
       "george-waller-1864",
       "william-ross-1874",
-      "rab-howell-1869",
+      "rab-howell-1865",
       "alf-spouncer-1877",
       "frank-gamble-1871",
       "arthur-watson-1865",
@@ -1093,8 +1164,8 @@
       "william-egan-1872",
       "michael-whitham-1867"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-egan-1872: text: joined in November (1895); article names Thomas William Egan PM: Egan moves removed — article is Thomas William Egan, staged man is William Egan; club path alone does not decide identity.",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-egan-1872: text: joined in November (1895); article names Thomas William Egan PM: Egan moves removed — article is Thomas William Egan, staged man is William Egan; club path alone does not decide identity. Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane",
     "moves": []
   },
   {
@@ -1118,9 +1189,14 @@
       "tom-hutchinson-1872",
       "tommy-green-1873",
       "billy-bassett-1869",
-      "roddy-mcleod-1865"
+      "roddy-mcleod-1865",
+      "jack-horton-1865",
+      "tom-higgins-1874",
+      "jack-taggart-1872",
+      "albert-flewitt-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4859. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Stoney_Lane",
+    "ground": "stoney-lane"
   },
   {
     "club": "burton-swifts",
@@ -1128,22 +1204,32 @@
       "peter-campbell-1865",
       "arthur-chadwick-1865-2",
       "richard-gray-1877",
-      "billy-may-1865"
+      "billy-may-1865",
+      "bob-crone-1865",
+      "john-west-burton-swifts-1865",
+      "joseph-dewey-1865",
+      "charlie-willett-1865",
+      "samuel-jones-burton-swifts-1865",
+      "jock-sorley-burton-swifts-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4524, https://www.lfchistory.net/games/4536. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "burton-wanderers",
     "players": [
-      "adrian-capes-1865-2",
+      "adrian-capes-1873",
       "billy-draycott-1865",
       "bob-brown-1869",
       "tommy-arkesden-1878",
       "will-devey-1866",
       "arthur-archer-1865",
-      "frank-smallman-1865"
+      "frank-smallman-1865",
+      "charlie-watts-1865",
+      "ben-garfield-1871",
+      "norman-brettle-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4529, https://www.lfchistory.net/games/4542. Reused a staged id only where the exact name is unique and staged at this club."
   },
   {
     "club": "crewe-alexandra",
@@ -1151,15 +1237,24 @@
       "harry-stafford-1869",
       "billy-bennett-1872",
       "owen-jones-1871",
-      "fred-latham-1865"
+      "fred-latham-1865",
+      "arthur-brookfield-1865",
+      "alfred-cope-1865",
+      "harry-simpson-1865",
+      "solomon-riley-1865",
+      "emmanuel-burgoyne-1865",
+      "william-robson-crewe-alexandra-1865",
+      "william-tuxford-1865",
+      "george-batho-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox row Brookfield 1895-1900 Crewe Alexandra. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4523, https://www.lfchistory.net/games/4543. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "ground": "alexandra-recreation-ground"
   },
   {
     "club": "loughborough",
     "players": [
       "william-mellor-loughborough-1865",
-      "george-swift-1865",
+      "george-swift-1870",
       "hugh-monteith-1865",
       "jock-hamilton-1872",
       "james-logan-1865",
@@ -1178,8 +1273,17 @@
   {
     "club": "rotherham-town",
     "players": [
-      "arthur-mccabe-1865-2"
+      "arthur-mccabe-1865-2",
+      "william-longden-1866",
+      "arthur-wharton-1865",
+      "john-webster-rotherham-town-1865",
+      "thomas-porteous-1865",
+      "dave-porteous-1865",
+      "william-bryant-1865",
+      "johnny-mccormick-1865",
+      "fred-widdowson-1865",
+      "william-mathieson-rotherham-town-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox rows Longden 1893-1896, Wharton 1895-1896, Webster 1895-1896 at Rotherham Town. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4527, https://www.lfchistory.net/games/4535. Reused a staged id only where the exact name is unique and staged at this club."
   }
 ]

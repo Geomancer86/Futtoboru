@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1929-30,1,burslem-port-vale,42,30,7,5,103,37,67,champions; promoted,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,2,stockport-county,42,28,7,7,106,44,63,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,3,darlington,42,22,6,14,108,73,50,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,4,chesterfield-fc,42,22,6,14,76,56,50,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,5,lincoln-city,42,17,14,11,83,61,48,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,6,york-city,42,15,16,11,77,64,46,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,7,south-shields,42,18,10,14,77,74,46,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,8,hartlepools-united,42,17,11,14,81,74,45,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,9,southport-central,42,15,13,14,81,74,43,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,10,rochdale,42,18,7,17,89,91,43,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,11,crewe-alexandra,42,17,8,17,82,71,42,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,12,tranmere-rovers,42,16,9,17,83,86,41,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,13,new-brighton,42,16,8,18,69,79,40,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,14,doncaster-rovers,42,15,9,18,62,69,39,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,15,carlisle-united,42,16,7,19,90,101,39,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,16,accrington-stanley,42,14,9,19,84,81,37,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,17,wrexham,42,13,8,21,67,88,34,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,18,wigan-borough,42,13,7,22,60,88,33,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,19,nelson,42,13,7,22,51,80,33,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,20,rotherham-united,42,11,8,23,67,113,30,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,21,halifax-town,42,10,8,24,44,79,28,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,22,barrow,42,11,5,26,41,98,27,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League

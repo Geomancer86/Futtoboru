@@ -1,22 +1,22 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,,strabane,royal-inniskilling-fusiliers,1,4,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
-R1,,st-columbs-hall-celtic,royal-west-kent-regiment,1,3,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
+R1,,st-columbs-hall-celtic,2nd-west-kent-regiment,1,3,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R1,,st-columbs-court,bright-stars,3,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R1,,north-end,limavady,,,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup;walkover advanced: North End (bold in source)
-R1,,scots-guards-2nd-battalion,sherwood-foresters,5,2,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
-R1,,hibernians-dublin,bohemians,1,6,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
+R1,,2nd-scots-guards,sherwood-foresters-belfast,5,2,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
+R1,,hibernians-1895,bohemians,1,6,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R2,,dublin-university,bohemians,2,5,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R2,,milltown,distillery,0,8,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R2,,linfield,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R2,,moyola-park,glentoran,1,7,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
-R2,,royal-west-kent-regiment,north-end,,,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup;walkover advanced: North End (bold in source)
+R2,,2nd-west-kent-regiment,north-end,,,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup;walkover advanced: North End (bold in source)
 R2,,st-columbs-court,royal-inniskilling-fusiliers,2,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R3,,cliftonville,linfield,1,0,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R3,,north-end,st-columbs-court,0,0,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R3,,distillery,bohemians,3,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
-R3,,scots-guards-2nd-battalion,glentoran,2,2,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
+R3,,2nd-scots-guards,glentoran,2,2,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R3r,,st-columbs-court,north-end,1,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
-R3r,,glentoran,scots-guards-2nd-battalion,3,0,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
+R3r,,glentoran,2nd-scots-guards,3,0,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 R3r2,,north-end,st-columbs-court,4,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 SF,,distillery,cliftonville,4,1,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup
 SF,,glentoran,north-end,8,2,,,https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup

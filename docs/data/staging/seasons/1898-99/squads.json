@@ -57,7 +57,7 @@
       "peter-buchanan-1865",
       "harry-ritchie-1865",
       "john-barclay-1865",
-      "mark-bell-1865",
+      "mark-bell-1881",
       "donald-scott-cameron-1865",
       "william-urquhart-baird-1865",
       "william-beveridge-1865",
@@ -72,7 +72,7 @@
     "club": "rangers",
     "players": [
       "matthew-dickie-1865",
-      "davie-crawford-1865",
+      "david-crawford-1865",
       "jock-drummond-1870",
       "neilly-gibson-1865",
       "bobby-neil-1865",
@@ -86,14 +86,14 @@
       "james-wilkie-1865",
       "nicol-smith-1865",
       "john-campbell-1872",
-      "david-crawford-1865",
       "jimmy-millar-1871",
       "andrew-sharp-1865-2",
       "jack-wilkie-1865",
-      "james-sharp-1865-3",
-      "jimmy-oswald-1868"
+      "jimmy-sharp-royal-arsenal-1865",
+      "jimmy-oswald-1868",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189808161.html, https://londonhearts.com/scores/games/189809031.html, https://londonhearts.com/scores/games/189810011.html, https://londonhearts.com/scores/games/189901141.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season, https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189808161.html, https://londonhearts.com/scores/games/189809031.html, https://londonhearts.com/scores/games/189810011.html, https://londonhearts.com/scores/games/189901141.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season, https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898–99_Rangers_F.C._season, https://en.wikipedia.org/wiki/1899_Scottish_Cup_final"
   },
   {
     "club": "hibernian",
@@ -163,9 +163,16 @@
       "ronald-orr-1865-2",
       "alex-wylie-1865",
       "alexander-chalmers-1865",
-      "james-mcneilly-1865"
+      "james-mcneilly-1865",
+      "johnny-mullen-st-mirren-1865",
+      "william-dallas-st-mirren-1865",
+      "thomas-marshall-st-mirren-1865",
+      "william-yuille-st-mirren-1865",
+      "robert-macdonald-st-mirren-1865",
+      "george-anderson-st-mirren-1865",
+      "edward-mcbain-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189809101.html, https://londonhearts.com/scores/games/189812241.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189809101.html, https://londonhearts.com/scores/games/189812241.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/04/26/1898-99/"
   },
   {
     "club": "celtic",
@@ -183,13 +190,15 @@
       "james-fisher-1865-2",
       "robert-davidson-1865",
       "bernard-battles-1865",
-      "alexander-king-1865",
+      "alexander-king-darwen-1871",
       "peter-somers-1865",
       "john-divers-1865",
-      "harry-marshall-1865-2",
-      "johnny-hodge-1865"
+      "harry-marshall-1865",
+      "johnny-hodge-1865",
+      "barney-battles-celtic-1865",
+      "john-campbell-celtic-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189809191.html, https://londonhearts.com/scores/games/189812171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189809191.html, https://londonhearts.com/scores/games/189812171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1899_Scottish_Cup_final"
   },
   {
     "club": "clyde",
@@ -281,9 +290,31 @@
       "john-watson-1865",
       "william-longair-1865",
       "david-stevens-1865",
-      "fred-mcdiarmid-1865-2"
+      "fred-mcdiarmid-1865-2",
+      "john-bett-dundee-1865",
+      "alex-black-dundee-1865",
+      "alex-brown-dundee-1865",
+      "john-bunce-dundee-1865",
+      "john-dawson-dundee-1865",
+      "frank-ferrier-dundee-1865",
+      "john-gerrard-dundee-1865",
+      "jimmy-jeffray-dundee-1865",
+      "tom-leckie-dundee-1865",
+      "ed-lester-dundee-1865",
+      "willie-mccoll-dundee-1865",
+      "tommy-mcdonald-dundee-1865",
+      "james-mclay-dundee-1865",
+      "stuart-methven-dundee-1865",
+      "ward-miller-dundee-1865",
+      "george-philip-1865",
+      "jake-pollock-dundee-1865",
+      "rod-roberts-dundee-1865",
+      "jimmy-skene-dundee-1865",
+      "stewart-symers-dundee-1865",
+      "jim-thomson-dundee-1865",
+      "george-white-dundee-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189811261.html, https://londonhearts.com/scores/games/189812031.html, https://londonhearts.com/scores/games/189902251.html, https://londonhearts.com/scores/games/189905131.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189811261.html, https://londonhearts.com/scores/games/189812031.html, https://londonhearts.com/scores/games/189902251.html, https://londonhearts.com/scores/games/189905131.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898–99_Dundee_F.C._season"
   },
   {
     "club": "newcastle-united",
@@ -301,34 +332,33 @@
       "matt-kingsley-1865",
       "billy-lindsay-1865",
       "jim-lockley-1865",
-      "andy-aitken-1865",
+      "andy-aitken-1877",
       "ted-birnie-1865",
       "tommy-ghee-1865",
       "jack-ostler-1865",
-      "john-campbell-1865-3",
+      "john-campbell-1869",
       "archie-mowatt-1865",
       "tommy-niblo-1865",
       "jack-peddie-1865",
       "billy-reid-1865",
-      "william-wardrope-1865"
+      "william-wardrope-1865",
+      "sandy-higgins-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189901031.html R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): andy-aitken-1865, billy-lindsay-1865, jack-ostler-1865, jack-peddie-1865, james-jackson-1865, james-stott-1865, jim-lockley-1865, jimmy-stevenson-1865, joe-rogers-1865, john-campbell-1865-3, johnny-harvey-1865, matt-kingsley-1865, sandy-macfarlane-1865, tommy-ghee-1865, tommy-niblo-1865, william-higgins-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season",
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189901031.html R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): andy-aitken-1865, billy-lindsay-1865, jack-ostler-1865, jack-peddie-1865, james-jackson-1865, james-stott-1865, jim-lockley-1865, jimmy-stevenson-1865, joe-rogers-1865, john-campbell-1865-3, johnny-harvey-1865, matt-kingsley-1865, sandy-macfarlane-1865, tommy-ghee-1865, tommy-niblo-1865, william-higgins-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4621 https://www.lfchistory.net/games/4635",
     "ground": "st-james-park-newcastle"
   },
   {
     "club": "liverpool",
     "players": [
-      "bill-perkins-1865",
+      "bill-perkins-1876",
       "billy-dunlop-1865-2",
-      "rab-howell-1865-2",
+      "rab-howell-1865",
       "alex-raisbeck-1865",
       "thomas-cleghorn-1865",
       "bobby-marshall-1865",
       "johnny-walker-1865",
       "george-allan-1865",
       "hugh-morgan-1865",
-      "thomas-robertson-1865-2",
-      "rab-howell-1865",
       "jack-cox-1865",
       "fred-geary-1868",
       "archie-goldie-1865",
@@ -338,9 +368,10 @@
       "general-stevenson-1865",
       "harry-storer-1865",
       "tom-wilkie-1865-2",
-      "charlie-wilson-1865"
+      "charlie-wilson-1865",
+      "tom-robertson-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Liverpool in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-69: 1898-99 Liverpool squad table (First Division, 2nd on 43 points, manager Tom Watson; the fold unions it with the R-50 and R-61 entries). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-raisbeck-1865, andrew-mccowie-1865, archie-goldie-1865, bill-goldie-1865, bill-perkins-1865, billy-dunlop-1865-2, bobby-marshall-1865, charlie-wilson-1865, fred-geary-1865, george-allan-1865, harry-storer-1865, hugh-morgan-1865, jack-cox-1865, john-walker-1865-4, matt-mcqueen-1865, rab-howell-1865, thomas-cleghorn-1865-2, thomas-robertson-1865-2, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season",
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Liverpool in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-69: 1898-99 Liverpool squad table (First Division, 2nd on 43 points, manager Tom Watson; the fold unions it with the R-50 and R-61 entries). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-raisbeck-1865, andrew-mccowie-1865, archie-goldie-1865, bill-goldie-1865, bill-perkins-1865, billy-dunlop-1865-2, bobby-marshall-1865, charlie-wilson-1865, fred-geary-1865, george-allan-1865, harry-storer-1865, hugh-morgan-1865, jack-cox-1865, john-walker-1865-4, matt-mcqueen-1865, rab-howell-1865, thomas-cleghorn-1865-2, thomas-robertson-1865-2, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season R-754: Tommy Robertson (b. 1876-10-17, outside left; Liverpool 1898-1902 on his own page) re-pointed from thomas-robertson-1865-2, who is the Stoke full-back Tom Robertson (b. 1877). Sources: https://en.wikipedia.org/wiki/Tommy_Robertson",
     "ground": "anfield"
   },
   {
@@ -349,7 +380,7 @@
       "jack-fryer-1865",
       "jimmy-methven-1868",
       "jonathon-staley-1865",
-      "john-cox-1867",
+      "john-cox-1870",
       "robert-paterson-1865-3",
       "charles-leckie-1865",
       "thomas-arkesden-1865",
@@ -361,9 +392,12 @@
       "john-may-1878",
       "john-boag-1865",
       "billy-macdonald-1865",
-      "harry-allen-1865"
+      "harry-allen-1865",
+      "harry-linacre-1880",
+      "john-goodall-1863",
+      "fred-richards-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Derby County in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904261.html R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): jack-fryer-1865, jimmy-methven-1868, john-boag-1865, john-cox-1867, jonathan-staley-1868, robert-paterson-1865-3, steve-bloomer-1874, thomas-arkesden-1865. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Derby County in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904261.html R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): jack-fryer-1865, jimmy-methven-1868, john-boag-1865, john-cox-1867, jonathan-staley-1868, robert-paterson-1865-3, steve-bloomer-1874, thomas-arkesden-1865. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4607 https://www.lfchistory.net/games/4639",
     "ground": "baseball-ground-derby"
   },
   {
@@ -388,7 +422,7 @@
       "tommy-chappell-1865",
       "charlie-williams-1873",
       "di-jones-1867",
-      "dick-ray-1865",
+      "dick-ray-1876",
       "stuart-munn-1865",
       "walter-bowman-1865",
       "billie-gillespie-1865",
@@ -401,7 +435,7 @@
       "billy-holmes-1865",
       "bobby-moffatt-1865",
       "thomas-read-1865",
-      "jimmy-ross-1865"
+      "jimmy-ross-1866"
     ],
     "ground": "hyde-road",
     "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): billy-gillespie-1865, billy-holmes-1865, billy-meredith-1874, bobby-moffatt-1865, charlie-williams-1873, dick-ray-1865-2, fred-williams-1865, george-dougal-1865-2, jimmy-whitehead-1865, stuart-munn-1865, thomas-read-1865, tommy-chappell-1865, walter-bowman-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season"
@@ -445,7 +479,7 @@
       "billy-pratt-1865",
       "thomas-dunlop-1865",
       "george-layton-1865",
-      "alex-leake-1865",
+      "alex-leake-1871",
       "william-robertson-1865-3",
       "billy-walton-1865",
       "walter-abbott-1865",
@@ -459,7 +493,7 @@
       "thomas-oakes-1865",
       "sid-wharton-1865",
       "walter-wigmore-1865-2",
-      "harry-wilcox-1865",
+      "harry-wilcox-1878",
       "jack-price-1865"
     ],
     "ground": "muntz-street",
@@ -490,10 +524,11 @@
       "joe-schofield-1865",
       "george-tooth-1865",
       "jimmy-turner-1865-2",
-      "joe-turner-1865"
+      "joe-turner-1865",
+      "jack-robertson-stoke-1865"
     ],
     "ground": "victoria-ground",
-    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alf-wood-1865-2, arthur-rowley-1865, edward-parsons-1865, fred-molyneux-1865, freddie-johnson-1865, george-clawley-1865, harry-mellor-1865, jack-eccles-1865, jack-farrell-1865, jack-kennedy-1865, jimmy-turner-1865-2, joe-murphy-1865, joe-schofield-1865, tom-robertson-1865-2, tommy-hyslop-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alf-wood-1865-2, arthur-rowley-1865, edward-parsons-1865, fred-molyneux-1865, freddie-johnson-1865, george-clawley-1865, harry-mellor-1865, jack-eccles-1865, jack-farrell-1865, jack-kennedy-1865, jimmy-turner-1865-2, joe-murphy-1865, joe-schofield-1865, tom-robertson-1865-2, tommy-hyslop-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4622 https://www.lfchistory.net/games/4637"
   },
   {
     "club": "blackpool",
@@ -515,14 +550,14 @@
       "william-harrison-1865-2"
     ],
     "ground": "athletic-grounds-blackpool",
-    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-stuart-1865, bob-birkett-1865, harry-stirzaker-1865, jack-leadbetter-1865, jack-parkinson-1865, john-scarr-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-stuart-1865, bob-birkett-1865, harry-stirzaker-1865, jack-leadbetter-1865, jack-parkinson-1865, john-scarr-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Harry_Stirzaker"
   },
   {
     "club": "sheffield-united",
     "players": [
       "william-foulke-1874",
       "harry-thickett-1865",
-      "peter-boyle-1865-2",
+      "peter-boyle-1876",
       "harry-johnson-1876",
       "tommy-morren-1865",
       "ernest-needham-1873",
@@ -530,10 +565,13 @@
       "billy-beer-1865",
       "george-hedley-1865",
       "jack-almond-1865",
-      "fred-priest-1875"
+      "fred-priest-1875",
+      "frank-becton-1865",
+      "james-pilgrim-1865",
+      "oakey-field-1865"
     ],
     "ground": "bramall-lane",
-    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): ernest-needham-1873, harry-thickett-1865, jack-almond-1865, peter-boyle-1865-2, tommy-morren-1865, walter-bennett-1865, william-foulke-1874. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): ernest-needham-1873, harry-thickett-1865, jack-almond-1865, peter-boyle-1865-2, tommy-morren-1865, walter-bennett-1865, william-foulke-1874. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4612 https://www.lfchistory.net/games/4633"
   },
   {
     "club": "first-vienna-fc",
@@ -568,5 +606,528 @@
       "geiringer-1865"
     ],
     "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Victoria), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
+  },
+  {
+    "club": "bury",
+    "players": [
+      "archie-montgomery-1865",
+      "joe-leeming-1865",
+      "tommy-davidson-1873",
+      "jack-pray-1872",
+      "joe-clegg-1869",
+      "george-ross-1865",
+      "william-brimblecombe-1865",
+      "jimmy-settle-1875",
+      "jasper-mcluckie-1865",
+      "charlie-sagar-1865",
+      "michael-kelly-1865",
+      "fred-thompson-1865-3",
+      "johnny-darroch-1865",
+      "willie-wood-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4611 https://www.lfchistory.net/games/4629 Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "jack-hillman-1871",
+      "jerry-reynolds-1867",
+      "tom-mclintock-burnley-1865",
+      "fred-barron-1865",
+      "joe-taylor-1865",
+      "archie-livingstone-1872",
+      "tom-morrison-1865",
+      "jimmy-ross-1866",
+      "will-toman-1865",
+      "billy-bowes-1865",
+      "james-arnott-1865",
+      "walter-place-1865",
+      "william-ferguson-burnley-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4613 https://www.lfchistory.net/games/4628 Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "james-carter-1865",
+      "tom-brandon-1867",
+      "bob-crompton-1879",
+      "tom-booth-1874",
+      "george-anderson-1865",
+      "peter-chambers-1878",
+      "william-williams-blackburn-rovers-1865",
+      "ben-hulse-1865",
+      "thomas-jackson-blackburn-rovers-1865",
+      "john-moreland-1865",
+      "lorenzo-evans-1878",
+      "bob-haworth-1865",
+      "tommy-briercliffe-1874",
+      "fred-blackburn-1878",
+      "daniel-hurst-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4614 https://www.lfchistory.net/games/4631 Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "willie-muir-1865",
+      "william-balmer-1865",
+      "george-molyneux-1865-2",
+      "dickie-boyle-1869",
+      "billy-owen-everton-1865",
+      "jack-taylor-1872",
+      "harold-clarke-1865",
+      "jack-bell-1868",
+      "john-proudfoot-everton-1865",
+      "jack-kirwan-1878",
+      "ellis-gee-1865",
+      "ted-hughes-everton-1865",
+      "thomas-crompton-1865",
+      "edgar-chadwick-1869"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4615 https://www.lfchistory.net/games/4630 Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "dan-allsopp-1865",
+      "archie-ritchie-1872",
+      "jim-iremonger-1865",
+      "frank-forman-1875",
+      "john-mcpherson-1863",
+      "bob-norris-1865",
+      "james-suddick-1865",
+      "len-benbow-1865-2",
+      "john-thornley-1865",
+      "arthur-capes-1865-2",
+      "fred-forman-1873",
+      "adam-scott-1865",
+      "fred-spencer-1865",
+      "grenville-morris-1877",
+      "alf-spouncer-1877"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4616 https://www.lfchistory.net/games/4632 Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "joe-reader-1866",
+      "george-cave-1865",
+      "billy-williams-1876",
+      "tom-perry-1871",
+      "abraham-jones-1875",
+      "harry-hadley-1877",
+      "billy-bassett-1869",
+      "alex-mckenzie-1865",
+      "archibald-dunn-1865",
+      "william-richards-1865",
+      "john-nock-1865",
+      "john-banks-1875"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4617 https://www.lfchistory.net/games/4626 Ground source: https://en.wikipedia.org/wiki/Stoney_Lane",
+    "ground": "stoney-lane"
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "george-toone-1868",
+      "thomas-prescott-1865",
+      "george-lewis-1865",
+      "ernie-watts-notts-county-1865",
+      "david-calderhead-1864",
+      "edgar-sanderson-1865",
+      "arthur-hadley-1865",
+      "alexander-maconnachie-1865",
+      "tom-boucher-1873",
+      "harry-fletcher-1865",
+      "jack-fraser-1865",
+      "walter-bull-1871"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4618 https://www.lfchistory.net/games/4623 Ground source: https://en.wikipedia.org/wiki/Notts_County_F.C.",
+    "ground": "trent-bridge"
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "billy-george-1865",
+      "howard-spencer-1875",
+      "albert-evans-1865",
+      "tommy-bowman-1865-2",
+      "jimmy-cowan-1868",
+      "jimmy-crabtree-1871",
+      "charlie-athersmith-1865",
+      "jack-devey-1866",
+      "billy-garraty-1865",
+      "fred-wheldon-1869",
+      "steve-smith-1874",
+      "charlie-aston-burton-united-1865",
+      "george-johnson-1865",
+      "walter-leigh-1865",
+      "albert-wilkes-1875",
+      "billy-haggart-1865",
+      "frank-bedingfield-1865",
+      "bobby-templeton-1880",
+      "ralph-gaudie-aston-villa-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Aston_Villa_F.C._season https://www.lfchistory.net/games/4619 https://www.lfchistory.net/games/4625 Ground source: https://en.wikipedia.org/wiki/Villa_Park",
+    "ground": "villa-park"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "peter-mcbride-1877",
+      "hugh-dunn-1865",
+      "sandy-tait-1873",
+      "william-eccleston-1865",
+      "david-russel-1863",
+      "bob-blyth-1865",
+      "peter-mcintyre-preston-north-end-1865",
+      "james-blessington-1865",
+      "tom-pratt-preston-north-end-1865",
+      "paddy-murray-1865",
+      "jimmy-chalmers-1865",
+      "bob-holmes-1867",
+      "sandy-brown-1879",
+      "andrew-gara-1865",
+      "laurence-halsall-preston-north-end-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4609 https://www.lfchistory.net/games/4624 Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "tom-baddeley-1865",
+      "harry-davies-1876",
+      "joe-blackett-1865",
+      "hill-griffiths-1865",
+      "ted-pheasant-1877",
+      "george-fleming-1865",
+      "joe-tonks-1865",
+      "richard-davies-1865",
+      "joseph-mcmain-1865",
+      "billy-smith-wolverhampton-wanderers-1865",
+      "jack-miller-1865",
+      "john-matthias-wolverhampton-wanderers-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4610 https://www.lfchistory.net/games/4627 Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jimmy-massey-1869",
+      "willie-layton-1865",
+      "ambrose-langley-1870",
+      "robert-ferrier-1865",
+      "tommy-crawshaw-1865",
+      "herrod-ruddlesdin-1865",
+      "albert-kaye-1865",
+      "harry-davis-1873",
+      "bill-hemmingfield-1865",
+      "fred-spiksley-1870",
+      "jack-earp-1865",
+      "james-jamieson-1865",
+      "william-dryburgh-1865",
+      "arthur-brady-sheffield-wednesday-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4620 https://www.lfchistory.net/games/4636 Ground source: https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C. ('in 1887 built the Olive Grove ground'; caption: opening match at Olive Grove, The Wednesday v Blackburn Rovers, 12 September 1887) + https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C. ('would have to find a new ground for the 1899–1900 season') + https://en.wikipedia.org/wiki/Hillsborough_Stadium (remained at Olive Grove for the rest of 1898-99).",
+    "ground": "olive-grove"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "john-sutcliffe-1868",
+      "john-somerville-1865",
+      "bob-brown-1870",
+      "archie-freebairn-1865",
+      "billy-thomson-1865",
+      "alexander-gilligan-bolton-wanderers-1865",
+      "bob-jack-1876",
+      "george-lockhart-1877",
+      "jack-fitchett-1879",
+      "tommy-hynds-bolton-wanderers-1865",
+      "thomas-mcateer-bolton-wanderers-1865",
+      "tom-barlow-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4606 https://www.lfchistory.net/games/4634 Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "ned-doig-1866",
+      "philip-bach-1872",
+      "robert-mcneill-1865",
+      "matthew-ferguson-1865",
+      "sandy-mcallister-1865",
+      "bill-raisbeck-1876",
+      "james-crawford-sunderland-1865",
+      "jim-leslie-1865",
+      "jock-brown-sunderland-1865",
+      "colin-mclatchie-1865",
+      "hughie-wilson-1869",
+      "arthur-saxton-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4608 https://www.lfchistory.net/games/4638 Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-black-1868",
+      "andrew-mitchell-1879",
+      "john-dick-1877",
+      "john-anderson-1878",
+      "fred-davis-1871",
+      "adam-haywood-1875",
+      "alex-mcconnell-1875",
+      "john-mcavoy-1878",
+      "fergus-hunt-1876",
+      "craig-mcgeoch-royal-arsenal-1865",
+      "david-hannah-royal-arsenal-1865",
+      "james-moir-royal-arsenal-1865",
+      "herbert-shaw-royal-arsenal-1865",
+      "ernest-cottrell-royal-arsenal-1865",
+      "thomas-hamilton-royal-arsenal-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adam_Haywood https://en.wikipedia.org/wiki/Andrew_Mitchell_(footballer,_born_1879) https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868) https://en.wikipedia.org/wiki/Fred_Davis_(footballer,_born_1871) https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1878) https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Alex_McConnell https://en.wikipedia.org/wiki/Fergus_Hunt https://en.wikipedia.org/wiki/John_McAvoy_(footballer) https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances) Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "hugh-galbraith-1866",
+      "jimmy-durrant-1878",
+      "george-ekins-1871",
+      "tom-mcinnes-1869",
+      "bill-perkins-1876",
+      "harry-crump-1873",
+      "harry-williams-luton-town-1865",
+      "george-hewitt-1878",
+      "james-kemplay-luton-town-1865",
+      "richard-williams-1866",
+      "harry-farr-1865",
+      "john-dow-luton-town-1865",
+      "edwin-birch-1865",
+      "william-ralley-1865",
+      "john-brock-1865",
+      "bill-ford-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bill_Perkins_(footballer,_born_1876) https://en.wikipedia.org/wiki/George_Ekins https://en.wikipedia.org/wiki/Harry_Crump_(footballer) https://en.wikipedia.org/wiki/Hugh_Galbraith_(footballer) https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer) https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Hewitt_(footballer) https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._seasons Ground source: https://en.wikipedia.org/wiki/Luton_Town_F.C. R-769: names printed in match line-ups on https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899. Reused a staged id only where the exact name is unique and staged at this club.",
+    "ground": "dunstable-road-luton"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "charlie-richards-1875",
+      "fred-nidd-1869",
+      "herbert-chapman-1878",
+      "wilson-greenwood-1871",
+      "paddy-gray-1865",
+      "alf-nelmes-1865",
+      "george-mountain-1865",
+      "james-cockshutt-1872",
+      "tom-stewart-grimsby-town-1865",
+      "tom-pangborn-1865",
+      "thomas-cherry-1873"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Charlie_Richards https://en.wikipedia.org/wiki/Fred_Nidd https://en.wikipedia.org/wiki/Herbert_Chapman https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Wilson_Greenwood R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/James_Cockshutt https://en.wikipedia.org/wiki/Tom_Stewart_(Scottish_footballer) R-510: Tom Pangborn, Wikipedia infobox 1898-1899 Grimsby Town (3 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Tom_Pangborn Ground source: https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby) R-765: Wikipedia Thomas Cherry, infobox row 1898-1899 Grimsby Town, born 1873.",
+    "ground": "abbey-park"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "harry-pugh-1875",
+      "frank-scott-1876",
+      "charlie-bannister-1879",
+      "george-morris-1879",
+      "andrew-swann-1878",
+      "george-fern-1874",
+      "tom-pyle-1875",
+      "arthur-watson-1870",
+      "william-mcmillan-1865-2",
+      "william-smith-1868",
+      "jimmy-hartley-1876",
+      "will-gibson-lincoln-city-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Andrew_Swann_(footballer) https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931) https://en.wikipedia.org/wiki/Charlie_Bannister https://en.wikipedia.org/wiki/Frank_Scott_(footballer) https://en.wikipedia.org/wiki/George_Fern https://en.wikipedia.org/wiki/George_Morris_(footballer) https://en.wikipedia.org/wiki/Harry_Pugh https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players https://en.wikipedia.org/wiki/Tom_Pyle https://en.wikipedia.org/wiki/William_McMillan_(footballer,_born_1876) https://en.wikipedia.org/wiki/William_Smith_(footballer,_born_1868) Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "john-cunningham-1868",
+      "bob-parkinson-1873",
+      "edwin-lee-1879",
+      "william-bryant-1874",
+      "frank-barrett-1872",
+      "harry-stafford-1869",
+      "joe-cassidy-1872",
+      "owen-jones-1871",
+      "bogie-roberts-1865",
+      "jimmy-collinson-1865",
+      "billy-draycott-1865",
+      "billy-morgan-1878",
+      "fred-erentz-1865",
+      "henry-boyd-1868"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Billy_Draycott https://en.wikipedia.org/wiki/Billy_Morgan_(footballer,_born_1878) https://en.wikipedia.org/wiki/Bob_Parkinson_(footballer) https://en.wikipedia.org/wiki/Bogie_Roberts https://en.wikipedia.org/wiki/Edwin_Lee_(footballer) https://en.wikipedia.org/wiki/Frank_Barrett_(footballer) https://en.wikipedia.org/wiki/Fred_Erentz https://en.wikipedia.org/wiki/Harry_Stafford https://en.wikipedia.org/wiki/Henry_Boyd_(footballer) https://en.wikipedia.org/wiki/Jimmy_Collinson https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872) https://en.wikipedia.org/wiki/John_Cunningham_(Scottish_footballer) https://en.wikipedia.org/wiki/Owen_Jones_(footballer) https://en.wikipedia.org/wiki/William_Bryant_(footballer,_born_1874) Ground source: https://en.wikipedia.org/wiki/Bank_Street_(stadium)",
+    "ground": "bank-street-clayton"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "thomas-smith-1869",
+      "harry-davis-1879",
+      "arthur-worrall-1869",
+      "don-lees-1873",
+      "dickie-jones-1874",
+      "walter-hepworth-1878",
+      "john-mccartney-barnsley-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Arthur_Worrall https://en.wikipedia.org/wiki/Don_Lees https://en.wikipedia.org/wiki/Harry_Davis_(footballer,_born_1879) https://en.wikipedia.org/wiki/Thomas_Smith_(English_footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Dickie_Jones_(footballer,_born_1874) https://en.wikipedia.org/wiki/Walter_Hepworth Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "george-swift-1870",
+      "harry-bailey-1865",
+      "johnny-mcmillan-1871",
+      "william-keech-1872",
+      "jimmy-brown-1869",
+      "billy-dorrell-1865",
+      "richard-jones-1865",
+      "walter-robinson-1865",
+      "tommy-galbraith-1875",
+      "alfred-ernest-watkins-1878",
+      "arthur-howes-1865",
+      "maurice-parry-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Swift_(footballer) https://en.wikipedia.org/wiki/Harry_Bailey_(footballer) https://en.wikipedia.org/wiki/Johnny_McMillan https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players https://en.wikipedia.org/wiki/William_Keech R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._seasons https://en.wikipedia.org/wiki/Tommy_Galbraith R-510: men whose Wikipedia infobox club line covers 1898-99 at Leicester Fosse: Alfred Ernest Watkins (1897-1899, 31 apps), Arthur Howes (1898-1899, 3 apps), Maurice Parry (1898-1899, 1 app; same year also Loughborough). Not a full squad. Sources: https://en.wikipedia.org/wiki/Alfred_Ernest_Watkins https://en.wikipedia.org/wiki/Arthur_Howes_(footballer) https://en.wikipedia.org/wiki/Maurice_Parry Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "adrian-capes-1873",
+      "charlie-satterthwaite-1865-2",
+      "george-warren-1880",
+      "george-goodchild-1875",
+      "harry-griffiths-1875",
+      "john-lavery-1877",
+      "micky-noon-1865",
+      "harry-mainman-1877",
+      "thomas-knibbs-burton-swifts-1865",
+      "walter-perry-1865",
+      "fred-waterson-1877",
+      "frank-burton-burton-swifts-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adrian_Capes https://en.wikipedia.org/wiki/Charlie_Satterthwaite https://en.wikipedia.org/wiki/George_Warren_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Fred_Waterson https://en.wikipedia.org/wiki/George_Goodchild_(footballer) https://en.wikipedia.org/wiki/Harry_Griffiths_(footballer,_born_1875) https://en.wikipedia.org/wiki/Harry_Mainman https://en.wikipedia.org/wiki/John_Lavery_(footballer,_born_1877) https://en.wikipedia.org/wiki/Micky_Noon https://en.wikipedia.org/wiki/Thomas_Knibbs https://en.wikipedia.org/wiki/Walter_Perry_(footballer) https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "tom-bayley-1868",
+      "walter-wigmore-1865-2",
+      "george-cuckson-1878",
+      "bernard-pumfrey-1873",
+      "charles-walters-gainsborough-trinity-1865",
+      "charlie-howlett-1864",
+      "george-spence-1877",
+      "harry-munro-gainsborough-trinity-1865",
+      "john-scott-1865-2",
+      "eddie-gettins-1883",
+      "george-hall-gainsborough-trinity-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bernard_Pumfrey https://en.wikipedia.org/wiki/Charles_Walters_(footballer) https://en.wikipedia.org/wiki/Charlie_Howlett https://en.wikipedia.org/wiki/George_Cuckson https://en.wikipedia.org/wiki/George_Spence_(footballer,_born_1877) https://en.wikipedia.org/wiki/Harry_Munro_(footballer) https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872) https://en.wikipedia.org/wiki/Tom_Bayley_(footballer,_born_1868) https://en.wikipedia.org/wiki/Walter_Wigmore R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Eddie_Gettins https://footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "caesar-jenkyns-1866",
+      "jack-aston-1865",
+      "alf-dean-1877",
+      "tommy-vail-1873",
+      "arthur-griffin-1865",
+      "jack-taggart-1872",
+      "billy-tennant-1865",
+      "ted-peers-nottingham-forest-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Dean https://en.wikipedia.org/wiki/Caesar_Jenkyns https://en.wikipedia.org/wiki/Jack_Aston R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) https://en.wikipedia.org/wiki/Tommy_Vail Ground source: https://en.wikipedia.org/wiki/Fellows_Park R-765: Wikipedia Billy Tennant (lead William Tennant, b. 12 July 1865; staged billy-tennant-1865 equal, only staged Billy Tennant; infobox row 1898-1901 Walsall, 100 apps) and Ted Peers (lead Edward Henry Peers; infobox row 1896-1899 Walsall; staged ted-peers-nottingham-forest-1865 is the only staged Ted Peers, Forest 1899-1901 ties; page prints two births, 19 March 1872 and 26 April 1873, so no birth correction written).",
+    "ground": "fellows-park-walsall"
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "ellis-hargreaves-1865",
+      "thomas-woolfall-1871",
+      "rupert-cawthorne-1879",
+      "billy-greer-1872",
+      "oliver-pilkington-darwen-1865",
+      "billy-joy-1863",
+      "robert-fish-1871",
+      "willie-mciver-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Ellis_Hargreaves https://en.wikipedia.org/wiki/Rupert_Cawthorne https://en.wikipedia.org/wiki/Thomas_Woolfall R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Billy_Greer_(footballer) https://en.wikipedia.org/wiki/Billy_Joy https://en.wikipedia.org/wiki/Robert_Fish_(footballer) https://en.wikipedia.org/wiki/Willie_McIver https://footballfacts.co.uk/clubs/england/darwen/darwen.php Ground source: https://en.wikipedia.org/wiki/Darwen_F.C._(1870) https://en.wikipedia.org/wiki/Barley_Bank",
+    "ground": "barley-bank"
+  },
+  {
+    "club": "new-brighton-tower",
+    "players": [
+      "tom-leigh-1875",
+      "alf-milward-1870",
+      "charlie-mceleny-1873",
+      "dan-cunliffe-1875",
+      "david-haddow-1869",
+      "jimmy-hill-1872",
+      "harry-hammond-1868",
+      "smart-arridge-1872",
+      "tommy-allison-1875",
+      "tommy-becton-1878",
+      "josh-hargreaves-1870"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Milward https://en.wikipedia.org/wiki/Charlie_McEleny https://en.wikipedia.org/wiki/Dan_Cunliffe https://en.wikipedia.org/wiki/David_Haddow https://en.wikipedia.org/wiki/Harry_Hammond_(footballer) https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer) https://en.wikipedia.org/wiki/Smart_Arridge https://en.wikipedia.org/wiki/Tommy_Allison https://en.wikipedia.org/wiki/Tommy_Becton https://en.wikipedia.org/wiki/Tommy_Leigh_(footballer,_born_1875) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Josh_Hargreaves Ground source: https://en.wikipedia.org/wiki/Tower_Athletic_Ground",
+    "ground": "tower-athletic-ground"
+  },
+  {
+    "club": "loughborough",
+    "players": [
+      "septimus-atterbury-1880",
+      "watty-allan-1868",
+      "james-tebbs-1878",
+      "horace-pike-1869",
+      "john-nichols-loughborough-1865",
+      "maurice-parry-1865",
+      "bill-keech-1872",
+      "albert-mumford-1865"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer) R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C. R-765: Wikipedia Bill Keech (lead William Keech, b. 30 April 1872; infobox row 1899 Loughborough on loan, 13 apps, 6 goals, from Leicester Fosse 1898-1899; staged bill-keech-1872 equal, only live staged Bill Keech) and the Leicester Fosse 1898-99 season history at leicestershirefootballarchive.com (1898-99-FL-Second-Division.pdf: 'Fosse loanees (Parry and Keech)' to Loughborough, April 1899; 'Luffs keeper Albert Mumford ... signed from Sheffield Wednesday in 1896', so the core Sheffield Wednesday man albert-mumford-1865, the only Albert Mumford, is tied by club and year).",
+    "ground": "athletic-ground-loughborough"
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "james-mcewen-1872",
+      "george-colville-1876",
+      "ted-killean-1874",
+      "thomas-bartley-1874",
+      "thomas-clifford-1874",
+      "joe-lumsden-1865",
+      "willie-orr-1875",
+      "jack-pryce-1874",
+      "bobby-colvin-1865",
+      "bob-donaldson-1868"
+    ],
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Colville https://en.wikipedia.org/wiki/James_McEwen_(footballer) https://en.wikipedia.org/wiki/Ted_Killean https://en.wikipedia.org/wiki/Thomas_Bartley_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Bobby_Colvin https://en.wikipedia.org/wiki/Jack_Pryce https://en.wikipedia.org/wiki/Joe_Lumsden https://en.wikipedia.org/wiki/Thomas_Clifford_(footballer) https://en.wikipedia.org/wiki/Willie_Orr_(footballer,_born_1875) Ground source: https://en.wikipedia.org/wiki/North_Road_(Glossop) R-765: Wikipedia Bob Donaldson (lead Robert Donaldson, b. 27 August 1868; staged bob-donaldson-1868 equal, only staged Bob Donaldson; infobox row 1898-1899 Glossop North End, 32 apps, 18 goals) and Willie Mercer (row 1898 Glossop, 2 League apps). PM: Willie Mercer dropped (his Glossop row prints only \"1898\", which does not fix the season).",
+    "ground": "north-road-glossop"
   }
 ]

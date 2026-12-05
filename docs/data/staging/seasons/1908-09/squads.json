@@ -16,7 +16,7 @@
       "philip-cole-1865-2",
       "george-gilmour-1865",
       "peter-nellies-1865",
-      "archie-devine-1865",
+      "archie-devine-1886",
       "david-philip-1865",
       "james-francis-baker-1865",
       "daniel-cavin-1865",
@@ -26,7 +26,7 @@
       "alistair-stewart-1865",
       "robert-burns-1865-3"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1908-09 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1908-09.html); not every match page was read, so not a full-season squad. R-88: men printed in 14 further londonhearts.com match page(s) of 1908-09 (190808171, 190809211, 190810031, 190810171, 190810311, 190811071, 190812051, 190812191, 190901231, 190902061, 190903131, 190903201, 190904031, 190904191); appended to the existing squad, not a full-season list."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1908-09 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1908-09.html); not every match page was read, so not a full-season squad. R-88: men printed in 14 further londonhearts.com match page(s) of 1908-09 (190808171, 190809211, 190810031, 190810171, 190810311, 190811071, 190812051, 190812191, 190901231, 190902061, 190903131, 190903201, 190904031, 190904191); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190809191.html, https://www.londonhearts.com/scores/games/190812121.html, https://www.londonhearts.com/scores/games/190812261.html, https://www.londonhearts.com/scores/games/190901021.html, https://www.londonhearts.com/scores/games/190901161.html, https://www.londonhearts.com/scores/games/190901301.html, https://www.londonhearts.com/scores/games/190902201.html, https://www.londonhearts.com/scores/games/190903271.html, https://www.londonhearts.com/scores/games/190904101.html, https://www.londonhearts.com/scores/games/190904281.html"
   },
   {
     "club": "dundee",
@@ -44,9 +44,18 @@
       "john-fraser-1865-4",
       "david-mair-1865",
       "daniel-mccann-1865",
-      "alexander-robertson-hall-1865-2"
+      "alexander-robertson-hall-1865-2",
+      "john-fowler-chaplin-1865",
+      "willie-cooper-1865-dundee",
+      "bert-dainty-1865-dundee",
+      "fred-kemp-1865-dundee",
+      "bert-lee-1865-dundee",
+      "sandy-macfarlane-1865",
+      "bert-neal-1865-dundee",
+      "albert-oswald-1865-dundee",
+      "george-philip-1865"
     ],
-    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190808151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190903201); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190808151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190903201); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Dundee_F.C._season"
   },
   {
     "club": "clyde",
@@ -62,7 +71,7 @@
       "james-hamilton-speirs-1865",
       "albert-cunningham-1865-2",
       "james-loney-1865",
-      "jack-kirwan-1865-2",
+      "jack-kirwan-1878",
       "john-stirling-1865-2",
       "patrick-travers-1865-2",
       "jackie-chalmers-1865"
@@ -103,9 +112,20 @@
       "thomas-paton-1865-2",
       "thomas-brown-1865-2",
       "thomas-milne-1865",
-      "james-cunningham-1865"
+      "james-cunningham-1865",
+      "james-allan-1865-st-mirren",
+      "george-buchanan-1865",
+      "charles-caldwell-1865-st-mirren",
+      "robert-carmichael-1865-st-mirren",
+      "harry-clements-1865",
+      "william-husband-1865",
+      "john-keggins-1865-st-mirren",
+      "andrew-reid-1865-3",
+      "harry-ross-1865-st-mirren",
+      "david-white-1865",
+      "david-wylie-1865-st-mirren"
     ],
-    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190808291.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190808291.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/05/01/1908-09/"
   },
   {
     "club": "queens-park",
@@ -121,9 +141,16 @@
       "john-russell-1865-5",
       "john-leckie-1865",
       "james-bowie-1865-2",
-      "thomas-jackson-1865"
+      "thomas-jackson-1865",
+      "james-adam-1865",
+      "james-thomson-1865-2",
+      "andrew-richmond-1865",
+      "james-scoular-1865-queens-park",
+      "john-main-1865",
+      "claude-craigie-1865",
+      "harold-paul-1886"
     ],
-    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190809051.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190809051.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190903271.html"
   },
   {
     "club": "motherwell",
@@ -138,9 +165,14 @@
       "james-stewart-1865",
       "robert-tait-1865-3",
       "andrew-sharp-1865-3",
-      "george-robertson-1865-2"
+      "george-robertson-1865-2",
+      "robert-mackie-young-1865-motherwell",
+      "john-mclean-1865-3",
+      "james-sneddon-1865-3",
+      "samuel-hill-1865",
+      "robert-mcarthur-1865-motherwell"
     ],
-    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190809121.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190809121.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190901161.html"
   },
   {
     "club": "airdrieonians",
@@ -158,9 +190,12 @@
       "andrew-donaldson-1865-2",
       "sam-young-1865",
       "james-young-1865-4",
-      "thomas-farrell-1865"
+      "thomas-farrell-1865",
+      "john-ewart-1865",
+      "john-nelson-1865-airdrieonians",
+      "alexander-chalmers-1865-airdrieonians"
     ],
-    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190809261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190902061); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190809261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190902061); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190904101.html"
   },
   {
     "club": "kilmarnock",
@@ -169,17 +204,18 @@
       "robert-alexander-graham-aitken-1865",
       "daniel-armour-1865",
       "james-mitchell-1865",
-      "george-halley-1865",
+      "george-halley-1887",
       "alex-barrie-1865-2",
       "james-glass-1865",
       "andrew-armour-1865-2",
       "aaron-ramsay-1865",
       "alexander-douglas-1865",
-      "david-howie-1865",
-      "bobby-templeton-1865-2",
-      "willie-bulloch-1865-3"
+      "david-howie-1886",
+      "bobby-templeton-1880",
+      "willie-bulloch-1865-3",
+      "thomas-mcdermott-1865-kilmarnock"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190810101.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190901231); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190810101.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190901231); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190902201.html"
   },
   {
     "club": "partick-thistle",
@@ -194,9 +230,15 @@
       "alex-mcgregor-1865",
       "sam-kennedy-1865",
       "fred-robertson-1865",
-      "thomas-robertson-1865-4"
+      "thomas-robertson-1865-4",
+      "william-campbell-1865-4",
+      "thomas-murray-1865-partick-thistle",
+      "archibald-low-1865-partick-thistle",
+      "john-callender-1865",
+      "frank-branscombe-1865",
+      "herbert-macpherson-1865-partick-thistle"
     ],
-    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190810241.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190810241.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190904281.html"
   },
   {
     "club": "hamilton-academical",
@@ -211,32 +253,47 @@
       "john-robertson-1865-5",
       "alexander-horne-1865",
       "john-glasgow-1865",
-      "william-main-1865"
+      "william-main-1865",
+      "john-scott-1865-4",
+      "thomas-gracie-1865-hamilton-academical",
+      "john-millar-1865-hamilton-academical"
     ],
-    "notes": "R-83: men printed in the Hamilton Academical line-up on https://www.londonhearts.com/scores/games/190811141.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Hamilton Academical line-up on https://www.londonhearts.com/scores/games/190811141.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190812261.html"
   },
   {
     "club": "rangers",
     "ground": "ibrox-park-1887",
     "players": [
       "harry-rennie-1865",
-      "james-sharp-1865-3",
+      "jimmy-sharp-royal-arsenal-1865",
       "alexander-craig-1865",
       "james-stark-1865",
-      "david-taylor-1865-2",
+      "david-taylor-1884",
       "john-may-1878",
       "alex-bennett-1865",
       "william-mcpherson-1865",
       "robert-campbell-1865-3",
       "george-livingstone-1865",
       "john-mcdonald-1865",
-      "george-law-1865",
+      "george-law-1885",
       "jimmy-gordon-1865",
       "james-galt-1865",
       "thomas-gilchrist-1865",
-      "alec-smith-1865"
+      "alec-smith-1865",
+      "john-mcarthur-1865-rangers",
+      "jimmy-jackson-1865-2",
+      "robert-noble-1865-rangers",
+      "john-macdonald-1865-rangers",
+      "tom-murray-1865-rangers",
+      "willie-reid-1865",
+      "john-smith-1865-rangers",
+      "william-yuille-1865-rangers",
+      "george-waddell-1888",
+      "thomas-miller-1865",
+      "james-mclean-1865-rangers",
+      "jock-mckenzie-1865"
     ],
-    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190811281.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190904031); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190811281.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190904031); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Rangers_F.C._season"
   },
   {
     "club": "celtic",
@@ -294,16 +351,18 @@
       "jack-quin-1865",
       "james-turnbull-1865",
       "sandy-turnbull-1865-2",
-      "george-wall-1865"
+      "george-wall-1885",
+      "alec-downie-newton-heath-1865",
+      "charlie-roberts-newton-heath-1865"
     ],
-    "notes": "R-89: Manchester United (staged as newton-heath): the 30 men of the 1908-09 squad statistics table (total apps; Moger 42, Wall 40, Duckworth 39). Bank Street Ground (Old Trafford opened in 1910). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_United_F.C._season ; https://en.wikipedia.org/wiki/1909_FA_Cup_final ; https://en.wikipedia.org/wiki/1908_FA_Charity_Shield"
+    "notes": "R-89: Manchester United (staged as newton-heath): the 30 men of the 1908-09 squad statistics table (total apps; Moger 42, Wall 40, Duckworth 39). Bank Street Ground (Old Trafford opened in 1910). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_United_F.C._season ; https://en.wikipedia.org/wiki/1909_FA_Cup_final ; https://en.wikipedia.org/wiki/1908_FA_Charity_Shield R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4365, https://www.lfchistory.net/games/4385"
   },
   {
     "club": "ardwick",
     "ground": "hyde-road",
     "players": [
       "herbert-broomfield-1865",
-      "walter-smith-1865",
+      "walter-smith-1884",
       "james-buchan-1865",
       "frank-buckley-1865",
       "charlie-burgess-1865",
@@ -317,7 +376,7 @@
       "irvine-thornley-1883",
       "charles-webb-1865",
       "john-wood-1865-2",
-      "james-blair-1865",
+      "james-blair-1883",
       "bill-bottomley-1865-2",
       "jimmy-conlin-1865",
       "bill-eadie-1865",
@@ -329,19 +388,25 @@
       "frank-norgrove-1865",
       "david-ramsey-1865",
       "jimmy-wilkinson-1865",
-      "jack-yuill-1865"
+      "jack-yuill-1865",
+      "billy-jones-ardwick-1865",
+      "frank-booth-1882",
+      "herbert-burgess-1883",
+      "james-conlin-1881",
+      "joe-dorsett-1888",
+      "john-wilkinson-ardwick-1865"
     ],
-    "notes": "R-89: Manchester City (staged as ardwick): the 28 men of the 1908-09 season page's squad list (total apps; Walter Smith 35, Buchan 39, Thornley 32; relegated). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_City_F.C._season"
+    "notes": "R-89: Manchester City (staged as ardwick): the 28 men of the 1908-09 season page's squad list (total apps; Walter Smith 35, Buchan 39, Thornley 32; relegated). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_City_F.C._season R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/, https://www.lfchistory.net/games/4375, https://www.lfchistory.net/games/4392"
   },
   {
     "club": "liverpool",
     "ground": "anfield",
     "players": [
-      "dick-allman-1865",
+      "dick-allman-1883",
       "arthur-berry-1888",
       "sam-bowyer-1865",
       "james-bradley-1865",
-      "tom-chorlton-1865",
+      "tom-chorlton-1882",
       "jack-cox-1865",
       "bob-crawford-1865",
       "billy-dunlop-1865-2",
@@ -354,7 +419,7 @@
       "jimmy-hughes-1865",
       "bill-hunter-1865",
       "ronald-orr-1865-2",
-      "jack-parkinson-1865-2",
+      "jack-parkinson-1883",
       "maurice-parry-1865",
       "ernie-peake-1865",
       "alex-raisbeck-1865",
@@ -371,7 +436,7 @@
     "club": "small-heath",
     "ground": "st-andrews-birmingham",
     "players": [
-      "arthur-box-1865-2",
+      "arthur-box-1865",
       "jack-dorrington-1865",
       "walter-corbett-1880",
       "john-kearns-1865",
@@ -381,27 +446,28 @@
       "thomas-daykin-1865",
       "bob-fairman-1865",
       "albert-gardner-1865",
-      "tom-handley-1865",
+      "tom-handley-1886",
       "walter-wigmore-1865-2",
       "george-anderson-1865-6",
       "james-bumphrey-1865",
       "frederick-chapple-1865-2",
       "edmund-eyre-1865",
-      "benny-green-1865",
+      "benny-green-1883",
       "wilf-haines-1865",
-      "billy-jones-1865",
+      "billy-jones-1881",
       "charles-jones-1865",
       "frederick-kerns-1865",
-      "harry-king-1865",
+      "harry-king-1886",
       "bernard-lowe-1865",
       "george-moore-1865",
       "arthur-mounteney-1865",
       "billy-smith-1865",
-      "george-travers-1865",
+      "george-travers-1888",
       "jack-wilcox-1865",
-      "james-williams-1865"
+      "james-williams-1865",
+      "josiah-preston-1865"
     ],
-    "notes": "R-89: Birmingham (staged as small-heath): the 29 men of the 1908-09 season page (league + FA Cup apps; Dorrington 35, Beer 34; Kearns, Eyre and Williams left during the season). Second Division, St Andrew's. Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+    "notes": "R-89: Birmingham (staged as small-heath): the 29 men of the 1908-09 season page (league + FA Cup apps; Dorrington 35, Beer 34; Kearns, Eyre and Williams left during the season). Second Division, St Andrew's. Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
   },
   {
     "club": "tottenham-hotspur",
@@ -412,7 +478,7 @@
       "walter-bull-1865",
       "oliver-burton-1865",
       "thomas-leslie-1865",
-      "ernie-coquet-1865",
+      "ernie-coquet-1883",
       "jabez-darnell-1865",
       "daniel-steel-1865-2",
       "john-watson-1865-4",
@@ -424,7 +490,7 @@
       "fred-massey-1865",
       "doug-macfarlane-1865",
       "joe-brough-1865",
-      "james-morton-1865-2",
+      "james-morton-1885",
       "billy-minter-1865",
       "robert-steel-1865",
       "vivian-woodward-1865"
@@ -442,7 +508,7 @@
       "edmund-eyre-1865",
       "arthur-layton-1865",
       "frank-cornan-1865",
-      "george-travers-1865",
+      "george-travers-1888",
       "len-skiller-1865",
       "john-kearns-1865",
       "arthur-cartlidge-1865-2",
@@ -454,22 +520,49 @@
       "george-reeves-1865",
       "walter-kimberley-1865",
       "joe-walters-1865",
-      "joe-bache-1865",
-      "harry-hampton-1865",
+      "joe-bache-1880",
+      "harry-hampton-1885",
       "charlie-wallace-1865",
-      "chris-buckley-1865",
-      "albert-hall-1865"
+      "chris-buckley-1886",
+      "albert-hall-1865",
+      "alf-miles-1865",
+      "bert-lyons-1865",
+      "billy-george-1865",
+      "freddie-miles-1865",
+      "george-tranter-1865",
+      "james-logan-1865",
+      "samson-whittaker-1865"
     ],
-    "notes": "R-89: partial: only the men named in the text of the Aston Villa 1908-09 page (debutants, last appearances and league scorers); the page has no squad table. The scorer 'Jock Logan' is left out as probably Alec Logan under another name (unsure). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season"
+    "notes": "R-89: partial: only the men named in the text of the Aston Villa 1908-09 page (debutants, last appearances and league scorers); the page has no squad table. The scorer 'Jock Logan' is left out as probably Alec Logan under another name (unsure). Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4360, https://www.lfchistory.net/games/4379"
   },
   {
     "club": "chelsea",
     "ground": "stamford-bridge",
     "players": [
       "george-hilsdon-1885",
-      "percy-humphreys-1880"
+      "percy-humphreys-1880",
+      "angus-douglas-1865",
+      "arthur-holden-1865",
+      "arthur-robinson-1865",
+      "ben-warren-1865",
+      "bill-cartwright-1865",
+      "billy-brawn-1878",
+      "charlie-freeman-1887",
+      "edward-reilly-1865",
+      "fred-rouse-1865",
+      "george-henderson-1880",
+      "george-kennedy-1882",
+      "george-key-1865",
+      "jack-whitley-chelsea-1865",
+      "james-windridge-1865",
+      "jimmy-windridge-1865",
+      "joseph-walton-1865",
+      "norrie-fairgray-1865",
+      "sam-downing-chelsea-1865",
+      "ted-birnie-1865",
+      "tommy-mair-1865"
     ],
-    "notes": "R-89: partial: the 1908-09 Chelsea page names only top scorer George Hilsdon (25 league goals, 27 in all) and Percy Humphreys (scorer in the 0-1 FA Cup defeat at Tottenham, 5 Feb 1909); no squad table. Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Chelsea_F.C._season"
+    "notes": "R-89: partial: the 1908-09 Chelsea page names only top scorer George Hilsdon (25 league goals, 27 in all) and Percy Humphreys (scorer in the 0-1 FA Cup defeat at Tottenham, 5 Feb 1909); no squad table. Source: https://en.wikipedia.org/wiki/1908%E2%80%9309_Chelsea_F.C._season R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4361, https://www.lfchistory.net/games/4382"
   },
   {
     "club": "bristol-city",
@@ -485,9 +578,15 @@
       "bob-hardy-1865",
       "samuel-gilligan-1865",
       "andy-burton-1865",
-      "frank-hilton-1865"
+      "frank-hilton-1865",
+      "jack-wedlock-1865",
+      "reuben-marr-1865",
+      "robert-young-bristol-city-1865",
+      "sammy-gilligan-bristol-city-1865",
+      "william-maxwell-1865-2",
+      "willis-rippon-1886"
     ],
-    "notes": "R-89: the XI of the 1909 FA Cup final (24 Apr 1909, Crystal Palace), lost 0-1 to Manchester United; eleven men, not the season squad (Bristol City finished eighth in the First Division). Source: https://en.wikipedia.org/wiki/1909_FA_Cup_final"
+    "notes": "R-89: the XI of the 1909 FA Cup final (24 Apr 1909, Crystal Palace), lost 0-1 to Manchester United; eleven men, not the season squad (Bristol City finished eighth in the First Division). Source: https://en.wikipedia.org/wiki/1909_FA_Cup_final R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4372, https://www.lfchistory.net/games/4389"
   },
   {
     "club": "queens-park-rangers",
@@ -502,9 +601,11 @@
       "frank-cannon-1865",
       "percy-skilton-1865",
       "alf-gittins-1865",
-      "billy-barnes-1865"
+      "billy-barnes-1865",
+      "john-mcdonald-queens-park-rangers-1865",
+      "archie-mitchell-1885"
     ],
-    "notes": "R-89: ten of the eleven QPR men of the Charity Shield replay (29 Aug 1908, Stamford Bridge, lost 0-4 to Manchester United); the eleventh (J. MacNaught, initial only; the page printed Fred Pentland in the first match) is left out. Not the season squad. Source: https://en.wikipedia.org/wiki/1908_FA_Charity_Shield"
+    "notes": "R-89: ten of the eleven QPR men of the Charity Shield replay (29 Aug 1908, Stamford Bridge, lost 0-4 to Manchester United); the eleventh (J. MacNaught, initial only; the page printed Fred Pentland in the first match) is left out. Not the season squad. Source: https://en.wikipedia.org/wiki/1908_FA_Charity_Shield R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
   },
   {
     "club": "aberdeen",
@@ -521,9 +622,20 @@
       "charles-ohagan-1881",
       "william-lennie-1865-2",
       "john-hume-1865",
-      "robert-simpson-1865"
+      "robert-simpson-1865",
+      "rob-blackburn-1865-aberdeen",
+      "jimmy-dalgarno-1865-aberdeen",
+      "stewart-davidson-1865",
+      "arthur-king-1865",
+      "wilf-low-1865-aberdeen",
+      "george-macfarlane-1865-aberdeen",
+      "vic-mcechern-1865-aberdeen",
+      "herbert-murray-1865-2",
+      "thomas-murray-1865",
+      "cody-mutch-1865-aberdeen",
+      "tom-niblo-1865-aberdeen"
     ],
-    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1908-09 (190808171, 190810311); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1908-09 (190808171, 190810311); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Aberdeen_F.C._season"
   },
   {
     "club": "hibernian",
@@ -538,9 +650,11 @@
       "dick-harker-1865",
       "john-ohara-1865",
       "john-burnett-1865",
-      "william-smith-1865-3"
+      "william-smith-1865-3",
+      "richard-harker-1865-hibernian",
+      "james-peggie-1865"
     ],
-    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1908-09 (190810031, 190811071); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1908-09 (190810031, 190811071); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190809191.html"
   },
   {
     "club": "port-glasgow-athletic",
@@ -555,9 +669,12 @@
       "john-speirs-1865",
       "thomas-ruddiman-1865-2",
       "thomas-findlay-1865-4",
-      "william-mactaggart-1865"
+      "william-mactaggart-1865",
+      "james-munro-1865-port-glasgow-athletic",
+      "james-gourlay-1865-port-glasgow-athletic",
+      "robert-findlay-1865-5"
     ],
-    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190810171); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190810171); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190812121.html"
   },
   {
     "club": "greenock-morton",
@@ -572,9 +689,14 @@
       "john-young-1865-3",
       "john-canning-1865",
       "andrew-gillies-1865",
-      "adam-turnbull-1865"
+      "adam-turnbull-1865",
+      "james-mcintosh-1865",
+      "joseph-hendry-1865",
+      "robert-speirs-1865",
+      "robert-hamilton-1865-2",
+      "william-lindsay-1865"
     ],
-    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190812051); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190812051); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190901301.html"
   },
   {
     "club": "third-lanark",
@@ -589,9 +711,12 @@
       "robert-hosie-1865",
       "john-mcfie-1865-2",
       "john-kidd-1865-2",
-      "john-allan-dickson-1865"
+      "john-allan-dickson-1865",
+      "david-alexander-hill-1865",
+      "james-richardson-1865",
+      "john-cross-1865"
     ],
-    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190812191); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190812191); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190901021.html"
   },
   {
     "club": "phoenix-karlsruhe",
@@ -682,5 +807,655 @@
       "jean-pacot-1890"
     ],
     "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "bob-glendenning-1865",
+      "fred-tomlinson-1886",
+      "george-utley-1887",
+      "jack-cooper-1865",
+      "tom-forman-1865",
+      "tommy-thorpe-barnsley-1881",
+      "william-thomas-barnsley-1885"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "albert-walmsley-1885",
+      "archie-kyle-1865",
+      "arthur-cowell-1886",
+      "bill-davies-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
+      "billy-garbutt-1865",
+      "bob-crompton-1879",
+      "dicky-wombwell-1865",
+      "eddie-latheron-1887",
+      "ellis-crompton-1886",
+      "george-chapman-1865",
+      "hugh-stephenson-1865",
+      "james-ferguson-blackburn-rovers-1865",
+      "jimmy-ashcroft-1878",
+      "tommy-suttie-1865",
+      "walter-aitkenhead-1887",
+      "walter-anthony-1865",
+      "william-cameron-blackburn-rovers-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4362, https://www.lfchistory.net/games/4383"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "amos-baddeley-1865",
+      "andrew-swan-1865",
+      "arthur-whalley-1865",
+      "benjamin-tonge-1865",
+      "bob-whittingham-1889",
+      "charles-gillibrand-1865",
+      "charles-gladwin-1865",
+      "eddie-latheron-1865",
+      "eddie-whiteside-1865",
+      "fred-heywood-1865-2",
+      "frederick-rose-1865",
+      "george-beare-1885",
+      "harry-dawson-1886",
+      "herbert-lyon-1865",
+      "horace-brindley-1885",
+      "horace-king-1865",
+      "hugh-rimmer-1865",
+      "jack-parkinson-1865",
+      "jack-scott-1865",
+      "john-waddington-1865",
+      "richard-bradshaw-1865",
+      "sam-whittingham-1865",
+      "stephen-tillotson-1884",
+      "thomas-walker-1865",
+      "walter-cookson-1865",
+      "william-birch-1865",
+      "william-fiske-1885"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Blackpool_F.C._season, https://query.wikidata.org/"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "bert-baverstock-1865",
+      "dai-davies-1865",
+      "jimmy-hogan-bolton-wanderers-1882",
+      "joe-smith-1889-2",
+      "sam-greenhalgh-1865",
+      "tommy-barber-1888",
+      "sam-marsh-1865",
+      "marshall-mcewan-1865-2",
+      "william-robinson-bolton-wanderers-1865",
+      "jackie-owen-1865",
+      "john-slater-bolton-wanderers-1865",
+      "billy-hunter-1885",
+      "ernie-whiteside-1865",
+      "james-mcclarence-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+  },
+  {
+    "club": "bradford-city",
+    "players": [
+      "albert-bartlett-1865",
+      "billy-grimes-1865",
+      "bob-campbell-1865",
+      "bob-torrance-1865",
+      "bob-whittingham-bradford-city-1865",
+      "david-melville-1865-2",
+      "evelyn-lintott-1883-2",
+      "frank-orourke-1865",
+      "fred-farren-1865",
+      "fred-whittaker-1865",
+      "george-chaplin-1888",
+      "george-robinson-1865-2",
+      "harold-hardman-1882",
+      "harry-hanger-1865",
+      "jimmy-comrie-1865",
+      "jimmy-mcdonald-1865",
+      "mark-mellors-1865",
+      "martin-spendiff-1865",
+      "peter-logan-1865",
+      "tommy-mcdermott-1865-2",
+      "willie-gould-bradford-city-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4364, https://www.lfchistory.net/games/4384"
+  },
+  {
+    "club": "bradford-park-avenue",
+    "players": [
+      "albert-smith-1887",
+      "alec-fraser-1883",
+      "ambrose-hartwell-1865",
+      "arthur-dixon-1865",
+      "billy-green-1865",
+      "dan-gordon-1881",
+      "dennis-odonnell-1880",
+      "jack-manning-1865",
+      "tom-baddeley-1865",
+      "tom-wolstenholme-bradford-park-avenue-1882",
+      "tommy-little-1893",
+      "tommy-waterall-1884"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "alex-leake-1871",
+      "arthur-bell-1865",
+      "arthur-dawson-1882",
+      "billy-watson-1890",
+      "charlie-smethams-1886",
+      "clem-beddow-1885",
+      "dick-smith-1865-2",
+      "fred-barron-1865",
+      "fred-valentine-1880",
+      "harry-woodward-1887",
+      "hugh-moffat-1865",
+      "jerry-dawson-1888",
+      "jimmy-mclean-1881",
+      "jonathan-cretney-1865",
+      "jonathan-morley-1884",
+      "stephen-heys-1879",
+      "tommy-mayson-1886",
+      "walter-abbott-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "bury",
+    "players": [
+      "alex-birnie-1865",
+      "angus-mcintosh-bury-1865",
+      "billy-humphreys-1865",
+      "bob-currie-1865",
+      "bob-gibson-1865",
+      "chris-duffy-1884",
+      "dick-parkin-1865",
+      "frank-booth-1865",
+      "harry-pearson-1865",
+      "jack-dewhurst-1865",
+      "jimmy-lindsay-1865-2",
+      "jimmy-raeside-1865",
+      "johnny-mcmahon-bury-1865",
+      "teddy-bullen-1865",
+      "tom-kay-1865",
+      "tommy-rae-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4377, https://www.lfchistory.net/games/4396"
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "james-hay-1876",
+      "proctor-hall-1882",
+      "tommy-broad-1887",
+      "tommy-crawshaw-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "clapton-orient",
+    "players": [
+      "billy-bower-1887",
+      "clyde-purnell-1877",
+      "fred-parker-1886",
+      "george-scott-1885",
+      "mark-bell-1881",
+      "ned-liddell-1878",
+      "walter-whittaker-1878"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "alf-bentley-1865",
+      "ben-hall-1865",
+      "charlie-morris-derby-county-1865",
+      "ernald-scattergood-1887",
+      "fred-bevan-1879",
+      "george-richards-1865-2",
+      "george-thompson-1884",
+      "harry-maskrey-1880",
+      "horace-barnes-1865",
+      "jack-atkin-1883",
+      "james-bagshaw-1885",
+      "ted-garry-1885"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "bertie-freeman-1865",
+      "william-scott-1882",
+      "bob-balmer-1865",
+      "bob-turner-everton-1865",
+      "clarence-berry-1865",
+      "daniel-rafferty-everton-1865",
+      "george-barlow-everton-1865",
+      "harry-makepeace-everton-1865",
+      "jack-sharp-1878",
+      "jack-taylor-1872",
+      "sandy-young-1865",
+      "tim-coleman-1881",
+      "val-harris-1865",
+      "wattie-white-everton-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4367, https://www.lfchistory.net/games/4393"
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "arthur-dixon-1887",
+      "bert-crossthwaite-1887",
+      "bert-lipsham-1865",
+      "bob-suart-1882",
+      "charlie-millington-1884",
+      "fred-harrison-1880",
+      "fred-mouncher-1883",
+      "george-parsonage-1880",
+      "harry-brown-1883",
+      "harry-ross-1881",
+      "jack-fryer-1865",
+      "joe-bradshaw-1880",
+      "robert-carter-1880",
+      "robert-dalrymple-1880",
+      "walter-freeman-1887"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "alfred-robinson-1888",
+      "fred-taylor-gainsborough-trinity-1865",
+      "fred-webster-1887",
+      "jack-curtis-1865",
+      "len-smelt-1885"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "harold-stapley-1883",
+      "ivan-sharpe-1889",
+      "jimmy-robertson-1880",
+      "joe-butler-glossop-north-end-1879",
+      "john-cuffe-1880"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "abel-lee-1884",
+      "andrew-davidson-grimsby-town-1878",
+      "bill-bidmead-1865",
+      "crosby-henderson-1865",
+      "harry-fletcher-1865",
+      "harry-leonard-1886",
+      "harry-springthorpe-1886",
+      "james-bowden-1880",
+      "joe-satterthwaite-1885",
+      "sidney-wheelhouse-1888",
+      "tom-coxon-1865-2",
+      "tommy-lonsdale-1892"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "alfred-gilberthorpe-1865",
+      "andy-browell-1865",
+      "arthur-temple-1865",
+      "david-gordon-hull-city-1865",
+      "ed-roughley-1865",
+      "edwin-neve-1885",
+      "frank-martin-1865",
+      "george-browell-1865",
+      "gordon-wright-1884",
+      "jack-mcquillan-1865",
+      "jackie-smith-1865",
+      "william-robinson-1865-2",
+      "william-stephenson-1888"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/"
+  },
+  {
+    "club": "leeds-city",
+    "players": [
+      "adam-bowman-1865",
+      "dickie-joynes-notts-county-1865",
+      "harry-bromage-leeds-city-1879",
+      "jack-white-1865",
+      "jimmy-gemmell-1880",
+      "tom-mcallister-1881",
+      "billy-bates-1865",
+      "david-murray-1865-2",
+      "tom-morris-leeds-city-1865",
+      "willie-mcdonald-1865",
+      "david-dougal-1865",
+      "jimmy-burnett-1865",
+      "tom-rodger-leeds-city-1865",
+      "fred-croot-leeds-city-1865",
+      "tom-naisby-1865",
+      "jimmy-kennedy-1883",
+      "dickie-guy-1865",
+      "billy-mcleod-leeds-city-1865",
+      "stan-cubberley-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Blackpool%20(h).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Oldham%20Athletic%20(a-fac).php"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "andy-aitken-1877",
+      "arthur-randle-1865",
+      "billy-bannister-1865",
+      "billy-garraty-leicester-fosse-1865",
+      "bob-pollock-1865",
+      "bob-turner-1865",
+      "davie-walker-1865",
+      "francis-webster-1865",
+      "fred-shinton-1883",
+      "horace-bailey-1881",
+      "jack-west-1865",
+      "jimmy-donnelly-1865",
+      "jimmy-durrant-1865",
+      "joe-blackett-leicester-fosse-1865",
+      "jonathan-starbuck-1865",
+      "shirley-hubbard-1865",
+      "syd-owen-1885",
+      "teddy-king-1865",
+      "tommy-shanks-1880",
+      "tot-hedley-1865",
+      "william-goldie-1878"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/, https://www.lfchistory.net/games/4368, https://www.lfchistory.net/games/4386"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "alec-ormiston-1884",
+      "bertie-foster-1865",
+      "billy-langham-1876",
+      "george-fraser-1865",
+      "harry-grundy-1881",
+      "henry-mccann-1887",
+      "richard-hood-1865",
+      "wattie-wilson-1879",
+      "william-watson-1865-2",
+      "james-saunders-1865",
+      "george-nisbet-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players_(25%E2%80%9399_appearances)"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "albert-groves-1865",
+      "alf-common-1880",
+      "andrew-aitken-middlesbrough-1865",
+      "donald-mcleod-1865",
+      "edward-verrill-1865",
+      "fred-pentland-1865-2",
+      "freddie-wilcox-1865",
+      "harry-kent-1865",
+      "jack-hall-1865-2",
+      "jim-thackeray-middlesbrough-1865",
+      "james-watson-1865",
+      "john-love-jones-middlesbrough-1865",
+      "robert-young-middlesbrough-1865",
+      "sam-aitken-1865",
+      "steve-bloomer-1874",
+      "tim-williamson-1884"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4374, https://www.lfchistory.net/games/4391"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "andrew-anderson-1865",
+      "bert-gosnell-1880",
+      "billy-mccracken-newcastle-united-1865",
+      "colin-veitch-1865",
+      "david-willis-1865",
+      "george-jobey-1865",
+      "george-wilson-1865-2",
+      "jack-carr-1865",
+      "jimmy-howie-newcastle-united-1865",
+      "jimmy-lawrence-1865-2",
+      "peter-mcwilliam-1879",
+      "robert-liddell-1865",
+      "sandy-higgins-1865",
+      "scott-duncan-newcastle-united-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4371, https://www.lfchistory.net/games/4397"
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "arthur-green-nottingham-forest-1865",
+      "bill-birch-1865",
+      "enoch-west-1865",
+      "george-maltby-1865",
+      "george-needham-1865",
+      "george-wolfe-nottingham-forest-1865",
+      "grenville-morris-1877",
+      "harry-linacre-1880",
+      "herbert-whitchurch-1865",
+      "jack-armstrong-1865",
+      "teddy-hughes-1865",
+      "tom-marrison-1865",
+      "wallace-birch-1865",
+      "walter-dudley-nottingham-forest-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4366, https://www.lfchistory.net/games/4380"
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "albert-iremonger-1865",
+      "albert-walker-notts-county-1865",
+      "andrew-mosley-1865",
+      "arthur-clamp-1865",
+      "arthur-griffiths-notts-county-1865",
+      "arthur-walker-1865",
+      "ben-craythorne-notts-county-1865",
+      "billy-matthews-notts-county-1865",
+      "george-dodd-1865",
+      "herbert-morley-1865",
+      "jack-montgomery-1865",
+      "jerry-dean-notts-county-1865",
+      "jimmy-cantrell-1865",
+      "teddy-emberton-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4370, https://www.lfchistory.net/games/4388"
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "arthur-edwin-griffiths-1885",
+      "arthur-wolstenholme-1889",
+      "billy-andrews-1886",
+      "david-walders-1865",
+      "david-wilson-1865-3",
+      "finlay-speedie-1865",
+      "frank-newton-1883",
+      "howard-matthews-1885",
+      "jack-shufflebotham-1865",
+      "joe-donnachie-1885",
+      "william-cope-1884"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "arthur-winterhalder-1865",
+      "billy-lyon-preston-north-end-1865",
+      "charlie-mcfadyen-1865",
+      "dickie-bond-preston-north-end-1865",
+      "edward-holdsworth-1865",
+      "herbert-danson-preston-north-end-1865",
+      "jack-platt-1865",
+      "james-wilson-1865-3",
+      "jimmy-henderson-1865",
+      "jimmy-mclean-preston-north-end-1865",
+      "john-carlin-preston-north-end-1865",
+      "john-winchester-1865",
+      "percy-smith-1865",
+      "peter-mcbride-1877",
+      "thomas-chadwick-1865",
+      "tommy-rodway-preston-north-end-1865",
+      "william-lavery-preston-north-end-1865",
+      "william-sanderson-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4373, https://www.lfchistory.net/games/4390"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "albert-beney-1865",
+      "andy-ducat-fulham-1886",
+      "archie-cross-1865",
+      "archie-gray-1878",
+      "charles-satterthwaite-royal-arsenal-1865",
+      "charlie-lewis-1865",
+      "charlie-satterthwaite-1865-2",
+      "david-greenaway-1865",
+      "david-neave-1865",
+      "harold-lee-1865",
+      "hugh-mcdonald-1865-2",
+      "joe-shaw-royal-arsenal-1865",
+      "percy-sands-1865",
+      "roddy-mceachrane-1865",
+      "sam-raybould-1865",
+      "tom-fitchie-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4369, https://www.lfchistory.net/games/4387"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "albert-sturgess-1882",
+      "bernard-wilkinson-1878",
+      "billy-batty-1886",
+      "billy-parker-sheffield-united-1865",
+      "bob-benson-1883",
+      "ernest-needham-1865",
+      "george-brown-1880",
+      "george-featherstone-1865",
+      "jack-peart-1888",
+      "james-hobson-1865",
+      "joe-brooks-1865",
+      "joe-lievesley-1883",
+      "joe-mcghie-sheffield-united-1865",
+      "johnny-lang-sheffield-united-1865",
+      "peter-kyle-royal-arsenal-1865",
+      "robert-evans-1865",
+      "wally-hardinge-1886"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4363, https://www.lfchistory.net/games/4378"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "andrew-hunter-sheffield-wednesday-1865",
+      "andrew-wilson-1879",
+      "billy-lloyd-1865",
+      "frank-bradshaw-1884",
+      "frank-foxall-1865",
+      "frank-rollinson-1865",
+      "frank-stringfellow-1865",
+      "harry-burton-1865",
+      "harry-chapman-1865",
+      "jack-lyall-1865",
+      "jimmy-spoors-1865",
+      "teddy-davison-1887",
+      "tom-brittleton-1882",
+      "tommy-bolland-1865",
+      "walter-holbem-sheffield-wednesday-1865",
+      "william-bartlett-sheffield-wednesday-1865",
+      "willie-layton-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4376, https://www.lfchistory.net/games/4394"
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "bertie-elkin-1886",
+      "fred-smith-1887",
+      "jimmy-settle-1875",
+      "laurence-abrams-1889",
+      "peter-proudfoot-1882"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "albert-milton-1865",
+      "arthur-bridgett-1882",
+      "arthur-brown-1865",
+      "william-hogg-1879",
+      "dick-roose-1865",
+      "gavin-jarvie-1865",
+      "george-bridgett-sunderland-1865",
+      "george-holley-1885",
+      "harry-forster-1865",
+      "harry-low-1865",
+      "john-thompson-1865",
+      "leigh-roose-1877",
+      "peter-kelly-1865",
+      "tommy-tait-1865",
+      "william-agnew-sunderland-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4381, https://www.lfchistory.net/games/4395"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "billy-davies-1883",
+      "bob-pailor-1887",
+      "charlie-hewitt-1865",
+      "fred-buck-1865-2",
+      "freddie-brown-1865",
+      "george-baddeley-1865-2",
+      "hubert-pearson-1865",
+      "jesse-pennington-1883",
+      "joe-dorsett-1888",
+      "ross-fielding-1865",
+      "sid-bowser-1891",
+      "ted-pheasant-1877"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "alf-bishop-1865",
+      "bert-hoskins-1885",
+      "billy-blunt-1886",
+      "billy-harrison-1886",
+      "billy-wooldridge-1865",
+      "jack-shelton-1865",
+      "kenneth-hunt-1884",
+      "sid-corfield-1883",
+      "tommy-lunn-1865",
+      "wally-radford-1865",
+      "ted-collins-1865",
+      "george-hedley-1865"
+    ],
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
   }
 ]

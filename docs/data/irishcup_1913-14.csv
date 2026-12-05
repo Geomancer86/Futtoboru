@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,bohemians,belfast-celtic,0,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1,,distillery,glentoran,0,0,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1,,shelbourne,cliftonville,7,0,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1,,st-jamess-gate,linfield,0,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1r,,glentoran,distillery,1,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1r2,,distillery,glentoran,1,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1r3,,glentoran,distillery,0,0,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+R1r4,,distillery,glentoran,1,2,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+QF,,belfast-celtic,shelbourne,1,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+QFr,,shelbourne,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+SF,,glentoran,shelbourne,1,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+SF,,linfield,glenavon,4,2,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+SFr,,glentoran,shelbourne,1,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+SFr2,,glentoran,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+SFr3,,glentoran,shelbourne,2,1,,,https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup
+F,1914-03-28,glentoran,linfield,3,1,20000,"Grosvenor Park, Belfast","https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup;page: Glentoran J. Lindsay and W. Lindsay, Linfield McEwan, referee J. Baker (goal counts not clear); scorers not copied"

@@ -6,11 +6,11 @@
       "billy-brawn-1878",
       "joe-bache-1880",
       "billy-garraty-1865",
-      "alex-leake-1865",
+      "alex-leake-1871",
       "freddie-miles-1865",
       "joe-pearson-1865",
       "jack-windmill-1865",
-      "harry-hampton-1865",
+      "harry-hampton-1885",
       "albert-hall-1865",
       "howard-spencer-1875",
       "albert-wilkes-1875",
@@ -44,7 +44,7 @@
       "billie-gillespie-1865",
       "lot-jones-1882",
       "billy-meredith-1874",
-      "irvine-thornley-1865",
+      "irvine-thornley-1883",
       "sandy-turnbull-1865-2",
       "john-christie-1865-2",
       "sammy-frost-1865",
@@ -73,9 +73,9 @@
       "alfred-sellman-1865",
       "walter-wigmore-1865-2",
       "oakey-field-1865",
-      "benny-green-1865",
+      "benny-green-1883",
       "charles-harvey-1865",
-      "billy-jones-1865",
+      "billy-jones-1881",
       "thomas-jones-1865",
       "bob-mcroberts-1865",
       "charlie-tickle-1865",
@@ -89,7 +89,7 @@
     "club": "liverpool",
     "players": [
       "john-carlin-1865",
-      "tom-chorlton-1865",
+      "tom-chorlton-1882",
       "jack-cox-1865",
       "ned-doig-1866",
       "billy-dunlop-1865-2",
@@ -101,7 +101,7 @@
       "george-latham-1881",
       "dickie-morris-1865",
       "david-murray-1865",
-      "jack-parkinson-1865-2",
+      "jack-parkinson-1883",
       "maurice-parry-1865",
       "alex-raisbeck-1865",
       "sam-raybould-1865",
@@ -117,7 +117,7 @@
     "players": [
       "arthur-box-1865",
       "harry-cotton-1865",
-      "william-cope-1865-2",
+      "william-cope-1884",
       "james-hamilton-1865-4",
       "thomas-reaney-1865",
       "william-bradbury-1865",
@@ -127,10 +127,10 @@
       "vic-horrocks-1865",
       "ben-jones-1865",
       "sam-whittingham-1865",
-      "dick-allman-1865",
+      "dick-allman-1883",
       "george-bowen-1865-2",
-      "adrian-capes-1865-2",
-      "robert-carter-1865",
+      "adrian-capes-1873",
+      "robert-carter-1880",
       "bert-eardley-1865",
       "william-loverseed-1865",
       "harry-mountford-1865",
@@ -140,9 +140,16 @@
       "edward-williams-1865",
       "ernest-mullineux-1865",
       "dick-evans-1865",
-      "tom-simpson-1865"
+      "tom-simpson-1865",
+      "billy-cope-burslem-port-vale-1865",
+      "samuel-whittingham-burslem-port-vale-1865",
+      "bob-carter-burslem-port-vale-1865",
+      "messina-allman-burslem-port-vale-1865",
+      "ernie-mullineux-burslem-port-vale-1865",
+      "bertram-eardley-burslem-port-vale-1865",
+      "tommy-simpson-burslem-port-vale-1865"
     ],
-    "notes": "R-82: Burslem Port Vale: Wikipedia season page table (total apps; manager-secretary Sam Gleaves; captain not stated; Athletic Ground, Cobridge); includes the three men marked departed. Skipped: W. Edwards (initial). Flags blank for Thomas Reaney, Enoch Rowley, William Thomas, Edward Williams and Tom Simpson. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season",
+    "notes": "R-82: Burslem Port Vale: Wikipedia season page table (total apps; manager-secretary Sam Gleaves; captain not stated; Athletic Ground, Cobridge); includes the three men marked departed. Skipped: W. Edwards (initial). Flags blank for Thomas Reaney, Enoch Rowley, William Thomas, Edward Williams and Tom Simpson. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4241, https://www.lfchistory.net/games/4223). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "athletic-ground-cobridge"
   },
   {
@@ -172,9 +179,15 @@
       "alex-robertson-1865-4",
       "alf-schofield-1865-2",
       "harry-williams-1865-2",
-      "dick-wombwell-1865"
+      "dick-wombwell-1865",
+      "alec-downie-newton-heath-1865",
+      "charlie-roberts-newton-heath-1865",
+      "john-allan-newton-heath-1865",
+      "jock-peddie-newton-heath-1865",
+      "henry-williams-newton-heath-1865",
+      "jack-fitchett-newton-heath-1865"
     ],
-    "notes": "R-82: Manchester United (club id newton-heath): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain Jack Peddie). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season",
+    "notes": "R-82: Manchester United (club id newton-heath): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain Jack Peddie). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4227, https://www.lfchistory.net/games/4244). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "bank-street-clayton"
   },
   {
@@ -184,7 +197,7 @@
       "tom-wolstenholme-1865",
       "edgar-chadwick-1869",
       "jack-scott-1865",
-      "bob-birkett-1865",
+      "bob-birket-1865",
       "edward-threlfall-1865",
       "arthur-hull-1865",
       "robert-hogg-1865",
@@ -200,16 +213,18 @@
       "alfred-gittins-1865",
       "fred-heywood-1865-2",
       "john-jones-1865",
-      "james-reilly-1865"
+      "james-reilly-1865",
+      "alfred-jolley-blackpool-1865",
+      "edgar-chadwick-glossop-north-end-1869"
     ],
-    "notes": "R-82: Blackpool: Wikipedia season page appearance table (League + FA Cup apps; no manager, captain, positions or nationalities on the page; Bloomfield Road is the club's permanent home from the start of 1901-02 per the Bloomfield Road page). Skipped: W. Lowe and J. Gow (initials). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season",
+    "notes": "R-82: Blackpool: Wikipedia season page appearance table (League + FA Cup apps; no manager, captain, positions or nationalities on the page; Bloomfield Road is the club's permanent home from the start of 1901-02 per the Bloomfield Road page). Skipped: W. Lowe and J. Gow (initials). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4235, https://www.lfchistory.net/games/4222). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "bloomfield-road"
   },
   {
     "club": "hull-city",
     "players": [
       "george-cook-1865-2",
-      "jimmy-whitehouse-1865-2",
+      "james-whitehouse-1865",
       "mark-andrews-1865",
       "george-brooks-1865",
       "michael-carney-1865",
@@ -226,7 +241,7 @@
       "oscar-mackrill-1865",
       "jack-manning-1865",
       "george-rushton-1865-2",
-      "george-spence-1865",
+      "george-spence-1877",
       "harry-wilkinson-1865-2"
     ],
     "notes": "R-82: Hull City's first season (friendlies and the FA Cup only; not yet in the League): Wikipedia season page squad table (name, position, nationality; no appearances printed; captain Tom Jones; no manager). First match 1 September 1904 at the Boulevard, Hull F.C.'s ground. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season, https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
@@ -236,10 +251,10 @@
     "club": "newcastle-united",
     "players": [
       "jimmy-lawrence-1865",
-      "andrew-mccombie-1876",
+      "andy-mccombie-sunderland-1865",
       "jack-carr-1865",
       "alex-gardner-1865",
-      "andy-aitken-1865",
+      "andy-aitken-1877",
       "peter-mcwilliam-1879",
       "jock-rutherford-1884",
       "james-howie-1865",
@@ -277,8 +292,8 @@
       "james-farquhar-1865",
       "william-hogg-1879",
       "james-watson-1865",
-      "jimmy-gemmell-1865-2",
-      "dusty-rhodes-1865",
+      "jimmy-gemmell-1880",
+      "dusty-rhodes-1882",
       "george-arthur-bridgett-1882",
       "george-holley-1885"
     ],
@@ -294,7 +309,7 @@
       "rab-howell-1865",
       "harry-johnson-1876",
       "john-lang-1865",
-      "joe-lievesley-1865",
+      "joe-lievesley-1883",
       "bert-lipsham-1865",
       "ernest-needham-1873",
       "fred-priest-1875",
@@ -307,7 +322,7 @@
     "club": "sheffield-wednesday",
     "players": [
       "bill-bartlett-1865",
-      "frank-bradshaw-1865",
+      "frank-bradshaw-1884",
       "harry-burton-1865",
       "harry-chapman-1865",
       "tommy-crawshaw-1865",
@@ -336,7 +351,7 @@
       "arnie-whittaker-1865",
       "willie-mciver-1865",
       "adam-bowman-1865",
-      "billy-bradshaw-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
       "bob-evans-1865",
       "sam-wolstenholme-1865"
     ],
@@ -346,17 +361,28 @@
   {
     "club": "bolton-wanderers",
     "players": [
-      "wattie-white-1865",
-      "sam-marsh-1865"
+      "walter-white-1882",
+      "sam-marsh-1865",
+      "herbert-broomfield-1865",
+      "charlie-ostick-bolton-wanderers-1865",
+      "bob-struthers-1865",
+      "bob-clifford-bolton-wanderers-1865",
+      "sam-greenhalgh-1865",
+      "john-boyd-bolton-wanderers-1865",
+      "david-stokes-1865",
+      "albert-shepherd-1885",
+      "wattie-white-bolton-wanderers-1865",
+      "tom-wilson-bolton-wanderers-1865",
+      "dai-davies-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4240, https://www.lfchistory.net/games/4225). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "burnden-park"
   },
   {
     "club": "preston-north-end",
     "players": [
       "peter-mcbride-1877",
-      "harry-wilcox-1865",
+      "harry-wilcox-1878",
       "dicky-bond-1883",
       "percy-smith-1865",
       "james-wilson-1865-3"
@@ -367,16 +393,16 @@
   {
     "club": "royal-arsenal",
     "players": [
-      "john-dick-1865",
+      "john-dick-1877",
       "jimmy-jackson-1865-2",
       "archie-cross-1865",
-      "james-ashcroft-1878",
+      "jimmy-ashcroft-1878",
       "tommy-briercliffe-1865",
       "bill-gooing-1865",
       "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
-      "archie-gray-1865",
+      "archie-gray-1878",
       "david-neave-1865",
       "charlie-satterthwaite-1865-2"
     ],
@@ -424,7 +450,7 @@
     "club": "middlesbrough",
     "players": [
       "david-smith-1865-3",
-      "andy-davidson-1865",
+      "andrew-davidson-1878",
       "joe-cassidy-1872",
       "abraham-jones-1865",
       "tim-williamson-1884",
@@ -437,9 +463,26 @@
   {
     "club": "west-bromwich-albion",
     "players": [
-      "jesse-pennington-1883"
+      "jesse-pennington-1883",
+      "fred-cook-west-bromwich-albion-1865",
+      "jackie-kifford-west-bromwich-albion-1865",
+      "amos-adams-west-bromwich-albion-1865",
+      "arthur-randle-west-bromwich-albion-1865",
+      "ted-pheasant-1877",
+      "jack-manners-west-bromwich-albion-1865",
+      "laurie-bell-west-bromwich-albion-1865",
+      "walter-smith-west-bromwich-albion-1865",
+      "harold-aston-west-bromwich-albion-1865",
+      "harry-brown-1883",
+      "george-dorsett-1865",
+      "ike-webb-1865",
+      "james-bowden-west-bromwich-albion-1865",
+      "harry-hadley-1877",
+      "arthur-davies-1886",
+      "walter-jack-west-bromwich-albion-1865",
+      "albert-lewis-west-bromwich-albion-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4233, https://www.lfchistory.net/games/4219). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "the-hawthorns"
   },
   {
@@ -484,9 +527,18 @@
       "billy-green-1865",
       "doug-macfarlane-1865",
       "hugh-moffat-1865",
-      "dick-smith-1865-2"
+      "dick-smith-1865-2",
+      "robert-henderson-burnley-1865",
+      "david-walders-burnley-1865",
+      "george-atkinson-burnley-1865",
+      "andrew-ross-burnley-1865",
+      "joe-smith-burnley-1865",
+      "joe-taylor-1865",
+      "jack-walders-burnley-1865",
+      "jimmy-hogan-bolton-wanderers-1882",
+      "doug-mcfarlane-burnley-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4220, https://www.lfchistory.net/games/4245). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "turf-moor"
   },
   {
@@ -496,21 +548,43 @@
       "peter-chambers-1865",
       "harry-clay-1865",
       "billy-tuft-1865",
-      "dick-wombwell-1865-2",
+      "dick-wombwell-1865",
       "samuel-gilligan-1865",
       "arthur-spear-1865",
-      "harry-thickett-1865"
+      "harry-thickett-1865",
+      "alf-gilson-bristol-city-1865",
+      "william-tuft-bristol-city-1865",
+      "billy-jones-bristol-city-1865",
+      "james-hosie-bristol-city-1865",
+      "alf-dean-1877",
+      "sammy-gilligan-bristol-city-1865",
+      "albert-fisher-bristol-city-1865",
+      "freddie-fenton-bristol-city-1865",
+      "walter-bennett-bristol-city-1865",
+      "arthur-capes-1865-2"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4226, https://www.lfchistory.net/games/4242). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "ashton-gate"
   },
   {
     "club": "grimsby-town",
     "players": [
       "alf-nelmes-1865",
-      "bert-morley-1882"
+      "bert-morley-1882",
+      "martin-spendiff-1865",
+      "charles-mochan-grimsby-town-1865",
+      "james-mcgregor-grimsby-town-1865",
+      "george-mcdiarmid-grimsby-town-1865",
+      "alfred-nelmes-grimsby-town-1865",
+      "jack-reynolds-grimsby-town-1865",
+      "martin-higgins-grimsby-town-1865",
+      "langford-baker-grimsby-town-1865",
+      "percy-turner-1879",
+      "william-ross-1874",
+      "gordon-coles-grimsby-town-1865",
+      "harry-phillips-grimsby-town-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4234, https://www.lfchistory.net/games/4221). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "blundell-park"
   },
   {
@@ -523,9 +597,15 @@
       "richard-hood-1865",
       "billy-simpson-1865",
       "freddy-simpson-1865",
-      "dennis-odonnell-1865"
+      "dennis-odonnell-1865",
+      "george-buist-lincoln-city-1865",
+      "charles-laverick-lincoln-city-1865",
+      "john-martin-lincoln-city-1865",
+      "magnus-odonnell-lincoln-city-1865",
+      "william-pallister-lincoln-city-1865",
+      "edward-brown-lincoln-city-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4231, https://www.lfchistory.net/games/4216). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "sincil-bank"
   },
   {
@@ -533,11 +613,21 @@
     "players": [
       "walter-robinson-1865",
       "bob-pollock-1865",
-      "james-blessington-1865-2",
+      "james-blessington-1865",
       "billy-bannister-1865",
-      "jimmy-durrant-1865"
+      "jimmy-durrant-1865",
+      "walter-smith-1884",
+      "jack-bennett-leicester-fosse-1865",
+      "bill-oakes-leicester-fosse-1865",
+      "arthur-collins-leicester-fosse-1865",
+      "matthew-brunton-leicester-fosse-1865",
+      "james-hyett-leicester-fosse-1865",
+      "ike-evenson-leicester-fosse-1865",
+      "arthur-mounteney-1865",
+      "jack-sheffield-leicester-fosse-1865",
+      "tommy-allsopp-leicester-fosse-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4232, https://www.lfchistory.net/games/4217). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "filbert-street"
   },
   {
@@ -571,11 +661,11 @@
       "james-dickson-1865-2",
       "robert-stalker-1865-3",
       "john-muir-1865-3",
-      "archie-devine-1865",
+      "archie-devine-1886",
       "john-forsyth-1865",
       "george-couper-1865"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1904-05 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1904-05.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1904-05 (190409191, 190410291, 190411051, 190411261, 190412031, 190412101, 190412241, 190412311, 190501021, 190501071, 190501281, 190502111, 190503041, 190503111, 190504171, 190505101); appended to the existing squad, not a full-season list."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1904-05 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1904-05.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1904-05 (190409191, 190410291, 190411051, 190411261, 190412031, 190412101, 190412241, 190412311, 190501021, 190501071, 190501281, 190502111, 190503041, 190503111, 190504171, 190505101); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190412031.html, https://londonhearts.com/scores/games/190409191.html, https://londonhearts.com/scores/games/190502251.html, https://londonhearts.com/scores/games/190503041.html, https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190501071.html, https://londonhearts.com/scores/games/190412311.html, https://londonhearts.com/scores/games/190411051.html, https://londonhearts.com/scores/games/190410291.html, https://londonhearts.com/scores/games/190410151.html, https://londonhearts.com/scores/games/190412241.html, https://londonhearts.com/scores/games/190412101.html, https://londonhearts.com/scores/games/190411261.html, https://londonhearts.com/scores/games/190503111.html"
   },
   {
     "club": "kilmarnock",
@@ -590,14 +680,14 @@
       "alex-ferguson-currie-1865-2",
       "william-gibson-1865-2",
       "william-banks-1865",
-      "james-blair-1865",
+      "james-blair-1883",
       "hugh-morton-1865",
       "george-anderson-1865-4",
       "james-maxwell-1865-5",
       "thomas-fairfoull-1865",
       "alex-graham-1865"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190408201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501071); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190408201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501071); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501071.html"
   },
   {
     "club": "falkirk",
@@ -632,11 +722,12 @@
       "thomas-mckenzie-1865",
       "hughie-wilson-1869",
       "philip-cole-1865",
-      "james-comrie-1865",
+      "james-comrie-1881",
       "john-kidd-1865-2",
-      "david-munro-1865"
+      "david-munro-1865",
+      "hugh-wilson-third-lanark-1865"
     ],
-    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190408271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411261); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190408271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411261); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411261.html, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
   },
   {
     "club": "celtic",
@@ -654,9 +745,10 @@
       "james-young-1865-3",
       "finlay-maclean-1865-2",
       "jimmy-quinn-1865",
-      "alec-mcnair-1865"
+      "alec-mcnair-1865",
+      "david-hamilton-1865-2"
     ],
-    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190408291.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190409191); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190408291.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190409191); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190409191.html"
   },
   {
     "club": "leith-athletic",
@@ -681,7 +773,7 @@
     "players": [
       "john-montgomery-1865",
       "william-anderson-1865-2",
-      "peter-boyle-1865-2",
+      "peter-boyle-1876",
       "alex-caie-1865",
       "andrew-mcnab-1865",
       "hugh-mcneil-1865-3",
@@ -692,11 +784,11 @@
       "james-haxton-1865",
       "john-mclean-1865-3",
       "daniel-crainey-1865",
-      "thomas-henry-atherton-1865-2",
+      "thomas-henry-atherton-1865",
       "george-nicol-1865",
-      "william-joyce-1865"
+      "william-joyce-1877"
     ],
-    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190409171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412311); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190409171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412311); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412311.html"
   },
   {
     "club": "airdrieonians",
@@ -719,7 +811,7 @@
       "john-kennedy-1865-2",
       "charles-garrett-1865"
     ],
-    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190409241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412031); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190409241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412031); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412031.html"
   },
   {
     "club": "rangers",
@@ -737,9 +829,23 @@
       "tom-sinclair-1865",
       "john-walker-1865-6",
       "alexander-mackie-1865",
-      "robert-hamilton-1865-2"
+      "robert-hamilton-1865-2",
+      "george-gilchrist-rangers-1865",
+      "james-stark-1865",
+      "andrew-easton-rangers-1865",
+      "charles-donaghy-1865",
+      "jim-turnbull-1865",
+      "john-watson-1865-3",
+      "adam-gourlay-1865-2",
+      "bob-mcewan-rangers-1865",
+      "robert-campbell-1865-3",
+      "tommy-low-1865",
+      "john-chalmers-rangers-1865",
+      "john-robertson-1865",
+      "robert-mccoll-rangers-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190409261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411051); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190409261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411051); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411051.html, https://en.wikipedia.org/wiki/1904–05_Rangers_F.C._season, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
   },
   {
     "club": "partick-thistle",
@@ -754,9 +860,12 @@
       "william-massie-1865",
       "sam-kennedy-1865",
       "robert-gray-1865",
-      "john-curran-1865-3"
+      "john-curran-1865-3",
+      "thomas-harvey-1865",
+      "andrew-wilson-1865",
+      "david-walker-1865"
     ],
-    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190410011.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190410011.html (one sampled match; not a full-season squad). R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190410151.html"
   },
   {
     "club": "st-mirren",
@@ -775,9 +884,21 @@
       "donald-greenlees-1865",
       "david-lindsay-1865",
       "james-cunningham-1865",
-      "george-reid-1865-2"
+      "george-reid-1865-2",
+      "william-macpherson-st-mirren-1865",
+      "alex-russell-st-mirren-1865",
+      "james-smith-1865-4",
+      "walter-bruce-1865-2",
+      "john-wright-1865-2",
+      "hugh-morgan-1865",
+      "john-stevenson-1865-3",
+      "abraham-kerr-st-mirren-1865",
+      "hugh-higgins-st-mirren-1865",
+      "edward-riddell-1865-2",
+      "john-barr-st-mirren-1865",
+      "john-docherty-st-mirren-1865"
     ],
-    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190410221.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190412101, 190502111); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190410221.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190412101, 190502111); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412101.html, https://cairterscorner.com/2022/05/01/1904-05/"
   },
   {
     "club": "dundee",
@@ -796,9 +917,18 @@
       "hugh-mcnaught-1865-3",
       "james-jeffrey-1865-2",
       "thomas-brown-1865-3",
-      "robert-findlay-1865"
+      "robert-findlay-1865",
+      "matthew-michael-reilly-dundee-1865",
+      "arthur-brand-1865",
+      "alan-bell-dundee-1865",
+      "john-darroch-1865",
+      "jimmy-jeffray-dundee-1865",
+      "sandy-macfarlane-1865",
+      "tom-mcateer-dundee-1865",
+      "john-mchardy-dundee-1865",
+      "matthew-reilly-dundee-1865"
     ],
-    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190411121.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501281); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190411121.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501281); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190502251.html, https://en.wikipedia.org/wiki/1904–05_Dundee_F.C._season"
   },
   {
     "club": "port-glasgow-athletic",
@@ -817,7 +947,7 @@
       "george-ritchie-1865",
       "samuel-allan-1865"
     ],
-    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190411191.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412241); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190411191.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412241); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412241.html"
   },
   {
     "club": "queens-park",
@@ -839,7 +969,7 @@
       "john-scott-1865-3",
       "peter-forbes-jones-1865"
     ],
-    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190502041.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503111); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190502041.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503111); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503111.html"
   },
   {
     "club": "greenock-morton",
@@ -857,7 +987,7 @@
       "robert-grieve-1865",
       "robert-roberts-1865"
     ],
-    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190502181.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503041); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190502181.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503041); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503041.html"
   },
   {
     "club": "st-bernards",
@@ -906,14 +1036,14 @@
       "james-harrower-1865-2",
       "george-fyfe-1865",
       "george-stewart-1865",
-      "bernard-donaghy-1865",
+      "bernard-donaghy-1882",
       "duncan-mclean-1865-2",
       "paddy-callaghan-1865",
       "john-campbell-1865-2",
       "james-main-1865",
       "george-sneddon-1865"
     ],
-    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190410291, 190501021); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190410291, 190501021); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190410291.html"
   },
   {
     "club": "derby-county",
@@ -940,13 +1070,22 @@
       "john-graham-1865-3",
       "fred-halliday-1865",
       "jimmy-mclean-1865",
-      "john-mcmillan-1865",
+      "johnny-mcmillan-1871",
       "jimmy-millar-1865",
       "george-robinson-1865-2",
       "james-conlin-1881",
-      "willie-wilson-1865-2"
+      "willie-wilson-1865-2",
+      "james-garvey-bradford-city-1865",
+      "jimmy-henderson-bradford-city-1865",
+      "bob-jefferson-bradford-city-1865",
+      "andrew-mcgeachan-bradford-city-1865",
+      "jimmy-conlin-bradford-city-1865",
+      "fred-mearns-bradford-city-1865",
+      "john-beckram-1865",
+      "bert-shinner-bradford-city-1865",
+      "alex-whaites-bradford-city-1865"
     ],
-    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-257: Wikipedia William Wilson (defender) gives Bradford City 1903-05 (a span, not an appearance record)."
+    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-257: Wikipedia William Wilson (defender) gives Bradford City 1903-05 (a span, not an appearance record). R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4236, https://www.lfchistory.net/games/4215). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
   },
   {
     "club": "us-parisienne",
@@ -1003,5 +1142,124 @@
       "henri-moigneu-1887"
     ],
     "notes": "R-100: partial entry (capped men only): the men of the two France XIs of 12 February (v Switzerland) and 7 May 1905 (v Belgium); the page prints FC Paris for Verlet in February and CA Paris for the others, all mapped to the one club with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "billy-law-1882",
+      "tommy-thorpe-1881",
+      "harry-davies-1876",
+      "joe-raby-1873",
+      "james-shinner-1877",
+      "len-hyde-1876",
+      "walter-langton-1865",
+      "ellis-wright-doncaster-rovers-1865",
+      "joshua-burn-doncaster-rovers-1865",
+      "andrew-gordon-doncaster-rovers-1865",
+      "matt-moralee-doncaster-rovers-1865",
+      "alfred-wilkinson-doncaster-rovers-1865",
+      "bob-norris-doncaster-rovers-1865",
+      "william-butler-doncaster-rovers-1865",
+      "arthur-birch-doncaster-rovers-1865",
+      "laurie-pember-doncaster-rovers-1865",
+      "tom-tompkins-doncaster-rovers-1865"
+    ],
+    "notes": "R-508: doncaster-rovers first (re)entry season 1904-05: men printed with full names and placed at the club in 1904-05 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Billy_Law, https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876), https://en.wikipedia.org/wiki/James_Shinner, https://en.wikipedia.org/wiki/Joe_Raby, https://en.wikipedia.org/wiki/Len_Hyde, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://en.wikipedia.org/wiki/Tommy_Thorpe, https://query.wikidata.org/ R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4237, https://www.lfchistory.net/games/4243). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "bob-hewitson-1865",
+      "jimmy-hay-barnsley-1865",
+      "matt-edwards-barnsley-1865",
+      "james-mcguire-barnsley-1865",
+      "mike-donagher-barnsley-1865",
+      "arnold-oxspring-barnsley-1865",
+      "alec-hellewell-barnsley-1865",
+      "jack-beech-barnsley-1865",
+      "aaron-jones-barnsley-1865",
+      "frank-cornan-1865",
+      "joe-brooks-barnsley-1865",
+      "jimmy-gill-barnsley-1865",
+      "tommy-birtles-barnsley-1865",
+      "frank-heppinstall-barnsley-1865",
+      "george-wall-1885"
+    ],
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4228, https://www.lfchistory.net/games/4218). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "burton-united",
+    "players": [
+      "harry-bromage-1879",
+      "charlie-aston-burton-united-1865",
+      "orlando-evans-burton-united-1865",
+      "christopher-mann-burton-united-1865",
+      "william-wildin-burton-united-1865",
+      "willie-gould-burton-united-1865",
+      "alfred-aston-burton-united-1865",
+      "fred-hargraves-burton-united-1865",
+      "harry-frost-burton-united-1865",
+      "clem-beddow-burton-united-1865"
+    ],
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4239, https://www.lfchistory.net/games/4212). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "sam-hardy-chesterfield-town-1865",
+      "emerson-marples-chesterfield-town-1865",
+      "walter-gadsby-chesterfield-town-1865",
+      "james-haig-chesterfield-town-1865",
+      "albert-tye-chesterfield-town-1865",
+      "frank-thacker-chesterfield-town-1865",
+      "isaac-tomlinson-1865",
+      "frank-newton-chesterfield-town-1865",
+      "arthur-taylor-chesterfield-town-1865",
+      "ernie-gadsby-chesterfield-town-1865",
+      "william-evans-chesterfield-town-1865",
+      "dick-ray-1876",
+      "billy-banner-chesterfield-town-1865",
+      "paul-smith-chesterfield-town-1865",
+      "herbert-munday-chesterfield-town-1865",
+      "frank-kelly-chesterfield-town-1865"
+    ],
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4230, https://www.lfchistory.net/games/4214). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "james-bagshaw-1874",
+      "william-thompson-gainsborough-trinity-1865",
+      "fred-thackeray-gainsborough-trinity-1865",
+      "george-hall-gainsborough-trinity-1865",
+      "bill-jenkinson-gainsborough-trinity-1865",
+      "harry-hempshall-gainsborough-trinity-1865",
+      "billy-langham-1876",
+      "percy-milsom-gainsborough-trinity-1865",
+      "alf-twigg-gainsborough-trinity-1865",
+      "frank-foxall-1865",
+      "garnet-walkerdine-gainsborough-trinity-1865",
+      "bill-floyd-gainsborough-trinity-1865",
+      "abe-foxall-1865"
+    ],
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4238, https://www.lfchistory.net/games/4224). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "frank-davies-glossop-north-end-1865",
+      "william-synott-glossop-north-end-1865",
+      "willie-orr-1875",
+      "john-boden-glossop-north-end-1865",
+      "thomas-phillips-glossop-north-end-1865",
+      "leon-gall-glossop-north-end-1865",
+      "kilty-cameron-glossop-north-end-1865",
+      "everard-lawrence-glossop-north-end-1865",
+      "joseph-irvine-glossop-north-end-1865",
+      "archie-goodall-derby-county-1865",
+      "eddie-murphy-glossop-north-end-1865",
+      "fred-spiksley-1870"
+    ],
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4229, https://www.lfchistory.net/games/4213). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
   }
 ]

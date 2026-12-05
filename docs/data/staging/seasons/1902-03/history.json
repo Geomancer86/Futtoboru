@@ -1,0 +1,102 @@
+[
+  {
+    "id": "history-league-table-1902-03-first",
+    "kind": "other",
+    "date": "1903",
+    "clubs": [
+      "sheffield-wednesday",
+      "aston-villa",
+      "sunderland",
+      "sheffield-united",
+      "liverpool",
+      "stoke",
+      "west-bromwich-albion",
+      "bury",
+      "derby-county",
+      "nottingham-forest",
+      "wolverhampton-wanderers",
+      "everton",
+      "middlesbrough",
+      "newcastle-united",
+      "notts-county",
+      "blackburn-rovers",
+      "grimsby-town",
+      "bolton-wanderers"
+    ],
+    "summary": "Final 1902-03 First Division table (position, club, points): 1 sheffield-wednesday 42; 2 aston-villa 41; 3 sunderland 41; 4 sheffield-united 39; 5 liverpool 38; 6 stoke 37; 7 west-bromwich-albion 36; 8 bury 35; 9 derby-county 35; 10 nottingham-forest 35; 11 wolverhampton-wanderers 33; 12 everton 32; 13 middlesbrough 32; 14 newcastle-united 32; 15 notts-county 31; 16 blackburn-rovers 29; 17 grimsby-town 25; 18 bolton-wanderers 19. Champions: The Wednesday (42; their first title). Relegated: Grimsby Town (17th, 25) and Bolton Wanderers (18th, 19).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-league-table-1902-03-second",
+    "kind": "other",
+    "date": "1903",
+    "clubs": [
+      "ardwick",
+      "small-heath",
+      "royal-arsenal",
+      "bristol-city",
+      "newton-heath",
+      "chesterfield-town",
+      "preston-north-end",
+      "barnsley",
+      "burslem-port-vale",
+      "lincoln-city",
+      "glossop-north-end",
+      "gainsborough-trinity",
+      "burton-united",
+      "blackpool",
+      "leicester-fosse",
+      "doncaster-rovers",
+      "stockport-county",
+      "burnley"
+    ],
+    "summary": "Final 1902-03 Second Division table (position, club, points): 1 ardwick 54; 2 small-heath 51; 3 royal-arsenal 48; 4 bristol-city 42; 5 newton-heath 38; 6 chesterfield-town 37; 7 preston-north-end 36; 8 barnsley 34; 9 burslem-port-vale 34; 10 lincoln-city 30; 11 glossop-north-end 29; 12 gainsborough-trinity 29; 13 burton-united 29; 14 blackpool 28; 15 leicester-fosse 28; 16 doncaster-rovers 25; 17 stockport-county 20; 18 burnley 20. Champions: Manchester City (54), promoted with Small Heath (51). Bottom three: Doncaster Rovers (16th, 25; first election, Fail, replaced by Bradford City), Stockport County (17th, 20; third election, Pass) and Burnley (18th, 20; third election, Pass). The Wikipedia page prints \"Failed re-election and demoted\" at Doncaster Rovers and \"Re-elected\" at Stockport County; Burnley carry no label there (City Ground: Pass). Newton Heath played this season as Manchester United (staged id `newton-heath`).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1902-03",
+    "date": "1903-04-18",
+    "clubs": [
+      "bury",
+      "derby-county"
+    ],
+    "summary": "1902-03 FA Cup final: Bury 6-0 Derby County, Crystal Palace, Sat 18 April 1903 (63,102; referee J. Adams; goals Ross 20, Sagar 48, Leeming 56 and 76, Wood 57, Plant 59). The 6-0 is the largest winning margin in an FA Cup final. Semi-finals 21 March 1903; round 1 proper 7 February 1903.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1903",
+    "kind": "agm",
+    "date": "1903",
+    "clubs": [
+      "doncaster-rovers",
+      "stockport-county",
+      "burnley",
+      "bradford-city",
+      "ardwick",
+      "small-heath",
+      "grimsby-town",
+      "bolton-wanderers"
+    ],
+    "summary": "1903 annual meeting (election of the Second Division): of the bottom three of 1902-03, Doncaster Rovers (16th, 25 points; first election) failed re-election and were replaced by Bradford City (formed 1903, never having played a game; staged era event league-1903-annual-meeting-bradford-city-elected); Stockport County (17th, 20; third election) and Burnley (18th, 20; third election) were re-elected. Promoted: Manchester City and Small Heath; relegated from the First Division: Grimsby Town and Bolton Wanderers.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place and vote counts NOT printed on any page read; year only (the staged event gives a month placeholder). Doncaster Rovers returned in 1904 (see 1903-04 AGM). Manchester City is `ardwick`."
+  }
+]

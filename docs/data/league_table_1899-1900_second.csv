@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1899-1900,1,sheffield-wednesday,34,25,4,5,84,22,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,2,bolton-wanderers,34,22,8,4,79,25,52,promoted,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,3,small-heath,34,20,6,8,78,38,46,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,4,newton-heath,34,20,4,10,63,27,44,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,5,leicester-fosse,34,17,9,8,53,36,43,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,6,grimsby-town,34,17,6,11,67,46,40,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,7,chesterfield-town,34,16,6,12,65,60,38,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,8,royal-arsenal,34,16,4,14,61,43,36,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,9,lincoln-city,34,14,8,12,46,43,36,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,10,new-brighton-tower,34,13,9,12,66,58,35,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,11,burslem-port-vale,34,14,6,14,39,49,34,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,12,walsall,34,12,8,14,50,55,32,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,13,gainsborough-trinity,34,9,7,18,47,75,25,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,14,middlesbrough,34,8,8,18,39,69,24,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,15,burton-swifts,34,9,6,19,43,84,24,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,16,barnsley,34,8,7,19,46,79,23,re-elected,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,17,luton-town,34,5,8,21,40,75,18,failed re-election,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-1900,18,loughborough,34,1,6,27,18,100,8,failed re-election,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League

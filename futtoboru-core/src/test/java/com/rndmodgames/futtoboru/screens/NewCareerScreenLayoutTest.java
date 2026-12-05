@@ -242,7 +242,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
             for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
                 ids.add(o.season().getDataId());
             }
-            assertEquals(List.of("1888-89", "1889-90"), ids);
+            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94"), ids); // PACK-92
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
                 screen.buildStepNow(0, false);
@@ -250,7 +250,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(2, grid.getChildren().size, where + ": a card per start season");
+                assertEquals(4, grid.getChildren().size, where + ": a card per start season");
             }
             screen.pickSeasonAt(1);
             assertEquals("1889-90", screen.choices().season().getDataId());
@@ -263,6 +263,17 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:preston-north-end"), where + ": Preston can be picked");
+            }
+            screen.pickSeasonAt(2); // PACK-92: 1892-93, two divisions of clubs on the club step
+            assertEquals("1892-93", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step 1892-93";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertNotNull(grid.findActor("club:sunderland"), where + ": Sunderland can be picked");
             }
             screen.pickSeasonAt(0); // the next test meets the default world again
             assertEquals("1888-89", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
@@ -281,7 +292,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
         java.io.File previous = com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder();
         java.io.File folder = java.nio.file.Files.createTempDirectory("futtoboru-carry-layout").toFile();
         try {
-            int index = screen.seasonOptions().size() - 1;
+            int index = 1; // PACK-92: 1892-93 and 1893-94 follow on the season step
             assertEquals("1889-90", screen.seasonOptions().get(index).season().getDataId());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);

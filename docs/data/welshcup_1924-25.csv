@@ -1,0 +1,78 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RQ3,,machynnleth,aberystwyth-university-college,0,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,portmadoc,aberystwyth-town,1,0,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,llanidloes,builth-wells,8,2,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,rhayader,nomads,,,,,"https://www.rsssf.org/tablesw/wal1925.html;printed 'Rhayader Central Wales', read as rhayader by progression;printed w/o (walkover); Rhayader Central Wales advance"
+RQ3,,welshpool,caersws-cwr,14,0,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,newtown,llanfyllin,1,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,cardiff-civil-service,rhiwderin,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3,,bargoed-rbl,merthyr-ymca,,,,,https://www.rsssf.org/tablesw/wal1925.html;printed w/o (walkover); Bargoed RBL advance
+RQ3,,llanbradach,caerau,1,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ3r,,newtown,llanfyllin,2,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ5,,llanfairfechan,penmaenmawr,1,2,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ5,,buckley-athletic,courtaulds,2,0,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ5,,penrhyn-quarry,caernarvon-town,0,0,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ5,,llandudno-junction,llanrwst,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ5r,,penrhyn-quarry,caernarvon-town,0,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,aberystwyth-university-college,llanidloes,1,2,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,rhayader,llandrindod-wells-fc,2,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,barmouth,portmadoc,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,llanfyllin,welshpool,2,4,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,caerau,bargoed-rbl,4,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,cardiff-camerons,porth-amateurs,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,cardiff-civil-service,new-tredegar,2,3,,,https://www.rsssf.org/tablesw/wal1925.html
+RQ6,,risca-town,penrhiwceiber,1,3,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,llangollen,graessers,3,4,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,oak-alyn-rovers,brymbo-green,1,3,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,buckley-athletic,llandudno-junction,2,3,,,"https://www.rsssf.org/tablesw/wal1925.html;printed 'Buckley', read as buckley-athletic by progression"
+R2,,penmaenmawr,caernarvon-town,4,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,rhayader,llanidloes,1,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,barmouth,welshpool,0,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,new-tredegar,penrhiwceiber,2,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,swansea-amateurs,aberpergwm,,,,,https://www.rsssf.org/tablesw/wal1925.html;printed: Amateurs withdrew after abandonment; advance=aberpergwm;printed abd (abandoned) Amateurs withdrew after abandonment
+R2,,pembroke-dock,port-talbot,5,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R2,,caerau,cardiff-camerons,4,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,shrewsbury-town,rhos,3,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,mold-town,llandudno-junction,6,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,acrefair,flint,0,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,brymbo-green,graessers,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,chirk,oswestry-town,1,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,druids,wellington-town,1,3,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,rhyl-1900,denbigh-town,4,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,colwyn-bay-swifts,holywell,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,llandudno-fc,penmaenmawr,1,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,holyhead,bangor,1,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,welshpool,llanidloes,0,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,aberaman,new-tredegar,0,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,pembroke-dock,bridgend-town,0,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,aberpergwm,cardiff-corinthians,2,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,caerau,mid-rhondda,1,4,,,https://www.rsssf.org/tablesw/wal1925.html
+R3,,barry,lovells-athletic,3,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R3r,,holyhead,bangor,2,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R3r,,welshpool,llanidloes,0,5,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,oswestry-town,mold-town,0,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,mid-rhondda,bridgend-town,1,0,,,"https://www.rsssf.org/tablesw/wal1925.html;printed 'Mid Rondda', read as Mid Rhondda"
+R4,,brymbo-green,llandudno-fc,0,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,holyhead,flint,0,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,aberpergwm,new-tredegar,2,3,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,colwyn-bay-swifts,wellington-town,3,3,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,rhyl-1900,shrewsbury-town,0,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R4,,llanidloes,barry,2,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R4r,,colwyn-bay-swifts,wellington-town,1,5,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,wrexham,llanelli,5,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,newport-county,wellington-town,2,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,mold-town,llandudno-fc,1,0,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,flint,new-tredegar,2,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,aberdare-athletic,llanidloes,5,2,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,merthyr-town,shrewsbury-town,3,1,,,https://www.rsssf.org/tablesw/wal1925.html
+R5,,pontypridd,mid-rhondda,3,2,,,"https://www.rsssf.org/tablesw/wal1925.html;printed 'Mid Rondda', read as Mid Rhondda"
+R5,,swansea-town,cardiff-city,4,0,,,https://www.rsssf.org/tablesw/wal1925.html
+QF,,swansea-town,aberdare-athletic,1,0,,,https://www.rsssf.org/tablesw/wal1925.html
+QF,,newport-county,wrexham,0,1,,,https://www.rsssf.org/tablesw/wal1925.html
+QF,,mold-town,pontypridd,3,0,,,https://www.rsssf.org/tablesw/wal1925.html
+QF,,flint,merthyr-town,1,0,,,https://www.rsssf.org/tablesw/wal1925.html
+SF,,mold-town,flint,1,1,,Wrexham,https://www.rsssf.org/tablesw/wal1925.html
+SF,,swansea-town,wrexham,1,3,,Swansea,https://www.rsssf.org/tablesw/wal1925.html
+SFr,,mold-town,flint,0,0,,Wrexham,https://www.rsssf.org/tablesw/wal1925.html
+SFr2,,mold-town,flint,0,1,,Wrexham,https://www.rsssf.org/tablesw/wal1925.html
+F,1925-04-29,wrexham,flint,3,1,6565,"Racecourse Ground, Wrexham","https://www.rsssf.org/tablesw/wal1925.html;date, venue and crowd as printed on the round header"

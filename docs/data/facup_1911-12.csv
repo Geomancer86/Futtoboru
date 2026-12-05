@@ -1,0 +1,87 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1912-01-13,small-heath,barnsley,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-22,barnsley,small-heath,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,darlington,brighton-and-hove-albion,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,bury,millwall-athletic,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,liverpool,leyton,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,preston-north-end,ardwick,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,southampton,coventry-city,0,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,watford,wolverhampton-wanderers,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-24,wolverhampton-wanderers,watford,10,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,nottingham-forest,bradford-park-avenue,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,blackburn-rovers,norwich-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,aston-villa,walsall,6,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,bolton-wanderers,royal-arsenal,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,southport-central,reading,0,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,crewe-alexandra,blackpool,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-22,blackpool,crewe-alexandra,2,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-25,crewe-alexandra,blackpool,1,2,,Hyde Road,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,middlesbrough,sheffield-wednesday,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-25,sheffield-wednesday,middlesbrough,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,west-bromwich-albion,tottenham-hotspur,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,sunderland,plymouth-argyle,3,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,derby-county,newcastle-united,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,lincoln-city,stockport-county,2,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,luton-town,notts-county,2,4,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,swindon-town,sutton-junction,5,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,queens-park-rangers,bradford-city,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-18,bradford-city,queens-park-rangers,4,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,fulham,burnley,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,brentford,crystal-palace,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-17,crystal-palace,brentford,4,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,bristol-rovers,portsmouth,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,northampton-town,bristol-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,west-ham-united,gainsborough-trinity,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,newton-heath,huddersfield-town,3,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,leeds-city,glossop-north-end,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,clapton-orient,everton,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,oldham-athletic,hull-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-16,hull-city,oldham-athletic,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,chelsea,sheffield-united,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1,1912-01-13,croydon-common,leicester-fosse,2,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R1R,1912-01-22,leicester-fosse,croydon-common,6,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,darlington,northampton-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2R,1912-02-08,northampton-town,darlington,2,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,aston-villa,reading,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2R,1912-02-07,reading,aston-villa,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,bolton-wanderers,blackpool,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,wolverhampton-wanderers,lincoln-city,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,middlesbrough,west-ham-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2R,1912-02-08,west-ham-united,middlesbrough,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,derby-county,blackburn-rovers,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,everton,bury,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2R,1912-02-08,everton,bury,6,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,swindon-town,notts-county,2,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,ardwick,oldham-athletic,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,fulham,liverpool,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,barnsley,leicester-fosse,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,coventry-city,newton-heath,1,5,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,bradford-city,chelsea,2,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,leeds-city,west-bromwich-albion,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,crystal-palace,sunderland,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2R,1912-02-07,sunderland,crystal-palace,1,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R2,1912-02-03,bradford-park-avenue,portsmouth,2,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,reading,newton-heath,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3R,1912-02-29,newton-heath,reading,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,blackburn-rovers,wolverhampton-wanderers,3,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,bolton-wanderers,barnsley,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,sunderland,west-bromwich-albion,1,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,fulham,northampton-town,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,west-ham-united,swindon-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3R,1912-02-28,swindon-town,west-ham-united,4,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,oldham-athletic,everton,0,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R3,1912-02-24,bradford-park-avenue,bradford-city,0,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4,1912-03-09,west-bromwich-albion,fulham,3,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4,1912-03-09,swindon-town,everton,2,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4,1912-03-09,barnsley,bradford-city,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4R,1912-03-13,bradford-city,barnsley,0,0,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4R,1912-03-18,barnsley,bradford-city,0,0,,Elland Road,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4R,1912-03-21,barnsley,bradford-city,3,2,,Bramall Lane,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4,1912-03-09,newton-heath,blackburn-rovers,1,1,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+R4R,1912-03-14,blackburn-rovers,newton-heath,4,2,,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+SF,1912-03-30,west-bromwich-albion,blackburn-rovers,0,0,,"Anfield, Liverpool",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+SFR,1912-04-03,west-bromwich-albion,blackburn-rovers,1,0,,"Hillsborough, Sheffield",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+SF,1912-03-30,barnsley,swindon-town,0,0,,"Stamford Bridge, London",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+SFR,1912-04-03,barnsley,swindon-town,1,0,,"Meadow Lane, Nottingham",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+F,1912-04-20,barnsley,west-bromwich-albion,0,0,54434,"Crystal Palace, London",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup
+FR,1912-04-24,barnsley,west-bromwich-albion,1,0,38555,"Bramall Lane, Sheffield",SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup

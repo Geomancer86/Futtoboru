@@ -235,7 +235,7 @@
       "james-parkinson-1862",
       "james-mcnee-1865",
       "harry-gardiner-1865",
-      "jimmy-munro-1865",
+      "jimmy-munro-1870",
       "john-somerville-1865",
       "jim-cassidy-1865",
       "alex-paton-1865",
@@ -391,7 +391,7 @@
     "players": [
       "david-haddow-1867",
       "archie-goodall-1865",
-      "john-cox-1867",
+      "john-cox-1870",
       "john-goodall-1863",
       "walter-roulstone-1864",
       "johnny-mcmillan-1871",
@@ -577,14 +577,14 @@
       "jimmy-hannah-1868",
       "bob-mcfarlane-1866",
       "john-rae-1862",
-      "peter-mccracken-1865",
+      "peter-mccracken-1869",
       "james-gillespie-1865",
       "bob-roberts-1859"
     ],
     "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling. ALL-00: John Rae (https://en.wikipedia.org/wiki/John_Rae_(footballer,_born_1862)), Peter McCracken (https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)), James Gillespie (https://en.wikipedia.org/wiki/James_Gillespie_(footballer)), Albion 1890-92 each per Wikipedia infoboxes; Bob Roberts, West Bromwich goalkeeper on Albion books 1890-91 (https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)). Only men a source places there.",
     "moves": [
       {
-        "person": "peter-mccracken-1865",
+        "person": "peter-mccracken-1869",
         "from": "third-lanark",
         "to": "sunderland-albion",
         "date": "1890",
@@ -629,7 +629,7 @@
       "john-milne-1865",
       "david-robson-1865",
       "walter-rushton-1865",
-      "david-weir-1865",
+      "davie-weir-1863",
       "danny-whittle-1865",
       "joe-davies-1870"
     ],
@@ -1033,7 +1033,7 @@
       "harry-stansbie-1865",
       "harry-davies-1865",
       "wilbert-harrison-1865",
-      "jimmy-whitehouse-1865-2"
+      "james-whitehouse-1865"
     ],
     "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. Kinsey moved to Wolves in Jan 1891 (club page; his own infobox says 1891-93, conflict). Devey left for Villa in 1891. Hadley and Castle left before 1891-92, so placed here. Stansbie and Davies: season not stated, placed here unverified. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C., https://en.wikipedia.org/wiki/George_Kinsey, https://en.wikipedia.org/wiki/William_Siddons ALL-00: Wilbert Harrison (1886-91) and Jimmy Whitehouse (1890-92) per Wikidata Q8000103 / Q6201561 (infobox years). Whitehouse identity with the Hull-printed namesake record is the earlier lane's match (unverified)."
   },
@@ -1314,10 +1314,13 @@
     "club": "burslem-port-vale",
     "players": [
       "joe-barr-1865",
-      "john-nash-1865"
+      "john-nash-1865",
+      "frank-mcginnes-port-vale-1865",
+      "billy-reynolds-port-vale-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Joe Barr; John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
-    "ground": "athletic-ground-cobridge"
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Joe Barr; John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Frank McGinnes (1889-92), Billy Reynolds (1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
   },
   {
     "club": "doncaster-rovers",
@@ -1346,7 +1349,7 @@
     "players": [
       "william-calder-1869",
       "edward-cross-1865",
-      "harry-lilley-1868",
+      "e-lilley-1868",
       "ned-stringer-1865",
       "charlie-howlett-1865",
       "arthur-watson-1865",

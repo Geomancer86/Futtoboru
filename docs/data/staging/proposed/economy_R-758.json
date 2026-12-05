@@ -1,0 +1,137 @@
+[
+  {
+    "season": "1898-99",
+    "club": "league",
+    "item": "admission",
+    "amount": "6d",
+    "value": 6,
+    "pence": 6,
+    "printed": "the League imposed a minimum admission fee, set at six pence, for the first time at its 1890 Annual Meeting",
+    "source": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League minimum admission 1890 (6d): Northumbria dissertation (O. White) p. 39 citing Inglis p. 21; Scambler: 'The minimum price of admission for a League match was sixpence (2.5p)'. No later change to the minimum is printed in either, so the 1890 rule stands as in force; Scambler adds only that prices rose 'to an average of one shilling (5p) between the Wars' (an average, not a minimum, not recorded as a value)."
+  },
+  {
+    "season": "1905-06",
+    "club": "league",
+    "item": "admission",
+    "amount": "6d",
+    "value": 6,
+    "pence": 6,
+    "printed": "the League imposed a minimum admission fee, set at six pence, for the first time at its 1890 Annual Meeting",
+    "source": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League minimum admission 1890 (6d): Northumbria dissertation (O. White) p. 39 citing Inglis p. 21; Scambler: 'The minimum price of admission for a League match was sixpence (2.5p)'. No later change to the minimum is printed in either, so the 1890 rule stands as in force; Scambler adds only that prices rose 'to an average of one shilling (5p) between the Wars' (an average, not a minimum, not recorded as a value)."
+  },
+  {
+    "season": "1919-20",
+    "club": "league",
+    "item": "admission",
+    "amount": "6d",
+    "value": 6,
+    "pence": 6,
+    "printed": "the League imposed a minimum admission fee, set at six pence, for the first time at its 1890 Annual Meeting",
+    "source": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League minimum admission 1890 (6d): Northumbria dissertation (O. White) p. 39 citing Inglis p. 21; Scambler: 'The minimum price of admission for a League match was sixpence (2.5p)'. No later change to the minimum is printed in either, so the 1890 rule stands as in force; Scambler adds only that prices rose 'to an average of one shilling (5p) between the Wars' (an average, not a minimum, not recorded as a value)."
+  },
+  {
+    "season": "1925-26",
+    "club": "league",
+    "item": "admission",
+    "amount": "6d",
+    "value": 6,
+    "pence": 6,
+    "printed": "the League imposed a minimum admission fee, set at six pence, for the first time at its 1890 Annual Meeting",
+    "source": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League minimum admission 1890 (6d): Northumbria dissertation (O. White) p. 39 citing Inglis p. 21; Scambler: 'The minimum price of admission for a League match was sixpence (2.5p)'. No later change to the minimum is printed in either, so the 1890 rule stands as in force; Scambler adds only that prices rose 'to an average of one shilling (5p) between the Wars' (an average, not a minimum, not recorded as a value)."
+  },
+  {
+    "season": "1905-06",
+    "club": "league",
+    "item": "wage-max",
+    "amount": "£4 a week",
+    "value": 80,
+    "pence": 960,
+    "printed": "A maximum wage of £4 a week ... and a ban on match bonuses were introduced in the 1901-2 season",
+    "source": [
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "sources": [
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League maximum wage 1901-02 (£4 a week): Scambler; Spartacus: 'set the maximum wage of professional footballers playing in the Football League at £4 a week', effective 'at the beginning of the 1901-02 season'. Northumbria dissertation chapter 2: the FA at its May 1900 AGM 'set the maximum wage at £4 per week and prohibited the payment of bonuses'. Sources differ on FA 1900 vs League 1901; the amount agrees. No change printed before 1920."
+  },
+  {
+    "season": "1919-20",
+    "club": "league",
+    "item": "wage-max",
+    "amount": "£4 a week",
+    "value": 80,
+    "pence": 960,
+    "printed": "set the maximum wage of professional footballers playing in the Football League at £4 a week",
+    "source": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League maximum wage 1901-02 (£4 a week), no change printed before 1920. Spartacus dates the next change only 'In 1920 the Football League Management Committee proposed a reduction to £9 per week maximum' (month not printed, so whether it took effect inside 1919-20 is unknown; verify before promote)."
+  },
+  {
+    "season": "1925-26",
+    "club": "league",
+    "item": "wage-max",
+    "amount": "£8 a week (playing season)",
+    "value": 160,
+    "pence": 1920,
+    "printed": "it was reduced to £8 for a 37 weeks playing season and £6 for the 15 weeks close season",
+    "source": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "confidence": "unverified",
+    "notes": "rule-in-force, League maximum wage cut to £8 (playing season; £6 close season). Spartacus: 1920 '£9 per week maximum', 'The following year it was reduced to £8 for a 37 weeks playing season and £6 for the 15 weeks close season'. PFA article (Wikipedia): League authorities agreed to 'impose a £1 cut to the maximum wage (£9 a week at that time)'. Scambler: 'Through most of the interwar years the maximum wage was £8 per week'. Spartacus says 1921; either way before 1925-26."
+  }
+]

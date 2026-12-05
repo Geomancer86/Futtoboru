@@ -1,0 +1,51 @@
+[
+  {
+    "id": "history-league-table-1896",
+    "kind": "other",
+    "date": "1896",
+    "clubs": [
+      "lomas-academy",
+      "flores-athletic",
+      "lomas-athletic",
+      "belgrano-athletic-club",
+      "retiro-athletic-club"
+    ],
+    "summary": "Final 1896 table as printed by RSSSF (position, club, played-won-drawn-lost, goals, points): 1 lomas-academy 8-6-0-2 18:10 12; 2 flores-athletic 8-5-0-3 17:8 10; 3 lomas-athletic 8-4-1-3 16:11 9; 4 belgrano-athletic-club 8-3-2-3 10:15 8; 5 retiro-athletic-club 8-0-1-7 6:23 1. Champions: Lomas Academy (RSSSF: decided in round 11, 4-0 v Retiro, bracketed date 11 July; en Wikipedia: first title, the second team of Lomas Athletic Club). en Wikipedia top scorers Thomas Fearnley Allen (Flores) and Juan Anderson (Lomas), 7 each.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "en Wikipedia prints the same figures. RSSSF prints Lomas Athletic v Belgrano Athletic as 1-1 (Iwa) and 2-2 (Buenos Aires Herald). en Wikipedia says Lomas was dissolved after its last tournament; not dated. Reference only (D17)."
+  },
+  {
+    "id": "history-1896-saint-lawrence-renamed-belgrano-athletic",
+    "kind": "other",
+    "date": "1896-04-30",
+    "clubs": [
+      "belgrano-athletic-club"
+    ],
+    "summary": "RSSSF, quoting The Buenos Aires Herald: the Saint Lawrence A. C. has changed its name to that of the Belgrano Athletic Club (bracketed date 30 April, on the 1896 page).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html"
+    ],
+    "notes": "The date is bracketed on RSSSF, i.e. reconstructed from the press report, and the year is that of the 1896 page. Belgrano Athletic debuts in the 1896 league (en Wikipedia). Reference only (D17)."
+  },
+  {
+    "id": "history-1896-belgrano-athletic-railway-merger",
+    "kind": "other",
+    "date": "1896-08-17",
+    "clubs": [
+      "belgrano-athletic-club",
+      "buenos-aires-and-rosario-railway"
+    ],
+    "summary": "RSSSF: on 17 August (bracketed) a new Belgrano Athletic Club is formed as the merger of the old Belgrano Athletic Club and the Buenos Aires and Rosario Railway Athletic Club. en Wikipedia: Buenos Aires and Rosario Railway merged with Belgrano Athletic Club.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Bracketed date on RSSSF; en Wikipedia gives no date. Reference only (D17)."
+  }
+]

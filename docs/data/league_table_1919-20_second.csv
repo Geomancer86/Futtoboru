@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1919-20,1,tottenham-hotspur,42,32,6,4,102,32,70,champions,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,2,huddersfield-town,42,28,8,6,97,38,64,promoted,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,3,small-heath,42,24,8,10,85,34,56,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,4,blackpool,42,21,10,11,65,47,52,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,5,bury,42,20,8,14,60,44,48,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,6,fulham,42,19,9,14,61,50,47,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,7,west-ham-united,42,19,9,14,47,40,47,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,8,bristol-city,42,13,17,12,46,43,43,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,9,south-shields,42,15,12,15,58,48,42,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,10,stoke,42,18,6,18,60,54,42,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,11,hull-city,42,18,6,18,78,72,42,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,12,barnsley,42,15,10,17,61,55,40,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,13,burslem-port-vale,42,16,8,18,59,62,40,Port Vale (Leeds City): the 42 games include the 8 played by Leeds City before its expulsion; Port Vale took over its fixtures,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,14,leicester-fosse,42,15,10,17,41,61,40,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,15,clapton-orient,42,16,6,20,51,59,38,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,16,stockport-county,42,14,9,19,52,61,37,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,17,rotherham-county,42,13,8,21,51,83,34,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,18,nottingham-forest,42,11,9,22,43,73,31,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,19,wolverhampton-wanderers,42,10,10,22,55,80,30,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,20,coventry-city,42,9,11,22,35,73,29,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,21,lincoln-city,42,9,9,24,44,101,27,failed re-election,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
+1919-20,22,grimsby-town,42,10,5,27,34,75,25,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League

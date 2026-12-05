@@ -53,5 +53,294 @@
       "https://en.wikipedia.org/wiki/West_Midlands_(Regional)_League"
     ],
     "notes": "RES-03a. Formed 1889 with 12 clubs; the first three seasons were not completed. 1892-93 champions Wolverhampton Wanderers reserves (fchd.info only). Which other League clubs entered a second eleven is not found (placeholder)."
+  },
+  {
+    "id": "football-league-lancashire-section",
+    "name": "Football League Lancashire Section",
+    "longName": "The Football League, Lancashire Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16 (and later wartime seasons): a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of two six-club divisions (10 games each, Northern and Southern). Appearances do not count in players' official records (Wikipedia)."
+  },
+  {
+    "id": "football-league-midland-section",
+    "name": "Football League Midland Section",
+    "longName": "The Football League, Midland Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16: a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of three six-club divisions (Northern, Southern, Midland; 10 games each)."
+  },
+  {
+    "id": "london-combination",
+    "name": "London Combination",
+    "longName": "The London Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London_Combination",
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. Inaugurated in 1915 with twelve founder members (Arsenal, Brentford, Chelsea, Clapton Orient, Croydon Common, Crystal Palace, Fulham, Millwall, Queens Park Rangers, Tottenham Hotspur, Watford, West Ham United); first-team matches until 1919, then reserve teams (Wikipedia). 1915-16: a 12-club Principal Tournament and a 14-club Supplementary Tournament (RSSSF)."
+  },
+  {
+    "id": "south-western-combination",
+    "name": "South-Western Combination",
+    "longName": "The South-Western Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. 1915-16: seven clubs, one tournament, no subsidiary (Portsmouth first, RSSSF; Swindon and Newport printed with 11 games)."
+  },
+  {
+    "id": "belfast-district-league",
+    "name": "Belfast and District League",
+    "longName": "The Belfast and District League (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League",
+      "https://en.wikipedia.org/wiki/Belfast_and_District_League"
+    ],
+    "notes": "R-563. Unofficial wartime league that replaced the suspended Irish League after 1914-15; 1915-16 six clubs, 18 September to 27 November 1915, 30 matches, all in Belfast (Wikipedia). Belfast Celtic did not play that season."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-north",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-south",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-north",
+    "name": "Football League Midland Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-south",
+    "name": "Football League Midland Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-midland",
+    "name": "Football League Midland Section, Subsidiary Tournament, Midland Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Midland Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Midland Division."
+  },
+  {
+    "id": "london-combination-supplementary",
+    "name": "London Combination, Supplementary (subsidiary) Tournament",
+    "longName": "London Combination, Supplementary (subsidiary) Tournament (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): London Combination, Supplementary (subsidiary) Tournament."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-a",
+    "name": "Football League Lancashire Section Subsidiary Group A",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-b",
+    "name": "Football League Lancashire Section Subsidiary Group B",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-c",
+    "name": "Football League Lancashire Section Subsidiary Group C",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-d",
+    "name": "Football League Lancashire Section Subsidiary Group D",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-a",
+    "name": "Football League Midland Section Subsidiary Group A",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-b",
+    "name": "Football League Midland Section Subsidiary Group B",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-c",
+    "name": "Football League Midland Section Subsidiary Group C",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-d",
+    "name": "Football League Midland Section Subsidiary Group D",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "midland-victory-league",
+    "name": "Midland Victory League",
+    "longName": "The Midland Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: four clubs, six games each (West Bromwich Albion, Derby County and Wolverhampton Wanderers level on 7 points, Aston Villa 3; RSSSF England 1918/19). No dates or origin text read."
+  },
+  {
+    "id": "northern-victory-league",
+    "name": "Northern Victory League",
+    "longName": "The Northern Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: eight clubs, 14 games each, Middlesbrough first with 21 points (RSSSF England 1918/19). No dates or origin text read."
+  },
+  {
+    "id": "football-league-third",
+    "name": "Football League Third Division",
+    "longName": "The Football League, Third Division",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "notes": "R-564: the Third Division of 1920-21, 22 clubs formed mainly from the Southern League Division One of 1919-20 (Wikipedia 1920-21 League page: \"in effect the Third Division South of the following season\"; from 1921-22 the division was split into North and South with 22 more clubs, per the City Ground). Staged so the 1920-21 season.json edition resolves."
+  },
+  {
+    "id": "football-league-third-north",
+    "name": "Football League Third Division North",
+    "longName": "The Football League, Third Division North",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division_North"
+    ],
+    "notes": "R-565: formed for 1921-22 from northern clubs (20 clubs, 38 matches each); the champions were promoted to the Second Division and the bottom two went to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42)."
+  },
+  {
+    "id": "football-league-third-south",
+    "name": "Football League Third Division South",
+    "longName": "The Football League, Third Division South",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
+    ],
+    "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42)."
+  },
+  {
+    "id": "league-of-ireland",
+    "name": "League of Ireland",
+    "longName": "The League of Ireland (the Free State League)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_League_of_Ireland",
+      "https://en.wikipedia.org/wiki/League_of_Ireland"
+    ],
+    "notes": "R-569. Founded in June 1921 by the Leinster FA after it left the IFA; first season 17 September to 17 December 1921, eight Dublin clubs, 14 games each (2 points a win; table ranked by points, goal difference, goals scored). 1922-23 twelve clubs, 1923-24 and 1924-25 ten. Ireland = the Irish Free State (26 counties)."
+  },
+  {
+    "id": "fai-cup",
+    "name": "FAI Cup",
+    "longName": "The FAI Cup (the Free State Cup, 1923-36)",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923."
+  },
+  {
+    "id": "argentine-primera-division",
+    "name": "Argentine Primera Division",
+    "longName": "The Argentine Association Football League championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'."
   }
 ]

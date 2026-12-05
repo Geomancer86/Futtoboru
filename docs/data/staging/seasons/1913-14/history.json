@@ -1,0 +1,101 @@
+[
+  {
+    "id": "history-league-table-1913-14-first",
+    "kind": "other",
+    "date": "1914",
+    "clubs": [
+      "blackburn-rovers",
+      "aston-villa",
+      "middlesbrough",
+      "oldham-athletic",
+      "west-bromwich-albion",
+      "bolton-wanderers",
+      "sunderland",
+      "chelsea",
+      "bradford-city",
+      "sheffield-united",
+      "newcastle-united",
+      "burnley",
+      "ardwick",
+      "newton-heath",
+      "everton",
+      "liverpool",
+      "tottenham-hotspur",
+      "sheffield-wednesday",
+      "preston-north-end",
+      "derby-county"
+    ],
+    "summary": "Final 1913-14 First Division table (position, club, points): 1 blackburn-rovers 51; 2 aston-villa 44; 3 middlesbrough 43; 4 oldham-athletic 43; 5 west-bromwich-albion 43; 6 bolton-wanderers 42; 7 sunderland 40; 8 chelsea 39; 9 bradford-city 38; 10 sheffield-united 37; 11 newcastle-united 37; 12 burnley 36; 13 ardwick 36; 14 newton-heath 36; 15 everton 35; 16 liverpool 35; 17 tottenham-hotspur 34; 18 sheffield-wednesday 34; 19 preston-north-end 30; 20 derby-county 27. Champions: Blackburn Rovers (51 points; their second title). Relegated: Preston North End (19th, 30) and Derby County (20th, 27). Tight middle: Aston Villa 44, then Middlesbrough, Oldham Athletic and West Bromwich Albion on 43. Birmingham is `small-heath`, Manchester City `ardwick`, Manchester United `newton-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1913-14_first.csv."
+  },
+  {
+    "id": "history-league-table-1913-14-second",
+    "kind": "other",
+    "date": "1914",
+    "clubs": [
+      "notts-county",
+      "bradford-park-avenue",
+      "royal-arsenal",
+      "leeds-city",
+      "barnsley",
+      "clapton-orient",
+      "hull-city",
+      "bristol-city",
+      "wolverhampton-wanderers",
+      "bury",
+      "fulham",
+      "stockport-county",
+      "huddersfield-town",
+      "small-heath",
+      "grimsby-town",
+      "blackpool",
+      "glossop-north-end",
+      "leicester-fosse",
+      "lincoln-city",
+      "nottingham-forest"
+    ],
+    "summary": "Final 1913-14 Second Division table (position, club, points): 1 notts-county 53; 2 bradford-park-avenue 49; 3 royal-arsenal 49; 4 leeds-city 47; 5 barnsley 45; 6 clapton-orient 43; 7 hull-city 41; 8 bristol-city 41; 9 wolverhampton-wanderers 41; 10 bury 40; 11 fulham 38; 12 stockport-county 36; 13 huddersfield-town 34; 14 small-heath 34; 15 grimsby-town 34; 16 blackpool 32; 17 glossop-north-end 28; 18 leicester-fosse 26; 19 lincoln-city 26; 20 nottingham-forest 23. Champions: Notts County (53), promoted with Bradford (Park Avenue) (49; their first First Division season followed); Woolwich Arsenal were third on 49 points as printed. Notts County and Woolwich Arsenal were the two clubs relegated from the First Division in 1913; no new club joined. Bottom three as printed by the City Ground: Leicester Fosse (18th, 26 points; second election, Pass), Lincoln City (19th, 26; eighth election, Pass) and Nottingham Forest (20th, 23; first election, Pass); the Wikipedia table marks Lincoln City and Nottingham Forest \"Re-elected\".",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1913-14_second.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1913-14",
+    "date": "1914-04-25",
+    "clubs": [
+      "burnley",
+      "liverpool"
+    ],
+    "summary": "1913-14 FA Cup final: Burnley 1-0 Liverpool, Crystal Palace, Sat 25 April 1914 (72,778; Freeman 58; referee Herbert Bamlett, Gateshead). Semi-finals Sat 28 March 1914 (Burnley 0-0 Sheffield United at Old Trafford, replay Wed 1 April 1-0 at Goodison Park; Liverpool 2-0 Aston Villa at White Hart Lane). The fourth-round tie Manchester City v Sheffield United needed two replays (12 and 16 March); the staged event press-1914-fa-cup-final-burnley-liverpool carries the details.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1914",
+    "kind": "agm",
+    "date": "1914",
+    "clubs": [
+      "leicester-fosse",
+      "lincoln-city",
+      "nottingham-forest"
+    ],
+    "summary": "1914 annual meeting (year only here; see the staged event league-1914-promotion-relegation-reelection). City Ground list of re-elections for 1913-14 (Second Division): Leicester Fosse 18th (second election) Pass; Lincoln City 19th (eighth election) Pass; Nottingham Forest 20th (first election) Pass. No club failed re-election and the pages name no newly elected club. No meeting day or vote count printed on the pages read here.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+  }
+]

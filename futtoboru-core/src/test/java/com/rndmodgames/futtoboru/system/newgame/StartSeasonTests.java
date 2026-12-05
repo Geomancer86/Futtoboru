@@ -70,16 +70,11 @@ class StartSeasonTests extends BaseTest {
 
     @Test
     void theStartSeasonsComeFromTheData() {
-        GameData shipped = GameData.loadDefault();
-        assertFalse(shipped.startableSeasons().contains(START_1892), "no 1892-93 pack before 16 Dec");
-        shipped.useStartSeason(START_1892);
-        assertEquals("1888-89", shipped.startSeason(), "no 1892-93 pack, no 1892-93 start");
-
+        // PACK-92: the shipped season-1892-93 and season-1893-94 packs declare their start seasons
         GameData data = withPack();
-        assertEquals(List.of(), data.getReport().getErrors(), "the fixture pack is valid data");
+        assertEquals(List.of(), data.getReport().getErrors(), "the shipped packs are valid data");
         List<String> starts = data.startableSeasons();
-        assertEquals("1888-89", starts.get(0));
-        assertEquals(START_1892, starts.get(starts.size() - 1), "a pack's start season appears, after the shipped");
+        assertEquals(List.of("1888-89", "1889-90", START_1892, "1893-94"), starts, "the packs' start seasons, in order");
         assertEquals("1888-89", data.startSeason(), "the default stays 1888-89");
         data.useStartSeason("1890-91");
         assertEquals("1888-89", data.startSeason(), "not a start season");
@@ -95,7 +90,8 @@ class StartSeasonTests extends BaseTest {
         application.prepareNewGame();
         NewCareerBuilder builder = new NewCareerBuilder(application);
         List<NewCareerBuilder.SeasonOption> options = builder.seasons();
-        NewCareerBuilder.SeasonOption last = options.get(options.size() - 1);
+        NewCareerBuilder.SeasonOption last = options.stream()
+                .filter(o -> START_1892.equals(o.season().getDataId())).findFirst().orElseThrow(); // PACK-92
         assertEquals("1888-89", options.get(0).season().getDataId());
         assertTrue(built(options.get(0).season()), "the world is built for 1888-89");
         Season later = last.season();

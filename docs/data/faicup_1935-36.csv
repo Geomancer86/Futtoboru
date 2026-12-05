@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1936-01-01,gsr,reds-united,1,4,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R1,1936-01-11,bohemians,waterford-fc,7,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R1,1936-01-12,fordsons,bray-unknowns,2,2,,,"https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1r,1936-01-15,bray-unknowns,fordsons,1,6,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Cork'
+R1a,1936-01-12,dolphin-fc-dublin,drumcondra,1,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; abandoned because of encroachment by spectators (page note); refixed 16 January
+R1,1936-01-16,dolphin-fc-dublin,drumcondra,3,6,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed as the first round refixture
+R1,1936-01-12,dundalk-gnr,b-and-i,7,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Dundalk'
+R1,1936-01-12,hospitals-trust,sligo-rovers-fc,2,5,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R1,1936-01-12,shamrock-rovers,st-jamess-gate,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R1r,1936-01-15,st-jamess-gate,shamrock-rovers,1,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R1,1936-01-12,tramore-rookies,brideville,1,5,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R2,1936-02-08,bohemians,fordsons,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Cork'
+R2r,1936-02-19,fordsons,bohemians,3,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Cork'
+R2,1936-02-08,dundalk-gnr,reds-united,2,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; printed 'Dundalk'
+R2,1936-02-09,drumcondra,sligo-rovers-fc,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R2r,1936-02-12,sligo-rovers-fc,drumcondra,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R2r2,1936-02-19,drumcondra,sligo-rovers-fc,3,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+R2,1936-02-09,shamrock-rovers,brideville,5,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup
+SF,1936-03-01,shamrock-rovers,dundalk-gnr,2,2,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; page: Moore, Glen (pen) for Shamrock Rovers; Morgan, McCourt for Dundalk; printed 'Dundalk'"
+SFr,1936-03-04,shamrock-rovers,dundalk-gnr,2,1,,"Iveagh Grounds, Crumlin, Dublin","https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; page: Ward, Scully for Shamrock Rovers; O'Neill (pen) for Dundalk; printed 'Dundalk'"
+SF,1936-03-22,fordsons,drumcondra,5,2,,"The Mardyke, Cork","https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; page: Turnbull (3), King, O'Reilly for Cork; Meehan, Donnelly for Drumcondra; printed 'Cork'"
+F,1936-04-19,shamrock-rovers,fordsons,2,1,30946,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup; page: Moore 46, Reid 53 for Shamrock Rovers; Turnbull 80 for Cork; referee not printed; printed 'Cork'"
