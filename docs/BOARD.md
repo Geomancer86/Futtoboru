@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
 | ROLL-FLOW (2.5 S4): headless sitting 4: season end + rollover 1888-89 -> 1889-90 -> 1890, fix what breaks | WORKSTATION | `ws/ROLL-FLOW` | 2026-12-05 |
 | W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
-| GEN-WAR2 (D31): promote_season._generate counts only non-generated men toward 11, so promoting GEN-WAR's seasons would add a second 11; count all men | BOOK3PRO | `b3/GEN-WAR2` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
