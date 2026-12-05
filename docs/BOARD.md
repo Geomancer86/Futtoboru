@@ -29,6 +29,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-06: D66 committee reacts to an approach (match, grumble, wish well), Show the committee, paper prints it | WORKSTATION | `ws/CAREER-06` | 2026-12-04 |
 | RAT-E1 (D62): tools/data/ratings_from_evidence.py per RATINGS_FROM_EVIDENCE §7, built and tested on a synthetic fixture shaped like R-702; runs on R-702 when it lands | BOOK3PRO | `b3/RAT-E1` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
+| RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
