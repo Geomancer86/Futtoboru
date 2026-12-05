@@ -2070,9 +2070,9 @@
     "person": "ernest-needham-1873",
     "season": "1898-99",
     "club": "sheffield-united",
-    "leagueApps": null,
-    "leagueGoals": null,
-    "cupApps": null,
+    "leagueApps": 29,
+    "leagueGoals": 6,
+    "cupApps": 9,
     "caps": null,
     "honours": [
       {
@@ -2083,9 +2083,10 @@
       }
     ],
     "captain": true,
-    "notes": "Printed in the 1899 FA Cup final line-up as \"Ernest Needham\" (c).",
+    "notes": "Printed in the 1899 FA Cup final line-up as \"Ernest Needham\" (c). PM 2026-12-05: League/FA Cup figures from his article's career table (row sums agree with its printed totals 38/9); article: \"Under his captaincy, United won ... the FA Cup in 1899\"; 1898-99 England caps not printed (caps 1894-1902 only as a total).",
     "source": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)",
+      "https://en.wikipedia.org/wiki/Ernest_Needham (Career statistics: 1898-99 First Division 29 apps 6 gls, FA Cup 9 apps 3 gls, total 38/9)"
     ]
   },
   {
