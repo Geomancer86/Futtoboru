@@ -668,6 +668,11 @@ public final class NewCareerBuilder {
             Log.error(Log.UI_MENU, TAG, "ERROR creating initial attribute snapshots:", e);
         }
 
+        // Step 12a (START-1892): a league the data founded before the start day (the Scottish League in 1892) exists
+        // from the start; none in 1888-89
+        com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.atStart(
+                new com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context(currentGame, database(),
+                        Futtoboru.randomOf(app), null));
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)

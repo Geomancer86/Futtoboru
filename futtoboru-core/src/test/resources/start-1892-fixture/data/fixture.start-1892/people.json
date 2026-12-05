@@ -4569,5 +4569,641 @@
       "https://en.wikipedia.org/wiki/Rowland_Pennington"
     ],
     "notes": "Born St Helens; year only. Goalkeeper; Blackburn Rovers goalkeeper in the 1891 FA Cup final (St Helens and Whiston 1890-92 per the page; League games for Blackburn 1892)."
+  },
+  {
+    "id": "fixture.wolverhampton-wanderers-0",
+    "firstName": "John",
+    "lastName": "Jackson",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.wolverhampton-wanderers-1",
+    "firstName": "William",
+    "lastName": "Kenyon",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.preston-north-end-0",
+    "firstName": "John",
+    "lastName": "Dawson",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.derby-county-0",
+    "firstName": "John",
+    "lastName": "Marsden",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.derby-county-1",
+    "firstName": "William",
+    "lastName": "Nuttall",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burnley-0",
+    "firstName": "John",
+    "lastName": "Holt",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.blackburn-rovers-0",
+    "firstName": "John",
+    "lastName": "Crossley",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.notts-county-0",
+    "firstName": "John",
+    "lastName": "Marsden",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.west-bromwich-albion-0",
+    "firstName": "John",
+    "lastName": "Greenhalgh",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.west-bromwich-albion-1",
+    "firstName": "William",
+    "lastName": "Holt",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.accrington-0",
+    "firstName": "John",
+    "lastName": "Kenyon",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.accrington-1",
+    "firstName": "William",
+    "lastName": "Lomax",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.accrington-2",
+    "firstName": "James",
+    "lastName": "Marsden",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.accrington-3",
+    "firstName": "Thomas",
+    "lastName": "Nuttall",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.accrington-4",
+    "firstName": "George",
+    "lastName": "Ashworth",
+    "born": "1868-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.darwen-0",
+    "firstName": "John",
+    "lastName": "Greenhalgh",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.darwen-1",
+    "firstName": "William",
+    "lastName": "Holt",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.darwen-2",
+    "firstName": "James",
+    "lastName": "Ingham",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.darwen-3",
+    "firstName": "Thomas",
+    "lastName": "Jackson",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.darwen-4",
+    "firstName": "George",
+    "lastName": "Kenyon",
+    "born": "1868-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burton-swifts-0",
+    "firstName": "John",
+    "lastName": "Nuttall",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burton-swifts-1",
+    "firstName": "William",
+    "lastName": "Ashworth",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burton-swifts-2",
+    "firstName": "James",
+    "lastName": "Barlow",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burton-swifts-3",
+    "firstName": "Thomas",
+    "lastName": "Crossley",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.burton-swifts-4",
+    "firstName": "George",
+    "lastName": "Dawson",
+    "born": "1868-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.grimsby-town-0",
+    "firstName": "John",
+    "lastName": "Marsden",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.grimsby-town-1",
+    "firstName": "William",
+    "lastName": "Nuttall",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.bootle-0",
+    "firstName": "John",
+    "lastName": "Greenhalgh",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.bootle-1",
+    "firstName": "William",
+    "lastName": "Holt",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.bootle-2",
+    "firstName": "James",
+    "lastName": "Ingham",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.bootle-3",
+    "firstName": "Thomas",
+    "lastName": "Jackson",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-0",
+    "firstName": "John",
+    "lastName": "Barlow",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-1",
+    "firstName": "William",
+    "lastName": "Crossley",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-2",
+    "firstName": "James",
+    "lastName": "Dawson",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-3",
+    "firstName": "Thomas",
+    "lastName": "Eckersley",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-4",
+    "firstName": "George",
+    "lastName": "Fielding",
+    "born": "1868-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-5",
+    "firstName": "Joseph",
+    "lastName": "Greenhalgh",
+    "born": "1869-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-6",
+    "firstName": "Harry",
+    "lastName": "Holt",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.crewe-alexandra-7",
+    "firstName": "Robert",
+    "lastName": "Ingham",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-0",
+    "firstName": "John",
+    "lastName": "Holt",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-1",
+    "firstName": "William",
+    "lastName": "Ingham",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-2",
+    "firstName": "James",
+    "lastName": "Jackson",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-3",
+    "firstName": "Thomas",
+    "lastName": "Kenyon",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-4",
+    "firstName": "George",
+    "lastName": "Lomax",
+    "born": "1868-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-5",
+    "firstName": "Joseph",
+    "lastName": "Marsden",
+    "born": "1869-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-6",
+    "firstName": "Harry",
+    "lastName": "Nuttall",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-7",
+    "firstName": "Robert",
+    "lastName": "Ashworth",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-8",
+    "firstName": "Charles",
+    "lastName": "Barlow",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.walsall-9",
+    "firstName": "Fred",
+    "lastName": "Crossley",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.northwich-victoria-0",
+    "firstName": "John",
+    "lastName": "Eckersley",
+    "born": "1864-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.northwich-victoria-1",
+    "firstName": "William",
+    "lastName": "Fielding",
+    "born": "1865-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.northwich-victoria-2",
+    "firstName": "James",
+    "lastName": "Greenhalgh",
+    "born": "1866-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
+  },
+  {
+    "id": "fixture.northwich-victoria-3",
+    "firstName": "Thomas",
+    "lastName": "Holt",
+    "born": "1867-03-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "START-1892 test fixture only: a placeholder man padding a thin staged squad."
   }
 ]

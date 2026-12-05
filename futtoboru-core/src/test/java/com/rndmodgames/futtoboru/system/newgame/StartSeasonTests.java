@@ -182,6 +182,31 @@ class StartSeasonTests extends BaseTest {
     }
 
     @Test
+    void aLeagueFoundedBeforeTheStartExistsFromTheStart() {
+        DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
+        application.prepareNewGame();
+        SaveGame game = career(START_1892, "small-heath");
+        League scottish = Leagues.byDataId(game, "scottish-league");
+        assertNotNull(scottish, "the Scottish League (30 April 1890) is there on 1 April 1892");
+        assertEquals(11, scottish.getLeagueClubs().size(), "its founders, from their latest squads");
+        assertEquals(1, scottish.getEditions().size());
+        CompetitionEdition edition = scottish.getEditions().get(0);
+        assertTrue(edition.getName().endsWith("1892-93"), edition.getName());
+        assertEquals(1892, edition.getStartDate().getYear());
+        for (Club c : scottish.getLeagueClubs()) {
+            assertNotNull(game.getClubById(c.getId()), c.getDataId() + " is in the world");
+            assertNotNull(c.getCommittee(), c.getDataId() + " has its committee");
+        }
+        assertEquals(110, fixtures(scottish).size());
+        assertTrue(Leagues.inTwoLeagues(game).isEmpty());
+
+        // an 1888-89 start: the Scottish League is still founded on its day, not at the start
+        DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
+        application.prepareNewGame();
+        assertNull(Leagues.byDataId(career("1888-89", "preston-north-end"), "scottish-league"));
+    }
+
+    @Test
     void eighteenEightyEightIsByteIdenticalAfterLookingAtEighteenNinetyTwo() {
         DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
         application.prepareNewGame(SEED);
