@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "editions": [
     {
@@ -53,6 +54,24 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
       ],
       "notes": "Nine clubs, double round-robin, 72 results of which one is a walkover (RSSSF, page arg11.html; es Wikipedia prints the table, same figures). Racing Club is new in the Primera. Alumni and Porteno finished level on 23 points; Alumni won the championship playoff 2-1 on 26 November (at Gimnasia y Esgrima BA). Porteno v Belgrano Athletic (19 Nov) is a walkover, Belgrano withdrew. No relegation (es Wikipedia: the Asociacion cancelled relegations). Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1911",
+      "competition": "campeonato-paulista",
+      "name": "1911 Campeonato Paulista",
+      "participants": [
+        "sao-paulo-athletic-club",
+        "sport-club-americano-sao-paulo",
+        "clube-athletico-paulistano",
+        "germania-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+        "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
+      ],
+      "notes": "Six clubs, single round-robin of 5 matches each planned (24 rows played); Athletica das Palmeiras left the championship after 16 July (it had asked for its 3-4 defeat to be annulled; the league upheld the result). Sao Paulo Athletic champions. One match date disagrees: pt Wikipedia prints 12/12 for Ypiranga 1-2 Sao Paulo Athletic (listed between 1 and 22 October), RSSSF prints 12 October; the row follows RSSSF. Table as printed by pt Wikipedia (RSSSF prints the five clubs that stayed). Home and away as printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -104,6 +123,32 @@
         "sources": [
           "https://www.rsssf.org/tablesa/arg11.html",
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "notes": "First match printed 1911-05-03 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "notes": "Last match printed 1911-10-29 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },

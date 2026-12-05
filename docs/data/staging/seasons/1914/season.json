@@ -10,7 +10,8 @@
   ],
   "countries": [
     "bolivia",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "editions": [
     {
@@ -53,6 +54,43 @@
         "https://1891.uy/campeonatos/1/1914/partidos"
       ],
       "notes": "Eight clubs, 14 rounds (56 matches). Rows staged: the 14 Penarol matches only (1891.uy) and the three playoff matches (results_1914_uruguay_playoff.csv, played Jan-Feb 1915): River Plate won 1-0 in the third. RSSSF and es Wikipedia tables agree. Promoted Bristol and Defensor."
+    },
+    {
+      "id": "campeonato-paulista-1914",
+      "competition": "campeonato-paulista",
+      "name": "1914 Campeonato Paulista (LPF)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "associacao-atletica-campos-eliseos-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "internacional-sao-paulo",
+        "luzitano-sao-paulo",
+        "germania-sao-paulo",
+        "hydecroft-jundiai"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+        "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+      ],
+      "notes": "LPF: Campos Eliseos, Corinthians, Germania, Hydecroft (Jundiai), Internacional, Luzitano, Minas Gerais; 32 rows. Germania (after 19 July) and Hydecroft (after 10 October) abandoned and their matches were annulled for classification: rows keep the printed score with a note. RSSSF notes a second Campos Eliseos-Minas Gerais match not played (no row: no date or home side printed). Corinthians champions. Table as printed by RSSSF (pt Wikipedia prints totals including the annulled matches). A rival league (APEA) ran the same year. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1914",
+      "competition": "campeonato-paulista-apea",
+      "name": "1914 Campeonato Paulista (APEA)",
+      "participants": [
+        "associacao-atletica-sao-bento-sao-paulo",
+        "clube-athletico-paulistano",
+        "mackenzie-college-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "scottish-wanderers-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)",
+        "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+      ],
+      "notes": "APEA: AA das Palmeiras, Mackenzie, Paulistano, Sao Bento (AA Sao Bento), Scottish Wanderers, Ypiranga; 30 rows, no unplayed match. Sao Bento champions (title match Paulistano 1-2 Sao Bento, 1 November). RSSSF and pt Wikipedia equal; the printed table gives Paulistano GF 22, Mackenzie GA 14, Scottish Wanderers GA 23, the rows 23, 16 and 22. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -107,6 +145,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1914, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+          "notes": "First match printed 1914-04-05 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+          "notes": "Last match printed 1914-11-22 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+          "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1914, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
     }
   ]
 }

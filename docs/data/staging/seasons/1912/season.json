@@ -10,7 +10,8 @@
   "countries": [
     "peru",
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "editions": [
     {
@@ -95,6 +96,25 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
       ],
       "notes": "The dissident Federacion Argentina de Football league, first season. Eight clubs, 14 matches each (RSSSF prints 19 rounds with byes). Sportiva Argentina withdrew from three matches and was then recorded as losing all the rest (14 defeats); three of those results are printed undated. Independiente and Porteno finished level on 20 points; Independiente gave up the title on goal average and a playoff followed: the first match (22 December) was abandoned at 1-1 in the 87th minute and the next day it was awarded to Porteno, the champion. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1912",
+      "competition": "campeonato-paulista",
+      "name": "1912 Campeonato Paulista",
+      "participants": [
+        "sport-club-americano-sao-paulo",
+        "clube-athletico-paulistano",
+        "germania-sao-paulo",
+        "mackenzie-college-sao-paulo",
+        "internacional-sao-paulo",
+        "sao-paulo-athletic-club",
+        "club-athletico-ypiranga-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912",
+        "http://www.rsssfbrasil.com/tablessz/sp1912.htm"
+      ],
+      "notes": "Seven clubs (Mackenzie and Internacional back), 38 matches played of 42 planned: four are marked not played (Internacional-Americano, Mackenzie-Paulistano, Sao Paulo Athletic-Paulistano, Internacional-Mackenzie; rows without date or score). Americano champions; Table equal in pt Wikipedia and RSSSF. Americano moved its seat from Santos to Sao Paulo (page footnote). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -175,6 +195,32 @@
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
         ],
         "notes": "Two top leagues this year: the AFA (14 Apr to 13 Dec) and the dissident FAF (14 Jul to 23 Dec). No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1912, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912",
+          "notes": "First match printed 1912-04-07 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912",
+          "notes": "Last match printed 1912-10-27 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912",
+          "http://www.rsssfbrasil.com/tablessz/sp1912.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1912, every month in the start year (inverted)."
     }

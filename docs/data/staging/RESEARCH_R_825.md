@@ -17,3 +17,8 @@ Rows follow the printed order of home and away. Unplayed matches: row without da
 
 ## Files
 `seasons/1911..1915/season.json`: existing editions (Uruguay, Peru, Bolivia) and calendars kept; Brazil added to `countries`, one Brazil calendar (first and last printed date across both leagues of the year; weekdays computed, unverified); older Brazilian paulista editions of those years did not exist.
+
+## Fold (R-825, 2026-12-05)
+- `incoming/R-825/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -935,5 +935,86 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg13.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "santos-futebol-clube",
+      "sport-club-americano-sao-paulo",
+      "germania-sao-paulo",
+      "internacional-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo",
+      "sport-club-corinthians-paulista"
+    ],
+    "reason": "Santos abandoned the LPF after 7 September; its four matches (Germania 8-2, Corinthians 3-6, Internacional 5-1, Americano 6-1) are rows with the printed score and the note annulled for classification. The league table is RSSSF's (Santos excluded; the 20 other rows equal it for every club except Germania: the rows give 4 points, RSSSF prints 5). pt Wikipedia prints a different table that counts some of the Santos games (Americano 9 games 13 points 30-6, Internacional 10 points, Corinthians 6 games 11-22, Germania 7 points, Santos 4 games 10-22 2 points), which is internally inconsistent; the two sources are not reconciled.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1914",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "mackenzie-college-sao-paulo",
+      "scottish-wanderers-sao-paulo"
+    ],
+    "reason": "The printed table (pt Wikipedia and RSSSF equal) gives Paulistano GF 22, Mackenzie GA 14 and Scottish Wanderers GA 23; the 30 printed rows give Paulistano GF 23, Mackenzie GA 16 and Scottish Wanderers GA 22 (no club's W-D-L or points differ). No source prints a different score for any match, so the rows stay as printed and the table stays as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1914",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "germania-sao-paulo",
+      "hydecroft-jundiai",
+      "minas-gerais-sao-paulo",
+      "internacional-sao-paulo",
+      "associacao-atletica-campos-eliseos-sao-paulo",
+      "sport-club-corinthians-paulista",
+      "luzitano-sao-paulo"
+    ],
+    "reason": "Germania (after 19 July) and Hydecroft (after 10 October) abandoned; pt Wikipedia says their matches were annulled for classification, RSSSF says they were cancelled. The 14 matches involving them are rows with the printed score and the note annulled for classification. The league table is RSSSF's (the 5 other clubs, equal to the rows without those matches); pt Wikipedia prints totals that include the annulled matches (Corinthians 10 games 37-9, Germania 6 games 10 points, Hydecroft 8 games 5 points). RSSSF notes a second Campos Eliseos-Minas Gerais match not played (no row).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1915",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "associacao-atletica-sao-bento-sao-paulo",
+      "scottish-wanderers-sao-paulo"
+    ],
+    "reason": "The 6 June match Sao Bento 1-1 Scottish Wanderers was played but points were awarded to Sao Bento (RSSSF and pt Wikipedia). The rows keep the played 1-1; pt Wikipedia's table (used) counts it as a Sao Bento win (Sao Bento 1-0-8, 2 points; Scottish Wanderers 2-1-7, 5 points), the rows give 0-1-8, 1 point and 2-2-6, 6 points. RSSSF's table prints Paulistano 10 games (4-0-5 = 9) and Sao Bento 1 point. Paulistano-Sao Bento (28 October) is a row without score (not played).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1915",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "maranhao-sao-paulo",
+      "vicentino-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "RSSSF and pt Wikipedia print Maranhao GF 10 GA 22 and Vicentino GF 11 GA 30; the 42 printed rows give Maranhao 11-30 and Vicentino 10-22 (W-D-L and points equal), as if the goals were swapped between the two; no source prints a different score. Germania: RSSSF prints 32-14 (equal to the rows), pt Wikipedia 30-13. The table is RSSSF's; the rows stay as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ]
   }
 ]

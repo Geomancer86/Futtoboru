@@ -479,5 +479,16 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
     ],
     "notes": "R-821. The top league of the dissident Federacion Argentina de Football, which ran beside the AFA Primera Division in 1912 (first season) and in the years after; RSSSF heads it 'FAF'. Name follows the es Wikipedia article title (Campeonato de Primera Division de la FAF)."
+  },
+  {
+    "id": "campeonato-paulista-apea",
+    "name": "Campeonato Paulista (APEA)",
+    "longName": "The Sao Paulo championship of the Associacao Paulista de Esportes Atleticos (rival league to the Liga Paulista, 1913-1917)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+    ],
+    "notes": "R-825. From 1913 two Sao Paulo championships ran side by side: the LPF (competition campeonato-paulista) and the APEA, founded by Paulistano, Mackenzie and AA das Palmeiras. The FPF (founded 1941) recognised both as official editions (pt Wikipedia footnote)."
   }
 ]

@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "editions": [
     {
@@ -79,6 +80,39 @@
         "https://www.rsssf.org/tablesa/arg13.html"
       ],
       "notes": "The dissident Federacion Argentina de Football league, second season. Ten clubs, double round-robin of 18 matches each (90 lines; RSSSF page arg13.html). Estudiantes de La Plata won the title (decided 21 December). Sportiva Argentina was relegated; three of its results are walkovers/forfeits. Seven matches printed as friendlies (originally official, e.g. 8 June Argentino de Quilmes 1-0 Tigre, 21 September Sportiva 0-4 Kimberley) are not league results; 21 September Sportiva v Kimberley is the award printed as lp:wp. Kimberley v Porteno on 27 July is printed 3:1 with a note that an abandoned 0:0 was annulled and the match replayed on 15 August; the 3:1 is kept as the printed result. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1913",
+      "competition": "campeonato-paulista",
+      "name": "1913 Campeonato Paulista (LPF)",
+      "participants": [
+        "sport-club-americano-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "internacional-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "germania-sao-paulo",
+        "santos-futebol-clube"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+        "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+      ],
+      "notes": "LPF (Liga Paulista de Foot-Ball): Americano, Corinthians (new), Germania, Internacional, Santos (new), Ypiranga. Santos abandoned the tournament after 7 September; its four matches are rows with the printed score and the note annulled for classification. Americano champions. Table as printed by RSSSF (the pt Wikipedia table counts part of the Santos games and gives Internacional second). A rival league (APEA) ran the same year. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1913",
+      "competition": "campeonato-paulista-apea",
+      "name": "1913 Campeonato Paulista (APEA)",
+      "participants": [
+        "clube-athletico-paulistano",
+        "mackenzie-college-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)",
+        "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+      ],
+      "notes": "APEA (Associacao Paulista de Esportes Atleticos), first edition: Mackenzie, AA das Palmeiras, Paulistano; double round-robin of 9 rows (RSSSF and pt Wikipedia equal, table equals the rows). Paulistano champions. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -133,6 +167,32 @@
         "notes": "Two top leagues this year: the AFA (13 Apr to 28 Dec) and the dissident FAF (1 May to 21 Dec). No midweek day or no-match day is printed beyond the dated matches."
       },
       "notes": "Calendar-year season: label 1913, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+          "notes": "First match printed 1913-04-06 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+          "notes": "Last match printed 1913-10-26 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+          "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1913, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
     }
   ]
 }
