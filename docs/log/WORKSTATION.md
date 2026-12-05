@@ -1605,3 +1605,5 @@
 - 2026-12-05 · DONE · CARRY-90 · merged (1889-90 save + running 1888 career roll into season-1890-91; fix: Irish founders without data men engaged from the founding day; founding/rollover tests + 9 guards green on the merged tree; slow SavedGameInto1890Test ~6.5 min on Jenkins). Season 3 G1-G4 for 1890-91 done; levers SCOT-PRO/VOTE-91 after 9 Dec.
 
 - 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)
+
+- 2026-12-05 · CLAIM · SCOT-PRO, VOTE-91 (producer: levers now, merge asap, pulled forward past D57), S3-TAIL, PACK-91 (Season 4 1891-92 started; RULE-91 + CARRY-91 queued) · WS PM
