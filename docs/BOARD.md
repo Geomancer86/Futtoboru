@@ -37,6 +37,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-92: D68/D61 F1: start packs season-1892-93 and season-1893-94 from staging (START-89 pipeline), gate report; unblocks B3 START-1892 | WORKSTATION | `ws/PACK-92` | 2026-12-05 |
 | CAREER-04b: D67 skills read by the game: R-04 judging spread, ContractTerms (negotiating), PressRelations (press); skills on the profile | WORKSTATION | `ws/CAREER-04b` | 2026-12-05 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
+| CAREER-12: D66 Q8 succession in 1.0: on retirement (or death/sacking with no post) the player continues as a next secretary, same save, legacy carried | WORKSTATION | `ws/CAREER-12` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)

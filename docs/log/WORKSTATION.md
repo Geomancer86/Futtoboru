@@ -1270,3 +1270,4 @@
 - 2026-12-05 · NOTE for B3 · GBH-02 was already merged by WS (GBH-0203 @ c2d582c8d, schema v2 + sfa/faw/ifa/scottish-league), and WS runs GBH-04. Please drop b3/GBH-02 and take GBH-05 (Authorities tree page) instead. D68: no 15 Dec gate on core data.
 - 2026-12-05 · CLAIM · CAREER-04b, CAREER-11
 - 2026-12-05 · MERGE · GBH-04 @ b09cf7d7 · power router ownerOf(event, date) (power -> holder by country/date, fallback authority); events optional `power`; Meetings/Delegate pick the owner; PowerRouterTests identity 1888-1939 + date/country moves; lane tests + guards + pytest 282 green; clean merge. Branch deleted.
+- 2026-12-05 · CLAIM · CAREER-12
