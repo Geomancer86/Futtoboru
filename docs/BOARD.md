@@ -24,12 +24,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | CAREER-09: COVERED by WS CAREER-12 (merged 5 Dec: AI retire by age, player's retirement letter from 60, asked at 70, succession). **B3: please drop b3/CAREER-09**; CAREER-10 (legacy: honours list, longest-serving, testimonial letter) is free for B3 | BOOK3PRO | `b3/CAREER-09` (drop) | 2026-12-05 |
+| W-11a/b (B3 next #9, D63): Sandbox rule book panel (picks, dates, 'ignore floors') + S-class events and the Sandbox records list | BOOK3PRO | `b3/W-11` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 6 | GBH-04 | TAKEN by WORKSTATION (ws/GBH-04 running) | - | - |
-| 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
-| 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | PACK-25: season-1925-26 start pack to L2 (Div 1, Div 2, Third North + South), follow-on 1920-25 as history, New Game offers 1925-26 | WORKSTATION | `ws/PACK-25` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
