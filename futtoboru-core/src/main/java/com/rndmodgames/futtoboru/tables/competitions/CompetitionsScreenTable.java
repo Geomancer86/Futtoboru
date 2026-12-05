@@ -63,6 +63,9 @@ public class CompetitionsScreenTable extends VisTable {
     com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
     /** MC-05: the country the lists are narrowed to (null = all); only offered when there is more than one */
     private Country filter;
+    /** ARG-AI: the league played abroad whose card is open, and the season on it (0 = the latest) */
+    private boolean foreignOpen;
+    private int foreignYear;
 
     /** the names of the filter's buttons and of the country headings, for the headless tests */
     public static final String FILTER_ALL = "competitions-filter-all";
@@ -138,6 +141,7 @@ public class CompetitionsScreenTable extends VisTable {
                     }
                 }));
         }
+        Country abroad = foreignRow(leagueRows);
         List<CompetitionListing.Row> cupRows = new ArrayList<>();
         List<Competition> cups = currentGame.getAllCups();
         if (cups != null) {
@@ -180,6 +184,10 @@ public class CompetitionsScreenTable extends VisTable {
             LanguageModLoader.getValue("competitions_country"));
         addRows(leagueTable, CompetitionListing.grouped(CompetitionListing.filter(leagueRows, filter)), grouping);
 
+        if (abroad != null && foreignOpen && (filter == null || CompetitionListing.sameCountry(abroad, filter))) {
+            this.add(foreignCard()).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+
         // LG-1892g: the test matches between the divisions, once a series exists
         com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests =
             com.rndmodgames.futtoboru.engine.season.TestMatchReport.latest(currentGame);
@@ -205,6 +213,42 @@ public class CompetitionsScreenTable extends VisTable {
 
         // Add spacing at bottom
         this.add().height(UiTheme.space("lg")).row();
+    }
+
+    /**
+     * ARG-AI: the league played abroad in the background (AI clubs only) as a row of its country, when the career is in
+     * or past its first season and does not play it; returns its country, or null when there is no such row
+     */
+    private Country foreignRow(List<CompetitionListing.Row> rows) {
+        if (!com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.runs(currentGame)) {
+            return null;
+        }
+        Country country = DatabaseLoader.getInstance()
+            .getCountryByDataId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA_COUNTRY);
+        java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+        long seed = currentGame.getSeed() == null ? 0L : currentGame.getSeed();
+        List<Integer> years = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.yearsOn(today, seed);
+        if (country == null || years.isEmpty()) {
+            return null;
+        }
+        int clubs = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues
+            .season(seed, years.get(years.size() - 1)).clubs().size();
+        rows.add(new CompetitionListing.Row(LanguageModLoader.getValue("foreign_argentina_name"), clubs, country, null, () -> {
+            foreignOpen = !foreignOpen;
+            updateDynamicComponents();
+        }));
+        return country;
+    }
+
+    private VisTable foreignCard() {
+        java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+        long seed = currentGame.getSeed() == null ? 0L : currentGame.getSeed();
+        List<Integer> years = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.yearsOn(today, seed);
+        int year = years.contains(foreignYear) ? foreignYear : years.get(years.size() - 1);
+        return ForeignLeagueCard.build(today, seed, year, y -> {
+            foreignYear = y;
+            updateDynamicComponents();
+        });
     }
 
     /** a section: its heading over a hairline, then a table with the header row; returns the table for the rows */

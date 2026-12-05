@@ -182,7 +182,8 @@ public final class WeeklyPaper {
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
-                "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
+                "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_abroad", "paper_abroad_row",
+                "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
         for (String key : TONED) {
@@ -240,6 +241,7 @@ public final class WeeklyPaper {
         committee(out, own);
         elsewhere(out, own, week, facts, from);
         authority(out, from);
+        abroad(out, from);
 
         Message m = new Message();
         m.setCategory(MessageCategory.LEAGUE);
@@ -1054,6 +1056,26 @@ public final class WeeklyPaper {
         section(out, "paper_authority");
         for (String t : titles) {
             out.append(t("paper_authority_row", t)).append('\n');
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ abroad (ARG-AI)
+
+    /** ARG-AI: the week's results of a league played abroad in the background (AI only), and its champions when it ended. */
+    private void abroad(StringBuilder out, LocalDate from) {
+        if (!com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.runs(game)) {
+            return;
+        }
+        long seed = game.getSeed() == null ? 0L : game.getSeed();
+        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(seed, from, monday,
+                key -> t(key));
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_abroad");
+        for (String line : lines) {
+            out.append(line).append('\n');
         }
     }
 

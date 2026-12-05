@@ -1,0 +1,122 @@
+package com.rndmodgames.futtoboru.engine.foreign;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Result;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Season;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/** ARG-AI: the Argentine league in the background of another country's career (no screen, no save state). */
+class ForeignLeaguesTests {
+
+    private static final long SEED = 42L;
+
+    @Test
+    void theLeagueOpensWithItsFirstMatchDay() {
+        assertTrue(ForeignLeagues.yearsOn(LocalDate.of(1893, 4, 22), SEED).isEmpty());
+        assertEquals(List.of(1893), ForeignLeagues.yearsOn(LocalDate.of(1893, 4, 23), SEED));
+        assertEquals(8, ForeignLeagues.yearsOn(LocalDate.of(1900, 12, 31), SEED).size());
+    }
+
+    @Test
+    void theTableUpdatesThroughTheYearAndLomasWinTheFirstSeason() {
+        Season s = ForeignLeagues.season(SEED, 1893);
+        assertFalse(s.generated());
+        assertEquals("lomas-athletic", s.champion());
+        // after the first match day: two results, the winners on 2 points
+        List<ForeignLeagues.Row> day1 = ForeignLeagues.tableOn(s, LocalDate.of(1893, 4, 23));
+        assertEquals(2, ForeignLeagues.playedOn(s, LocalDate.of(1893, 4, 23)).size());
+        assertEquals(2, day1.get(0).points());
+        assertFalse(ForeignLeagues.over(s, LocalDate.of(1893, 6, 1)));
+        // once it is over, the printed table (Lomas 15 points)
+        assertTrue(ForeignLeagues.over(s, LocalDate.of(1893, 12, 31)));
+        ForeignLeagues.Row top = ForeignLeagues.tableOn(s, LocalDate.of(1893, 12, 31)).get(0);
+        assertEquals("lomas-athletic", top.club());
+        assertEquals(15, top.points());
+    }
+
+    @Test
+    void thePlayOffOfAYearOfEqualPointsIsNotInTheTable() {
+        Season s1898 = ForeignLeagues.season(SEED, 1898);
+        assertFalse(s1898.playoffs().isEmpty());
+        int played = ForeignLeagues.table(s1898.clubs(), s1898.results(), LocalDate.of(1898, 12, 31)).stream()
+                .mapToInt(r -> r.played()).sum();
+        assertEquals(s1898.results().size() * 2, played);
+        assertEquals("lomas-athletic", s1898.champion());
+        assertEquals("belgrano-athletic-club", ForeignLeagues.season(SEED, 1899).champion());
+    }
+
+    @Test
+    void from1901TheSameClubsPlaySimulatedSeasonsBySeed() {
+        Season real = ForeignLeagues.season(SEED, 1900);
+        Season a = ForeignLeagues.season(SEED, 1901);
+        assertTrue(a.generated());
+        assertEquals(real.clubs(), a.clubs());
+        int n = a.clubs().size();
+        assertEquals(n * (n - 1), a.results().size());
+        Set<String> pairs = new HashSet<>();
+        for (Result r : a.results()) {
+            assertTrue(pairs.add(r.home() + ">" + r.away()), "each ordered pair once");
+            assertEquals(DayOfWeek.SUNDAY, r.date().getDayOfWeek());
+            assertEquals(1901, r.date().getYear());
+        }
+        assertFalse(a.opening().isBefore(LocalDate.of(1901, 4, 23)));
+        // same seed, same season; another seed, another one
+        assertEquals(a.results(), ForeignLeagues.season(SEED, 1901).results());
+        boolean differs = false;
+        for (long other = 1; other < 6 && !differs; other++) {
+            differs = !a.results().equals(ForeignLeagues.season(other, 1901).results());
+        }
+        assertTrue(differs);
+        // it keeps going
+        assertTrue(ForeignLeagues.season(SEED, 1930).generated());
+        assertEquals(a.clubs(), ForeignLeagues.season(SEED, 1930).clubs());
+        assertNotNull(ForeignLeagues.season(SEED, 1930).champion());
+    }
+
+    @Test
+    void thePaperHasTheWeeksResultsAndTheChampions() {
+        java.util.function.Function<String, String> text = key -> switch (key) {
+        case "foreign_argentina_name" -> "Argentine";
+        case "paper_abroad_row" -> "{0}: {1} {2}-{3} {4}";
+        case "paper_abroad_sim" -> " (simulated)";
+        default -> "{0} champions {1} {2}";
+        };
+        List<String> week = ForeignLeagues.weekLines(SEED, LocalDate.of(1893, 4, 17), LocalDate.of(1893, 4, 24), text);
+        assertEquals(2, week.size());
+        assertTrue(week.contains("Argentine: Flores Athletic 2-4 Quilmes Club"), week.toString());
+        assertTrue(ForeignLeagues.weekLines(SEED, LocalDate.of(1893, 4, 24), LocalDate.of(1893, 4, 27), text).isEmpty());
+        // the week its first season ended names the champions
+        LocalDate end = ForeignLeagues.season(SEED, 1893).closing();
+        List<String> last = ForeignLeagues.weekLines(SEED, end.minusDays(6), end, text);
+        assertTrue(last.get(last.size() - 1).startsWith("Lomas Athletic champions"), last.toString());
+        // a simulated season's lines say so
+        Season sim = ForeignLeagues.season(SEED, 1901);
+        List<String> simWeek = ForeignLeagues.weekLines(SEED, sim.opening().minusDays(1), sim.opening(), text);
+        assertFalse(simWeek.isEmpty());
+        assertTrue(simWeek.get(0).endsWith("(simulated)"));
+        assertNull(ForeignLeagues.endedBetween(SEED, LocalDate.of(1893, 4, 1), LocalDate.of(1893, 4, 30)));
+    }
+
+    @Test
+    void onlyACareerWithoutTheLeagueShowsIt() {
+        SaveGame game = new SaveGame();
+        assertFalse(ForeignLeagues.runs(game), "no date");
+        game.setGameDate(LocalDate.of(1892, 12, 31).atTime(9, 0));
+        assertFalse(ForeignLeagues.runs(game), "before 1893");
+        game.setGameDate(LocalDate.of(1893, 6, 1).atTime(9, 0));
+        assertTrue(ForeignLeagues.runs(game));
+    }
+}
