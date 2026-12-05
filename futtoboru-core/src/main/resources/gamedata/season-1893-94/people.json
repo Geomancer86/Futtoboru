@@ -400,19 +400,6 @@
     "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
-    "id": "arthur-elliott-1865",
-    "firstName": "Arthur",
-    "lastName": "Elliott",
-    "born": "1870",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
-      "https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer)"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
-  },
-  {
     "id": "arthur-evans-1869",
     "firstName": "Arthur",
     "lastName": "Evans",
@@ -590,19 +577,6 @@
     "notes": "R-60: name as printed on the 1895-96 Small Heath season page; first name and birth not given there; placeholder 1865. Nationality not shown on the page; the club's country is used."
   },
   {
-    "id": "billy-draycott-1865",
-    "firstName": "Billy",
-    "lastName": "Draycott",
-    "born": "1869-02-15",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/Billy_Draycott"
-    ],
-    "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Newhall, Derbyshire. William Levi Draycott (1869-1943); Port Vale 1890-91, Stoke 1891-94. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: William Levi Draycott b. 15 Feb 1869 Newhall, Derbyshire; Stoke 1891-94. id year is a placeholder."
-  },
-  {
     "id": "billy-dunlop-1865",
     "firstName": "Billy",
     "lastName": "Dunlop",
@@ -631,19 +605,6 @@
     "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865. Merged duplicate billy-heames-1865-2. R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): billy-heames-1865. Position: forward."
   },
   {
-    "id": "billy-heath-1865-2",
-    "firstName": "Billy",
-    "lastName": "Heath",
-    "born": "1869-12-31",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
-      "https://en.wikipedia.org/wiki/Billy_Heath"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
-  },
-  {
     "id": "billy-lindsay-1865",
     "firstName": "Billy",
     "lastName": "Lindsay",
@@ -669,19 +630,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "charles-ambler-1868",
-    "firstName": "Charles",
-    "lastName": "Ambler",
-    "born": "1868-08-13",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Charles_Ambler_(footballer)",
-      "https://www.wikidata.org/wiki/Q5075104"
-    ],
-    "notes": "Royal Arsenal. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
-  },
-  {
     "id": "charles-amos-1865-2",
     "firstName": "Charles",
     "lastName": "Amos",
@@ -693,19 +641,6 @@
       "https://londonhearts.com/scores/games/189408041.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "charles-baker-1870",
-    "firstName": "Charles",
-    "lastName": "Baker",
-    "born": "1870-02-10",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Charles_Baker_(footballer)",
-      "https://www.wikidata.org/wiki/Q5075382"
-    ],
-    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified."
   },
   {
     "id": "charles-brown-1865",
@@ -746,20 +681,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "charlie-bramley-1865",
-    "firstName": "Charlie",
-    "lastName": "Bramley",
-    "born": "1870",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/Charlie_Bramley"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: half-back, 1894 final."
-  },
-  {
     "id": "charlie-quinn-1865",
     "firstName": "Charlie",
     "lastName": "Quinn",
@@ -772,20 +693,6 @@
       "https://www.lfchistory.net/games/4482"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (25 apps, 5 goals)."
-  },
-  {
-    "id": "charlie-williams-1873",
-    "firstName": "Charlie",
-    "lastName": "Williams",
-    "born": "1873-11-19",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873)",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
-    ],
-    "notes": "R-55: Charles Albert Williams, goalkeeper, born Welling, Kent; Woolwich Arsenal 1891-94, Manchester City 1894-1902. Merged duplicate charlie-williams-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page). Goalkeeper"
   },
   {
     "id": "daniel-devine-1865",
@@ -898,21 +805,6 @@
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dumbarton_F.C._season"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Dumbarton_F.C._season (name as printed, nickname forms kept). Seen in: dumbarton 1893-94."
-  },
-  {
-    "id": "david-owen-1865",
-    "firstName": "David",
-    "lastName": "Owen",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5238276",
-      "https://en.wikipedia.org/wiki/David_Owen_(footballer)",
-      "https://bluecorrespondent.co.uk/1888-89/may1889.html",
-      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
-    ],
-    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q5238276). No birth found, 1865 is a placeholder (Burnley precedent). Country is not stated by the source and is set from the club (England): check."
   },
   {
     "id": "david-ross-1865",
@@ -1389,35 +1281,6 @@
     "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865. Merged duplicate george-clawley-1865-2. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "george-davie-1865-2",
-    "firstName": "George",
-    "lastName": "Davie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189109121.html",
-      "https://londonhearts.com/scores/games/189201231.html",
-      "https://londonhearts.com/scores/games/189201301.html",
-      "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189204091.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
-  },
-  {
-    "id": "george-ekins-1871",
-    "firstName": "George",
-    "lastName": "Ekins",
-    "born": "1871-09-09",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/George_Ekins",
-      "https://www.wikidata.org/wiki/Q5538929"
-    ],
-    "notes": "Winger, born Gillingham 9 September 1871; Derby County 1891-1893, Burton Swifts 1893-95, Luton Town 1895-99 per Wikipedia."
-  },
-  {
     "id": "george-hatton-1865",
     "firstName": "George",
     "lastName": "Hatton",
@@ -1581,19 +1444,6 @@
       "https://www.wikidata.org/wiki/Q5561210"
     ],
     "notes": "R-405: Wikidata P54 member-of statement places him at small-heath with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
-  },
-  {
-    "id": "harry-bailey-1865",
-    "firstName": "Harry",
-    "lastName": "Bailey",
-    "born": "1870-10-02",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://leicestershirefootballarchive.com/wp-content/uploads/2023/10/Midland-League-1891-2pub.pdf",
-      "https://en.wikipedia.org/wiki/Harry_Bailey_(footballer)"
-    ],
-    "notes": "Leicester Fosse regular 1891-92 (missed 14 Nov 1891 with a cold; scored v Burslem Port Vale 19 Apr 1892 as 'Bailey'). No birth year in the source; 1865 placeholder."
   },
   {
     "id": "harry-dixon-1865",
@@ -1859,20 +1709,6 @@
       "https://www.lfchistory.net/games/4467"
     ],
     "notes": "R-420: printed with his full name in the northwich-victoria line-up of the Liverpool 1893-94 Second Division match(es) of 28 Mar 1894 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Not merged with jack-mates-1870 (Chirk, Wales): no page places that man at Northwich."
-  },
-  {
-    "id": "jack-plant-1871",
-    "firstName": "Jack",
-    "lastName": "Plant",
-    "born": "1871-03-23",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jack_Plant",
-      "https://playupliverpool.com/1892/04/23/bury-v-blackburn-rovers-2-0-lancashire-cup-final-april-23-1892",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
-    ],
-    "notes": "John Plant, outside left, born 23 March 1871 (Wikipedia). Named 'Jack Plant' in the Bury XI of the 1892 Lancashire Cup final; that he is the England international of that name is by name only (unverified). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 7 Apr 1900 v Scotland (Celtic Park) for Bury."
   },
   {
     "id": "jack-walker-everton-1865",
@@ -2377,19 +2213,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "john-baird-1865",
-    "firstName": "John",
-    "lastName": "Baird",
-    "born": "1870-02-25",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/John_Baird_(footballer,_born_1870)"
-    ],
-    "notes": "Named forward of Aston Villa in the 1892 FA Cup final; no birth year found (1865 placeholder; country guessed). Not to be confused with any other John Baird."
-  },
-  {
     "id": "john-banks-1875",
     "firstName": "John",
     "lastName": "Banks",
@@ -2402,18 +2225,6 @@
       "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
     ],
     "notes": "R-409: Wikidata P54 span west-bromwich-albion 1893-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Banks_(footballer)). Merged duplicate jack-banks-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Named last in the West Bromwich Albion XI of the 1895 final with no position code (final page); the Roddy McLeod page names no team-mate Banks; no player page found."
-  },
-  {
-    "id": "john-barr-1865",
-    "firstName": "John",
-    "lastName": "Barr",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
-    ],
-    "notes": "Goalkeeper, Dumbarton 1891-92 (5 apps). No birth year found, 1865 is a placeholder estimate."
   },
   {
     "id": "john-barr-rotherham-town-1865",
@@ -2834,18 +2645,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://cairterscorner.com/2022/04/26/1893-94/ (name as printed, nickname forms kept). Seen in: st-mirren 1893-94."
   },
   {
-    "id": "jonathan-staley-1868",
-    "firstName": "Jonathan",
-    "lastName": "Staley",
-    "born": "1868",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jonathan_Staley"
-    ],
-    "notes": "Full back, born Newhall, Derbyshire; Derby 1891-1901, only sporadic first-team games until 1898-99 (his page)."
-  },
-  {
     "id": "joseph-boughey-1865",
     "firstName": "Joseph",
     "lastName": "Boughey",
@@ -3133,41 +2932,6 @@
     "notes": "R-409: Wikidata P54 span grimsby-town 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
   },
   {
-    "id": "robert-craigie-gray-1865",
-    "firstName": "Robert Craigie",
-    "lastName": "Gray",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189108151.html",
-      "https://londonhearts.com/scores/games/189108221.html",
-      "https://londonhearts.com/scores/games/189109051.html",
-      "https://londonhearts.com/scores/games/189109121.html",
-      "https://londonhearts.com/scores/games/189109191.html",
-      "https://londonhearts.com/scores/games/189109211.html",
-      "https://londonhearts.com/scores/games/189109261.html",
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189110101.html",
-      "https://londonhearts.com/scores/games/189110171.html",
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189112261.html",
-      "https://londonhearts.com/scores/games/189201231.html",
-      "https://londonhearts.com/scores/games/189201301.html",
-      "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189203121.html",
-      "https://londonhearts.com/scores/games/189203191.html",
-      "https://londonhearts.com/scores/games/189204091.html",
-      "https://londonhearts.com/scores/games/189204161.html",
-      "https://londonhearts.com/scores/games/189204301.html",
-      "https://londonhearts.com/scores/games/189205071.html",
-      "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1891-92."
-  },
-  {
     "id": "robert-duncan-1865",
     "firstName": "Robert",
     "lastName": "Duncan",
@@ -3178,21 +2942,6 @@
       "https://londonhearts.com/scores/games/189311041.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "robert-f-blyth-1865",
-    "firstName": "Robert F",
-    "lastName": "Blyth",
-    "born": "1869-10-16",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189710161.html",
-      "https://londonhearts.com/scores/games/189710301.html",
-      "https://en.wikipedia.org/wiki/Bob_Blyth",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-blyth-1865. Merged duplicate bob-blyth-1865. Midfielder, Rangers 1891-92 (6 apps). No birth year found, 1865 is a placeholder estimate. Robert Fleming Blyth (1869-1941), later Portsmouth manager; identity matched on name and Rangers (probable). | id year is a placeholder (id never changes). | was: Midfielder, Rangers 1891-92 (6 apps). No birth year found, 1865 is a placeholder estimate."
   },
   {
     "id": "robert-gordon-1865",
@@ -3264,20 +3013,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate bob-petrie-1865-2. R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (bob-petrie-1865). Merged duplicate bob-petrie-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
-    "id": "robert-robinson-1865",
-    "firstName": "Robert",
-    "lastName": "Robinson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
-      "https://www.lfchistory.net/games/4460"
-    ],
-    "notes": "Forward 1 app 1891-92. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
-  },
-  {
     "id": "robert-s-steel-1865",
     "firstName": "Robert S",
     "lastName": "Steel",
@@ -3288,19 +3023,6 @@
       "https://londonhearts.com/scores/games/189308051.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "robert-smith-1865-2",
-    "firstName": "Robert",
-    "lastName": "Smith",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7349871",
-      "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
-    ],
-    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7349871). No birth found, 1865 is a placeholder (Burnley precedent). Not robert-smith-1865 (a Scot named in a Hearts line-up). Country is not stated by the source and is set from the club (England): check."
   },
   {
     "id": "robert-willis-1865",
@@ -3381,18 +3103,6 @@
       "https://www.lfchistory.net/games/4485"
     ],
     "notes": "R-424: printed with his full name in the lincoln-city line-up of the Liverpool 1893-94 Second Division match(es) of 9 Sep 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Printed \"Sandy McMillan\"; first name kept as printed."
-  },
-  {
-    "id": "slotch-shaw-1865",
-    "firstName": "Slotch",
-    "lastName": "Shaw",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7541419"
-    ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at lincoln-city with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
     "id": "stanley-briggs-1865",
@@ -3640,21 +3350,6 @@
     "notes": "R-409: Wikidata P54 span bury 1893-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Thomas_Wyllie)."
   },
   {
-    "id": "timothy-marsden-1865",
-    "firstName": "Timothy",
-    "lastName": "Marsden",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7668513",
-      "https://en.wikipedia.org/wiki/Timothy_Marsden",
-      "https://bluecorrespondent.co.uk/1888-89/may1889.html",
-      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
-    ],
-    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7668513, infobox years of his Wikipedia article); birth is a year only (Wikidata 1865-01-01). Country is not stated by the source and is set from the club (England): check."
-  },
-  {
     "id": "toby-gillespy-1865",
     "firstName": "Toby",
     "lastName": "Gillespy",
@@ -3737,20 +3432,6 @@
       "https://en.wikipedia.org/wiki/Tom_Wilkie"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "tommy-dunn-1865",
-    "firstName": "Tommy",
-    "lastName": "Dunn",
-    "born": "1873-06-02",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1896_FA_Cup_final",
-      "https://www.wikidata.org/wiki/Q2440972",
-      "https://en.wikipedia.org/wiki/Tommy_Dunn"
-    ],
-    "notes": "R-60: name as printed in the 1896 final line-up; no first name, birth or nationality given; no player page found (404); placeholder 1865. "
   },
   {
     "id": "tommy-hyslop-1874",
@@ -3844,19 +3525,6 @@
       "https://www.lfchistory.net/games/4484"
     ],
     "notes": "R-420: printed with his full name in the walsall line-up of the Liverpool 1893-94 Second Division match(es) of 11 Nov 1893, 9 Dec 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used."
-  },
-  {
-    "id": "walter-place-1865",
-    "firstName": "Walter",
-    "lastName": "Place",
-    "born": "1869",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/Walter_Place_(footballer,_born_1869)"
-    ],
-    "notes": "Outside forward; senior, father of the later Walter Place; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). R-438: born Burnley, England (as printed; year only)."
   },
   {
     "id": "walter-shaw-1865-2",
@@ -4037,24 +3705,6 @@
       "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "william-egan-1872",
-    "firstName": "William",
-    "lastName": "Egan",
-    "born": "1872",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/William_Egan_(footballer)",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18920326.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "Thomas William Egan (1872-1946). Chirk from 1891 (one Wales cap, v Scotland 26 March 1892), then Fairfield, Ardwick, Burnley, Sheffield United, Lincoln. | R-11: Wales caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 26 Mar 1892 (earlier caps not checked)."
   },
   {
     "id": "william-george-postles-1865",

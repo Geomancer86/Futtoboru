@@ -40,11 +40,13 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 class ScottishSeasonBotTest extends BaseTest {
 
     /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest, without the Scottish League. */
-    static final String ENGLAND_TO_FOUNDING = "a3cd8030640a70d8/1057";
+    // PACK-91 (D31): re-pinned: the bot (at Linfield by May 1889) no longer stands for the English Alliance, which
+    // the Irish League then raided mid-season; England's run before May 1890 moves with the Alliance's members
+    static final String ENGLAND_TO_FOUNDING = "b3cc94dd3d1460b9/1100";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "721bbd567f1895e2/264";
+    static final String ENGLAND_FIXTURES_1890 = "07b5decc7f2d61bb/278";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "fe57b5540eabacc2/1590";
+    static final String ENGLAND_TO_1891 = "fd43075f67a1ed03/1758";
 
     @AfterAll
     static void finish() {

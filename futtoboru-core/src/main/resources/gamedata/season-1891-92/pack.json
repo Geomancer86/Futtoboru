@@ -1,0 +1,24 @@
+{
+  "id": "season-1891-92",
+  "name": "Season 1891-92 (follow-on season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1891-92"
+  ],
+  "startSeasons": [],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1891-92/contracts.json",
+    "seasons/1891-92/economy.json",
+    "seasons/1891-92/history.json",
+    "seasons/1891-92/results.json",
+    "seasons/1891-92/season.json",
+    "seasons/1891-92/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

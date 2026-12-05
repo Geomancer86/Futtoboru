@@ -76,8 +76,8 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
         on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
         assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
     m92 = json.loads((validate.DEFAULT_ROOT / "season-1892-93" / "pack.json").read_text(encoding="utf-8"))
-    # PACK-90: 1890-91 is its own follow-on pack now (season-1890-91, loaded first); 1891-92 still rides as history
-    assert m92["seasons"] == ["1891-92", "1892-93"], "the seasons before it come as history"
+    # PACK-90/PACK-91: 1890-91 and 1891-92 are their own follow-on packs now (loaded first), so no season rides along
+    assert m92["seasons"] == ["1892-93"], "the seasons before it are follow-on packs"
     assert "seasons/1892-93/results.json" in m92["files"], "a 1893-94 start shows 1892-93 as history"
 
 
@@ -325,3 +325,29 @@ def test_yield_to_drops_moved_records_and_text_from_later_packs(tmp_path):
     assert bsp.yield_to(tmp_path, "follow", {"club": {"a"}}) == {"later": 1}
     assert bsp._read(tmp_path / "later" / "clubs.json") == [{"id": "b"}]
     assert bsp._read(tmp_path / "later" / "text" / "en" / "history.json") == {"club": {"b": {"text": "y"}}}
+
+
+FOLLOW_91 = validate.DEFAULT_ROOT / "season-1891-92"
+
+
+def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_calendar():
+    manifest = json.loads((FOLLOW_91 / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == [] and manifest["seasons"] == ["1891-92"], "PACK-91: L1 follow-on, no start"
+    order = (validate.DEFAULT_ROOT / "index.txt").read_text(encoding="utf-8").split()
+    assert order.index("season-1890-91") < order.index("season-1891-92") < order.index("season-1892-93")
+    rec = json.loads((FOLLOW_91 / "seasons/1891-92/season.json").read_text(encoding="utf-8"))
+    assert rec["calendar"]["league"]["opens"]["onOrAfter"] == "09-05", "the real first League Saturday, 5 Sep 1891"
+    assert rec["countryCalendars"][0]["country"] == "scotland"
+    assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+    assert sizes == {"football-league": 14, "fa-cup": 32}
+    people = json.loads((FOLLOW_91 / "people.json").read_text(encoding="utf-8"))
+    assert not any(p.get("generated") for p in people), "a follow-on season adds no generated men"
+    squads = json.loads((FOLLOW_91 / "seasons/1891-92/squads.json").read_text(encoding="utf-8"))
+    assert not any("balance" in sq for sq in squads), "no start balances"
+    ids = json.loads((FOLLOW_91 / "ids.json").read_text(encoding="utf-8"))
+    assert ids["range"] == [820000, 829999], "the next pack-band block after PACK-90's reserved one (ID-SPACE)"
+    for later in ("season-1892-93", "season-1893-94"):
+        held = {c["id"] for c in json.loads((validate.DEFAULT_ROOT / later / "clubs.json").read_text(encoding="utf-8"))}
+        assert "burton-swifts" not in held, f"{later} handed the club over to the 1891-92 pack"
+    assert not (validate.DEFAULT_ROOT / "season-1892-93" / "seasons" / "1891-92").exists()

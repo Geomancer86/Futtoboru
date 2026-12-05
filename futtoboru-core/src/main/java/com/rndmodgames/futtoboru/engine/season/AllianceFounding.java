@@ -257,7 +257,9 @@ public final class AllianceFounding {
                 f.getDeclinedIds().add(c.getId());
             }
         }
-        if (own != null && f.getPlayerClubId() == null && eligible(own)) {
+        // PACK-91 (D31): a club of another country (the player at Linfield) does not stand for an English chair; it
+        // was elected, then the Irish League took it mid-season on 14 March 1890 with 15 Alliance games on its table
+        if (own != null && f.getPlayerClubId() == null && eligible(own) && ofLeagueCountry(own)) {
             f.setPlayerClubId(own.getId()); // not on the list: may stand for an empty chair
         }
         Log.info(Log.ENGINE_AUTHORITY, "AllianceFounding", rule.name() + ": " + f.getInvitedIds().size()
@@ -349,7 +351,7 @@ public final class AllianceFounding {
             if (f.isPlayerInvited()) {
                 (LeagueFounding.JOIN.equals(a) ? f.getAcceptedIds() : f.getDeclinedIds()).add(own.getId());
             } else {
-                ownStands = LeagueFounding.JOIN.equals(a);
+                ownStands = LeagueFounding.JOIN.equals(a) && ofLeagueCountry(own);
             }
         }
         // a club that took a League place since its answer is no founder
@@ -391,8 +393,8 @@ public final class AllianceFounding {
         }
     }
 
-    /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */
-    private List<Club> standingCandidates(LeagueFounding f, Club own) {
+    /** true when the club is of the Football League's country (or the League has no country yet) */
+    boolean ofLeagueCountry(Club club) {
         Long countryId = null;
         League fl = Leagues.footballLeague(save());
         if (fl != null && fl.getLeagueClubs() != null) {
@@ -403,13 +405,18 @@ public final class AllianceFounding {
                 }
             }
         }
+        return countryId == null || (club.getCountry() != null && countryId.equals(club.getCountry().getId()));
+    }
+
+    /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */
+    private List<Club> standingCandidates(LeagueFounding f, Club own) {
         List<Club> out = new ArrayList<>();
         for (Club c : save().getAllClubs()) {
             if (!eligible(c) || f.getInvitedIds().contains(c.getId()) || (own != null && own.getId().equals(c.getId()))
                     || out.contains(c)) {
                 continue;
             }
-            if (countryId != null && (c.getCountry() == null || !countryId.equals(c.getCountry().getId()))) {
+            if (!ofLeagueCountry(c)) {
                 continue;
             }
             out.add(c);

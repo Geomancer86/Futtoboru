@@ -1,16 +1,5 @@
 {
   "club": {
-    "burton-swifts": {
-      "hook": "El club de una ciudad cervecera de Staffordshire, quinto en la Alliance.",
-      "history": [
-        "El Burton Swifts se formó en 1871, jugaba en Peel Croft y fue socio fundador de la Combination en 1890.",
-        "Pasó a la Football Alliance tras una temporada y acabó quinto en 1891-92 con 26 puntos. En 1892 fue socio fundador de la Segunda División de la Liga."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-      ]
-    },
     "clyde": {
       "hook": "Un club de socios de Barrowfield que dijo no a la primera Liga.",
       "history": [
@@ -21,50 +10,6 @@
         "https://en.wikipedia.org/wiki/Clyde_F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
-      ]
-    },
-    "luton-town": {
-      "hook": "El club de la ciudad de los sombrereros, el primer equipo totalmente profesional del sur de Inglaterra.",
-      "history": [
-        "El Luton Town se formó el 11 de abril de 1885 cuando el Luton Wanderers y jugadores locales se unieron en un club de la ciudad, y jugaba en Dallow Lane, el viejo campo del Excelsior. Los pagos a algunos jugadores empezaron en 1890.",
-        "En 1891 el Luton fue el primer club del sur de Inglaterra totalmente profesional. No ingresó en una liga hasta que empezó la Southern League en 1894-95."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Luton_Town_F.C."
-      ]
-    },
-    "middlesbrough": {
-      "hook": "El viejo club del Teesside, dos veces segundo en la Northern League por detrás del Ironopolis.",
-      "history": [
-        "El Middlesbrough empezó en 1876 y se mudó a Linthorpe Road en 1882, compartiéndolo con el club de críquet. Se hizo profesional en 1889 y en la Northern League fue sexto y luego dos veces segundo, por detrás del Ironopolis.",
-        "En 1892 renunció al profesionalismo y volvió al juego amateur."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
-      ]
-    },
-    "newcastle-east-end": {
-      "hook": "El equipo de un club de críquet que se hizo profesional en 1889 y se convirtió en el Newcastle United en 1892.",
-      "history": [
-        "El East End empezó en noviembre de 1881 como sección de fútbol del Stanley Cricket Club y tomó su nombre en octubre de 1882. Jugó en Byker, y desde 1884 en Chillingham Road, en Heaton.",
-        "En 1889 fue el primer club profesional de Newcastle y en marzo de 1890 una sociedad limitada con un capital de 1.000 libras. Acabó cuarto, sexto y cuarto en la Northern League.",
-        "En 1892 se hizo cargo de St James' Park y de algunos jugadores del West End, pidió una plaza en la Liga y obtuvo un voto. Se convirtió en el Newcastle United en diciembre de 1892."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League",
-        "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
-      ]
-    },
-    "northwich-victoria": {
-      "hook": "El club de Cheshire que se hizo profesional para la segunda división de la Liga y volvió al fútbol amateur tras dos temporadas.",
-      "history": [
-        "El Northwich Victoria se fundó en 1874 y jugaba en el Drill Field, en el centro de la ciudad. En 1892 entró en la Segunda División de la Football League y se hizo profesional; el 19 de noviembre de 1892 ganó 2-1 al Liverpool en la tercera ronda de clasificación de la FA Cup, el primer equipo que eliminó al Liverpool de la copa.",
-        "Fue séptimo en 1892-93 y último al año siguiente, cuando ganó 5-3 al Newcastle United en el Drill Field. La directiva no pidió la reelección y el club volvió al fútbol estrictamente amateur en The Combination."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
       ]
     },
     "stockton": {
