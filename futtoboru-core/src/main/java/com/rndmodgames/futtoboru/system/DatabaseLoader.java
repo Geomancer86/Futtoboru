@@ -617,6 +617,11 @@ public class DatabaseLoader {
         return authority != null ? authority.getFoundingDate() : null;
     }
 
+    /** FIX-DIV3: the authority id of a competition (competitions.json {@code authority}), or null. */
+    public String getCompetitionAuthority(String competitionDataId) {
+        return competitionDataId == null ? null : competitionAuthorities.get(competitionDataId);
+    }
+
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */
     public Authority getAuthorityByDataId(String dataId) {
         return dataId == null ? null : authoritiesByDataId.get(dataId);

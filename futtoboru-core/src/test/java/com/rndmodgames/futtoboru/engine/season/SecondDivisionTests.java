@@ -366,8 +366,10 @@ class SecondDivisionTests extends BaseTest {
         assertEquals(2, rule.withPlaces(2).getPlaces());
         assertEquals(8, SecondDivision.minimumClubs());
         assertEquals(6, SecondDivision.allianceMinimumClubs());
-        // the shipped era has no 1892 rule yet (LG-1892a, 16 Dec): nothing read
-        assertNull(SecondDivision.reElectionPlaces(LocalDate.of(1893, 4, 30)));
+        // FIX-DIV3: the baseline's 4 (the rule file's) until 1920-21, then none (its bottom clubs go down)
+        assertEquals(4, SecondDivision.reElectionPlaces(LocalDate.of(1893, 4, 30)));
+        assertEquals(4, SecondDivision.reElectionPlaces(LocalDate.of(1920, 8, 27)));
+        assertEquals(0, SecondDivision.reElectionPlaces(LocalDate.of(1920, 8, 28)));
     }
 
     @Test

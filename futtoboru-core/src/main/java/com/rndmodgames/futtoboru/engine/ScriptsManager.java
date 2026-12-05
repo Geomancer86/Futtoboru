@@ -321,6 +321,12 @@ public class ScriptsManager {
         }
         // ALL-01a: the league's stable data id (its competition record's), and the one-league rule for its clubs
         league.setDataId(leagueCompetition.getDataId());
+        // FIX-DIV3: a Football League competition's declared level (the Third Division sections 3); other pyramids
+        // (the Scottish League) and records without one keep the old default
+        Integer level = com.rndmodgames.futtoboru.engine.season.Leagues.dataLevel(league.getDataId());
+        if (level != null) {
+            league.setLevel(level);
+        }
         for (Club club : league.getLeagueClubs()) {
             com.rndmodgames.futtoboru.engine.season.Leagues.leaveOthers(currentGame, league, club);
         }

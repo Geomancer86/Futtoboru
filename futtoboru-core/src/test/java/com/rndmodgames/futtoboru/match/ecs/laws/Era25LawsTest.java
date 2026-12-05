@@ -101,15 +101,17 @@ class Era25LawsTest {
 
     @Test
     void noOffsideFromAThrowInFrom1920() {
-        assertTrue(on(1920, 8, 31).offsideFrom(RestartType.THROW_IN));
-        assertFalse(on(1920, 9, 1).offsideFrom(RestartType.THROW_IN));
-        assertTrue(on(1920, 9, 1).offsideFrom(RestartType.FREE_KICK), "free kicks still");
+        // FIX-DIV3: in force from the 1920-21 opening day, Sat 28 August (was 1 September)
+        assertTrue(on(1920, 8, 27).offsideFrom(RestartType.THROW_IN));
+        assertFalse(on(1920, 8, 28).offsideFrom(RestartType.THROW_IN));
+        assertTrue(on(1920, 8, 28).offsideFrom(RestartType.FREE_KICK), "free kicks still");
     }
 
     @Test
     void goalDirectFromACornerFrom1924() {
-        assertFalse(on(1924, 8, 31).goalDirectFromCorner());
-        assertTrue(on(1924, 9, 1).goalDirectFromCorner());
+        // FIX-DIV3: in force from the 1924-25 opening day, Sat 30 August (was 1 September)
+        assertFalse(on(1924, 8, 29).goalDirectFromCorner());
+        assertTrue(on(1924, 8, 30).goalDirectFromCorner());
     }
 
     @Test

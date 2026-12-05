@@ -1,6 +1,6 @@
 {
   "date": "1888-09-08",
-  "description": "Every era parameter at its value on the first match day of the 1888-89 season. Events change these by set/scale/add; see docs/design/ERA_EVENTS_PROPOSAL.md. 0 in massMinG/massMaxG means no rule; 0 in maxWagePerWeek/transferFeeCap means no cap. RULE-DIV: league.divisions and league.promotion (NONE | TEST_MATCHES | AUTOMATIC) decide whether a Second Division exists and how clubs move; the Second Division's size at its forming (code default 12, as 1892; no baseline param yet, the staging pack checks it per season), testMatchPairs (1893: 3) and automaticPlaces (1898: 2) only say how many once they do. RULE-EFF1: penaltyKickerSecondTouch (the taker may play a penalty again before another man, until 1892), dangerousPlay (dangerous play a foul, 1892), penaltyForPushing (a push in the zone a penalty offence, 1893).",
+  "description": "Every era parameter at its value on the first match day of the 1888-89 season. Events change these by set/scale/add; see docs/design/ERA_EVENTS_PROPOSAL.md. 0 in massMinG/massMaxG means no rule; 0 in maxWagePerWeek/transferFeeCap means no cap. RULE-DIV: league.divisions and league.promotion (NONE | TEST_MATCHES | AUTOMATIC) decide whether a Second Division exists and how clubs move; the Second Division's size at its forming (code default 12, as 1892; no baseline param yet, the staging pack checks it per season), testMatchPairs (1893: 3) and automaticPlaces (1898: 2) only say how many once they do. RULE-EFF1: penaltyKickerSecondTouch (the taker may play a penalty again before another man, until 1892), dangerousPlay (dangerous play a foul, 1892), penaltyForPushing (a push in the zone a penalty offence, 1893). FIX-DIV3: secondDivisionReElection (the Second Division's bottom places that seek re-election at its own meeting: 4 as its rule file, 0 from 1920-21 when its bottom clubs go down to the Third Division).",
   "parameters": {
     "rules": {
       "offsideOpponents": 3,
@@ -68,6 +68,7 @@
       "testMatchPairs": 3,
       "automaticPlaces": 2,
       "reElectionBottom": 4,
+      "secondDivisionReElection": 4,
       "maxWagePerWeek": 0,
       "retainAndTransfer": false,
       "transferFeeCap": 0,
