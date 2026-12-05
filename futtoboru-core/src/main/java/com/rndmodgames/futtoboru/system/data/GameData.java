@@ -112,12 +112,15 @@ public class GameData {
     public static final String CLUB_LINK = "club-link";
     // PLACE-01 (D61 F7) towns and cities with a population by year (loading is a no-op until a pack ships places.json)
     public static final String PLACE = "place";
+    // REF-02 (D68): real match officials and what each did in a season, history only (D17); `officials.json`, `official_seasons.json`
+    public static final String MATCH_OFFICIAL = "match-official";
+    public static final String OFFICIAL_SEASON = "official-season";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -140,6 +143,7 @@ public class GameData {
 
     static final Pattern LINK_ID_RE = Pattern
             .compile("^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*){2}$");
+    static final Pattern OFFICIAL_SEASON_RE = Pattern.compile("^\\d{4}-\\d{2}$");
     static final Pattern LINK_DATE_RE = Pattern.compile("^\\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))?$");
     static final Pattern ID_RE = Pattern.compile("^([a-z0-9]+(-[a-z0-9]+)*\\.)?[a-z0-9]+(-[a-z0-9]+)*$");
     static final Pattern DATE_RE = Pattern.compile("^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$");
@@ -187,6 +191,9 @@ public class GameData {
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
+        // REF-02 (same lists as tools/data/validate.py)
+        ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
+        ENUMS.put("official_competition", new TreeSet<>(Arrays.asList("football-league", "fa-cup")));
         // NP-04: the voice and look of a regional paper (same lists as tools/data/validate.py)
         ENUMS.put("paper_tone", new TreeSet<>(Arrays.asList("sober", "partisan", "sensational")));
         ENUMS.put("paper_palette", new TreeSet<>(Arrays.asList("newsprint", "buff", "rose", "slate")));
@@ -529,6 +536,16 @@ public class GameData {
                 "ref:person", "relation", "enum:link_relation!", "from", "str!", "until", "str", "channels",
                 "enums:link_channel!", "strength", "int!", "endReason", "enum:link_end_reason", "confidence",
                 "enum:confidence!", "sources", "strs!", "notes", "str");
+        // REF-02 (D68): a real match official as printed, and one row per official, season and role (docs/DATA_MODEL.md "Match officials")
+        spec("match_official", "id", "str!", "printedName", "str!", "place", "str", "person", "ref:person",
+                "personCandidate", "str", "candidateNote", "str", "sameSurnamePrinted", "refs:match-official",
+                "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
+        spec("official_season", "id", "str!", "official", "ref:match-official!", "season", "str!", "role",
+                "enum:official_role!", "association", "str", "place", "str", "matches", "list:official_match",
+                "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
+        spec("official_match", "date", "str!", "competition", "enum:official_competition", "competitionPrinted", "str",
+                "home", "str", "away", "str", "homePrinted", "str", "awayPrinted", "str", "eventId", "str",
+                "printedNote", "str", "matchNote", "str", "flags", "strs", "printedRole", "str", "source", "str");
         spec("fan_rule", "id", "str!", "rule", "enum:fan_rule_kind!", "value", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
@@ -596,6 +613,8 @@ public class GameData {
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("places.json", new String[] { "place", PLACE });
+        PACK_FILES.put("officials.json", new String[] { "match_official", MATCH_OFFICIAL });
+        PACK_FILES.put("official_seasons.json", new String[] { "official_season", OFFICIAL_SEASON });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
@@ -1771,7 +1790,7 @@ public class GameData {
         checkRules(v, specName, where);
         if (spec.containsKey("id")) {
             JsonValue id = v.get("id");
-            Pattern idRe = "club_link".equals(specName) ? LINK_ID_RE : ID_RE;
+            Pattern idRe = "club_link".equals(specName) || "official_season".equals(specName) ? LINK_ID_RE : ID_RE;
             if (id != null && id.isString() && !idRe.matcher(id.asString()).matches()) {
                 report.error(where, "bad id `" + id.asString()
                         + "` (lower-case slug like `preston-north-end`; mods: `author.slug`)");
@@ -2408,7 +2427,12 @@ public class GameData {
             checkFanRule(v, where);
             return;
         case "institution":
+        case "match_official":
             checkLinkSources(v, where);
+            return;
+        case "official_season":
+            checkLinkSources(v, where);
+            checkOfficialSeason(v, where);
             return;
         case "club_link":
             checkLinkSources(v, where);
@@ -2636,6 +2660,31 @@ public class GameData {
     private void checkLinkSources(JsonValue v, String where) {
         if (countSources(v) == 0) {
             report.error(where + ".sources", "empty (every institution and link needs a source)");
+        }
+    }
+
+    /** REF-02, same checks as validate.py check_official_season: the season is `yyyy-yy` and each match date falls in it (1 Jul to 30 Jun). */
+    private void checkOfficialSeason(JsonValue v, String where) {
+        String season = v.getString("season", null);
+        if (season == null) {
+            return;
+        }
+        if (!OFFICIAL_SEASON_RE.matcher(season).matches()
+                || Integer.parseInt(season.substring(5)) != (Integer.parseInt(season.substring(0, 4)) + 1) % 100) {
+            report.error(where + ".season", "`" + season + "` is not a season like 1888-89");
+            return;
+        }
+        int start = Integer.parseInt(season.substring(0, 4));
+        int i = 0;
+        for (JsonValue m = v.get("matches") != null ? v.get("matches").child : null; m != null; m = m.next, i++) {
+            String date = m.getString("date", "");
+            if (date.length() == 10 && LINK_DATE_RE.matcher(date).matches()) {
+                int year = Integer.parseInt(date.substring(0, 4));
+                int month = Integer.parseInt(date.substring(5, 7));
+                if ((month >= 7 ? year : year - 1) != start) {
+                    report.error(where + ".matches[" + i + "].date", date + " is outside the season " + season);
+                }
+            }
         }
     }
 

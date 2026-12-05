@@ -460,6 +460,20 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 
 `officials/officials.json` (classpath, outside the packs: `gamedata/core` is frozen; REF-01): the placeholder pool of match officials, `referees` (`id`, `name`, `town`, `strictness`, `eye`) and `umpires` (`id`, `name`, `strictness`, `eye`), invented names, traits 0-100 `placeholder` (D30). Read by `engine/officials/OfficialsPool`; nothing is saved (a fixture's officials are a pure function of it).
 
+## Match officials (REF-02, D68)
+Real referees, umpires and linesmen as the papers printed them, history only (D17); a played match still draws its
+officials from the invented REF-01 pool. Two kinds in the core pack, read by `history/OfficialsHistory`, shown on the
+History screen ("Officials of the season") and on the page of a man who is also a person.
+- `match_official` (`officials.json`; kind `match-official`): `id` (`official-<slug>`), `printedName`, `place`, `person`
+  (a `people.json` id, only where evidence ties the man: Marindin, Clegg, C. J. Hughes), `personCandidate` + `candidateNote`
+  (a hint, never followed), `sameSurnamePrinted` (ids deliberately not merged), `confidence`, `sources` (non-empty).
+- `official_season` (`official_seasons.json`; kind `official-season`): `id` (`<official>--<season>--<role>`), `official`,
+  `season` (`1888-89`), `role` (`referee` | `umpire` | `linesman`), `association`, `place`, `matches` (`date`, `competition`
+  `football-league` | `fa-cup` | null, `home`/`away` club ids (plain text: a club may live in a later pack, so `OfficialsHistoryTest` checks they resolve in the whole world), `homePrinted`/`awayPrinted`, `eventId`, notes, `flags`,
+  `printedRole`, `source`), `confidence`, `sources`. Match dates fall inside the season (error); `umpire` only before and
+  `linesman` only from the `ifab-1891-referee-linesmen` effective day (warning, read from era/events.json).
+  Every count is a floor: the source transcribes Everton's matches and the FA Cup finals only.
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files

@@ -4058,18 +4058,6 @@
     "notes": "Non-player (FA secretary 1870-95). Born Sunderland; died 26 Feb 1907 Brighton. Surrey CCC secretary 1872-1907; refereed the 1875 and 1879 FA Cup finals."
   },
   {
-    "id": "francis-marindin-1838",
-    "firstName": "Francis Arthur",
-    "lastName": "Marindin",
-    "born": "1838-05-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Francis_Marindin"
-    ],
-    "notes": "Non-player (FA president 1874-90; referee of the FA Cup finals 1880 and 1884-90, so 1888, 1889 and 1890). Born Weymouth; died 21 Apr 1900 London. Royal Engineers major."
-  },
-  {
     "id": "charles-crump-1840",
     "firstName": "Charles",
     "lastName": "Crump",
@@ -4080,30 +4068,6 @@
       "https://en.wikipedia.org/wiki/Charles_Crump_(footballer)"
     ],
     "notes": "Non-player (FA vice-president 1886-1923; first president of the Birmingham FA 1875; sat on League committees, few specifics). Born Kingsland, Herefordshire; died 15 Apr 1923 Edinburgh. Refereed the 1883 FA Cup final and early League matches."
-  },
-  {
-    "id": "charles-clegg-1850",
-    "firstName": "Charles",
-    "lastName": "Clegg",
-    "born": "1850-06-15",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
-    ],
-    "notes": "Non-player (FA vice-president 1889, FA chairman 1890; referee of the 1892 FA Cup final). Born John Charles Clegg, Sheffield; died 26 Jun 1937. Sheffield FA chairman from 1885; FA president 1923-37."
-  },
-  {
-    "id": "charles-james-hughes-1853",
-    "firstName": "Charles James",
-    "lastName": "Hughes",
-    "born": "1853-08-16",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Charles_J._Hughes_(footballer)"
-    ],
-    "notes": "Non-player (referee of the 1891, 1893 and 1894 FA Cup finals; Cheshire FA honorary secretary 1878-1908). Born Northwich; died 31 Jul 1916 Northwich. Co-founder and player of Northwich Victoria 1874-77."
   },
   {
     "id": "john-holmes-1865",
