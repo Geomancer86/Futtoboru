@@ -755,3 +755,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-804 | Argentina 1894 follow-on: results + table, squads >= 11 + grounds | merged (research) | 8fe88195: Argentina 1894 results (26 scored, RSSSF = es Wikipedia) + table; PM added the 4 unscored printed results (3 winners-only, 1 walkover) and a table exception; no 1894 line-ups or grounds printed anywhere free (generated fill) |
 | R-805 | Argentina 1893 men: births + positions from own articles / early-Argentine pages (placeholders 92.9%) | running | `ws/R-R-805` 2026-12-05 |
 | R-806 | Argentina 1895-1900 follow-ons: results + printed tables (RSSSF/es Wikipedia, table check, exceptions) | running | `ws/R-R-806` 2026-12-05 |
+| R-807 | Argentina 1893-1900 club basics: towns/places, grounds per season, capacities | running | `ws/R-R-807` 2026-12-05 |
