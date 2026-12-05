@@ -862,7 +862,7 @@ public final class CommitteeManager {
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
             if (!ours) {
                 // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
-                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, today.toLocalDate());
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, club, today.toLocalDate());
             }
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
