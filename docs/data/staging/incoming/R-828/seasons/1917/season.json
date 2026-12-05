@@ -1,0 +1,73 @@
+{
+  "id": "1917",
+  "name": "1917 Season",
+  "description": "Staged pack for the 1917 season (calendar-year season): the Argentine Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1917-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg17.html"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1917",
+      "competition": "argentine-primera-division",
+      "name": "1917 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "boca-juniors",
+        "sportivo-barracas",
+        "estudiantes-la-plata",
+        "estudiantil-porteno",
+        "club-atletico-independiente",
+        "club-atletico-san-isidro",
+        "gimnasia-y-esgrima-la-plata",
+        "ferro-carril-oeste",
+        "san-lorenzo-de-almagro",
+        "porteno-athletic-club",
+        "hispano-argentino",
+        "platense",
+        "club-atletico-atlanta",
+        "club-atletico-tigre",
+        "argentino-de-quilmes",
+        "estudiantes-buenos-aires",
+        "banfield-athletic-club",
+        "gimnasia-y-esgrima-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg17.html"
+      ],
+      "notes": "Twenty-one clubs, single round-robin of 20 matches each (RSSSF arg17.html). Racing Club champions; Banfield and Gimnasia y Esgrima BA relegated. Two matches were suspended and played again (Ferro Carril Oeste v Platense, 29 April, suspended at 40, played again 30 December; Estudiantes BA v Independiente, 1 July, suspended at 70 at 1-0, continued 9 December); the suspended rows have no goals. Riachuelo merged into Sportivo Barracas in 1914. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg17.html",
+          "notes": "First match printed 1917-04-01 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg17.html",
+          "notes": "Last league match of the calendar year 1917-12-30 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg17.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted)."
+    }
+  ]
+}

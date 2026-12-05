@@ -1,0 +1,74 @@
+{
+  "id": "1916",
+  "name": "1916 Season",
+  "description": "Staged pack for the 1916 season (calendar-year season): the Argentine Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1916-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg16.html"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1916",
+      "competition": "argentine-primera-division",
+      "name": "1916 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "platense",
+        "river-plate-buenos-aires",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-huracan",
+        "estudiantil-porteno",
+        "san-lorenzo-de-almagro",
+        "porteno-athletic-club",
+        "gimnasia-y-esgrima-buenos-aires",
+        "club-atletico-tigre",
+        "argentino-de-quilmes",
+        "estudiantes-la-plata",
+        "club-atletico-san-isidro",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "hispano-argentino",
+        "club-atletico-atlanta",
+        "banfield-athletic-club",
+        "estudiantes-buenos-aires",
+        "ferro-carril-oeste",
+        "belgrano-athletic-club",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg16.html"
+      ],
+      "notes": "Twenty-two clubs, single round-robin of 21 matches each (231 matches, RSSSF arg16.html). Racing Club champions; Belgrano Athletic and Quilmes relegated. Quilmes withdrew in October: Tigre v Quilmes (22 Oct) and San Lorenzo v Quilmes (29 Oct) are printed as awards (wp-lp) without a score and are rows without goals. Columbian is the renamed Hispano Argentino (RSSSF). Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg16.html",
+          "notes": "First match printed 1916-03-26 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg16.html",
+          "notes": "Last league match of the calendar year 1916-12-10 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg16.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1916, every month in the start year (inverted)."
+    }
+  ]
+}
