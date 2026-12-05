@@ -579,7 +579,8 @@
       "peter-mccracken-1869",
       "andrew-ramsey-1877"
     ],
-    "notes": "R-508: middlesbrough first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Andrew_Ramsey_(footballer), https://en.wikipedia.org/wiki/Frank_Piercy, https://en.wikipedia.org/wiki/Harry_Allport, https://en.wikipedia.org/wiki/Jimmy_Stott, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://en.wikipedia.org/wiki/Phil_Bach, https://query.wikidata.org/"
+    "notes": "R-508: middlesbrough first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Andrew_Ramsey_(footballer), https://en.wikipedia.org/wiki/Frank_Piercy, https://en.wikipedia.org/wiki/Harry_Allport, https://en.wikipedia.org/wiki/Jimmy_Stott, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://en.wikipedia.org/wiki/Phil_Bach, https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Middlesbrough_F.C. https://en.wikipedia.org/wiki/Ayresome_Park",
+    "ground": "linthorpe-road-middlesbrough"
   },
   {
     "club": "chesterfield-town",
@@ -588,7 +589,8 @@
       "peter-mccracken-1869",
       "bill-gooing-1865"
     ],
-    "notes": "R-508: chesterfield-town first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Bill_Gooing, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://query.wikidata.org/ R-524: men placed at chesterfield-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2899411)"
+    "notes": "R-508: chesterfield-town first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Bill_Gooing, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://query.wikidata.org/ R-524: men placed at chesterfield-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2899411) Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+    "ground": "saltergate"
   },
   {
     "club": "sunderland",
@@ -735,7 +737,8 @@
       "john-carlin-glossop-north-end-1865",
       "lorenzo-evans-glossop-north-end-1865"
     ],
-    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4646, https://www.lfchistory.net/games/4666). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
+    "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4646, https://www.lfchistory.net/games/4666). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/North_Road_(Glossop)",
+    "ground": "north-road-glossop"
   },
   {
     "club": "nottingham-forest",
@@ -871,7 +874,8 @@
       "tommy-crawshaw-1865",
       "bob-ferrier-1874"
     ],
-    "notes": "R-524: men placed at sheffield-wednesday in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10436282, https://www.wikidata.org/wiki/Q1414201, https://www.wikidata.org/wiki/Q15995930, https://www.wikidata.org/wiki/Q4786628, https://www.wikidata.org/wiki/Q4932414, https://www.wikidata.org/wiki/Q6200724, https://www.wikidata.org/wiki/Q6207610, https://www.wikidata.org/wiki/Q7819328)"
+    "notes": "R-524: men placed at sheffield-wednesday in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10436282, https://www.wikidata.org/wiki/Q1414201, https://www.wikidata.org/wiki/Q15995930, https://www.wikidata.org/wiki/Q4786628, https://www.wikidata.org/wiki/Q4932414, https://www.wikidata.org/wiki/Q6200724, https://www.wikidata.org/wiki/Q6207610, https://www.wikidata.org/wiki/Q7819328) Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "bolton-wanderers",
@@ -886,7 +890,8 @@
       "jack-picken-1865",
       "william-halley-1874"
     ],
-    "notes": "R-524: men placed at bolton-wanderers in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q18716117, https://www.wikidata.org/wiki/Q21934027, https://www.wikidata.org/wiki/Q3182547, https://www.wikidata.org/wiki/Q3648845, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q6112501, https://www.wikidata.org/wiki/Q7792189, https://www.wikidata.org/wiki/Q7814868, https://www.wikidata.org/wiki/Q8001692)"
+    "notes": "R-524: men placed at bolton-wanderers in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q18716117, https://www.wikidata.org/wiki/Q21934027, https://www.wikidata.org/wiki/Q3182547, https://www.wikidata.org/wiki/Q3648845, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q6112501, https://www.wikidata.org/wiki/Q7792189, https://www.wikidata.org/wiki/Q7814868, https://www.wikidata.org/wiki/Q8001692) Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "newton-heath",
@@ -903,7 +908,8 @@
       "william-jackson-1876",
       "peter-blackmore-1879"
     ],
-    "notes": "R-524: men placed at newton-heath in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10452837, https://www.wikidata.org/wiki/Q1587351, https://www.wikidata.org/wiki/Q1686640, https://www.wikidata.org/wiki/Q186208, https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q3436414, https://www.wikidata.org/wiki/Q4078479, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q558319, https://www.wikidata.org/wiki/Q743501, https://www.wikidata.org/wiki/Q8013397)"
+    "notes": "R-524: men placed at newton-heath in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10452837, https://www.wikidata.org/wiki/Q1587351, https://www.wikidata.org/wiki/Q1686640, https://www.wikidata.org/wiki/Q186208, https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q3436414, https://www.wikidata.org/wiki/Q4078479, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q558319, https://www.wikidata.org/wiki/Q743501, https://www.wikidata.org/wiki/Q8013397) Ground source: https://en.wikipedia.org/wiki/Bank_Street_(stadium)",
+    "ground": "bank-street-clayton"
   },
   {
     "club": "leicester-fosse",
@@ -914,7 +920,8 @@
       "willie-wragg-1865",
       "bert-dainty-1879"
     ],
-    "notes": "R-524: men placed at leicester-fosse in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4895030, https://www.wikidata.org/wiki/Q5544994, https://www.wikidata.org/wiki/Q6267262, https://www.wikidata.org/wiki/Q7787040, https://www.wikidata.org/wiki/Q8021908)"
+    "notes": "R-524: men placed at leicester-fosse in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4895030, https://www.wikidata.org/wiki/Q5544994, https://www.wikidata.org/wiki/Q6267262, https://www.wikidata.org/wiki/Q7787040, https://www.wikidata.org/wiki/Q8021908) Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "grimsby-town",
@@ -925,7 +932,8 @@
       "david-beveridge-1871",
       "james-whitehouse-1865"
     ],
-    "notes": "R-524: men placed at grimsby-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q5085457, https://www.wikidata.org/wiki/Q5231391, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q8023069)"
+    "notes": "R-524: men placed at grimsby-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q5085457, https://www.wikidata.org/wiki/Q5231391, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q8023069) Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "royal-arsenal",
@@ -941,7 +949,8 @@
       "sandy-main-1873",
       "paddy-logan-1877"
     ],
-    "notes": "R-524: men placed at royal-arsenal in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484247, https://www.wikidata.org/wiki/Q15996502, https://www.wikidata.org/wiki/Q20807649, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q7123522, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7287529, https://www.wikidata.org/wiki/Q7417362)"
+    "notes": "R-524: men placed at royal-arsenal in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484247, https://www.wikidata.org/wiki/Q15996502, https://www.wikidata.org/wiki/Q20807649, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q7123522, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7287529, https://www.wikidata.org/wiki/Q7417362) Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "lincoln-city",
@@ -956,7 +965,8 @@
       "alf-webb-1865",
       "jimmy-hartley-1876"
     ],
-    "notes": "R-524: men placed at lincoln-city in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10557292, https://www.wikidata.org/wiki/Q15999182, https://www.wikidata.org/wiki/Q16029349, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q5084488, https://www.wikidata.org/wiki/Q5489462, https://www.wikidata.org/wiki/Q5671750, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q8015499)"
+    "notes": "R-524: men placed at lincoln-city in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10557292, https://www.wikidata.org/wiki/Q15999182, https://www.wikidata.org/wiki/Q16029349, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q5084488, https://www.wikidata.org/wiki/Q5489462, https://www.wikidata.org/wiki/Q5671750, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q8015499) Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "new-brighton-tower",
@@ -967,7 +977,8 @@
       "smart-arridge-1872",
       "cornelius-hogan-1878"
     ],
-    "notes": "R-524: men placed at new-brighton-tower in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10482200, https://www.wikidata.org/wiki/Q5171387, https://www.wikidata.org/wiki/Q5669429, https://www.wikidata.org/wiki/Q7543934, https://www.wikidata.org/wiki/Q7819167)"
+    "notes": "R-524: men placed at new-brighton-tower in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10482200, https://www.wikidata.org/wiki/Q5171387, https://www.wikidata.org/wiki/Q5669429, https://www.wikidata.org/wiki/Q7543934, https://www.wikidata.org/wiki/Q7819167) Ground source: https://en.wikipedia.org/wiki/Tower_Athletic_Ground",
+    "ground": "tower-athletic-ground"
   },
   {
     "club": "walsall",
@@ -977,7 +988,8 @@
       "joe-connor-1877",
       "walter-bunch-1865"
     ],
-    "notes": "R-524: men placed at walsall in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1025420, https://www.wikidata.org/wiki/Q4721655, https://www.wikidata.org/wiki/Q6209197, https://www.wikidata.org/wiki/Q7964418)"
+    "notes": "R-524: men placed at walsall in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1025420, https://www.wikidata.org/wiki/Q4721655, https://www.wikidata.org/wiki/Q6209197, https://www.wikidata.org/wiki/Q7964418) Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall"
   },
   {
     "club": "gainsborough-trinity",
@@ -987,7 +999,8 @@
       "charlie-howlett-1865",
       "jim-bagshaw-1865"
     ],
-    "notes": "R-524: men placed at gainsborough-trinity in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4893551, https://www.wikidata.org/wiki/Q5085049, https://www.wikidata.org/wiki/Q6257082, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php)"
+    "notes": "R-524: men placed at gainsborough-trinity in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4893551, https://www.wikidata.org/wiki/Q5085049, https://www.wikidata.org/wiki/Q6257082, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php) Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "burton-swifts",
@@ -996,7 +1009,8 @@
       "william-smith-1868",
       "frank-burton-burton-swifts-1865"
     ],
-    "notes": "R-524: men placed at burton-swifts in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4684920, https://www.wikidata.org/wiki/Q8018553, https://www.footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php)"
+    "notes": "R-524: men placed at burton-swifts in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4684920, https://www.wikidata.org/wiki/Q8018553, https://www.footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php) Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "barnsley",
@@ -1007,7 +1021,8 @@
       "septimus-atterbury-1880",
       "ned-lake-1865"
     ],
-    "notes": "R-524: men placed at barnsley in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10381389, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q7452297, https://www.wikidata.org/wiki/Q7794047, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php)"
+    "notes": "R-524: men placed at barnsley in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10381389, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q7452297, https://www.wikidata.org/wiki/Q7794047, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php) Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "luton-town",
@@ -1017,13 +1032,15 @@
       "fred-hawkes-1881",
       "willie-stewart-1870"
     ],
-    "notes": "R-524: men placed at luton-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4271676, https://www.wikidata.org/wiki/Q5495407, https://www.wikidata.org/wiki/Q6200046, https://www.wikidata.org/wiki/Q7816825)"
+    "notes": "R-524: men placed at luton-town in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4271676, https://www.wikidata.org/wiki/Q5495407, https://www.wikidata.org/wiki/Q6200046, https://www.wikidata.org/wiki/Q7816825) Ground source: https://en.wikipedia.org/wiki/Luton_Town_F.C.",
+    "ground": "dunstable-road-luton"
   },
   {
     "club": "loughborough",
     "players": [
       "james-tebbs-1865"
     ],
-    "notes": "R-524: men placed at loughborough in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10466204)"
+    "notes": "R-524: men placed at loughborough in 1899-1900 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10466204) Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C.",
+    "ground": "athletic-ground-loughborough"
   }
 ]
