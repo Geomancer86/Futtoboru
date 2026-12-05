@@ -13,3 +13,11 @@ Table confirmed against https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_L
 ## Not done (19 clubs): no free page prints the men
 - en Wikipedia has no 1965-66 season page (404) for: Southampton, Coventry City, Bristol City, Wolverhampton Wanderers, Rotherham United, Bolton Wanderers, Norwich City, Ipswich Town, Charlton Athletic, Plymouth Argyle, Preston North End, Middlesbrough, Portsmouth, Crystal Palace, Leyton Orient, Bury. Derby County and Cardiff City resolve to the club's list-of-seasons page (no squad table). Carlisle United's page exists but prints no players.
 - 11v11 (403), national-football-teams.com (Anubis bot check), wolvescompletehistory.co.uk (connection refused), statscrew (roster has no apps/goals): dead. Next sources to try: club fan history sites, per-man Wikipedia articles.
+
+## Fold (R-810, 2026-12-05)
+- `incoming/R-810/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 55 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/evidence_R-810.json`: 64 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-810.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

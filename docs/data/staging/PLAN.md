@@ -758,4 +758,5 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-807 | Argentina 1893-1900 club basics: towns/places, grounds per season, capacities | merged (research) | towns for Lomas, Lomas Academy, St Andrew's, Retiro (+ place retiro-buenos-aires); towns 1893-96 now 100%; no per-season ground ranges or era capacities printed free (generated fill); Palermo and United Banks towns unprinted |
 | R-808 | 1965-66 start season (roadmap item 4, substitutes 1965): season.json editions, four division tables, First/Second results (table check) | running | `ws/R-R-808` 2026-12-05 |
 | R-809 | 1965-66 First Division squads >= 14 + evidence + positions (22 clubs) | running | `ws/R-R-809` 2026-12-05 |
-| R-810 | 1965-66 Second Division squads >= 14 + evidence + positions (22 clubs) | running | `ws/R-R-810` 2026-12-05 |
+| R-810 | 1965-66 Second Division squads >= 14 + evidence + positions (22 clubs) | merged (research) | a0be8f80: 3 of 22 clubs (Man City 21, Huddersfield 21, Birmingham 22; 55 new men, 1865 placeholders), 64 evidence rows (apps incl. sub apps; cups = FA + League Cup), 37 positions; 16 clubs have no 1965-66 Wikipedia season page, Derby/Cardiff/Carlisle no table; 11v11/nft dead |
+| R-811 | 1965-66 births for the new R-810 men (and R-809 when it lands) from own articles | running | `ws/R-R-811` 2026-12-05 |
