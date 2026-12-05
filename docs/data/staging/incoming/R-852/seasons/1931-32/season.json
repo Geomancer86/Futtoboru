@@ -1,0 +1,319 @@
+{
+  "id": "1931-32",
+  "name": "1931-32 Season",
+  "description": "Staged pack for the 1931-32 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Grimsby Town and West Ham United relegated from the First, Wolverhampton Wanderers and Leeds United promoted from the Second, Barnsley and Bristol City relegated from the Second, the Third champions promoted (Lincoln City, Fulham), Chester and Mansfield Town new in the Third Divisions, Walsall moved to the North, Wigan Borough resigned in October 1931 with its record expunged and Thames resigned at the end of the season (start state stays 1888-89). Everton won the First Division; Newcastle United won the FA Cup (2-1 against Arsenal).",
+  "start": "1931-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League",
+    "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex32.html"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1931-32",
+      "competition": "football-league",
+      "name": "1931-32 Football League First Division",
+      "participants": [
+        "everton",
+        "royal-arsenal",
+        "sheffield-wednesday",
+        "huddersfield-town",
+        "aston-villa",
+        "west-bromwich-albion",
+        "sheffield-united",
+        "portsmouth",
+        "small-heath",
+        "liverpool",
+        "newcastle-united",
+        "chelsea",
+        "sunderland",
+        "ardwick",
+        "derby-county",
+        "blackburn-rovers",
+        "bolton-wanderers",
+        "middlesbrough",
+        "leicester-fosse",
+        "blackpool",
+        "grimsby-town",
+        "west-ham-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1931-32_first.csv; results in docs/data/results_1931-32_first.csv, 120 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1931-32",
+      "competition": "football-league-second",
+      "name": "1931-32 Football League Second Division",
+      "participants": [
+        "wolverhampton-wanderers",
+        "leeds-united",
+        "stoke",
+        "plymouth-argyle",
+        "bury",
+        "bradford-park-avenue",
+        "bradford-city",
+        "tottenham-hotspur",
+        "millwall-athletic",
+        "charlton-athletic",
+        "nottingham-forest",
+        "newton-heath",
+        "preston-north-end",
+        "southampton",
+        "swansea-town",
+        "notts-county",
+        "chesterfield-fc",
+        "oldham-athletic",
+        "burnley",
+        "burslem-port-vale",
+        "barnsley",
+        "bristol-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1931-32_second.csv; results in docs/data/results_1931-32_second.csv, 42 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1931-32",
+      "competition": "football-league-third-north",
+      "name": "1931-32 Football League Third Division North",
+      "participants": [
+        "lincoln-city",
+        "south-shields",
+        "chester",
+        "tranmere-rovers",
+        "barrow",
+        "crewe-alexandra",
+        "southport-central",
+        "hull-city",
+        "york-city",
+        "wrexham",
+        "darlington",
+        "stockport-county",
+        "hartlepools-united",
+        "accrington-stanley",
+        "doncaster-rovers",
+        "walsall",
+        "halifax-town",
+        "carlisle-united",
+        "rotherham-united",
+        "new-brighton",
+        "rochdale",
+        "wigan-borough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1931-32_third_north.csv; results in docs/data/results_1931-32_third_north.csv, 0 of 420 rows dated from club season pages that print them, the rest undated). The 22nd row is Wigan Borough, resigned in October 1931 with its record expunged (0 games in the printed table; the 12 expunged results are in history.json only; the results file holds the 420 matches of the other 21 clubs, 40 each). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1931-32",
+      "competition": "football-league-third-south",
+      "name": "1931-32 Football League Third Division South",
+      "participants": [
+        "fulham",
+        "reading",
+        "southend-united",
+        "crystal-palace",
+        "brentford",
+        "luton-town",
+        "exeter-city",
+        "brighton-and-hove-albion",
+        "cardiff-city",
+        "norwich-city",
+        "watford",
+        "coventry-city",
+        "queens-park-rangers",
+        "northampton-town",
+        "afc-bournemouth",
+        "clapton-orient",
+        "swindon-town",
+        "bristol-rovers",
+        "torquay-united",
+        "mansfield-town",
+        "new-brompton",
+        "thames-afc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1931-32_third_south.csv; results in docs/data/results_1931-32_third_south.csv, 0 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1931-32",
+      "competition": "fa-cup",
+      "name": "1931-32 FA Cup",
+      "participants": [
+        "afc-bournemouth",
+        "ardwick",
+        "aston-villa",
+        "barnsley",
+        "bath-city",
+        "blackburn-rovers",
+        "blackpool",
+        "bolton-wanderers",
+        "bradford-city",
+        "bradford-park-avenue",
+        "brentford",
+        "brighton-and-hove-albion",
+        "bristol-city",
+        "burnley",
+        "burslem-port-vale",
+        "burton-town",
+        "bury",
+        "cardiff-city",
+        "charlton-athletic",
+        "chelsea",
+        "chesterfield-fc",
+        "corinthians",
+        "crook-town",
+        "darlington",
+        "darwen",
+        "derby-county",
+        "everton",
+        "exeter-city",
+        "fulham",
+        "grimsby-town",
+        "halifax-town",
+        "huddersfield-town",
+        "hull-city",
+        "leeds-united",
+        "leicester-fosse",
+        "liverpool",
+        "luton-town",
+        "middlesbrough",
+        "millwall-athletic",
+        "newcastle-united",
+        "newton-heath",
+        "northampton-town",
+        "nottingham-forest",
+        "notts-county",
+        "oldham-athletic",
+        "plymouth-argyle",
+        "portsmouth",
+        "preston-north-end",
+        "queens-park-rangers",
+        "royal-arsenal",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "small-heath",
+        "southampton",
+        "southport-central",
+        "stoke",
+        "sunderland",
+        "swansea-town",
+        "tottenham-hotspur",
+        "tranmere-rovers",
+        "watford",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "wolverhampton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "medium",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there (First and Second Division clubs and the Third Division byes the page does not name, and Corinthian in 1930-31 and 1931-32). Round 1 proper had 68 clubs (34 ties as the page prints them). The exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 28 November 1931 (68 clubs, 34 ties; the Burton Town v Wigan Borough tie was a walkover as printed), R2 12 December (17 ties), R3 9 January 1932 (64 clubs), R4 23 January, R5 13 February, R6 (quarter-finals) 27 February (the calendar table prints 27 March, the round page 27 February), SF 12 March, F 23 April 1932. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3 Oct, 17 Oct, 31 Oct and 13 Nov 1931."
+      },
+      "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the clubs that went out in rounds 1 and 2 only are in docs/data/facup_1931-32.csv (144 rows)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1931-32",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1931-32 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "asturias-mexico-city",
+        "club-america-mexico-city",
+        "germania-fv-mexico-city",
+        "sporting-mexico-city",
+        "marte-mexico-city",
+        "leones-op-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex32.html"
+      ],
+      "notes": "R-852: Eight clubs (Leones OP and Sporting replaced Espana and Club Mexico), Liga Mayor del Distrito Federal after the 7 Jul 1931 agreement (Federacion Mexicana del Centro de Futbol Asociacion), 28 rounds, 10 Jan-14 Aug 1932. Necaxa and Atlante level on 23: playoff Necaxa 2-3 Atlante, Atlante 1-1 Necaxa, Necaxa 0-1 Atlante (results_1931-32_mexico_playoff.csv), Atlante champions. 56 rows, all scored; the table checks the rows for all 8 clubs. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-29",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Sat 29 August 1931 and the last on Sat 7 May 1932."
+      },
+      "closes": {
+        "onOrBefore": "05-07",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League",
+        "notes": "The same club season pages show the last matches on Sat 7 May 1932."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+      ],
+      "notes": "R-581: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup",
+          "notes": "Extra preliminary round Saturday 5 September 1931 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-23",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-23",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup",
+          "notes": "Newcastle United 2-1 Arsenal, Wembley Stadium, London, Sat 23 April 1932, attendance 92,298 as printed, Allen 38' and 72' (Newcastle), John 15' (Arsenal); referee W. P. Harper. Semi-finals: Newcastle United 2-1 Chelsea (12 March 1932, Leeds Road, Huddersfield); Arsenal 1-0 Manchester City (12 March, Villa Park, Birmingham)."
+        },
+        "properFrom": "11-28",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+        ],
+        "notes": "R-581: Round 1 proper Sat 28 November 1931 (68 clubs, 34 ties; the Burton Town v Wigan Borough tie was a walkover as printed), R2 12 December (17 ties), R3 9 January 1932 (64 clubs), R4 23 January, R5 13 February, R6 (quarter-finals) 27 February (the calendar table prints 27 March, the round page 27 February), SF 12 March, F 23 April 1932. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3 Oct, 17 Oct, 31 Oct and 13 Nov 1931. Gaps between rounds follow the printed calendar, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-581: league dates from four club season pages; cup dates from the Wikipedia FA Cup page."
+  }
+}

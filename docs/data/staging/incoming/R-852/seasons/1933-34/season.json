@@ -1,0 +1,317 @@
+{
+  "id": "1933-34",
+  "name": "1933-34 Season",
+  "description": "Staged pack for the 1933-34 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Arsenal champions (third title); Newcastle United and Sheffield United relegated from the First; Grimsby Town (champions) and Preston North End promoted from the Second; Millwall (to the South) and Lincoln City (to the North) relegated from the Second; Barnsley (North) and Norwich City (South) champions of the Third Divisions and promoted; Rotherham United and Rochdale (North), Bournemouth & Boscombe Athletic and Cardiff City (South) re-elected. (start state stays 1888-89).",
+  "start": "1933-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League",
+    "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex34.html"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1933-34",
+      "competition": "football-league",
+      "name": "1933-34 Football League First Division",
+      "participants": [
+        "royal-arsenal",
+        "huddersfield-town",
+        "tottenham-hotspur",
+        "derby-county",
+        "ardwick",
+        "sunderland",
+        "west-bromwich-albion",
+        "blackburn-rovers",
+        "leeds-united",
+        "portsmouth",
+        "sheffield-wednesday",
+        "stoke",
+        "aston-villa",
+        "everton",
+        "wolverhampton-wanderers",
+        "middlesbrough",
+        "leicester-fosse",
+        "liverpool",
+        "chelsea",
+        "small-heath",
+        "newcastle-united",
+        "sheffield-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1933-34_first.csv; results in docs/data/results_1933-34_first.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1933-34",
+      "competition": "football-league-second",
+      "name": "1933-34 Football League Second Division",
+      "participants": [
+        "grimsby-town",
+        "preston-north-end",
+        "bolton-wanderers",
+        "brentford",
+        "bradford-park-avenue",
+        "bradford-city",
+        "west-ham-united",
+        "burslem-port-vale",
+        "oldham-athletic",
+        "plymouth-argyle",
+        "blackpool",
+        "bury",
+        "burnley",
+        "southampton",
+        "hull-city",
+        "fulham",
+        "nottingham-forest",
+        "notts-county",
+        "swansea-town",
+        "newton-heath",
+        "millwall-athletic",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1933-34_second.csv; results in docs/data/results_1933-34_second.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1933-34",
+      "competition": "football-league-third-north",
+      "name": "1933-34 Football League Third Division North",
+      "participants": [
+        "barnsley",
+        "chesterfield-fc",
+        "stockport-county",
+        "walsall",
+        "doncaster-rovers",
+        "wrexham",
+        "tranmere-rovers",
+        "barrow",
+        "halifax-town",
+        "chester",
+        "hartlepools-united",
+        "york-city",
+        "carlisle-united",
+        "crewe-alexandra",
+        "new-brighton",
+        "darlington",
+        "mansfield-town",
+        "southport-central",
+        "south-shields",
+        "accrington-stanley",
+        "rotherham-united",
+        "rochdale"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1933-34_third_north.csv; results in docs/data/results_1933-34_third_north.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1933-34",
+      "competition": "football-league-third-south",
+      "name": "1933-34 Football League Third Division South",
+      "participants": [
+        "norwich-city",
+        "coventry-city",
+        "reading",
+        "queens-park-rangers",
+        "charlton-athletic",
+        "luton-town",
+        "bristol-rovers",
+        "swindon-town",
+        "exeter-city",
+        "brighton-and-hove-albion",
+        "clapton-orient",
+        "crystal-palace",
+        "northampton-town",
+        "aldershot",
+        "watford",
+        "southend-united",
+        "new-brompton",
+        "newport-county",
+        "bristol-city",
+        "torquay-united",
+        "afc-bournemouth",
+        "cardiff-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1933-34_third_south.csv; results in docs/data/results_1933-34_third_south.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1933-34",
+      "competition": "fa-cup",
+      "name": "1933-34 FA Cup",
+      "participants": [
+        "small-heath",
+        "sheffield-united",
+        "chesterfield-fc",
+        "aston-villa",
+        "bristol-city",
+        "derby-county",
+        "burnley",
+        "bury",
+        "liverpool",
+        "fulham",
+        "southampton",
+        "northampton-town",
+        "reading",
+        "oldham-athletic",
+        "leicester-fosse",
+        "lincoln-city",
+        "nottingham-forest",
+        "queens-park-rangers",
+        "bolton-wanderers",
+        "halifax-town",
+        "grimsby-town",
+        "clapton-orient",
+        "wolverhampton-wanderers",
+        "newcastle-united",
+        "sunderland",
+        "middlesbrough",
+        "luton-town",
+        "royal-arsenal",
+        "tranmere-rovers",
+        "southend-united",
+        "tottenham-hotspur",
+        "everton",
+        "ardwick",
+        "blackburn-rovers",
+        "west-ham-united",
+        "bradford-city",
+        "brighton-and-hove-albion",
+        "swindon-town",
+        "newton-heath",
+        "portsmouth",
+        "plymouth-argyle",
+        "huddersfield-town",
+        "millwall-athletic",
+        "accrington-stanley",
+        "hull-city",
+        "brentford",
+        "crystal-palace",
+        "aldershot",
+        "chelsea",
+        "west-bromwich-albion",
+        "swansea-town",
+        "notts-county",
+        "charlton-athletic",
+        "burslem-port-vale",
+        "cheltenham-town",
+        "blackpool",
+        "leeds-united",
+        "preston-north-end",
+        "workington",
+        "south-shields",
+        "stoke",
+        "bradford-park-avenue",
+        "rotherham-united",
+        "sheffield-wednesday"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "placeholder",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there (the First and Second Division clubs and the Third Division clubs that had the exemption as printed). 68 clubs played round 1 proper (34 ties), 34 round 2 (17 ties). The exemption round is a placeholder (D30); the exact list of the 47 is derived from the printed ties, not stated on the page."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 25 November 1933 (68 clubs, 34 ties); R2 9 December, R3 13 January 1934, R4 27 January, R5 17 February, R6 (quarter-finals) 3 March, SF 17 March, F 28 April 1934. Qualifying: extra preliminary Saturday 2 September 1933, preliminary 16 Sep, qualifying 1-4 on 30 Sep, 14 Oct, 28 Oct, 11 Nov (Wikipedia calendar)."
+      },
+      "notes": "Round 1 proper Sat 25 November 1933, R2 9 December, R3 13 January 1934, R4 27 January, R5 17 February, R6 (quarter-finals) 3 March, SF 17 March, F 28 April 1934. Qualifying rounds are not staged (no free per-tie source)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1933-34",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1933-34 Liga Mayor del Distrito Federal",
+      "participants": [
+        "asturias-mexico-city",
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "necaxa-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex34.html"
+      ],
+      "notes": "R-852: Six clubs (Liga Mayor del DF), 22 Oct 1933-3 Jun 1934, 10 matches per club in 16 rounds with byes (suspended 17 Dec 1933-8 Apr 1934); 30 rows (29 scored): the 12 Nov 1933 Atlante v Espana match was awarded 1-0 to Atlante after a protest (original 4-1 for Espana replaced), staged without goals (decided on points). Asturias, Espana and Atlante level on 13: playoff series (results_1933-34_mexico_playoff.csv: Asturias 5-4 Atlante, Atlante 1-2 Espana, Espana 2-1 Asturias; printed playoff table Espana 4 points, Asturias 2, Atlante 0): Espana champions. Copa Mexico (Asturias over Necaxa 3-0) not staged. The table differs from the rows for 2 clubs (table_exceptions). Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-26",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Sat 26 August 1933."
+      },
+      "closes": {
+        "onOrBefore": "05-05",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League",
+        "notes": "The same club season pages show the last matches on Sat 5 May 1934."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+      ],
+      "notes": "R-583: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-02",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup",
+          "notes": "Extra preliminary round Saturday 2 September 1933 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-20",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper (20 November 1933) is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-28",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup",
+          "notes": "Manchester City 2-1 Portsmouth, Wembley Stadium, London, Sat 28 April 1934, attendance 93,258 as printed, Tilson 74' and 88'; Rutherford 28'; referee Stanley Rous (Hertfordshire). Semi-finals Sat 17 March 1934: Manchester City 6-1 Aston Villa at Leeds Road, Huddersfield; Portsmouth 4-1 Leicester City at St Andrew's, Birmingham."
+        },
+        "properFrom": "11-25",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+        ],
+        "notes": "R-583: round 1 proper Sat 25 November 1933 (68 clubs); R2 9 December, R3 13 January 1934, R4 27 January, R5 17 February, R6 (quarter-finals) 3 March, SF 17 March, F 28 April 1934; qualifying rounds from Saturday 2 September 1933. Gaps between rounds follow the printed calendar, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-583: league dates from four club season pages (the First Division and Manchester clubs' Second Division rows); cup dates from the Wikipedia FA Cup page."
+  }
+}
