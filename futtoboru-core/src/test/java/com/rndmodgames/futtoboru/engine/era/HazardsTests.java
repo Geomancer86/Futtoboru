@@ -230,6 +230,6 @@ class HazardsTests {
         Map<String, Kind> d = Hazards.data();
         assertTrue(d.containsKey(Hazards.CROWD) && d.containsKey(Hazards.CLUB));
         assertTrue(d.get(Hazards.CROWD).n().get("base") <= 0.01, "tiny base");
-        assertEquals("solvency", d.get(Hazards.CLUB).pressure());
+        assertEquals("solvency,league-size", d.get(Hazards.CLUB).pressure()); // W-10b
     }
 }

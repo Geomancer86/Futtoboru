@@ -40,9 +40,12 @@ public final class PressureLedger {
     public static final String SOLVENCY = "solvency";
     public static final String COMPETITIVENESS = "competitiveness";
     public static final String WAGES = "wages";
+    /** W-10b: clubs outside the League against the clubs in it (applicants per place) */
+    public static final String LEAGUE_SIZE = "league-size";
 
     /** the words that have a reader */
-    public static final List<String> WORDS = List.of(INJURIES, SCORING, CROWD_SAFETY, SOLVENCY, COMPETITIVENESS, WAGES);
+    public static final List<String> WORDS = List.of(INJURIES, SCORING, CROWD_SAFETY, SOLVENCY, COMPETITIVENESS, WAGES,
+            LEAGUE_SIZE);
 
     /** the level of a word nobody reads (and of a reader with nothing to read yet) */
     public static final double NEUTRAL = 0.5;
@@ -56,6 +59,8 @@ public final class PressureLedger {
     static final double BASE_BROKE = 0.15;
     static final double BASE_WIN_GAP = 0.35;
     static final double BASE_WAGE_SHARE = 0.45;
+    /** W-10b: clubs outside the League per club in it (applicants per place) */
+    static final double BASE_OUTSIDE = 0.5;
 
     private static final double PLAYERS_PER_MATCH = 22;
     private static final double FULL_GATE = 0.9;
@@ -105,6 +110,7 @@ public final class PressureLedger {
             case SOLVENCY -> solvency(game);
             case COMPETITIVENESS -> competitiveness(game, from, to);
             case WAGES -> wages(game, to);
+            case LEAGUE_SIZE -> leagueSize(game);
             default -> null;
         };
         // W-09: a hazard that struck in the window raises the word it feeds (none in Historical: no log)
@@ -231,6 +237,28 @@ public final class PressureLedger {
             }
         }
         return clubs == 0 ? null : level((double) broke / clubs, BASE_BROKE);
+    }
+
+    /**
+     * W-10b: clubs of the world that sit outside the Football League (its applicants) per club in it, over baseline;
+     * a world with no League formed, or none in it, has nothing to read.
+     */
+    static Double leagueSize(SaveGame game) {
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                .footballLeague(game);
+        if (league == null) {
+            return null;
+        }
+        int in = 0;
+        int out = 0;
+        for (Club c : uniqueClubs(game)) {
+            if (com.rndmodgames.futtoboru.engine.season.Leagues.lists(league, c)) {
+                in++;
+            } else {
+                out++;
+            }
+        }
+        return in == 0 ? null : level((double) out / in, BASE_OUTSIDE);
     }
 
     /** gap in win share between first and fifth in the league tables finished in the window, over baseline */

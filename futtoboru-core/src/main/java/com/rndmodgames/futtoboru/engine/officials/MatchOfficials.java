@@ -73,8 +73,31 @@ public final class MatchOfficials {
 
     /** @return the officials of a fixture of {@code game} (its clubs looked up; a missing club gets a pool umpire) */
     public static Crew of(SaveGame game, Match match) {
-        return of(OfficialsPool.standard(), match, game.getClubById(match.getHomeClubId()),
-                game.getClubById(match.getAwayClubId()));
+        return of(game, match, game.getClubById(match.getHomeClubId()), game.getClubById(match.getAwayClubId()));
+    }
+
+    /**
+     * W-10b: the officials of a fixture as {@code game} stands: a referee the FA has banned (a scandal, see
+     * {@code Hazards}) does not stand on a day inside his ban. No ban (Historical, an older save): same as the
+     * three-argument form.
+     */
+    public static Crew of(SaveGame game, Match match, Club home, Club away) {
+        java.util.Set<String> banned = game == null || match.getMatchDateTime() == null ? java.util.Set.of()
+                : bannedOn(game, match.getMatchDateTime().toLocalDate());
+        return of(OfficialsPool.standard().withoutReferees(banned), match, home, away);
+    }
+
+    /** W-10b: the ids of the officials banned on {@code day}. */
+    public static java.util.Set<String> bannedOn(SaveGame game, java.time.LocalDate day) {
+        java.util.Set<String> out = new java.util.HashSet<>();
+        if (game != null) {
+            for (java.util.Map.Entry<String, String> e : game.getBannedOfficials().entrySet()) {
+                if (e.getValue() != null && !day.isAfter(java.time.LocalDate.parse(e.getValue()))) {
+                    out.add(e.getKey());
+                }
+            }
+        }
+        return out;
     }
 
     /** @return the officials of a fixture between these clubs, from the game's pool */

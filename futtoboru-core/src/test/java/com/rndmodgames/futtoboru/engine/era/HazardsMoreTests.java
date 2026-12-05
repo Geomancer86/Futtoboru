@@ -157,15 +157,15 @@ class HazardsMoreTests extends BaseTest {
     }
 
     @Test
-    void theNewKindsAreRolledAndFraudIsNot() {
-        assertEquals(List.of(Hazards.CROWD, Hazards.CLUB, Hazards.SCANDAL, Hazards.ACCIDENT, Hazards.RIOT),
+    void theNewKindsAreRolled() {
+        assertEquals(List.of(Hazards.CROWD, Hazards.CLUB, Hazards.SCANDAL, Hazards.ACCIDENT, Hazards.RIOT, Hazards.FRAUD),
                 Hazards.KINDS);
         for (String id : List.of(Hazards.SCANDAL, Hazards.ACCIDENT, Hazards.RIOT)) {
             Kind k = Hazards.data().get(id);
             assertNotNull(k, id);
             assertTrue(k.n().get("base") <= 0.01, id + " has a tiny placeholder base");
         }
-        assertFalse(Hazards.data().containsKey("official-fraud"), "no auditor in the state: not rolled");
+        assertTrue(Hazards.data().containsKey("official-fraud"), "W-10b: the treasurer is the auditor");
     }
 
     @Test

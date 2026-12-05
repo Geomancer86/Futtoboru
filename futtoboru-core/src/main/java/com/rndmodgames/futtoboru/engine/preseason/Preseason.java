@@ -324,7 +324,9 @@ public final class Preseason {
             }
             for (Match m : list) {
                 if (m != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
-                        && m.getMatchDateTime() != null && CommitteeManager.footballYear(m.getMatchDateTime()) == year
+                        && m.getMatchDateTime() != null
+                        // FIX-FYEAR: an April match is the closing season's (a carried save's last fixtures)
+                        && com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.playedSeasonOf(m.getMatchDateTime().toLocalDate()) == year
                         && (first == null || m.getMatchDateTime().isBefore(first))) {
                     first = m.getMatchDateTime();
                 }

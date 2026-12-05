@@ -1571,3 +1571,8 @@
 - 2026-12-05 · MERGE (develop) · SEA-LEG-01 @ ec3e3f91 (sea leg + summer tours) and PACK-AR93 @ bba84b61 (Argentina 1893 playable start; id space core 1-49,999, packs 10k blocks down from 99,999; history waits for season end); PLACEHOLDERS.md regenerated; Jenkins: latest finished develop builds SUCCESS. CLAIM ARG-AI (ws/ARG-AI).
 - 2026-12-05 · MERGE (research) · R-814 LATAM first seasons (Uruguay 1900, Sao Paulo 1902, Rio 1906); pack_ready maps LATAM leagues (several per season); tests 376 passed; validate 0.
 - 2026-12-05 · MERGE (research) · R-813 (1890-91 prep) + R-815 (Paraguay 1906, Peru 1912, Bolivia 1914, Mexico 1902-03); tests 377 passed, validate 0; branches deleted (D49).
+
+- 2026-12-05 · DONE · ROLL-FLOW · merged 10f9096a (headless sitting 4 SeasonEndFlowTest slow ~70 s; 6 bugs fixed: committee holiday from April ran 13 months -> dismissal on carry-on, retained-list buttons off-screen, 2 letters overflow, shortlist overflow, settled AGM greyed buttons, committee reply wording); auto-merge with PACE-2 in CommitteeHoliday: holiday tests + 9 guards green (157/0)
+- 2026-12-05 · CLAIM · FIX-FYEAR · D31 fix lane for the April footballYear boundary
+
+- 2026-12-05 · DONE · FIX-FYEAR · merged bf4533aa (April events count in the closing season; rollover-day rule from CalendarRules; auto-merge in Hazards: fix + hazard tests + 9 guards green 188/0)

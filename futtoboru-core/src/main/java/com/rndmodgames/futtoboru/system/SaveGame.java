@@ -294,6 +294,8 @@ public class SaveGame implements Serializable {
      * (follow becomes {@code done}); empty in Historical and older saves (optional). Read through engine.era.Hazards.
      */
     private java.util.Map<String, String> hazardLog = new java.util.TreeMap<>();
+    /** W-10b: officials the FA has banned, official id to the last day of the ban (yyyy-mm-dd); empty in Historical and older saves (optional). */
+    private java.util.Map<String, String> bannedOfficials = new java.util.TreeMap<>();
     /**
      * W-05: the meeting log, "{@code yyyy-mm-dd body}" to that meeting's motions ("{@code id=passed 3/4;id=failed
      * 1/4}"); empty in Historical and older saves (optional). Read through {@code engine.era.Meetings}.
@@ -534,6 +536,18 @@ public class SaveGame implements Serializable {
             hazardLog = new java.util.TreeMap<>();
         }
         return hazardLog;
+    }
+
+    /** W-10b: the banned officials (never null; empty in Historical and older saves). */
+    public java.util.Map<String, String> getBannedOfficials() {
+        if (bannedOfficials == null) {
+            bannedOfficials = new java.util.TreeMap<>();
+        }
+        return bannedOfficials;
+    }
+
+    public void setBannedOfficials(java.util.Map<String, String> bannedOfficials) {
+        this.bannedOfficials = bannedOfficials;
     }
 
     public void setHazardLog(java.util.Map<String, String> hazardLog) {

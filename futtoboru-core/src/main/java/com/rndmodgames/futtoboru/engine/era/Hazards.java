@@ -15,6 +15,7 @@ import java.util.Map;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.GroundBuilt;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
@@ -24,12 +25,17 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.fans.Derbies;
 import com.rndmodgames.futtoboru.engine.season.Ageing;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.officials.Official;
+import com.rndmodgames.futtoboru.engine.officials.OfficialsPool;
+import com.rndmodgames.futtoboru.engine.temporal.Postponements;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -52,7 +58,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * debt written off (the club is never deleted: no place opens). Feeds {@code solvency}.</li>
  * </ul>
  * W-10 adds three more kinds, each with its own reader (a hazard whose cause measure the game does not track is not
- * rolled: "fraud by an official" needs an auditor, and there is none):
+ * rolled):
  * <ul>
  * <li>{@link #SCANDAL}: cause = the club's debt level (BudgetManager). Effect: a player banned by the FA, a points
  * deduction. Feeds {@code discipline} and {@code solvency}.</li>
@@ -60,6 +66,17 @@ import com.rndmodgames.localization.LanguageModLoader;
  * matches. Effect: a squad player dies (he leaves for good); the inquest follows. Feeds {@code injuries}.</li>
  * <li>{@link #RIOT}: cause = the biggest gate of a home derby (rivals, RIV-01) against the ground's capacity. Effect: a
  * fine and a closed end (the capacity is cut). Feeds {@code officiating-disputes} and {@code crowd-safety}.</li>
+ * </ul>
+ * W-10b adds the reader that was missing and three effects the doc names:
+ * <ul>
+ * <li>{@link #FRAUD}: cause = a club with money in the bank and a treasurer of weak judgement of character (the books
+ * are his: his {@code StaffJudgement} mental, 3..23; no treasurer, no roll). Effect: a share of the balance goes
+ * missing and the treasurer is sacked (he leaves the committee). Feeds {@code solvency}.</li>
+ * <li>{@link #ACCIDENT} also puts off the club's next League or cup match within {@code postponeDays} (the League's
+ * rearranging rule, why "bereavement"); {@link #RIOT} also marks the derby it came from as abandoned
+ * ({@code abandonMinute}; the score stands, a placeholder rule); {@link #SCANDAL} also bans a referee for
+ * {@code officialBanDays} ({@link SaveGame#getBannedOfficials}): he stands at no match inside his ban
+ * ({@code MatchOfficials}). A kind without those numbers does none of them.</li>
  * </ul>
  * {@link #CLUB} folds the club (no takeover) when its debt is past {@code foldBalance} and it sits in a league: it leaves
  * the table at the next re-election, which opens its place ({@link #takeFolds}); the player's club is only ever taken over.
@@ -75,8 +92,9 @@ public final class Hazards {
     public static final String SCANDAL = "bribery-scandal";
     public static final String ACCIDENT = "fatal-accident";
     public static final String RIOT = "pitch-riot";
-    /** the rolled kinds; fraud by an official is not rolled (no auditor in the state) */
-    public static final List<String> KINDS = List.of(CROWD, CLUB, SCANDAL, ACCIDENT, RIOT);
+    public static final String FRAUD = "official-fraud";
+    /** the rolled kinds */
+    public static final List<String> KINDS = List.of(CROWD, CLUB, SCANDAL, ACCIDENT, RIOT, FRAUD);
 
     /** world key: "true" turns hazards on in a Sandbox career (its hazards tick) */
     public static final String SANDBOX_KEY = "sandboxHazards";
@@ -267,10 +285,23 @@ public final class Hazards {
      */
     public static double riotCause(SaveGame game, Club club, LocalDate today, Kind k) {
         Stadium s = club.getStadium();
-        if (s == null || s.getCapacity() == null || s.getCapacity() <= 0 || club.getPlayedMatches() == null
-                || club.getId() == null) {
+        if (s == null || s.getCapacity() == null || s.getCapacity() <= 0) {
             return 0;
         }
+        Match m = riotMatch(game, club, today, k);
+        double best = m == null ? 0 : (double) m.getAttendance() / s.getCapacity();
+        double from = k.num("fullFrom", 0.8);
+        return Math.min(2.0, Math.max(0, (best - from) / (1 - from)));
+    }
+
+    /** W-10b: the home derby of the window with the biggest gate (null: none); the match a riot comes from. */
+    static Match riotMatch(SaveGame game, Club club, LocalDate today, Kind k) {
+        Stadium s = club.getStadium();
+        if (s == null || s.getCapacity() == null || s.getCapacity() <= 0 || club.getPlayedMatches() == null
+                || club.getId() == null) {
+            return null;
+        }
+        Match found = null;
         double best = 0;
         for (Match m : club.getPlayedMatches()) {
             if (m == null || !Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null
@@ -282,10 +313,41 @@ public final class Hazards {
             if (d.isAfter(today) || d.isBefore(today.minusDays((long) k.num("gateDays", 60)))) {
                 continue;
             }
-            best = Math.max(best, (double) m.getAttendance() / s.getCapacity());
+            double fill = (double) m.getAttendance() / s.getCapacity();
+            if (found == null || fill > best) {
+                found = m;
+                best = fill;
+            }
         }
-        double from = k.num("fullFrom", 0.8);
-        return Math.min(2.0, Math.max(0, (best - from) / (1 - from)));
+        return found;
+    }
+
+    /**
+     * W-10b fraud cause: 0 without a treasurer who has a judgement, or with no money in the club's books; else how weak
+     * his judgement of character is (0 at the top of the 3..23 scale, 1 at the bottom) times the money, as a share of
+     * {@code moneyFrom} (at most 2).
+     */
+    public static double fraudCause(Club club, Kind k) {
+        CommitteeMember t = treasurer(club);
+        if (t == null || balance(club).signum() <= 0) {
+            return 0;
+        }
+        double weak = (double) (StaffJudgement.MAX - t.getJudgement().getMental())
+                / (StaffJudgement.MAX - StaffJudgement.MIN);
+        double money = Math.min(2.0, balance(club).doubleValue() / Math.max(1, k.num("moneyFrom", 100)));
+        return Math.max(0, weak) * money;
+    }
+
+    private static CommitteeMember treasurer(Club club) {
+        if (club.getCommittee() == null) {
+            return null;
+        }
+        for (CommitteeMember m : club.getCommittee().getMembers()) {
+            if (m != null && CommitteeMember.TREASURER.equals(m.getRole()) && m.getJudgement() != null) {
+                return m;
+            }
+        }
+        return null;
     }
 
     /** The monthly chance of a club's hazard: {@code base x cause}, at most 1. */
@@ -343,6 +405,7 @@ public final class Hazards {
             case SCANDAL -> scandalCause(club, k);
             case ACCIDENT -> accidentCause(club, today, k);
             case RIOT -> riotCause(game, club, today, k);
+            case FRAUD -> fraudCause(club, k);
             default -> 0;
         };
     }
@@ -374,19 +437,52 @@ public final class Hazards {
                 banned.setFaBanUntil(today.plusDays((long) k.num("banDays", 90)).atStartOfDay());
                 v.append(";who=").append(who(banned));
             }
+            Official ref = banReferee(game, k, today, rng);
+            if (ref != null) {
+                v.append(";official=").append(ref.name().replaceAll("[;=]", " "));
+            }
             v.append(";points=").append(off);
         }
         case ACCIDENT -> {
             Player lost = pick(club, rng);
             if (lost != null) {
                 v.append(";who=").append(who(lost));
-                Ageing.leaveForGood(game, club, lost, CommitteeManager.footballYear(today.atStartOfDay()));
+                Ageing.leaveForGood(game, club, lost, CommitteeManager.seasonOf(game, today.atStartOfDay()));
+            }
+            LocalDate moved = postponeNext(game, club, today, k);
+            if (moved != null) {
+                v.append(";postponed=").append(moved);
             }
         }
         case RIOT -> {
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.1))));
             club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 30))));
+            Match derby = k.num("abandonMinute", 0) > 0 ? riotMatch(game, club, today, k) : null;
+            if (derby != null) {
+                int last = 0;
+                for (Integer g : derby.getHomeGoalMinutes()) {
+                    last = Math.max(last, g == null ? 0 : g);
+                }
+                for (Integer g : derby.getAwayGoalMinutes()) {
+                    last = Math.max(last, g == null ? 0 : g);
+                }
+                derby.setAbandonedAtMinute(Math.min(90, Math.max((int) k.num("abandonMinute", 60), last)));
+                v.append(";abandoned=").append(derby.getMatchDateTime().toLocalDate());
+            }
+        }
+        case FRAUD -> {
+            CommitteeMember t = treasurer(club);
+            BigDecimal lost = balance(club).multiply(BigDecimal.valueOf(k.num("lossShare", 0.4)))
+                    .setScale(0, java.math.RoundingMode.HALF_UP);
+            club.setClubBalance(balance(club).subtract(lost));
+            if (t != null) {
+                v.append(";who=").append(t.getFullName().replaceAll("[;=]", " "));
+                if (club.getCommittee().getMembers().size() > 1) {
+                    club.getCommittee().getMembers().remove(t);
+                }
+            }
+            v.append(";lost=").append(Money.format(lost).replaceAll("[;=]", " "));
         }
         default -> {
         }
@@ -399,6 +495,48 @@ public final class Hazards {
             messages.deliverMessage(message(MSG_NEWS, k, club, today, fields(v.toString()), false));
         }
         return key;
+    }
+
+    /** W-10b: bans a referee of the pool for {@code officialBanDays}; null when the kind sets none or all are banned. */
+    private static Official banReferee(SaveGame game, Kind k, LocalDate today, RandomSource rng) {
+        int days = (int) k.num("officialBanDays", 0);
+        if (days <= 0) {
+            return null;
+        }
+        List<Official> free = new ArrayList<>();
+        for (Official o : OfficialsPool.standard().referees()) {
+            String until = game.getBannedOfficials().get(o.id());
+            if (until == null || LocalDate.parse(until).isBefore(today)) {
+                free.add(o);
+            }
+        }
+        if (free.size() < 2) {
+            return null; // a match always has a referee
+        }
+        Official o = free.get(rng.nextInt(free.size()));
+        game.getBannedOfficials().put(o.id(), today.plusDays(days).toString());
+        return o;
+    }
+
+    /** W-10b: puts off the club's next League or cup match within {@code postponeDays}; the new day, or null. */
+    private static LocalDate postponeNext(SaveGame game, Club club, LocalDate today, Kind k) {
+        int days = (int) k.num("postponeDays", 0);
+        if (days <= 0 || club.getScheduledMatches() == null) {
+            return null;
+        }
+        Match next = null;
+        for (Match m : club.getScheduledMatches()) {
+            if (m == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null
+                    || m.getMatchType() == null || m.getMatchType() == Match.FRIENDLY_MATCH) {
+                continue;
+            }
+            LocalDate d = m.getMatchDateTime().toLocalDate();
+            if (d.isAfter(today) && !d.isAfter(today.plusDays(days))
+                    && (next == null || m.getMatchDateTime().isBefore(next.getMatchDateTime()))) {
+                next = m;
+            }
+        }
+        return next == null ? null : Postponements.postponeFor(game, next, today, "bereavement");
     }
 
     /** a squad player drawn by id order (null for an empty squad) */
@@ -500,9 +638,15 @@ public final class Hazards {
     private static Message message(String type, Kind k, Club club, LocalDate when, Map<String, String> f,
             boolean followUp) {
         String what = followUp ? "followup" : "news";
-        String stem = "hazard_" + k.id().replace('-', '_') + (f.containsKey("fold") ? "_fold" : "") + "_" + what;
+        // W-10b: a kind with a second effect has its own wording (fold, postponed, abandoned, official)
+        String extra = f.containsKey("fold") ? "_fold" : followUp ? "" : f.containsKey("postponed") ? "_postponed"
+                : f.containsKey("abandoned") ? "_abandoned" : f.containsKey("official") ? "_official" : "";
+        String stem = "hazard_" + k.id().replace('-', '_') + extra + "_" + what;
+        String other = f.containsKey("postponed") ? f.get("postponed") : f.get("abandoned");
         Object[] args = { club.getName(), f.getOrDefault("dead", "0"), f.getOrDefault("injured", "0"),
-                GameFormat.mediumDate(when), f.getOrDefault("who", ""), f.getOrDefault("points", "0") };
+                GameFormat.mediumDate(when), f.getOrDefault("who", ""), f.getOrDefault("points", "0"),
+                f.getOrDefault("official", ""), other == null ? "" : GameFormat.mediumDate(LocalDate.parse(other)),
+                f.getOrDefault("lost", "") };
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);
