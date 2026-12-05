@@ -1,0 +1,25 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-12-31,curcc,uruguay-onward-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-12-25,curcc,nacional-uruguay,2,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-12-18,curcc,dublin-montevideo,6,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-12-11,curcc,reformers-montevideo,4,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-12-08,curcc,charley-montevideo,8,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-12-04,curcc,central-football-club-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-11-20,curcc,universal-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-11-13,curcc,lito-montevideo,4,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos;printed 4-2; the page notes the match was suspended at 40 min by rain at 2-1 and the remaining 60 minutes were played on 15 Jan 1922 (2-1)
+1921-09-11,belgrano-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-09-04,liverpool-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-08-28,curcc,liverpool-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos;page prints Fecha 1 (a late-played early round)
+1921-08-21,montevideo-wanderers-uruguay,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-08-14,universal-montevideo,curcc,,,,SRC:https://1891.uy/campeonatos/1/1921/partidos;void: annulled (printed Anulado por fallo posterior del Tribunal); the page shows 1-2 before annulment; no goals entered
+1921-08-07,universal-montevideo,curcc,0,1,,"SRC:https://1891.uy/campeonatos/1/1921/partidos;replay: printed as Fecha 4 like the 15 May match annulled and replayed here (the replay link is inferred from the shared round, not printed)"
+1921-06-19,uruguay-onward-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-06-12,nacional-uruguay,curcc,1,0,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-06-05,dublin-montevideo,curcc,1,4,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-29,reformers-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-25,belgrano-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-22,charley-montevideo,curcc,1,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-18,central-football-club-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-15,universal-montevideo,curcc,,,,"SRC:https://1891.uy/campeonatos/1/1921/partidos;void: the page prints 1-1 for Fecha 4 and a note that a match was suspended at 79 min and Anulado (the note names the Nacional v Uruguay Onward preliminary, so which match is annulled is ambiguous); not counted in the printed table (22 league matches, 18-3-1); no goals entered"
+1921-05-08,lito-montevideo,curcc,1,3,,SRC:https://1891.uy/campeonatos/1/1921/partidos
+1921-05-02,montevideo-wanderers-uruguay,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1921/partidos
