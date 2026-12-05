@@ -22,6 +22,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+| START-89: producer 4 Dec (D-2 B for 1889-90): New Game offers 1889-90 as a start season (own pack folder from staging, thin squads topped up with generated men, 1888-89 as history) | WORKSTATION | `ws/START-89` | 2026-12-04 |
+| CARRY-89: producer 4 Dec: New Game > 1889-90 > "Carry on my 1888-89 career": the player's club, men, honours and played 1888-89 from a season-1 save, the rest of the world from the 1889-90 data | WORKSTATION | `ws/CARRY-89` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
