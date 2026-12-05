@@ -206,6 +206,34 @@ public final class RatingProfile {
         finish(player, roles, rng);
     }
 
+    // ------------------------------------------------------------------------ RAT-E5 (D62): the c = 0 prior
+
+    /** 3.2: the reserve level sits this far under the club-and-position mean, floor {@link #PRIOR_FLOOR} */
+    public static final double PRIOR_STEP = 0.15, PRIOR_FLOOR = 0.15;
+    /** 3.4: fewer men than this with c >= 0.5 in a position: the flat prior of the club's status (placeholder, D30) */
+    public static final int PRIOR_MIN_MEN = 3;
+    /** 3.4 and D62 Q5: the flat prior by sourced club status, professional and amateur (placeholders, D30) */
+    public static final double PRIOR_PRO = 0.35, PRIOR_AMATEUR = 0.25;
+
+    /**
+     * RAT-E5 (3.2, 3.4, D62): the R of a man with no evidence row (confidence 0): his club's mean R at his position
+     * (men with confidence of 0.5 or more) less 0.15, floored at 0.15; with fewer than three such men a flat prior by
+     * club status.
+     *
+     * @param sameLine the R of the club's evidenced men (confidence >= 0.5) at his position
+     * @param amateur  true for a club whose sourced status is amateur
+     */
+    public static double priorR(List<Double> sameLine, boolean amateur) {
+        if (sameLine == null || sameLine.size() < PRIOR_MIN_MEN) {
+            return amateur ? PRIOR_AMATEUR : PRIOR_PRO;
+        }
+        double sum = 0;
+        for (double r : sameLine) {
+            sum += r;
+        }
+        return Math.max(PRIOR_FLOOR, sum / sameLine.size() - PRIOR_STEP);
+    }
+
     /** the role lifts, then dribbling and football sense re-derived */
     private static void finish(Player player, List<String> roles, RandomSource rng) {
         for (String role : roles) {
