@@ -33,6 +33,9 @@ public final class ReferenceResults {
                 out.add(r.season());
             }
         }
+        // records come in pack load order; a calendar-year pack season ("1893") must still sit between 1892-93 and
+        // 1893-94, so the list is sorted (season names sort by their start year)
+        out.sort(null);
         return out;
     }
 
