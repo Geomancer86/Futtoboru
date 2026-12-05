@@ -27816,5 +27816,25 @@
       "https://en.wikipedia.org/wiki/Redheugh_Park"
     ],
     "notes": "R-785 (unverified): infobox Opened 1930, Renovated 1937, Closed 1971, Demolished 1972; tenant Gateshead (no years); 'their home for more than 40 years'."
+  },
+  {
+    "id": "carrow-road",
+    "name": "Carrow Road",
+    "opened": 1935,
+    "description": "Norwich City's ground since 1935, purpose-built by the club in 82 days and opened on 31 August 1935 (Second Division v West Ham United).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified."
+  },
+  {
+    "id": "southend-stadium",
+    "name": "Southend Stadium",
+    "opened": 1933,
+    "description": "Southend Stadium (Southchurch Road): opened 15 April 1933, closed 26 December 1985; home ground of Southend United F.C. between 1934 and 1955.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified."
   }
 ]
