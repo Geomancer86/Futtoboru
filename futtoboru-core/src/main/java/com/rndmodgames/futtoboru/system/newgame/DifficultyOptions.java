@@ -21,6 +21,8 @@ public final class DifficultyOptions {
     public static final String MODS = "difficultyMods";
     /** the easiest level ever played; absent = the current level */
     public static final String FLOOR = "difficultyFloor";
+    /** DIFF-03: the level the career began on, kept once it is lowered ("made easier"); absent = never lowered */
+    public static final String START = "difficultyStart";
     /** RPG pick ids, comma separated (DIFF-04); absent = none */
     public static final String RPG_PICKS = "rpgPicks";
 
@@ -39,12 +41,16 @@ public final class DifficultyOptions {
         world.remove(DIFFICULTY);
         world.remove(MODS);
         world.remove(FLOOR);
+        world.remove(START);
         if (level == null || !level.nonDefault()) {
             return;
         }
         world.put(DIFFICULTY, level.id());
-        if (level == Difficulty.CUSTOM && customMods != null && !customMods.isEmpty()) {
-            world.put(MODS, encodeMods(customMods));
+        if (level == Difficulty.CUSTOM && customMods != null) {
+            Map<String, Double> valid = validMods(customMods); // DIFF-03: a value outside its bounds is refused
+            if (!valid.isEmpty()) {
+                world.put(MODS, encodeMods(valid));
+            }
         }
     }
 
@@ -64,7 +70,98 @@ public final class DifficultyOptions {
 
     /** the hand-set rows of a Custom career, by row id (empty otherwise) */
     public static Map<String, Double> customMods(SaveGame game) {
-        return game == null ? new TreeMap<>() : decodeMods(game.getWorld().get(MODS));
+        return game == null ? new TreeMap<>() : validMods(decodeMods(game.getWorld().get(MODS)));
+    }
+
+    /**
+     * DIFF-03: the rows of {@code mods} that name a known row and lie inside its bounds (the rest are refused). The
+     * dismissal bar of the patience row travels with it as {@code committee.patience.bar}.
+     */
+    public static Map<String, Double> validMods(Map<String, Double> mods) {
+        Map<String, Double> out = new TreeMap<>();
+        if (mods == null) {
+            return out;
+        }
+        for (Map.Entry<String, Double> e : mods.entrySet()) {
+            if (e.getValue() == null) {
+                continue;
+            }
+            if (DifficultyDial.BAR_KEY.equals(e.getKey())) {
+                double a = DifficultyMods.policy(DifficultyDial.PATIENCE, Difficulty.EASY, 0);
+                double b = DifficultyMods.policy(DifficultyDial.PATIENCE, Difficulty.HARD, 0);
+                if (e.getValue() >= Math.min(a, b) && e.getValue() <= Math.max(a, b)) {
+                    out.put(e.getKey(), e.getValue());
+                }
+                continue;
+            }
+            DifficultyMods.Row row = DifficultyMods.row(e.getKey());
+            if (row != null && row.inBounds(e.getValue())) {
+                out.put(e.getKey(), e.getValue());
+            }
+        }
+        return out;
+    }
+
+    /** DIFF-03: sets row {@code id} of a Custom pick map to its {@code index}-th pick (0 = easiest); false when refused */
+    public static boolean pick(Map<String, Double> mods, String id, int index) {
+        DifficultyMods.Row row = DifficultyMods.row(id);
+        if (mods == null || row == null || index < 0 || index >= row.picks().length) {
+            return false;
+        }
+        double v = row.picks()[index];
+        if (index == row.normalIndex()) {
+            mods.remove(id); // Normal is the default of a Custom row
+            if (DifficultyDial.PATIENCE.equals(id)) {
+                mods.remove(DifficultyDial.BAR_KEY);
+            }
+        } else {
+            mods.put(id, v);
+            if (DifficultyDial.PATIENCE.equals(id)) {
+                Difficulty at = v == row.easy() ? Difficulty.EASY : v == row.hard() ? Difficulty.HARD : Difficulty.NORMAL;
+                mods.put(DifficultyDial.BAR_KEY, DifficultyMods.policy(id, at, v));
+            }
+        }
+        return true;
+    }
+
+    /** DIFF-03: the level the career began on when it was lowered since, else null (never lowered) */
+    public static Difficulty startLevel(SaveGame game) {
+        String start = game == null ? null : game.getWorld().get(START);
+        return start == null ? null : Difficulty.parse(start);
+    }
+
+    /** DIFF-03: true when the career was lowered since it began ("made easier"): shown on lists and the record */
+    public static boolean madeEasier(SaveGame game) {
+        return startLevel(game) != null;
+    }
+
+    /**
+     * DIFF-03: a Custom career's row moves one pick towards Easy (never the other way, never past its Easy value).
+     *
+     * @return true when the row changed
+     */
+    public static boolean easeRow(SaveGame game, String id) {
+        if (!canEaseRow(game, id)) {
+            return false;
+        }
+        DifficultyMods.Row row = DifficultyMods.row(id);
+        Map<String, Double> mods = customMods(game);
+        pick(mods, id, row.pickIndex(mods.getOrDefault(id, row.normal())) - 1);
+        Map<String, String> world = game.getWorld();
+        world.putIfAbsent(START, Difficulty.CUSTOM.id());
+        if (mods.isEmpty()) {
+            world.remove(MODS);
+        } else {
+            world.put(MODS, encodeMods(mods));
+        }
+        return true;
+    }
+
+    /** DIFF-03: true when the Custom row can still be eased (it is not at its Easy value) */
+    public static boolean canEaseRow(SaveGame game, String id) {
+        DifficultyMods.Row row = DifficultyMods.row(id);
+        return game != null && row != null && level(game) == Difficulty.CUSTOM
+                && row.pickIndex(customMods(game).getOrDefault(id, row.normal())) > 0;
     }
 
     /** the RPG pick ids of the career (none for an older save) */
@@ -109,6 +206,7 @@ public final class DifficultyOptions {
         if (!canLowerTo(game, target)) {
             return false;
         }
+        game.getWorld().putIfAbsent(START, level(game).id());
         Difficulty easiest = target.easierThan(floor(game)) ? target : floor(game);
         Map<String, String> world = game.getWorld();
         if (target.nonDefault()) {

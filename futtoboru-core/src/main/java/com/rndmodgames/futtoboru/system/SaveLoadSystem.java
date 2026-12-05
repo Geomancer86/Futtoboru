@@ -372,6 +372,7 @@ public class SaveLoadSystem {
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
                 s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
                 .withSeed(headerSeed(root, s), headerSeedTyped(root, s))
+                .withDifficulty(headerWorld(root, "difficulty"), headerWorld(root, "difficultyStart") != null)
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 
@@ -382,6 +383,13 @@ public class SaveLoadSystem {
         }
         JsonValue g = root.get("game");
         return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** DIFF-03: one text key of the game's world options (the difficulty ones), or null */
+    private static String headerWorld(JsonValue root, String key) {
+        JsonValue g = root.get("game");
+        JsonValue world = g != null ? g.get("world") : null;
+        return world != null && world.isObject() ? world.getString(key, null) : null;
     }
 
     /** POLISH-01: whether the seed was typed at New Career (header flag, else the game's world options). */

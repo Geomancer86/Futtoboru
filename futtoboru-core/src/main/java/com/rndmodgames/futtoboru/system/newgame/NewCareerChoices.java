@@ -108,6 +108,13 @@ public final class NewCareerChoices {
         return difficulty;
     }
 
+    /** DIFF-03: the rows picked by hand for a Custom career (a row not here is as Normal) */
+    private final java.util.Map<String, Double> customMods = new java.util.TreeMap<>();
+
+    public java.util.Map<String, Double> customMods() {
+        return customMods;
+    }
+
     public NewCareerChoices difficulty(Difficulty level) {
         this.difficulty = level != null ? level : Difficulty.DEFAULT;
         return this;

@@ -46,6 +46,49 @@ public final class DifficultyMods {
             };
         }
 
+        /**
+         * DIFF-03: the values a Custom career may pick for this row, easiest first (the Easy, Normal and Hard values
+         * without repeats; a switch row is off or on, on being the burden)
+         */
+        public double[] picks() {
+            if ("switch".equals(unit)) {
+                return new double[] { 0, 1 };
+            }
+            return java.util.stream.DoubleStream.of(easy, normal, hard).distinct().toArray();
+        }
+
+        /** DIFF-03: the lowest value this row may take */
+        public double min() {
+            return java.util.stream.DoubleStream.of(picks()).min().orElse(normal);
+        }
+
+        /** DIFF-03: the highest value this row may take */
+        public double max() {
+            return java.util.stream.DoubleStream.of(picks()).max().orElse(normal);
+        }
+
+        /** DIFF-03: true when {@code v} lies inside this row's bounds (a value outside is refused) */
+        public boolean inBounds(double v) {
+            return !Double.isNaN(v) && v >= min() - 1e-9 && v <= max() + 1e-9;
+        }
+
+        /** DIFF-03: the index in {@link #picks()} nearest to {@code v} (0 = the easiest) */
+        public int pickIndex(double v) {
+            double[] p = picks();
+            int best = 0;
+            for (int i = 1; i < p.length; i++) {
+                if (Math.abs(p[i] - v) < Math.abs(p[best] - v)) {
+                    best = i;
+                }
+            }
+            return best;
+        }
+
+        /** DIFF-03: the index of Normal's value in {@link #picks()} */
+        public int normalIndex() {
+            return pickIndex(normal);
+        }
+
         /** the label of this row at a level: {@code aid}, {@code burden} or null when the row is as Normal */
         public String labelAt(Difficulty level) {
             if (value(level) == normal) {
@@ -115,7 +158,11 @@ public final class DifficultyMods {
 
     /** the value of a row at a level, in words ("14 days", "one band kinder", "as it is"); no hidden numbers */
     public static String words(Row row, Difficulty level) {
-        double v = row.value(level);
+        return words(row, row.value(level));
+    }
+
+    /** DIFF-03: any value of a row in words (the picks of a Custom career) */
+    public static String words(Row row, double v) {
         switch (row.unit()) {
         case "bands":
             return LanguageModLoader.getValue(v > 0 ? "difficulty_val_bands_kinder"
@@ -141,6 +188,37 @@ public final class DifficultyMods {
     /** the language key of a row's label tag ({@code aid} or {@code burden}) */
     public static String labelKey(String tag) {
         return "aid".equals(tag) ? "difficulty_label_aid" : "difficulty_label_burden";
+    }
+
+    /**
+     * DIFF-03: the one-line summary of a Custom career's hand-set rows ({@code id} to value; a row not in the map is as
+     * Normal): "Custom: easier than Normal in 4 ways", "harder ... in 1", or "Custom: the same as Normal".
+     */
+    public static String summary(java.util.Map<String, Double> custom) {
+        int easier = 0;
+        int harder = 0;
+        for (Row r : rows()) {
+            Double v = custom == null ? null : custom.get(r.id());
+            if (v == null) {
+                continue;
+            }
+            int idx = r.pickIndex(v);
+            if (idx < r.normalIndex()) {
+                easier++;
+            } else if (idx > r.normalIndex()) {
+                harder++;
+            }
+        }
+        if (easier == 0 && harder == 0) {
+            return LanguageModLoader.getValue("difficulty_custom_sum_same");
+        }
+        if (harder == 0) {
+            return LanguageModLoader.format("difficulty_custom_sum_easier", easier);
+        }
+        if (easier == 0) {
+            return LanguageModLoader.format("difficulty_custom_sum_harder", harder);
+        }
+        return LanguageModLoader.format("difficulty_custom_sum_both", easier, harder);
     }
 
     private static String number(double v) {

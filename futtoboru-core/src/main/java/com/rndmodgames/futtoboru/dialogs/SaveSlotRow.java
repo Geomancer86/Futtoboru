@@ -76,6 +76,13 @@ final class SaveSlotRow {
         return s.isSeedTyped() ? LanguageModLoader.format("load_seed_chosen", seed) : seed;
     }
 
+    /** DIFF-03: @return "Normal", "Hard", "Easy, made easier"...: the difficulty of a save, Normal plain */
+    public static String difficulty(SaveSummary s) {
+        String name = LanguageModLoader.getValue(
+                com.rndmodgames.futtoboru.system.newgame.Difficulty.parse(s.getDifficulty()).labelKey());
+        return s.isMadeEasier() ? LanguageModLoader.format("difficulty_tag_made_easier", name) : name;
+    }
+
     /** @return the real date and time it was saved, or null */
     static String savedAt(SaveSummary s) {
         return s.getSavedAt() != null ? GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt())
