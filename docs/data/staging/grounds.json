@@ -27787,5 +27787,34 @@
       "https://en.wikipedia.org/wiki/Port_Vale_F.C."
     ],
     "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read."
+  },
+  {
+    "id": "fulfordgate-york",
+    "name": "Fulfordgate",
+    "opened": 1922,
+    "description": "York City's ground in Fulford, York, opened 20 September 1922; home of the club from 1922 to 1932, when it left for Bootham Crescent and the ground was sold for housing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fulfordgate"
+    ],
+    "notes": "R-784: capacity 17,000 (1929 estimate) as printed; no coordinates read."
+  },
+  {
+    "id": "lea-bridge-stadium",
+    "name": "Lea Bridge Stadium",
+    "description": "Stadium in Leyton, London; speedway venue, home of Clapton Orient 1930-1937.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lea_Bridge_Stadium"
+    ],
+    "notes": "R-785 (unverified): infobox Tenants Clapton Orient (1930-1937); football began there in 1930 when Clapton Orient moved to the site and the works raised capacity to around 20,000; the club left for Osborne Road in 1937. Opened year not printed on the page read."
+  },
+  {
+    "id": "redheugh-park",
+    "name": "Redheugh Park",
+    "opened": 1930,
+    "description": "Football ground in Gateshead built in 1930 for South Shields F.C. after its move from Horsley Hill, which became Gateshead AFC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "notes": "R-785 (unverified): infobox Opened 1930, Renovated 1937, Closed 1971, Demolished 1972; tenant Gateshead (no years); 'their home for more than 40 years'."
   }
 ]

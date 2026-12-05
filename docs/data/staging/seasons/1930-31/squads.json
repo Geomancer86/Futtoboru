@@ -324,7 +324,9 @@
       "leslie-compton-1912",
       "ray-parkin-1911",
       "tom-parker-1897"
-    ]
+    ],
+    "ground": "highbury",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium"
   },
   {
     "club": "sheffield-wednesday",
@@ -351,7 +353,9 @@
       "tony-leach-1903",
       "walter-millership-1910",
       "william-smith-1903"
-    ]
+    ],
+    "ground": "owlerton-hillsborough",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium"
   },
   {
     "club": "middlesbrough",
@@ -376,7 +380,9 @@
       "ken-cameron-middlesbrough-1865",
       "sid-jarvis-middlesbrough-1865",
       "tom-freeman-middlesbrough-1865"
-    ]
+    ],
+    "ground": "ayresome-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium"
   },
   {
     "club": "portsmouth",
@@ -395,7 +401,9 @@
       "jimmy-nichol-1903",
       "john-mchugh-1909",
       "septimus-rutherford-1907"
-    ]
+    ],
+    "ground": "fratton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Fratton_Park"
   },
   {
     "club": "derby-county",
@@ -425,7 +433,9 @@
       "tom-ruddy-1902",
       "tommy-cooper-derby-county-1865",
       "wilf-lewis-1903"
-    ]
+    ],
+    "ground": "baseball-ground-derby",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Baseball_Ground"
   },
   {
     "club": "aston-villa",
@@ -451,7 +461,9 @@
       "tom-waring-1906",
       "tommy-mort-1897",
       "tommy-smart-1865"
-    ]
+    ],
+    "ground": "villa-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Villa_Park"
   },
   {
     "club": "ardwick",
@@ -477,7 +489,9 @@
       "sam-cowan-1901",
       "sid-cann-1911",
       "tommy-tait-ardwick-1865"
-    ]
+    ],
+    "ground": "maine-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Maine_Road"
   },
   {
     "club": "lincoln-city",
@@ -498,7 +512,9 @@
       "tom-maidment-1905",
       "walter-buckley-1906",
       "walter-lax-1912"
-    ]
+    ],
+    "ground": "sincil-bank",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
   },
   {
     "club": "stockport-county",
@@ -521,7 +537,9 @@
       "ned-vincent-stockport-county-1865",
       "norman-beedles-stockport-county-1865",
       "reg-keating-1904"
-    ]
+    ],
+    "ground": "edgeley-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Edgeley_Park"
   },
   {
     "club": "southport-central",
@@ -542,7 +560,9 @@
       "ted-robinson-1903",
       "tom-baker-1905",
       "tommy-holmes-southport-central-1865"
-    ]
+    ],
+    "ground": "haig-avenue",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Haig_Avenue"
   },
   {
     "club": "hull-city",
@@ -570,7 +590,9 @@
       "simeon-raleigh-hull-city-1865",
       "stan-alexander-1905",
       "tony-weldon-hull-city-1865"
-    ]
+    ],
+    "ground": "anlaby-road-hull",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C."
   },
   {
     "club": "carlisle-united",
@@ -592,7 +614,9 @@
       "tommy-maskill-1903",
       "william-dawson-carlisle-united-1865",
       "wilson-parker-carlisle-united-1865"
-    ]
+    ],
+    "ground": "brunton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Brunton_Park"
   },
   {
     "club": "chesterfield-fc",
@@ -614,7 +638,9 @@
       "samuel-abel-1908",
       "sid-binks-1899",
       "tommy-bell-1906"
-    ]
+    ],
+    "ground": "saltergate",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C."
   },
   {
     "club": "tranmere-rovers",
@@ -633,7 +659,9 @@
       "teddy-barton-1904",
       "tommy-naylor-tranmere-rovers-1865",
       "wilf-burrows-1902"
-    ]
+    ],
+    "ground": "prenton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Prenton_Park"
   },
   {
     "club": "wrexham",
@@ -662,7 +690,9 @@
       "tommy-lewis-wrexham-1865",
       "walter-bamford-wrexham-1865",
       "wynne-crompton-wrexham-1865"
-    ]
+    ],
+    "ground": "racecourse-ground-wrexham",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Racecourse_Ground"
   },
   {
     "club": "barrow",
@@ -681,7 +711,9 @@
       "jimmy-reid-barrow-1865",
       "jimmy-watt-barrow-1865",
       "tommy-moon-barrow-1865"
-    ]
+    ],
+    "ground": "holker-street",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Holker_Street"
   },
   {
     "club": "york-city",
@@ -706,7 +738,9 @@
       "tom-brewis-1907",
       "tom-fenoughty-1905",
       "willie-millar-1901"
-    ]
+    ],
+    "ground": "fulfordgate-york",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Fulfordgate https://en.wikipedia.org/wiki/Bootham_Crescent"
   },
   {
     "club": "doncaster-rovers",
@@ -732,7 +766,9 @@
       "wilf-bott-1907",
       "wilf-shaw-1912",
       "willie-gladwin-doncaster-rovers-1865"
-    ]
+    ],
+    "ground": "belle-vue-doncaster",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
   },
   {
     "club": "darlington",
@@ -756,7 +792,9 @@
       "tom-halliday-1909",
       "tommy-hall-1908",
       "william-taylor-darlington-1865"
-    ]
+    ],
+    "ground": "feethams",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Feethams"
   },
   {
     "club": "accrington-stanley",
@@ -780,7 +818,9 @@
       "sam-abel-accrington-stanley-1865",
       "tom-pickup-accrington-stanley-1865",
       "tom-whittaker-accrington-stanley-1865"
-    ]
+    ],
+    "ground": "peel-park-accrington",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
   },
   {
     "club": "rotherham-united",
@@ -800,7 +840,9 @@
       "reg-freeman-rotherham-united-1865",
       "richard-jackson-rotherham-united-1865",
       "vic-wright-rotherham-united-1865"
-    ]
+    ],
+    "ground": "millmoor",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Millmoor"
   },
   {
     "club": "crewe-alexandra",
@@ -819,7 +861,9 @@
       "tommy-millington-crewe-alexandra-1865",
       "val-rouse-crewe-alexandra-1865",
       "vic-rouse-1897"
-    ]
+    ],
+    "ground": "gresty-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Gresty_Road"
   },
   {
     "club": "halifax-town",
@@ -838,7 +882,9 @@
       "rowland-woodhouse-halifax-town-1865",
       "sedley-cooper-halifax-town-1865",
       "wilf-chadwick-1900"
-    ]
+    ],
+    "ground": "the-shay",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Shay"
   },
   {
     "club": "wigan-borough",
@@ -863,7 +909,9 @@
       "stan-horrocks-wigan-borough-1865",
       "tom-wilson-wigan-borough-1865",
       "will-rigby-wigan-borough-1865"
-    ]
+    ],
+    "ground": "springfield-park-wigan",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Springfield_Park_(Wigan)"
   },
   {
     "club": "hartlepools-united",
@@ -884,7 +932,9 @@
       "steve-bowron-hartlepools-united-1865",
       "tom-mordue-hartlepools-united-1865",
       "tommy-harland-hartlepools-united-1865"
-    ]
+    ],
+    "ground": "victoria-ground-hartlepool",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
   },
   {
     "club": "rochdale",
@@ -907,7 +957,9 @@
       "tom-watson-rochdale-1865",
       "tommy-corcoran-rochdale-1865",
       "tommy-tippett-rochdale-1865"
-    ]
+    ],
+    "ground": "spotland",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Spotland_Stadium"
   },
   {
     "club": "new-brighton",
@@ -926,7 +978,9 @@
       "leo-stevens-new-brighton-1865",
       "sam-spencer-1902",
       "syd-waites-new-brighton-1865"
-    ]
+    ],
+    "ground": "sandheys-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Sandheys_Park"
   },
   {
     "club": "nelson",
@@ -960,7 +1014,9 @@
       "ted-manock-nelson-1865",
       "tom-carmedy-1904",
       "tommy-tebb-1911"
-    ]
+    ],
+    "ground": "seedhill",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Seedhill_Football_Ground"
   },
   {
     "club": "chelsea",
@@ -994,7 +1050,9 @@
       "william-russell-chelsea-1865",
       "willie-ferguson-chelsea-1865",
       "willie-jackson-chelsea-1865"
-    ]
+    ],
+    "ground": "stamford-bridge",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
   },
   {
     "club": "grimsby-town",
@@ -1020,7 +1078,9 @@
       "tommy-read-grimsby-town-1865",
       "wally-ponting-grimsby-town-1865",
       "walter-ponting-1913"
-    ]
+    ],
+    "ground": "blundell-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Blundell_Park"
   },
   {
     "club": "blackburn-rovers",
@@ -1048,7 +1108,9 @@
       "wilf-crompton-1908",
       "willie-imrie-1908",
       "willie-rankin-1865"
-    ]
+    ],
+    "ground": "ewood-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ewood_Park"
   },
   {
     "club": "sunderland",
@@ -1070,7 +1132,9 @@
       "sam-morris-sunderland-1865",
       "tommy-urwin-sunderland-1865",
       "walter-keeton-sunderland-1865"
-    ]
+    ],
+    "ground": "roker-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Roker_Park"
   },
   {
     "club": "sheffield-united",
@@ -1097,7 +1161,9 @@
       "tom-johnson-1911",
       "tommy-sampy-1899",
       "vince-matthews-sheffield-united-1865"
-    ]
+    ],
+    "ground": "bramall-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Bramall_Lane"
   },
   {
     "club": "bolton-wanderers",
@@ -1124,7 +1190,9 @@
       "tom-walters-1909",
       "tommy-tait-1908",
       "willie-cook-1906"
-    ]
+    ],
+    "ground": "burnden-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Burnden_Park"
   },
   {
     "club": "liverpool",
@@ -1147,7 +1215,9 @@
       "tom-morrison-liverpool-1865",
       "tommy-gardner-1910",
       "tommy-lucas-1895"
-    ]
+    ],
+    "ground": "anfield",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Anfield"
   },
   {
     "club": "everton",
@@ -1163,7 +1233,9 @@
       "tom-griffiths-1906",
       "tommy-white-1908",
       "warney-cresswell-1897"
-    ]
+    ],
+    "ground": "goodison-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Goodison_Park"
   },
   {
     "club": "newcastle-united",
@@ -1194,7 +1266,9 @@
       "tommy-lang-1906",
       "tommy-mcdonald-1895",
       "william-chalmers-1907"
-    ]
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/St_James%27_Park"
   },
   {
     "club": "west-ham-united",
@@ -1221,7 +1295,9 @@
       "wally-st-pier-1904",
       "walter-pollard-1906",
       "wilf-james-west-ham-united-1865"
-    ]
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground"
   },
   {
     "club": "newton-heath",
@@ -1243,7 +1319,9 @@
       "stanley-gallimore-newton-heath-1865",
       "thomas-parker-1906",
       "tommy-reid-newton-heath-1865"
-    ]
+    ],
+    "ground": "old-trafford",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Old_Trafford"
   },
   {
     "club": "leicester-fosse",
@@ -1267,7 +1345,9 @@
       "leonard-barry-1901",
       "reg-osborne-1898",
       "roger-heywood-1909"
-    ]
+    ],
+    "ground": "filbert-street",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Filbert_Street"
   },
   {
     "club": "blackpool",
@@ -1292,7 +1372,9 @@
       "syd-brookes-1907",
       "syd-tuffnell-blackpool-1865",
       "william-grant-1905"
-    ]
+    ],
+    "ground": "bloomfield-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road"
   },
   {
     "club": "leeds-united",
@@ -1319,7 +1401,9 @@
       "wally-reynolds-1911",
       "wilf-copping-1909",
       "willis-edwards-leeds-united-1865"
-    ]
+    ],
+    "ground": "elland-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Elland_Road"
   },
   {
     "club": "southampton",
@@ -1349,7 +1433,9 @@
       "stan-woodhouse-1899",
       "willie-haines-1900",
       "willie-white-1895"
-    ]
+    ],
+    "ground": "the-dell-southampton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton"
   },
   {
     "club": "tottenham-hotspur",
@@ -1378,7 +1464,9 @@
       "walter-alsford-1911",
       "walter-bellamy-1904",
       "willie-davies-1900"
-    ]
+    ],
+    "ground": "white-hart-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane"
   },
   {
     "club": "burnley",
@@ -1402,7 +1490,9 @@
       "tommy-jones-1907",
       "tommy-prest-1908",
       "william-wood-1910"
-    ]
+    ],
+    "ground": "turf-moor",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Turf_Moor"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1426,7 +1516,9 @@
       "reg-hollingworth-1909",
       "ted-anderson-1911",
       "wilf-lowton-wolverhampton-wanderers-1865"
-    ]
+    ],
+    "ground": "molineux",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium"
   },
   {
     "club": "bradford-city",
@@ -1441,7 +1533,9 @@
       "john-hallows-1907",
       "sam-barkas-1909",
       "willie-summers-1893"
-    ]
+    ],
+    "ground": "valley-parade-bradford",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Valley_Parade"
   },
   {
     "club": "preston-north-end",
@@ -1451,7 +1545,9 @@
       "frank-ward-1903",
       "harry-jones-1911",
       "joe-craven-1903"
-    ]
+    ],
+    "ground": "deepdale",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Deepdale"
   },
   {
     "club": "burslem-port-vale",
@@ -1466,7 +1562,9 @@
       "jimmy-oakes-1902",
       "phil-griffiths-1905",
       "sam-jennings-1898"
-    ]
+    ],
+    "ground": "old-recreation-ground-hanley",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C."
   },
   {
     "club": "stoke",
@@ -1494,7 +1592,9 @@
       "wilf-kirkham-1901",
       "william-robertson-1907",
       "william-spencer-1904"
-    ]
+    ],
+    "ground": "victoria-ground",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Victoria_Ground"
   },
   {
     "club": "bristol-city",
@@ -1512,7 +1612,9 @@
       "les-golledge-1911",
       "syd-homer-1903",
       "wally-jennings-1909"
-    ]
+    ],
+    "ground": "ashton-gate",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
   },
   {
     "club": "millwall-athletic",
@@ -1523,7 +1625,9 @@
       "leonard-graham-1901",
       "syd-tyler-1904",
       "william-bryant-1899"
-    ]
+    ],
+    "ground": "the-den-1910",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Den"
   },
   {
     "club": "charlton-athletic",
@@ -1534,7 +1638,9 @@
       "fred-whitlow-1904",
       "george-biswell-1904",
       "john-pugsley-1900"
-    ]
+    ],
+    "ground": "the-valley-charlton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Valley_(London)"
   },
   {
     "club": "oldham-athletic",
@@ -1548,7 +1654,9 @@
       "seth-king-1897",
       "stewart-littlewood-1905",
       "ted-goodier-1902"
-    ]
+    ],
+    "ground": "boundary-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Boundary_Park"
   },
   {
     "club": "bury",
@@ -1560,7 +1668,9 @@
       "norman-bullock-1900",
       "stan-fox-1906",
       "tommy-chester-1907"
-    ]
+    ],
+    "ground": "gigg-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Gigg_Lane"
   },
   {
     "club": "swansea-town",
@@ -1572,7 +1682,9 @@
       "jack-ranson-1909",
       "john-lindsay-1900",
       "wilfred-milne-1899"
-    ]
+    ],
+    "ground": "vetch-field",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Vetch_Field"
   },
   {
     "club": "reading",
@@ -1584,7 +1696,9 @@
       "frank-mcpherson-1901",
       "jack-palethorpe-1909",
       "matt-forster-1900"
-    ]
+    ],
+    "ground": "elm-park-reading",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Reading_F.C."
   },
   {
     "club": "notts-county",
@@ -1595,7 +1709,9 @@
       "percy-mills-1909",
       "sam-haden-1902",
       "tom-keetley-1898"
-    ]
+    ],
+    "ground": "meadow-lane-1910",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Meadow_Lane"
   },
   {
     "club": "nottingham-forest",
@@ -1608,7 +1724,9 @@
       "johnny-dent-1903",
       "leo-loftus-1906",
       "oliver-brown-1908"
-    ]
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/City_Ground"
   },
   {
     "club": "barnsley",
@@ -1617,7 +1735,9 @@
       "len-crompton-1902",
       "ted-harston-1907",
       "teddy-ashton-1906"
-    ]
+    ],
+    "ground": "oakwell",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Oakwell"
   },
   {
     "club": "plymouth-argyle",
@@ -1639,7 +1759,9 @@
       "ray-bowden-1909",
       "sammy-black-1905",
       "tommy-grozier-1902"
-    ]
+    ],
+    "ground": "home-park-plymouth",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Home_Park"
   },
   {
     "club": "luton-town",
@@ -1652,7 +1774,9 @@
       "george-mcnestry-1908",
       "henry-kingham-1904",
       "jimmy-yardley-1903"
-    ]
+    ],
+    "ground": "kenilworth-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road"
   },
   {
     "club": "queens-park-rangers",
@@ -1662,7 +1786,9 @@
       "jackie-burns-1906",
       "jimmy-armstrong-1904",
       "norman-smith-1897"
-    ]
+    ],
+    "ground": "loftus-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Loftus_Road"
   },
   {
     "club": "crystal-palace",
@@ -1679,7 +1805,9 @@
       "peter-simpson-1904",
       "stan-charlton-1900",
       "tommy-crilly-1895"
-    ]
+    ],
+    "ground": "selhurst-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Selhurst_Park"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -1691,7 +1819,9 @@
       "harold-sly-1904",
       "harold-watson-1908",
       "joe-duckworth-1898"
-    ]
+    ],
+    "ground": "goldstone-ground",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground"
   },
   {
     "club": "northampton-town",
@@ -1703,7 +1833,9 @@
       "jack-armitage-1897",
       "john-weston-1900",
       "tommy-boyle-1901"
-    ]
+    ],
+    "ground": "county-ground-northampton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton"
   },
   {
     "club": "brentford",
@@ -1733,7 +1865,9 @@
       "teddy-ware-1906",
       "tom-adamson-1901",
       "william-hodge-1904"
-    ]
+    ],
+    "ground": "griffin-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Griffin_Park"
   },
   {
     "club": "southend-united",
@@ -1744,7 +1878,9 @@
       "jack-french-1903",
       "joe-wilson-1911",
       "owen-williams-1896"
-    ]
+    ],
+    "ground": "the-kursaal-southend",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Kursaal_(amusement_park) https://en.wikipedia.org/wiki/Southend_United_F.C. https://en.wikipedia.org/wiki/Southend_Stadium"
   },
   {
     "club": "fulham",
@@ -1754,7 +1890,9 @@
       "fred-avey-1909",
       "jack-finch-1909",
       "william-price-1903"
-    ]
+    ],
+    "ground": "craven-cottage",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Craven_Cottage"
   },
   {
     "club": "torquay-united",
@@ -1766,7 +1904,9 @@
       "jack-butler-1894",
       "jack-fowler-1902",
       "ralph-birkett-1913"
-    ]
+    ],
+    "ground": "plainmoor",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Plainmoor"
   },
   {
     "club": "exeter-city",
@@ -1776,7 +1916,9 @@
       "jack-angus-1909",
       "percy-varco-1902",
       "tom-holland-1902"
-    ]
+    ],
+    "ground": "st-james-park-exeter",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
   },
   {
     "club": "coventry-city",
@@ -1788,7 +1930,9 @@
       "gilbert-alsop-1908",
       "jimmy-baker-1904",
       "tommy-allen-1897"
-    ]
+    ],
+    "ground": "highfield-road-coventry",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Highfield_Road"
   },
   {
     "club": "bristol-rovers",
@@ -1801,7 +1945,9 @@
       "john-muir-1903",
       "maurice-dando-1905",
       "norman-dinsdale-1898"
-    ]
+    ],
+    "ground": "eastville-stadium-bristol",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium"
   },
   {
     "club": "swindon-town",
@@ -1812,7 +1958,9 @@
       "percy-whipp-1893",
       "richard-rushton-1902",
       "ted-braithwaite-1902"
-    ]
+    ],
+    "ground": "county-ground-swindon",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
   },
   {
     "club": "watford",
@@ -1826,7 +1974,9 @@
       "neil-mcbain-1895",
       "peter-miller-1908",
       "william-brown-1907"
-    ]
+    ],
+    "ground": "vicarage-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Vicarage_Road"
   },
   {
     "club": "clapton-orient",
@@ -1840,7 +1990,9 @@
       "jimmy-townley-1902",
       "reg-tricker-1904",
       "rollo-jack-1902"
-    ]
+    ],
+    "ground": "lea-bridge-stadium",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Lea_Bridge_Stadium"
   },
   {
     "club": "newport-county",
@@ -1848,7 +2000,9 @@
       "cyril-pearce-1908",
       "hector-lawson-1896",
       "len-apsey-1910"
-    ]
+    ],
+    "ground": "somerton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Somerton_Park"
   },
   {
     "club": "norwich-city",
@@ -1858,7 +2012,9 @@
       "ken-burditt-1906",
       "mick-o-brien-1893",
       "sam-bell-1909"
-    ]
+    ],
+    "ground": "the-nest-norwich",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)"
   },
   {
     "club": "walsall",
@@ -1869,7 +2025,9 @@
       "sid-helliwell-1904",
       "thomas-godfrey-1904",
       "tommy-muldoon-1897"
-    ]
+    ],
+    "ground": "fellows-park-walsall",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Fellows_Park"
   },
   {
     "club": "new-brompton",
@@ -1886,7 +2044,9 @@
       "jim-french-1907",
       "roy-bethell-1906",
       "wally-battiste-1892"
-    ]
+    ],
+    "ground": "priestfield-new-brompton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium"
   },
   {
     "club": "thames-afc",
@@ -1915,6 +2075,8 @@
       "tom-pickard-south-shields-1865",
       "tom-sinclair-south-shields-1865",
       "tommy-charlton-south-shields-1865"
-    ]
+    ],
+    "ground": "redheugh-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Redheugh_Park"
   }
 ]

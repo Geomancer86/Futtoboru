@@ -514,13 +514,13 @@
   {
     "season": "1930-31",
     "club": "york-city",
-    "ground": "fulfordgate",
+    "ground": "fulfordgate-york",
     "sources": [
       "https://en.wikipedia.org/wiki/Fulfordgate",
       "https://en.wikipedia.org/wiki/Bootham_Crescent"
     ],
     "confidence": "unverified",
-    "notes": "R-785: Fulfordgate page infobox Tenant \"York City F.C. 1922-1932\", Opened 20 September 1922; Bootham Crescent page: York City played at Fulfordgate \"from 1922 to 1932\". Covers 1930-31."
+    "notes": "R-785: Fulfordgate page infobox Tenant \"York City F.C. 1922-1932\", Opened 20 September 1922; Bootham Crescent page: York City played at Fulfordgate \"from 1922 to 1932\". Covers 1930-31. PM: mapped to the existing fulfordgate-york (R-784) instead of a duplicate record."
   },
   {
     "season": "1930-31",
@@ -1329,13 +1329,13 @@
   {
     "season": "1931-32",
     "club": "york-city",
-    "ground": "fulfordgate",
+    "ground": "fulfordgate-york",
     "sources": [
       "https://en.wikipedia.org/wiki/Fulfordgate",
       "https://en.wikipedia.org/wiki/Bootham_Crescent"
     ],
     "confidence": "unverified",
-    "notes": "R-785: Fulfordgate page infobox Tenant \"York City F.C. 1922-1932\", Opened 20 September 1922; Bootham Crescent page: York City played at Fulfordgate \"from 1922 to 1932\". Covers 1931-32."
+    "notes": "R-785: Fulfordgate page infobox Tenant \"York City F.C. 1922-1932\", Opened 20 September 1922; Bootham Crescent page: York City played at Fulfordgate \"from 1922 to 1932\". Covers 1931-32. PM: mapped to the existing fulfordgate-york (R-784) instead of a duplicate record."
   },
   {
     "season": "1931-32",
