@@ -127,4 +127,47 @@ class IrishLeagueFoundingTests extends BaseTest {
         }
         assertEquals(56, fixtures.size(), "a double round robin of 8 clubs, 14 games each");
     }
+
+    /**
+     * FIX-SOAK175 (Jenkins soak #175, save/load equality in 1890-91): a founder already in the game (Linfield) joins
+     * the league as the game's own club object, not the database's copy, so the table counts the points its matches
+     * score and the save (which stores clubs by id) loads back the same table.
+     */
+    @Test
+    void aFounderAlreadyInTheGameJoinsAsTheGamesOwnClub() {
+        PlayerBot bot = newGame();
+        SaveGame g = bot.game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Club record = db.getClubByDataId("linfield");
+        assertNotNull(record, "Linfield is in the data");
+        // the game holds its own Linfield object, apart from the database's (as after a pack reload in a long career)
+        Club inGame = shallowCopy(g.getClubById(record.getId()));
+        g.getAllClubs().replaceAll(c -> c != null && record.getId().equals(c.getId()) ? inGame : c);
+        assertTrue(g.getClubById(record.getId()) == inGame && inGame != record);
+
+        g.setGameDate(FOUNDED);
+        League il = LeagueFoundingDay.daily(new LeagueFoundingDay.Context(g, db, application.random(), null),
+                g.getGameDate()).get(0);
+        for (Club c : il.getLeagueClubs()) {
+            assertTrue(g.getClubById(c.getId()) == c, c.getName() + " is listed as the game's own club object");
+        }
+        assertTrue(il.getLeagueClubs().contains(inGame), "Linfield is the game's Linfield");
+    }
+
+    private static Club shallowCopy(Club from) {
+        try {
+            Club to = new Club();
+            for (Class<?> k = Club.class; k != Object.class; k = k.getSuperclass()) {
+                for (java.lang.reflect.Field field : k.getDeclaredFields()) {
+                    if (!java.lang.reflect.Modifier.isStatic(field.getModifiers())) {
+                        field.setAccessible(true);
+                        field.set(to, field.get(from));
+                    }
+                }
+            }
+            return to;
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException(e);
+        }
+    }
 }

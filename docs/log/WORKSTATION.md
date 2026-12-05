@@ -1610,3 +1610,10 @@
 - 2026-12-05 · MERGE (research) · R-834 (Mexico 1903-20), R-835 (Argentina 1922 AAm, 1923), R-836 (Rio + SP 1921-25 incl. AMEA), R-837 (Uruguay 1921-24 incl. FUF); inferred values undone; validate 0; research only (freeze). Jenkins controller stop is not this session (told WS PM). CLAIM R-838..R-840.
 - 2026-12-05 · MERGE (research) · R-838 (Argentina 1923 playoffs, 1924, 1925 AAm), R-840 (Uruguay 1926-29), R-839 (Rio + SP 1926-30 incl. LAF); validate 0, tests 378. Freeze lifted (producer via WS PM: Jenkins back, DEV #472).
 - 2026-12-05 · CLAIM · MERGE-ARG3 (research into develop + regenerate foreign/argentina.csv, ws/MERGE-ARG3) and research lanes R-841..R-843.
+
+- 2026-12-05 · DONE · FIX-SOAK175 · merged 3d94bb96 (Windows Soak #175 red: Irish League founding took Linfield from the database while the save held its own object -> table on a 0-point copy, save/load mismatch; founders via save.getClubById first). FIX-ECSGOLD (other WS session) fixed DEV #471 (PASS-WHY stats T3 re-pin).
+- 2026-12-05 · CLAIM · FIX-CLUBREF · sweep for the stale-object bug class after load
+
+- 2026-12-05 · DONE · CARRY-90 · merged (1889-90 save + running 1888 career roll into season-1890-91; fix: Irish founders without data men engaged from the founding day; founding/rollover tests + 9 guards green on the merged tree; slow SavedGameInto1890Test ~6.5 min on Jenkins). Season 3 G1-G4 for 1890-91 done; levers SCOT-PRO/VOTE-91 after 9 Dec.
+
+- 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)

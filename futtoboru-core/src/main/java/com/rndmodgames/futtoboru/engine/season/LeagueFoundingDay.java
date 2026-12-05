@@ -228,6 +228,13 @@ public final class LeagueFoundingDay {
         int stayed = 0;
         for (String id : f.founders()) {
             Club club = ctx.database().getClubByDataId(id);
+            // FIX-SOAK175: a founder already in the game (Linfield, in the world from the 1888 start) joins as the game's own
+            // club object, never the database's copy: the league listed the copy, so its table read the copy's
+            // points (0) while the matches scored the game's club, and the save (by id) loaded the other table
+            Club inGame = club != null ? save.getClubById(club.getId()) : null;
+            if (inGame != null) {
+                club = inGame;
+            }
             if (club == null) {
                 club = ctx.database().foundingClubFromRecord(id, year, save.getIdAllocator());
             }

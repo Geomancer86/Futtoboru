@@ -157,20 +157,8 @@ public final class SaveCodec {
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
         SavePruning.beforeSave(game);
-        Writing w = new Writing(game);
+        Writing w = collect(game);
         Json json = w.json;
-
-        // pass 1: find every game object reachable from the game (writing to nowhere)
-        json.setWriter(Writer.nullWriter());
-        json.writeObjectStart();
-        json.writeFields(game);
-        json.writeObjectEnd();
-        while (!w.pending.isEmpty()) {
-            json.setWriter(Writer.nullWriter());
-            json.writeObjectStart();
-            json.writeFields(w.pending.poll());
-            json.writeObjectEnd();
-        }
 
         // pass 2: the file
         StringWriter out = new StringWriter();
@@ -207,6 +195,47 @@ public final class SaveCodec {
         }
         json.writeObjectEnd();
         return new JsonReader().parse(out.toString()).prettyPrint(OutputType.json, 100);
+    }
+
+    /** Pass 1 of {@link #encode}: every game object reachable from the game, found by writing to nowhere. */
+    private static Writing collect(SaveGame game) {
+        Writing w = new Writing(game);
+        Json json = w.json;
+        json.setWriter(Writer.nullWriter());
+        json.writeObjectStart();
+        json.writeFields(game);
+        json.writeObjectEnd();
+        while (!w.pending.isEmpty()) {
+            json.setWriter(Writer.nullWriter());
+            json.writeObjectStart();
+            json.writeFields(w.pending.poll());
+            json.writeObjectEnd();
+        }
+        return w;
+    }
+
+    /**
+     * FIX-CLUBREF (D31): every decode rebuilds the one shared database and binds its lookups ({@code getClubByDataId},
+     * {@code getClubById}, {@code getPersonByDataId}, the competitions) to the game it decoded. A caller that goes on
+     * with another game after a decode (a load that failed half way, a save/load equality check that keeps playing
+     * the live game) calls this, so the lookups hand out that game's own objects again, as after its own load: else a
+     * founding, a cup draw or a signing that resolves a club through the database stores the decoded copy and the
+     * game splits in two (FIX-SOAK175: the Irish League listed a Linfield whose table never moved).
+     */
+    public static void rebind(SaveGame game) {
+        if (game == null) {
+            return;
+        }
+        if (game.getSeed() != null) {
+            DatabaseLoader.setRandom(RandomSource.seeded(game.getSeed()).fork("database"));
+        }
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        DatabaseLoader.chooseStartSeason(game.getGameStartDate() != null && data != null
+                ? DatabaseLoader.startSeasonOf(data, game.getGameStartDate()) : null);
+        DatabaseLoader.rebuild();
+        Writing w = collect(game);
+        DatabaseLoader.getInstance().bindGame(w.all(Club.class), w.all(Person.class), w.all(Competition.class),
+                game.getMainAuthority());
     }
 
     private static void writeSummary(Json json, SaveGame game, String saveName) {
@@ -320,6 +349,16 @@ public final class SaveCodec {
                 }
             }
             return kind.getId.apply(o);
+        }
+
+        @SuppressWarnings("unchecked")
+        <T> List<T> all(Class<T> type) {
+            for (Kind<?> kind : KINDS) {
+                if (kind.type == type) {
+                    return new ArrayList<>((java.util.Collection<T>) tables.get(kind).values());
+                }
+            }
+            return Collections.emptyList();
         }
     }
 
