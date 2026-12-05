@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1893,1,lomas-athletic,8,7,1,0,26,2,15,champions,SRC:https://www.rsssf.org/tablesa/arg1893.html
+1893,2,flores-athletic,8,5,0,3,19,10,10,,SRC:https://www.rsssf.org/tablesa/arg1893.html;en Wikipedia prints GA 9
+1893,3,quilmes-club,8,3,3,2,12,11,9,,SRC:https://www.rsssf.org/tablesa/arg1893.html
+1893,4,buenos-aires-english-high-school,8,1,2,5,6,25,4,withdrew after seven matches,SRC:https://www.rsssf.org/tablesa/arg1893.html
+1893,5,buenos-aires-and-rosario-railway,8,0,2,6,4,19,2,withdrew after eight matches,SRC:https://www.rsssf.org/tablesa/arg1893.html;en Wikipedia prints GF 3
