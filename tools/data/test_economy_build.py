@@ -41,7 +41,7 @@ def test_base_sourced_then_inherited_and_rule_event(tmp_path):
     b = eb.build_all(staging, core)
     assert _league(b, "1888-89", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
     inh = _league(b, "1889-90", "economy")["provenance"]["leagueAdmissionPence"]
-    assert inh["status"] == "inherited" and inh["value"] == 4 and inh["inheritedFrom"] == "1888-89"
+    assert inh["status"] == "inherit-sourced" and inh["value"] == 4 and inh["inheritedFrom"] == "1888-89"
     assert _league(b, "1890-91", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
     rec = _league(b, "1891-92", "economy")
     assert rec["leagueAdmissionPence"] == 6 and rec["provenance"]["leagueAdmissionPence"]["status"] == "rule-in-force"
@@ -66,7 +66,7 @@ def test_r704_rows_fill_items_and_gate_status(tmp_path):
     assert c["provenance"]["seasonWageMax"]["printed"] == "£3"
     assert _league(b, "1892-93", "economy")["prizeMoneyPence"] == 12000
     assert any(e.get("club") == "everton" for e in b["1892-93"]["evidence"])
-    assert eb.league_status(b["1893-94"])["prizeMoneyPence"] == "inherited"
+    assert eb.league_status(b["1893-94"])["prizeMoneyPence"] == "inherit-sourced"
 
 
 def test_main_writes_files_and_report(tmp_path):
@@ -81,3 +81,46 @@ def test_main_writes_files_and_report(tmp_path):
     assert "| 1890-91 |" in (staging / "ECON-01_REPORT.md").read_text(encoding="utf-8")
     assert eb.main(["1895-96", "--staging", str(staging), "--core-root", str(core)]) == 0
     assert eb.main(["1700-01"]) == 2
+
+
+def _prov(b, season, f, field):
+    return _league(b, season, f)["provenance"][field]
+
+
+def test_inherit_sourced_names_the_nearest_sourced_season(tmp_path):
+    rows = [{"season": "1892-93", "club": "league", "item": "prize-money", "amount": "£50", "source": "http://p"},
+            {"season": "1897-98", "club": "league", "item": "prize-money", "amount": "£80", "source": "http://p"}]
+    staging, core = _fixture(tmp_path, rows)
+    b = eb.build_all(staging, core)
+    assert _prov(b, "1892-93", "economy", "prizeMoneyPence")["status"] == "sourced"  # sourced never rewritten
+    assert _prov(b, "1892-93", "economy", "prizeMoneyPence")["value"] == 12000
+    p = _prov(b, "1893-94", "economy", "prizeMoneyPence")
+    assert p["status"] == "inherit-sourced" and p["inheritedFrom"] == "1892-93" and p["value"] == 12000
+    assert _prov(b, "1895-96", "economy", "prizeMoneyPence")["inheritedFrom"] == "1897-98"  # nearer than 1892-93
+    assert _prov(b, "1895-96", "economy", "prizeMoneyPence")["value"] == 19200
+    assert _prov(b, "1889-90", "economy", "prizeMoneyPence")["inheritedFrom"] == "1892-93"
+    # wage min is sourced only in 1888-89 (core base): every later season inherits it, naming 1888-89
+    w = _prov(b, "1899-1900", "contracts", "seasonWageMin")
+    assert w["status"] == "inherit-sourced" and w["inheritedFrom"] == "1888-89"
+    assert eb.league_status(b["1893-94"])["prizeMoneyPence"] == "inherit-sourced"
+    assert eb.build_all(staging, core) == b  # deterministic
+
+
+def test_generated_baseline_when_no_season_has_the_item(tmp_path):
+    staging, core = _fixture(tmp_path)
+    b = eb.build_all(staging, core)
+    p = _prov(b, "1893-94", "economy", "prizeMoneyPence")
+    assert p["status"] == "generated" and p["value"] == eb.GENERATED_BASELINE["prizeMoneyPence"] and "generated" in p["note"]
+    assert p["confidence"] == "placeholder"
+    # a sourced base value and a rule-in-force admission are untouched
+    assert _prov(b, "1888-89", "contracts", "seasonWageMin")["status"] == "sourced"
+    assert _prov(b, "1892-93", "economy", "leagueAdmissionPence")["status"] == "rule-in-force"
+    assert _league(b, "1892-93", "economy")["leagueAdmissionPence"] == 6
+
+
+def test_sidecar_and_report_carry_the_new_statuses(tmp_path):
+    staging, core = _fixture(tmp_path)
+    assert eb.main(["--all", "--staging", str(staging), "--core-root", str(core)]) == 0
+    side = json.loads((staging / "seasons" / "1893-94" / "economy_provenance.json").read_text(encoding="utf-8"))
+    assert side["economy"]["league"]["prizeMoneyPence"]["status"] == "generated"
+    assert "L1/L2 fill" in (staging / "ECON-01_REPORT.md").read_text(encoding="utf-8")

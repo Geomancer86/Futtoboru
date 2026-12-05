@@ -51,9 +51,10 @@ LABELS = {
 }
 # D65: at L1/L2 these conditions count a value as met when it is sourced OR generated (labelled `generated`, see gen_fill.py:
 # `generated: true` on the person, a rating source starting `generated`); at L3 only sourced values count.
-GEN_KEYS = ("G1.men11", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings", "G2.positions")
+GEN_KEYS = ("G1.men11", "G1.capacity", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings", "G2.positions", "G2.economy")
 GEN_LEVELS = ("L1", "L2")
 ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
+ECONOMY_GEN_NAMES = {0: "inherit", 1: "filled"}  # D67: sourced, rule-in-force, inherit-sourced or generated
 
 
 def _json(path: Path, default):
@@ -87,11 +88,15 @@ ECON_CORE_ITEMS = (("contracts", "seasonWageMin"), ("contracts", "seasonWageMax"
                    ("economy", "leagueAdmissionPence"), ("economy", "prizeMoneyPence"))
 
 
-def _economy_sourced(season_dir: Path) -> bool:
+ECON_SOURCED = ("sourced", "rule-in-force")  # L3
+ECON_FILLED = ECON_SOURCED + ("inherit-sourced", "generated")  # D67: L1/L2 also take these (economy_build.fill_league_items)
+
+
+def _economy_sourced(season_dir: Path, statuses=ECON_SOURCED) -> bool:
     side = _json(season_dir / "economy_provenance.json", {})
     for f, field in ECON_CORE_ITEMS:
         prov = ((side.get(f) or {}).get("league") or {}).get(field) if isinstance(side, dict) else None
-        if not isinstance(prov, dict) or prov.get("status") not in ("sourced", "rule-in-force"):
+        if not isinstance(prov, dict) or prov.get("status") not in statuses:
             return False
     return True
 
@@ -156,12 +161,21 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
 
     grounds = {g.get("id"): g for g in _rows(core / "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
     # every ground-history sidecar (R-703, R-742, ...), not only R-703's file (2026-12-04)
-    gh = {r.get("ground") for f in sorted(proposed.glob("ground_history_*.json")) for r in _rows(f)
-          if isinstance(r, dict) and r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
+    gh_rows = [r for f in sorted(proposed.glob("ground_history_*.json")) for r in _rows(f) if isinstance(r, dict)]
+    gh = {r.get("ground") for r in gh_rows if r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
     gids = {c: (by_club.get(c) or {}).get("ground") for c in members}
     has_ground = sum(1 for g in gids.values() if g and g in grounds)
     has_cap = sum(1 for g in gids.values()
                   if g and (isinstance((grounds.get(g) or {}).get("capacity"), (int, float)) or g in gh))
+
+    # D67: a club whose ground has no sourced capacity gets a generated one (record, stands or era baseline)
+    cap_basis = {"record": 0, "stands": 0, "baseline": 0}
+    for g in sorted({g for g in gids.values() if g and g in grounds}):
+        if not (isinstance((grounds.get(g) or {}).get("capacity"), (int, float)) or g in gh):
+            _cap, basis = gen_fill.capacity_for(g, season, gen_fill.record_attendance(gh_rows, g, season, grounds.get(g)),
+                                                gen_fill.stand_total(gh_rows, g, season))
+            cap_basis[basis] += sum(1 for x in gids.values() if x == g)
+    has_cap_gen = has_cap + sum(cap_basis.values())
 
     places = _rows(staging / "places.json") + _rows(core / "places.json")
     clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
@@ -173,6 +187,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     # core item (wage min/max, league admission, prize money) on the league standing, else inherit
     lo, hi = window(season)
     econ = _economy_sourced(staging / "seasons" / season)
+    econ_gen = _economy_sourced(staging / "seasons" / season, ECON_FILLED)
 
     events = _rows(staging / "era" / "events.json") + _rows(core / "era" / "events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
@@ -183,6 +198,8 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     sizes = [s for _c, _n, s in rep["squads"]]
     gen = {
         "G1.men11": _pct(sum(1 for sz in sizes if sz + gen_fill.topup_count(sz) >= gen_fill.MEN_TARGET), len(sizes)),
+        "G1.capacity": _pct(has_cap_gen, clubs_n),
+        "G2.economy": 1 if econ_gen else 0,
         "G2.sourced": _pct(len(known), n),
         "G2.placeholder": _pct(sum(1 for p in known if is_placeholder(p) and not gen_fill.is_generated(p)
                                    and gen_fill.birth_for(p, season) is None) + (n - len(known)), n),
@@ -205,7 +222,8 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G2.economy": 1 if econ else 0,
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
         "_gen": gen,
-        "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ},
+        "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ, "economy_filled": econ_gen,
+                    "capacity_generated_by": cap_basis},
     }
 
 
@@ -257,7 +275,9 @@ def render(res: dict, level: str = "L3") -> list[str]:
         k, mv = c["key"], c["measured"]
         u = THRESHOLDS[k]["unit"]
         shown = ECONOMY_NAMES[mv] if u == "lvl" else f"{mv:g}{'%' if u == '%' else ''}"
-        if c.get("generated") is not None:  # D65: sourced share (L3) / with the generated fill (L1, L2)
+        if c.get("generated") is not None and u == "lvl":  # D67: sourced level (L3) / with the filled items (L1, L2)
+            shown = f"{ECONOMY_NAMES[mv]} / {ECONOMY_GEN_NAMES[c['generated']]}"
+        elif c.get("generated") is not None:  # D65: sourced share (L3) / with the generated fill (L1, L2)
             shown = f"{mv:g}% / {c['generated']:g}%"
         ok = c["pass"][level]
         status = "-" if ok is None else ("PASS" if ok else "FAIL")

@@ -252,7 +252,51 @@ def build_all(staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
         res["evidence"] = ev
         out[season] = res
         prev, prev_season = res, season
+    fill_league_items(out)
     return out
+
+
+# D67: at L1/L2 an item the season lacks counts when inherited from the nearest sourced season (`inherit-sourced`, naming it)
+# or, with no sourced season at all, generated from an era baseline (`generated`). Placeholder constants (D30).
+GENERATED_BASELINE = {"seasonWageMin": 20, "seasonWageMax": 50, "leagueAdmissionPence": 6, "prizeMoneyPence": 2400}
+GEN_NOTE = "generated D67: era baseline (placeholder, tools/data/economy_build.py); replace when research finds the figure."
+
+
+def _nearest_sourced(built: dict, order: list, i: int, f: str, field: str):
+    """The closest season (an earlier one wins a tie) whose league `field` is `sourced`, as (season, record), else None."""
+    best = None
+    for j, s in enumerate(order):
+        rec = next((r for r in built[s][f] if r["standing"] == "league"), {})
+        if (rec.get("provenance") or {}).get(field, {}).get("status") != "sourced":
+            continue
+        key = (abs(j - i), j > i)
+        if best is None or key < best[0]:
+            best = (key, s, rec)
+    return best and (best[1], best[2])
+
+
+def fill_league_items(built: dict) -> None:
+    """D67 post-pass on the league standing's four gate items still `inherited` or `missing` (a sourced or rule-in-force
+    item is never touched): `inherit-sourced` with `inheritedFrom` = the nearest sourced season, else `generated`."""
+    order = list(built)
+    for i, season in enumerate(order):
+        for f, field in CORE_ITEMS:
+            rec = next(r for r in built[season][f] if r["standing"] == "league")
+            prov = rec["provenance"]
+            if prov.get(field, {}).get("status", "missing") not in ("inherited", "missing"):
+                continue
+            near = _nearest_sourced(built, order, i, f, field)
+            if near:
+                src_season, src = near
+                val = src[field] if field in src else src["provenance"][field]["value"]
+                prov[field] = _prov("inherit-sourced", val, pence=_num(val * 12 if _is_wage(field) else val),
+                                    inheritedFrom=src_season, confidence="placeholder")
+            else:
+                val = GENERATED_BASELINE[field]
+                prov[field] = _prov("generated", val, pence=_num(val * 12 if _is_wage(field) else val),
+                                    confidence="placeholder", note=GEN_NOTE)
+            if field != "prizeMoneyPence":
+                rec[field] = val
 
 
 def league_status(files: dict) -> dict:
@@ -287,8 +331,9 @@ def write(built: dict, staging: Path = STAGING, which=None) -> None:
 def report(built: dict) -> str:
     out = ["# ECON-01 report: money by season 1888-89..1899-1900", "",
            "Built by `python tools/data/economy_build.py --all`. S = sourced for the season, I = inherited from the latest earlier season, "
-           "M = missing (no value anywhere). Gate items (league standing): wage min/max (contracts.json), admission and prize money "
-           "(economy.json). G2 season economy is `sourced` only when all four are S. `evidence` = rows kept in the build only "
+           "M = missing, R = rule-in-force, and (D67, L1/L2 only) the 3 levels `inherit-sourced` = taken from the nearest sourced season, "
+           "`generated` = an era baseline (placeholder). Gate items (league standing): wage min/max (contracts.json), admission and prize money "
+           "(economy.json). G2 season economy is `sourced` (L3) when all four are S or R; `L1/L2 fill` also counts inherit-sourced and generated. `evidence` = rows kept in the build only "
            "(club accounts, gate receipts, season crowd averages, rules, R-704 club rows).", "",
            "| Season | wage min | wage max | admission | prize money | G2 | evidence |", "|---|---|---|---|---|---|---|"]
     tot = {}
@@ -296,13 +341,16 @@ def report(built: dict) -> str:
         st = league_status(files)
         sym = {k: v[0].upper() for k, v in st.items()}
         for k, v in st.items():
-            tot.setdefault(k, {"sourced": 0, "inherited": 0, "missing": 0, "rule-in-force": 0})[v] += 1
-        ok = all(v == "sourced" for v in st.values())
+            t = tot.setdefault(k, {})
+            t[v] = t.get(v, 0) + 1
+        ok = all(v in ("sourced", "rule-in-force") for v in st.values())
         out.append(f"| {s} | {sym['seasonWageMin']} | {sym['seasonWageMax']} | {sym['leagueAdmissionPence']} | "
-                   f"{sym['prizeMoneyPence']} | {'sourced' if ok else 'inherit'} | {len(files['evidence'])} |")
-    out += ["", "## Top missing / inherited items", "", "| Item | sourced seasons | inherited | missing |", "|---|---|---|---|"]
-    for k, c in sorted(tot.items(), key=lambda kv: kv[1]["sourced"]):
-        out.append(f"| {k} | {c['sourced']} | {c['inherited']} | {c['missing']} |")
+                   f"{sym['prizeMoneyPence']} | {'sourced' if ok else 'L1/L2 fill'} | {len(files['evidence'])} |")
+    out += ["", "## Top missing / inherited items", "", "| Item | sourced | rule-in-force | inherit-sourced | generated | other |", "|---|---|---|---|---|---|"]
+    for k, c in sorted(tot.items(), key=lambda kv: kv[1].get("sourced", 0)):
+        other = sum(n for st_, n in c.items() if st_ not in ("sourced", "rule-in-force", "inherit-sourced", "generated"))
+        out.append(f"| {k} | {c.get('sourced', 0)} | {c.get('rule-in-force', 0)} | {c.get('inherit-sourced', 0)} | "
+                   f"{c.get('generated', 0)} | {other} |")
     out += ["", "Notes: 1888-89 wage and admission are the core's sourced values (RECRUITMENT_1888-1900.md 4.2, GROUNDS_1888-89.md). "
             "Admission 6d from 1890-91 is the League minimum-admission rule (R-411, unverified, a floor, not a price). Wage max 1890-91 "
             "is the 'best players 5 pounds a week' fact (R-418, unverified). Prize money is in no proposal yet: it needs R-704 rows "
