@@ -1379,3 +1379,4 @@
 - 2026-12-04 · MERGE (research) · R-762 @ d56b4370 · 1905-06 G1 grounds 100% (L1 passed), capacity 37.5% (Valley Parade 1886 figure dropped) (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-760 · grounds L1 passed for 1898-99 (91.7%), 1919-20 (97.7%), 1925-26 (94.3%); 9 weak rows held; capacity 28-39% (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · CLAIM (research) · R-763 capacities (non-Wikipedia sources), R-764 held ground rows; no todo queue left (D61 Q-5), waiting on the D61 PM for next priorities.
+- 2026-12-04 · DONE (research) · R-763 · 0 dated capacities from non-Wikipedia sources (nothing pushed); capacity is the last free-source L1 blocker — options sent to the D61 PM.
