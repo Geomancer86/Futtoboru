@@ -249,7 +249,7 @@ public class HomeScreenTable extends VisTable {
                 card.row();
             }
         }
-        link(card, "schedule", GameScreenId.SCHEDULE);
+        link(card, "fixtures_menu", GameScreenId.SCHEDULE);
         return card;
     }
 

@@ -283,7 +283,7 @@
     "inbox.sender.w": 110,
     "inbox.letter.w": 720,
     "calendar.strip.w": 3,
-    "calendar.day.h": 64,
+    "calendar.day.h": 66,
     "schedule.form.w": 340,
     "tactics.label.w": 130,
     "tactics.notches.w": 380,
