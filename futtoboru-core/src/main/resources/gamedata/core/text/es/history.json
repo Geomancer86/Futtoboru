@@ -729,6 +729,79 @@
         "https://en.wikipedia.org/wiki/Raith_Rovers_F.C.",
         "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
       ]
+    },
+    "ayr": {
+      "hook": "El Ayr antes del Ayr United",
+      "history": [
+        "El Ayr FC nació en 1879 de la unión del Ayr Thistle y el Ayr Academicals. Jugó en Springvale Park y luego en Beresford Park, y en 1888 se mudó a Somerset Park, que conservó hasta la fusión de 1910 con el Ayr Parkhouse que dio el Ayr United. James Logan, del Ayr, jugó con Escocia contra Gales en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayr_F.C."
+      ]
+    },
+    "dykebar": {
+      "hook": "El Dykebar de Paisley",
+      "history": [
+        "El Dykebar se fundó en 1879, pero solo compitió desde 1885-86. Alquilaba Thistle Park, el campo de críquet del Paisley Thistle, y reunió a unas 5.000 personas en una eliminatoria de Copa de Escocia con el St Mirren en 1888-89. William Paul jugó con Escocia desde el Dykebar en marzo de 1891. Los apuros de dinero y el alquiler de un campo de críquet acabaron con el club en 1895."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dykebar_F.C."
+      ]
+    },
+    "hurlford": {
+      "hook": "Hurlford: un equipo de pueblo de Ayrshire que dio dos hombres a Escocia.",
+      "history": [
+        "Hurlford, un pueblo cerca de Kilmarnock, dio dos internacionales escoceses en estos años: David Black en 1889 y Thomas Hamilton en 1891. No se ha encontrado nada más del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hurlford"
+      ]
+    },
+    "linthouse": {
+      "hook": "Linthouse: los primeros campeones de la Alliance",
+      "history": [
+        "El Linthouse salió de un club de atletismo en 1881 y jugaba en Langlands Park, en el borde sur de Govan, de azul marino. En 1891 ayudó a fundar la Scottish Football Alliance y ganó su primer título en 1891-92. William Bowie fue internacional con Escocia desde el Linthouse en marzo de 1891. El club se disolvió en 1900."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Linthouse_F.C."
+      ]
+    },
+    "moffat": {
+      "hook": "Moffat: un club aficionado de los Borders",
+      "history": [
+        "El Moffat se fundó en 1880 y jugaba en el campo de críquet de Well Village. Varios clérigos del lugar ocuparon cargos en el club. Ganó la Churchill Cup en 1888 y 1890 y llegó a la quinta ronda de la Copa de Escocia en 1889-90, donde cayó ante el Dundee East End tras un desempate. Siguió siendo aficionado mientras el juego se hacía profesional. James Fraser jugó con Escocia desde el Moffat en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moffat_F.C."
+      ]
+    },
+    "montrose": {
+      "hook": "Los Gable Endies: primer internacional en 1891, primer trofeo en 1892.",
+      "history": [
+        "El Montrose adoptó las reglas de la asociación en 1879 y se asentó en Links Park en 1887. En pocos años se contaba entre los equipos fuertes de Escocia y en 1890 ya ganaba al Aberdeen. Alexander Keiller fue su primer internacional escocés en 1891 y George Bowman le siguió en 1892, el año en que el club ganó su primer trofeo, la Forfarshire Cup. No entró en la Scottish League hasta 1923."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montrose_F.C."
+      ]
+    },
+    "mossend-swifts": {
+      "hook": "Un club de un pueblo de pizarra bituminosa de West Lothian con dos internacionales.",
+      "history": [
+        "El Mossend Swifts se fundó en 1880 en el pueblo minero de Mossend, en West Lothian, y jugó en Mossend Park desde 1888. Ganó la Rosebery Charity Cup en 1888-89 y el East of Scotland Shield y la King Cup en 1887-88.",
+        "Bob Boyd jugó con Escocia en 1889 y 1891, y Dave Ellis en 1892. El club se fusionó con el West Calder en 1903."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+      ]
+    },
+    "royal-albert": {
+      "hook": "El Royal Albert de Larkhall",
+      "history": [
+        "El Royal Albert se formó en 1878 en Larkhall a partir de dos equipos de mina cuyo dueño le puso el nombre de su barco. En Raploch Park 5.000 personas vieron la eliminatoria de Copa de Escocia de 1890-91 con el Celtic. El 6 de junio de 1891 jugó, en Airdrie, el primer partido en que se señaló un penalti, y James McLuggage lo marcó. John Clelland fue su único internacional absoluto con Escocia, en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+      ]
     }
   },
   "person": {

@@ -277,5 +277,6 @@ def test_a_start_pack_takes_a_free_block_never_the_mods_one():
         reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
         if reg:
             shipped[p.name] = tuple(reg["range"])
-    assert shipped["season-1893"] == (90_000, 99_999) and shipped["core"] == core
+    # f7ddefd44 widened core to 1-89 999 (staging needs it); season-1893 keeps 90 000-99 999
+    assert shipped["season-1893"] == (90_000, 99_999) and shipped["core"] == (1, 89_999)
     assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"
