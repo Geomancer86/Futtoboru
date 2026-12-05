@@ -1548,3 +1548,4 @@
 - 2026-12-05 · MERGE (research) · R-810 (1965-66 Div 2: 3 clubs, 55 new men); age check 0; CLAIM R-811 births.
 - 2026-12-05 · MERGE (research) · R-808 (1965-66 season + 4 tables + Div1/2 results; competition football-league-fourth) + R-809 + R-811 (56 births); validate 0, age 0; branches deleted (D49). Producer LATAM decisions saved (AI-only real-then-simulated, first-season snapshots, tours+news, sea leg now).
 - 2026-12-05 · CLAIM · R-812 GOLD-DATA, R-813 PACK-90 prep (WS PM asks), R-814/R-815 LATAM first seasons, SEA-01 sea leg + tours (WS code lane, ws/SEA-01); ARG-AI league lane waits for PACK-AR93.
+- 2026-12-05 · NOTE · sea-leg lane renamed SEA-LEG-01 (ws/SEA-LEG-01); SEA-01 is the older SEASON_PACKS card (WS PM).
