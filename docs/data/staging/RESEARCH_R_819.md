@@ -11,3 +11,12 @@ Sources read: RSSSF tablesu/uruhist.html (tables 1900-1911), es Wikipedia season
 - Not done: es 1904 page; match rows for 1902, 1903, 1906, 1907, 1909, 1910 (need a source that prints them, e.g. Historia y Futbol / Uruguay national archives).
 
 Next: R-820 results 1911-1915 Uruguay; a row source for 1902-1907, 1909-1910.
+
+## Fold (R-819, 2026-12-05)
+- `incoming/R-819/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
