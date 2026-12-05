@@ -28,7 +28,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-| FIX-RED460: develop red (DEV #460: ids 1463 twice person/place, ReferenceResults pin, EraCodedFlag reader, AiRetainedList amateurs, CommitteeReaction AI counter) | WORKSTATION | `ws/FIX-RED460` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
