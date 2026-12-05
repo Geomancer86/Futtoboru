@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +234,26 @@
         "notes": "Round 1 proper Sat 28 November 1925 (76 clubs, 38 ties; a few ties on 1-3 December), R2 12 December, R3 (64 clubs, `properClubs`) 9 January 1926, R4 30 January, R5 20 February, R6 (quarter-finals) 6 March, SF 27 March, F 24 April 1926. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3, 17, 31 Oct and 14 Nov 1925."
       },
       "notes": "Round 1 proper Sat 24 November 1928 (68 clubs, 34 ties), R2 8 December, R3 12 January 1929, R4 26 January, R5 16 February, R6 2 March, SF 23 March, F 27 April 1929 (Bolton Wanderers 2-0 Portsmouth, Wembley). Qualifying: extra preliminary 1 Sep, preliminary 15 Sep, qualifying 1-4 on 29 Sep, 13 Oct, 27 Oct, 10 Nov 1928."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1928-29",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1928-29 Campeonato de Primera Fuerza",
+      "participants": [
+        "atlante-mexico-city",
+        "germania-fv-mexico-city",
+        "aurrera-mexico-city",
+        "club-mexico-city-1910",
+        "asturias-mexico-city",
+        "club-america-mexico-city",
+        "marte-mexico-city",
+        "real-club-espana-mexico-city",
+        "necaxa-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex29.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -292,5 +313,6 @@
       }
     ],
     "notes": "R-579: league dates are placeholders (no season dates printed on the Wikipedia League page); cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

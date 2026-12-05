@@ -18,3 +18,8 @@ Source: RSSSF `tablesm/mex21.html` .. `mex30.html` (page = end year). The pages 
 | 1929-30 | 8 | 57 (56) | 8/8 | 1 annulled (replayed 25 May) |
 
 Notes: ids are reused when the same name continues in the lineage of the same league (Asturias, Germania FV, Club Mexico, America, Real Club Espana, Reforma AC, Tigres; Reforma Athletic Club "returns" in the page's own words); Son-Sin is the printed rename of Guerra y Marina (one id); Necaxa is `necaxa-mexico-city` (page: Tranvias and Luz y Fuerza merged 21 Aug 1923 to form Necaxa); `atlante-mexico-city` and `marte-mexico-city` are the existing records. L'Amicale Francaise of 1920-21 gets a new id (the 1913-14 club of that name is recorded as dissolved). 7 new clubs. The Copa Tower, Copa Eliminatoria and friendlies are not staged (cups). Awards are rows without goals, the printed text quoted in the note.
+
+## Fold (R-846, 2026-12-05)
+- `incoming/R-846/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
