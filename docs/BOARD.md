@@ -33,6 +33,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | W-10: hazards scandal, accident, riot, fraud + W-09 leftovers (Sandbox hazards tick in the rule book UI; club collapse fold + place opens per doc) | WORKSTATION | `ws/W-10` | 2026-12-05 |
+| PACK-05: season-1905-06 start pack (build_start_pack.py) to L2, follow-on 1899-1905 as history, New Game offers 1905-06 | WORKSTATION | `ws/PACK-05` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
