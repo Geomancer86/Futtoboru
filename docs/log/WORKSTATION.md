@@ -1229,3 +1229,4 @@
 - 2026-12-04 20:10 · CLAIM · S2-HOLIDAY, S2-SHAKE (producer: weekend playtest in season 2 from the season-1 save)
 - 2026-12-04 21:00 · MERGE · S2-HOLIDAY + S2-SHAKE @ 46946548 · Options > Holiday... (committee runs the club to a date, summary letter, autosave); SavedGameThroughRolloverTest (slow): a season-1 save plays through the 1889 rollover, nothing broke; holiday letter fixes (final table, dated title). Producer weekend playtest starts season 2 from two saves made from the sitting-3 save. Branches deleted.
 - 2026-12-05 · FIX · S2-HOLIDAY Spanish fragments (sp_sp, sp_la) to usted; Jenkins DEV #429 red on SpanishRegisterTest, fixed inline (text only).
+- 2026-12-04 · MERGE · FIX-SOAK2 @ 46d69212c · SoakTests: a charity cup still within its own edition (runs to early May) is not yet required to have a winner at the 28 Apr season check; one stuck past its end date still fails Branch deleted (D49).
