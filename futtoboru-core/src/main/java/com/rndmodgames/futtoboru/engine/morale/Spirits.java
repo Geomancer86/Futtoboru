@@ -185,6 +185,7 @@ public final class Spirits {
         Map<String, Double> rules = rules();
         for (Club club : ContractManager.uniqueClubs(game)) {
             weekly(game, club, today, rules);
+            com.rndmodgames.futtoboru.engine.career.DressingRoom.weekly(game, club, today); // CAREER-08: his men's view
             com.rndmodgames.futtoboru.engine.discipline.RuleBook.weekly(club, today); // DIS-03: the men and the rule book
         }
     }
@@ -197,6 +198,9 @@ public final class Spirits {
         LocalDateTime from = today.toLocalDate().minusDays(7).atStartOfDay();
         LocalDateTime to = today.toLocalDate().atStartOfDay();
         ContractBand band = bandOf(game, club, today.toLocalDate());
+        // CAREER-08: his men's view of the secretary softens or sharpens a defeat (1 for a man of neutral standing)
+        double lossFactor = com.rndmodgames.futtoboru.engine.career.DressingRoom
+                .lossFactor(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
         // MD-01d: the word before each match of the week, once per match (the eleven heard it)
         Map<Match, Double> words = new java.util.IdentityHashMap<>();
         if (club.getPlayedMatches() != null) {
@@ -216,7 +220,7 @@ public final class Spirits {
                 for (Match m : club.getPlayedMatches()) {
                     if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isBefore(from)
                             && m.getMatchDateTime().isBefore(to)) {
-                        delta += matchDelta(rules, club, p, m, words.getOrDefault(m, 0.0));
+                        delta += matchDelta(rules, club, p, m, words.getOrDefault(m, 0.0), lossFactor);
                     }
                 }
             }
@@ -233,7 +237,7 @@ public final class Spirits {
     }
 
     /** MOR-02: true when he was fit but not in the eleven in this match of the club's (the {@code left-out} mover). */
-    static boolean wasLeftOut(Club club, Player p, Match m) {
+    public static boolean wasLeftOut(Club club, Player p, Match m) {
         boolean home = club.getId() != null && club.getId().equals(m.getHomeClubId());
         TeamSheet sheet = home ? m.getHomeSheet() : m.getAwaySheet();
         if (sheet == null || sheet.slotOf(p.getId()) >= 0) {
@@ -243,7 +247,8 @@ public final class Spirits {
         return out != null ? !out.contains(p.getId()) : Availability.isAvailable(p);
     }
 
-    private static double matchDelta(Map<String, Double> rules, Club club, Player p, Match m, double word) {
+    private static double matchDelta(Map<String, Double> rules, Club club, Player p, Match m, double word,
+            double lossFactor) {
         boolean home = club.getId() != null && club.getId().equals(m.getHomeClubId());
         TeamSheet sheet = home ? m.getHomeSheet() : m.getAwaySheet();
         if (sheet == null) {
@@ -262,7 +267,7 @@ public final class Spirits {
         if (mine > theirs) {
             d += rules.get(WIN);
         } else if (mine < theirs) {
-            d += rules.get(LOSS);
+            d += rules.get(LOSS) * lossFactor;
         }
         return d;
     }

@@ -99,6 +99,11 @@ public class Person implements Serializable {
     private String backgroundId;
     /** CAREER-04a: the skills he learns by doing (negotiating, administration, press, tactics) and their ledger; optional */
     private SecretaryCraft craft;
+    /** CAREER-08: his men's view of him, -100..+100; null = neutral (optional in saves); see {@code engine/career/DressingRoom} */
+    private Double dressingRoom;
+    /** CAREER-08: why it moved, the last lines ("year;change x10;source"); and his spells in posts ("club;name;from;to;end;honours") */
+    private List<String> dressingRoomWhy;
+    private List<String> spells;
 
     //
     public Person() {
@@ -418,5 +423,30 @@ public class Person implements Serializable {
             craft = new SecretaryCraft();
         }
         return craft;
+    }
+
+    // ---- CAREER-08 (kept together): dressing room and spells, optional and null-safe
+
+    /** @return his men's view of him, -100..+100 (0, neutral, for null) */
+    public double getDressingRoom() {
+        return dressingRoom == null ? 0 : dressingRoom;
+    }
+
+    public void setDressingRoom(Double dressingRoom) {
+        this.dressingRoom = dressingRoom;
+    }
+
+    public List<String> getDressingRoomWhy() {
+        if (dressingRoomWhy == null) {
+            dressingRoomWhy = new ArrayList<>();
+        }
+        return dressingRoomWhy;
+    }
+
+    public List<String> getSpells() {
+        if (spells == null) {
+            spells = new ArrayList<>();
+        }
+        return spells;
     }
 }

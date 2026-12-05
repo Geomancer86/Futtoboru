@@ -42,6 +42,7 @@ public final class FameLog {
         if (person == null || reasons == null || reasons.isEmpty()) {
             return;
         }
+        com.rndmodgames.futtoboru.engine.career.Spells.noteFame(person, year, reasons); // CAREER-08: honours, dismissal
         List<String> log = person.getFameLog();
         if (reasons.equals(List.of(IDLE)) && !log.isEmpty()) {
             Entry last = parse(log.get(log.size() - 1));
