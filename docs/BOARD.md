@@ -34,6 +34,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
 | FIX-SOAK4: Windows Soak #136 red on 90228fa7: GameplayLong seed 101 unexplained 2.5 payment (Everton 1889-12-23); Soak seeds 100819/100821 18/35 in debt 1890-04-27 | WORKSTATION | `ws/FIX-SOAK4` | 2026-12-05 |
+| DIFF-04: D67 RPG picks + milestone picks (Custom only), printed in the career record; Normal/Easy/Hard untouched | WORKSTATION | `ws/DIFF-04` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
