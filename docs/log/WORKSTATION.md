@@ -1432,3 +1432,5 @@
 - 2026-12-05 · CLAIM (research) · R-774 Argentina 1894-96 structure.
 - 2026-12-05 · MERGE (research) · R-774 @ 083be19d · Argentina 1894-96 season and history files (staging-only, D43) (validate 0 errors); branch deleted (D49).
 - 2026-12-05 · CLAIM (research) · R-775 Argentina 1897-1900 structure.
+
+- 2026-12-05 · FIX · FIX-SOAK3a (difficulty_mod spec, soak #134 red 1) pushed; FIX-SOAK3 lane on reds 2-3. CLAIM · PROMO-BODIES. Queue after PACK-92: PROMO-PEOPLE (core births R-710/722/725/729/733, R-726 core-id dedupes, Kelso by hand), then follow-on packs 1894-98, START 1898-99.

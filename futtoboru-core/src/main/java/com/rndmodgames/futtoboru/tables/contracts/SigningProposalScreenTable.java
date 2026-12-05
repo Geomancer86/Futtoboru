@@ -65,6 +65,14 @@ public class SigningProposalScreenTable extends VisTable {
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club != null && save.getGameDate() != null && com.rndmodgames.futtoboru.engine.contracts.WageRelief
+                .menShort(save, club, save.getGameDate().toLocalDate()) > 0) {
+            VisLabel why = new WrapLabel(ContractManager.shortOfMenLine(save, club, proposal.getSeason())); // MEANS-01
+            why.setWrap(true);
+            why.setColor(UiTheme.color("text.muted"));
+            this.add(why).left().width(UiTheme.size("text.wrap")).row();
+        }
 
         List<VisCheckBox> strikes = new ArrayList<>();
         VisTable rows = new VisTable(true);

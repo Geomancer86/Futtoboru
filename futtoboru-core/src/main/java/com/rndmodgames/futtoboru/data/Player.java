@@ -41,6 +41,17 @@ public class Player implements Serializable {
      */
     private Float footballIq;
 
+    /** RAT-E8 (D46): where his rating came from (hand tier, evidence, prior); null for a generated man or an old save */
+    private RatingBasis ratingBasis;
+
+    public RatingBasis getRatingBasis() {
+        return ratingBasis;
+    }
+
+    public void setRatingBasis(RatingBasis ratingBasis) {
+        this.ratingBasis = ratingBasis;
+    }
+
     /**
      * Base Physical Attributes (before profession bonuses)
      * These are the player's natural attributes

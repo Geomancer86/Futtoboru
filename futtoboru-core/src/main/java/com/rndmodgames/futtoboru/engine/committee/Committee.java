@@ -38,10 +38,20 @@ public final class Committee {
      * ({@link #approveSigning}), which put it to the vote or weighed in it.
      */
     public record WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly,
-            boolean shortOfMoney) {
+            boolean shortOfMoney, int shortOfMen) {
 
         public WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly) {
-            this(approved, voted, yes, no, bandWeekly, false);
+            this(approved, voted, yes, no, bandWeekly, false, 0);
+        }
+
+        public WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly,
+                boolean shortOfMoney) {
+            this(approved, voted, yes, no, bandWeekly, shortOfMoney, 0);
+        }
+
+        /** MEANS-01: the committee let it as the club is short of men ({@link #shortOfMen} the men it still may sign) */
+        public boolean letShort() {
+            return shortOfMen > 0;
         }
     }
 
@@ -72,12 +82,25 @@ public final class Committee {
      * outside the League (no ground means) with no gates to pay them, all within the band and never voted on.
      */
     public static WageDecision approveSigning(SaveGame game, Club club, BigDecimal weekly) {
-        return decide(game, club, weekly, true, true, true);
+        return decide(game, club, weekly, true, true, true, true);
     }
 
     /** FIX-DISMISS: the vote {@link #approveSigning} would hold today, for the signing form's forecast. */
     public static WageDecision previewSigning(SaveGame game, Club club, BigDecimal weekly) {
-        return decide(game, club, weekly, true, false, true);
+        return decide(game, club, weekly, true, false, true, true);
+    }
+
+    /**
+     * MEANS-01: paid terms for a man the club already has (AMATEUR-PRO), voted as {@link #approveSigning} but with no
+     * short-of-men leave: he adds no man to the side.
+     */
+    public static WageDecision approveTurn(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, true, true, true, false);
+    }
+
+    /** MEANS-01: the vote {@link #approveTurn} would hold today, for the button's forecast. */
+    public static WageDecision previewTurn(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, true, false, true, false);
     }
 
     /**
@@ -101,6 +124,11 @@ public final class Committee {
 
     private static WageDecision decide(SaveGame game, Club club, BigDecimal weekly, boolean meansCap, boolean seat,
             boolean signing) {
+        return decide(game, club, weekly, meansCap, seat, signing, false);
+    }
+
+    private static WageDecision decide(SaveGame game, Club club, BigDecimal weekly, boolean meansCap, boolean seat,
+            boolean signing, boolean newMan) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         BigDecimal band = bandWeekly(club);
         BigDecimal means = meansCap && game != null && game.getGameDate() != null && weekly != null
@@ -113,7 +141,22 @@ public final class Committee {
             overMeans = over.signum() > 0
                     ? over.divide(means.max(weekly), 4, RoundingMode.HALF_UP).doubleValue() : 0;
         }
-        double shortfall = signing && club != null && weekly != null ? Signings.shortfall(club, weekly) : 0;
+        boolean relief = false;
+        int men = 0;
+        if (newMan && game != null && game.getGameDate() != null && weekly != null && weekly.signum() > 0
+                && com.rndmodgames.futtoboru.engine.contracts.WageRelief.letsSign(game, club, weekly,
+                        game.getGameDate().toLocalDate())) {
+            // MEANS-01 rule 1: a club short of men may always sign up to its band's minimum, within the band's maximum
+            // a man, the wages carried on the overdraft facility: no vote on the means or the money in hand
+            men = com.rndmodgames.futtoboru.engine.contracts.WageRelief.menShort(game, club,
+                    game.getGameDate().toLocalDate());
+            if (weekly.compareTo(band) <= 0) {
+                return new WageDecision(true, false, 0, 0, band, false, men);
+            }
+            overMeans = 0; // above the secretary's band the members still vote, on the band alone
+            relief = true;
+        }
+        double shortfall = signing && !relief && club != null && weekly != null ? Signings.shortfall(club, weekly) : 0;
         boolean shortOfMoney = shortfall > 0;
         if (weekly == null || (weekly.compareTo(band) <= 0 && overMeans <= 0 && !shortOfMoney)) {
             return new WageDecision(true, false, 0, 0, band);
@@ -145,7 +188,7 @@ public final class Committee {
                 : balance.compareTo(weekly.subtract(band).multiply(BigDecimal.valueOf(52))) >= 0 ? 0.1 : -0.1;
         double mood = (confidence - 50) / 100.0 - excess + money;
         if (members.isEmpty()) {
-            return new WageDecision(NEUTRAL_GENEROSITY + mood >= 0.5, true, 0, 0, band, shortOfMoney); // FIX-RED6: no one made up
+            return new WageDecision(NEUTRAL_GENEROSITY + mood >= 0.5, true, 0, 0, band, shortOfMoney, men); // FIX-RED6: no one made up
         }
         int yes = 0;
         int no = 0;
@@ -156,7 +199,7 @@ public final class Committee {
                 no++;
             }
         }
-        return new WageDecision(yes > no, true, yes, no, band, shortOfMoney);
+        return new WageDecision(yes > no, true, yes, no, band, shortOfMoney, men);
     }
 
     /**
