@@ -276,6 +276,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         ViewCamera cam = view.viewCamera();
         int mag = cam.magnification();
         int choice = SpriteScale.choose(cam.scale(y), mag, 2, cam.pixelsPerMetre());
+        float texel = SpriteScale.figureSize(cam.scale(y), mag, 2, cam.pixelsPerMetre()); // VIEW-SCALE: as the players
         double sx = cam.screenX(x, y);
         double sy = cam.screenY(y, z);
         if (tint >= 0) {
@@ -284,7 +285,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         int d = dir >= 0 ? dir : IndexActorSprites.direction(Math.atan2(-y, cam.x() - x));
         ActorSprites.Sprite[] frames = people == null ? null : people[who][moving ? 1 : 0][SpriteScale.sheet(choice)][d];
         if (frames == null || frames.length == 0) {
-            float k = SpriteScale.texel(choice) * SpriteScale.sheet(choice) / (float) mag;
+            float k = texel * SpriteScale.sheet(choice) / (float) mag;
             ViewColors.set(batch, tint >= 0 ? tint : who == CONSTABLE ? ArtMath.NAVY : ArtMath.SOOT, 1f);
             batch.draw(white, SpriteScale.snap(sx, mag) - 2 * k, SpriteScale.snap(sy, mag), 4 * k, 8 * k);
             ViewColors.white(batch);
@@ -293,7 +294,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         }
         double fps = moving ? (who == BOY ? 12 : 8) : 4;
         int f = Math.floorMod((int) Math.floor(t * fps + who * 0.7), frames.length);
-        SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choice), mag);
+        SpriteScale.draw(batch, frames[f], sx, sy, texel, mag);
         ViewColors.white(batch);
         pieces++;
     }
