@@ -111,3 +111,59 @@ def capacity_for(ground: str, season: str, record=None, stands=None, size: str =
     else:
         raw, basis = CAP_BASELINE.get(size, CAP_BASELINE["medium"]) * rng.uniform(0.8, 1.2), "baseline"
     return -(-int(raw) // CAP_ROUND) * CAP_ROUND, basis  # rounded up: never below the record or the stands
+
+
+# --- D65/D67: generated ground by carry-forward ---------------------------------------------------------------------
+# A club-season whose squad row names no ground takes the club's last printed ground: the latest EARLIER season's squad
+# row that names one, else the latest earlier-or-equal season of a staged sidecar row (`club`, `ground`, `seasons`).
+# Label (no new schema field): the squad row gets `ground` and its `notes` gain GROUND_NOTE (naming the rule and the source
+# season); pack_gate counts only rows without that note as sourced. A sourced ground is never replaced.
+GROUND_NOTE = "generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward"
+_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
+
+
+def _season_key(s: str):
+    return int(s[:4]) if s and _SEASON_RE.match(s) else None
+
+
+def carried_ground(club: str, season: str, squads_by_season: dict, sidecar_rows=()):
+    """(ground, from_season) for a club with no ground in `season`, or None when the club never printed one.
+    `squads_by_season` maps season -> list of squad rows; sidecar rows carry `seasons` (a list)."""
+    here = _season_key(season)
+    best = None  # (year, ground, season)
+    for s, rows in squads_by_season.items():
+        y = _season_key(s)
+        if y is None or here is None or y >= here:
+            continue
+        for r in rows or []:
+            if isinstance(r, dict) and r.get("club") == club and r.get("ground") and not ground_generated(r):
+                if best is None or y > best[0]:
+                    best = (y, r["ground"], s)
+    if best:
+        return best[1], best[2]
+    later = None  # no earlier printed ground at all: the nearest LATER one is carried back (the club kept one home)
+    for s, rows in squads_by_season.items():
+        y = _season_key(s)
+        if y is None or here is None or y <= here:
+            continue
+        for r in rows or []:
+            if isinstance(r, dict) and r.get("club") == club and r.get("ground") and not ground_generated(r):
+                if later is None or y < later[0]:
+                    later = (y, r["ground"], s)
+    for r in sidecar_rows or []:
+        if isinstance(r, dict) and r.get("club") == club and r.get("ground"):
+            ys = [_season_key(s) for s in r.get("seasons") or [] if _season_key(s) is not None and _season_key(s) <= (here or 0)]
+            if ys and (best is None or max(ys) > best[0]):
+                best = (max(ys), r["ground"], f"{max(ys)}-{(max(ys) + 1) % 100:02d}")
+    if best:
+        return best[1], best[2]
+    return (later[1], later[2]) if later else None
+
+
+def ground_generated(row: dict) -> bool:
+    return GROUND_NOTE in str((row or {}).get("notes") or "")
+
+
+def ground_note(from_season: str, season: str = "") -> str:
+    back = " (carried back: no earlier ground printed)" if season and from_season > season else ""
+    return f"{GROUND_NOTE} from {from_season}{back}; replace when research finds the ground for this season."

@@ -1232,7 +1232,8 @@
       "tom-bayley-1868",
       "will-devey-1866"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1893-94; replace when research finds the ground for this season.",
+    "ground": "west-bromwich-road-walsall"
   },
   {
     "club": "burton-swifts",
@@ -1266,8 +1267,8 @@
       "isaac-moore-1865",
       "charlie-watts-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-441: Wikipedia Charlie Watts (footballer): Burton Wanderers 1894-96, 51 league apps (reuses the staged id: born 1870 Stockton-on-Tees). Source: https://en.wikipedia.org/wiki/Charlie_Watts_(footballer) R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. billy-draycott-1865: infobox boundary",
-    "ground": null,
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-441: Wikipedia Charlie Watts (footballer): Burton Wanderers 1894-96, 51 league apps (reuses the staged id: born 1870 Stockton-on-Tees). Source: https://en.wikipedia.org/wiki/Charlie_Watts_(footballer) R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. billy-draycott-1865: infobox boundary generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1893-94; replace when research finds the ground for this season.",
+    "ground": "derby-turn-burton",
     "moves": [
       {
         "person": "billy-draycott-1865",
@@ -1303,6 +1304,7 @@
       "will-lilley-rotherham-town-1865",
       "william-longden-1866"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox row Billy Longden (lead William Longden) 1893-1896 Rotherham Town."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox row Billy Longden (lead William Longden) 1893-1896 Rotherham Town. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1893-94; replace when research finds the ground for this season.",
+    "ground": "clifton-grove-rotherham"
   }
 ]

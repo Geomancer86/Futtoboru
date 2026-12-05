@@ -690,7 +690,8 @@
       "thomas-taylor-blackpool-1865",
       "john-jones-1865"
     ],
-    "notes": "R-508: blackpool first (re)entry season 1900-01: men printed with full names and placed at the club in 1900-01 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season, https://en.wikipedia.org/wiki/Alfred_Boulton, https://en.wikipedia.org/wiki/Bob_Birket, https://en.wikipedia.org/wiki/Harold_Hardman, https://en.wikipedia.org/wiki/Harry_Stirzaker, https://en.wikipedia.org/wiki/Jack_Birchall, https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1869), https://en.wikipedia.org/wiki/Jack_Scott_(footballer,_born_1875), https://en.wikipedia.org/wiki/Lorenzo_Evans, https://query.wikidata.org/"
+    "notes": "R-508: blackpool first (re)entry season 1900-01: men printed with full names and placed at the club in 1900-01 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season, https://en.wikipedia.org/wiki/Alfred_Boulton, https://en.wikipedia.org/wiki/Bob_Birket, https://en.wikipedia.org/wiki/Harold_Hardman, https://en.wikipedia.org/wiki/Harry_Stirzaker, https://en.wikipedia.org/wiki/Jack_Birchall, https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1869), https://en.wikipedia.org/wiki/Jack_Scott_(footballer,_born_1875), https://en.wikipedia.org/wiki/Lorenzo_Evans, https://query.wikidata.org/ generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1898-99; replace when research finds the ground for this season.",
+    "ground": "athletic-grounds-blackpool"
   },
   {
     "club": "stockport-county",
