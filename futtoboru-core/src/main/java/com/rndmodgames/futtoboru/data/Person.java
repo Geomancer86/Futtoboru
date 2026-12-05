@@ -153,6 +153,8 @@ public class Person implements Serializable {
     /** CAREER-08: why it moved, the last lines ("year;change x10;source"); and his spells in posts ("club;name;from;to;end;honours") */
     private List<String> dressingRoomWhy;
     private List<String> spells;
+    /** CAREER-10: his honours ("year;kind;clubId;club"), optional in saves */
+    private List<String> honours;
 
     //
     public Person() {
@@ -497,5 +499,13 @@ public class Person implements Serializable {
             spells = new ArrayList<>();
         }
         return spells;
+    }
+
+    /** CAREER-10: his honours, one string each (see {@code Honours}) */
+    public List<String> getHonours() {
+        if (honours == null) {
+            honours = new ArrayList<>();
+        }
+        return honours;
     }
 }

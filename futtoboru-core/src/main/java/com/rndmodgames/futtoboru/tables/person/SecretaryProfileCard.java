@@ -210,6 +210,11 @@ public final class SecretaryProfileCard {
         for (Spells.Spell s : spells) {
             Cards.pair(card, s.club().isEmpty() ? PersonDisplay.unknown() : s.club(), new WrapLabel(spellLine(s)));
         }
+        // CAREER-10: his honours, and who served longest at his club and in the game
+        card.addSeparator().colspan(2).padTop(UiTheme.space("xs"));
+        card.row();
+        LegacyCard.honours(card, p, wrap);
+        LegacyCard.longest(card, save, club, wrap);
         return card;
     }
 

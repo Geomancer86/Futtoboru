@@ -101,6 +101,11 @@ public final class ClubRecordsPanel {
         }
         Cards.fact(card, LanguageModLoader.getValue("career_dismissed"),
                 names.length() > 0 ? names.toString() : LanguageModLoader.getValue("career_dismissed_none"));
+        if (game != null && game.getOwner() != null) { // CAREER-10: his honours and the longest-serving
+            float wrap = com.rndmodgames.futtoboru.ui.UiTheme.size("text.wrap");
+            com.rndmodgames.futtoboru.tables.person.LegacyCard.honours(card, game.getOwner(), wrap);
+            com.rndmodgames.futtoboru.tables.person.LegacyCard.longest(card, game, game.getCurrentClub(), wrap);
+        }
         return card;
     }
 }

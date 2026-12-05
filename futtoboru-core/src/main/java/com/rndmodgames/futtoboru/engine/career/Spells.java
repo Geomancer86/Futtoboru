@@ -61,6 +61,7 @@ public final class Spells {
         List<String> log = man.getSpells();
         if (reasons.contains(FameLog.TITLE)) {
             open = new Spell(open.clubId(), open.club(), open.from(), open.to(), open.end(), open.honours() + 1);
+            Honours.titleWon(man, year, open.clubId(), open.club()); // CAREER-10
             log.set(log.size() - 1, format(open));
         }
         if (reasons.contains(FameLog.DISMISSED)) {
