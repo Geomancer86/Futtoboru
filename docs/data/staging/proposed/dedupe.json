@@ -19935,5 +19935,31 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1871-12-19 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "drop": "robert-robinson-kelso-1865",
+    "mode": "remove-squad-entries-only",
+    "squads": [
+      {
+        "season": "1891-92",
+        "club": "renton"
+      }
+    ],
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "PM 2026-12-05 (D61 PM): the page prints Renton 1886-1888 only and Everton 1891-1896, so the staged Renton 1891-92 entry is wrong; removed before the merge below.",
+    "applied": true
+  },
+  {
+    "keep": "bob-kelso-1865",
+    "drop": "robert-robinson-kelso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "PM 2026-12-05 (D61 PM): one page ties them — lead 'Robert Robison Kelso', its reference [1] 'Robert Robinson Kelso', born 2 Oct 1865 Cardross, Dundee 1896-1898 (the staged id's Dundee seasons); bob-kelso-1865 is the core record (PROMO-PEOPLE).",
+    "applied": true
   }
 ]

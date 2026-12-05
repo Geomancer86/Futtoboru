@@ -10,7 +10,7 @@ import java.util.stream.Stream;
 
 /**
  * MOD-01b test fixture: the mods folder of {@code src/test/resources/mods-fixtures/data/} with one data pack,
- * {@code fixture.season-pack}: a later season (1894-95, moved off 1893-94 by PACK-92, rules only: its calendar, and a start season the loader
+ * {@code fixture.season-pack}: a later season (1899-1900, moved off 1893-94 by PACK-92 and off 1894-95 by PACK-98, rules only: its calendar, and a start season the loader
  * accepts), one club with a ground and eleven men (a squad in the core 1888-89 season, so it is in a new world) and
  * one era event (1893, ball weight). Never shipped: {@code gamedata/core} is untouched.
  */
@@ -18,7 +18,7 @@ public final class ModPacks {
 
     public static final String PACK = "fixture.season-pack";
     public static final String CLUB = "fixture.athletic";
-    public static final String SEASON = "1894-95";
+    public static final String SEASON = "1899-1900";
     public static final String EVENT = "fixture.1893-ball";
 
     private ModPacks() {

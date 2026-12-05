@@ -108,7 +108,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-12-07,blackburn-rovers,bolton-wanderers,3,2,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-05,blackburn-rovers,burnley,1,0,6000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-04,blackburn-rovers,bury,0,2,7000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,blackburn-rovers,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-02-01,blackburn-rovers,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-09-14,blackburn-rovers,nottingham-forest,2,0,6000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-12,blackburn-rovers,preston-north-end,3,0,12000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-25,blackburn-rovers,sheffield-united,1,0,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -124,8 +124,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1896-03-14,bolton-wanderers,preston-north-end,1,0,8814,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-04-03,bolton-wanderers,sheffield-united,4,1,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-12-21,bolton-wanderers,sunderland,1,0,10000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,bolton-wanderers,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,bolton-wanderers,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-01-25,bolton-wanderers,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1895-12-28,bolton-wanderers,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1896-01-04,bolton-wanderers,wolverhampton-wanderers,4,0,7000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-04-13,burnley,blackburn-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1895-96/ClubResults/1895-96.Burnley.html
 1895-10-12,burnley,bolton-wanderers,1,2,4000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -138,7 +138,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1896-01-04,burnley,sheffield-wednesday,2,0,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-11,burnley,west-bromwich-albion,3,0,4000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-02-22,burnley,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1895-96/ClubResults/1895-96.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1895-96/ClubResults/1895-96.Wolves.html
-,bury,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-11-16,bury,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-09-07,bury,bolton-wanderers,0,3,15000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-01,bury,burnley,3,4,8160,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-23,bury,derby-county,1,2,8000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -150,7 +150,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-11-09,bury,sheffield-wednesday,6,1,8000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-02,bury,west-bromwich-albion,3,0,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-02-18,bury,wolverhampton-wanderers,3,0,5376,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-02-15,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-12-26,derby-county,bolton-wanderers,2,1,14210,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-09,derby-county,burnley,5,1,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-19,derby-county,bury,2,1,8000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -175,19 +175,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-11-02,preston-north-end,blackburn-rovers,1,1,12000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-09,preston-north-end,bolton-wanderers,1,0,10000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-19,preston-north-end,burnley,1,1,7000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,preston-north-end,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-01-18,preston-north-end,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1896-03-28,preston-north-end,derby-county,1,0,6000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-25,preston-north-end,everton,1,1,10000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-02-22,preston-north-end,nottingham-forest,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1895-96/ClubResults/1895-96.NottinghamForest.html
 1895-11-30,preston-north-end,sheffield-united,4,3,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-04,preston-north-end,sunderland,4,1,12000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,preston-north-end,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-09-21,preston-north-end,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1896-04-03,preston-north-end,west-bromwich-albion,0,0,6700,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-09-07,preston-north-end,wolverhampton-wanderers,4,3,6000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-03-07,sheffield-united,blackburn-rovers,1,1,8000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-12-30,sheffield-united,bolton-wanderers,1,0,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-03-30,sheffield-united,burnley,1,1,2000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,sheffield-united,bury,8,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-10-26,sheffield-united,bury,8,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-12-21,sheffield-united,derby-county,1,1,7000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-23,sheffield-united,nottingham-forest,2,1,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-09-30,sheffield-united,preston-north-end,2,1,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -209,7 +209,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1896-01-11,sheffield-wednesday,blackburn-rovers,3,0,8000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-02,sheffield-wednesday,bolton-wanderers,1,1,10000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-12-14,sheffield-wednesday,burnley,1,0,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,sheffield-wednesday,bury,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-12-07,sheffield-wednesday,bury,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-12-28,sheffield-wednesday,derby-county,0,4,16000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-30,sheffield-wednesday,nottingham-forest,3,0,6000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-01,sheffield-wednesday,preston-north-end,1,1,9000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
@@ -217,14 +217,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-10-19,sheffield-wednesday,sunderland,3,0,1000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-05,sheffield-wednesday,west-bromwich-albion,5,3,10000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-12,sheffield-wednesday,wolverhampton-wanderers,3,1,9000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,west-bromwich-albion,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-02-08,west-bromwich-albion,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-11-04,west-bromwich-albion,bolton-wanderers,2,3,3500,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-09-07,west-bromwich-albion,burnley,0,2,4000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-03-09,west-bromwich-albion,bury,1,3,4200,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1896-01-18,west-bromwich-albion,derby-county,0,0,12000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-09-28,west-bromwich-albion,nottingham-forest,3,1,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-09-14,west-bromwich-albion,preston-north-end,1,2,5000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
-,west-bromwich-albion,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-12-07,west-bromwich-albion,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1895-12-26,west-bromwich-albion,sunderland,1,1,15124,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-10-26,west-bromwich-albion,sheffield-wednesday,2,3,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html
 1895-11-30,west-bromwich-albion,wolverhampton-wanderers,2,1,3000,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1895-96.html

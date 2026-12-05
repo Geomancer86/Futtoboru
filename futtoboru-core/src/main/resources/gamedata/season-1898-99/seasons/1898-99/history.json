@@ -1,0 +1,126 @@
+[
+  {
+    "id": "history-agm-1898-eighteen-clubs",
+    "kind": "agm",
+    "date": "1898",
+    "clubs": [
+      "stoke",
+      "burnley",
+      "blackburn-rovers",
+      "newcastle-united",
+      "barnsley",
+      "burslem-port-vale",
+      "glossop-north-end",
+      "new-brighton-tower",
+      "darwen",
+      "loughborough"
+    ],
+    "summary": "1898 annual meeting (the entry of the 1898-99 clubs): the Football League replaced the test matches with automatic promotion and relegation (two clubs each way from 1898-99) and both divisions were played with eighteen clubs. First Division: the four test-match clubs all stood in it (Stoke, Burnley, Blackburn Rovers, Newcastle United), 'as the league was expanded by two teams'. Second Division: four new clubs, Barnsley, Burslem Port Vale, Glossop North End and New Brighton Tower; Darwen (15th, 14 points) and Loughborough (16th) were re-elected (City Ground list: Lincoln City 4th election, Darwen 2nd, Loughborough 1st, all 'Pass'; no failures in 1898). The Port Vale page says the 1897-98 FA Cup win over Sheffield United 'won Vale the respect (and votes) they needed to win re-election'.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Second_Division",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place, proposer and vote counts NOT printed on any page read (Wikipedia League/test-match/season pages, the City Ground list); the year is the only printed date. This entry restates, for the 1898-99 pack, the entry history-agm-1898-end-of-test-matches of the 1897-98 file (which carries the date placeholder 1898-05). Core era event league-1898-automatic-promotion carries the parameters; staged events league-1898-eighteen-clubs-blackburn-newcastle and league-1898-second-division-new-clubs."
+  },
+  {
+    "id": "history-league-table-1898-99-first",
+    "kind": "other",
+    "date": "1899",
+    "clubs": [
+      "aston-villa",
+      "liverpool",
+      "burnley",
+      "everton",
+      "notts-county",
+      "blackburn-rovers",
+      "sunderland",
+      "wolverhampton-wanderers",
+      "derby-county",
+      "bury",
+      "nottingham-forest",
+      "stoke",
+      "newcastle-united",
+      "west-bromwich-albion",
+      "preston-north-end",
+      "sheffield-united",
+      "bolton-wanderers",
+      "sheffield-wednesday"
+    ],
+    "summary": "Final 1898-99 First Division table (position, club, points): 1 aston-villa 45; 2 liverpool 43; 3 burnley 39; 4 everton 38; 5 notts-county 37; 6 blackburn-rovers 36; 7 sunderland 36; 8 wolverhampton-wanderers 35; 9 derby-county 35; 10 bury 35; 11 nottingham-forest 33; 12 stoke 33; 13 newcastle-united 30; 14 west-bromwich-albion 30; 15 preston-north-end 29; 16 sheffield-united 29; 17 bolton-wanderers 25; 18 sheffield-wednesday 24. Champions: Aston Villa. Relegated: Bolton Wanderers (17th) and The Wednesday (18th), the first automatic relegation of two clubs; promoted from the Second Division: Manchester City and Glossop North End.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-league-table-1898-99-second",
+    "kind": "other",
+    "date": "1899",
+    "clubs": [
+      "ardwick",
+      "glossop-north-end",
+      "leicester-fosse",
+      "newton-heath",
+      "new-brighton-tower",
+      "walsall",
+      "royal-arsenal",
+      "small-heath",
+      "burslem-port-vale",
+      "grimsby-town",
+      "barnsley",
+      "lincoln-city",
+      "burton-swifts",
+      "gainsborough-trinity",
+      "luton-town",
+      "blackpool",
+      "loughborough",
+      "darwen"
+    ],
+    "summary": "Final 1898-99 Second Division table (position, club, points): 1 ardwick 52; 2 glossop-north-end 46; 3 leicester-fosse 45; 4 newton-heath 43; 5 new-brighton-tower 43; 6 walsall 42; 7 royal-arsenal 41; 8 small-heath 41; 9 burslem-port-vale 39; 10 grimsby-town 35; 11 barnsley 31; 12 lincoln-city 31; 13 burton-swifts 28; 14 gainsborough-trinity 25; 15 luton-town 23; 16 blackpool 20; 17 loughborough 18; 18 darwen 9. Champions: Manchester City. Manchester City and Glossop North End promoted; bottom three: Blackpool (16th) failed re-election, Loughborough (17th) re-elected, Darwen (18th) failed re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-fa-cup-final-1898-99",
+    "date": "1899-04-15",
+    "clubs": [
+      "sheffield-united",
+      "derby-county"
+    ],
+    "summary": "1898-99 FA Cup final: Sheffield United 4-1 Derby County, Crystal Palace, London, 15 April 1899 (3 pm; 73,833; referee A. Scragg). Round 1 proper was Sat 28 Jan 1899 (32 clubs: the 18 First Division clubs, Newton Heath, Woolwich Arsenal, Manchester City and Southampton were exempt from the qualifying rounds), R2 11 Feb, R3 25 Feb, semi-finals 18 Mar.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1899",
+    "kind": "agm",
+    "date": "1899",
+    "clubs": [
+      "blackpool",
+      "darwen",
+      "loughborough",
+      "chesterfield-town",
+      "middlesbrough"
+    ],
+    "summary": "1899 annual meeting: the Second Division's bottom three of 1898-99 faced re-election. Blackpool (16th, 20 points) and Darwen (18th, 9 points) failed re-election and left the League (City Ground list: Blackpool 'Fail', replaced with Chesterfield; Darwen 'Fail', replaced with Middlesbrough); Loughborough (17th, 18 points) were re-elected (their second election, 'Pass'). Chesterfield Town and Middlesbrough were elected, keeping the Second Division at eighteen. The First Division stayed at eighteen: Bolton Wanderers and The Wednesday went down and Manchester City and Glossop North End came up by the table (automatic promotion, two each way).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place and vote counts NOT printed on any page read (Wikipedia 1898-99/1899-1900 League pages, the City Ground re-election list); the year is the only printed date. Staged era event: league-1899-chesterfield-middlesbrough-elected."
+  }
+]

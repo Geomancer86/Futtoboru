@@ -37,7 +37,8 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
-        assertEquals(List.of("core", "season-1889-90", "season-1892-93", "season-1893-94"), data.getPacks()); // START-89, PACK-92
+        assertEquals(List.of("core", "season-1889-90", "season-1892-93", "season-1893-94", "season-1898-99"),
+                data.getPacks()); // START-89, PACK-92, PACK-98
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
         assertEquals(46, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",

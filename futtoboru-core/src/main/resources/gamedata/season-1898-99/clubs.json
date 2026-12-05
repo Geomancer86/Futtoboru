@@ -1,0 +1,292 @@
+[
+  {
+    "id": "ac-viktoria-wien",
+    "name": "Viktoria Wien",
+    "fullName": "Athletik-Club Viktoria Wien",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Minimal record. Runners-up of the 1898-99 Challenge Cup (1-4 to First Vienna, 5 Mar 1899, Jesuitenwiese); beat FC 98 3-1 in the semi-final. Founding year not read."
+  },
+  {
+    "id": "barnsley",
+    "name": "Barnsley",
+    "fullName": "Barnsley Football Club",
+    "founded": 1887,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnsley_F.C."
+    ],
+    "notes": "R-65 minimal record: Wikipedia gives founding 1887 (as Barnsley St Peter's, per the club's history; not checked on a page this batch), Oakwell from 1888, Football League Second Division from 1898 (election part of the four-club expansion, see league-1898-second-division-new-clubs). Votes and date not found."
+  },
+  {
+    "id": "bristol-city",
+    "name": "Bristol City",
+    "fullName": "Bristol City Football Club",
+    "country": "england",
+    "founded": 1894,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "R-63: founded 1894 as Bristol South End; became Bristol City in 1897 on turning professional and joining the Southern League (Division One 1897-98, runners-up with 33 points; runners-up again 1898-99 and 1900-01). Western League winners 1897-98. Amalgamated with Bedminster in 1900 (reported 12 Apr 1900). St John's Lane ground until Ashton Gate in 1904. Left the Southern League for the Football League Second Division in 1901 after winning a ballot (first League match 7 Sep 1901, 2-0 v Blackpool)."
+  },
+  {
+    "id": "chesterfield-town",
+    "name": "Chesterfield Town",
+    "fullName": "Chesterfield Town Football Club",
+    "founded": 1867,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire. R-329: the club page read (see RESEARCH.md): the present Chesterfield FC is described by its infobox as dated 24 April 1919 (council-formed Chesterfield Municipal, Chesterfield FC from December 1920), so it is staged as its own id `chesterfield-fc` and not as a rename of this 1884 Chesterfield Town."
+  },
+  {
+    "id": "fairfield-droylsden",
+    "name": "Fairfield",
+    "country": "england",
+    "founded": 1886,
+    "nicknames": [
+      {
+        "name": "The Reds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fairfield_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fairfield_F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "R-427: Fairfield, a suburb of Droylsden, Greater Manchester (the Wikipedia article 'Fairfield F.C.'; the Lancashire League member list on Wikipedia links its 'Fairfield' to a different title, Fairfield Athletic F.C., so the page of the Droylsden club was read separately and this record rests on the 1892-93 season text: elected to the Lancashire League in 1892, had to seek re-election in 1892-93, rival Gorton Villa tried to have it replaced, the members kept Fairfield). Earliest record of the association club is the 1886-87 season; earlier rugby sides used the name and are not counted. Ground: Gransmoor Road (infobox); 1892 moved to an enclosed ground behind the Gransmoor Hotel, with plans for a 20,000 stadium. Colours: red shirts. No name change printed. RSSSF 1892-93: 10th, 16 pts (34-53)."
+  },
+  {
+    "id": "first-vienna-fc",
+    "name": "First Vienna",
+    "fullName": "First Vienna Football Club 1894",
+    "founded": 1894,
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_Vienna_FC"
+    ],
+    "notes": "Founded 22 Aug 1894 in Dobling, Vienna; oldest club in Austria; colours from Rothschild racing uniforms; first official match 15 Nov 1894, lost 0-4 to the Vienna Cricket and Football Club; triskelion crest by Manx player William Beale; Challenge Cup winner 1899 and 1900. Founders not named on the page."
+  },
+  {
+    "id": "glossop-north-end",
+    "name": "Glossop North End",
+    "fullName": "Glossop North End Association Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glossop_North_End_A.F.C.",
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "notes": "R-65 minimal record: elected to the Football League Second Division in 1898 for 1898-99 with the help of chairman and benefactor Samuel Hill-Wood; played at North Road from 1898 (first League match 3 Sep 1898, 4-1 v Blackburn Rovers). Founding year and earlier league not read this batch."
+  },
+  {
+    "id": "hucknall-st-johns",
+    "name": "Hucknall St John's",
+    "fullName": "Hucknall St John's Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hucknall_St_John%27s_F.C."
+    ],
+    "notes": "R-406 minimal record: a club from Hucknall, Nottinghamshire, ground at Brickyard Lane, Nottinghamshire League; reached round 1 proper of the 1897-98 FA Cup and lost 0-2 to Liverpool. Founding year not printed on the page (infobox '?'), so none is staged."
+  },
+  {
+    "id": "jarrow",
+    "name": "Jarrow",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jarrow_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "kettering",
+    "name": "Kettering",
+    "fullName": "Kettering Football Club",
+    "founded": 1872,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kettering_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Kettering_Town"
+    ],
+    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked. | R-578: The 1925-26 FA Cup page prints Kettering Town (link Kettering_Town); the article prints the club as Kettering Football Club from 1872 and renamed Kettering Town in 1924 on becoming a limited company. The article has no 1925-26 FA Cup text.",
+    "nameHistory": [
+      {
+        "name": "Kettering",
+        "from": 1872,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      },
+      {
+        "name": "Kettering Town",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kilmarnock",
+    "name": "Kilmarnock",
+    "fullName": "Kilmarnock Football Club",
+    "founded": 1869,
+    "country": "scotland",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock_F.C.",
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "Founded 5 January 1869 per the infobox (1868, 1869 and 1872 are all quoted) at Kilmarnock, Ayrshire, by cricket enthusiasts; football began among Academy pupils at Barbadoes Green in autumn 1868 under rugby-like rules, rugby union rules from 1872. Played in the first Scottish Cup tie (v Renton, 1873). Not eligible when the Scottish League formed in 1890; elected in 1895. Black and white stripes 1887-90. Ground 1877-99: Rugby Park near Dundonald Road (rugby-park-1877). Capped men: James Campbell (1891-92), David McPherson and James Orr (1892)."
+  },
+  {
+    "id": "millwall-athletic",
+    "name": "Millwall Athletic",
+    "fullName": "Millwall Athletic Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910. | R-80: North Greenwich 1901-10, then The Den (the-den-1910) from 1910 to 1993."
+  },
+  {
+    "id": "new-brighton-tower",
+    "name": "New Brighton Tower",
+    "fullName": "New Brighton Tower Football Club",
+    "founded": 1896,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Brighton_Tower_F.C.",
+      "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
+    ],
+    "notes": "R-65 minimal record: the works club of the New Brighton Tower company, formed 1896 (Wikipedia), Lancashire League champions 1897-98 in the first season there, elected to the Football League Second Division in 1898; played at the Tower Athletic Ground; resigned in September 1901 over finances (last match 27 April 1901, 1-0 Woolwich Arsenal). Finished fourth in 1900-01."
+  },
+  {
+    "id": "new-brompton",
+    "name": "New Brompton",
+    "fullName": "New Brompton Football Club",
+    "country": "england",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "R-63: forerunner of Gillingham F.C., formed 18 May 1893 (June in the Priestfield page); first match 2 Sep 1893 (5-1 loss to Woolwich Arsenal reserves, about 2,000). Founder member of the Southern League 1894 in Division Two; won it in 1894-95 (11-0-1, 57-10) and beat Swindon Town 5-1 in the test match for Division One. Renamed Gillingham in 1912 (ratified 1913). Priestfield (Athletic Ground) opened 2 Sep 1893.",
+    "nameHistory": [
+      {
+        "name": "New Brompton",
+        "from": 1893,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      },
+      {
+        "name": "Gillingham",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "southampton",
+    "name": "Southampton",
+    "fullName": "Southampton Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southampton_F.C.",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "R-63: founded 21 Nov 1885 as St Mary's Young Men's Association F.C. by members of St Mary's church; St Mary's F.C. from 1887-88; entered the Southern League in 1894 as Southampton St Mary's; 'St Mary's' dropped three years later after the 1896-97 title when the club became a limited company (no exact date). Antelope Ground 1887-1896, County Cricket Ground 1896-98 (rent 200 pounds a year), The Dell from 3 Sep 1898 (4-1 v Brighton United). Southern League champions 1896-97, 1897-98, 1898-99 and 1900-01 (final tables read; the Wikipedia club page is inconsistent about the count). FA Cup finalists 1900 (lost 4-0 to Bury) as a Southern League club."
+  },
+  {
+    "id": "southport-central",
+    "name": "Southport Central",
+    "fullName": "Southport Central Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html",
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read.",
+    "nameHistory": [
+      {
+        "name": "Southport Central",
+        "from": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport Vulcan",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport",
+        "from": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tottenham-hotspur",
+    "name": "Tottenham Hotspur",
+    "fullName": "Tottenham Hotspur Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "notes": "R-63: formed 5 Sep 1882 as Hotspur F.C. by schoolboys led by Bobby Buckle, who also belonged to the Hotspur Cricket Club; renamed Tottenham Hotspur in April 1884. Played on Tottenham Marshes (Park Lane end), then rented a pitch in Northumberland Park from 1888 (17 pounds a year; first game 13 Oct 1888); turned professional 20 Dec 1895; elected to Southern League Division One in summer 1896; limited company 2 Mar 1898; moved to White Hart Lane in 1899 (opened 4 Sep 1899, friendly v Notts County 4-1). Southern League champions 1899-1900 (20-4-4, 44 points). FA Cup winners 1901 (2-2 and 3-1 v Sheffield United): the only non-League club to win the Cup since the Football League began in 1888. | R-80: White Hart Lane (white-hart-lane) from 1899; staged squad 1900-01 already links it."
+  },
+  {
+    "id": "wigan-county",
+    "name": "Wigan County",
+    "fullName": "Wigan County Football Club",
+    "founded": 1897,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_County_F.C."
+    ],
+    "notes": "R-406 minimal record: formed in May 1897 at Wigan, played at Springfield Park, Lancashire League; dissolved 29 June 1900. Reached round 1 proper of the 1897-98 FA Cup (beat Fleetwood Rangers, Hurst Ramblers, Blackburn Park Road, Nelson, then Darwen 4-0 in a 5th qualifying round replay on 15 Dec 1897; lost 0-1 at Manchester City on 29 Jan 1898)."
+  }
+]

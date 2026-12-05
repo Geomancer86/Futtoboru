@@ -461,7 +461,8 @@
       "martin-watkins-stoke-1865",
       "billy-capewell-stoke-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season for stoke in 1901-02 (manager Horace Austerberry; captain Freddie Johnson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4127, https://www.lfchistory.net/games/4111). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season for stoke in 1901-02 (manager Horace Austerberry; captain Freddie Johnson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4127, https://www.lfchistory.net/games/4111). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "burslem-port-vale",
@@ -487,7 +488,8 @@
       "tom-simpson-1865",
       "william-tunstall-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season for burslem-port-vale in 1901-02 (secretary-manager Sam Gleaves. Skipped: W. H. Machin (initials only).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season for burslem-port-vale in 1901-02 (secretary-manager Sam Gleaves. Skipped: W. H. Machin (initials only).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)",
+    "ground": "athletic-ground-cobridge"
   },
   {
     "club": "southampton",
@@ -677,7 +679,8 @@
       "archie-livingstone-1872",
       "john-joyce-1877"
     ],
-    "notes": "R-508: burton-united first (re)entry season 1901-02: men printed with full names and placed at the club in 1901-02 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Archie_Livingstone, https://en.wikipedia.org/wiki/Harry_Ashby_(footballer), https://en.wikipedia.org/wiki/John_Joyce_(footballer), https://en.wikipedia.org/wiki/John_Lewis_(footballer,_born_1881), https://en.wikipedia.org/wiki/Richard_Gray_(footballer), https://en.wikipedia.org/wiki/Tommy_Arkesden, https://query.wikidata.org/ R-524: men placed at burton-united in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4786726)"
+    "notes": "R-508: burton-united first (re)entry season 1901-02: men printed with full names and placed at the club in 1901-02 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Archie_Livingstone, https://en.wikipedia.org/wiki/Harry_Ashby_(footballer), https://en.wikipedia.org/wiki/John_Joyce_(footballer), https://en.wikipedia.org/wiki/John_Lewis_(footballer,_born_1881), https://en.wikipedia.org/wiki/Richard_Gray_(footballer), https://en.wikipedia.org/wiki/Tommy_Arkesden, https://query.wikidata.org/ R-524: men placed at burton-united in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q4786726) Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "doncaster-rovers",
@@ -694,7 +697,8 @@
       "arthur-jones-1865",
       "jack-price-1865"
     ],
-    "notes": "R-508: doncaster-rovers first (re)entry season 1901-02: men printed with full names and placed at the club in 1901-02 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Arthur_Jones_(footballer,_born_1878), https://en.wikipedia.org/wiki/Billy_Langham, https://en.wikipedia.org/wiki/Jack_Price_(footballer,_born_1877), https://en.wikipedia.org/wiki/John_Murphy_(footballer,_born_1872), https://en.wikipedia.org/wiki/Len_Goodson, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://query.wikidata.org/ R-524: men placed at doncaster-rovers in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10553393, https://www.wikidata.org/wiki/Q6114672)"
+    "notes": "R-508: doncaster-rovers first (re)entry season 1901-02: men printed with full names and placed at the club in 1901-02 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Arthur_Jones_(footballer,_born_1878), https://en.wikipedia.org/wiki/Billy_Langham, https://en.wikipedia.org/wiki/Jack_Price_(footballer,_born_1877), https://en.wikipedia.org/wiki/John_Murphy_(footballer,_born_1872), https://en.wikipedia.org/wiki/Len_Goodson, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://query.wikidata.org/ R-524: men placed at doncaster-rovers in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10553393, https://www.wikidata.org/wiki/Q6114672) Ground source: https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+    "ground": "intake-ground-doncaster"
   },
   {
     "club": "blackburn-rovers",
@@ -712,7 +716,8 @@
       "jock-russell-blackburn-rovers-1865",
       "hugh-morgan-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4143, https://www.lfchistory.net/games/4126). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4143, https://www.lfchistory.net/games/4126). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "bolton-wanderers",
@@ -734,7 +739,8 @@
       "laurie-bell-bolton-wanderers-1865",
       "henry-williams-bolton-wanderers-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4131, https://www.lfchistory.net/games/4118). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4131, https://www.lfchistory.net/games/4118). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "bury",
@@ -753,7 +759,8 @@
       "george-ross-1865",
       "willie-wood-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4141, https://www.lfchistory.net/games/4129). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4141, https://www.lfchistory.net/games/4129). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "derby-county",
@@ -773,7 +780,8 @@
       "james-crawford-derby-county-1865",
       "george-davis-1881"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4140, https://www.lfchistory.net/games/4115). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4140, https://www.lfchistory.net/games/4115). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "everton",
@@ -794,7 +802,8 @@
       "dan-boyle-everton-1865",
       "john-proudfoot-everton-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4128, https://www.lfchistory.net/games/4112). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4128, https://www.lfchistory.net/games/4112). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "grimsby-town",
@@ -810,7 +819,8 @@
       "andy-gardner-newcastle-united-1865",
       "alfred-nelmes-grimsby-town-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4142, https://www.lfchistory.net/games/4134). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4142, https://www.lfchistory.net/games/4134). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "newcastle-united",
@@ -832,7 +842,8 @@
       "robert-mccoll-newcastle-united-1865",
       "bob-roberts-newcastle-united-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4135, https://www.lfchistory.net/games/4121). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4135, https://www.lfchistory.net/games/4121). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "nottingham-forest",
@@ -852,7 +863,8 @@
       "sammy-timmins-1865",
       "arthur-capes-1865-2"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4139, https://www.lfchistory.net/games/4124). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4139, https://www.lfchistory.net/games/4124). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "notts-county",
@@ -872,7 +884,8 @@
       "tom-simpson-notts-county-1865",
       "alf-warner-notts-county-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4130, https://www.lfchistory.net/games/4117). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4130, https://www.lfchistory.net/games/4117). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Trent_Bridge https://en.wikipedia.org/wiki/Notts_County_F.C.",
+    "ground": "trent-bridge"
   },
   {
     "club": "sheffield-wednesday",
@@ -890,7 +903,8 @@
       "fred-spiksley-1870",
       "jock-malloch-sheffield-wednesday-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4137, https://www.lfchistory.net/games/4116). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4137, https://www.lfchistory.net/games/4116). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "sunderland",
@@ -908,7 +922,8 @@
       "colin-mclatchie-1865",
       "alf-common-1880"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4125, https://www.lfchistory.net/games/4113). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4125, https://www.lfchistory.net/games/4113). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -925,7 +940,8 @@
       "jack-miller-1865",
       "richmond-guelliam-wolverhampton-wanderers-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4133, https://www.lfchistory.net/games/4120). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4133, https://www.lfchistory.net/games/4120). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "west-bromwich-albion",
@@ -939,7 +955,8 @@
       "james-stevenson-1875",
       "ike-webb-1865"
     ],
-    "notes": "R-524: men placed at west-bromwich-albion in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q19663426, https://www.wikidata.org/wiki/Q4885232, https://www.wikidata.org/wiki/Q4912887, https://www.wikidata.org/wiki/Q5101724, https://www.wikidata.org/wiki/Q5494710, https://www.wikidata.org/wiki/Q5995708, https://www.wikidata.org/wiki/Q6111622, https://www.wikidata.org/wiki/Q8214926)"
+    "notes": "R-524: men placed at west-bromwich-albion in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q19663426, https://www.wikidata.org/wiki/Q4885232, https://www.wikidata.org/wiki/Q4912887, https://www.wikidata.org/wiki/Q5101724, https://www.wikidata.org/wiki/Q5494710, https://www.wikidata.org/wiki/Q5995708, https://www.wikidata.org/wiki/Q6111622, https://www.wikidata.org/wiki/Q8214926) Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "middlesbrough",
@@ -952,12 +969,13 @@
       "peter-turner-1865",
       "frank-piercy-1880"
     ],
-    "notes": "R-524: men placed at middlesbrough in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16066898, https://www.wikidata.org/wiki/Q3436414, https://www.wikidata.org/wiki/Q4668944, https://www.wikidata.org/wiki/Q4756765, https://www.wikidata.org/wiki/Q5489005, https://www.wikidata.org/wiki/Q6223023, https://www.wikidata.org/wiki/Q7177419)"
+    "notes": "R-524: men placed at middlesbrough in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16066898, https://www.wikidata.org/wiki/Q3436414, https://www.wikidata.org/wiki/Q4668944, https://www.wikidata.org/wiki/Q4756765, https://www.wikidata.org/wiki/Q5489005, https://www.wikidata.org/wiki/Q6223023, https://www.wikidata.org/wiki/Q7177419) Ground source: https://en.wikipedia.org/wiki/Middlesbrough_F.C. https://en.wikipedia.org/wiki/Ayresome_Park",
+    "ground": "linthorpe-road-middlesbrough"
   },
   {
     "club": "preston-north-end",
     "players": [
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "peter-mcbride-1877",
       "william-kirby-1882",
       "george-samuel-eccles-1874-preston-north-end",
@@ -969,7 +987,8 @@
       "harry-wilcox-1878",
       "michael-good-1865"
     ],
-    "notes": "R-524: men placed at preston-north-end in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q20744069, https://www.wikidata.org/wiki/Q3415975, https://www.wikidata.org/wiki/Q4932907, https://www.wikidata.org/wiki/Q5544247, https://www.wikidata.org/wiki/Q5544728, https://www.wikidata.org/wiki/Q5673365, https://www.wikidata.org/wiki/Q6212056, https://www.wikidata.org/wiki/Q6212884, https://www.wikidata.org/wiki/Q6830676, https://www.wikidata.org/wiki/Q7175741, https://www.wikidata.org/wiki/Q7345583)"
+    "notes": "R-524: men placed at preston-north-end in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q20744069, https://www.wikidata.org/wiki/Q3415975, https://www.wikidata.org/wiki/Q4932907, https://www.wikidata.org/wiki/Q5544247, https://www.wikidata.org/wiki/Q5544728, https://www.wikidata.org/wiki/Q5673365, https://www.wikidata.org/wiki/Q6212056, https://www.wikidata.org/wiki/Q6212884, https://www.wikidata.org/wiki/Q6830676, https://www.wikidata.org/wiki/Q7175741, https://www.wikidata.org/wiki/Q7345583) Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
@@ -987,7 +1006,8 @@
       "tommy-briercliffe-1865",
       "walter-anderson-1879"
     ],
-    "notes": "R-524: men placed at royal-arsenal in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484358, https://www.wikidata.org/wiki/Q1380045, https://www.wikidata.org/wiki/Q2899411, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q4786666, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7417362, https://www.wikidata.org/wiki/Q7819252, https://www.wikidata.org/wiki/Q7964163, https://www.wikidata.org/wiki/Q8005844)"
+    "notes": "R-524: men placed at royal-arsenal in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10484358, https://www.wikidata.org/wiki/Q1380045, https://www.wikidata.org/wiki/Q2899411, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q4786666, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7417362, https://www.wikidata.org/wiki/Q7819252, https://www.wikidata.org/wiki/Q7964163, https://www.wikidata.org/wiki/Q8005844) Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "lincoln-city",
@@ -1005,7 +1025,8 @@
       "corkie-blow-1865",
       "dennis-odonnell-1865"
     ],
-    "notes": "R-524: men placed at lincoln-city in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10554876, https://www.wikidata.org/wiki/Q10556409, https://www.wikidata.org/wiki/Q10556429, https://www.wikidata.org/wiki/Q10557292, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q15998091, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q5084488, https://www.wikidata.org/wiki/Q5258802, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q7816826, https://www.wikidata.org/wiki/Q8015499)"
+    "notes": "R-524: men placed at lincoln-city in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10554876, https://www.wikidata.org/wiki/Q10556409, https://www.wikidata.org/wiki/Q10556429, https://www.wikidata.org/wiki/Q10557292, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q15998091, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q5084488, https://www.wikidata.org/wiki/Q5258802, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q7816826, https://www.wikidata.org/wiki/Q8015499) Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "glossop-north-end",
@@ -1016,7 +1037,8 @@
       "peter-durber-1863",
       "george-badenoch-1865"
     ],
-    "notes": "R-524: men placed at glossop-north-end in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1028592, https://www.wikidata.org/wiki/Q10484254, https://www.wikidata.org/wiki/Q1608071, https://www.wikidata.org/wiki/Q21997402, https://www.wikidata.org/wiki/Q7173775)"
+    "notes": "R-524: men placed at glossop-north-end in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1028592, https://www.wikidata.org/wiki/Q10484254, https://www.wikidata.org/wiki/Q1608071, https://www.wikidata.org/wiki/Q21997402, https://www.wikidata.org/wiki/Q7173775) Ground source: https://en.wikipedia.org/wiki/North_Road_(Glossop)",
+    "ground": "north-road-glossop"
   },
   {
     "club": "burnley",
@@ -1036,7 +1058,8 @@
       "thomas-howarth-1879",
       "matt-brunton-1865"
     ],
-    "notes": "R-524: men placed at burnley in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10487256, https://www.wikidata.org/wiki/Q10490343, https://www.wikidata.org/wiki/Q4798469, https://www.wikidata.org/wiki/Q5171387, https://www.wikidata.org/wiki/Q5494548, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q5543887, https://www.wikidata.org/wiki/Q6142802, https://www.wikidata.org/wiki/Q6199956, https://www.wikidata.org/wiki/Q6212619, https://www.wikidata.org/wiki/Q6788413, https://www.wikidata.org/wiki/Q7790854, https://www.wikidata.org/wiki/Q7819720, https://www.wikidata.org/wiki/Q8012591)"
+    "notes": "R-524: men placed at burnley in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10487256, https://www.wikidata.org/wiki/Q10490343, https://www.wikidata.org/wiki/Q4798469, https://www.wikidata.org/wiki/Q5171387, https://www.wikidata.org/wiki/Q5494548, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q5543887, https://www.wikidata.org/wiki/Q6142802, https://www.wikidata.org/wiki/Q6199956, https://www.wikidata.org/wiki/Q6212619, https://www.wikidata.org/wiki/Q6788413, https://www.wikidata.org/wiki/Q7790854, https://www.wikidata.org/wiki/Q7819720, https://www.wikidata.org/wiki/Q8012591) Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "barnsley",
@@ -1050,7 +1073,8 @@
       "paddy-travers-1883",
       "ned-lake-1865"
     ],
-    "notes": "R-524: men placed at barnsley in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10455114, https://www.wikidata.org/wiki/Q16029349, https://www.wikidata.org/wiki/Q4889992, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5532216, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q7123638, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php)"
+    "notes": "R-524: men placed at barnsley in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10455114, https://www.wikidata.org/wiki/Q16029349, https://www.wikidata.org/wiki/Q4889992, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5532216, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q7123638, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php) Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "blackpool",
@@ -1064,7 +1088,8 @@
       "jack-foster-1877",
       "william-anderton-1865"
     ],
-    "notes": "R-524: men placed at blackpool in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10404804, https://www.wikidata.org/wiki/Q1362212, https://www.wikidata.org/wiki/Q4931837, https://www.wikidata.org/wiki/Q6111279, https://www.wikidata.org/wiki/Q6112564, https://www.wikidata.org/wiki/Q6114523, https://www.wikidata.org/wiki/Q6115058, https://www.wikidata.org/wiki/Q8004422)"
+    "notes": "R-524: men placed at blackpool in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10404804, https://www.wikidata.org/wiki/Q1362212, https://www.wikidata.org/wiki/Q4931837, https://www.wikidata.org/wiki/Q6111279, https://www.wikidata.org/wiki/Q6112564, https://www.wikidata.org/wiki/Q6114523, https://www.wikidata.org/wiki/Q6115058, https://www.wikidata.org/wiki/Q8004422) Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "leicester-fosse",
@@ -1077,7 +1102,8 @@
       "charles-webb-1865",
       "charlie-richards-1875"
     ],
-    "notes": "R-524: men placed at leicester-fosse in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10481180, https://www.wikidata.org/wiki/Q4895030, https://www.wikidata.org/wiki/Q5083408, https://www.wikidata.org/wiki/Q5085457, https://www.wikidata.org/wiki/Q5544994, https://www.wikidata.org/wiki/Q6207346, https://www.wikidata.org/wiki/Q7787040)"
+    "notes": "R-524: men placed at leicester-fosse in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10481180, https://www.wikidata.org/wiki/Q4895030, https://www.wikidata.org/wiki/Q5083408, https://www.wikidata.org/wiki/Q5085457, https://www.wikidata.org/wiki/Q5544994, https://www.wikidata.org/wiki/Q6207346, https://www.wikidata.org/wiki/Q7787040) Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "newton-heath",
@@ -1092,7 +1118,8 @@
       "john-banks-1875",
       "vince-hayes-1865"
     ],
-    "notes": "R-524: men placed at newton-heath in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q387620, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q4913237, https://www.wikidata.org/wiki/Q558319, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q6220553, https://www.wikidata.org/wiki/Q8013397, https://www.wikidata.org/wiki/Q8018549)"
+    "notes": "R-524: men placed at newton-heath in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q387620, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q4913237, https://www.wikidata.org/wiki/Q558319, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q6220553, https://www.wikidata.org/wiki/Q8013397, https://www.wikidata.org/wiki/Q8018549) Ground source: https://en.wikipedia.org/wiki/Bank_Street_(stadium)",
+    "ground": "bank-street-clayton"
   },
   {
     "club": "chesterfield-town",
@@ -1100,7 +1127,8 @@
       "isaac-tomlinson-1865",
       "harry-thorpe-1880"
     ],
-    "notes": "R-524: men placed at chesterfield-town in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10507420, https://www.wikidata.org/wiki/Q6077221)"
+    "notes": "R-524: men placed at chesterfield-town in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10507420, https://www.wikidata.org/wiki/Q6077221) Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+    "ground": "saltergate"
   },
   {
     "club": "stockport-county",
@@ -1113,7 +1141,8 @@
       "smart-arridge-1872",
       "joe-foster-1865"
     ],
-    "notes": "R-524: men placed at stockport-county in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15220497, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q278058, https://www.wikidata.org/wiki/Q2865387, https://www.wikidata.org/wiki/Q4913246, https://www.wikidata.org/wiki/Q7543934, https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php)"
+    "notes": "R-524: men placed at stockport-county in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15220497, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q278058, https://www.wikidata.org/wiki/Q2865387, https://www.wikidata.org/wiki/Q4913246, https://www.wikidata.org/wiki/Q7543934, https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php) Ground source: https://en.wikipedia.org/wiki/Stockport_County_F.C.",
+    "ground": "green-lane-heaton-norris"
   },
   {
     "club": "gainsborough-trinity",
@@ -1125,6 +1154,7 @@
       "james-reid-1865-3",
       "jim-bagshaw-1865"
     ],
-    "notes": "R-524: men placed at gainsborough-trinity in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q5085049, https://www.wikidata.org/wiki/Q516868, https://www.wikidata.org/wiki/Q6141948, https://www.wikidata.org/wiki/Q7087885, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php)"
+    "notes": "R-524: men placed at gainsborough-trinity in 1901-02 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q5085049, https://www.wikidata.org/wiki/Q516868, https://www.wikidata.org/wiki/Q6141948, https://www.wikidata.org/wiki/Q7087885, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php) Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   }
 ]

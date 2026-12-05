@@ -262,6 +262,16 @@ public class NewCareerScreen implements Screen {
             }
         }
         choices.countries(selected);
+        // PACK-98: the career starts in the season's own country (England for 1898-99), not the first one with clubs
+        // in data order (the 1898 Vienna clubs made Austria the default)
+        if (season != null && season.getCountries() != null) {
+            for (Country own : season.getCountries()) {
+                if (own != null && selected.contains(own)) {
+                    choices.startingCountry(own);
+                    break;
+                }
+            }
+        }
         fitClub();
     }
 

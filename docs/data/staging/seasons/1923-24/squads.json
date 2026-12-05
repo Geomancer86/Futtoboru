@@ -342,7 +342,8 @@
       "benjamin-baker-chelsea-1865",
       "alfred-bower-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "blackburn-rovers",
@@ -360,7 +361,8 @@
       "george-ritchie-1904",
       "jack-roscamp-1901"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "tottenham-hotspur",
@@ -389,7 +391,8 @@
       "sammy-brooks-1890",
       "sid-white-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "sheffield-united",
@@ -406,7 +409,8 @@
       "billy-gillespie-1891",
       "george-bromage-sheffield-united-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "sunderland",
@@ -427,7 +431,8 @@
       "john-paterson-1896",
       "michael-gilhooley-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "west-ham-united",
@@ -446,7 +451,8 @@
       "sid-bishop-west-ham-united-1865",
       "frank-richardson-west-ham-united-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground",
+    "ground": "boleyn-ground-upton-park"
   },
   {
     "club": "bolton-wanderers",
@@ -463,7 +469,8 @@
       "ted-vizard-bolton-wanderers-1865",
       "jimmy-seddon-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "middlesbrough",
@@ -484,7 +491,8 @@
       "charlie-slade-1891",
       "george-carr-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Ayresome_Park",
+    "ground": "ayresome-park"
   },
   {
     "club": "preston-north-end",
@@ -499,7 +507,8 @@
       "jimmy-ferris-preston-north-end-1865",
       "george-harrison-preston-north-end-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "burnley",
@@ -516,7 +525,8 @@
       "george-waterfield-1901",
       "walter-weaver-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "nottingham-forest",
@@ -537,7 +547,8 @@
       "joe-mills-nottingham-forest-1865",
       "walter-tinsley-nottingham-forest-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "royal-arsenal",
@@ -557,7 +568,8 @@
       "andy-neil-royal-arsenal-1865",
       "andy-kennedy-1897"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium",
+    "ground": "highbury"
   },
   {
     "club": "southampton",
@@ -589,7 +601,8 @@
       "michael-keeping-1902",
       "ted-hough-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton",
+    "ground": "the-dell-southampton"
   },
   {
     "club": "notts-county",
@@ -611,7 +624,8 @@
       "jack-wren-notts-county-1865",
       "harold-hill-notts-county-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "everton",
@@ -628,7 +642,8 @@
       "fred-forbes-1894",
       "neil-mcbain-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "west-bromwich-albion",
@@ -652,7 +667,8 @@
       "stan-davies-west-bromwich-albion-1865",
       "arthur-fitton-west-bromwich-albion-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "small-heath",
@@ -673,7 +689,8 @@
       "moses-lane-small-heath-1865",
       "wally-clark-small-heath-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+    "ground": "st-andrews-birmingham"
   },
   {
     "club": "ardwick",
@@ -697,7 +714,8 @@
       "billy-murphy-ardwick-1865",
       "james-mitchell-ardwick-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm ; https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/Maine_Road",
+    "ground": "maine-road"
   },
   {
     "club": "liverpool",
@@ -721,7 +739,8 @@
       "archie-rawlings-liverpool-1865",
       "danny-shone-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read) Ground source: https://en.wikipedia.org/wiki/Anfield",
+    "ground": "anfield"
   },
   {
     "club": "blackpool",
@@ -743,7 +762,8 @@
       "matt-barrass-1899",
       "maurice-wellock-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "bury",
@@ -758,7 +778,8 @@
       "stan-woodhouse-1899",
       "tom-bradshaw-1904"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "derby-county",
@@ -770,7 +791,8 @@
       "randolph-galloway-1896",
       "tommy-crilly-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "leeds-united",
@@ -787,7 +809,8 @@
       "len-baker-1897",
       "percy-whipp-1893"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "stoke",
@@ -819,7 +842,8 @@
       "tommy-broad-1887",
       "vic-rouse-1897"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "brentford",
@@ -845,7 +869,8 @@
       "tom-garnish-1900",
       "william-young-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Griffin_Park",
+    "ground": "griffin-park"
   },
   {
     "club": "charlton-athletic",
@@ -860,7 +885,8 @@
       "freddy-wood-1889",
       "george-armitage-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/The_Valley_(London)",
+    "ground": "the-valley-charlton"
   },
   {
     "club": "exeter-city",
@@ -872,7 +898,8 @@
       "tommy-gallogley-1890",
       "wilfred-lievesley-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)",
+    "ground": "st-james-park-exeter"
   },
   {
     "club": "new-brompton",
@@ -888,7 +915,8 @@
       "wally-barnard-1898",
       "wally-battiste-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium",
+    "ground": "priestfield-new-brompton"
   },
   {
     "club": "merthyr-town",
@@ -898,7 +926,8 @@
       "ernest-turner-1898",
       "evan-abraham-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Penydarren_Park",
+    "ground": "penydarren-park"
   },
   {
     "club": "newport-county",
@@ -909,7 +938,8 @@
       "percival-whitton-1892",
       "tom-white-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Somerton_Park",
+    "ground": "somerton-park"
   },
   {
     "club": "norwich-city",
@@ -929,7 +959,8 @@
       "charles-dennington-norwich-city-1865",
       "james-jackson-norwich-city-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+    "ground": "the-nest-norwich"
   },
   {
     "club": "aberdare-athletic",
@@ -939,7 +970,8 @@
       "joe-duckworth-1898",
       "percy-brooke-1893"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare) https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C. https://en.wikipedia.org/wiki/Aberdare",
+    "ground": "athletic-ground-aberdare"
   },
   {
     "club": "bristol-city",
@@ -960,7 +992,8 @@
       "johnny-paul-1904",
       "laurie-banfield-1889"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "queens-park-rangers",
@@ -972,7 +1005,8 @@
       "william-chalmers-1907",
       "william-waller-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Loftus_Road",
+    "ground": "loftus-road"
   },
   {
     "club": "reading",
@@ -983,7 +1017,8 @@
       "sam-jennings-1898",
       "ted-thorpe-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Reading_F.C.",
+    "ground": "elm-park-reading"
   },
   {
     "club": "southend-united",
@@ -996,7 +1031,8 @@
       "jimmy-maidment-1901",
       "tom-sayles-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Kursaal_(amusement_park) https://en.wikipedia.org/wiki/Southend_United_F.C. https://en.wikipedia.org/wiki/Southend_Stadium",
+    "ground": "the-kursaal-southend"
   },
   {
     "club": "watford",
@@ -1010,7 +1046,8 @@
       "jimmy-stephenson-1894",
       "vincent-white-1897"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Vicarage_Road",
+    "ground": "vicarage-road"
   },
   {
     "club": "barnsley",
@@ -1024,7 +1061,8 @@
       "joe-halliwell-1892",
       "john-hammerton-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "clapton-orient",
@@ -1038,7 +1076,8 @@
       "joe-nicholson-1898",
       "owen-williams-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "oldham-athletic",
@@ -1051,7 +1090,8 @@
       "reg-watson-1900",
       "sam-wynne-1897"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "sheffield-wednesday",
@@ -1070,7 +1110,8 @@
       "sid-binks-1899",
       "teddy-davison-1887"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "stockport-county",
@@ -1084,7 +1125,8 @@
       "tommy-meads-1900",
       "wilf-woodcock-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "bradford-city",
@@ -1108,7 +1150,8 @@
       "samuel-cheetham-1896",
       "ted-braithwaite-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "coventry-city",
@@ -1120,7 +1163,8 @@
       "jerry-best-coventry-city-1865",
       "fred-herbert-coventry-city-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "crystal-palace",
@@ -1137,7 +1181,8 @@
       "jack-alderson-1891",
       "jimmy-hamilton-1904"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "ground": "the-nest-croydon"
   },
   {
     "club": "fulham",
@@ -1156,7 +1201,8 @@
       "joe-edelston-1897",
       "peter-gavigan-1897"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "hull-city",
@@ -1169,7 +1215,8 @@
       "matt-bell-hull-city-1865",
       "tommy-bleakley-hull-city-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "burslem-port-vale",
@@ -1198,7 +1245,8 @@
       "wilf-kirkham-1901",
       "william-newton-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+    "ground": "old-recreation-ground-hanley"
   },
   {
     "club": "leicester-fosse",
@@ -1215,7 +1263,8 @@
       "johnny-duncan-1896",
       "mick-o-brien-1893"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "newton-heath",
@@ -1238,7 +1287,8 @@
       "syd-tyler-1904",
       "william-sarvis-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Old_Trafford",
+    "ground": "old-trafford"
   },
   {
     "club": "nelson",
@@ -1269,7 +1319,8 @@
       "teddy-roseboom-1896",
       "william-lammus-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Seedhill_Football_Ground",
+    "ground": "seedhill"
   },
   {
     "club": "portsmouth",
@@ -1280,7 +1331,8 @@
       "joe-davison-1897",
       "willie-haines-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Fratton_Park",
+    "ground": "fratton-park"
   },
   {
     "club": "south-shields",
@@ -1289,7 +1341,8 @@
       "ernie-simms-1891",
       "jim-metcalfe-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Horsley_Hill",
+    "ground": "horsley-hill"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1305,7 +1358,8 @@
       "tom-phillipson-1898",
       "val-gregory-1888"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "chesterfield-fc",
@@ -1323,7 +1377,8 @@
       "william-shaw-1897",
       "willis-edwards-1903"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "darlington",
@@ -1344,7 +1399,8 @@
       "tommy-winship-1890",
       "walter-creasor-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Feethams",
+    "ground": "feethams"
   },
   {
     "club": "doncaster-rovers",
@@ -1356,7 +1412,8 @@
       "sam-cowan-1901",
       "tom-keetley-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)",
+    "ground": "belle-vue-doncaster"
   },
   {
     "club": "grimsby-town",
@@ -1370,7 +1427,8 @@
       "frank-mckenna-grimsby-town-1865",
       "billy-marshall-grimsby-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "rochdale",
@@ -1383,7 +1441,8 @@
       "jimmy-bissett-1898",
       "joe-clark-1890"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Spotland_Stadium",
+    "ground": "spotland"
   },
   {
     "club": "rotherham-county",
@@ -1392,7 +1451,8 @@
       "joe-scott-1900",
       "joey-williams-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "accrington-stanley",
@@ -1402,7 +1462,8 @@
       "james-donnelly-1899",
       "robert-duffus-1891"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Peel_Park_(Accrington)",
+    "ground": "peel-park-accrington"
   },
   {
     "club": "halifax-town",
@@ -1417,7 +1478,8 @@
       "james-moore-1891",
       "percy-oldacre-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/The_Shay",
+    "ground": "the-shay"
   },
   {
     "club": "lincoln-city",
@@ -1435,7 +1497,8 @@
       "jim-mackey-1897",
       "levy-thorpe-1889"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "tranmere-rovers",
@@ -1449,7 +1512,8 @@
       "stan-sayer-1895",
       "tom-stuart-1893"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Prenton_Park",
+    "ground": "prenton-park"
   },
   {
     "club": "walsall",
@@ -1461,7 +1525,8 @@
       "lewis-bedford-1899",
       "teddy-groves-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall"
   },
   {
     "club": "wrexham",
@@ -1480,7 +1545,8 @@
       "george-savage-wrexham-1865",
       "dick-finnigan-wrexham-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Racecourse_Ground",
+    "ground": "racecourse-ground-wrexham"
   },
   {
     "club": "ashington",
@@ -1494,7 +1560,8 @@
       "tommy-griffiths-1902",
       "william-relph-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Ashington_A.F.C.",
+    "ground": "portland-park-ashington"
   },
   {
     "club": "barrow",
@@ -1504,7 +1571,8 @@
       "jim-sullivan-1904",
       "norman-wharton-1903"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Holker_Street",
+    "ground": "holker-street"
   },
   {
     "club": "bradford-park-avenue",
@@ -1516,7 +1584,8 @@
       "harry-peel-1900",
       "jonah-wilcox-1894"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "crewe-alexandra",
@@ -1530,7 +1599,8 @@
       "john-carruthers-1900",
       "laurence-lunn-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Gresty_Road",
+    "ground": "gresty-road"
   },
   {
     "club": "durham-city",
@@ -1541,7 +1611,8 @@
       "joe-robson-1899",
       "lewis-botto-1898"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Holiday_Park,_Durham https://en.wikipedia.org/wiki/Durham_City_A.F.C.",
+    "ground": "holiday-park-durham"
   },
   {
     "club": "hartlepools-united",
@@ -1550,7 +1621,8 @@
       "charlie-dixon-1891",
       "percy-sutcliffe-1889"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)",
+    "ground": "victoria-ground-hartlepool"
   },
   {
     "club": "new-brighton",
@@ -1562,7 +1634,8 @@
       "samuel-challinor-1890",
       "teddy-glover-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Sandheys_Park",
+    "ground": "sandheys-park"
   },
   {
     "club": "southport-central",
@@ -1570,7 +1643,8 @@
       "billy-clarkson-1891",
       "joe-bainbridge-1888"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Haig_Avenue",
+    "ground": "haig-avenue"
   },
   {
     "club": "wigan-borough",
@@ -1585,7 +1659,8 @@
       "peter-cowper-1902",
       "sam-currie-1889"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Springfield_Park_(Wigan)",
+    "ground": "springfield-park-wigan"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -1603,7 +1678,8 @@
       "reg-smith-brighton-and-hove-albion-1865",
       "jack-thompson-brighton-and-hove-albion-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground",
+    "ground": "goldstone-ground"
   },
   {
     "club": "bristol-rovers",
@@ -1619,7 +1695,8 @@
       "jimmy-walton-1904",
       "wilf-phillips-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium",
+    "ground": "eastville-stadium-bristol"
   },
   {
     "club": "luton-town",
@@ -1635,7 +1712,8 @@
       "bob-graham-luton-town-1865",
       "bill-jennings-luton-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road",
+    "ground": "kenilworth-road"
   },
   {
     "club": "millwall-athletic",
@@ -1647,7 +1725,8 @@
       "leonard-graham-1901",
       "richard-hill-1893"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/The_Den",
+    "ground": "the-den-1910"
   },
   {
     "club": "northampton-town",
@@ -1664,7 +1743,8 @@
       "thomas-jeffs-northampton-town-1865",
       "frank-brett-northampton-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+    "ground": "county-ground-northampton"
   },
   {
     "club": "plymouth-argyle",
@@ -1684,7 +1764,8 @@
       "patsy-corcoran-1893",
       "percy-cherrett-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Home_Park",
+    "ground": "home-park-plymouth"
   },
   {
     "club": "swansea-town",
@@ -1699,7 +1780,8 @@
       "wilfred-milne-1899",
       "willie-davies-1900"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Vetch_Field",
+    "ground": "vetch-field"
   },
   {
     "club": "swindon-town",
@@ -1717,6 +1799,7 @@
       "jack-johnson-swindon-town-1865",
       "billy-wareing-swindon-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)",
+    "ground": "county-ground-swindon"
   }
 ]

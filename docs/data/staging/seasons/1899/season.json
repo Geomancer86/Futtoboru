@@ -1,0 +1,59 @@
+{
+  "id": "1899",
+  "name": "1899 Season",
+  "description": "Staged pack for the 1899 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1899-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1899.html",
+    "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1899",
+      "competition": "argentine-primera-division",
+      "name": "1899 Argentine Association Football League",
+      "participants": [
+        "belgrano-athletic-club",
+        "lobos-athletic-club",
+        "lomas-athletic",
+        "lanus-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1899.html",
+        "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Four clubs as printed by RSSSF (Belgrano Athletic, Lobos, Lomas Athletic, Lanus Athletic) and en Wikipedia; RSSSF heading 'The Argentine Association Football League, 1899 Championship Cup'. Format: each club six matches; 14 May to 9 September. Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). RSSSF prints forfeits on 16 June (Lobos awarded v Lanus), 6 August (Lomas awarded v Lanus) and 15 August (Lomas v Lobos; en Wikipedia says it was awarded to Lobos). en Wikipedia: Palermo Athletic, United Banks and Banfield left the Association, reducing the league to four; Banfield registered with the new Segunda Division. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-14",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1899.html",
+          "notes": "First match printed 14 May 1899. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-09",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1899.html",
+          "notes": "First match printed 14 May 1899 and last 9 September 1899 (RSSSF and en Wikipedia). Weekday is the calendar day of the date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1899.html",
+          "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1899, every month in the start year (inverted)."
+    }
+  ]
+}

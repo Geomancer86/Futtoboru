@@ -897,7 +897,8 @@
       "percy-smith-1880",
       "johnny-orr-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3845, https://www.lfchistory.net/games/3866"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3845, https://www.lfchistory.net/games/3866 Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "nottingham-forest",
@@ -916,7 +917,8 @@
       "joe-mercer-1889",
       "tom-marrison-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3846, https://www.lfchistory.net/games/3867"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3846, https://www.lfchistory.net/games/3867 Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "sheffield-united",
@@ -936,7 +938,8 @@
       "wally-hardinge-1886",
       "billy-peake-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3847, https://www.lfchistory.net/games/3860"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3847, https://www.lfchistory.net/games/3860 Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "everton",
@@ -954,7 +957,8 @@
       "william-stevenson-1865",
       "george-beare-1885"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3849, https://www.lfchistory.net/games/3863"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3849, https://www.lfchistory.net/games/3863 Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "sheffield-wednesday",
@@ -972,7 +976,8 @@
       "walter-holbem-sheffield-wednesday-1865",
       "mann-paterson-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3850, https://www.lfchistory.net/games/3869"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3850, https://www.lfchistory.net/games/3869 Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "bristol-city",
@@ -992,7 +997,8 @@
       "alec-logan-bristol-city-1865",
       "ernie-gadsby-bristol-city-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3851, https://www.lfchistory.net/games/3870"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3851, https://www.lfchistory.net/games/3870 Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "tottenham-hotspur",
@@ -1011,7 +1017,8 @@
       "frank-bentley-1865",
       "john-mctavish-1885"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3853, https://www.lfchistory.net/games/3872"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3853, https://www.lfchistory.net/games/3872 Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "middlesbrough",
@@ -1031,7 +1038,8 @@
       "samuel-cail-1865",
       "william-davidson-middlesbrough-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3854, https://www.lfchistory.net/games/3873"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3854, https://www.lfchistory.net/games/3873 Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium",
+    "ground": "ayresome-park"
   },
   {
     "club": "preston-north-end",
@@ -1051,7 +1059,8 @@
       "jack-hall-preston-north-end-1865",
       "herbert-danson-preston-north-end-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3855, https://www.lfchistory.net/games/3874"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3855, https://www.lfchistory.net/games/3874 Ground source: https://en.wikipedia.org/wiki/Deepdale_(stadium)",
+    "ground": "deepdale"
   },
   {
     "club": "notts-county",
@@ -1071,7 +1080,8 @@
       "jerry-dean-notts-county-1865",
       "jimmy-cantrell-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3856, https://www.lfchistory.net/games/3875"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3856, https://www.lfchistory.net/games/3875 Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "oldham-athletic",
@@ -1089,7 +1099,8 @@
       "david-walders-1865",
       "evan-jones-oldham-athletic-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3858, https://www.lfchistory.net/games/3877"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3858, https://www.lfchistory.net/games/3877 Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "bury",
@@ -1110,7 +1121,8 @@
       "alex-birnie-1865",
       "chris-duffy-1884"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3859, https://www.lfchistory.net/games/3879"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3859, https://www.lfchistory.net/games/3879 Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "sunderland",
@@ -1132,7 +1144,8 @@
       "ernest-hodkin-1890",
       "dick-healey-1889"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3862, https://www.lfchistory.net/games/3865 R-549: men a fetched page places at this club in 1910-11 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3862, https://www.lfchistory.net/games/3865 R-549: men a fetched page places at this club in 1910-11 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "royal-arsenal",
@@ -1154,7 +1167,8 @@
       "david-neave-1865",
       "frederick-calvert-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3878, https://www.lfchistory.net/games/3880"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3878, https://www.lfchistory.net/games/3880 Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "derby-county",
@@ -1172,7 +1186,8 @@
       "ted-garry-1885",
       "steve-bloomer-1874"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "barnsley",
@@ -1191,7 +1206,8 @@
       "harry-taylor-barnsley-1865",
       "george-lillycrop-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "leicester-fosse",
@@ -1210,7 +1226,8 @@
       "freddie-osborn-1865",
       "shirley-hubbard-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1230,7 +1247,8 @@
       "billy-harrison-1886",
       "harry-jones-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "bolton-wanderers",
@@ -1253,7 +1271,8 @@
       "tommy-barber-1888",
       "ted-vizard-1889"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "clapton-orient",
@@ -1271,7 +1290,8 @@
       "joe-dix-1865",
       "bob-dalrymple-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "blackpool",
@@ -1288,7 +1308,8 @@
       "arthur-evans-1865",
       "george-shaw-blackpool-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "glossop-north-end",
@@ -1306,7 +1327,8 @@
       "william-berwick-1865",
       "joe-hodgkinson-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   },
   {
     "club": "lincoln-city",
@@ -1326,7 +1348,8 @@
       "william-clarke-1865",
       "george-barrell-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Sincil_Bank",
+    "ground": "sincil-bank"
   },
   {
     "club": "west-bromwich-albion",
@@ -1343,7 +1366,8 @@
       "amos-lloyd-1865",
       "billy-thompson-west-bromwich-albion-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "hull-city",
@@ -1363,7 +1387,8 @@
       "edwin-smith-1865",
       "ned-neve-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "fulham",
@@ -1381,7 +1406,8 @@
       "alf-marshall-1865",
       "bobby-burns-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "bradford-park-avenue",
@@ -1400,7 +1426,8 @@
       "jack-scott-bradford-park-avenue-1865",
       "bobby-simpson-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "burnley",
@@ -1421,7 +1448,8 @@
       "bert-freeman-1885",
       "tommy-mayson-1886"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "gainsborough-trinity",
@@ -1438,7 +1466,8 @@
       "george-verrill-1865",
       "john-foxall-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "leeds-city",
@@ -1456,7 +1485,8 @@
       "john-harkins-1865",
       "tommy-mulholland-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "stockport-county",
@@ -1475,7 +1505,8 @@
       "david-melville-stockport-county-1865",
       "jimmy-lomax-1865"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "chesterfield-town",

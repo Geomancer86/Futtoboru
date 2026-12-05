@@ -189,7 +189,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1896-10-31,sheffield-united,derby-county,2,2,8000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html
 1897-01-01,sheffield-united,everton,1,2,14000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html
 1897-02-20,sheffield-united,nottingham-forest,0,3,7000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html
-,sheffield-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+1896-12-12,sheffield-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1896-09-19,sheffield-united,sunderland,3,0,10000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html
 1896-12-26,sheffield-united,sheffield-wednesday,2,0,25000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html
 1896-12-05,sheffield-united,west-bromwich-albion,0,1,6000,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://stevesfootballstats.uk/football_league_division_one_1896-97.html

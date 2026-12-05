@@ -1,0 +1,630 @@
+[
+  {
+    "season": "1899-1900",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road_(Glossop)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Glossop North End tenant 1898 to 1955 infobox."
+  },
+  {
+    "season": "1899-1900",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened 2 September 1899, tenant Sheffield Wednesday (1899-present); first match 2 Sep 1899."
+  },
+  {
+    "season": "1899-1900",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Bolton Wanderers (1895-1997) infobox; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1899-1900",
+    "club": "newton-heath",
+    "ground": "bank-street-clayton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): infobox tenant Manchester United (1893-1910; known as Newton Heath, 1893-1902)."
+  },
+  {
+    "season": "1899-1900",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Leicester City FC (1891-2002) infobox; club then named Leicester Fosse."
+  },
+  {
+    "season": "1899-1900",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): navbox prints Blundell Park (1899-present); Grimsby still there; history: moved in summer 1899."
+  },
+  {
+    "season": "1899-1900",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Saltergate page: Opened 1871, \"in use from 1871 until the club's relocation in July 2010\"; club page (R-762): the club's ground from 1871, paid full rent from 1894."
+  },
+  {
+    "season": "1899-1900",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Royal/Woolwich Arsenal (1888-1890, 1893-1913) infobox."
+  },
+  {
+    "season": "1899-1900",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1899-1900",
+    "club": "new-brighton-tower",
+    "ground": "tower-athletic-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): New Brighton Tower (1897-1901) infobox."
+  },
+  {
+    "season": "1899-1900",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Walsall F.C. (1896-1990) infobox; lead \"from 1896 until 1990\"."
+  },
+  {
+    "season": "1899-1900",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): tenant Gainsborough Trinity (1884-) no end year, \"moved to the ground in 1884\"; club still there."
+  },
+  {
+    "season": "1899-1900",
+    "club": "middlesbrough",
+    "ground": "linthorpe-road-middlesbrough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Middlesbrough F.C. page: \"They moved into the Linthorpe Road ground in 1882\"; cricket club left 1893-94 so the club became sole users; \"In 1903, the club moved to Ayresome Park\". Ayresome Park page: home \"from its construction in time for the 1903-04 season\", previously Linthorpe Road West cricket ground. Range 1882-1903 as two printed events, not a printed range."
+  },
+  {
+    "season": "1899-1900",
+    "club": "burton-swifts",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox tenants Burton Swifts (1890-1901), Burton United (1901-1910); Opened 1890."
+  },
+  {
+    "season": "1899-1900",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1899-1900",
+    "club": "luton-town",
+    "ground": "dunstable-road-luton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Dunstable Road (1897-1905); club left when the site was sold in 1905."
+  },
+  {
+    "season": "1899-1900",
+    "club": "loughborough",
+    "ground": "athletic-ground-loughborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough)",
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): \"the home ground of Loughborough F.C. between 1886 and 1900\"."
+  },
+  {
+    "season": "1900-01",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): navbox prints Blundell Park (1899-present); Grimsby still there; history: moved in summer 1899."
+  },
+  {
+    "season": "1900-01",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Burnley F.C. (1883-present) infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "new-brighton-tower",
+    "ground": "tower-athletic-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): New Brighton Tower (1897-1901) infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road_(Glossop)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Glossop North End tenant 1898 to 1955 infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "middlesbrough",
+    "ground": "linthorpe-road-middlesbrough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Middlesbrough F.C. page: \"They moved into the Linthorpe Road ground in 1882\"; cricket club left 1893-94 so the club became sole users; \"In 1903, the club moved to Ayresome Park\". Ayresome Park page: home \"from its construction in time for the 1903-04 season\", previously Linthorpe Road West cricket ground. Range 1882-1903 as two printed events, not a printed range."
+  },
+  {
+    "season": "1900-01",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Royal/Woolwich Arsenal (1888-1890, 1893-1913) infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "newton-heath",
+    "ground": "bank-street-clayton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): infobox tenant Manchester United (1893-1910; known as Newton Heath, 1893-1902)."
+  },
+  {
+    "season": "1900-01",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Leicester City FC (1891-2002) infobox; club then named Leicester Fosse."
+  },
+  {
+    "season": "1900-01",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): tenant Gainsborough Trinity (1884-) no end year, \"moved to the ground in 1884\"; club still there."
+  },
+  {
+    "season": "1900-01",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Saltergate page: Opened 1871, \"in use from 1871 until the club's relocation in July 2010\"; club page (R-762): the club's ground from 1871, paid full rent from 1894."
+  },
+  {
+    "season": "1900-01",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1900-01",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Walsall F.C. (1896-1990) infobox; lead \"from 1896 until 1990\"."
+  },
+  {
+    "season": "1900-01",
+    "club": "stockport-county",
+    "ground": "green-lane-heaton-norris",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Club page: \"Rovers moved to Green Lane in 1889\"; \"The club played at Green Lane for its first two seasons in the Football League\" (1900-01, 1901-02); \"By 1902 ... moved to Edgeley Park\". Range 1889-1902."
+  },
+  {
+    "season": "1900-01",
+    "club": "burton-swifts",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox tenants Burton Swifts (1890-1901), Burton United (1901-1910); Opened 1890."
+  },
+  {
+    "season": "1901-02",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened 1892; tenants Newcastle United (1892-present); \"home ground of Newcastle United since 1892\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox tenants Derby County (1895-1997); lead \"home of Derby County from 1895 until 1997\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Bury tenancy 1885-2019, 2023- infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened 2 September 1899, tenant Sheffield Wednesday (1899-present); first match 2 Sep 1899."
+  },
+  {
+    "season": "1901-02",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Bolton Wanderers (1895-1997) infobox; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Notts County \"moved there permanently in 1883\" and \"finally left in 1910, moving to Meadow Lane\"; infobox tenants (1873-1877, 1894-1910)."
+  },
+  {
+    "season": "1901-02",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): navbox prints Blundell Park (1899-present); Grimsby still there; history: moved in summer 1899."
+  },
+  {
+    "season": "1901-02",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened March 1878, Closed May 1997, tenant Stoke City (1878-1997); lead \"from 1878 until 1997\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened 3 September 1900, tenant West Bromwich Albion (1900-present); the club left Stoney Lane in 1900. 1901-02 only."
+  },
+  {
+    "season": "1901-02",
+    "club": "middlesbrough",
+    "ground": "linthorpe-road-middlesbrough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Middlesbrough F.C. page: \"They moved into the Linthorpe Road ground in 1882\"; cricket club left 1893-94 so the club became sole users; \"In 1903, the club moved to Ayresome Park\". Ayresome Park page: home \"from its construction in time for the 1903-04 season\", previously Linthorpe Road West cricket ground. Range 1882-1903 as two printed events, not a printed range."
+  },
+  {
+    "season": "1901-02",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Royal/Woolwich Arsenal (1888-1890, 1893-1913) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "doncaster-rovers",
+    "ground": "intake-ground-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Club page: \"Intake Ground (1885-1914)\"; heading \"1885-1915: Intake Ground\"; \"They played their football there until August 1914\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road_(Glossop)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Glossop North End tenant 1898 to 1955 infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Burnley F.C. (1883-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "burton-united",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox tenants Burton Swifts (1890-1901), Burton United (1901-1910); Opened 1890."
+  },
+  {
+    "season": "1901-02",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1901-02",
+    "club": "burslem-port-vale",
+    "ground": "athletic-ground-cobridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox Opened 4 September 1886, tenant Port Vale F.C. (1886-1913); \"home to Port Vale for 27 years and hosted twelve Football League seasons\"."
+  },
+  {
+    "season": "1901-02",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Infobox tenants Blackpool F.C. (1900, 1901-present); \"It was not until the start of the 1901-02 season that Bloomfield Road became the permanent home\"; lead: home since 1901. 1901-02 only."
+  },
+  {
+    "season": "1901-02",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): Leicester City FC (1891-2002) infobox; club then named Leicester Fosse."
+  },
+  {
+    "season": "1901-02",
+    "club": "newton-heath",
+    "ground": "bank-street-clayton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): infobox tenant Manchester United (1893-1910; known as Newton Heath, 1893-1902)."
+  },
+  {
+    "season": "1901-02",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Saltergate page: Opened 1871, \"in use from 1871 until the club's relocation in July 2010\"; club page (R-762): the club's ground from 1871, paid full rent from 1894."
+  },
+  {
+    "season": "1901-02",
+    "club": "stockport-county",
+    "ground": "green-lane-heaton-norris",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Fetched in R-776. Club page: \"Rovers moved to Green Lane in 1889\"; \"The club played at Green Lane for its first two seasons in the Football League\" (1900-01, 1901-02); \"By 1902 ... moved to Edgeley Park\". Range 1889-1902."
+  },
+  {
+    "season": "1901-02",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "Range as printed on the page and recorded in the R-7xx sidecar (not refetched in R-776): tenant Gainsborough Trinity (1884-) no end year, \"moved to the ground in 1884\"; club still there."
+  }
+]

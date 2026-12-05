@@ -77,7 +77,8 @@
       "james-young-1865-3",
       "joseph-o-kane-1865"
     ],
-    "notes": "R-279: Men printed in the Celtic line-ups of the matches at Tynecastle 13 Nov 1915 and Celtic Park 22 Apr 1916 (games/191604221.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191511131.html"
+    "notes": "R-279: Men printed in the Celtic line-ups of the matches at Tynecastle 13 Nov 1915 and Celtic Park 22 Apr 1916 (games/191604221.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191511131.html Ground source: https://en.wikipedia.org/wiki/Celtic_Park",
+    "ground": "celtic-park-1892"
   },
   {
     "club": "heart-of-midlothian",
@@ -98,7 +99,8 @@
       "michael-kiernan-1865",
       "john-blackhall-1865"
     ],
-    "notes": "R-279: Men printed in the Hearts line-ups of the matches v Celtic 13 Nov 1915 and 22 Apr 1916 and v Rangers 16 Oct 1915 (games/191604221.html, games/191510161.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191511131.html"
+    "notes": "R-279: Men printed in the Hearts line-ups of the matches v Celtic 13 Nov 1915 and 22 Apr 1916 and v Rangers 16 Oct 1915 (games/191604221.html, games/191510161.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191511131.html Ground source: https://en.wikipedia.org/wiki/Tynecastle_Park",
+    "ground": "tynecastle-park"
   },
   {
     "club": "rangers",
@@ -115,6 +117,7 @@
       "tommy-cairns-1890",
       "doc-paterson-1865"
     ],
-    "notes": "R-279: Men printed in the Rangers line-up at Ibrox 16 Oct 1915 (Hearts won 4-0); one match only, not a full-season squad Source https://www.londonhearts.com/scores/games/191510161.html"
+    "notes": "R-279: Men printed in the Rangers line-up at Ibrox 16 Oct 1915 (Hearts won 4-0); one match only, not a full-season squad Source https://www.londonhearts.com/scores/games/191510161.html Ground source: https://en.wikipedia.org/wiki/Ibrox_Stadium",
+    "ground": "ibrox-park-1899"
   }
 ]

@@ -278,7 +278,8 @@
       "jack-hampson-1887",
       "john-gordon-1899"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+    "ground": "old-recreation-ground-hanley"
   },
   {
     "club": "bristol-city",
@@ -294,7 +295,8 @@
       "dick-hughes-1902",
       "frank-vallis-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "south-shields",
@@ -305,7 +307,8 @@
       "joe-robson-1899",
       "roy-faulkner-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Horsley_Hill",
+    "ground": "horsley-hill"
   },
   {
     "club": "clapton-orient",
@@ -319,7 +322,8 @@
       "robert-duffus-1891",
       "john-townrow-clapton-orient-1901"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "stockport-county",
@@ -333,7 +337,8 @@
       "wilf-woodcock-1892",
       "alf-dolphin-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "rochdale",
@@ -346,7 +351,8 @@
       "jimmy-nuttall-rochdale-1865",
       "harry-moody-rochdale-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Spotland_Stadium",
+    "ground": "spotland"
   },
   {
     "club": "tranmere-rovers",
@@ -361,7 +367,8 @@
       "tom-stuart-1893",
       "james-robinson-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Prenton_Park",
+    "ground": "prenton-park"
   },
   {
     "club": "wigan-borough",
@@ -378,7 +385,8 @@
       "leigh-collins-1901",
       "harry-dennison-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Springfield_Park_(Wigan)",
+    "ground": "springfield-park-wigan"
   },
   {
     "club": "halifax-town",
@@ -395,7 +403,8 @@
       "bert-humpish-halifax-town-1902",
       "john-whalley-halifax-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/The_Shay",
+    "ground": "the-shay"
   },
   {
     "club": "new-brighton",
@@ -423,7 +432,8 @@
       "billy-stage-1893",
       "fred-smith-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "fulham",
@@ -436,7 +446,8 @@
       "frank-osborne-fulham-1896",
       "joe-edelston-fulham-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "tottenham-hotspur",
@@ -468,7 +479,8 @@
       "charlie-handley-tottenham-hotspur-1865",
       "bert-bliss-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "leeds-united",
@@ -484,7 +496,8 @@
       "alan-noble-1900",
       "jimmy-walton-1904"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "barnsley",
@@ -496,7 +509,8 @@
       "tom-sayles-barnsley-1892",
       "ernie-hine-barnsley-1901"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "blackpool",
@@ -514,7 +528,8 @@
       "herbert-jones-blackpool-1896",
       "james-wood-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "coventry-city",
@@ -529,7 +544,8 @@
       "jerry-best-coventry-city-1865",
       "fred-herbert-coventry-city-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "stoke",
@@ -575,7 +591,8 @@
       "harry-brough-stoke-1865",
       "arthur-watkins-stoke-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "leicester-fosse",
@@ -591,7 +608,8 @@
       "john-brown-1901",
       "johnny-duncan-leicester-fosse-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "nottingham-forest",
@@ -615,7 +633,8 @@
       "jackie-belton-nottingham-forest-1865",
       "walter-tinsley-nottingham-forest-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "sheffield-wednesday",
@@ -632,7 +651,8 @@
       "arthur-lowdell-1897",
       "andy-smailes-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "lincoln-city",
@@ -652,7 +672,8 @@
       "tommy-griffiths-1902",
       "arthur-atkin-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -668,7 +689,8 @@
       "albert-kay-wolverhampton-wanderers-1895",
       "val-gregory-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "notts-county",
@@ -681,7 +703,8 @@
       "jimmy-heathcote-notts-county-1894",
       "albert-iremonger-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "grimsby-town",
@@ -694,7 +717,8 @@
       "wilf-gillow-grimsby-town-1865",
       "frank-mckenna-grimsby-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "rotherham-county",
@@ -717,7 +741,8 @@
       "dickie-pearson-rotherham-county-1865",
       "norman-proctor-rotherham-county-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "millwall-athletic",
@@ -729,7 +754,8 @@
       "richard-hill-millwall-athletic-1893",
       "harry-anstiss-1899"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Den",
+    "ground": "the-den-1910"
   },
   {
     "club": "crystal-palace",
@@ -751,7 +777,8 @@
       "george-whitworth-1896",
       "george-irwin-1891"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "ground": "the-nest-croydon"
   },
   {
     "club": "queens-park-rangers",
@@ -766,7 +793,8 @@
       "reg-john-queens-park-rangers-1865",
       "ben-marsden-queens-park-rangers-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Loftus_Road",
+    "ground": "loftus-road"
   },
   {
     "club": "swindon-town",
@@ -785,7 +813,8 @@
       "billy-wareing-swindon-town-1865",
       "reggie-cooper-swindon-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)",
+    "ground": "county-ground-swindon"
   },
   {
     "club": "watford",
@@ -801,7 +830,8 @@
       "joe-johnson-watford-1865",
       "eddie-mummery-watford-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Vicarage_Road",
+    "ground": "vicarage-road"
   },
   {
     "club": "southampton",
@@ -832,7 +862,8 @@
       "alec-campbell-southampton-1865",
       "jack-elkes-southampton-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton",
+    "ground": "the-dell-southampton"
   },
   {
     "club": "plymouth-argyle",
@@ -854,7 +885,8 @@
       "joe-little-1902",
       "cecil-eastwood-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Home_Park",
+    "ground": "home-park-plymouth"
   },
   {
     "club": "portsmouth",
@@ -867,7 +899,8 @@
       "shirley-abbott-1889",
       "reginald-davies-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Fratton_Park",
+    "ground": "fratton-park"
   },
   {
     "club": "bristol-rovers",
@@ -882,7 +915,8 @@
       "fred-lunn-1895",
       "harold-rose-1900"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium",
+    "ground": "eastville-stadium-bristol"
   },
   {
     "club": "luton-town",
@@ -900,7 +934,8 @@
       "bill-jennings-luton-town-1865",
       "syd-reid-luton-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road",
+    "ground": "kenilworth-road"
   },
   {
     "club": "swansea-town",
@@ -911,7 +946,8 @@
       "james-crumley-1890",
       "harry-deacon-sheffield-wednesday-1900"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Vetch_Field",
+    "ground": "vetch-field"
   },
   {
     "club": "merthyr-town",
@@ -920,7 +956,8 @@
       "ernest-turner-1898",
       "evan-abraham-1899"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Penydarren_Park",
+    "ground": "penydarren-park"
   },
   {
     "club": "norwich-city",
@@ -938,7 +975,8 @@
       "james-stoakes-norwich-city-1865",
       "charles-dennington-norwich-city-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+    "ground": "the-nest-norwich"
   },
   {
     "club": "exeter-city",
@@ -949,7 +987,8 @@
       "ellis-crompton-1886",
       "jimmy-mitton-exeter-city-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)",
+    "ground": "st-james-park-exeter"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -968,7 +1007,8 @@
       "jack-jenkins-1892",
       "tommy-cook-1901"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground",
+    "ground": "goldstone-ground"
   },
   {
     "club": "newport-county",
@@ -980,7 +1020,8 @@
       "percival-whitton-1892",
       "jack-lewis-newport-county-1902"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Somerton_Park",
+    "ground": "somerton-park"
   },
   {
     "club": "northampton-town",
@@ -994,7 +1035,8 @@
       "billy-williams-northampton-town-1865",
       "thomas-jeffs-northampton-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+    "ground": "county-ground-northampton"
   },
   {
     "club": "southend-united",
@@ -1008,7 +1050,8 @@
       "george-halley-1887",
       "jimmy-bissett-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Kursaal_(amusement_park) https://en.wikipedia.org/wiki/Southend_United_F.C. https://en.wikipedia.org/wiki/Southend_Stadium",
+    "ground": "the-kursaal-southend"
   },
   {
     "club": "brentford",
@@ -1034,7 +1077,8 @@
       "harry-stott-1899",
       "john-haggan-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Griffin_Park",
+    "ground": "griffin-park"
   },
   {
     "club": "new-brompton",
@@ -1051,7 +1095,8 @@
       "wally-battiste-1892",
       "joe-craddock-1902"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium",
+    "ground": "priestfield-new-brompton"
   },
   {
     "club": "charlton-athletic",
@@ -1069,7 +1114,8 @@
       "norman-smith-charlton-athletic-1865",
       "steve-smith-charlton-athletic-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/The_Valley_(London)",
+    "ground": "the-valley-charlton"
   },
   {
     "club": "reading",
@@ -1079,7 +1125,8 @@
       "joe-north-1895",
       "george-sayles-1899"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Reading_F.C.",
+    "ground": "elm-park-reading"
   },
   {
     "club": "aberdare-athletic",
@@ -1090,7 +1137,8 @@
       "joe-duckworth-1898",
       "tommy-mayson-wolverhampton-wanderers-1886"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare) https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C. https://en.wikipedia.org/wiki/Aberdare",
+    "ground": "athletic-ground-aberdare"
   },
   {
     "club": "hull-city",
@@ -1105,7 +1153,8 @@
       "jimmy-lodge-1895",
       "alexander-thom-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "accrington-stanley",
@@ -1116,7 +1165,8 @@
       "arthur-metcalf-stockport-county-1889",
       "samuel-challinor-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Peel_Park_(Accrington)",
+    "ground": "peel-park-accrington"
   },
   {
     "club": "darlington",
@@ -1140,7 +1190,8 @@
       "bob-mitcheson-1901",
       "dick-healey-darlington-1889"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Feethams",
+    "ground": "feethams"
   },
   {
     "club": "walsall",
@@ -1153,7 +1204,8 @@
       "teddy-groves-1900",
       "tom-lyons-1885"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall"
   },
   {
     "club": "crewe-alexandra",
@@ -1163,7 +1215,8 @@
       "arthur-moss-crewe-alexandra-1887",
       "billy-caulfield-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Gresty_Road",
+    "ground": "gresty-road"
   },
   {
     "club": "stalybridge-celtic",
@@ -1172,7 +1225,8 @@
       "fred-mace-1895",
       "joseph-obeirne-1900"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Bower_Fold",
+    "ground": "bower-fold"
   },
   {
     "club": "hartlepools-united",
@@ -1181,7 +1235,8 @@
       "john-spencer-1898",
       "charlie-dixon-1891"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)",
+    "ground": "victoria-ground-hartlepool"
   },
   {
     "club": "wrexham",
@@ -1198,7 +1253,8 @@
       "ted-regan-wrexham-1865",
       "george-savage-wrexham-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Racecourse_Ground",
+    "ground": "racecourse-ground-wrexham"
   },
   {
     "club": "chesterfield-fc",
@@ -1211,7 +1267,8 @@
       "tommy-broome-chesterfield-fc-1865",
       "norman-whitfield-chesterfield-fc-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+    "ground": "saltergate"
   },
   {
     "club": "barrow",
@@ -1220,7 +1277,8 @@
       "billy-kellock-1889",
       "james-phizacklea-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Holker_Street",
+    "ground": "holker-street"
   },
   {
     "club": "southport-central",
@@ -1230,7 +1288,8 @@
       "billy-glover-1896",
       "joe-bainbridge-southport-central-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Haig_Avenue",
+    "ground": "haig-avenue"
   },
   {
     "club": "ashington",
@@ -1239,14 +1298,16 @@
       "jackie-foster-1903",
       "william-relph-1900"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Ashington_A.F.C.",
+    "ground": "portland-park-ashington"
   },
   {
     "club": "durham-city",
     "players": [
       "ernie-young-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Kepier_Haughs",
+    "ground": "kepier-haughs"
   },
   {
     "club": "chelsea",
@@ -1278,7 +1339,8 @@
       "willie-ferguson-chelsea-1865",
       "kenny-sharp-chelsea-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "small-heath",
@@ -1301,7 +1363,8 @@
       "wally-clark-small-heath-1865",
       "john-bradford-small-heath-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+    "ground": "st-andrews-birmingham"
   },
   {
     "club": "middlesbrough",
@@ -1320,7 +1383,8 @@
       "george-carr-middlesbrough-1865",
       "william-murray-middlesbrough-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium",
+    "ground": "ayresome-park"
   },
   {
     "club": "oldham-athletic",
@@ -1343,7 +1407,8 @@
       "john-blair-oldham-athletic-1865",
       "ike-bassindale-oldham-athletic-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "sheffield-united",
@@ -1366,7 +1431,8 @@
       "billy-gillespie-1891",
       "clifford-halliwell-sheffield-united-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "sunderland",
@@ -1385,7 +1451,8 @@
       "alec-donaldson-sunderland-1865",
       "bobby-marshall-1903"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "preston-north-end",
@@ -1404,7 +1471,8 @@
       "george-sapsford-preston-north-end-1865",
       "frank-jefferies-preston-north-end-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "burnley",
@@ -1423,7 +1491,8 @@
       "stephen-sims-burnley-1865",
       "walter-weaver-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "huddersfield-town",
@@ -1447,7 +1516,8 @@
       "billy-smith-1865-2",
       "george-brown-1903"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Leeds_Road",
+    "ground": "leeds-road"
   },
   {
     "club": "newcastle-united",
@@ -1468,7 +1538,8 @@
       "james-low-1894",
       "tommy-mcdonald-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "everton",
@@ -1491,7 +1562,8 @@
       "george-harrison-1892",
       "wilf-chadwick-everton-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "royal-arsenal",
@@ -1512,7 +1584,8 @@
       "bert-white-royal-arsenal-1865",
       "andrew-young-royal-arsenal-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium",
+    "ground": "highbury"
   },
   {
     "club": "west-bromwich-albion",
@@ -1533,7 +1606,8 @@
       "fred-morris-1893",
       "tommy-glidden-1902"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "aston-villa",
@@ -1553,7 +1627,8 @@
       "ian-dickson-aston-villa-1865",
       "george-stephenson-aston-villa-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Villa_Park",
+    "ground": "villa-park"
   },
   {
     "club": "ardwick",
@@ -1571,7 +1646,8 @@
       "arthur-daniels-ardwick-1865",
       "robert-etherington-ardwick-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+    "ground": "hyde-road"
   },
   {
     "club": "blackburn-rovers",
@@ -1597,6 +1673,7 @@
       "joe-hodkinson-1889",
       "archie-longmuir-blackburn-rovers-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
+    "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man. Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   }
 ]

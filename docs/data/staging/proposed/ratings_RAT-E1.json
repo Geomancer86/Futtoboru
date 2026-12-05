@@ -10843,6 +10843,4627 @@
     "https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andrew-cowie-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3217,
+   "confidence": 0.9,
+   "R": 0.3151,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.15,
+    "stamina": 12.15,
+    "tackling": 12.15,
+    "teamwork": 12.15,
+    "endurance": 12.15
+   },
+   "otherCentre": 8.65,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3852,
+    "O": 0.7917,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:andrew-cowie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billie-gillespie-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5944,
+   "confidence": 0.9,
+   "R": 0.5605,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.61,
+    "stamina": 14.61,
+    "tackling": 14.61,
+    "teamwork": 14.61,
+    "endurance": 14.61
+   },
+   "otherCentre": 11.11,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7377,
+    "O": 0.95,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:billie-gillespie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-holmes-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2657,
+   "confidence": 0.9,
+   "R": 0.2647,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.65,
+    "stamina": 11.65,
+    "tackling": 11.65,
+    "teamwork": 11.65,
+    "endurance": 11.65
+   },
+   "otherCentre": 8.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5902,
+    "O": 0.2458,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:billy-holmes-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6503,
+   "confidence": 0.9,
+   "R": 0.6109,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.11,
+    "stamina": 15.11,
+    "tackling": 15.11,
+    "teamwork": 15.11,
+    "endurance": 15.11
+   },
+   "otherCentre": 11.61,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8238,
+    "O": 0.9833,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:billy-meredith-1874:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-moffatt-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5035,
+   "confidence": 0.9,
+   "R": 0.4787,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.79,
+    "stamina": 13.79,
+    "tackling": 13.79,
+    "teamwork": 13.79,
+    "endurance": 13.79
+   },
+   "otherCentre": 10.29,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8689,
+    "O": 0.6125,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:bobby-moffatt-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-williams-1873",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4056,
+   "confidence": 0.9,
+   "R": 0.3906,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.91,
+    "stamina": 12.91,
+    "tackling": 12.91,
+    "teamwork": 12.91,
+    "endurance": 12.91
+   },
+   "otherCentre": 9.41,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8238,
+    "O": 0.2458,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:charlie-williams-1873:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "di-jones-1867",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3846,
+   "confidence": 0.9,
+   "R": 0.3717,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.72,
+    "stamina": 11.72,
+    "tackling": 12.72,
+    "teamwork": 13.22,
+    "endurance": 11.72
+   },
+   "otherCentre": 9.22,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6352,
+    "O": 0.525,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:di-jones-1867:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-ray-1876",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3497,
+   "confidence": 0.9,
+   "R": 0.3402,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.4,
+    "stamina": 12.4,
+    "tackling": 12.4,
+    "teamwork": 12.4,
+    "endurance": 12.4
+   },
+   "otherCentre": 8.9,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5697,
+    "O": 0.5333,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:dick-ray-1876:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-williams-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4545,
+   "confidence": 0.9,
+   "R": 0.4347,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.35,
+    "stamina": 13.35,
+    "tackling": 13.35,
+    "teamwork": 13.35,
+    "endurance": 13.35
+   },
+   "otherCentre": 9.85,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6066,
+    "O": 0.9,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:fred-williams-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-dougal-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4965,
+   "confidence": 0.9,
+   "R": 0.4724,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.72,
+    "stamina": 13.72,
+    "tackling": 13.72,
+    "teamwork": 13.72,
+    "endurance": 13.72
+   },
+   "otherCentre": 10.22,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7828,
+    "O": 0.725,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:george-dougal-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-ross-1866",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3706,
+   "confidence": 0.81,
+   "R": 0.3488,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.49,
+    "stamina": 10.49,
+    "tackling": 12.49,
+    "teamwork": 13.49,
+    "endurance": 10.49
+   },
+   "otherCentre": 8.99,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.78,
+   "subscores": {
+    "A": 0.3484,
+    "O": 0.975,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:jimmy-ross-1866:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-whitehead-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2867,
+   "confidence": 0.36,
+   "R": 0.2668,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.67,
+    "stamina": 11.67,
+    "tackling": 11.67,
+    "teamwork": 11.67,
+    "endurance": 11.67
+   },
+   "otherCentre": 8.17,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.2049,
+    "O": 0.9167,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:jimmy-whitehead-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "stuart-munn-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1748,
+   "confidence": 0.54,
+   "R": 0.212,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.12,
+    "stamina": 11.12,
+    "tackling": 11.12,
+    "teamwork": 11.12,
+    "endurance": 11.12
+   },
+   "otherCentre": 7.62,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.2705,
+    "O": 0.2458,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:stuart-munn-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-read-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3007,
+   "confidence": 0.9,
+   "R": 0.2962,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.96,
+    "stamina": 11.96,
+    "tackling": 11.96,
+    "teamwork": 11.96,
+    "endurance": 11.96
+   },
+   "otherCentre": 8.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5041,
+    "O": 0.5417,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:thomas-read-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-chappell-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0559,
+   "confidence": 0.09,
+   "R": 0.2376,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.38,
+    "stamina": 11.38,
+    "tackling": 11.38,
+    "teamwork": 11.38,
+    "endurance": 11.38
+   },
+   "otherCentre": 7.88,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:tommy-chappell-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-bowman-1865",
+   "season": "1898-99",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1399,
+   "confidence": 0.27,
+   "R": 0.2243,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.24,
+    "stamina": 11.24,
+    "tackling": 11.24,
+    "teamwork": 11.24,
+    "endurance": 11.24
+   },
+   "otherCentre": 7.74,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1762,
+    "O": 0.2458,
+    "H": 0.2083
+   },
+   "evidence": [
+    "R-702:walter-bowman-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-heames-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8252,
+   "confidence": 0.8,
+   "R": 0.7501,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.5,
+    "stamina": 16.5,
+    "tackling": 16.5,
+    "teamwork": 16.5,
+    "endurance": 16.5
+   },
+   "otherCentre": 13.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8689,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:billy-heames-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charles-hodgkinson-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1888,
+   "confidence": 0.48,
+   "R": 0.3245,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.25,
+    "stamina": 12.25,
+    "tackling": 12.25,
+    "teamwork": 12.25,
+    "endurance": 12.25
+   },
+   "otherCentre": 8.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2705,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:charles-hodgkinson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "danny-simpson-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6294,
+   "confidence": 0.8,
+   "R": 0.5934,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.93,
+    "stamina": 14.93,
+    "tackling": 14.93,
+    "teamwork": 14.93,
+    "endurance": 14.93
+   },
+   "otherCentre": 11.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4795,
+    "O": 0.8208
+   },
+   "evidence": [
+    "R-702:danny-simpson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-evans-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7762,
+   "confidence": 0.8,
+   "R": 0.7109,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.11,
+    "stamina": 16.11,
+    "tackling": 16.11,
+    "teamwork": 16.11,
+    "endurance": 16.11
+   },
+   "otherCentre": 12.61,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5697,
+    "O": 0.8917
+   },
+   "evidence": [
+    "R-702:dick-evans-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernest-beckett-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7063,
+   "confidence": 0.8,
+   "R": 0.655,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.55,
+    "stamina": 15.55,
+    "tackling": 15.55,
+    "teamwork": 15.55,
+    "endurance": 15.55
+   },
+   "otherCentre": 12.05,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5205,
+    "O": 0.8792
+   },
+   "evidence": [
+    "R-702:ernest-beckett-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-mitchell-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3566,
+   "confidence": 0.4,
+   "R": 0.4125,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.13,
+    "stamina": 13.13,
+    "tackling": 13.13,
+    "teamwork": 13.13,
+    "endurance": 13.13
+   },
+   "otherCentre": 9.63,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2213,
+    "O": 0.7583
+   },
+   "evidence": [
+    "R-702:frank-mitchell-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-stokes-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1329,
+   "confidence": 0.24,
+   "R": 0.3737,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.74,
+    "stamina": 11.24,
+    "tackling": 12.74,
+    "teamwork": 11.24,
+    "endurance": 11.24
+   },
+   "otherCentre": 9.24,
+   "draw": 2,
+   "roles": [],
+   "age": 17,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1762,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:frank-stokes-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-belfield-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3287,
+   "confidence": 0.4,
+   "R": 0.4013,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.01,
+    "stamina": 13.01,
+    "tackling": 13.01,
+    "teamwork": 13.01,
+    "endurance": 13.01
+   },
+   "otherCentre": 9.51,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2377,
+    "O": 0.7
+   },
+   "evidence": [
+    "R-702:fred-belfield-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hulme-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2308,
+   "confidence": 0.8,
+   "R": 0.2746,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.75,
+    "stamina": 11.75,
+    "tackling": 11.75,
+    "teamwork": 11.75,
+    "endurance": 11.75
+   },
+   "otherCentre": 8.25,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3484,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:george-hulme-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-price-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.007,
+   "confidence": 0.08,
+   "R": 0.4143,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.14,
+    "stamina": 13.14,
+    "tackling": 13.14,
+    "teamwork": 13.14,
+    "endurance": 13.14
+   },
+   "otherCentre": 9.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0082
+   },
+   "evidence": [
+    "R-702:george-price-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "henry-platt-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1154,
+   "confidence": 0.24,
+   "R": 0.3695,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.7,
+    "stamina": 12.7,
+    "tackling": 12.7,
+    "teamwork": 12.7,
+    "endurance": 12.7
+   },
+   "otherCentre": 9.2,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1516,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:henry-platt-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "herbert-birchenough-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6713,
+   "confidence": 0.8,
+   "R": 0.627,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.27,
+    "stamina": 15.27,
+    "tackling": 15.27,
+    "teamwork": 15.27,
+    "endurance": 15.27
+   },
+   "otherCentre": 11.77,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8689,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:herbert-birchenough-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "howard-harvey-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8531,
+   "confidence": 0.8,
+   "R": 0.7725,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.72,
+    "stamina": 16.22,
+    "tackling": 16.72,
+    "teamwork": 15.72,
+    "endurance": 16.22
+   },
+   "otherCentre": 13.22,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8074,
+    "O": 0.8
+   },
+   "evidence": [
+    "R-702:howard-harvey-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-peake-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7622,
+   "confidence": 0.8,
+   "R": 0.6997,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.0,
+    "stamina": 16.0,
+    "tackling": 16.0,
+    "teamwork": 16.0,
+    "endurance": 16.0
+   },
+   "otherCentre": 12.5,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5451,
+    "O": 0.9167
+   },
+   "evidence": [
+    "R-702:james-peake-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-beech-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8322,
+   "confidence": 0.8,
+   "R": 0.7557,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.56,
+    "stamina": 16.56,
+    "tackling": 16.56,
+    "teamwork": 16.56,
+    "endurance": 16.56
+   },
+   "otherCentre": 13.06,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7951,
+    "O": 0.625
+   },
+   "evidence": [
+    "R-702:jim-beech-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-bowman-1865-3",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0,
+   "confidence": 0.0,
+   "R": 0.4498,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.5,
+    "stamina": 13.0,
+    "tackling": 13.5,
+    "teamwork": 12.5,
+    "endurance": 13.0
+   },
+   "otherCentre": 10.0,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 2.0,
+   "subscores": {
+    "A": 0.0
+   },
+   "evidence": [
+    "R-702:john-bowman-1865-3:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "lucien-boullemier-1865-2",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7133,
+   "confidence": 0.8,
+   "R": 0.6606,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.61,
+    "stamina": 15.61,
+    "tackling": 15.61,
+    "teamwork": 15.61,
+    "endurance": 15.61
+   },
+   "otherCentre": 12.11,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9016,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:lucien-boullemier-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-mcdonald-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8112,
+   "confidence": 0.8,
+   "R": 0.7389,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.39,
+    "stamina": 16.39,
+    "tackling": 16.39,
+    "teamwork": 16.39,
+    "endurance": 16.39
+   },
+   "otherCentre": 12.89,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7664,
+    "O": 0.6333
+   },
+   "evidence": [
+    "R-702:ted-mcdonald-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-spilsbury-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2762,
+   "confidence": 0.8,
+   "R": 0.3109,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.11,
+    "stamina": 12.11,
+    "tackling": 12.11,
+    "teamwork": 12.11,
+    "endurance": 12.11
+   },
+   "otherCentre": 8.61,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4385,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:thomas-spilsbury-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-mcfarlane-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3636,
+   "confidence": 0.8,
+   "R": 0.3809,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.81,
+    "stamina": 12.81,
+    "tackling": 12.81,
+    "teamwork": 12.81,
+    "endurance": 12.81
+   },
+   "otherCentre": 9.31,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5328,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tom-mcfarlane-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-clare-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2517,
+   "confidence": 0.8,
+   "R": 0.2914,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.91,
+    "stamina": 9.91,
+    "tackling": 11.91,
+    "teamwork": 12.91,
+    "endurance": 9.91
+   },
+   "otherCentre": 8.41,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4139,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tommy-clare-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-lander-1865",
+   "season": "1898-99",
+   "club": "burslem-port-vale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2937,
+   "confidence": 0.8,
+   "R": 0.3249,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.25,
+    "stamina": 12.25,
+    "tackling": 12.25,
+    "teamwork": 12.25,
+    "endurance": 12.25
+   },
+   "otherCentre": 8.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4549,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tommy-lander-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-macdonald-1865",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:billy-macdonald-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-allen-1865",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:harry-allen-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-fryer-1865",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:jack-fryer-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-methven-1868",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 11.5,
+    "tackling": 12.5,
+    "teamwork": 13.0,
+    "endurance": 11.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:jimmy-methven-1868:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-boag-1865",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:john-boag-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-cox-1870",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:john-cox-1870:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-may-1878",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.0,
+    "tackling": 12.5,
+    "teamwork": 11.5,
+    "endurance": 12.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:john-may-1878:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-paterson-1865-3",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:robert-paterson-1865-3:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "steve-bloomer-1874",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:steve-bloomer-1874:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-arkesden-1865",
+   "season": "1898-99",
+   "club": "derby-county",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.542,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5694
+   },
+   "evidence": [
+    "R-702:thomas-arkesden-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8462,
+   "confidence": 0.8,
+   "R": 0.7835,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.83,
+    "stamina": 16.33,
+    "tackling": 16.83,
+    "teamwork": 15.83,
+    "endurance": 16.33
+   },
+   "otherCentre": 13.33,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9467,
+    "O": 0.5083
+   },
+   "evidence": [
+    "R-702:alex-raisbeck-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andrew-mccowie-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5804,
+   "confidence": 0.8,
+   "R": 0.5709,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.71,
+    "stamina": 14.71,
+    "tackling": 14.71,
+    "teamwork": 14.71,
+    "endurance": 14.71
+   },
+   "otherCentre": 11.21,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4016,
+    "O": 0.8667
+   },
+   "evidence": [
+    "R-702:andrew-mccowie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-goldie-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4615,
+   "confidence": 0.8,
+   "R": 0.4758,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.76,
+    "stamina": 13.76,
+    "tackling": 13.76,
+    "teamwork": 13.76,
+    "endurance": 13.76
+   },
+   "otherCentre": 10.26,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6885,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:archie-goldie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-goldie-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7552,
+   "confidence": 0.8,
+   "R": 0.7108,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.11,
+    "stamina": 15.61,
+    "tackling": 16.11,
+    "teamwork": 15.11,
+    "endurance": 15.61
+   },
+   "otherCentre": 12.61,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.75,
+    "O": 0.575
+   },
+   "evidence": [
+    "R-702:bill-goldie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-perkins-1876",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1818,
+   "confidence": 0.4,
+   "R": 0.3924,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.92,
+    "stamina": 12.92,
+    "tackling": 12.92,
+    "teamwork": 12.92,
+    "endurance": 12.92
+   },
+   "otherCentre": 9.42,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2541,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:bill-perkins-1876:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-dunlop-1865-2",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7483,
+   "confidence": 0.8,
+   "R": 0.7052,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.05,
+    "stamina": 16.05,
+    "tackling": 16.05,
+    "teamwork": 16.05,
+    "endurance": 16.05
+   },
+   "otherCentre": 12.55,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9467,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:billy-dunlop-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-marshall-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1469,
+   "confidence": 0.24,
+   "R": 0.4402,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.4,
+    "stamina": 13.4,
+    "tackling": 13.4,
+    "teamwork": 13.4,
+    "endurance": 13.4
+   },
+   "otherCentre": 9.9,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1885,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:bobby-marshall-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-wilson-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2098,
+   "confidence": 0.56,
+   "R": 0.3519,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.52,
+    "stamina": 12.52,
+    "tackling": 12.52,
+    "teamwork": 12.52,
+    "endurance": 12.52
+   },
+   "otherCentre": 9.02,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.3115,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:charlie-wilson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-geary-1868",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.049,
+   "confidence": 0.08,
+   "R": 0.4941,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.94,
+    "stamina": 12.94,
+    "tackling": 13.94,
+    "teamwork": 14.44,
+    "endurance": 12.94
+   },
+   "otherCentre": 10.44,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0738,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:fred-geary-1868:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "general-stevenson-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2238,
+   "confidence": 0.72,
+   "R": 0.3103,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.1,
+    "stamina": 12.1,
+    "tackling": 12.1,
+    "teamwork": 12.1,
+    "endurance": 12.1
+   },
+   "otherCentre": 8.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3361,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:general-stevenson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-allan-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8671,
+   "confidence": 0.8,
+   "R": 0.8003,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.0,
+    "stamina": 17.0,
+    "tackling": 17.0,
+    "teamwork": 17.0,
+    "endurance": 17.0
+   },
+   "otherCentre": 13.5,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8443,
+    "O": 0.7833
+   },
+   "evidence": [
+    "R-702:george-allan-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-storer-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4895,
+   "confidence": 0.8,
+   "R": 0.4982,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.98,
+    "stamina": 13.98,
+    "tackling": 13.98,
+    "teamwork": 13.98,
+    "endurance": 13.98
+   },
+   "otherCentre": 10.48,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7295,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:harry-storer-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-morgan-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.979,
+   "confidence": 0.8,
+   "R": 0.8898,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.9,
+    "stamina": 16.9,
+    "tackling": 17.9,
+    "teamwork": 18.4,
+    "endurance": 16.9
+   },
+   "otherCentre": 14.4,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9467,
+    "O": 0.85
+   },
+   "evidence": [
+    "R-702:hugh-morgan-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-cox-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8042,
+   "confidence": 0.8,
+   "R": 0.7499,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.5,
+    "stamina": 16.0,
+    "tackling": 16.5,
+    "teamwork": 15.5,
+    "endurance": 16.0
+   },
+   "otherCentre": 13.0,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.75,
+    "O": 0.6417
+   },
+   "evidence": [
+    "R-702:jack-cox-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "johnny-walker-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.965,
+   "confidence": 0.8,
+   "R": 0.8786,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.79,
+    "stamina": 17.79,
+    "tackling": 17.79,
+    "teamwork": 17.79,
+    "endurance": 17.79
+   },
+   "otherCentre": 14.29,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9467,
+    "O": 0.7583
+   },
+   "evidence": [
+    "R-702:johnny-walker-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "matthew-mcqueen-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1259,
+   "confidence": 0.24,
+   "R": 0.4352,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.35,
+    "stamina": 10.35,
+    "tackling": 13.35,
+    "teamwork": 14.35,
+    "endurance": 10.35
+   },
+   "otherCentre": 9.85,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1639,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:matthew-mcqueen-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "rab-howell-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6364,
+   "confidence": 0.8,
+   "R": 0.6157,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.16,
+    "stamina": 14.16,
+    "tackling": 15.16,
+    "teamwork": 15.66,
+    "endurance": 14.16
+   },
+   "otherCentre": 11.66,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8443,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:rab-howell-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-cleghorn-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1958,
+   "confidence": 0.48,
+   "R": 0.3711,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.71,
+    "stamina": 12.71,
+    "tackling": 12.71,
+    "teamwork": 12.71,
+    "endurance": 12.71
+   },
+   "otherCentre": 9.21,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2869,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:thomas-cleghorn-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-robertson-1865",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.993,
+   "confidence": 0.8,
+   "R": 0.901,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.01,
+    "stamina": 17.51,
+    "tackling": 18.01,
+    "teamwork": 17.01,
+    "endurance": 17.51
+   },
+   "otherCentre": 14.51,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.8417
+   },
+   "evidence": [
+    "R-702:tom-robertson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-wilkie-1865-2",
+   "season": "1898-99",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1049,
+   "confidence": 0.16,
+   "R": 0.4643,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.64,
+    "stamina": 13.64,
+    "tackling": 13.64,
+    "teamwork": 13.64,
+    "endurance": 13.64
+   },
+   "otherCentre": 10.14,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1393,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tom-wilkie-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andy-aitken-1877",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6643,
+   "confidence": 0.8,
+   "R": 0.6165,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.16,
+    "stamina": 14.66,
+    "tackling": 15.16,
+    "teamwork": 14.16,
+    "endurance": 14.66
+   },
+   "otherCentre": 11.66,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.623,
+    "O": 0.65
+   },
+   "evidence": [
+    "R-702:andy-aitken-1877:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-mowatt-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.028,
+   "confidence": 0.08,
+   "R": 0.3933,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
+   },
+   "otherCentre": 9.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:archie-mowatt-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-lindsay-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6573,
+   "confidence": 0.8,
+   "R": 0.6109,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.11,
+    "stamina": 15.11,
+    "tackling": 15.11,
+    "teamwork": 15.11,
+    "endurance": 15.11
+   },
+   "otherCentre": 11.61,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6967,
+    "O": 0.5167
+   },
+   "evidence": [
+    "R-702:billy-lindsay-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-reid-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3357,
+   "confidence": 0.32,
+   "R": 0.3965,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.96,
+    "stamina": 12.96,
+    "tackling": 12.96,
+    "teamwork": 12.96,
+    "endurance": 12.96
+   },
+   "otherCentre": 9.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2049,
+    "O": 0.7583
+   },
+   "evidence": [
+    "R-702:billy-reid-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-ostler-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4126,
+   "confidence": 0.8,
+   "R": 0.4151,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.15,
+    "stamina": 13.15,
+    "tackling": 13.15,
+    "teamwork": 13.15,
+    "endurance": 13.15
+   },
+   "otherCentre": 9.65,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6148,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jack-ostler-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-peddie-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8601,
+   "confidence": 0.8,
+   "R": 0.7731,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.73,
+    "stamina": 16.73,
+    "tackling": 16.73,
+    "teamwork": 16.73,
+    "endurance": 16.73
+   },
+   "otherCentre": 13.23,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7131,
+    "O": 0.9667
+   },
+   "evidence": [
+    "R-702:jack-peddie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-lockley-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.028,
+   "confidence": 0.08,
+   "R": 0.3933,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
+   },
+   "otherCentre": 9.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jim-lockley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-jackson-1865-2",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5874,
+   "confidence": 0.8,
+   "R": 0.5549,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.55,
+    "stamina": 14.55,
+    "tackling": 14.55,
+    "teamwork": 14.55,
+    "endurance": 14.55
+   },
+   "otherCentre": 11.05,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7828,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jimmy-jackson-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-stevenson-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7413,
+   "confidence": 0.8,
+   "R": 0.678,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.78,
+    "stamina": 15.78,
+    "tackling": 15.78,
+    "teamwork": 15.78,
+    "endurance": 15.78
+   },
+   "otherCentre": 12.28,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5902,
+    "O": 0.8083
+   },
+   "evidence": [
+    "R-702:jimmy-stevenson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-stott-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4301,
+   "confidence": 0.8,
+   "R": 0.4291,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.29,
+    "stamina": 13.29,
+    "tackling": 13.29,
+    "teamwork": 13.29,
+    "endurance": 13.29
+   },
+   "otherCentre": 9.79,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6721,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jimmy-stott-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-rogers-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8182,
+   "confidence": 0.8,
+   "R": 0.7396,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.4,
+    "stamina": 16.4,
+    "tackling": 16.4,
+    "teamwork": 16.4,
+    "endurance": 16.4
+   },
+   "otherCentre": 12.9,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6475,
+    "O": 0.8333
+   },
+   "evidence": [
+    "R-702:joe-rogers-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-campbell-1869",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.3699,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.7,
+    "stamina": 11.7,
+    "tackling": 12.7,
+    "teamwork": 13.2,
+    "endurance": 11.7
+   },
+   "otherCentre": 9.2,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:john-campbell-1869:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "matt-kingsley-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6993,
+   "confidence": 0.8,
+   "R": 0.6445,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.44,
+    "stamina": 15.44,
+    "tackling": 15.44,
+    "teamwork": 15.44,
+    "endurance": 15.44
+   },
+   "otherCentre": 11.94,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8893,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:matt-kingsley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sandy-macfarlane-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6224,
+   "confidence": 0.8,
+   "R": 0.5829,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.83,
+    "stamina": 14.83,
+    "tackling": 14.83,
+    "teamwork": 14.83,
+    "endurance": 14.83
+   },
+   "otherCentre": 11.33,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5205,
+    "O": 0.7417
+   },
+   "evidence": [
+    "R-702:sandy-macfarlane-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-birnie-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2168,
+   "confidence": 0.64,
+   "R": 0.2918,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.92,
+    "stamina": 11.42,
+    "tackling": 11.92,
+    "teamwork": 10.92,
+    "endurance": 11.42
+   },
+   "otherCentre": 8.42,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.3279,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:ted-birnie-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-ghee-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6084,
+   "confidence": 0.8,
+   "R": 0.5717,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.72,
+    "stamina": 14.72,
+    "tackling": 14.72,
+    "teamwork": 14.72,
+    "endurance": 14.72
+   },
+   "otherCentre": 11.22,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8074,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tommy-ghee-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-niblo-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2378,
+   "confidence": 0.8,
+   "R": 0.2752,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.75,
+    "stamina": 11.25,
+    "tackling": 11.75,
+    "teamwork": 10.75,
+    "endurance": 11.25
+   },
+   "otherCentre": 8.25,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.373,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tommy-niblo-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-higgins-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4685,
+   "confidence": 0.8,
+   "R": 0.4598,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.6,
+    "stamina": 13.6,
+    "tackling": 13.6,
+    "teamwork": 13.6,
+    "endurance": 13.6
+   },
+   "otherCentre": 10.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4795,
+    "O": 0.6125
+   },
+   "evidence": [
+    "R-702:william-higgins-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-smith-1865-5",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1643,
+   "confidence": 0.4,
+   "R": 0.3208,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.21,
+    "stamina": 12.21,
+    "tackling": 12.21,
+    "teamwork": 12.21,
+    "endurance": 12.21
+   },
+   "otherCentre": 8.71,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2377,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:william-smith-1865-5:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-wardrope-1865",
+   "season": "1898-99",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6014,
+   "confidence": 0.8,
+   "R": 0.5661,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.66,
+    "stamina": 14.66,
+    "tackling": 14.66,
+    "teamwork": 14.66,
+    "endurance": 14.66
+   },
+   "otherCentre": 11.16,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5902,
+    "O": 0.5833
+   },
+   "evidence": [
+    "R-702:william-wardrope-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-beer-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.0,
+    "tackling": 12.5,
+    "teamwork": 11.5,
+    "endurance": 12.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:billy-beer-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernest-needham-1873",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.986,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:ernest-needham-1873:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-priest-1875",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:fred-priest-1875:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hedley-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:george-hedley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-johnson-1876",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:harry-johnson-1876:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-thickett-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:harry-thickett-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-almond-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.0,
+    "tackling": 12.5,
+    "teamwork": 11.5,
+    "endurance": 12.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:jack-almond-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "peter-boyle-1876",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:peter-boyle-1876:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-morren-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:tommy-morren-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-bennett-1865",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:walter-bennett-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-foulke-1874",
+   "season": "1898-99",
+   "club": "sheffield-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9196,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8611
+   },
+   "evidence": [
+    "R-702:william-foulke-1874:1898-99",
+    "https://en.wikipedia.org/wiki/1899_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-leake-1871",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8811,
+   "confidence": 0.8,
+   "R": 0.8161,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.16,
+    "stamina": 17.16,
+    "tackling": 17.16,
+    "teamwork": 17.16,
+    "endurance": 17.16
+   },
+   "otherCentre": 13.66,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9795,
+    "O": 0.5583
+   },
+   "evidence": [
+    "R-702:alex-leake-1871:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-archer-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7273,
+   "confidence": 0.8,
+   "R": 0.693,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.93,
+    "stamina": 15.93,
+    "tackling": 15.93,
+    "teamwork": 15.93,
+    "endurance": 15.93
+   },
+   "otherCentre": 12.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:arthur-archer-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-gardner-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6923,
+   "confidence": 0.8,
+   "R": 0.665,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.65,
+    "stamina": 15.65,
+    "tackling": 15.65,
+    "teamwork": 15.65,
+    "endurance": 15.65
+   },
+   "otherCentre": 12.15,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4672,
+    "O": 0.9417
+   },
+   "evidence": [
+    "R-702:arthur-gardner-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-bennett-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4755,
+   "confidence": 0.8,
+   "R": 0.4916,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.92,
+    "stamina": 13.42,
+    "tackling": 13.92,
+    "teamwork": 12.92,
+    "endurance": 13.42
+   },
+   "otherCentre": 10.42,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4139,
+    "O": 0.7333
+   },
+   "evidence": [
+    "R-702:billy-bennett-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-pratt-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7273,
+   "confidence": 0.8,
+   "R": 0.693,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.93,
+    "stamina": 15.93,
+    "tackling": 15.93,
+    "teamwork": 15.93,
+    "endurance": 15.93
+   },
+   "otherCentre": 12.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:billy-pratt-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-walton-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7832,
+   "confidence": 0.8,
+   "R": 0.7377,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.38,
+    "stamina": 16.38,
+    "tackling": 16.38,
+    "teamwork": 16.38,
+    "endurance": 16.38
+   },
+   "otherCentre": 12.88,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7664,
+    "O": 0.5667
+   },
+   "evidence": [
+    "R-702:billy-walton-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-mcroberts-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8392,
+   "confidence": 0.8,
+   "R": 0.7825,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.82,
+    "stamina": 16.82,
+    "tackling": 16.82,
+    "teamwork": 16.82,
+    "endurance": 16.82
+   },
+   "otherCentre": 13.32,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6557,
+    "O": 0.8583
+   },
+   "evidence": [
+    "R-702:bob-mcroberts-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-lester-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.4798,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.8,
+    "stamina": 13.8,
+    "tackling": 13.8,
+    "teamwork": 13.8,
+    "endurance": 13.8
+   },
+   "otherCentre": 10.3,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:frank-lester-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-adey-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.4798,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.8,
+    "stamina": 13.8,
+    "tackling": 13.8,
+    "teamwork": 13.8,
+    "endurance": 13.8
+   },
+   "otherCentre": 10.3,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:george-adey-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-layton-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.4798,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.8,
+    "stamina": 13.8,
+    "tackling": 13.8,
+    "teamwork": 13.8,
+    "endurance": 13.8
+   },
+   "otherCentre": 10.3,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:george-layton-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-wilcox-1878",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4196,
+   "confidence": 0.8,
+   "R": 0.4468,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.47,
+    "stamina": 12.97,
+    "tackling": 13.47,
+    "teamwork": 12.47,
+    "endurance": 12.97
+   },
+   "otherCentre": 9.97,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.373,
+    "O": 0.7167
+   },
+   "evidence": [
+    "R-702:harry-wilcox-1878:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "henry-clutterbuck-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7273,
+   "confidence": 0.8,
+   "R": 0.693,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.93,
+    "stamina": 15.93,
+    "tackling": 15.93,
+    "teamwork": 15.93,
+    "endurance": 15.93
+   },
+   "otherCentre": 12.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:henry-clutterbuck-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ike-webb-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.028,
+   "confidence": 0.08,
+   "R": 0.5136,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.14,
+    "stamina": 14.14,
+    "tackling": 14.14,
+    "teamwork": 14.14,
+    "endurance": 14.14
+   },
+   "otherCentre": 10.64,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:ike-webb-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-price-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.028,
+   "confidence": 0.08,
+   "R": 0.5136,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.14,
+    "stamina": 14.14,
+    "tackling": 14.14,
+    "teamwork": 14.14,
+    "endurance": 14.14
+   },
+   "otherCentre": 10.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jack-price-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-inglis-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6434,
+   "confidence": 0.8,
+   "R": 0.6259,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.26,
+    "stamina": 15.26,
+    "tackling": 15.26,
+    "teamwork": 15.26,
+    "endurance": 15.26
+   },
+   "otherCentre": 11.76,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5041,
+    "O": 0.8208
+   },
+   "evidence": [
+    "R-702:jimmy-inglis-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "michael-good-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1538,
+   "confidence": 0.32,
+   "R": 0.4272,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.27,
+    "stamina": 13.27,
+    "tackling": 13.27,
+    "teamwork": 13.27,
+    "endurance": 13.27
+   },
+   "otherCentre": 9.77,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2049,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:michael-good-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sid-wharton-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.958,
+   "confidence": 0.8,
+   "R": 0.8776,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.78,
+    "stamina": 17.78,
+    "tackling": 17.78,
+    "teamwork": 17.78,
+    "endurance": 17.78
+   },
+   "otherCentre": 14.28,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9795,
+    "O": 0.675
+   },
+   "evidence": [
+    "R-702:sid-wharton-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-dunlop-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3916,
+   "confidence": 0.8,
+   "R": 0.4245,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.24,
+    "stamina": 13.24,
+    "tackling": 13.24,
+    "teamwork": 13.24,
+    "endurance": 13.24
+   },
+   "otherCentre": 9.74,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3607,
+    "O": 0.5917
+   },
+   "evidence": [
+    "R-702:thomas-dunlop-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-oakes-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1154,
+   "confidence": 0.24,
+   "R": 0.4501,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.5,
+    "stamina": 13.5,
+    "tackling": 13.5,
+    "teamwork": 13.5,
+    "endurance": 13.5
+   },
+   "otherCentre": 10.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1516,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:thomas-oakes-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-abbott-1865",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9112,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.11,
+    "stamina": 17.61,
+    "tackling": 18.11,
+    "teamwork": 17.11,
+    "endurance": 17.61
+   },
+   "otherCentre": 14.61,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9795,
+    "O": 0.9958
+   },
+   "evidence": [
+    "R-702:walter-abbott-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-wigmore-1865-2",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4476,
+   "confidence": 0.56,
+   "R": 0.4952,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.95,
+    "stamina": 13.95,
+    "tackling": 13.95,
+    "teamwork": 13.95,
+    "endurance": 13.95
+   },
+   "otherCentre": 10.45,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.2992,
+    "O": 0.8792
+   },
+   "evidence": [
+    "R-702:walter-wigmore-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "will-devey-1866",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3147,
+   "confidence": 0.16,
+   "R": 0.5172,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.17,
+    "stamina": 12.17,
+    "tackling": 14.17,
+    "teamwork": 15.17,
+    "endurance": 12.17
+   },
+   "otherCentre": 10.67,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.9167
+   },
+   "evidence": [
+    "R-702:will-devey-1866:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-robertson-1865-3",
+   "season": "1898-99",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8741,
+   "confidence": 0.8,
+   "R": 0.8105,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.1,
+    "stamina": 17.1,
+    "tackling": 17.1,
+    "teamwork": 17.1,
+    "endurance": 17.1
+   },
+   "otherCentre": 13.6,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8893,
+    "O": 0.7083
+   },
+   "evidence": [
+    "R-702:william-robertson-1865-3:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-wood-1865-2",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4825,
+   "confidence": 0.8,
+   "R": 0.4613,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.61,
+    "stamina": 13.61,
+    "tackling": 13.61,
+    "teamwork": 13.61,
+    "endurance": 13.61
+   },
+   "otherCentre": 10.11,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7131,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:alf-wood-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-rowley-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2587,
+   "confidence": 0.8,
+   "R": 0.2822,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.82,
+    "stamina": 11.82,
+    "tackling": 11.82,
+    "teamwork": 11.82,
+    "endurance": 11.82
+   },
+   "otherCentre": 8.32,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4262,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:arthur-rowley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edward-parsons-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2762,
+   "confidence": 0.8,
+   "R": 0.2962,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.96,
+    "stamina": 11.96,
+    "tackling": 11.96,
+    "teamwork": 11.96,
+    "endurance": 11.96
+   },
+   "otherCentre": 8.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4385,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:edward-parsons-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ephraim-colclough-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.3289,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.29,
+    "stamina": 12.29,
+    "tackling": 12.29,
+    "teamwork": 12.29,
+    "endurance": 12.29
+   },
+   "otherCentre": 8.79,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:ephraim-colclough-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-molyneux-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3986,
+   "confidence": 0.72,
+   "R": 0.3923,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.92,
+    "stamina": 12.92,
+    "tackling": 12.92,
+    "teamwork": 12.92,
+    "endurance": 12.92
+   },
+   "otherCentre": 9.42,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3197,
+    "O": 0.6625
+   },
+   "evidence": [
+    "R-702:fred-molyneux-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "freddie-johnson-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6853,
+   "confidence": 0.8,
+   "R": 0.6235,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.23,
+    "stamina": 15.23,
+    "tackling": 15.23,
+    "teamwork": 15.23,
+    "endurance": 15.23
+   },
+   "otherCentre": 11.73,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6721,
+    "O": 0.6
+   },
+   "evidence": [
+    "R-702:freddie-johnson-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-clawley-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7902,
+   "confidence": 0.8,
+   "R": 0.7074,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.07,
+    "stamina": 16.07,
+    "tackling": 16.07,
+    "teamwork": 16.07,
+    "endurance": 16.07
+   },
+   "otherCentre": 12.57,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9795,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:george-clawley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-tooth-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3077,
+   "confidence": 0.08,
+   "R": 0.3707,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.71,
+    "stamina": 12.71,
+    "tackling": 12.71,
+    "teamwork": 12.71,
+    "endurance": 12.71
+   },
+   "otherCentre": 9.21,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.9958
+   },
+   "evidence": [
+    "R-702:george-tooth-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-mellor-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3427,
+   "confidence": 0.48,
+   "R": 0.3601,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.6,
+    "stamina": 12.6,
+    "tackling": 12.6,
+    "teamwork": 12.6,
+    "endurance": 12.6
+   },
+   "otherCentre": 9.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2705,
+    "O": 0.6625
+   },
+   "evidence": [
+    "R-702:harry-mellor-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-deakin-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0804,
+   "confidence": 0.16,
+   "R": 0.3289,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.29,
+    "stamina": 12.29,
+    "tackling": 12.29,
+    "teamwork": 12.29,
+    "endurance": 12.29
+   },
+   "otherCentre": 8.79,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1066,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jack-deakin-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-eccles-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3776,
+   "confidence": 0.8,
+   "R": 0.3773,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.77,
+    "stamina": 11.77,
+    "tackling": 12.77,
+    "teamwork": 13.27,
+    "endurance": 11.77
+   },
+   "otherCentre": 9.27,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5574,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jack-eccles-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-farrell-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6154,
+   "confidence": 0.8,
+   "R": 0.5676,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.68,
+    "stamina": 14.68,
+    "tackling": 14.68,
+    "teamwork": 14.68,
+    "endurance": 14.68
+   },
+   "otherCentre": 11.18,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5451,
+    "O": 0.6833
+   },
+   "evidence": [
+    "R-702:jack-farrell-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-kennedy-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7972,
+   "confidence": 0.8,
+   "R": 0.713,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.13,
+    "stamina": 16.13,
+    "tackling": 16.13,
+    "teamwork": 16.13,
+    "endurance": 16.13
+   },
+   "otherCentre": 12.63,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7131,
+    "O": 0.6917
+   },
+   "evidence": [
+    "R-702:jack-kennedy-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-bradley-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4301,
+   "confidence": 0.8,
+   "R": 0.4193,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.19,
+    "stamina": 11.69,
+    "tackling": 13.19,
+    "teamwork": 11.69,
+    "endurance": 11.69
+   },
+   "otherCentre": 9.69,
+   "draw": 2,
+   "roles": [],
+   "age": 17,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6721,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:james-bradley-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-turner-1865-2",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2028,
+   "confidence": 0.56,
+   "R": 0.2791,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.79,
+    "stamina": 10.79,
+    "tackling": 11.79,
+    "teamwork": 12.29,
+    "endurance": 10.79
+   },
+   "otherCentre": 8.29,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.2992,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:jimmy-turner-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-murphy-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4406,
+   "confidence": 0.8,
+   "R": 0.4277,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.28,
+    "stamina": 13.28,
+    "tackling": 13.28,
+    "teamwork": 13.28,
+    "endurance": 13.28
+   },
+   "otherCentre": 9.78,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4918,
+    "O": 0.55
+   },
+   "evidence": [
+    "R-702:joe-murphy-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-schofield-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6783,
+   "confidence": 0.8,
+   "R": 0.6179,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.18,
+    "stamina": 15.18,
+    "tackling": 15.18,
+    "teamwork": 15.18,
+    "endurance": 15.18
+   },
+   "otherCentre": 11.68,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4549,
+    "O": 0.9583
+   },
+   "evidence": [
+    "R-702:joe-schofield-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-turner-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7692,
+   "confidence": 0.8,
+   "R": 0.6906,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.91,
+    "stamina": 15.91,
+    "tackling": 15.91,
+    "teamwork": 15.91,
+    "endurance": 15.91
+   },
+   "otherCentre": 12.41,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6352,
+    "O": 0.775
+   },
+   "evidence": [
+    "R-702:joe-turner-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "len-hales-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.028,
+   "confidence": 0.08,
+   "R": 0.3484,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.48,
+    "stamina": 12.48,
+    "tackling": 12.48,
+    "teamwork": 12.48,
+    "endurance": 12.48
+   },
+   "otherCentre": 8.98,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:len-hales-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-holford-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1643,
+   "confidence": 0.4,
+   "R": 0.2915,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.91,
+    "stamina": 11.41,
+    "tackling": 11.91,
+    "teamwork": 10.91,
+    "endurance": 11.41
+   },
+   "otherCentre": 8.41,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2377,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tom-holford-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-hyslop-1865",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2448,
+   "confidence": 0.8,
+   "R": 0.271,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.71,
+    "stamina": 11.71,
+    "tackling": 11.71,
+    "teamwork": 11.71,
+    "endurance": 11.71
+   },
+   "otherCentre": 8.21,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3934,
+    "O": 0.2458
+   },
+   "evidence": [
+    "R-702:tommy-hyslop-1865:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1898-99",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.972,
+   "confidence": 0.8,
+   "R": 0.8529,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.53,
+    "stamina": 17.53,
+    "tackling": 17.53,
+    "teamwork": 17.53,
+    "endurance": 17.53
+   },
+   "otherCentre": 14.03,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8443,
+    "O": 0.9333
+   },
+   "evidence": [
+    "R-702:william-maxwell-1865-2:1898-99",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   }
  ]
 }

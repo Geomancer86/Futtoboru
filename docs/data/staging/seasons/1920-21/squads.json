@@ -338,7 +338,8 @@
       "wilf-woodcock-ardwick-1865",
       "sammy-sharp-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+    "ground": "hyde-road"
   },
   {
     "club": "aston-villa",
@@ -360,7 +361,8 @@
       "clem-stephenson-1865",
       "arthur-dorrell-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Villa_Park",
+    "ground": "villa-park"
   },
   {
     "club": "barnsley",
@@ -371,7 +373,8 @@
       "william-fryer-1895",
       "oliver-tummon-barnsley-1884"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "blackburn-rovers",
@@ -392,7 +395,8 @@
       "david-rollo-1865",
       "pat-robinson-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "blackpool",
@@ -413,7 +417,8 @@
       "wilfred-proctor-1893",
       "jack-hacking-blackpool-1897"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "bolton-wanderers",
@@ -438,7 +443,8 @@
       "david-jack-1898",
       "ted-vizard-1889"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "bradford-city",
@@ -461,7 +467,8 @@
       "oscar-fox-1865",
       "peter-logan-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "bradford-park-avenue",
@@ -478,7 +485,8 @@
       "laurie-barnett-1865",
       "tom-keetley-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "bury",
@@ -488,7 +496,8 @@
       "bob-perry-1893",
       "norman-bullock-bury-1900"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "chelsea",
@@ -516,7 +525,8 @@
       "john-lee-1865",
       "john-priestley-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "derby-county",
@@ -542,7 +552,8 @@
       "harry-storer-derby-county-1865",
       "bill-paterson-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "everton",
@@ -564,7 +575,8 @@
       "alan-grenyer-1892",
       "billy-kirsopp-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "fulham",
@@ -579,7 +591,8 @@
       "jimmy-torrance-1889",
       "joe-edelston-fulham-1897"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "huddersfield-town",
@@ -600,7 +613,8 @@
       "jack-swann-huddersfield-town-1865",
       "bill-wright-huddersfield-town-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Leeds_Road",
+    "ground": "leeds-road"
   },
   {
     "club": "hull-city",
@@ -618,7 +632,8 @@
       "billy-mercer-hull-city-1892",
       "sam-ranby-1897"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "liverpool",
@@ -634,7 +649,8 @@
       "albert-pearson-1865",
       "harry-lewis-1896"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Anfield",
+    "ground": "anfield"
   },
   {
     "club": "middlesbrough",
@@ -655,7 +671,8 @@
       "alonzo-poulton-1865",
       "francis-dowson-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium",
+    "ground": "ayresome-park"
   },
   {
     "club": "newcastle-united",
@@ -675,7 +692,8 @@
       "ted-ward-1865",
       "stan-seymour-1895"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "newton-heath",
@@ -699,7 +717,8 @@
       "tom-miller-newton-heath-1865",
       "ted-partridge-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Old_Trafford",
+    "ground": "old-trafford"
   },
   {
     "club": "oldham-athletic",
@@ -723,7 +742,8 @@
       "arthur-gee-1865",
       "bob-stewart-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "preston-north-end",
@@ -741,7 +761,8 @@
       "roland-woodhouse-preston-north-end-1865",
       "james-green-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
@@ -763,7 +784,8 @@
       "jim-hopkins-1865",
       "joe-toner-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium",
+    "ground": "highbury"
   },
   {
     "club": "sheffield-united",
@@ -783,7 +805,8 @@
       "albert-rawson-1865",
       "bernard-naylor-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "small-heath",
@@ -816,7 +839,8 @@
       "william-ball-1865",
       "william-mumford-1894"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+    "ground": "st-andrews-birmingham"
   },
   {
     "club": "sunderland",
@@ -837,7 +861,8 @@
       "geoffrey-power-1865",
       "bobby-marshall-1903"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "west-bromwich-albion",
@@ -858,7 +883,8 @@
       "arthur-cook-1865",
       "tommy-magee-1899"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "burslem-port-vale",
@@ -887,7 +913,8 @@
       "tom-page-1888",
       "tom-lyons-1885"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+    "ground": "old-recreation-ground-hanley"
   },
   {
     "club": "west-ham-united",
@@ -905,7 +932,8 @@
       "james-simmons-1889",
       "tommy-hampson-west-ham-united-1898"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground",
+    "ground": "boleyn-ground-upton-park"
   },
   {
     "club": "bristol-city",
@@ -924,7 +952,8 @@
       "frank-vallis-1896",
       "tommy-howarth-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "south-shields",
@@ -938,7 +967,8 @@
       "ted-richardson-south-shields-1902",
       "joe-robson-1899"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Horsley_Hill",
+    "ground": "horsley-hill"
   },
   {
     "club": "clapton-orient",
@@ -949,7 +979,8 @@
       "jimmy-hugall-1865",
       "john-townrow-clapton-orient-1901"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "stockport-county",
@@ -961,7 +992,8 @@
       "jimmy-mitton-stockport-county-1890",
       "joseph-birds-stockport-county-1887"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "rochdale",
@@ -982,7 +1014,8 @@
       "billy-down-1898",
       "jimmy-walton-1904"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "coventry-city",
@@ -997,7 +1030,8 @@
       "george-chaplin-coventry-city-1888",
       "sammy-stevens-coventry-city-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "stoke",
@@ -1027,7 +1061,8 @@
       "louis-page-stoke-1899",
       "george-clarke-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "leicester-fosse",
@@ -1043,7 +1078,8 @@
       "sam-currie-1889",
       "teddy-king-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "nottingham-forest",
@@ -1052,7 +1088,8 @@
       "fred-parker-1893",
       "joshua-johnson-1884"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "sheffield-wednesday",
@@ -1070,7 +1107,8 @@
       "john-dunn-sheffield-wednesday-1888",
       "arnold-birch-1891"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "lincoln-city",
@@ -1099,7 +1137,8 @@
       "alf-dolphin-1890",
       "albert-iremonger-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "grimsby-town",
@@ -1109,7 +1148,8 @@
       "jack-bradford-1895",
       "albert-smith-grimsby-town-1887"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "rotherham-county",
@@ -1120,7 +1160,8 @@
       "philip-bratley-rotherham-county-1880",
       "albert-pape-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "millwall-athletic",
@@ -1134,7 +1175,8 @@
       "freddy-wood-1889",
       "jim-mcalpine-1887"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Den",
+    "ground": "the-den-1910"
   },
   {
     "club": "crystal-palace",
@@ -1149,7 +1191,8 @@
       "bill-hand-1898",
       "george-milligan-crystal-palace-1891"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "ground": "the-nest-croydon"
   },
   {
     "club": "queens-park-rangers",
@@ -1164,7 +1207,8 @@
       "tom-mcgovern-1888",
       "herbert-ashford-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Loftus_Road",
+    "ground": "loftus-road"
   },
   {
     "club": "swindon-town",
@@ -1177,7 +1221,8 @@
       "fred-hawley-1890",
       "tober-weston-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)",
+    "ground": "county-ground-swindon"
   },
   {
     "club": "watford",
@@ -1195,7 +1240,8 @@
       "skilly-williams-1890",
       "ernest-bacon-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Cassio_Road",
+    "ground": "cassio-road-watford"
   },
   {
     "club": "southampton",
@@ -1223,7 +1269,8 @@
       "george-williams-1897",
       "george-moorhead-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton",
+    "ground": "the-dell-southampton"
   },
   {
     "club": "plymouth-argyle",
@@ -1244,7 +1291,8 @@
       "billy-kellock-1889",
       "cecil-eastwood-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Home_Park",
+    "ground": "home-park-plymouth"
   },
   {
     "club": "portsmouth",
@@ -1256,7 +1304,8 @@
       "shirley-abbott-1889",
       "james-martin-portsmouth-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Fratton_Park",
+    "ground": "fratton-park"
   },
   {
     "club": "bristol-rovers",
@@ -1272,7 +1321,8 @@
       "syd-leigh-1893",
       "billy-palmer-bristol-rovers-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium",
+    "ground": "eastville-stadium-bristol"
   },
   {
     "club": "luton-town",
@@ -1288,7 +1338,8 @@
       "arthur-roe-1892",
       "allan-mathieson-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road",
+    "ground": "kenilworth-road"
   },
   {
     "club": "swansea-town",
@@ -1300,7 +1351,8 @@
       "james-crumley-1890",
       "fred-robson-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Vetch_Field",
+    "ground": "vetch-field"
   },
   {
     "club": "merthyr-town",
@@ -1312,7 +1364,8 @@
       "billy-chesser-wigan-borough-1893",
       "billy-walker-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Penydarren_Park",
+    "ground": "penydarren-park"
   },
   {
     "club": "norwich-city",
@@ -1320,7 +1373,8 @@
       "george-addy-1891",
       "george-travers-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+    "ground": "the-nest-norwich"
   },
   {
     "club": "exeter-city",
@@ -1328,7 +1382,8 @@
       "dick-pym-exeter-city-1893",
       "ralph-shields-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)",
+    "ground": "st-james-park-exeter"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -1339,7 +1394,8 @@
       "billy-hayes-brighton-and-hove-albion-1895",
       "bert-longstaff-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground",
+    "ground": "goldstone-ground"
   },
   {
     "club": "newport-county",
@@ -1348,7 +1404,8 @@
       "ernie-edwards-1892",
       "jack-cooper-1889"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Somerton_Park",
+    "ground": "somerton-park"
   },
   {
     "club": "northampton-town",
@@ -1358,7 +1415,8 @@
       "tommy-thorpe-northampton-town-1881",
       "george-whitworth-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+    "ground": "county-ground-northampton"
   },
   {
     "club": "southend-united",
@@ -1370,7 +1428,8 @@
       "joe-dorsett-1888",
       "heneage-wileman-1888"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Kursaal_(amusement_park) https://en.wikipedia.org/wiki/Southend_United_F.C. https://en.wikipedia.org/wiki/Southend_Stadium",
+    "ground": "the-kursaal-southend"
   },
   {
     "club": "brentford",
@@ -1397,7 +1456,8 @@
       "samuel-challinor-1890",
       "sam-morris-1886"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Griffin_Park",
+    "ground": "griffin-park"
   },
   {
     "club": "new-brompton",
@@ -1410,7 +1470,8 @@
       "wally-battiste-1892",
       "joe-craddock-1902"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium",
+    "ground": "priestfield-new-brompton"
   },
   {
     "club": "reading",
@@ -1421,7 +1482,8 @@
       "len-andrews-reading-1888",
       "george-getgood-reading-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1920-21; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Reading_F.C.",
+    "ground": "elm-park-reading"
   },
   {
     "club": "darlington",
