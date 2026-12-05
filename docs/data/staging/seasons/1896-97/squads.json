@@ -42,7 +42,7 @@
     "club": "dundee",
     "players": [
       "jack-hillman-1871",
-      "robert-robinson-kelso-1865",
+      "bob-kelso-1865",
       "edward-hamilton-1865",
       "robert-stormont-1865",
       "alexander-robertson-hall-1865-2",
@@ -74,7 +74,7 @@
         "source": "https://en.wikipedia.org/wiki/Jack_Hillman"
       },
       {
-        "person": "robert-robinson-kelso-1865",
+        "person": "bob-kelso-1865",
         "from": "everton",
         "to": "dundee",
         "date": "1896",

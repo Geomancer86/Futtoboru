@@ -7816,32 +7816,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1891-92."
   },
   {
-    "id": "robert-robinson-kelso-1865",
-    "firstName": "Robert Robinson",
-    "lastName": "Kelso",
-    "born": "1865-10-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189109121.html",
-      "https://londonhearts.com/scores/games/189201231.html",
-      "https://londonhearts.com/scores/games/189201301.html",
-      "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189204091.html",
-      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)",
-      "https://londonhearts.com/scores/games/189608151.html",
-      "https://londonhearts.com/scores/games/189609191.html",
-      "https://londonhearts.com/scores/games/189702271.html",
-      "https://londonhearts.com/scores/games/189704031.html",
-      "https://londonhearts.com/scores/games/189710161.html",
-      "https://londonhearts.com/scores/games/189710301.html",
-      "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189804271.html",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92. Merged duplicate robert-robinson-kelso-1865-2. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-kelso-1863, robert-robinson-kelso-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 26 Mar 1898 v Ireland (Solitude) for Dundee."
-  },
-  {
     "id": "robert-woodburn-1865",
     "firstName": "Robert",
     "lastName": "Woodburn",

@@ -37,7 +37,7 @@
       "david-jardine-1867",
       "duncan-mclean-1868",
       "bob-howarth-1865",
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "johnny-holt-1865",
       "hope-robertson-1868",
       "alex-latta-1867",
@@ -64,7 +64,7 @@
         "source": "https://en.wikipedia.org/wiki/Bob_Howarth"
       },
       {
-        "person": "bob-kelso-1863",
+        "person": "bob-kelso-1865",
         "from": "preston-north-end",
         "to": "everton",
         "date": "1891-05",
@@ -230,7 +230,7 @@
     "players": [
       "john-sutcliffe-1868",
       "di-jones-1867",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "bob-roberts-1864",
       "kenny-davenport-1862",
       "alexander-barbour-1862",
@@ -338,7 +338,7 @@
     "ground": "deepdale",
     "players": [
       "james-trainer-1863",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "bob-howarth-1865",
       "bob-roberts-1864",
       "frank-becton-1873",
@@ -830,7 +830,6 @@
       "andrew-hannah-1864",
       "archibald-mccall-1865",
       "daniel-gerard-devine-1865",
-      "robert-robinson-kelso-1865",
       "james-mcbride-1865",
       "john-murray-1865-2",
       "john-duncan-1865",
