@@ -73,7 +73,22 @@ public final class StartingTerms {
     static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames) {
         double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(club,
                 (int) Math.round(capacity * MEAN_FILL));
-        return weeklyMeans(capacity, economy, homeGames, 1.0 - leak, yearlyCharges(club));
+        // MEANS-01 rule 2: the club's own League price (GATE-02) and its stature (as its gates read it, D60 P6)
+        double pence = com.rndmodgames.futtoboru.engine.finances.GatePrice.pence(club, economy,
+                com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
+        double stature = com.rndmodgames.futtoboru.engine.club.ClubStature.gateFactor(club);
+        BigDecimal perGame = BigDecimal.valueOf(capacity * MEAN_FILL * (1.0 - leak) * pence * stature)
+                .divide(PENCE_PER_POUND, 10, RoundingMode.HALF_UP);
+        BigDecimal recent = WageRelief.recentHomeGate(club); // and its own recent crowds, once it has four
+        return meansOf(recent != null ? recent : perGame, homeGames, economy, yearlyCharges(club));
+    }
+
+    /** MEANS-01: {@link #WAGE_SHARE} of a season's receipts (a home gate of {@code perGame} pounds) a playing week. */
+    static BigDecimal meansOf(BigDecimal perGame, int homeGames, ClubEconomy economy, BigDecimal charges) {
+        BigDecimal receipts = perGame.multiply(BigDecimal.valueOf(homeGames)).add(economy.getSubscriptions())
+                .subtract(charges).max(BigDecimal.ZERO);
+        return receipts.multiply(BigDecimal.valueOf(WAGE_SHARE))
+                .divide(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS), 2, RoundingMode.HALF_UP);
     }
 
     /**
@@ -178,10 +193,8 @@ public final class StartingTerms {
     public static BigDecimal engagingMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
         BigDecimal ground = meansOf(g, club, season);
         BigDecimal books = ClubBooks.means(club, day);
-        if (ground == null) {
-            return books;
-        }
-        return books == null ? ground : ground.min(books);
+        BigDecimal means = ground == null ? books : books == null ? ground : ground.min(books);
+        return WageRelief.withGrant(means, club, season); // MEANS-01 rule 3: the committee's grant for wages
     }
 
     /**

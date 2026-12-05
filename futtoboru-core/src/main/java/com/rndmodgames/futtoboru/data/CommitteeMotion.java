@@ -15,6 +15,8 @@ public class CommitteeMotion implements Serializable {
 
     /** A wider wage band. */
     public static final String WAGE_BAND = "wage_band";
+    /** MEANS-01: more for wages this season (a share of the means, carried on the overdraft facility). */
+    public static final String WAGE_MEANS = "wage_means";
     /** Money for an advert in the papers. */
     public static final String ADVERT = "advert";
     /** Money for a week away before a cup tie. */
