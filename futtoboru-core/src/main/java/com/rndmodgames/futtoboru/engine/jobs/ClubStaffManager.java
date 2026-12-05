@@ -341,6 +341,7 @@ public class ClubStaffManager {
             return;
         }
 
+        Long cameFrom = person.getCurrentClubId();
         // J-01: a move leaves the old club's post vacant
         if (person.getCurrentClubId() != null && !person.getCurrentClubId().equals(club.getId())) {
             vacatePostsOf(currentGame.getClubById(person.getCurrentClubId()), person);
@@ -354,6 +355,11 @@ public class ClubStaffManager {
         if (person.getPrimaryProfession() == null ||
             !person.getPrimaryProfession().getId().equals(profession.getId())) {
             person.setPrimaryProfession(profession);
+        }
+
+        if (Profession.SECRETARY.equals(profession.getDataId())) {
+            // CAREER-05: his old ways: the side starts nearer a style he has run
+            com.rndmodgames.futtoboru.engine.team.StyleHabits.arrive(currentGame, club, person, cameFrom);
         }
 
         Log.info(Log.ENGINE_JOBS, "ClubStaffManager", "Hired " + person.getName() +
