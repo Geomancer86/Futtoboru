@@ -825,7 +825,9 @@ public class SettingsScreen implements Screen {
             dot.setVisible(false);
         }
         pane.add(dot).width(UiTheme.size("settings.dot"));
-        pane.add(new WrapLabel(label, skin.textStyle)).width(UiTheme.size("settings.label.w")).padRight(UiTheme.space("sm")); // QOL2-U9
+        Label caption = new WrapLabel(label, skin.textStyle);
+        caption.setWrap(true); // a long name (World tab rows) breaks into lines in its column
+        pane.add(caption).width(UiTheme.size("settings.label.w")).padRight(UiTheme.space("sm")); // QOL2-U9
         pane.add(control).expandX();
         pane.row();
         if (help != null) {
