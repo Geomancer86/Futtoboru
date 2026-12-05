@@ -75,7 +75,13 @@ public class MainGameScreen implements Screen {
             Log.error(Log.UI_MENU, "MainGameScreen", "No game loaded! Cannot initialize MainGameScreen without a SaveGame.");
             throw new IllegalStateException("MainGameScreen requires a loaded SaveGame. Please start a new game or load an existing one.");
         }
-        
+
+        // PACE-2: compile the ECS engine in the background before the first match day of this session
+        if (com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS.equals(
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.idFor(this.currentGame))) {
+            com.rndmodgames.futtoboru.engine.simulation.EcsWarmUp.start();
+        }
+
         //
         stage = new UiStage(UiScale.newViewport());
 

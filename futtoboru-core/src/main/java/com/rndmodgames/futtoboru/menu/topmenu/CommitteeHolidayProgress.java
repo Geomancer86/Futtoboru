@@ -18,8 +18,9 @@ import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * S2-HOLIDAY: the holiday running. Each frame plays days for a few milliseconds ({@link CommitteeHoliday#step()}), so
- * the window stays alive; "Come back now" or Esc ends it before the next day. When it ends the summary letter and the
+ * S2-HOLIDAY: the holiday running. Each frame plays days for a few milliseconds ({@link CommitteeHoliday#begin()} and
+ * {@link CommitteeHoliday#finish(CommitteeHoliday.Press, java.util.List)}), so the window stays alive; PACE-2: a match
+ * day's matches are computed on a worker thread while the dialog keeps painting, then applied on the render thread; "Come back now" or Esc ends it before the next day. When it ends the summary letter and the
  * autosave are written ({@link CommitteeHoliday#finish()}) and {@code onDone} runs.
  */
 public final class CommitteeHolidayProgress extends VisDialog {
@@ -37,6 +38,15 @@ public final class CommitteeHolidayProgress extends VisDialog {
     private final VisProgressBar bar;
     private final VisTextButton stop = new VisTextButton(LanguageModLoader.getValue("holiday_stop"));
     private boolean done;
+    private boolean failed;
+    /** PACE-2: the match days' outcomes off the render thread (one worker shared by every holiday). */
+    private final BusyWork work = new BusyWork(WORKER);
+    private static final java.util.concurrent.ExecutorService WORKER =
+            java.util.concurrent.Executors.newSingleThreadExecutor(r -> {
+                Thread t = new Thread(r, "holiday-worker");
+                t.setDaemon(true);
+                return t;
+            });
 
     public CommitteeHolidayProgress(CommitteeHoliday holiday, SaveGame game, Consumer<CommitteeHoliday> onDone) {
         super(LanguageModLoader.getValue("holiday_progress_title"));
@@ -80,22 +90,44 @@ public final class CommitteeHolidayProgress extends VisDialog {
             return;
         }
         long until = TimeUtils.millis() + FRAME_BUDGET_MS;
-        boolean failed = false;
         try {
-            while (!holiday.finished() && TimeUtils.millis() < until) {
-                holiday.step();
+            work.poll(); // PACE-2: a match day computed off the render thread is applied here
+            while (!holiday.finished() && !failed && !work.working() && TimeUtils.millis() < until) {
+                CommitteeHoliday.Press press = holiday.begin();
+                if (press == null) {
+                    break;
+                }
+                if (press.needsCompute()) {
+                    // PACE-2: the day's matches (the ECS engine, seconds) on the worker, so the window keeps painting
+                    work.offThread(press::compute, outcomes -> holiday.finish(press, outcomes), error -> {
+                        Log.error(Log.UI_MENU, "CommitteeHolidayProgress",
+                                "a holiday match day failed; the committee stops", error);
+                        fail();
+                    });
+                    break;
+                }
+                holiday.finish(press, java.util.List.of());
             }
         } catch (RuntimeException e) {
             Log.error(Log.UI_MENU, "CommitteeHolidayProgress", "a holiday day failed; the committee stops", e);
-            holiday.stop();
-            failed = true; // finish() ends it as stopped
+            fail();
         }
         refresh();
-        if (holiday.finished() || failed) {
+        if ((holiday.finished() || failed) && !work.working()) {
             done = true;
             holiday.finish();
             hide();
             onDone.accept(holiday);
         }
+    }
+
+    private void fail() {
+        holiday.stop();
+        failed = true; // finish() ends it as stopped
+    }
+
+    /** PACE-2: true while a match day is computed off the render thread (tests). */
+    boolean computing() {
+        return work.working();
     }
 }

@@ -160,33 +160,98 @@ public final class CommitteeHoliday {
      * @return null while the holiday goes on, else why it ended
      */
     public End step() {
-        if (end != null) {
-            return end;
+        while (true) {
+            Press press = begin();
+            if (press == null) {
+                return end;
+            }
+            finish(press, press.needsCompute() ? press.compute() : java.util.List.of());
+            if (press.dayMoved) {
+                return end;
+            }
         }
-        SaveGame g = app.getCurrentGame();
-        Club c = g.getCurrentClub();
-        if (c == null || club == null || !club.equals(c.getId())) {
-            return stopWith(End.DISMISSED);
+    }
+
+    /**
+     * PACE-2: one press of a holiday day split as the top bar's Continue is ({@link FuttoboruGameEngine#startDay}):
+     * its matches' outcomes come from {@link #compute()}, which may run on another thread (the ECS engine, seconds), and
+     * {@link CommitteeHoliday#finish(Press, java.util.List)} applies them on the render thread. Split or not
+     * ({@link #step()}), the same seed plays the same days.
+     */
+    public static final class Press {
+        private final FuttoboruGameEngine.DayAdvance day;
+        private boolean dayMoved;
+
+        private Press(FuttoboruGameEngine.DayAdvance day) {
+            this.day = day;
         }
-        if (reached(g, c)) {
-            desk.answerLetters();
-            desk.manageClub(); // he finds a valid sheet on the morning he is back
-            return stopWith(End.REACHED);
+
+        /** True when the day's matches wait for {@link #compute()}. */
+        public boolean needsCompute() {
+            return !day.blocked() && day.needsCompute();
         }
-        if (stopRequested) {
-            return stopWith(End.STOPPED);
+
+        /** The day's match outcomes (any thread; reads only the readied fixtures). */
+        public java.util.List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> compute() {
+            return day.compute();
         }
-        if (days >= MAX_DAYS) {
-            return stopWith(End.DAY_CAP);
+
+        /** True once finished, when the press moved the game to the next day. */
+        public boolean dayMoved() {
+            return dayMoved;
         }
-        FuttoboruGameEngine engine = app.getGameEngine();
-        LocalDateTime before = g.getGameDate();
-        for (int press = 0; press < 8; press++) {
+    }
+
+    /** Presses made on the current holiday day (0: the day's checks come first); the date the day began on. */
+    private int pressInDay;
+    private LocalDateTime dayBefore;
+
+    /**
+     * PACE-2: begins the next press (render thread): the day's checks on its first press, the desk's letters and sheet,
+     * a draw opened, then the engine's day started. Null when the holiday is over ({@link #end()}).
+     */
+    public Press begin() {
+        while (true) {
+            if (end != null) {
+                return null;
+            }
+            SaveGame g = app.getCurrentGame();
+            if (pressInDay == 0) {
+                Club c = g.getCurrentClub();
+                if (c == null || club == null || !club.equals(c.getId())) {
+                    stopWith(End.DISMISSED);
+                    return null;
+                }
+                if (reached(g, c)) {
+                    desk.answerLetters();
+                    desk.manageClub(); // he finds a valid sheet on the morning he is back
+                    stopWith(End.REACHED);
+                    return null;
+                }
+                if (stopRequested) {
+                    stopWith(End.STOPPED);
+                    return null;
+                }
+                if (days >= MAX_DAYS) {
+                    stopWith(End.DAY_CAP);
+                    return null;
+                }
+                dayBefore = g.getGameDate();
+            }
+            if (pressInDay >= 8) {
+                pressInDay = 0;
+                stopWith(End.STUCK);
+                return null;
+            }
+            pressInDay++;
             desk.answerLetters();
             desk.manageClub();
             if (g.getCurrentClub() == null) {
-                return stopWith(End.DISMISSED);
+                pressInDay = 0;
+                stopWith(End.DISMISSED);
+                return null;
             }
+            FuttoboruGameEngine engine = app.getGameEngine();
             int action = engine.getNextGameAction();
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
                 desk.openDraws();
@@ -194,17 +259,31 @@ public final class CommitteeHoliday {
             }
             if (action == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
                 desk.prepareMatch();
-                engine.playMatchAndContinue();
-            } else {
-                engine.continueGame();
+                // as FuttoboruGameEngine.playMatchAndContinue: the player's match computed with the day's
+                return new Press(engine.startDay(engine.startMatchResult()));
             }
-            if (!g.getGameDate().equals(before)) {
-                days++;
-                summary.note(g);
-                return null;
-            }
+            return new Press(engine.startDay()); // as FuttoboruGameEngine.continueGame
         }
-        return stopWith(End.STUCK);
+    }
+
+    /**
+     * PACE-2: ends a press begun by {@link #begin()} with its {@link Press#compute()} outcomes (empty when it needed
+     * none), render thread: the engine's day finished, and the holiday's day counted when the date moved.
+     *
+     * @return null while the holiday goes on, else why it ended
+     */
+    public End finish(Press press, java.util.List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes) {
+        if (!press.day.blocked()) {
+            app.getGameEngine().finishDay(press.day, outcomes);
+        }
+        SaveGame g = app.getCurrentGame();
+        if (!g.getGameDate().equals(dayBefore)) {
+            press.dayMoved = true;
+            pressInDay = 0;
+            days++;
+            summary.note(g);
+        }
+        return end;
     }
 
     /** True on the morning of the chosen day, or of the club's first League match of the target League season. */
