@@ -1559,3 +1559,7 @@
 - 2026-12-05 · MERGE (research) · R-806 · Argentina 1895-1900 results/tables in docs/data, exceptions, Belgrano B club, playoff files; branch deleted (D49).
 - 2026-12-05 · MERGE (research) · R-807 (Argentina club towns; 1893-96 towns 100%) + FIX belgrano-athletic-club-b schema (shortName/nickname fields; staging validate back to 0 errors); branch deleted (D49).
 - 2026-12-05 · CLAIM (WS) · PACK-AR93 Argentina 1893 start pack (roadmap item 3), branch ws/PACK-AR93 from research; research data for 1893-1900 at the free-source ceiling (results/tables/towns done; squads/births/grounds -> generated fill).
+
+- 2026-12-05 · DONE · PACE-2 · merged eb0afb47 (holiday freeze fixed, ECS warm-up; steady day unchanged ~one ECS match: <=2 s = producer call vs D53 C-9; MatchDayPaceTest timing advisory, re-measure on Jenkins)
+
+- 2026-12-05 · NOTE · SAVE-DIET2 dropped · producer: performance is not a goal, stop optimization. SAVE-DIET2 stopped unmerged (branch/worktree removed); 2.5 R6 pace target removed from the plan. PACE-2 stays merged (its holiday freeze fix is a bug fix).
