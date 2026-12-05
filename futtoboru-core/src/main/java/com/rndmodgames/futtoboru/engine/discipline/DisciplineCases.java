@@ -210,11 +210,11 @@ public final class DisciplineCases {
 
     /** @return how many drink offences the man has on the books this football year */
     static int drinkOffencesThisYear(SaveGame game, Player p, LocalDateTime day) {
-        int year = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.footballYear(day);
+        int year = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.seasonOf(game, day);
         int n = 0;
         for (DisciplineCase c : game.getDisciplineCases()) {
             if (DRINK.equals(c.getKind()) && p.getId().equals(c.getPlayerId()) && c.getOffenceDate() != null
-                    && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.footballYear(c.getOffenceDate()) == year) {
+                    && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.seasonOf(game, c.getOffenceDate()) == year) {
                 n++;
             }
         }

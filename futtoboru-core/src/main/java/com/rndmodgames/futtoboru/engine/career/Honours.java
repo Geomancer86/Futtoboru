@@ -104,7 +104,7 @@ public final class Honours {
     }
 
     private static int yearNow(SaveGame game) {
-        return game == null || game.getGameDate() == null ? 0 : CommitteeManager.footballYear(game.getGameDate());
+        return game == null || game.getGameDate() == null ? 0 : CommitteeManager.seasonOf(game, game.getGameDate());
     }
 
     /** the club's secretary won its league (the fame log's title) */

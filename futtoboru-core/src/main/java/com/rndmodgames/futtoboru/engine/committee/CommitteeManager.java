@@ -337,9 +337,23 @@ public final class CommitteeManager {
         }
     }
 
-    /** The season a day belongs to, as the calendar has it (April turns it): 1888 = the 1888-89 season. */
+    /**
+     * The season a day belongs to, as the calendar has it (April turns it): 1888 = the 1888-89 season. This is the
+     * season being prepared (editions, expectations); an event's season is {@link #seasonOf(SaveGame, LocalDateTime)}.
+     */
     public static int footballYear(LocalDateTime day) {
         return SeasonCalendar.startYearOf(day.toLocalDate());
+    }
+
+    /**
+     * FIX-FYEAR: the season a dated event counts in (an offence, a motion, a dismissal, an honour): up to the rollover
+     * (1 May) an April day is the closing season's ({@link SeasonCalendar#playedSeasonOf}), never before the season
+     * the game started in (a career opening on 1 April 1888 is in 1888-89 from its first day).
+     */
+    public static int seasonOf(SaveGame game, LocalDateTime day) {
+        int played = SeasonCalendar.playedSeasonOf(day.toLocalDate());
+        LocalDateTime start = game != null ? game.getGameStartDate() : null;
+        return start != null ? Math.max(played, SeasonCalendar.startYearOf(start.toLocalDate())) : played;
     }
 
     // ------------------------------------------------------------------------------------------ expectations
@@ -779,7 +793,7 @@ public final class CommitteeManager {
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());
         }
-        SecretaryFame.dismissed(secretary, footballYear(today)); // CAREER-01/02
+        SecretaryFame.dismissed(secretary, seasonOf(game, today)); // CAREER-01/02
         if (ours) {
             com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
         }

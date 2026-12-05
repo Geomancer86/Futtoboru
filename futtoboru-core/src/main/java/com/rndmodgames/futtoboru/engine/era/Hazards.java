@@ -380,7 +380,7 @@ public final class Hazards {
             Player lost = pick(club, rng);
             if (lost != null) {
                 v.append(";who=").append(who(lost));
-                Ageing.leaveForGood(game, club, lost, CommitteeManager.footballYear(today.atStartOfDay()));
+                Ageing.leaveForGood(game, club, lost, CommitteeManager.seasonOf(game, today.atStartOfDay()));
             }
         }
         case RIOT -> {
