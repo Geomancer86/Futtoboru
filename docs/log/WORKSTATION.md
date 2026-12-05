@@ -1590,3 +1590,5 @@
 - 2026-12-05 · MERGE (research) · R-817 (first-season gaps at ceiling) + R-818 (Argentina 1901-05); gate skips abandoned rows; CLAIM ARG-AI-2 (builder for resources/foreign/argentina.csv so researched seasons replace simulated ones).
 
 - 2026-12-05 · NOTE · Jenkins freeze lifted (producer); ws/HOLD-merge-batch merged to develop (ID-SPACE, PLACEHOLDERS, FIX-ABROAD-WEEK; test conflict with ARG-AI-2 resolved: sim season 1906 + [from,to) window); guards + id/foreign/pack tests green, validate 0 errors
+
+- 2026-12-05 · CLAIM · PACK-90, RULE-90 · Season 3 non-lever cards (levers SCOT-PRO/VOTE-91 wait for 9 Dec; CARRY-90 after PACK-90)
