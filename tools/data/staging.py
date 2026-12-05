@@ -37,6 +37,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import evidence_rules  # noqa: E402
 import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
@@ -920,7 +921,8 @@ def run(staging: Path = DEFAULT_STAGING, core_root: Path = validate.DEFAULT_ROOT
         errors, plan, root = build(staging, core_root, Path(t))
         assign_ids.assign(root, write=True, strict=False)  # numbers for the new records, temp copy only
         rep = validate.validate(root)
-        return errors + rep.errors, rep.warnings, plan
+        ev_errors, ev_warnings = evidence_rules.check(staging)  # RAT-E2b: rating evidence files
+        return errors + rep.errors + ev_errors, rep.warnings + ev_warnings, plan
 
 
 def run_incoming(fid: str, staging: Path = DEFAULT_STAGING, core_root: Path = validate.DEFAULT_ROOT):
