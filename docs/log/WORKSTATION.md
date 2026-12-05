@@ -1376,3 +1376,4 @@
 - 2026-12-04 · MERGE (research) · R-758 @ a629b512 · 7 economy rows (admission all four seasons, wage-max 1905-06/1919-20/1925-26; wage-min and prize money not found) (validate 0 errors); branch deleted (D49). CLAIM R-760, R-761.
 - 2026-12-04 · MERGE (research) · R-759 @ 46b21155 · 80 positions, 1905-06 41.5% (own-article route exhausted) (validate 0 errors); branch deleted (D49). CLAIM R-762.
 - 2026-12-04 · MERGE (research) · R-761 @ 57a52ee8 · 12 governing bodies 1900-1914 incl. FIFA (validate 0 errors); branch deleted (D49). Asked the D61 PM for the next research priorities (L1/L2 free-source deficits nearly closed); holding at 2 lanes.
+- 2026-12-04 · MERGE (research) · R-762 @ d56b4370 · 1905-06 G1 grounds 100% (L1 passed), capacity 37.5% (Valley Parade 1886 figure dropped) (validate 0 errors); branch deleted (D49).

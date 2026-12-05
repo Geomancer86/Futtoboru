@@ -1344,7 +1344,8 @@
       "james-pass-stockport-county-1865",
       "james-goodwin-stockport-county-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q16615642, https://www.wikidata.org/wiki/Q22162769, https://www.wikidata.org/wiki/Q7407261"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q16615642, https://www.wikidata.org/wiki/Q22162769, https://www.wikidata.org/wiki/Q7407261 Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "barnsley",
@@ -1366,7 +1367,8 @@
       "tommy-birtles-barnsley-1865",
       "joe-brooks-barnsley-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q2028098, https://www.wikidata.org/wiki/Q21061683, https://www.wikidata.org/wiki/Q2327842, https://www.wikidata.org/wiki/Q3436400, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q6209056, https://www.wikidata.org/wiki/Q7819931, https://www.wikidata.org/wiki/Q97342986"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q2028098, https://www.wikidata.org/wiki/Q21061683, https://www.wikidata.org/wiki/Q2327842, https://www.wikidata.org/wiki/Q3436400, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q6209056, https://www.wikidata.org/wiki/Q7819931, https://www.wikidata.org/wiki/Q97342986 Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "clapton-orient",
@@ -1396,7 +1398,8 @@
       "richard-orton-clapton-orient-1865",
       "david-dougal-clapton-orient-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q20876299, https://www.wikidata.org/wiki/Q2470716, https://www.wikidata.org/wiki/Q4912242, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6222331, https://www.wikidata.org/wiki/Q7172913, https://www.wikidata.org/wiki/Q7507764"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q20876299, https://www.wikidata.org/wiki/Q2470716, https://www.wikidata.org/wiki/Q4912242, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6222331, https://www.wikidata.org/wiki/Q7172913, https://www.wikidata.org/wiki/Q7507764 Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "gainsborough-trinity",
@@ -1415,7 +1418,8 @@
       "clifford-winter-gainsborough-trinity-1865",
       "george-smith-gainsborough-trinity-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q10464852, https://www.wikidata.org/wiki/Q4797996, https://www.wikidata.org/wiki/Q4912880"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q10464852, https://www.wikidata.org/wiki/Q4797996, https://www.wikidata.org/wiki/Q4912880 Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "glossop-north-end",
@@ -1432,7 +1436,8 @@
       "james-dargue-glossop-north-end-1865",
       "george-mcdiarmid-glossop-north-end-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q16066824, https://www.wikidata.org/wiki/Q22017380, https://www.wikidata.org/wiki/Q6112274, https://www.wikidata.org/wiki/Q6209896, https://www.wikidata.org/wiki/Q6227819, https://www.wikidata.org/wiki/Q940333"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q16066824, https://www.wikidata.org/wiki/Q22017380, https://www.wikidata.org/wiki/Q6112274, https://www.wikidata.org/wiki/Q6209896, https://www.wikidata.org/wiki/Q6227819, https://www.wikidata.org/wiki/Q940333 Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   },
   {
     "club": "chesterfield-town",
@@ -1449,7 +1454,8 @@
       "joseph-ball-chesterfield-town-1865",
       "alfred-gilberthorpe-chesterfield-town-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q5379313, https://www.wikidata.org/wiki/Q5540208"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q5379313, https://www.wikidata.org/wiki/Q5540208 Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+    "ground": "saltergate"
   },
   {
     "club": "burton-united",
@@ -1470,6 +1476,7 @@
       "fergus-hunt-burton-united-1865",
       "fred-stanley-burton-united-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q5084465, https://www.wikidata.org/wiki/Q5496265, https://www.wikidata.org/wiki/Q6290596, https://www.wikidata.org/wiki/Q8005844"
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q5084465, https://www.wikidata.org/wiki/Q5496265, https://www.wikidata.org/wiki/Q6290596, https://www.wikidata.org/wiki/Q8005844 Ground source: https://en.wikipedia.org/wiki/Burton_United_F.C.",
+    "ground": "peel-croft"
   }
 ]
