@@ -195,3 +195,17 @@ Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after th
 - **B. Division level:** tiers are relative to the sampled clubs (six in 1898-99) with no First/Second Division weighting,
   so Second Division regulars rank level with First Division men (Small Heath's Robertson R 0.90 above Meredith 0.85).
   Question: division level as an input, or a pool split per division (1898-99 review)? Club finish stays a flag only (§8.7).
+  **RAT-E9 built both behind `--division-mode {off,input,pool}`** (`ratings_from_evidence.py`, `rating_review.py --division-mode X
+  [--compare]`); `off` is the default and today's output byte for byte. Level comes from the per-division league tables
+  (`league_table_<season>_<first|second|third>.csv`: which division a club played in, never where it finished, §8.7).
+  - `input`: S and the thin-man prior each lose a step per division below the top (`DIV_S_STEP`, `DIV_PRIOR_STEP`, both 0.10,
+    **placeholder, D30**). One pool, so a Second Division man needs about 0.10 of S more to equal a First Division man.
+  - `pool`: every percentile (sub-scores and P) is taken inside (position pool, division), so each division has its own top
+    tier. No weight to tune, but it throws away the cross-division difference entirely.
+  - 1892-93 (two divisions, 168 men), men in the top 30 who played Second Division: off 18, input 14, pool 18; tier-5 men
+    (First/Second): off 9/16, input 13/6, pool 11/16. How the pilot review should choose: read the §5 list and the
+    `--compare` section for 1892-93 and 1898-99 and ask (1) is a Second Division regular ever above a First Division
+    regular of the same evidence (`input` removes that, `pool` does not)? (2) does each division still show a believable
+    best man (`pool` guarantees it, `input` can leave a whole division at tier 3-4)? Choose `input` if the answer to (1)
+    matters most, `pool` if the game rates men against their own division's peers (a Second Division star is a star), and
+    tune the 0.10 steps only on sourced evidence of the level gap. A club with no known division counts as top.
