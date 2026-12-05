@@ -4,3 +4,4 @@ Sources: RSSSF arg22.html and arg23.html (Ciullini, from La Nacion and La Prensa
 
 ## Per season
 - 1922 Amateurs: 21 clubs, 429 rows (57 printed rounds). Table equals rows for 17 clubs. Exceptions: River Plate / San Lorenzo (the match "continued on May 13" is not in the printed round lists: row with blank goals), Atlanta / Barracas Central (goals of a suspended match decided on points counted by the table).
+- 1923 Amateurs: 21 clubs, 212 rows (22 printed rounds + one forfeit round). Table equals rows for all 21 clubs (awards count as win/loss without goals). New club: argentino-del-sud. Estudiantes (C) mapped to estudiantes-c-buenos-aires (label of 1920); not merged with estudiantes-buenos-aires. Exception lists the clubs with rows without goals.

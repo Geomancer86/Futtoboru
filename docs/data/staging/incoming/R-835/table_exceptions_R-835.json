@@ -29,5 +29,32 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg22.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-independiente",
+      "barracas-central",
+      "ferro-carril-oeste",
+      "platense",
+      "club-atletico-lanus",
+      "club-atletico-tigre",
+      "banfield-athletic-club",
+      "club-atletico-atlanta",
+      "gimnasia-y-esgrima-la-plata",
+      "san-lorenzo-de-almagro",
+      "quilmes-cricket-club",
+      "hispano-argentino",
+      "argentino-del-sud",
+      "sportivo-buenos-aires"
+    ],
+    "reason": "Asociacion Amateurs 1923. The printed table equals the rows for all 21 clubs (games, W-D-L, GF, GA, points), with awards (wp-lp, lp-wp) counted as a win and a loss without goals. Rows without goals: awards for forfeits and abandoned or suspended matches decided on points (Banfield v Platense, Independiente v Defensores de Belgrano, Independiente v River Plate, Barracas Central v Independiente, Ferro Carril Oeste v Platense, Atlanta v Barracas Central, Gimnasia y Esgrima v San Lorenzo, Platense v Quilmes, Tigre v Sportivo Almagro, Argentino del Sud v Platense, Gimnasia y Esgrima v Tigre, Sportivo Buenos Aires v Atlanta, Ferro Carril Oeste v Argentino del Sud) and the first part of two suspended matches that were continued (River Plate v Defensores de Belgrano, printed 2:0 at suspension on 12 August, continued 30 December; Lanus v Tigre, printed 0:2 at suspension on 23 December, continued 13 January 1924; the continuation is the later row). The printed scores of the awarded matches (e.g. 1:1, 2:1, 0:0) stay in the notes and are not taken into the rows. Vélez Sarsfield v Defensores de Belgrano (13 January 1924, 1-0) replaces a 0-0 match played on 18 November that RSSSF says was a friendly; Ferro Carril Oeste v Platense was played as a 1-0 friendly and Platense later forfeited. The clubs listed are those whose rows without goals the computed table cannot show as goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
   }
 ]

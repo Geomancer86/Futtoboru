@@ -1,0 +1,73 @@
+{
+  "id": "1923",
+  "name": "1923 Season",
+  "description": "Staged pack for the 1923 season (calendar-year season): Argentine football (rules and reference; start state stays 1888-89).",
+  "start": "1923-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg23.html"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-aam-primera-division-1923",
+      "competition": "argentine-aam-primera-division",
+      "name": "1923 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "barracas-central",
+        "gimnasia-y-esgrima-la-plata",
+        "hispano-argentino",
+        "club-atletico-san-isidro",
+        "velez-sarsfield",
+        "sportivo-buenos-aires",
+        "argentino-del-sud",
+        "club-atletico-tigre",
+        "platense",
+        "quilmes-cricket-club",
+        "club-atletico-atlanta",
+        "banfield-athletic-club",
+        "club-atletico-defensores-de-belgrano",
+        "ferro-carril-oeste",
+        "estudiantil-porteno",
+        "estudiantes-c-buenos-aires",
+        "club-atletico-lanus"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg23.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1923 (RSSSF arg23.html): 21 clubs, 20 matches each (one round shown as 'Round 23?'); San Lorenzo champions with 35 points, declared on 30 December. Matches run to 27 January 1924. Forfeits and matches abandoned or suspended and decided on points are awards without a score; matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw. RSSSF labels Independiente (A), Platense (VL) and Estudiantes (C) without explaining the brackets: mapped to club-atletico-independiente, platense and estudiantes-c-buenos-aires (the label of the 1920 Amateurs); identity of estudiantes-c-buenos-aires with estudiantes-buenos-aires (1922) not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg23.html",
+          "notes": "First match printed 1923-03-11 (RSSSF, AAF Copa Campeonato); the Asociacion Amateurs starts 1923-07-22. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg23.html",
+          "notes": "Last league matches of the calendar year 1923-12-30 (both leagues); the Amateurs matches run on to 1924-01-27 and the AAF play-offs to 1924-04-27 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg23.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    }
+  ]
+}
