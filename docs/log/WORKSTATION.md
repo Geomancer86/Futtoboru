@@ -1452,3 +1452,4 @@
 - 2026-12-05 · CLAIM · DIFF-03
 - 2026-12-05 · MERGE · CAREER-04c @ f10227cd · staff school: trainer (physical/keeper), best two committee men (negotiating/admin), captain (technical/mental), friendly paper >+40 (press); full/half/quarter, cap from learn.school (+50% Normal), 8-week rule, why lines, AI season step; clerk role + facilities wait (no data); StaffSchoolGameTests on a seeded game; tests + guards green on the merge with DIFF-02. Branch deleted.
 - 2026-12-05 · CLAIM · CAL-CAREER
+- 2026-12-05 · NOTE for B3 RULE-EFF2 · research relabelled all staged press items from kind rule to authority (G3 honest): G3 now 1890-91 50%, 1892-93/1893-94 100%, 1898-99 33.3%, 1905-06 0%. The gaps are real laws without effects: `python tools/data/pack_gate.py --season <s> --json` lists them (needs origin/research staging). 38 rule events remain staged (ifab/fa/football-league + 3 League-regulation press items).
