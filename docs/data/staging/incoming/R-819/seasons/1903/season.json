@@ -1,0 +1,42 @@
+{
+  "id": "1903",
+  "name": "1903 Season",
+  "description": "Staged pack for the 1903 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1903-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1903"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1903",
+      "competition": "uruguayan-primera-division",
+      "name": "1903 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "deutscher-fussball-klub-montevideo",
+        "montevideo-wanderers-uruguay",
+        "albion-uruguay",
+        "triunfo-uruguay",
+        "uruguay-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1903",
+        "https://en.wikipedia.org/wiki/1903_Uruguayan_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Seven clubs (Montevideo Wanderers and Triunfo new, so Wanderers is the club of the 1905 table), double round-robin; Triunfo v Wanderers was not played. CURCC and Nacional level on 22 points: playoff Nacional 3-2 CURCC (results_1903_uruguay_playoff.csv); Nacional champions. Playoff date: es Wikipedia 28 Aug 1904, en Wikipedia 29 Aug 1904 - disagree, date left blank. The pages print the final table only."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    }
+  ]
+}

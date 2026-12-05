@@ -1,0 +1,12 @@
+[
+  {
+    "id": "nacional-b-montevideo",
+    "name": "Nacional B",
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-819: second team of Club Nacional de Football (substitute players) that played the 1906 Primera Division, 0 points in ten matches (RSSSF prints Nacional 'B'; es Wikipedia: the only time such a thing happened in the Uruguayan championships). The RSSSF 1907 notes also say Nacional 'B' was disjoint after forfeiting its first three matches; its 1907 table has no Nacional B row, nothing staged for 1907. Nothing else read about the club."
+  }
+]

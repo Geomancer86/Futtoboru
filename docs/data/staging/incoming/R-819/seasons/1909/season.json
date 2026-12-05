@@ -1,0 +1,45 @@
+{
+  "id": "1909",
+  "name": "1909 Season",
+  "description": "Staged pack for the 1909 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1909-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1909",
+      "competition": "uruguayan-primera-division",
+      "name": "1909 Uruguayan Primera Division",
+      "participants": [
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "river-plate-fc-montevideo",
+        "nacional-uruguay",
+        "dublin-montevideo",
+        "central-football-club-montevideo",
+        "bristol-montevideo",
+        "colon-montevideo",
+        "teutonia-montevideo",
+        "french-montevideo",
+        "oriental-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+      ],
+      "notes": "Eleven clubs, double round-robin of 20 matches each; Central, Colon and Oriental promoted. Final table only; RSSSF and es Wikipedia agree on every figure (RSSSF prints Central and Bristol both 6th and skips 8th)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    }
+  ]
+}
