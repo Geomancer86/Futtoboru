@@ -5,10 +5,12 @@
   "start": "1902-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
-    "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup"
+    "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex1903.html"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -138,6 +140,22 @@
         "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1902-09-20, qualifying rounds 4 Oct, 18 Oct, 1 Nov, 15 Nov, 29 Nov (five), intermediate round Sat 1902-12-13 (replays 17, 18 and 22 Dec), R1 proper Sat 1903-02-07 (replays 11, 12 and 16 Feb), R2 02-21 (replay 02-26), R3 03-07 (no replays), SF 03-21, F 04-18."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17). PACK-05: middlesbrough, burnley, west-ham-united, kidderminster-harriers, bishop-auckland, swindon-town, brentford, bristol-rovers, new-brompton, burton-united added to the participants: they play in the proper rounds of the results (docs/data/facup_1902-03.csv)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1902-03",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1902-03 Mexico Association Foot-ball League",
+      "participants": [
+        "orizaba-athletic-club",
+        "reforma-athletic-club-mexico-city",
+        "british-club-mexico-city",
+        "cf-pachuca",
+        "mexico-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1903.html"
+      ],
+      "notes": "Five clubs as printed (RSSSF 'Pachuca AC' staged as cf-pachuca, whose record names Pachuca Athletic Club; 'British Club'/'British FC' as british-club-mexico-city). Single round robin, 4 matches each, 2 a win and 1 a draw (implied by the table). Season opened 19 October 1902 (Mexico CC 1-5 British Club). The Orizaba v Mexico CC match of 2 November was postponed; on 1 February (as printed, no year) Mexico CC did not start and the match was awarded to Orizaba after the league meeting of 7 February; no score is printed (kept as a row without goals). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {

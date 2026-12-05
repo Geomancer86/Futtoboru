@@ -309,5 +309,111 @@
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'."
+  },
+  {
+    "id": "football-league-fourth",
+    "name": "Football League Fourth Division",
+    "longName": "The Football League, Fourth Division",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 4,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "reElectionPlaces": 4,
+    "reElectionFrom": 1958,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "PM 2026-12-05 for R-808: formed 1958-59 when the regional Third Divisions were merged into national Third and Fourth Divisions (24 clubs each); the bottom four applied for re-election, the top four were promoted (Wikipedia Football League Fourth Division)."
+  },
+  {
+    "id": "uruguayan-primera-division",
+    "name": "Uruguayan Primera Division",
+    "longName": "The Uruguayan Association Football League championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900",
+      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-814. First Uruguayan championship (1900), four clubs, run by the Uruguayan Association Football League (AUF). Name 'Uruguayan Primera Division' is the Wikipedia series title; RSSSF heading is the Uruguayan Association Football League."
+  },
+  {
+    "id": "campeonato-paulista",
+    "name": "Campeonato Paulista",
+    "longName": "The Sao Paulo state football championship (Liga Paulista de Foot-Ball)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "R-814. First Campeonato Paulista (1902), five clubs, run by the Liga Paulista de Foot-Ball; recognised as official by the FPF in later years (pt Wikipedia)."
+  },
+  {
+    "id": "campeonato-carioca",
+    "name": "Campeonato Carioca",
+    "longName": "The Rio de Janeiro football championship (Liga Metropolitana de Football)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
+    ],
+    "notes": "R-814. First Campeonato Carioca (1906), six first-division clubs, run by the Liga Metropolitana de Football (LMF); a second level existed (Riachuelo its champion)."
+  },
+  {
+    "id": "irish-league",
+    "name": "Irish League",
+    "longName": "The Irish Football League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "R-813: first season 1890-91, eight clubs (Linfield, Ulster, Distillery, Cliftonville, Glentoran, Oldpark, Clarence, Milford), 14 games each, two points a win (Wikipedia). AI competition record; the player never sits in it."
+  },
+  {
+    "id": "paraguayan-primera-division",
+    "name": "Paraguayan Primera Division",
+    "longName": "Liga Paraguaya de Fútbol championship (Copa El Diario)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-815. First Paraguayan league season (1906): six clubs, double round robin of ten rounds, first match 8 July 1906 (RSSSF; es Wikipedia 'July to ¿September?'). RSSSF: Liga Paraguaya de Fútbol founded 18 June 1906, the cup was the Copa El Diario. Name 'Paraguayan Primera Division' follows the Argentine record's series-title style, not a printed title."
+  },
+  {
+    "id": "peruvian-primera-division",
+    "name": "Peruvian Primera Division",
+    "longName": "Liga Peruana de Football, Primera División",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1912.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1912"
+    ],
+    "notes": "R-815. First organised Peruvian league season (1912, 'first season with organised league, covering Lima, Callao, and suburbs such as Miraflores and Barranco', RSSSF): eight clubs of Lima, a Segunda División alongside. Name 'Peruvian Primera Division' is a series label, not a printed title."
+  },
+  {
+    "id": "la-paz-football-association-championship",
+    "name": "La Paz Football Association Championship",
+    "longName": "Championship of the La Paz Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol14.html",
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-815. First championship of the La Paz Football Association (founded 22 February 1914 as 'La Paz Football Association', es Wikipedia): eight clubs, seven matches each; champion The Strongest, runner-up Colegio Militar (RSSSF). Also played in 1914: the Torneo Copa Pinto (final Law Player's 5-2 The Strongest) and a Segunda División Copa Bautista Saavedra (not staged). The only Bolivian league of the time (departmental)."
+  },
+  {
+    "id": "liga-mexicana-de-football-amateur-association",
+    "name": "Liga Mexicana de Football Amateur Association",
+    "longName": "Mexico Association Foot-ball League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1903.html"
+    ],
+    "notes": "R-815. First Mexican league (RSSSF: formed 19 July 1902, five teams, single round robin). The 1902-03 season opened 19 October 1902. RSSSF title 'Mexico Association Foot-ball League'; the Liga Mexicana de Football Amateur Association is the es Wikipedia name staged on the club records."
   }
 ]

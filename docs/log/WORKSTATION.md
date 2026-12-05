@@ -1563,3 +1563,11 @@
 - 2026-12-05 · DONE · PACE-2 · merged eb0afb47 (holiday freeze fixed, ECS warm-up; steady day unchanged ~one ECS match: <=2 s = producer call vs D53 C-9; MatchDayPaceTest timing advisory, re-measure on Jenkins)
 
 - 2026-12-05 · NOTE · SAVE-DIET2 dropped · producer: performance is not a goal, stop optimization. SAVE-DIET2 stopped unmerged (branch/worktree removed); 2.5 R6 pace target removed from the plan. PACE-2 stays merged (its holiday freeze fix is a bug fix).
+- 2026-12-05 · CLAIM (research) · next pack after Argentina 1893: roadmap item 4 era start 1965-66 (staging had 10 squads, no season.json/CSVs): R-808 season+tables+results, R-809 Div 1 squads, R-810 Div 2 squads.
+- 2026-12-05 · MERGE (research) · R-810 (1965-66 Div 2: 3 clubs, 55 new men); age check 0; CLAIM R-811 births.
+- 2026-12-05 · MERGE (research) · R-808 (1965-66 season + 4 tables + Div1/2 results; competition football-league-fourth) + R-809 + R-811 (56 births); validate 0, age 0; branches deleted (D49). Producer LATAM decisions saved (AI-only real-then-simulated, first-season snapshots, tours+news, sea leg now).
+- 2026-12-05 · CLAIM · R-812 GOLD-DATA, R-813 PACK-90 prep (WS PM asks), R-814/R-815 LATAM first seasons, SEA-01 sea leg + tours (WS code lane, ws/SEA-01); ARG-AI league lane waits for PACK-AR93.
+- 2026-12-05 · NOTE · sea-leg lane renamed SEA-LEG-01 (ws/SEA-LEG-01); SEA-01 is the older SEASON_PACKS card (WS PM).
+- 2026-12-05 · MERGE (develop) · SEA-LEG-01 @ ec3e3f91 (sea leg + summer tours) and PACK-AR93 @ bba84b61 (Argentina 1893 playable start; id space core 1-49,999, packs 10k blocks down from 99,999; history waits for season end); PLACEHOLDERS.md regenerated; Jenkins: latest finished develop builds SUCCESS. CLAIM ARG-AI (ws/ARG-AI).
+- 2026-12-05 · MERGE (research) · R-814 LATAM first seasons (Uruguay 1900, Sao Paulo 1902, Rio 1906); pack_ready maps LATAM leagues (several per season); tests 376 passed; validate 0.
+- 2026-12-05 · MERGE (research) · R-813 (1890-91 prep) + R-815 (Paraguay 1906, Peru 1912, Bolivia 1914, Mexico 1902-03); tests 377 passed, validate 0; branches deleted (D49).

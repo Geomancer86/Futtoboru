@@ -63,7 +63,7 @@
       "richard-whittle-1864": { "position": "full-back", "source": "wp-season-1888-89" }
     },
     "footballIq": {
-      "fred-dewhurst-1863": { "value": 16, "source": "docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final, schoolmaster, 9 England caps", "confidence": "placeholder" }
+      "fred-dewhurst-1863": { "value": 16, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final, schoolmaster, 9 England caps", "confidence": "placeholder" }
     },
     "ratings": {
       "fred-dewhurst-1863": { "tier": 5, "roles": ["clever-passer", "captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Fred_Dewhurst, W:1889_FA_Cup_final; 9 England caps 1886-89 and 11 goals; 12 League goals; captain in the 1889 Final" },
@@ -158,7 +158,7 @@
       }
     },
     "footballIq": {
-      "archie-hunter-1859": { "value": 17, "source": "docs/data/history/PLAYERS_1888-89.md: captain of the 1887 Cup winners, \"The Old Warhorse\"", "confidence": "placeholder" }
+      "archie-hunter-1859": { "value": 17, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain of the 1887 Cup winners, \"The Old Warhorse\"", "confidence": "placeholder" }
     },
     "ratings": {
       "albert-allen-1867": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Allen; England cap 1888 with a hat-trick; top scorer, 19 goals, incl. the first League hat-trick" },
@@ -248,7 +248,7 @@
       "t-tomkyes-1866": { "position": "left-wing", "source": "wp-season-1888-89-line" }
     },
     "footballIq": {
-      "john-brodie-1862": { "value": 15, "source": "docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final and England captain on his debut", "confidence": "placeholder" }
+      "john-brodie-1862": { "value": 15, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final and England captain on his debut", "confidence": "placeholder" }
     },
     "ratings": {
       "harry-wood-1868": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Wood_(footballer,_born_1868); top scorer with 13 goals" },
@@ -798,7 +798,7 @@
       "joe-davies-1870": { "position": "right-wing", "source": "wp-season-1888-89" }
     },
     "footballIq": {
-      "nick-ross-1863": { "value": 18, "source": "docs/data/history/PLAYERS_1888-89.md: Preston's captain, called a \"footballing genius\" by William Pickford (1906)", "confidence": "placeholder" }
+      "nick-ross-1863": { "value": 18, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: Preston's captain, called a \"footballing genius\" by William Pickford (1906)", "confidence": "placeholder" }
     },
     "ratings": {
       "joe-davies-1870": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Davies_(footballer,_born_1870); 8 apps and 2 goals; first of 11 Wales caps on 15 Apr 1889 (1 cap by the end of 1888-89, tier 3 rule 1-2 caps) (RAT-02)" },
@@ -905,7 +905,7 @@
       "robert-duckworth-1865": { "position": "inside-right", "source": "wp-player" }
     },
     "footballIq": {
-      "dan-friel-1860": { "value": 15, "source": "docs/data/history/PLAYERS_1888-89.md: club captain since 1883, 300+ games", "confidence": "placeholder" }
+      "dan-friel-1860": { "value": 15, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: club captain since 1883, 300+ games", "confidence": "placeholder" }
     },
     "ratings": {
       "dan-friel-1860": { "tier": 3, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Dan_Friel; centre-half and captain since 1883, the only ever-present" },
@@ -1266,7 +1266,7 @@
       "bill-smalley-1865": { "position": "inside-right", "source": "wp-season-1888-89-line" }
     },
     "footballIq": {
-      "tommy-clare-1865": { "value": 14, "source": "docs/data/history/PLAYERS_1888-89.md: captain in 1888, 4 England caps", "confidence": "placeholder" }
+      "tommy-clare-1865": { "value": 14, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in 1888, 4 England caps", "confidence": "placeholder" }
     },
     "ratings": {
       "bill-rowley-1863": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_Rowley; keeper, England cap 1889, 21 apps" },

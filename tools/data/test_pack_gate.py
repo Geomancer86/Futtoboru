@@ -84,6 +84,9 @@ def test_argentine_division_files():
     import pack_ready
     sj = {"editions": [{"competition": "argentine-primera-division"}]}
     assert pack_ready.divisions_of("1893", sj) == [("argentine-primera-division", "_argentina")]
+    both = {"editions": [{"competition": "argentine-primera-division"}, {"competition": "uruguayan-primera-division"}]}
+    assert pack_ready.divisions_of("1900", both) == [("argentine-primera-division", "_argentina"),
+                                                     ("uruguayan-primera-division", "_uruguay")]
 
 
 def test_measure_on_fixture(tmp_path):
