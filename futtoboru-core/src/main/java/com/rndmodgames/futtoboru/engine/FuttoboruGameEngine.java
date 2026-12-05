@@ -937,11 +937,22 @@ public class FuttoboruGameEngine {
         // W-13: the club's delegate: the letter before a meeting, the ceremonial minutes in Historical
         step("era.delegate", () -> com.rndmodgames.futtoboru.engine.era.Delegate.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // VOTE-91: the spring 1891 penalty-kick letter and the vote's result (a special meeting in April, the Board in June)
+        step("era.penaltyVote", () -> {
+            SaveGame g = gameInstance.getCurrentGame();
+            if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.daily(g, newDate.toLocalDate(),
+                    Futtoboru.randomOf(gameInstance), messageManager)) {
+                eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
+            }
+        });
         // W-06: the minutes of a meeting held today (and a press editorial on a notable result)
         step("era.minutes", () -> com.rndmodgames.futtoboru.engine.era.Minutes.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
+                newDate.toLocalDate()));
+        // RULE-91: a levy the League calls from its members (five guineas, 19 Sep 1891) is booked on its day, every club
+        step("era.levy", () -> com.rndmodgames.futtoboru.engine.era.LeagueLevy.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate()));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)

@@ -77,6 +77,11 @@ public class CandidatesScreenTable extends VisTable {
         this.currentClub = club;
     }
 
+    /** Show this pool region (as the region box would); SCOT-PRO2: the Scotch professors' letter opens on Scotland */
+    public void showRegion(String id) {
+        this.regionId = id;
+    }
+
     /** QOL2-U8: the width of the detail panel at the right, and of each list column (all fixed, so UiFit may shrink them) */
     static final float PANEL_W = 300f;
     /** marker, name, age, position, trainer, committee, tipped by, action */
@@ -187,6 +192,31 @@ public class CandidatesScreenTable extends VisTable {
         top.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
+        // SCOT-PRO: with a Scottish region, an English club may lure a man of a Scottish club south (before 1893)
+        if ("scotland".equals(region.country())) {
+            VisTable scots = ScotchProfessorsCard.card(save, currentClub, save.getGameDate(),
+                    Futtoboru.randomOf(game), this::updateDynamicComponents);
+            if (scots != null) {
+                this.add(scots).left().padBottom(UiTheme.space("sm")).row();
+            }
+        } else {
+            // SCOT-PRO2: elsewhere, a one-line pointer north (English club, before 1893) with a button to Scotland
+            String north = null;
+            for (PoolRegion r : regions) {
+                if (north == null && "scotland".equals(r.country())) {
+                    north = r.dataId();
+                }
+            }
+            final String to = north;
+            VisTable hint = to == null ? null
+                    : ScotchProfessorsCard.hint(currentClub, save.getGameDate(), () -> {
+                        regionId = to;
+                        updateDynamicComponents();
+                    });
+            if (hint != null) {
+                this.add(hint).left().padBottom(UiTheme.space("sm")).row();
+            }
+        }
 
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
         List<Row> shown = buildRows(save, men, today);

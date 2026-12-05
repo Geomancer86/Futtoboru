@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -128,6 +129,22 @@
         "notes": "Calendar printed on the Wikipedia page: extra preliminary round Sat 1904-09-10, preliminary round 09-17, qualifying rounds 1 Oct, 15 Oct, 29 Oct, 12 Nov, 26 Nov and 10 Dec (six), intermediate round Sat 1905-01-14 (replays 18 Jan; Fulham v Manchester United replay 23 Jan), R1 proper Sat 1905-02-04 (replays 8, 9 and 13 Feb), R2 02-18 (replays 22 and 23 Feb), R3 03-04 (Preston v The Wednesday replay 03-09), SF 03-25 (Villa v Everton replay 03-29), F 04-15."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1904-05",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1904-05 Mexico Association Foot-ball League",
+      "participants": [
+        "cf-pachuca",
+        "british-club-mexico-city",
+        "reforma-athletic-club-mexico-city",
+        "san-pedro-golf-club",
+        "puebla-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1905.html"
+      ],
+      "notes": "Five clubs; Puebla AC and San Pedro Golf Club new. Three matches awarded (Puebla-San Pedro, British-Puebla, Reforma-Puebla) kept without goals. San Pedro v Pachuca (round 10) is printed only as postponed; the printed table implies a played 0-0 draw for both clubs, which is not staged as a score. Ranked by goal average (British and Pachuca level on 12). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -191,5 +208,6 @@
       }
     ],
     "notes": "R-504: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

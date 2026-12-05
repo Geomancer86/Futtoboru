@@ -191,6 +191,10 @@ public final class CallUps {
                 if (!country.equals(nationality(p)) || !Availability.of(p, when).isAvailable()) {
                     continue;
                 }
+                if ("scotland".equals(country) && p.isSfaBanned()
+                        && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
+                    continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
+                }
                 double s = score(p, country);
                 if (s >= SCORE_MIN) {
                     scores.put(p, s);

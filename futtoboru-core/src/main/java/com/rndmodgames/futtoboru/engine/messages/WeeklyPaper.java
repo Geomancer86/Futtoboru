@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.ScotchApproach;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
@@ -75,6 +76,8 @@ public final class WeeklyPaper {
     static final int SYSTEMS_SHOWN = 4;
     /** A win by this many goals is a big win. */
     public static final int BIG_WIN = 4;
+    /** SCOT-PRO2: the most Scotch-professor lines a number prints (placeholder, D30) */
+    public static final int SCOT_LINES = 2;
 
     private static final String[] MONTHS = { "january", "february", "march", "april", "may", "june", "july",
             "august", "september", "october", "november", "december" };
@@ -185,7 +188,8 @@ public final class WeeklyPaper {
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_abroad", "paper_abroad_row",
                 "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
-                "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
+                "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
+                "scotpro2_paper_signed", "scotpro2_paper_kept"));
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -736,6 +740,7 @@ public final class WeeklyPaper {
                 lines.add(line);
             }
         }
+        lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
         if (lines.isEmpty()) {
             return;
         }
@@ -744,6 +749,44 @@ public final class WeeklyPaper {
         for (String line : lines) {
             out.append(line).append('\n');
         }
+    }
+
+    /**
+     * SCOT-PRO2: one line per Scot settled in the week (his answer came on the approach's due day): gone south to an
+     * English AI club, or kept by his Scottish AI club's counter-offer; earliest first, then lowest id, at most
+     * {@link #SCOT_LINES}. The player's own journeys and his own Scots are told in letters, not here.
+     */
+    static List<String> scotchLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).scotchLines(monday.minusDays(7));
+    }
+
+    private List<String> scotchLines(LocalDate from) {
+        List<ScotchApproach> picked = new ArrayList<>();
+        for (ScotchApproach a : game.getScotchApproaches()) {
+            if (a == null || a.getDue() == null || !inWeek(a.getDue(), from)) {
+                continue;
+            }
+            boolean aiLured = ScotchApproach.SIGNED.equals(a.getStatus()) && !isOwn(a.getClub());
+            boolean aiKept = ScotchApproach.KEPT.equals(a.getStatus()) && !isOwn(a.getScotClub());
+            if ((aiLured || aiKept) && game.getClubById(a.getClub()) != null
+                    && game.getClubById(a.getScotClub()) != null && playerName(a.getPlayer()) != null) {
+                picked.add(a);
+            }
+        }
+        picked.sort(Comparator.comparing(ScotchApproach::getDue)
+                .thenComparing(ScotchApproach::getId, Comparator.nullsLast(Comparator.naturalOrder())));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size() && i < SCOT_LINES; i++) {
+            ScotchApproach a = picked.get(i);
+            out.add(t(ScotchApproach.SIGNED.equals(a.getStatus()) ? "scotpro2_paper_signed" : "scotpro2_paper_kept",
+                    playerName(a.getPlayer()), clubName(a.getScotClub()), clubName(a.getClub())));
+        }
+        return out;
+    }
+
+    private boolean isOwn(Long clubId) {
+        Club own = game.getCurrentClub();
+        return own != null && own.getId() != null && own.getId().equals(clubId);
     }
 
     /**

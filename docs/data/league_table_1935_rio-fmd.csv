@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1935,1,botafogo-football-club,21,15,4,2,70,42,34,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,2,vasco-da-gama,21,14,4,3,59,22,32,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,3,sao-cristovao-rio,21,6,10,5,42,37,22,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,4,andarahy-rio,21,7,7,7,52,52,21,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,5,bangu-athletic-club,21,6,7,8,55,62,19,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,6,madureira-esporte-clube,21,5,8,8,34,44,18,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,7,carioca-rio,21,5,4,12,30,47,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm
+1935,8,olaria-rio,21,3,2,16,29,65,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1935.htm

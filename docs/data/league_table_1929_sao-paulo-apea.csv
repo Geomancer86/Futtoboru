@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1929,1,sport-club-corinthians-paulista,7,7,0,0,33,8,14,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,2,santos-futebol-clube,7,5,1,1,30,13,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,3,palestra-italia-sao-paulo,7,4,2,1,21,11,10,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,4,portuguesa-sao-paulo,7,3,2,2,20,22,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,5,guarani-campinas,7,2,2,3,15,15,6,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,6,esporte-clube-sirio,7,1,1,5,9,21,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,7,silex-sao-paulo,7,1,0,6,8,26,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm
+1929,8,club-athletico-ypiranga-sao-paulo,7,1,0,6,8,28,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1929.htm

@@ -97,7 +97,7 @@ class ForeignLeagueCardLayoutTest extends BaseTest {
             VisTextButton prev = real.findActor(ForeignLeagueCard.PREV);
             assertTrue(prev.isDisabled(), "1893 is the first season");
 
-            VisTable sim = ForeignLeagueCard.build(LocalDate.of(1901, 6, 30), 7L, 1901, picked::set);
+            VisTable sim = ForeignLeagueCard.build(LocalDate.of(1931, 6, 30), 7L, 1931, picked::set);
             stage.clear();
             stage.addActor(sim);
             validate(stage.getRoot());

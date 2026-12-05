@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1917,1,cinco-de-abril-santiago,8,5,1,2,,,11,champions,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,2,arco-iris-santiago,8,4,2,2,,,10,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,3,instituto-nacional-santiago,8,2,4,2,,,8,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,4,magallanes,8,3,2,3,,,8,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,5,liverpool-santiago,8,2,4,2,,,8,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,6,maestranza-atletico-santiago,8,3,2,3,,,8,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,7,gimnastico-arturo-prat-santiago,8,2,3,3,,,7,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,8,morning-star-santiago,8,2,2,3,,,6,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917
+1917,9,eleuterio-ramirez-santiago,8,1,2,4,,,4,,SRC:https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1917

@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * ARG-AI (producer 5 Dec): the Argentine league as an AI-only league in the background of any career that does not
- * play it, as the Scottish League is AI-only in England (SCO-1890). Its real seasons (1893 to 1905 so far, as researched) come from
+ * play it, as the Scottish League is AI-only in England (SCO-1890). Its real seasons (1893 to 1930 so far, as researched) come from
  * {@code foreign/argentina.csv} (the results and printed tables of docs/data/*_argentina.csv, played back on their
  * dates); after the last real year the same member clubs (those of that year) play simulated seasons by rule, labelled generated (D65),
  * until research replaces each season.

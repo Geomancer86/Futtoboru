@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1920,1,nacional-uruguay,22,19,2,1,85,12,40,champions,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,2,curcc,22,17,4,1,45,6,38,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,3,central-football-club-montevideo,22,13,3,6,30,21,29,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,4,universal-montevideo,22,12,4,6,44,22,28,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,5,montevideo-wanderers-uruguay,22,10,3,9,31,23,23,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,6,reformers-montevideo,22,5,9,8,16,30,19,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,7,uruguay-onward-montevideo,22,8,3,11,32,49,19,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,8,liverpool-montevideo,22,4,10,8,22,26,18,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,9,belgrano-montevideo,22,5,6,11,15,35,16,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,10,dublin-montevideo,22,4,5,13,12,42,13,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,11,charley-montevideo,22,4,4,14,13,56,12,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920
+1920,12,river-plate-fc-montevideo,22,3,3,16,19,42,9,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920

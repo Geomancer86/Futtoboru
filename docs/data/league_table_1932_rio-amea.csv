@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1932,1,botafogo-football-club,22,15,6,1,59,24,36,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,2,clube-de-regatas-do-flamengo,22,13,5,4,50,30,31,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,3,andarahy-rio,22,12,5,5,55,30,29,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,4,bangu-athletic-club,22,9,6,7,53,46,24,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,4,sao-cristovao-rio,22,11,2,9,45,47,24,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,6,vasco-da-gama,22,9,5,8,52,43,23,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,6,fluminense-football-club,22,10,3,9,41,46,23,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,8,bonsucesso-rio,22,7,6,9,44,49,20,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,9,america-football-club-rio,22,7,3,12,41,51,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,10,carioca-rio,22,7,2,13,44,63,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,11,olaria-rio,22,4,4,14,47,70,12,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm
+1932,12,sport-club-brasil-rio,22,2,5,15,34,66,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1932.htm

@@ -382,7 +382,7 @@
   },
   {
     "id": "fa-1892-cup-final-wba-villa",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1892-03-19",
     "effective": "1892-03-19",
@@ -396,7 +396,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
     ],
-    "notes": "West Bromwich Albion 3-0 Aston Villa at Kennington Oval before 32,710 (Reynolds, Nicholls, Geddes; referee Charles Clegg)."
+    "notes": "West Bromwich Albion 3-0 Aston Villa at Kennington Oval before 32,710 (Reynolds, Nicholls, Geddes; referee Charles Clegg). RULE-91: kind authority (a match result, not a law), as the other cup finals."
   },
   {
     "id": "press-1892-wba-12-0-darwen",
@@ -630,25 +630,6 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
     ],
     "notes": "St Bernard's were expelled by the SFA in 1890 for concealed professionalism; Renton, who played them under the name 'Edinburgh Saints', were suspended on 30 September 1890 and expelled from the League (the Scottish Football League page says after five games; the season page says four). Part of the SFA professionalism debate that ended with professionalism legalised in 1893."
-  },
-  {
-    "id": "press-1893-sfa-professionalism-legalised",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1893-05-02",
-    "effective": "1893-08-01",
-    "dateCertainty": "day",
-    "effects": [],
-    "message": {
-      "key": "era.press-1893-sfa-professionalism-legalised",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/History_of_Scottish_football",
-      "https://electricscotland.com/history/sport/football/chapter27.htm"
-    ],
-    "notes": "The SFA legalised professionalism in 1893 (the History of Scottish football page says 560 players were registered as professionals; the exact date is not stated, the month-level 1 Jan 1893 is a placeholder) after Scottish clubs had left the FA Cup in 1887 out of hostility to professionalism and England legalised it in 1885. News only for 1890-92 seasons."
   },
   {
     "id": "press-1891-linfield-first-irish-league-title",
@@ -9112,7 +9093,7 @@
   },
   {
     "id": "fa-1895-cup-final-villa-west-bromwich",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1895-04-20",
     "effective": "1895-04-20",
@@ -9127,7 +9108,7 @@
       "https://en.wikipedia.org/wiki/1895_FA_Cup_final",
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
     ],
-    "notes": "Aston Villa 1-0 West Bromwich Albion, Crystal Palace, Sydenham, 20 April 1895, attendance 42,560, referee J. Lewis. Bob Chatt scored after about 30 seconds (the fastest goal in a Cup final; reports put it between 30 and 39 seconds; Ward and Griffin's book says John Devey scored after Chatt's shot ricocheted off his knee, but the FA credits Chatt). Villa: Wilkes; Spencer, Welford; Reynolds, Cowan, Russell; Athersmith, Chatt, Devey (captain), Hodgetts, Smith (secretary-manager George Ramsay). West Bromwich Albion: Reader; Williams, Horton; Perry, Higgins, Taggart; Bassett, McLeod, Richards, Hutchinson, Banks (manager Edward Stephenson). Villa's second Cup win; the first final at Crystal Palace."
+    "notes": "Aston Villa 1-0 West Bromwich Albion, Crystal Palace, Sydenham, 20 April 1895, attendance 42,560, referee J. Lewis. Bob Chatt scored after about 30 seconds (the fastest goal in a Cup final; reports put it between 30 and 39 seconds; Ward and Griffin's book says John Devey scored after Chatt's shot ricocheted off his knee, but the FA credits Chatt). Villa: Wilkes; Spencer, Welford; Reynolds, Cowan, Russell; Athersmith, Chatt, Devey (captain), Hodgetts, Smith (secretary-manager George Ramsay). West Bromwich Albion: Reader; Williams, Horton; Perry, Higgins, Taggart; Bassett, McLeod, Richards, Hutchinson, Banks (manager Edward Stephenson). Villa's second Cup win; the first final at Crystal Palace. RULE-91: kind authority (a match result, not a law), as the other cup finals."
   },
   {
     "id": "press-1895-fa-cup-stolen",
@@ -10757,7 +10738,7 @@
   },
   {
     "id": "fa-1896-cup-final-wednesday-wolves",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1896-04-18",
     "effective": "1896-04-18",
@@ -10773,7 +10754,7 @@
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_FA_Cup",
       "https://en.wikipedia.org/wiki/FA_Cup_trophy"
     ],
-    "notes": "The Wednesday 2-1 Wolverhampton Wanderers, Crystal Palace, Sydenham, 18 April 1896, attendance 48,836, referee William Simpson. Fred Spiksley scored in the 1st and 18th minutes, David Black equalised in the 8th. The Wednesday (First Division, 7th; manager Arthur Dickinson, captain Jack Earp): Jimmy Massey; Jack Earp, Ambrose Langley; Harry Brandon, Tommy Crawshaw, Bob Petrie; Archie Brash, Alec Brady, Laurie Bell, Harry Davis, Fred Spiksley. Wolves (First Division, 14th; manager Jack Addenbrooke, captain Harry Wood): Billy Tennant; Dickie Baugh, Tommy Dunn; Billy Owen, Billy Malpass, Hill Griffiths; Jack Tonks, Charlie Henderson, Billy Beats, Harry Wood, David Black (the page's two unlabeled lists were assigned to clubs by its narrative; the forward lines of both are given as left/right wings: Wednesday's Davis and Spiksley, Wolves' Wood and Black). Wednesday's first FA Cup win. The first final with the trophy made after the 1895 theft of the original: the second FA Cup trophy, used 1896-1910 (FA Cup trophy page; the 1894-95 page says a copy was used until 1911: the sources differ)."
+    "notes": "The Wednesday 2-1 Wolverhampton Wanderers, Crystal Palace, Sydenham, 18 April 1896, attendance 48,836, referee William Simpson. Fred Spiksley scored in the 1st and 18th minutes, David Black equalised in the 8th. The Wednesday (First Division, 7th; manager Arthur Dickinson, captain Jack Earp): Jimmy Massey; Jack Earp, Ambrose Langley; Harry Brandon, Tommy Crawshaw, Bob Petrie; Archie Brash, Alec Brady, Laurie Bell, Harry Davis, Fred Spiksley. Wolves (First Division, 14th; manager Jack Addenbrooke, captain Harry Wood): Billy Tennant; Dickie Baugh, Tommy Dunn; Billy Owen, Billy Malpass, Hill Griffiths; Jack Tonks, Charlie Henderson, Billy Beats, Harry Wood, David Black (the page's two unlabeled lists were assigned to clubs by its narrative; the forward lines of both are given as left/right wings: Wednesday's Davis and Spiksley, Wolves' Wood and Black). Wednesday's first FA Cup win. The first final with the trophy made after the 1895 theft of the original: the second FA Cup trophy, used 1896-1910 (FA Cup trophy page; the 1894-95 page says a copy was used until 1911: the sources differ). RULE-91: kind authority (a match result, not a law), as the other cup finals."
   },
   {
     "id": "league-1896-blackpool-gainsborough-walsall-elected",
@@ -611357,24 +611338,6 @@
     "notes": "League, Everton 3-1 Blackburn Rovers at Anfield, Sat 19 Sep 1891. Attendance as printed: 'between 12,000, and 14,000 people were present' (Daily Post); 'between 12,000 and 14,000 people present' (Liverpool Football Echo). No receipts printed. Unverified. Further figures in the later chunk: 'about 15,000' (Athletic News and Free Critic, Mercury, both 21 Sep); 'fully 16,000' (Birmingham Daily Post, 21 Sep); receipts 380 pounds (Free Critic, 21 Sep) and 'something like 380 pounds' (Daily Post, 26 Sep). Referee W. H. Stacey (Sheffield). PM 2026-12-05: kind rule -> authority (a news/match/club item, not a law or regulation change; staging files press news as authority)."
   },
   {
-    "id": "press-1891-league-meeting-nets-levy-blackburn-fine",
-    "kind": "rule",
-    "authority": "press",
-    "announced": "1891-09-19",
-    "effective": "1891-09-19",
-    "dateCertainty": "day",
-    "effects": [],
-    "message": {
-      "key": "era.press-1891-league-meeting-nets-levy-blackburn-fine",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
-    ],
-    "notes": "Football League meeting reported 19 Sep 1891 (Liverpool Football Echo, Liverpool Mercury): Blackburn Rovers fined two guineas for playing Southworth and Barton without proper registration; nets to be used in all League matches from 1 November ('Brodie's nets'); each club levied five guineas towards League expenses. Separately the Mercury of 19 Sep says Southworth was not eligible for Blackburn's match at Everton and the League gave permission to play him as Everton raised no objection."
-  },
-  {
     "id": "press-1891-everton-extraordinary-meeting-ground-scheme",
     "kind": "authority",
     "authority": "press",
@@ -612096,24 +612059,6 @@
       "https://bluecorrespondent.co.uk/1891-92/february1892.html"
     ],
     "notes": "Charity match, Everton v the Theatricals at Anfield Road, Thu 25 Feb 1892. Attendance as printed: '14,000 in all' (Liverpool Mercury, Everton 3-2, Geary two goals); 'about 9,000' (Football Field, Everton 2-1): the two papers differ on both score and crowd. Unverified. PM 2026-12-05: kind rule -> authority (a news/match/club item, not a law or regulation change; staging files press news as authority)."
-  },
-  {
-    "id": "press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
-    "kind": "rule",
-    "authority": "press",
-    "announced": "1892-02-26",
-    "effective": "1892-02-26",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://bluecorrespondent.co.uk/1891-92/february1892.html"
-    ],
-    "notes": "Football League meeting at Manchester reported 27 Feb 1892: resolved 'That the League only recognise the action of a majority of the members of any club at a duly-constituted meeting' (the Everton dispute), and Everton's Accrington fixture moved from 30 April to 19 March because of the landlord's notice to quit. Unverified."
   },
   {
     "id": "press-1892-doyle-case-proof-appeal",

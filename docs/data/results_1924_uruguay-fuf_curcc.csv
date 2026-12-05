@@ -1,0 +1,34 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1925-06-07,curcc,uruguayo-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos;replay of the annulled 4 May 1924 match (printed: played to replace it)
+1925-05-31,atletico-lito-montevideo,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-05-24,curcc,olimpia-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-05-17,curcc,atletico-wanderers-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-05-03,curcc,roberto-chery-montevideo,10,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-04-26,curcc,colon-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-03-22,curcc,misiones-football-club-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-03-15,curcc,roland-moor-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1925-03-08,las-piedras-futbol-club,curcc,1,2,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-12-28,curcc,central-football-club-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-12-21,curcc,solferino-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-12-14,curcc,rosarino-central-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-12-07,penarol-del-plata-montevideo,curcc,0,3,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-11-23,curcc,sud-america-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-11-09,curcc,defensor-montevideo,3,3,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-10-26,curcc,atletico-charley-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-10-19,curcc,uruguayo-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-10-05,curcc,olimpia-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-09-14,curcc,atletico-wanderers-montevideo,0,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-09-07,roland-moor-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-08-17,curcc,atletico-lito-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-07-27,curcc,misiones-football-club-montevideo,1,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-07-13,curcc,las-piedras-futbol-club,4,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-07-06,curcc,central-football-club-montevideo,4,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-06-29,curcc,solferino-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-06-22,curcc,rosarino-central-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-06-19,curcc,penarol-del-plata-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos;the loser withdrew at 50 minutes
+1924-06-08,curcc,sud-america-montevideo,2,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-06-01,curcc,roberto-chery-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-05-25,curcc,defensor-montevideo,7,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-05-18,curcc,colon-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-05-11,curcc,atletico-charley-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1924/partidos
+1924-05-04,curcc,uruguayo-montevideo,,,,SRC:https://1891.uy/campeonatos/1/1924/partidos;void: annulled (printed Anulado: the referee stopped the match early after protests over a penalty at 89 min that Penarol captain G. Silva shot wide on purpose; replayed 7 Jun 1925); the page shows 0-0 before annulment; no goals entered

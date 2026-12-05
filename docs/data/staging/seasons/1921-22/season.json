@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -230,6 +231,38 @@
         ],
         "notes": "1921-22: two preliminary rounds (Sat 10 and 24 September 1921) and six qualifying rounds (8 and 22 Oct, 5, 19 Nov, 3 and 17 Dec 1921). Round 1 proper Sat 7 January 1922: 41 of the 44 First and Second Division clubs and the 12 qualifiers (11 League sides and Worksop Town) joined by exempt Third Division sides to make 64 (the page prints no total of entrants; Birmingham's entry was rejected for missing paperwork; Coventry City and Rotherham County from the Second Division entered in the fifth qualifying round; Aberdare Athletic and Charlton Athletic in the extra preliminary round). Replays Wed 11 and 12 January (a second replay Swansea Town v West Ham United 16 January); R2 Sat 28 Jan (replays 1 Feb, a second replay 6 Feb), R3 Sat 18 Feb (replays 22 Feb), R4 Sat 4 March (replays 8 March), SF Sat 25 March, F Sat 29 April 1922."
       }
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1921-22",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1921-22 Liga Mexicana (official)",
+      "participants": [
+        "asturias-mexico-city",
+        "tranvias-mexico-city",
+        "germania-fv-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex22.html"
+      ],
+      "notes": "Liga Mexicana de Aficionados al Football Association (official), Parque Asturias; four clubs, Germania FV champions; most results printed as a winner only. Annulled in August 1922 per RSSSF."
+    },
+    {
+      "id": "liga-nacional-de-football-association-mexico-1921-22",
+      "competition": "liga-nacional-de-football-association-mexico",
+      "name": "1921-22 Liga Nacional (unofficial)",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "tigres-fc-mexico-city",
+        "luz-y-fuerza-mexico-city",
+        "club-america-mexico-city",
+        "reforma-athletic-club-mexico-city",
+        "lamicale-francaise-mexico-city-1920"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex22.html"
+      ],
+      "notes": "Liga Nacional de Aficionados al Football Association (unofficial), Parque Espana; no table printed, most results unknown; Reforma AC and L'Amicale Francaise withdrew and a single playoff Real Club Espana v America decided the title (Real Club Espana champions). Tigres apparently withdrew mid-season and L'Amicale replaced them."
     }
   ],
   "calendar": {
@@ -291,5 +324,6 @@
       }
     ],
     "notes": "R-538: calendar rules of 1911-12 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

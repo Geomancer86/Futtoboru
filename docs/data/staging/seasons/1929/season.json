@@ -1,0 +1,515 @@
+{
+  "id": "1929",
+  "name": "1929 Season",
+  "description": "Staged pack for the 1929 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1929-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1929"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "chile",
+    "paraguay",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1929/partidos",
+          "notes": "First printed match 1929-05-12 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1929/partidos",
+          "notes": "Last printed match within the year 1929-12-01. Dates are printed for the Penarol matches only (1891.uy club database); the season can run into the following year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1929/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1929, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1929.htm",
+          "notes": "First match printed 1929-04-07 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1929.htm",
+          "notes": "Last match printed 1929-12-22 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1929.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1929, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929",
+          "notes": "Printed start 12 May 1929 (es Wikipedia)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929",
+          "notes": "The page prints the end as 5 January 1930; the calendar-year season has no later bound, placeholder."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1929, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. Copied from the 1915 Paraguayan entry."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1929, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg29.html",
+          "notes": "First match printed 1929-07-21. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg29.html",
+          "notes": "Last match printed within the calendar year 1929-12-29; the rest of the season (postponed matches, continuations, awards, play-offs) falls in the following months. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg29.html"
+        ],
+        "notes": "Matches on Sundays; some dates are Thursdays or other days as printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1929, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1929",
+      "competition": "uruguayan-primera-division",
+      "name": "1929 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "rampla-juniors-montevideo",
+        "olimpia-montevideo",
+        "montevideo-wanderers-uruguay",
+        "capurro-montevideo",
+        "misiones-football-club-montevideo",
+        "bella-vista-montevideo",
+        "sud-america-montevideo",
+        "central-football-club-montevideo",
+        "liverpool-montevideo",
+        "colon-montevideo",
+        "cerro-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1929",
+        "https://1891.uy/campeonatos/1/1929/partidos"
+      ],
+      "notes": "Fourteen clubs, 26 rounds (185 matches, 546 goals), Peñarol champions, Racing promoted; Liverpool, Colón and Cerro relegated (RSSSF). es Wikipedia: ran from May 1929 to December 1930; first championship to use the Estadio Centenario. Rows staged: the 26 Peñarol rows (1891.uy), all scored, equal to the printed table; last match 21 Dec 1930. Because the edition ended in December 1930 there is no separate 1930 championship (RSSSF 'No championship', 1891.uy 1930 has no rows)."
+    },
+    {
+      "id": "campeonato-carioca-amea-1929",
+      "competition": "campeonato-carioca-amea",
+      "name": "1929 Campeonato Carioca (AMEA)",
+      "participants": [
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "bonsucesso-rio",
+        "andarahy-rio",
+        "syrio-e-libanez-rio",
+        "clube-de-regatas-do-flamengo",
+        "sport-club-brasil-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1929.htm"
+      ],
+      "notes": "R-839: 11 clubs in the printed table, 112 rows (3 without goals: walkovers, awards, void or annulled, see the row notes); first in the table vasco-da-gama. The table differs from the rows for 2 clubs (table_exceptions). The page names no organiser for the main championship (only the unofficial LMDT, no table); assumed AMEA."
+    },
+    {
+      "id": "campeonato-paulista-apea-1929",
+      "competition": "campeonato-paulista-apea",
+      "name": "1929 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "esporte-clube-sirio",
+        "silex-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+      ],
+      "notes": "R-839: 8 clubs in the printed table, 28 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista."
+    },
+    {
+      "id": "campeonato-paulista-laf-1929",
+      "competition": "campeonato-paulista-laf",
+      "name": "1929 Campeonato Paulista (LAF)",
+      "participants": [
+        "clube-athletico-paulistano",
+        "ponte-preta-campinas",
+        "internacional-sao-paulo",
+        "independencia-sao-paulo",
+        "hespanha-sao-paulo",
+        "atletico-santista-santos",
+        "germania-sao-paulo",
+        "portuguesa-santista-santos",
+        "antarctica-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "paulista-jundiai"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+      ],
+      "notes": "R-839: 12 clubs in the printed table, 116 rows (3 without goals: walkovers, awards, void or annulled, see the row notes); first in the table clube-athletico-paulistano. The table differs from the rows for 9 clubs (table_exceptions)."
+    },
+    {
+      "id": "paraguayan-primera-division-1929",
+      "competition": "paraguayan-primera-division",
+      "name": "1929 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "river-plate-asuncion",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "general-caballero-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs, half season from July 1929; points mostly only (Olimpia 9 played 7-2-0 16, Cerro Porteno 9 played 0-3-6 3, both equal their W-D-L). Up to 7 matches per club never played; no relegation. Olimpia top (champions). Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1929",
+      "competition": "football-association-of-chile-championship",
+      "name": "1929 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "liga-central-de-football-de-santiago-1929",
+      "competition": "liga-central-de-football-de-santiago",
+      "name": "1929 Liga Central de Football de Santiago",
+      "participants": [
+        "colo-colo",
+        "brigada-central-santiago",
+        "magallanes",
+        "audax-italiano",
+        "santiago-fc-santiago",
+        "union-espanola",
+        "liverpool-wanderers-santiago",
+        "green-cross-santiago",
+        "badminton-santiago",
+        "santiago-national",
+        "mac-kay-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929"
+      ],
+      "notes": "Eleven clubs, one table, single round of 10 (12 May 1929 to 5 Jan 1930), 55 rows from the results matrix without dates or home/away; the table equals the rows on every club. Colo-Colo champions (2nd), Brigada Central (renamed Carabineros de Chile) runner-up. Mac Kay relegated; Liverpool Wanderers, Santiago National and Mac Kay had come up from the Segunda Division."
+    },
+    {
+      "id": "peruvian-primera-division-1929",
+      "competition": "peruvian-primera-division",
+      "name": "1929 Liga Provincial de Football de Lima, Primera División",
+      "participants": [
+        "universitario-de-deportes",
+        "circolo-sportivo-italiano-lima",
+        "escuela-de-hidroaviacion-lima",
+        "sportivo-tarapaca-lima",
+        "ciclista-lima",
+        "sporting-tabaco-lima",
+        "sport-progreso-lima",
+        "union-buenos-aires-lima",
+        "sportivo-union-lima",
+        "atletico-chalaco",
+        "jorge-chavez-callao",
+        "alianza-chorrillos-lima",
+        "alianza-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "Twelve clubs, single round robin, 7 July 1929 to 23 February 1930. Alianza Lima was disqualified after 7 games; its row is printed without a position and staged without one. Points 2 a win, 1 a draw (rows check). The goals of the twelve ranked clubs balance (224-224) so Alianza Lima 24-7 is not part of that balance: exception filed. The text says the relegated went to Primera División B, the table cell says \"Intermedia 1930\" (not explained). No results printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "la-paz-football-association-championship-1929",
+      "competition": "la-paz-football-association-championship",
+      "name": "1929 La Paz Football Association Championship",
+      "participants": [
+        "universitario-de-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1929",
+      "competition": "venezuelan-primera-division",
+      "name": "1929 Venezuelan Primera División (amateur)",
+      "participants": [
+        "deportivo-venezuela-caracas",
+        "union-sport-club-caracas",
+        "san-jose-los-teques",
+        "dos-caminos-sport-club-caracas",
+        "loyola-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)"
+      ],
+      "notes": "9th edition. Other clubs named: San José (Los Teques), Dos Caminos, Loyola; the visiting Association Ciclista Lima (Peru) and Red Devils (Curaçao) are not participants. No table, results or dates. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1929",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1929 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "general-cordova-guayaquil",
+        "panama-guayaquil-amateur",
+        "rocafuerte-guayaquil",
+        "racing-club-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1929",
+      "competition": "argentine-primera-division",
+      "name": "1929 Argentine Primera Division (Asociacion Amateurs Argentina de Football)",
+      "participants": [
+        "gimnasia-y-esgrima-la-plata",
+        "river-plate-buenos-aires",
+        "club-atletico-lanus",
+        "racing-club-avellaneda",
+        "club-almagro",
+        "talleres-remedios-de-escalada",
+        "club-san-fernando",
+        "club-atletico-colegiales-argentina",
+        "club-el-porvenir",
+        "estudiantes-la-plata",
+        "club-atletico-tigre",
+        "argentino-del-sud",
+        "banfield-athletic-club",
+        "club-atletico-huracan",
+        "club-atletico-atlanta",
+        "club-atletico-san-isidro",
+        "estudiantes-c-buenos-aires",
+        "platense",
+        "boca-juniors",
+        "san-lorenzo-de-almagro",
+        "club-atletico-independiente",
+        "estudiantil-porteno",
+        "chacarita-juniors",
+        "velez-sarsfield",
+        "argentinos-juniors",
+        "barracas-central",
+        "sportivo-palermo-buenos-aires",
+        "quilmes-cricket-club",
+        "club-atletico-defensores-de-belgrano",
+        "sportivo-buenos-aires",
+        "excursionistas-buenos-aires",
+        "argentino-de-quilmes",
+        "argentino-de-banfield",
+        "ferro-carril-oeste",
+        "sportivo-barracas"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg29.html"
+      ],
+      "notes": "The 1929 Primera Division (RSSSF arg29.html): played as two groups (Odd, 18 clubs; Even, 17 clubs; 17 or 16 matches each, one round-robin), then a three-match play-off for first place in Group Even (Boca Juniors v San Lorenzo), a third-place match and a championship final between the two group winners (Gimnasia y Esgrima LP beat Boca Juniors 2-1 on 9 February 1930). Many clubs withdrew or forfeited in December 1929 and January 1930 (awards as printed). The season runs 21 July 1929 to 9 February 1930. One edition holds all 35 clubs."
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +234,24 @@
         "notes": "Round 1 proper Sat 27 November 1926 (76 clubs, 38 ties; two ties on 1-2 December), R2 11 December (19 ties), R3 8 January 1927 (64 clubs, `properClubs`), R4 29 January, R5 19 February, R6 (quarter-finals) 5 March, SF 26 March, F 23 April 1927. Qualifying: extra preliminary 4 Sep, preliminary 18 Sep, qualifying 1-4 on 2, 16, 30 Oct and 13 Nov 1926."
       },
       "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the clubs that went out in rounds 1 and 2 only are in docs/data/facup_1926-27.csv (150 rows)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1926-27",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1926-27 Campeonato de Primera Fuerza",
+      "participants": [
+        "club-mexico-city-1910",
+        "necaxa-mexico-city",
+        "aurrera-mexico-city",
+        "germania-fv-mexico-city",
+        "club-america-mexico-city",
+        "asturias-mexico-city",
+        "real-club-espana-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex27.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +313,6 @@
       }
     ],
     "notes": "R-577: league dates from four club season pages; cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

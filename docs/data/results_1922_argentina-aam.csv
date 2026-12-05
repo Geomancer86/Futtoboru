@@ -1,0 +1,430 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1922-04-09,club-atletico-independiente,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,sportivo-buenos-aires,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,hispano-argentino,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,barracas-central,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,club-atletico-defensores-de-belgrano,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,club-atletico-lanus,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,quilmes-cricket-club,club-atletico-atlanta,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,palermo-buenos-aires,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-09,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-16,club-atletico-tigre,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-16,estudiantil-porteno,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-16,sportivo-buenos-aires,hispano-argentino,4,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-16,club-atletico-san-isidro,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-16,banfield-athletic-club,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,club-atletico-independiente,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,hispano-argentino,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,palermo-buenos-aires,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Platense
+1922-04-23,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,club-atletico-san-isidro,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,ferro-carril-oeste,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,sportivo-buenos-aires,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-04-23,club-atletico-lanus,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,club-atletico-defensores-de-belgrano,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,san-lorenzo-de-almagro,hispano-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantil Porteño
+1922-04-30,racing-club-avellaneda,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,platense,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,club-atletico-tigre,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,club-atletico-atlanta,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1922-04-30,banfield-athletic-club,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,river-plate-buenos-aires,palermo-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,velez-sarsfield,ferro-carril-oeste,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,ferro-carril-oeste,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,sportivo-buenos-aires,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-05-07,barracas-central,club-atletico-tigre,1,6,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,club-atletico-lanus,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Racing Club
+1922-05-07,hispano-argentino,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,club-atletico-independiente,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,club-atletico-san-isidro,club-atletico-atlanta,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,quilmes-cricket-club,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,estudiantes-buenos-aires,club-atletico-san-isidro,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,racing-club-avellaneda,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,estudiantil-porteno,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,banfield-athletic-club,hispano-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,club-atletico-tigre,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,club-atletico-atlanta,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1922-05-14,river-plate-buenos-aires,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,platense,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,velez-sarsfield,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,gimnasia-y-esgrima-la-plata,palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,hispano-argentino,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,club-atletico-san-isidro,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,quilmes-cricket-club,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantes de Bernal
+1922-05-21,club-atletico-independiente,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,palermo-buenos-aires,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,ferro-carril-oeste,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,sportivo-buenos-aires,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Racing Club
+1922-05-21,club-atletico-lanus,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-05-28,club-atletico-atlanta,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1922-05-28,estudiantil-porteno,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,sportivo-buenos-aires,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Sportivo Almagro
+1922-05-28,river-plate-buenos-aires,quilmes-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,banfield-athletic-club,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,platense,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,club-atletico-tigre,palermo-buenos-aires,4,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,gimnasia-y-esgrima-la-plata,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,velez-sarsfield,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-atletico-independiente,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,hispano-argentino,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-atletico-defensores-de-belgrano,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-atletico-san-isidro,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,quilmes-cricket-club,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,barracas-central,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-atletico-lanus,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,palermo-buenos-aires,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,ferro-carril-oeste,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,sportivo-buenos-aires,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-06-11,san-lorenzo-de-almagro,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,river-plate-buenos-aires,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,velez-sarsfield,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,racing-club-avellaneda,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,gimnasia-y-esgrima-la-plata,sportivo-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,banfield-athletic-club,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,barracas-central,club-atletico-atlanta,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended; printed 1:1; awarded to barracas-central (printed: SUSP wp 74 Barracas won points), no score (RSSSF)"
+1922-06-11,platense,palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Gimnasia y Esgrima BA
+1922-06-11,estudiantil-porteno,club-atletico-san-isidro,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,estudiantes-buenos-aires,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (SUSP replayed Sep 24 at 45)"
+1922-06-18,san-lorenzo-de-almagro,club-atletico-independiente,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (SUSP replayed Sep 17 at 73)"
+1922-06-18,river-plate-buenos-aires,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-atletico-lanus,platense,2,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,estudiantil-porteno,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,racing-club-avellaneda,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-atletico-san-isidro,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,estudiantes-buenos-aires,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,palermo-buenos-aires,banfield-athletic-club,3,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,ferro-carril-oeste,club-atletico-atlanta,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-atletico-tigre,hispano-argentino,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,platense,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at San Lorenzo de Almagro
+1922-06-25,sportivo-buenos-aires,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1922-06-25,club-atletico-defensores-de-belgrano,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,river-plate-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,palermo-buenos-aires,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,hispano-argentino,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,estudiantil-porteno,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,gimnasia-y-esgrima-la-plata,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,estudiantes-buenos-aires,banfield-athletic-club,3,6,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-29,ferro-carril-oeste,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-29,club-atletico-san-isidro,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-29,estudiantes-buenos-aires,platense,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:0 at suspension; the played match is the later row; no goals here (SUSP replayed 1923-04-22 at 5)"
+1922-07-09,racing-club-avellaneda,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-09,velez-sarsfield,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,club-atletico-atlanta,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Sportivo Almagro
+1922-07-16,club-atletico-defensores-de-belgrano,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,club-atletico-independiente,sportivo-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,estudiantil-porteno,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,river-plate-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,estudiantes-buenos-aires,velez-sarsfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,san-lorenzo-de-almagro,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,palermo-buenos-aires,hispano-argentino,6,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,club-atletico-san-isidro,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-16,club-atletico-lanus,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to club-atletico-lanus (wp-lp as printed), no score (RSSSF);printed note: Quilmes withdrew"
+1922-07-23,ferro-carril-oeste,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,san-lorenzo-de-almagro,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,banfield-athletic-club,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,sportivo-buenos-aires,club-atletico-defensores-de-belgrano,3,5,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-07-23,club-atletico-independiente,hispano-argentino,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,platense,gimnasia-y-esgrima-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Gimnasia y Esgrima BA
+1922-07-23,racing-club-avellaneda,estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,velez-sarsfield,estudiantil-porteno,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-23,quilmes-cricket-club,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to palermo-buenos-aires (lp-wp as printed), no score (RSSSF);printed note: Quilmes withdrew"
+1922-07-30,club-atletico-defensores-de-belgrano,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,club-atletico-tigre,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,club-atletico-atlanta,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,club-atletico-lanus,palermo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,hispano-argentino,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,racing-club-avellaneda,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,estudiantes-buenos-aires,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,gimnasia-y-esgrima-la-plata,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-07-30,quilmes-cricket-club,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to sportivo-buenos-aires (lp-wp as printed), no score (RSSSF);printed note: Quilmes withdrew"
+1922-08-06,hispano-argentino,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,estudiantes-buenos-aires,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,estudiantil-porteno,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,velez-sarsfield,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-08-06,banfield-athletic-club,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,club-atletico-lanus,club-atletico-defensores-de-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,palermo-buenos-aires,club-atletico-san-isidro,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-06,ferro-carril-oeste,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,club-atletico-san-isidro,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,sportivo-buenos-aires,ferro-carril-oeste,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantil Porteño
+1922-08-13,club-atletico-independiente,palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,river-plate-buenos-aires,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,club-atletico-atlanta,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,quilmes-cricket-club,barracas-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,club-atletico-tigre,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,san-lorenzo-de-almagro,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-13,gimnasia-y-esgrima-la-plata,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,club-atletico-atlanta,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended; printed 0:0; awarded to club-atletico-atlanta (printed: SUSP wp 53 Atlanta won points), no score (RSSSF)"
+1922-08-20,banfield-athletic-club,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,ferro-carril-oeste,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,club-atletico-tigre,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,river-plate-buenos-aires,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,estudiantes-buenos-aires,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,racing-club-avellaneda,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-20,san-lorenzo-de-almagro,quilmes-cricket-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,barracas-central,palermo-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,racing-club-avellaneda,club-atletico-lanus,7,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,platense,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,velez-sarsfield,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,banfield-athletic-club,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,hispano-argentino,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,estudiantes-buenos-aires,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,quilmes-cricket-club,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-08-27,sportivo-buenos-aires,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-08-27,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,river-plate-buenos-aires,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,club-atletico-defensores-de-belgrano,palermo-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,barracas-central,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,club-atletico-atlanta,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,club-atletico-lanus,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,quilmes-cricket-club,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,san-lorenzo-de-almagro,banfield-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-03,velez-sarsfield,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-07,barracas-central,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-10,club-atletico-san-isidro,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,san-lorenzo-de-almagro,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,club-atletico-defensores-de-belgrano,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,platense,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,club-atletico-lanus,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,club-atletico-tigre,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,barracas-central,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,club-atletico-atlanta,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,club-atletico-independiente,club-atletico-san-isidro,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,banfield-athletic-club,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-09-24,barracas-central,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,san-lorenzo-de-almagro,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,estudiantes-buenos-aires,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,club-atletico-tigre,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,palermo-buenos-aires,sportivo-buenos-aires,1,5,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,platense,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,estudiantil-porteno,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,platense,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,club-atletico-atlanta,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,estudiantil-porteno,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,estudiantes-buenos-aires,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,san-lorenzo-de-almagro,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,club-atletico-tigre,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,river-plate-buenos-aires,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,velez-sarsfield,palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-22,banfield-athletic-club,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,banfield-athletic-club,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,club-atletico-tigre,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,san-lorenzo-de-almagro,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,racing-club-avellaneda,palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,river-plate-buenos-aires,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,estudiantil-porteno,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;printed note: Suspended; not continued (score stood: the printed table counts it) [SUSP not continued at 85]
+1922-10-29,platense,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,velez-sarsfield,club-atletico-defensores-de-belgrano,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to velez-sarsfield (wp-lp as printed), no score (RSSSF);printed note: Defensores de Belgrano withdrew"
+1922-11-01,palermo-buenos-aires,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,sportivo-buenos-aires,club-atletico-tigre,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-11-01,ferro-carril-oeste,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,barracas-central,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,hispano-argentino,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,quilmes-cricket-club,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,club-atletico-san-isidro,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,club-atletico-lanus,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,club-atletico-independiente,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,racing-club-avellaneda,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:0 at suspension; the played match is the later row; no goals here (SUSP replayed 1923-03-18 at 45)"
+1922-11-05,barracas-central,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,ferro-carril-oeste,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,club-atletico-lanus,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,club-atletico-defensores-de-belgrano,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,palermo-buenos-aires,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,hispano-argentino,banfield-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,quilmes-cricket-club,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,san-lorenzo-de-almagro,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,river-plate-buenos-aires,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,club-atletico-atlanta,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,club-atletico-tigre,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,estudiantes-buenos-aires,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,platense,hispano-argentino,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,velez-sarsfield,quilmes-cricket-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-12,palermo-buenos-aires,estudiantil-porteno,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,river-plate-buenos-aires,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,barracas-central,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,velez-sarsfield,hispano-argentino,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,san-lorenzo-de-almagro,palermo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,estudiantes-buenos-aires,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,club-atletico-atlanta,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,estudiantil-porteno,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,club-atletico-tigre,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to club-atletico-tigre (wp-lp as printed), no score (RSSSF);printed note: Quilmes withdrew"
+1922-11-26,quilmes-cricket-club,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-26,banfield-athletic-club,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,barracas-central,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,river-plate-buenos-aires,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,club-atletico-independiente,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,velez-sarsfield,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,platense,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,banfield-athletic-club,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,hispano-argentino,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,club-atletico-san-isidro,palermo-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,sportivo-buenos-aires,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1922-12-03,estudiantes-buenos-aires,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,hispano-argentino,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,river-plate-buenos-aires,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,ferro-carril-oeste,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,sportivo-buenos-aires,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Atlanta
+1922-12-08,club-atletico-lanus,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,club-atletico-independiente,velez-sarsfield,5,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,club-atletico-san-isidro,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,san-lorenzo-de-almagro,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,palermo-buenos-aires,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,racing-club-avellaneda,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,estudiantil-porteno,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,sportivo-buenos-aires,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-12-10,gimnasia-y-esgrima-la-plata,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,velez-sarsfield,club-atletico-san-isidro,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,estudiantes-buenos-aires,palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,banfield-athletic-club,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,club-atletico-atlanta,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,club-atletico-tigre,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-10,platense,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,club-atletico-san-isidro,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,san-lorenzo-de-almagro,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,racing-club-avellaneda,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,sportivo-buenos-aires,palermo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at River Plate
+1922-12-17,barracas-central,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,velez-sarsfield,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,club-atletico-atlanta,estudiantil-porteno,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,hispano-argentino,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-17,quilmes-cricket-club,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Honor y Patria
+1922-12-17,gimnasia-y-esgrima-la-plata,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-24,san-lorenzo-de-almagro,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (SUSP continued 1923-05-13 at 42)"
+1922-12-24,barracas-central,hispano-argentino,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-24,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-25,platense,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-31,estudiantil-porteno,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-31,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-31,barracas-central,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,platense,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,quilmes-cricket-club,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,club-atletico-independiente,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,club-atletico-tigre,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,ferro-carril-oeste,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,estudiantes-buenos-aires,estudiantil-porteno,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,club-atletico-defensores-de-belgrano,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,gimnasia-y-esgrima-la-plata,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,palermo-buenos-aires,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-04,hispano-argentino,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantil Porteño
+1923-03-11,barracas-central,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,hispano-argentino,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,palermo-buenos-aires,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,ferro-carril-oeste,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,san-lorenzo-de-almagro,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Independiente
+1923-03-11,racing-club-avellaneda,estudiantil-porteno,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,platense,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,banfield-athletic-club,gimnasia-y-esgrima-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,club-atletico-tigre,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-11,club-atletico-lanus,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,estudiantil-porteno,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,club-atletico-independiente,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;printed note: Finished at 45; second half played as friendly
+1923-03-18,club-atletico-tigre,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,sportivo-buenos-aires,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1923-03-18,banfield-athletic-club,palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,river-plate-buenos-aires,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Platense
+1923-03-18,barracas-central,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-18,club-atletico-atlanta,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,ferro-carril-oeste,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,club-atletico-san-isidro,estudiantil-porteno,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantil Porteño
+1923-03-25,palermo-buenos-aires,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,club-atletico-defensores-de-belgrano,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,barracas-central,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,velez-sarsfield,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,racing-club-avellaneda,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,platense,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-25,river-plate-buenos-aires,san-lorenzo-de-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (SUSP replayed 1923-05-06 at 75)"
+1923-03-29,club-atletico-independiente,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,palermo-buenos-aires,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,estudiantil-porteno,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,sportivo-buenos-aires,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Atlanta
+1923-03-29,club-atletico-lanus,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,club-atletico-defensores-de-belgrano,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,quilmes-cricket-club,hispano-argentino,2,7,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-03-29,estudiantes-buenos-aires,club-atletico-tigre,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-01,club-atletico-lanus,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-01,club-atletico-independiente,estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;printed note: Finished at 82
+1923-04-01,quilmes-cricket-club,club-atletico-san-isidro,0,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-01,estudiantil-porteno,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:0 at suspension; the played match is the later row; no goals here (SUSP replayed 1923-04-22 at 45)"
+1923-04-01,ferro-carril-oeste,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (SUSP replayed 1923-04-29 at 61)"
+1923-04-08,ferro-carril-oeste,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,hispano-argentino,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,banfield-athletic-club,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,san-lorenzo-de-almagro,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,club-atletico-atlanta,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,club-atletico-san-isidro,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantes BA
+1923-04-08,palermo-buenos-aires,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,club-atletico-lanus,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-08,platense,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,hispano-argentino,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,club-atletico-atlanta,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,velez-sarsfield,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Ferro Carril Oeste
+1923-04-15,quilmes-cricket-club,san-lorenzo-de-almagro,0,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,racing-club-avellaneda,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,club-atletico-tigre,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,palermo-buenos-aires,club-atletico-independiente,0,6,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,club-atletico-defensores-de-belgrano,estudiantil-porteno,2,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,club-atletico-san-isidro,sportivo-buenos-aires,2,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-15,gimnasia-y-esgrima-la-plata,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,club-atletico-lanus,sportivo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,estudiantil-porteno,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,velez-sarsfield,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,palermo-buenos-aires,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,estudiantes-buenos-aires,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,club-atletico-san-isidro,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,barracas-central,banfield-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,san-lorenzo-de-almagro,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (SUSP continued 1923-10-13 at 75)"
+1923-04-22,gimnasia-y-esgrima-la-plata,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-22,club-atletico-defensores-de-belgrano,hispano-argentino,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,river-plate-buenos-aires,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Racing Club
+1923-04-29,club-atletico-atlanta,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,club-atletico-independiente,club-atletico-lanus,4,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,club-atletico-san-isidro,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,club-atletico-defensores-de-belgrano,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,platense,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,estudiantil-porteno,palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,club-atletico-tigre,gimnasia-y-esgrima-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-04-29,ferro-carril-oeste,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,quilmes-cricket-club,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,club-atletico-independiente,barracas-central,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,river-plate-buenos-aires,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,sportivo-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Estudiantil Porteño
+1923-05-06,club-atletico-san-isidro,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,racing-club-avellaneda,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,ferro-carril-oeste,palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,banfield-athletic-club,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-06,club-atletico-defensores-de-belgrano,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,club-atletico-independiente,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,estudiantes-buenos-aires,club-atletico-lanus,2,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,estudiantil-porteno,club-atletico-tigre,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,quilmes-cricket-club,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Gimnasia y Esgrima BA
+1923-05-10,club-atletico-atlanta,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,racing-club-avellaneda,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-10,hispano-argentino,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to hispano-argentino (wp-lp as printed), no score (RSSSF);printed note: Palermo withdrew"
+1923-05-13,estudiantes-buenos-aires,club-atletico-atlanta,0,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-13,club-atletico-defensores-de-belgrano,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-13,club-atletico-lanus,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-13,racing-club-avellaneda,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-13,sportivo-buenos-aires,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Atlanta
+1923-05-13,gimnasia-y-esgrima-la-plata,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-13,san-lorenzo-de-almagro,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;continuation of the match suspended at 42 on 1922-12-24 (RSSSF round 37 note: continued on May 13); this match is not in the printed round list, score not printed, left blank"
+1923-05-20,banfield-athletic-club,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-20,gimnasia-y-esgrima-la-plata,club-atletico-san-isidro,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended; printed 0:0; awarded to gimnasia-y-esgrima-la-plata (printed: SUSP wp Finished at 37 Gimnasia won points), no score (RSSSF)"
+1923-05-20,ferro-carril-oeste,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-27,club-atletico-independiente,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-27,club-atletico-defensores-de-belgrano,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-05-31,estudiantil-porteno,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-06-03,hispano-argentino,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-07-15,racing-club-avellaneda,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-10-13,san-lorenzo-de-almagro,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;printed note: Completes the suspended match of round 47

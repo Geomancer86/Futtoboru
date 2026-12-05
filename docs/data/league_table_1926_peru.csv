@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1926,1,sport-progreso-lima,8,7,1,0,,,15,champions (proclaimed by the FPF on 2 May 1927),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,2,alianza-lima,7,4,2,1,,,10,"printed ""Sport Alianza""",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,3,sportivo-tarapaca-lima,8,3,3,2,,,9,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,4,union-buenos-aires-lima,8,3,3,2,,,9,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,5,atletico-chalaco,5,4,0,1,,,8,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,6,circolo-sportivo-italiano-lima,8,4,0,4,,,8,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,7,jorge-chavez-unnumbered-lima,9,1,5,3,,,7,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,8,teniente-ruiz-lima,9,2,3,3,,,7,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,9,jorge-washington-lima,8,2,2,4,,,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,10,deportivo-nacional-lima,8,0,4,4,,,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1926,11,sport-jose-galvez-lima,10,1,1,8,,,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926;SRC:https://www.rsssf.org/tablesp/peruhist.html

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -232,6 +233,24 @@
         ],
         "notes": "1924-25: two preliminary rounds (Sat 6 and 20 September 1924) and six qualifying rounds (4 and 18 Oct, 1, 15, 29 Nov and 13 Dec 1924); round 1 proper Sat 10 January 1925 (the page prints the 12 Second and Third Division clubs through the qualifying rounds and that no non-league side qualified), R2 Sat 31 Jan (replays 4 and 9 Feb), R3 Sat 21 Feb (replays 25 Feb), R4 Sat 7 March, SF Sat 28 March, F Sat 25 April 1925. Round 1 West Ham United v Arsenal is printed with the date 14 January 1925 (two replays, 21 and 26 January), and Southampton v Exeter City likewise with 14 January."
       }
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1924-25",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1924-25 Campeonato de Primera Fuerza",
+      "participants": [
+        "necaxa-mexico-city",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "aurrera-mexico-city",
+        "club-america-mexico-city",
+        "club-mexico-city-1910",
+        "germania-fv-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex25.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -293,5 +312,6 @@
       }
     ],
     "notes": "R-567: league dates from the Wikipedia League page and four club season pages; cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

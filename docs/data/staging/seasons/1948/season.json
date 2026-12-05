@@ -1,0 +1,62 @@
+{
+  "id": "1948",
+  "name": "1948 Season",
+  "description": "Staged pack for the 1948 season (calendar-year season): the first Colombian professional league (Dimayor), 15 August to 19 December 1948 (rules and reference; start state stays 1888-89).",
+  "start": "1948-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+  ],
+  "countries": [
+    "colombia"
+  ],
+  "editions": [
+    {
+      "id": "colombian-primera-division-1948",
+      "competition": "colombian-primera-division",
+      "name": "1948 Colombian Primera División",
+      "participants": [
+        "millonarios",
+        "santa-fe",
+        "atletico-municipal-medellin",
+        "independiente-medellin",
+        "america-de-cali",
+        "deportivo-cali",
+        "junior-barranquilla",
+        "deportes-caldas-manizales",
+        "once-deportivo-de-manizales",
+        "universidad-nacional-bogota"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+      ],
+      "notes": "Ten clubs, double round-robin (18 rounds, 90 matches), 15 August to 19 December 1948, organised by Dimayor (set up 27 June 1948, Barranquilla). Points 2 a win, 1 a draw (implied by the printed table). Santa Fe champion (27 points), Junior second (23). All 90 results are rows; the round date is used as the match date except Medellín 2-0 Santa Fe (round 8, played 17 October). Home/away order as printed. es Wikipedia: Universidad Nacional played its home games in Pereira. The page cites El Tiempo, RSSSF (Frank Ballesteros) and Ruiz Bonilla (2008); it was read through the fetch tool. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948",
+          "notes": "First match printed 15 August 1948; the weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948",
+          "notes": "Last round printed 19 December 1948; the weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+        ],
+        "notes": "Rounds were Sundays (round dates printed); no midweek day or no-match day printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
+    }
+  ]
+}

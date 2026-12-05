@@ -12,7 +12,8 @@
   "countries": [
     "england",
     "scotland",
-    "ireland"
+    "ireland",
+    "mexico"
   ],
   "editions": [
     {
@@ -289,7 +290,27 @@
         "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
       ],
       "notes": "R-566: Belfast and District League 1918-19, six clubs, 30 matches; table in docs/data/wartime_tables_1918-19.csv and grid in docs/data/irish_results_1918-19.csv (unofficial league, the Irish League being suspended)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1918-19",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1918-19 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "club-america-mexico-city",
+        "tigres-fc-mexico-city",
+        "germania-fv-mexico-city",
+        "cf-pachuca",
+        "espana-de-veracruz-mexico-city",
+        "deportivo-espanol-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1919.html"
+      ],
+      "notes": "Eight clubs (Centro Union and Espana de Veracruz, Club Espana's team B, new; the page states on the next season that Centro Union reverted to its original name Club America). Club Mexico withdrew and its matches were annulled. Many results are printed 'unk' and kept without goals. Matches apparently annulled (Espana Veracruz v Deportivo Espanol, twice) are kept without goals. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
-  "historyOnly": true
+  "historyOnly": true,
+  "countryCalendars": []
 }
