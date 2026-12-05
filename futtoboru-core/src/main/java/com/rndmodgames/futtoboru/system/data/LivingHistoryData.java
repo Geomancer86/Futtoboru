@@ -21,16 +21,63 @@ import com.badlogic.gdx.utils.JsonValue;
  */
 public final class LivingHistoryData {
 
-    /** One listed seat of a body and its weight. */
-    public record Member(String id, double weight) {
+    /** One listed seat of a body and its weight; {@code from}/{@code until} (GBH-02) date the seat, null = always. */
+    public record Member(String id, double weight, LocalDate from, LocalDate until) {
+
+        public Member(String id, double weight) {
+            this(id, weight, null, null);
+        }
+
+        /** True when the seat exists on {@code date}. */
+        public boolean on(LocalDate date) {
+            return (from == null || !date.isBefore(from)) && (until == null || date.isBefore(until));
+        }
+    }
+
+    /** GBH-02: a parent body from a date (until null = still), e.g. the FA under the IFAB from 1886. */
+    public record Parent(String id, LocalDate from, LocalDate until) {
+
+        public boolean on(LocalDate date) {
+            return (from == null || !date.isBefore(from)) && (until == null || date.isBefore(until));
+        }
+    }
+
+    /** GBH-02: a power from the fixed vocabulary (GOVERNING_BODIES 2.3) held from a date until another (null = still). */
+    public record Power(String power, LocalDate from, LocalDate until, String note) {
+
+        public boolean on(LocalDate date) {
+            return (from == null || !date.isBefore(from)) && (until == null || date.isBefore(until));
+        }
+    }
+
+    /** GBH-02: a seat a person can hold in the body ({@code seats} 0 = as many as the body has members). */
+    public record Office(String id, int seats) {
+    }
+
+    /** GBH-02: how the body came about (read only in Living History); {@code pressure} null = none. */
+    public record Founding(LocalDate anchor, String by, String pressure) {
     }
 
     /**
      * One body. {@code memberClubs}: its members are the clubs of the competitions whose data id starts with it ({@code *}
      * every club); {@code seats}: equal anonymous votes when neither members nor clubs can be found.
+     * <p>
+     * GBH-02 (all optional, absent = the old behaviour): {@code kind} (national, league...), {@code authority} (the
+     * authorities.json id), {@code parents}, {@code powers}, {@code offices}, {@code dissolved}, {@code founding} and
+     * {@code majorityByPower} ({@code "majority": {"default": 0.5, "laws": 0.667}} in the file). A body with no
+     * {@code meets} has no yearly meeting ({@code month} 0): it never sits and {@link #meeting(int)} is null.
      */
     public record Body(String id, String name, int month, int day, LocalDate from, List<Member> members,
-            String memberClubs, int seats, double majority, String country) {
+            String memberClubs, int seats, double majority, String country, String kind, String authority,
+            List<Parent> parents, List<Power> powers, List<Office> offices, LocalDate dissolved, Founding founding,
+            Map<String, Double> majorityByPower) {
+
+        /** The body of the first version of the file: no GBH-02 fields. */
+        public Body(String id, String name, int month, int day, LocalDate from, List<Member> members,
+                String memberClubs, int seats, double majority, String country) {
+            this(id, name, month, day, from, members, memberClubs, seats, majority, country, null, null, List.of(),
+                    List.of(), List.of(), null, null, Map.of());
+        }
 
         /** A body with no country scope (every club of the world for {@code *}). */
         public Body(String id, String name, int month, int day, LocalDate from, List<Member> members,
@@ -38,9 +85,57 @@ public final class LivingHistoryData {
             this(id, name, month, day, from, members, memberClubs, seats, majority, null);
         }
 
-        /** This body's meeting day in {@code year}. */
+        /** True when the body sits once a year. */
+        public boolean meets() {
+            return month > 0;
+        }
+
+        /** This body's meeting day in {@code year}, or null when it has no yearly meeting. */
         public LocalDate meeting(int year) {
-            return LocalDate.of(year, month, day);
+            return meets() ? LocalDate.of(year, month, day) : null;
+        }
+
+        /** True from its founding until it is dissolved. */
+        public boolean alive(LocalDate date) {
+            return !date.isBefore(from) && (dissolved == null || date.isBefore(dissolved));
+        }
+
+        /** The seats that exist on {@code date}. */
+        public List<Member> membersOn(LocalDate date) {
+            List<Member> out = new ArrayList<>();
+            for (Member m : members) {
+                if (m.on(date)) {
+                    out.add(m);
+                }
+            }
+            return out;
+        }
+
+        /** The powers held on {@code date}. */
+        public List<String> powersOn(LocalDate date) {
+            List<String> out = new ArrayList<>();
+            for (Power p : powers) {
+                if (p.on(date) && alive(date) && !out.contains(p.power())) {
+                    out.add(p.power());
+                }
+            }
+            return out;
+        }
+
+        /** The share that carries a vote on {@code power} (the default {@link #majority()} when it has no own). */
+        public double majority(String power) {
+            Double m = power == null ? null : majorityByPower.get(power);
+            return m == null ? majority : m;
+        }
+
+        /** The parent body id on {@code date}, or null. */
+        public String parentOn(LocalDate date) {
+            for (Parent p : parents) {
+                if (p.on(date)) {
+                    return p.id();
+                }
+            }
+            return null;
         }
     }
 
@@ -98,6 +193,28 @@ public final class LivingHistoryData {
         return new ArrayList<>(bodies.values());
     }
 
+    /** The bodies that sit once a year (GBH-02: a body with no {@code meets} never holds a meeting). */
+    public List<Body> meetingBodies() {
+        List<Body> out = new ArrayList<>();
+        for (Body b : bodies.values()) {
+            if (b.meets()) {
+                out.add(b);
+            }
+        }
+        return out;
+    }
+
+    /** The body that holds {@code power} in {@code country} on {@code date}: the first alive one (file order), or null. */
+    public Body owner(String power, String country, LocalDate date) {
+        for (Body b : bodies.values()) {
+            if ((country == null || b.country() == null || country.equals(b.country()))
+                    && b.powersOn(date).contains(power)) {
+                return b;
+            }
+        }
+        return null;
+    }
+
     public Constants constants() {
         return constants;
     }
@@ -135,18 +252,65 @@ public final class LivingHistoryData {
         return new LivingHistoryData(out, c == null ? null : constants(c), c == null ? null : tuning(c));
     }
 
+    private static LocalDate date(JsonValue v, String key) {
+        String s = v.getString(key, null);
+        return s == null || s.isBlank() ? null : LocalDate.parse(s);
+    }
+
     private static Body body(JsonValue b) {
-        String meets = b.getString("meets");
+        String meets = b.getString("meets", null);
         List<Member> members = new ArrayList<>();
         if (b.has("members")) {
             for (JsonValue m = b.get("members").child; m != null; m = m.next) {
-                members.add(new Member(m.getString("id"), m.getDouble("weight", 1)));
+                members.add(new Member(m.getString("id"), m.getDouble("weight", 1), date(m, "from"), date(m, "until")));
             }
         }
-        return new Body(b.getString("id"), b.getString("name"), Integer.parseInt(meets.substring(0, 2)),
-                Integer.parseInt(meets.substring(3, 5)), LocalDate.parse(b.getString("from")),
+        List<Parent> parents = new ArrayList<>();
+        if (b.has("parents")) {
+            for (JsonValue p = b.get("parents").child; p != null; p = p.next) {
+                parents.add(new Parent(p.getString("id"), date(p, "from"), date(p, "until")));
+            }
+        }
+        List<Power> powers = new ArrayList<>();
+        if (b.has("powers")) {
+            for (JsonValue p = b.get("powers").child; p != null; p = p.next) {
+                powers.add(new Power(p.getString("power"), date(p, "from"), date(p, "until"),
+                        p.getString("note", null)));
+            }
+        }
+        List<Office> offices = new ArrayList<>();
+        if (b.has("offices")) {
+            for (JsonValue o = b.get("offices").child; o != null; o = o.next) {
+                offices.add(new Office(o.getString("id"), o.getInt("seats", 0)));
+            }
+        }
+        Founding founding = null;
+        if (b.has("founding")) {
+            JsonValue f = b.get("founding");
+            founding = new Founding(date(f, "anchor"), f.getString("by", null), f.getString("pressure", null));
+        }
+        // "majority": a share, or {"default": share, "<power>": share...} (GOVERNING_BODIES 5.1)
+        double majority;
+        Map<String, Double> byPower = new LinkedHashMap<>();
+        JsonValue mj = b.get("majority");
+        if (mj != null && mj.isObject()) {
+            majority = mj.getDouble("default");
+            for (JsonValue e = mj.child; e != null; e = e.next) {
+                if (!"default".equals(e.name())) {
+                    byPower.put(e.name(), e.asDouble());
+                }
+            }
+        } else {
+            majority = b.getDouble("majority");
+        }
+        return new Body(b.getString("id"), b.getString("name"),
+                meets == null ? 0 : Integer.parseInt(meets.substring(0, 2)),
+                meets == null ? 0 : Integer.parseInt(meets.substring(3, 5)), LocalDate.parse(b.getString("from")),
                 Collections.unmodifiableList(members), b.getString("memberClubs", null), b.getInt("seats", 1),
-                b.getDouble("majority"), b.getString("country", null));
+                majority, b.getString("country", null), b.getString("kind", null), b.getString("authority", null),
+                Collections.unmodifiableList(parents), Collections.unmodifiableList(powers),
+                Collections.unmodifiableList(offices), date(b, "dissolved"), founding,
+                Collections.unmodifiableMap(byPower));
     }
 
     private static Tuning tuning(JsonValue c) {

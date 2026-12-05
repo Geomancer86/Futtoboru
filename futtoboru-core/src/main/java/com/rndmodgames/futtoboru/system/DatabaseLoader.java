@@ -855,7 +855,8 @@ public class DatabaseLoader {
                 contractBands.put(startYear, bands);
             }
             List<com.rndmodgames.futtoboru.data.ClubEconomy> economy = loadEconomies(data, r.id());
-            if (!economy.isEmpty() || r.id().equals(start)) {
+            // START-1892: a start season without its own economy keeps the latest earlier one (as wage bands do)
+            if (!economy.isEmpty() || (r.id().equals(start) && economies.floorEntry(startYear) == null)) {
                 economies.put(startYear, economy);
             }
             if (!r.id().equals(start)) {
@@ -915,6 +916,7 @@ public class DatabaseLoader {
             laterSquadSeasons.add(season);
 
             loadSquads(data, season, dataIds, rng, startYear, leagueClubs, null, season.getStartDate());
+            loadFreeAgents(r, season, rng);
 
             // Editions of this season (participants by runtime club id)
             Map<CompetitionEdition, Competition> editions = new LinkedHashMap<>();
@@ -1051,6 +1053,54 @@ public class DatabaseLoader {
                 int startYear = com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.firstSeason(
                         f.founded().toLocalDate(), f.countryDataId());
                 loadSquads(data, season, dataIds, rng, startYear, only, only, f.founded());
+            }
+            loadFoundedBeforeStart(data, season, dataIds, rng);
+        }
+    }
+
+    /**
+     * START-1892 (the Scotland gap): a league founded on or before the start day whose founders have no squad in the
+     * start season (the Scottish League in an 1892-93 start) gets them from the latest earlier season that lists
+     * them, as of the start day, so LeagueFoundingDay.atStart can found it. After every start id; an 1888-89 start
+     * has no such league, so its ids never move.
+     */
+    private void loadFoundedBeforeStart(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
+        int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(start.getStartDate())
+                .getStartYear();
+        for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
+            if (f.founded().isAfter(start.getStartDate())) {
+                continue;
+            }
+            Set<String> missing = new java.util.LinkedHashSet<>();
+            for (String id : f.founders()) {
+                if (!clubsByDataId.containsKey(canonical(GameData.CLUB, id))) {
+                    missing.add(id);
+                }
+            }
+            List<DataRecord> earlier = new ArrayList<>(data.all(GameData.SEASON));
+            java.util.Collections.reverse(earlier);
+            for (DataRecord r : earlier) {
+                if (missing.isEmpty()) {
+                    break;
+                }
+                if (r.id().equals(start.getDataId())
+                        || LocalDateTime.parse(r.str("start")).isAfter(start.getStartDate())) {
+                    continue;
+                }
+                Set<String> here = new HashSet<>();
+                for (DataRecord sq : data.records("squad", r.id())) {
+                    if (missing.contains(sq.ref("club"))) {
+                        here.add(sq.ref("club"));
+                    }
+                }
+                if (here.isEmpty()) {
+                    continue;
+                }
+                Season source = new Season(); // the squads' own season, only to read them (never a season of play)
+                source.setDataId(r.id());
+                source.setClubs(new ArrayList<>());
+                loadSquads(data, source, dataIds, rng, startYear, here, here, start.getStartDate());
+                missing.removeAll(here);
             }
         }
     }
@@ -1255,6 +1305,32 @@ public class DatabaseLoader {
                     + " they play as separate copies until the data review (docs/data/REVIEW_1888-89.md)");
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + season.getClubs().size() + " SEASON CLUBS");
+    }
+
+    /**
+     * START-89b: the men a start season lists as free on its first day (released at the retained lists): players
+     * with generated attributes, the slot the free pool is shortest of and the tier 2-3 band of an unrated man; no
+     * club and no contract. {@code NewCareerBuilder} puts them among the game's free agents.
+     */
+    private void loadFreeAgents(DataRecord seasonRecord, Season season, RandomSource rng) {
+        for (String personId : seasonRecord.refs("freeAgents")) {
+            Person person = personsByDataId.get(personId);
+            if (person == null || !squadListed.add(personId)) {
+                continue; // unknown man, or one a squad already holds
+            }
+            Player player = new Player();
+            player.setId(person.getId());
+            player.setPerson(person);
+            RandomSource playerRng = rng.fork("player:" + person.getId());
+            new PlayerAttributeGenerator().generatePlayerAttributes(player, person, season.getStartDate(),
+                    playerRng.fork("attributes"));
+            season.getFreeAgents().add(player);
+        }
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(season.getFreeAgents());
+        for (Player p : season.getFreeAgents()) {
+            com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
+                    rng.fork("player:" + p.getId()).fork("placeholder"));
+        }
     }
 
     private Person copyOf(Person canonical, long runtimeId) {

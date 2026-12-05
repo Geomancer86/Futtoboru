@@ -186,5 +186,41 @@
       }
     ],
     "notes": "SJ-91: the 1892-93 calendar rules from the real dates."
-  }
+  },
+  "freeAgents": [
+    "morris-allen-1868",
+    "david-brown-1874",
+    "francis-roberts-1871",
+    "luke-hall-1870",
+    "tom-lewis-1864",
+    "caleb-harris-1868",
+    "ephraim-morgan-1862",
+    "jesse-clarke-1868",
+    "jabez-harris-1867",
+    "frederic-phillips-1872",
+    "levi-smith-1866",
+    "david-smith-1867",
+    "rees-hill-1865",
+    "thomas-wood-1871",
+    "isaiah-davies-1868",
+    "robert-smith-1866",
+    "christopher-green-1869",
+    "dennis-taylor-1864",
+    "owen-green-1874",
+    "edgar-davies-1872",
+    "alexander-walker-1868",
+    "mark-cooper-1867",
+    "horace-hill-1865",
+    "caleb-lee-1869",
+    "evan-king-1866",
+    "owen-clarke-1864",
+    "charles-cooper-1867",
+    "philip-jackson-1866",
+    "luke-thomas-1861",
+    "mark-allen-1871",
+    "andrew-wright-1869",
+    "stephen-martin-1861",
+    "william-walker-1872",
+    "griffith-wilson-1873"
+  ]
 }

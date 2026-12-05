@@ -1,45 +1,350 @@
 {
-  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar.",
+  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar. GBH-02/03 (GOVERNING_BODIES 5.1): optional `kind`, `authority` (authorities.json id), `parents`, dated `members`, `powers` (the fixed list, dated), `offices`, `dissolved`, `founding`, and `majority` as a share or {default, <power>: share}. A body with no `meets` never holds a yearly meeting (sfa, faw, ifa and scottish-league sit nowhere yet: no V event names them).",
   "bodies": [
     {
       "id": "ifab",
       "name": "International Football Association Board",
       "meets": "06-02",
       "from": "1886-06-02",
-      "members": [
-        {"id": "fa", "weight": 1},
-        {"id": "sfa", "weight": 1},
-        {"id": "faw", "weight": 1},
-        {"id": "ifa", "weight": 1}
+      "kind": "international",
+      "authority": "ifab",
+      "parents": [],
+      "powers": [
+        {
+          "power": "laws",
+          "from": "1886-06-02",
+          "note": "R-734: decisions bind all four associations; a Law change needs the Board (charter 1892)"
+        }
       ],
-      "majority": 0.667,
+      "members": [
+        {
+          "id": "fa",
+          "weight": 1,
+          "from": "1886-06-02"
+        },
+        {
+          "id": "sfa",
+          "weight": 1,
+          "from": "1886-06-02"
+        },
+        {
+          "id": "faw",
+          "weight": 1,
+          "from": "1886-06-02"
+        },
+        {
+          "id": "ifa",
+          "weight": 1,
+          "from": "1886-06-02"
+        }
+      ],
+      "majority": 0.75,
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/International_Football_Association_Board",
         "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
       ],
-      "notes": "First meeting 2 June 1886; the annual meeting that adopted the penalty kick sat on 2 June 1891 (both sourced). One seat per founding association (sourced); the two-thirds majority is the design's placeholder, to be verified."
+      "notes": "First meeting 2 June 1886; the annual meeting that adopted the penalty kick sat on 2 June 1891 (both sourced). One seat per founding association (sourced); R-734 (1892, 1906 handbooks): two representatives each, resolutions need three-fourths of those present (used here), a change to the Laws needs a unanimous vote (see charter). Weights stay 1 each (two delegates per association do not change the shares).",
+      "charter": [
+        {
+          "field": "seats",
+          "from": "1892",
+          "text": "Two representatives from each of the four National Associations (England, Scotland, Wales, Ireland).",
+          "printed": "'composed of two representatives from each of the four National Associations' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80, Constitution of the IFAB, Rule 1)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "seats",
+          "from": "1906",
+          "text": "Two representatives from each of the four associations (FA, Scottish, Welsh, Irish), who constitute the Board.",
+          "printed": "'shall each be entitled to send two representatives, who shall constitute the Board' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 1)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "majorityRule",
+          "from": "1892",
+          "text": "Resolutions need three-fourths of those present; alterations to the Laws of the Game need a unanimous vote.",
+          "printed": "'Resolutions shall not be adopted unless agreed to by three-fourths of those present' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80, Rule 6); a unanimous vote for Law changes is relayed by the reader for the same rule",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "majorityRule",
+          "from": "1906",
+          "text": "No alteration of the Laws except at the annual June meeting and then only on the unanimous vote of the members present; other resolutions need three-fourths of those present.",
+          "printed": "'No alterations shall be made in the Laws of the Game except at the Annual Meeting in June,' 'and then only on the unanimous vote of the members present.' 'Other resolutions shall not be adopted unless agreed to by three-fourths of those present.' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 7)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "meetings",
+          "from": "1892",
+          "text": "Annual meeting in June, hosted by each National Association in turn by order of seniority; the host's representative presides, the other acts as Secretary. Written suggestions to the host's Secretary by 1 February, printed and circulated by 1 March.",
+          "printed": "Constitution of the IFAB, Rules 2-4 and 8 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80): meets yearly in June; no weekday printed",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "meetings",
+          "from": "1906",
+          "text": "Annual meeting on the second Saturday in June, hosted by each association in order of seniority. Suggestions to be sent by 1 April and printed and distributed by 20 April. Special meeting within 28 days on a written requisition signed by two associations.",
+          "printed": "'The Board shall meet annually on the second Saturday in June' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 4); Rules 3 and 8 relayed",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "quorum",
+          "from": "1892",
+          "text": "Business cannot proceed unless a majority of the associations are represented.",
+          "printed": "Constitution of the IFAB, Rule 5 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "quorum",
+          "from": "1906",
+          "text": "Business cannot proceed unless three associations are represented.",
+          "printed": "Board Rule 6 (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "powers",
+          "from": "1892",
+          "text": "Board decisions bind all associations at once; a change to the Laws made by any one association is not valid until the Board accepts it. The Board discusses and decides proposed Law changes and other matters affecting international Association football.",
+          "power": "laws",
+          "to": null,
+          "printed": "Constitution of the IFAB, Rules 7 and 9 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        }
+      ]
     },
     {
       "id": "fa",
       "name": "The Football Association",
       "meets": "06-01",
       "from": "1863-10-26",
+      "kind": "national",
+      "authority": "football-association",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1871-07-20",
+          "note": "the Challenge Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1872-11-30",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1885-07-20",
+          "note": "professionals legal and registered; registration rules in the 1892 handbook (R-734)"
+        },
+        {
+          "power": "discipline",
+          "from": "1863-10-26",
+          "note": "the Council suspends and fines; printed in the 1892 handbook (R-734)"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1901-05-01",
+          "note": "maximum wage rule (verify, R-730); transfer registration and wage limits printed in 1906 (R-734)"
+        }
+      ],
       "memberClubs": "*",
       "country": "england",
       "seats": 40,
       "majority": 0.667,
-      "confidence": "placeholder",
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Football_Association"
       ],
-      "notes": "Founded 26 October 1863 (sourced). The AGM date, the roster (clubs and county associations) and the two-thirds majority for a law change are placeholders (D30)."
+      "notes": "Founded 26 October 1863 (sourced). R-734 (1892, 1906 handbooks): rule changes need two-thirds of those present at the AGM (sourced, used here), the AGM sits in May (1906: between the 20th and 31st). The 1 June date and the 40 seats are still placeholders (D30); the council makeup is in charter.",
+      "charter": [
+        {
+          "field": "seats",
+          "from": "1892",
+          "text": "Council of seven Officers (President, four Vice-Presidents, Treasurer, Secretary), ten Division representatives (the area is split into ten Divisions, one member each, elected by the member clubs of that Division) and Association representatives (one for each affiliated association with fifty or more clubs). Past Presidents ex officio. Division and Association representatives retire on 14 September each year. Five members form a quorum.",
+          "printed": "'The Association shall be governed by a Council, consisting of seven Officers' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Appendix, Rules of the FA, Rule 5, p. 65); Rules 7-9 and 15, pp. 66-67; 'Each affiliated Association having fifty or more Clubs under its jurisdiction shall be entitled' (Rule 8)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "seats",
+          "from": "1906",
+          "text": "Council of the officers (a President, six Vice-Presidents and a Treasurer), ten Division representatives and Association representatives; past Presidents ex officio. Division and Association representatives retire on 30 June each year. An affiliated association with at least three years' membership and fifty or more clubs may send a Council representative. Five members form a quorum.",
+          "printed": "'The Association shall be governed by a Council, consisting of the officers' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Appendix, Rules of the Football Association Ltd, Rule 11, pp. 67-68); 'The representatives of Divisions and Associations shall retire on the 30th day of June in each year'; Rule 12 'fifty or more Clubs' (p. 68); Rule 21 quorum (p. 70)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "majorityRule",
+          "from": "1892",
+          "text": "Rule changes need at least two-thirds of those present at the Annual General Meeting or a Special General Meeting; proposals to the Secretary by 31 March with a proposer and seconder. Laws amended in May take effect the next season (1 September to 30 April).",
+          "printed": "'supported by at least two-thirds of those present at the Annual General Meeting' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Rules of the FA, Rule 16, p. 67); Rule 17 relayed",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "majorityRule",
+          "from": "1906",
+          "text": "Council decisions stand until rescinded or varied by a majority present and voting at a General Meeting. The majority for altering the Rules is in Article 22 of the Articles of Association, which the 1906 appendix does not print.",
+          "printed": "'until they are rescinded or varied by the vote of a majority present and voting at a General Meeting' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Rule 21, p. 70); Rule 10 footnote refers to Article 22 (p. 67)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "meetings",
+          "from": "1892",
+          "text": "Annual General Meeting in the month of May; each member sends one representative. Special General Meeting called by the Council, or by the Secretary on a requisition from at least twenty member bodies, with fourteen days' notice.",
+          "printed": "'The Annual General Meeting shall be held in the month of May in each year.' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Rules of the FA, Rule 6, p. 66); Rule 18 relayed, p. 67",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "meetings",
+          "from": "1906",
+          "text": "Annual General Meeting between the 20th and 31st of May, seven clear days' notice with agenda and printed accounts; an Extraordinary General Meeting on a requisition signed by at least twenty affiliated bodies.",
+          "printed": "'The Annual General meeting shall be held between the 20th and the 31st of May in each year.' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Rule 7, p. 67); Rule 10 relayed",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "powers",
+          "from": "1892",
+          "text": "Players are amateur or professional. All professionals shall be registered on forms supplied by the Secretary and returned within five days; a professional may play for only one club in a season without Council permission; the Council may cancel a registration. Professionals cannot sit on the Council or any committee.",
+          "power": "registration",
+          "to": null,
+          "printed": "'Players are either amateur or professional.' (Rule 21, p. 68); 'All professionals shall be registered on forms to be supplied by the Secretary of this Association.' (Rule 24, p. 69); Rules 22, 23, 25 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "powers",
+          "from": "1906",
+          "text": "Players may be transferred from one club to another; a transferred professional must be re-registered by the club he joins; agreements between clubs and professionals must be in writing. Registration binds for one season only.",
+          "power": "transfers",
+          "to": null,
+          "printed": "'Players may be transferred from one Club to another' (Rule 31, p. 73); 'A professional transferred must be re-registered by the Club to which he is transferred.' (Rule 33, p. 74); 'All agreements between Clubs and professional players must be in writing' (Rule 34, p. 74) (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix))",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "powers",
+          "from": "1906",
+          "text": "Rules 30-33 limit the signing bonus (1 pound), the weekly wage (4 pounds) and the annual wage (208 pounds); benefits and transfers need Council approval.",
+          "power": "wages",
+          "to": null,
+          "printed": "Rules 30-33 (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), pp. 72-75), relayed as a summary only, no verbatim wording obtained",
+          "confidence": "placeholder",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        },
+        {
+          "field": "powers",
+          "from": "1892",
+          "text": "Members answer for their players, officials and spectators; the Council may remove, suspend or otherwise discipline offenders and order costs; appeal to a Special General Meeting with a deposit forfeited if it fails.",
+          "power": "discipline",
+          "to": null,
+          "printed": "Rules 26-27 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, pp. 69-70)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/handbookofathleticsports_vol_2"
+          ]
+        },
+        {
+          "field": "affiliatedCountyAssociations",
+          "from": "1887",
+          "text": "nearly thirty district or county associations affiliated (no list)",
+          "printed": "'Affiliated to the old National Football Association are nearly thirty district or county associations' (M. Shearman, Athletics and Football (Badminton Library), Longmans, dedication March 1887, preface October 1887, p. 361)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/athleticsfootbal00sheaiala"
+          ]
+        }
+      ]
     },
     {
       "id": "football-league",
       "name": "Football League annual general meeting",
       "meets": "05-25",
       "from": "1888-04-17",
+      "kind": "league",
+      "authority": "football-league",
+      "parents": [
+        {
+          "id": "fa",
+          "from": "1888-04-17"
+        }
+      ],
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1888-04-17",
+          "note": "format, election and re-election of its members"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1893-06-01",
+          "note": "retain-and-transfer (event league-1893-retain-and-transfer)"
+        }
+      ],
       "memberClubs": "football-league",
       "seats": 12,
       "majority": 0.75,
@@ -47,7 +352,240 @@
       "sources": [
         "https://en.wikipedia.org/wiki/English_Football_League"
       ],
-      "notes": "Founded 17 April 1888 (sourced); the 1892 and 1898 changes were agreed at spring meetings (April-May, see events.json). The 25 May date and the three-quarters majority are placeholders (D30). One vote per member club."
+      "notes": "Founded 17 April 1888 (sourced); the 1892 and 1898 changes were agreed at spring meetings (April-May, see events.json). The 25 May date and the three-quarters majority are placeholders (D30). One vote per member club.",
+      "charter": [
+        {
+          "field": "notes",
+          "from": "1906",
+          "text": "Alcock credits the formation of the Football League to Mr. W. McGregor.",
+          "printed": "'the formation of the Football League, the creation of a life long worker in Association football' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 29A, context 1889)",
+          "confidence": "unverified",
+          "sources": [
+            "https://archive.org/details/footballassocia00alcogoog"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sfa",
+      "name": "Scottish Football Association",
+      "from": "1873-03-13",
+      "kind": "national",
+      "country": "scotland",
+      "authority": "scottish-fa",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1873-03-13",
+          "note": "the Scottish Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1873-03-13",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1873-03-13",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1873-03-13",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1873-03-13",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "faw",
+      "name": "Football Association of Wales",
+      "from": "1876-02-02",
+      "kind": "national",
+      "country": "wales",
+      "authority": "fa-wales",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1876-02-02",
+          "note": "the Welsh Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1876-02-02",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1876-02-02",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1876-02-02",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1876-02-02",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "ifa",
+      "name": "Irish Football Association",
+      "from": "1880-11-18",
+      "kind": "national",
+      "country": "ireland",
+      "authority": "irish-fa",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1880-11-18",
+          "note": "the Irish Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1880-11-18",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1880-11-18",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1880-11-18",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1880-11-18",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irish_Football_Association"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "scottish-league",
+      "name": "Scottish Football League",
+      "from": "1890-04-30",
+      "kind": "league",
+      "country": "scotland",
+      "authority": "scottish-football-league",
+      "parents": [
+        {
+          "id": "sfa",
+          "from": "1890-04-30"
+        }
+      ],
+      "memberClubs": "scottish-league",
+      "seats": 11,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1890-04-30",
+          "note": "format and re-election of its members (placeholder)"
+        }
+      ],
+      "offices": [
+        {
+          "id": "committee",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1890-04-30",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scottish_Football_League"
+      ],
+      "notes": "GBH-03 (D68): founded 30 April 1890 by the eleven founders of competitions.json `scottish-league` (sourced). No yearly meeting yet (no `meets`; the June re-election meeting is research, R-730). Seats, majority and powers are D30 placeholders."
     }
   ]
 }

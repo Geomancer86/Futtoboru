@@ -33,7 +33,7 @@ public record MeetingCard(String bodyId, String bodyName, LocalDate next, boolea
         LocalDate today = game.getGameDate().toLocalDate();
         Body nextBody = null;
         LocalDate nextDate = null;
-        for (Body b : data.bodies()) {
+        for (Body b : data.meetingBodies()) {
             LocalDate d = b.meeting(today.getYear());
             if (d.isBefore(today)) {
                 d = b.meeting(today.getYear() + 1);

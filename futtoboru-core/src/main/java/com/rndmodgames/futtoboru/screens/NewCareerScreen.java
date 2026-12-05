@@ -405,6 +405,7 @@ public class NewCareerScreen implements Screen {
                 refresh();
             });
             card.top().left();
+            card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
             VisTable head = new VisTable();
             head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
             Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
@@ -437,6 +438,15 @@ public class NewCareerScreen implements Screen {
                     why.setWrap(true);
                     card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
                 }
+            }
+            // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
+            int[] shape = builder.leagueShape(option.season());
+            if (shape[0] > 0) {
+                Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
+                        Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
+                league.setName("season-league");
+                league.setWrap(true);
+                card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
             }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {

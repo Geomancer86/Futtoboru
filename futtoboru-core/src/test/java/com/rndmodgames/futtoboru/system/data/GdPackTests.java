@@ -129,7 +129,7 @@ class GdPackTests {
     void absentFieldsDefaultToNothingAndCoreLoadsUnchanged() {
         GameData core = GameData.loadDefault();
         assertTrue(core.getReport().getErrors().isEmpty());
-        assertTrue(core.records("season_history", null).isEmpty());
+        assertTrue(core.records("season_history", "1888-89").isEmpty()); // START-89 ships 1889-90 history
         assertTrue(core.squadMoves("1888-89").isEmpty());
         assertTrue(core.squadMoves((DataRecord) null).isEmpty());
         assertEquals(List.of("preston-north-end"), core.squadClubsOf("fred-dewhurst-1863", "1888-89"));

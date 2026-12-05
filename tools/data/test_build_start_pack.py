@@ -78,3 +78,34 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
     m92 = json.loads((validate.DEFAULT_ROOT / "season-1892-93" / "pack.json").read_text(encoding="utf-8"))
     assert m92["seasons"] == ["1890-91", "1891-92", "1892-93"], "the seasons before it come as history"
     assert "seasons/1892-93/results.json" in m92["files"], "a 1893-94 start shows 1892-93 as history"
+
+
+def test_start_squads_meet_the_band_minimum_and_balances_cover_the_close_season():
+    """START-89b: League clubs at the band's minimumSquad (16), the others at theirs, a balance that keeps a club out
+    of the red to September, and a seeded free-agent list of generated men."""
+    season = json.loads((PACK / "seasons/1889-90/season.json").read_text(encoding="utf-8"))
+    squads = json.loads((PACK / "seasons/1889-90/squads.json").read_text(encoding="utf-8"))
+    contracts = json.loads((PACK / "seasons/1889-90/contracts.json").read_text(encoding="utf-8"))
+    start = datetime.date.fromisoformat(season["start"][:10])
+    low = bsp.thinnest(squads, start, bsp.opening_day(season, start))
+    league = set(next(e for e in season["editions"] if e["competition"] == "football-league")["participants"])
+    assert len(league) == 12
+    for sq in squads:
+        club = sq["club"]
+        assert low[club] >= bsp.minimum_squad(contracts, club, club in league), (club, low[club])
+        assert sq["balance"] >= 26 * 16 if club in league else sq["balance"] > 0, club
+    people = {p["id"]: p for p in json.loads((PACK / "people.json").read_text(encoding="utf-8"))}
+    free = season["freeAgents"]
+    assert len(free) >= 12 and len(set(free)) == len(free)
+    in_squads = {pid for sq in squads for pid in sq["players"]}
+    assert not set(free) & in_squads
+    assert all(people[pid]["generated"] and people[pid]["confidence"] == "placeholder" for pid in free)
+    assert all(people[pid].get("birthArea") for pid in free), "regional: each man has the area of his pool region"
+
+
+def test_the_minimum_squad_comes_from_the_contract_bands():
+    bands = [{"standing": "league", "minimumSquad": 16}, {"standing": "other", "minimumSquad": 12},
+             {"standing": "amateur", "clubs": ["x"], "minimumSquad": 13}]
+    assert bsp.minimum_squad(bands, "a", True) == 16
+    assert bsp.minimum_squad(bands, "a", False) == 12
+    assert bsp.minimum_squad(bands, "x", False) == 13

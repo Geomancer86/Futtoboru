@@ -22,12 +22,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
-| CARRY-89: producer 4 Dec: New Game > 1889-90 > "Carry on my 1888-89 career": the player's club, men, honours and played 1888-89 from a season-1 save, the rest of the world from the 1889-90 data | WORKSTATION | `ws/CARRY-89` | 2026-12-04 |
-| MEANS-01: playtest 5 Dec D31 dead end: short-of-men signings to the band minimum, means from own admission/gates/stature, "ask the committee for more for wages" lever (player + AI) | WORKSTATION | `ws/MEANS-01` | 2026-12-05 |
-| START-89b: 1889-90 start: League clubs to 16 men, start balances to reach September, seeded free list | WORKSTATION | `ws/START-89b` | 2026-12-05 |
-| CARRY-89b: wire "Carry on my 1888-89 career" into New Game > 1889-90 | WORKSTATION | `ws/CARRY-89b` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RAT-E6 (D62, B3 next #3): tools/data/rating_review.py — top-30/15 per season + the five review flags, one md per season (club finish a flag only) | BOOK3PRO | `b3/RAT-E6` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
@@ -42,7 +37,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
 | PROMO-LAWS: D68: the four staged 1891-93 laws (markings, kicker second touch, dangerous play, pushing penalty) into core era events; RulesProfile.forSeason to year rules | WORKSTATION | `ws/PROMO-LAWS` | 2026-12-05 |
 | PACK-92: D68/D61 F1: start packs season-1892-93 and season-1893-94 from staging (START-89 pipeline), gate report; unblocks B3 START-1892 | WORKSTATION | `ws/PACK-92` | 2026-12-05 |
-| PROMO-BODIES: D68: research bodies R-730/R-734/R-761 into core authorities/era bodies (British bodies 1888-1900, IFAB/FA seats and powers, FIFA + 8 associations 1900-14); unblocks GBH-02..05 | WORKSTATION | `ws/PROMO-BODIES` | 2026-12-05 |
+| GBH-04: D64 power router Bodies.owner(power, country, date); events gain optional power; Meetings picks the owner; identity test over all core events | WORKSTATION | `ws/GBH-04` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)

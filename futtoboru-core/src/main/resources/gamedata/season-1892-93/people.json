@@ -6544,6 +6544,97 @@
     "notes": "Wilmot Arthur Turner, forward, born Chester (year only); Stoke 1891-92 (31 apps, 8 goals)."
   },
   {
+    "id": "richard-walker-1872",
+    "firstName": "Richard",
+    "lastName": "Walker",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    ],
+    "notes": "Generated man for sunderland 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-turner-1864",
+    "firstName": "James",
+    "lastName": "Turner",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    ],
+    "notes": "Generated man for sunderland 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfred-watson-1872",
+    "firstName": "Alfred",
+    "lastName": "Watson",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for wolverhampton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "philip-white-1868",
+    "firstName": "Philip",
+    "lastName": "White",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for wolverhampton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "augustus-edwards-1868",
+    "firstName": "Augustus",
+    "lastName": "Edwards",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for wolverhampton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "arthur-moore-1869",
+    "firstName": "Arthur",
+    "lastName": "Moore",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for wolverhampton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "matthew-ward-1867",
+    "firstName": "Matthew",
+    "lastName": "Ward",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C."
+    ],
+    "notes": "Generated man for newcastle-east-end 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "rees-shaw-1872",
     "firstName": "Rees",
     "lastName": "Shaw",
@@ -6554,7 +6645,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hibernian_F.C."
     ],
-    "notes": "Generated man for hibernian 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for hibernian 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "stephen-ward-1870",
+    "firstName": "Stephen",
+    "lastName": "Ward",
+    "born": "1870",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernian_F.C."
+    ],
+    "notes": "Generated man for hibernian 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "albert-turner-1864",
@@ -6567,7 +6671,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "gilbert-morris-1865",
@@ -6580,7 +6684,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "gilbert-taylor-1869",
@@ -6593,7 +6697,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "aaron-watson-1873",
@@ -6606,7 +6710,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sidney-hughes-1867",
@@ -6619,7 +6723,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jacob-white-1869",
+    "firstName": "Jacob",
+    "lastName": "White",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    ],
+    "notes": "Generated man for leicester-fosse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "tom-wood-1869",
@@ -6632,7 +6749,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "griffith-griffiths-1872",
@@ -6645,7 +6762,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "louis-hall-1865",
@@ -6658,7 +6775,33 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-smith-1865",
+    "firstName": "Peter",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Generated man for loughborough-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nicholas-phillips-1868",
+    "firstName": "Nicholas",
+    "lastName": "Phillips",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+    ],
+    "notes": "Generated man for rotherham-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sydney-morgan-1869",
@@ -6671,7 +6814,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "lewis-davies-1867",
@@ -6684,7 +6827,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jeremiah-robinson-1861",
@@ -6697,7 +6840,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-james-1869",
@@ -6710,7 +6853,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "emanuel-harrison-1868",
@@ -6723,7 +6866,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "james-carter-1867",
@@ -6736,7 +6879,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "lewis-harrison-1865",
@@ -6749,7 +6892,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "tom-phillips-1872",
@@ -6762,7 +6905,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "david-james-1869",
@@ -6775,7 +6918,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "george-griffiths-1866",
@@ -6788,7 +6931,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ebenezer-jackson-1868",
+    "firstName": "Ebenezer",
+    "lastName": "Jackson",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for burton-wanderers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "owen-harrison-1865",
@@ -6801,7 +6957,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "horatio-jackson-1867",
@@ -6814,7 +6970,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sidney-moore-1872",
@@ -6827,7 +6983,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "charles-roberts-1870",
@@ -6840,7 +6996,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morris-phillips-1866",
@@ -6853,7 +7009,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "griffith-hall-1872",
@@ -6866,7 +7022,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "martin-shaw-1871",
@@ -6879,7 +7035,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
     ],
-    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nathan-watson-1867",
+    "firstName": "Nathan",
+    "lastName": "Watson",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "Generated man for doncaster-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "cornelius-hill-1864",
@@ -6892,7 +7061,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rowland-clark-1872",
@@ -6905,7 +7074,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "adam-carter-1871",
@@ -6918,7 +7087,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "james-hughes-1874",
@@ -6931,7 +7100,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "george-cook-1869",
@@ -6944,7 +7113,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "david-parker-1867",
@@ -6957,7 +7126,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "job-carter-1869",
@@ -6970,7 +7139,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morgan-jones-1866",
@@ -6983,7 +7152,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "joe-lewis-1866",
@@ -6996,7 +7165,7 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "leonard-white-1867",
@@ -7009,7 +7178,20 @@
     "sources": [
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "louis-prince-1867",
+    "firstName": "Louis",
+    "lastName": "Prince",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Generated man for wednesbury-old-athletic 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "abraham-hall-1860",
@@ -7022,7 +7204,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "john-clarke-1871",
@@ -7035,7 +7217,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "bernard-davies-1864",
@@ -7048,7 +7230,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "timothy-lewis-1865",
@@ -7061,7 +7243,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "clement-harris-1860",
@@ -7074,7 +7256,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "levi-walker-1868",
@@ -7087,7 +7269,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "albert-wood-1869",
@@ -7100,7 +7282,410 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
     ],
-    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaiah-walker-1865",
+    "firstName": "Isaiah",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
+    ],
+    "notes": "Generated man for stenhousemuir 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-clark-1869",
+    "firstName": "Robert",
+    "lastName": "Clark",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morgan-prince-1870",
+    "firstName": "Morgan",
+    "lastName": "Prince",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "christopher-walker-1867",
+    "firstName": "Christopher",
+    "lastName": "Walker",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "patrick-carter-1869",
+    "firstName": "Patrick",
+    "lastName": "Carter",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "Generated man for nottingham-forest 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mark-wood-1864",
+    "firstName": "Mark",
+    "lastName": "Wood",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "Generated man for nottingham-forest 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-davies-1872",
+    "firstName": "George",
+    "lastName": "Davies",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    ],
+    "notes": "Generated man for sheffield-wednesday 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "samuel-turner-1872",
+    "firstName": "Samuel",
+    "lastName": "Turner",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    ],
+    "notes": "Generated man for sheffield-wednesday 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "seth-james-1868",
+    "firstName": "Seth",
+    "lastName": "James",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    ],
+    "notes": "Generated man for derby-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "reuben-davis-1864",
+    "firstName": "Reuben",
+    "lastName": "Davis",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    ],
+    "notes": "Generated man for derby-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "squire-bennett-1868",
+    "firstName": "Squire",
+    "lastName": "Bennett",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    ],
+    "notes": "Generated man for derby-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "phillip-hall-1872",
+    "firstName": "Phillip",
+    "lastName": "Hall",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    ],
+    "notes": "Generated man for derby-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "noah-wilson-1865",
+    "firstName": "Noah",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "Generated man for burnley 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-roberts-1865",
+    "firstName": "Harry",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "Generated man for burnley 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "squire-griffiths-1870",
+    "firstName": "Squire",
+    "lastName": "Griffiths",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "Generated man for burnley 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oliver-baker-1867",
+    "firstName": "Oliver",
+    "lastName": "Baker",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated man for blackburn-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ephraim-williams-1866",
+    "firstName": "Ephraim",
+    "lastName": "Williams",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated man for blackburn-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anthony-brown-1865",
+    "firstName": "Anthony",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated man for blackburn-rovers 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leonard-morris-1867",
+    "firstName": "Leonard",
+    "lastName": "Morris",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C"
+    ],
+    "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "allen-cook-1866",
+    "firstName": "Allen",
+    "lastName": "Cook",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C"
+    ],
+    "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "christopher-walker-1869",
+    "firstName": "Christopher",
+    "lastName": "Walker",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C"
+    ],
+    "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "job-williams-1865",
+    "firstName": "Job",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C"
+    ],
+    "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-roberts-1872",
+    "firstName": "Robert",
+    "lastName": "Roberts",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated man for west-bromwich-albion 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lawrence-cooper-1869",
+    "firstName": "Lawrence",
+    "lastName": "Cooper",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated man for west-bromwich-albion 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "thomas-prince-1870",
+    "firstName": "Thomas",
+    "lastName": "Prince",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated man for west-bromwich-albion 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "andrew-hall-1871",
+    "firstName": "Andrew",
+    "lastName": "Hall",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated man for west-bromwich-albion 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "samuel-cooper-1867",
+    "firstName": "Samuel",
+    "lastName": "Cooper",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "allen-james-1868",
+    "firstName": "Allen",
+    "lastName": "James",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eli-harris-1869",
+    "firstName": "Eli",
+    "lastName": "Harris",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "herbert-jackson-1862",
+    "firstName": "Herbert",
+    "lastName": "Jackson",
+    "born": "1862",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enoch-martin-1866",
+    "firstName": "Enoch",
+    "lastName": "Martin",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "stephen-bennett-1867",
@@ -7113,7 +7698,189 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
     ],
-    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaiah-hall-1872",
+    "firstName": "Isaiah",
+    "lastName": "Hall",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "thomas-wood-1870",
+    "firstName": "Thomas",
+    "lastName": "Wood",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roger-turner-1870",
+    "firstName": "Roger",
+    "lastName": "Turner",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilson-jackson-1865",
+    "firstName": "Wilson",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ellis-green-1871",
+    "firstName": "Ellis",
+    "lastName": "Green",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated man for burton-swifts 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ezra-williams-1869",
+    "firstName": "Ezra",
+    "lastName": "Williams",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated man for grimsby-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaiah-lee-1864",
+    "firstName": "Isaiah",
+    "lastName": "Lee",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated man for grimsby-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "andrew-cooper-1870",
+    "firstName": "Andrew",
+    "lastName": "Cooper",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated man for grimsby-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sam-allen-1867",
+    "firstName": "Sam",
+    "lastName": "Allen",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated man for grimsby-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "walter-harrison-1868",
+    "firstName": "Walter",
+    "lastName": "Harrison",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated man for grimsby-town 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jabez-johnson-1867",
+    "firstName": "Jabez",
+    "lastName": "Johnson",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated man for bootle 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "archibald-wood-1865",
+    "firstName": "Archibald",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated man for bootle 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "adam-davies-1869",
+    "firstName": "Adam",
+    "lastName": "Davies",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated man for bootle 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nathan-evans-1869",
+    "firstName": "Nathan",
+    "lastName": "Evans",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated man for bootle 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "john-green-1872",
@@ -7126,7 +7893,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "adam-jones-1868",
@@ -7139,7 +7906,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jesse-jones-1866",
@@ -7152,7 +7919,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "solomon-harrison-1865",
@@ -7165,7 +7932,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "john-lee-1866",
@@ -7178,7 +7945,72 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jonathan-moore-1869",
+    "firstName": "Jonathan",
+    "lastName": "Moore",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-james-1870",
+    "firstName": "Harry",
+    "lastName": "James",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-baker-1872",
+    "firstName": "James",
+    "lastName": "Baker",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-carter-1869",
+    "firstName": "Peter",
+    "lastName": "Carter",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "levi-harris-1860",
+    "firstName": "Levi",
+    "lastName": "Harris",
+    "born": "1860",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ben-watson-1871",
@@ -7191,7 +8023,124 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
-    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-phillips-1864",
+    "firstName": "John",
+    "lastName": "Phillips",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "moses-jackson-1867",
+    "firstName": "Moses",
+    "lastName": "Jackson",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "herbert-clark-1870",
+    "firstName": "Herbert",
+    "lastName": "Clark",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "josiah-phillips-1864",
+    "firstName": "Josiah",
+    "lastName": "Phillips",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nathan-clarke-1870",
+    "firstName": "Nathan",
+    "lastName": "Clarke",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated man for walsall 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "aaron-johnson-1869",
+    "firstName": "Aaron",
+    "lastName": "Johnson",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated man for northwich-victoria 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "richard-clark-1868",
+    "firstName": "Richard",
+    "lastName": "Clark",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated man for northwich-victoria 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "patrick-prince-1867",
+    "firstName": "Patrick",
+    "lastName": "Prince",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated man for northwich-victoria 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "thomas-jones-1869",
+    "firstName": "Thomas",
+    "lastName": "Jones",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated man for northwich-victoria 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morris-johnson-1866",
@@ -7204,7 +8153,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "isaiah-morgan-1872",
@@ -7217,7 +8166,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "robert-james-1865",
@@ -7230,7 +8179,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rowland-wright-1862",
@@ -7243,7 +8192,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "edward-shaw-1867",
@@ -7256,7 +8205,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "tom-smith-1862",
@@ -7269,7 +8218,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "phillip-allen-1865",
@@ -7282,7 +8231,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "josiah-baker-1869",
@@ -7295,7 +8244,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "leonard-morgan-1872",
@@ -7308,7 +8257,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "griffith-wright-1865",
@@ -7321,7 +8270,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clarence_F.C."
     ],
-    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-hill-1865",
+    "firstName": "Robert",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clarence_F.C."
+    ],
+    "notes": "Generated man for clarence 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "anthony-martin-1874",
@@ -7334,7 +8296,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morgan-jackson-1871",
@@ -7347,7 +8309,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "nathaniel-harrison-1865",
@@ -7360,7 +8322,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "anthony-green-1860",
@@ -7373,7 +8335,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "noah-james-1866",
@@ -7386,7 +8348,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jabez-ward-1862",
@@ -7399,7 +8361,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "walter-griffiths-1864",
@@ -7412,7 +8374,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cliftonville_F.C."
     ],
-    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "martin-thompson-1866",
+    "firstName": "Martin",
+    "lastName": "Thompson",
+    "born": "1866",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+    ],
+    "notes": "Generated man for cliftonville 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "robert-robinson-1869",
@@ -7425,7 +8400,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "alfred-harris-1869",
@@ -7438,7 +8413,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ellis-davis-1865",
@@ -7451,7 +8426,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "simeon-king-1871",
@@ -7464,7 +8439,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "leonard-moore-1872",
@@ -7477,7 +8452,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-clark-1870",
@@ -7490,7 +8465,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jabez-jones-1866",
@@ -7503,7 +8478,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rowland-williams-1870",
@@ -7516,7 +8491,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jonah-cooper-1870",
@@ -7529,7 +8504,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-lewis-1872",
@@ -7542,7 +8517,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
-    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frederick-martin-1872",
+    "firstName": "Frederick",
+    "lastName": "Martin",
+    "born": "1872",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ],
+    "notes": "Generated man for distillery 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "joseph-davies-1866",
@@ -7555,7 +8543,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "enoch-robinson-1869",
@@ -7568,7 +8556,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "andrew-thomas-1868",
@@ -7581,7 +8569,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "emanuel-taylor-1861",
@@ -7594,7 +8582,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "seth-hughes-1869",
@@ -7607,7 +8595,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "horatio-taylor-1863",
@@ -7620,7 +8608,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "arthur-ward-1866",
@@ -7633,7 +8621,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morris-hill-1869",
@@ -7646,7 +8634,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "caleb-king-1871",
@@ -7659,7 +8647,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "abel-phillips-1874",
@@ -7672,7 +8660,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glentoran_F.C."
     ],
-    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "caleb-cooper-1864",
+    "firstName": "Caleb",
+    "lastName": "Cooper",
+    "born": "1864",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glentoran_F.C."
+    ],
+    "notes": "Generated man for glentoran 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ezra-allen-1874",
@@ -7685,7 +8686,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
-    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "squire-wood-1868",
@@ -7698,7 +8699,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
-    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "dennis-king-1863",
@@ -7711,7 +8712,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
-    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ezra-martin-1860",
+    "firstName": "Ezra",
+    "lastName": "Martin",
+    "born": "1860",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linfield_F.C."
+    ],
+    "notes": "Generated man for linfield 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sampson-phillips-1865",
@@ -7724,7 +8738,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "tom-king-1862",
@@ -7737,7 +8751,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "allen-clark-1866",
@@ -7750,7 +8764,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "aaron-jones-1867",
@@ -7763,7 +8777,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "caleb-phillips-1869",
@@ -7776,7 +8790,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-shaw-1869",
@@ -7789,7 +8803,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "levi-parker-1865",
@@ -7802,7 +8816,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "gilbert-green-1871",
@@ -7815,7 +8829,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-davies-1865",
@@ -7828,7 +8842,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
-    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jonah-prince-1869",
+    "firstName": "Jonah",
+    "lastName": "Prince",
+    "born": "1869",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang_F.C."
+    ],
+    "notes": "Generated man for cambuslang 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "reuben-clark-1873",
@@ -7841,7 +8868,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "stephen-harris-1864",
@@ -7854,7 +8881,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "levi-moore-1870",
@@ -7867,7 +8894,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jesse-shaw-1864",
@@ -7880,7 +8907,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "phillip-white-1868",
@@ -7893,7 +8920,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-jackson-1872",
@@ -7906,7 +8933,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "phillip-wright-1867",
@@ -7919,7 +8946,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "robert-jackson-1872",
@@ -7932,7 +8959,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "elias-thompson-1872",
@@ -7945,7 +8972,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "gilbert-turner-1866",
@@ -7958,7 +8985,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
-    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rees-white-1873",
+    "firstName": "Rees",
+    "lastName": "White",
+    "born": "1873",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
+    ],
+    "notes": "Generated man for vale-of-leven 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "simeon-ward-1866",
@@ -7971,7 +9011,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "michael-evans-1861",
@@ -7984,7 +9024,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "mark-hill-1872",
@@ -7997,7 +9037,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ralph-shaw-1871",
@@ -8010,7 +9050,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ralph-thomas-1872",
@@ -8023,7 +9063,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "leonard-lee-1868",
@@ -8036,7 +9076,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frederic-thompson-1867",
@@ -8049,7 +9089,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "louis-clark-1870",
@@ -8062,7 +9102,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "enoch-smith-1866",
@@ -8075,7 +9115,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "john-robinson-1867",
@@ -8088,7 +9128,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "horace-prince-1871",
@@ -8101,7 +9141,20 @@
     "sources": [
       "https://www.rsssf.org/tablese/englancashirehist.html"
     ],
-    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jacob-thomas-1871",
+    "firstName": "Jacob",
+    "lastName": "Thomas",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Generated man for blackpool 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "george-jones-1864",
@@ -8114,7 +9167,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "wilson-morris-1860",
@@ -8127,7 +9180,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "richard-jones-1861",
@@ -8140,7 +9193,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "john-robinson-1868",
@@ -8153,7 +9206,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-white-1870",
@@ -8166,7 +9219,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sam-parker-1869",
@@ -8179,7 +9232,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rees-white-1872",
@@ -8192,7 +9245,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sampson-cooper-1869",
@@ -8205,7 +9258,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ernest-harrison-1865",
@@ -8218,7 +9271,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rowland-smith-1868",
@@ -8231,7 +9284,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "albert-carter-1868",
@@ -8244,7 +9297,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "stephen-harrison-1869",
+    "firstName": "Stephen",
+    "lastName": "Harrison",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "Generated man for middlesbrough-ironopolis 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "michael-shaw-1870",
@@ -8257,7 +9323,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "benjamin-watson-1869",
@@ -8270,7 +9336,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "caleb-white-1867",
@@ -8283,7 +9349,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ephraim-carter-1868",
@@ -8296,7 +9362,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "fred-wright-1870",
@@ -8309,7 +9375,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "elias-clarke-1874",
@@ -8322,7 +9388,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ben-cook-1864",
@@ -8335,7 +9401,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "allen-griffiths-1870",
@@ -8348,7 +9414,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jesse-davis-1872",
@@ -8361,7 +9427,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "peter-parker-1864",
@@ -8374,7 +9440,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "evan-roberts-1863",
@@ -8387,7 +9453,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Casuals_F.C."
     ],
-    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frederick-hall-1872",
+    "firstName": "Frederick",
+    "lastName": "Hall",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casuals_F.C."
+    ],
+    "notes": "Generated man for casuals 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "hugh-hill-1864",
@@ -8400,7 +9479,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "simon-ward-1871",
@@ -8413,7 +9492,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "griffith-ward-1870",
@@ -8426,7 +9505,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "fred-roberts-1864",
@@ -8439,7 +9518,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "dennis-hall-1868",
@@ -8452,7 +9531,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "timothy-morris-1866",
@@ -8465,7 +9544,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ellis-robinson-1871",
@@ -8478,7 +9557,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "arthur-wood-1867",
@@ -8491,7 +9570,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "luke-bennett-1867",
@@ -8504,7 +9583,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sampson-green-1868",
@@ -8517,7 +9596,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ellis-thompson-1867",
@@ -8530,7 +9609,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stockton_F.C."
     ],
-    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "caleb-thompson-1870",
+    "firstName": "Caleb",
+    "lastName": "Thompson",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockton_F.C."
+    ],
+    "notes": "Generated man for stockton 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frederick-watson-1874",
@@ -8543,7 +9635,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frederick-walker-1867",
@@ -8556,7 +9648,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "nathan-green-1866",
@@ -8569,7 +9661,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jonas-cook-1866",
@@ -8582,7 +9674,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "lawrence-harrison-1867",
@@ -8595,7 +9687,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jonah-green-1872",
@@ -8608,7 +9700,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "arthur-moore-1864",
@@ -8621,7 +9713,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "horace-walker-1866",
@@ -8634,7 +9726,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "fred-white-1870",
@@ -8647,7 +9739,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jonas-shaw-1865",
@@ -8660,7 +9752,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ephraim-robinson-1867",
@@ -8673,7 +9765,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "owen-bennett-1871",
+    "firstName": "Owen",
+    "lastName": "Bennett",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_F.C."
+    ],
+    "notes": "Generated man for royal-arsenal 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-hill-1864",
@@ -8686,7 +9791,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "griffith-prince-1870",
@@ -8699,7 +9804,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ephraim-shaw-1862",
@@ -8712,7 +9817,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "michael-martin-1874",
@@ -8725,7 +9830,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sidney-morgan-1871",
@@ -8738,7 +9843,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ellis-carter-1874",
@@ -8751,7 +9856,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sam-robinson-1867",
@@ -8764,7 +9869,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morgan-morgan-1867",
@@ -8777,7 +9882,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "edgar-clarke-1870",
@@ -8790,7 +9895,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sampson-brown-1871",
@@ -8803,7 +9908,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "cornelius-prince-1870",
@@ -8816,7 +9921,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
-    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morgan-griffiths-1865",
+    "firstName": "Morgan",
+    "lastName": "Griffiths",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+    ],
+    "notes": "Generated man for newcastle-united 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ben-carter-1868",
@@ -8829,7 +9947,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "peter-edwards-1865",
@@ -8842,7 +9960,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "morris-brown-1867",
@@ -8855,7 +9973,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "clement-bennett-1863",
@@ -8868,7 +9986,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "lewis-thomas-1866",
@@ -8881,7 +9999,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "luke-jackson-1867",
@@ -8894,7 +10012,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sam-carter-1869",
@@ -8907,7 +10025,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "simeon-clark-1864",
@@ -8920,7 +10038,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "mark-smith-1864",
@@ -8933,7 +10051,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "simon-evans-1865",
@@ -8946,7 +10064,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frederic-harris-1867",
@@ -8959,7 +10077,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgar-morris-1871",
+    "firstName": "Edgar",
+    "lastName": "Morris",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "Generated man for middlesbrough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "aaron-wright-1866",
@@ -8972,7 +10103,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "charles-walker-1872",
@@ -8985,7 +10116,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "herbert-harris-1871",
@@ -8998,7 +10129,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rees-harrison-1865",
@@ -9011,7 +10142,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "reuben-thompson-1868",
@@ -9024,7 +10155,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ambrose-walker-1867",
@@ -9037,7 +10168,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "oliver-hughes-1870",
@@ -9050,7 +10181,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-morris-1867",
@@ -9063,7 +10194,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "fred-morris-1864",
@@ -9076,7 +10207,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "eli-clarke-1872",
@@ -9089,7 +10220,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "sampson-cooper-1870",
@@ -9102,7 +10233,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marlow_F.C."
     ],
-    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emanuel-martin-1867",
+    "firstName": "Emanuel",
+    "lastName": "Martin",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marlow_F.C."
+    ],
+    "notes": "Generated man for marlow 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frank-white-1865",
@@ -9115,7 +10259,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "edward-hughes-1862",
@@ -9128,7 +10272,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-king-1867",
@@ -9141,7 +10285,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "squire-walker-1867",
@@ -9154,7 +10298,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "william-thompson-1868",
@@ -9167,7 +10311,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ebenezer-jones-1869",
@@ -9180,7 +10324,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "joseph-williams-1867",
@@ -9193,7 +10337,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "emanuel-bennett-1863",
@@ -9206,7 +10350,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "timothy-robinson-1868",
@@ -9219,7 +10363,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "patrick-taylor-1871",
@@ -9232,7 +10376,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "walter-cook-1863",
@@ -9245,7 +10389,20 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shankhouse_F.C."
     ],
-    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lewis-watson-1869",
+    "firstName": "Lewis",
+    "lastName": "Watson",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shankhouse_F.C."
+    ],
+    "notes": "Generated man for shankhouse 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ephraim-king-1865",
@@ -9258,7 +10415,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "henry-watson-1866",
@@ -9271,7 +10428,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "stephen-hill-1871",
@@ -9284,7 +10441,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "rees-hill-1864",
@@ -9297,7 +10454,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "edgar-davies-1866",
@@ -9310,7 +10467,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "clement-edwards-1864",
@@ -9323,7 +10480,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "tom-cooper-1873",
@@ -9336,7 +10493,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "isaiah-white-1871",
@@ -9349,7 +10506,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "moses-king-1867",
@@ -9362,7 +10519,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "george-robinson-1864",
@@ -9375,7 +10532,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "philip-jackson-1871",
@@ -9388,6 +10545,491 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Loughborough_F.C."
     ],
-    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least eleven): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cornelius-parker-1871",
+    "firstName": "Cornelius",
+    "lastName": "Parker",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "Generated man for loughborough 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morris-allen-1868",
+    "firstName": "Morris",
+    "lastName": "Allen",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "david-brown-1874",
+    "firstName": "David",
+    "lastName": "Brown",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "francis-roberts-1871",
+    "firstName": "Francis",
+    "lastName": "Roberts",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "luke-hall-1870",
+    "firstName": "Luke",
+    "lastName": "Hall",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "tom-lewis-1864",
+    "firstName": "Tom",
+    "lastName": "Lewis",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "caleb-harris-1868",
+    "firstName": "Caleb",
+    "lastName": "Harris",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the liverpool pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "liverpool"
+  },
+  {
+    "id": "ephraim-morgan-1862",
+    "firstName": "Ephraim",
+    "lastName": "Morgan",
+    "born": "1862",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "jesse-clarke-1868",
+    "firstName": "Jesse",
+    "lastName": "Clarke",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the stoke pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "jabez-harris-1867",
+    "firstName": "Jabez",
+    "lastName": "Harris",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "frederic-phillips-1872",
+    "firstName": "Frederic",
+    "lastName": "Phillips",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the stoke pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "levi-smith-1866",
+    "firstName": "Levi",
+    "lastName": "Smith",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "david-smith-1867",
+    "firstName": "David",
+    "lastName": "Smith",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the derby-nottingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "rees-hill-1865",
+    "firstName": "Rees",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the liverpool pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "liverpool"
+  },
+  {
+    "id": "thomas-wood-1871",
+    "firstName": "Thomas",
+    "lastName": "Wood",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lincolnshire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "isaiah-davies-1868",
+    "firstName": "Isaiah",
+    "lastName": "Davies",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lincolnshire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "robert-smith-1866",
+    "firstName": "Robert",
+    "lastName": "Smith",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "christopher-green-1869",
+    "firstName": "Christopher",
+    "lastName": "Green",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "dennis-taylor-1864",
+    "firstName": "Dennis",
+    "lastName": "Taylor",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the derby-nottingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "owen-green-1874",
+    "firstName": "Owen",
+    "lastName": "Green",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C"
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the derby-nottingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "edgar-davies-1872",
+    "firstName": "Edgar",
+    "lastName": "Davies",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "alexander-walker-1868",
+    "firstName": "Alexander",
+    "lastName": "Walker",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the sheffield pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "mark-cooper-1867",
+    "firstName": "Mark",
+    "lastName": "Cooper",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the sheffield pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "horace-hill-1865",
+    "firstName": "Horace",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "caleb-lee-1869",
+    "firstName": "Caleb",
+    "lastName": "Lee",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the stoke pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "evan-king-1866",
+    "firstName": "Evan",
+    "lastName": "King",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the north-east pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "owen-clarke-1864",
+    "firstName": "Owen",
+    "lastName": "Clarke",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "charles-cooper-1867",
+    "firstName": "Charles",
+    "lastName": "Cooper",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "philip-jackson-1866",
+    "firstName": "Philip",
+    "lastName": "Jackson",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "luke-thomas-1861",
+    "firstName": "Luke",
+    "lastName": "Thomas",
+    "born": "1861",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "mark-allen-1871",
+    "firstName": "Mark",
+    "lastName": "Allen",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "andrew-wright-1869",
+    "firstName": "Andrew",
+    "lastName": "Wright",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "stephen-martin-1861",
+    "firstName": "Stephen",
+    "lastName": "Martin",
+    "born": "1861",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "william-walker-1872",
+    "firstName": "William",
+    "lastName": "Walker",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "griffith-wilson-1873",
+    "firstName": "Griffith",
+    "lastName": "Wilson",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the liverpool pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "liverpool"
   }
 ]

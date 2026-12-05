@@ -90,6 +90,117 @@ def earlier_packs(root: Path, pack: str) -> list:
     return [root / n for n in names if (root / n).is_dir()]
 
 
+LEAGUE_COST_PER_MAN = 26  # START-89b: pounds a League man costs from 1 Apr to the first League Saturday, all in (placeholder, D30)
+FREE_PER_REGION = 1   # START-89b: free men at the start, per League club (placeholder, D30), at its pool region
+REGION_OF = {"aston-villa": "birmingham", "small-heath": "birmingham", "notts-county": "derby-nottingham",
+             "everton": "liverpool", "newton-heath": "lancashire"}  # clubs whose id names no pool place
+FREE_EXTRA = 6        # and this many more, a second man for the first clubs in data order
+
+
+def minimum_squad(contracts: list, club: str, league: bool) -> int:
+    """The `minimumSquad` of the contract band that governs `club` (ContractBand.forClub: the amateur band that lists
+    it, else the League or the other band); 0 when the data has none."""
+    for b in contracts:
+        if b.get("standing") == "amateur" and club in (b.get("clubs") or []):
+            return int(b.get("minimumSquad", 0))
+    want = "league" if league else "other"
+    for b in contracts:
+        if b.get("standing") == want:
+            return int(b.get("minimumSquad", 0))
+    return 0
+
+
+def free_agents(season: str, league: set, taken: set, root: Path, staging: Path) -> list:
+    """START-89b: the men released at the season's retained lists, free on the start day: generated (D65), from the
+    pool region of each League club (core `recruitment/pools.json`: its birth area and the game's name pool), ages
+    18-32 like fill_squad's, ability a placeholder tier 2-3 given at load. Deterministic."""
+    import random
+    core = root / "core"
+    pools = _read(core / "recruitment" / "pools.json") or []
+    clubs = {r["id"]: r for r in _read(staging / "clubs.json") or [] if isinstance(r, dict)}
+    for p in root.iterdir():
+        if p.is_dir():
+            clubs.update({r["id"]: r for r in _read(p / "clubs.json") or [] if isinstance(r, dict)})
+    year = int(season[:4])
+    out, names = [], set()
+    order = sorted(league)
+    wanted = order * FREE_PER_REGION + order[:FREE_EXTRA]
+    for i, club in enumerate(wanted):
+        crec = clubs.get(club, {})
+        region = next((r for r in pools if r["id"] == REGION_OF.get(club)), None) or next(
+            (r for r in pools if any(x.lower().replace(" ", "-") in club for x in r.get("places", []))), None)
+        area = region.get("area") if region else None
+        country = (region or {}).get("country") or crec.get("country", "england")
+        firsts, lasts = _name_pool(country)
+        rng = random.Random(f"free_agents|{season}|{FILL_SEED}|{club}|{i}")
+        while True:
+            first, last = rng.choice(firsts), rng.choice(lasts)
+            age = rng.choice(range(18, 33)) if rng.random() < 0.3 else rng.choice(range(20, 29))
+            pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-{year - age}"
+            if pid not in taken and (first, last) not in names:
+                break
+        taken.add(pid)
+        names.add((first, last))
+        src = next((u for u in crec.get("sources", []) if str(u).startswith("http")), None)
+        rec = {"id": pid, "firstName": first, "lastName": last, "born": str(year - age), "country": country,
+               "confidence": "placeholder", "generated": True,
+               "sources": [src or "https://en.wikipedia.org/wiki/Football_League_(1888-89)"],
+               "notes": f"Generated free man for the {season} start (START-89b, D65, placeholder D30): released at "
+                        f"a {year} retained list, from the {(region or {}).get('id', 'england')} pool region; not a "
+                        f"real man; name from the game's pool, birth year estimated."}
+        if area:
+            rec["birthArea"] = area
+        out.append(rec)
+    return out
+
+
+
+def band_of(contracts: list, club: str, league: bool) -> dict:
+    """The contract band that governs `club` (the amateur band that lists it, else the League or the other band)."""
+    for b in contracts:
+        if b.get("standing") == "amateur" and club in (b.get("clubs") or []):
+            return b
+    return next((b for b in contracts if b.get("standing") == ("league" if league else "other")), {})
+
+
+def start_balance(contracts: list, economies: list, club: str, league: bool, men: int) -> int:
+    """START-89b: what the club needs on 1 April to be at or above nought on 1 September with no player action: its men
+    times LEAGUE_COST_PER_MAN, scaled by its band's top season wage against the League band's (an amateur club pays no
+    wage, so its own standing's starting balance stands), rounded up to ten pounds. Measured on a Preston start to
+    1 Sep 1889: a League man cost 20-22 pounds net (wages in April, retainers and overheads to September, less the
+    friendlies' gates), so 26 keeps a fifth over."""
+    band = band_of(contracts, club, league)
+    top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0) or 1
+    floor = next((e.get("startingBalance", 0) for e in economies if e.get("standing") == band.get("standing")), 0)
+    need = men * LEAGUE_COST_PER_MAN * band.get("seasonWageMax", 0) / top
+    return int(max(floor, -(-need // 10) * 10))
+
+
+def opening_day(season_rec: dict, start: datetime.date) -> datetime.date:
+    """The first League Saturday's earliest day: the calendar's `league.opens.onOrAfter` (MM-DD) in the start year."""
+    opens = ((season_rec.get("calendar") or {}).get("league") or {}).get("opens") or {}
+    try:
+        month, day = (int(x) for x in str(opens.get("onOrAfter", "09-07")).split("-"))
+    except ValueError:
+        month, day = 9, 7
+    return datetime.date(start.year, month, day)
+
+
+def thinnest(squads: list, start: datetime.date, until: datetime.date) -> dict:
+    """club -> the fewest men its squad holds on the start day and on each sourced move day up to `until`."""
+    days = {start}
+    for sq in squads:
+        for m in sq.get("moves") or []:
+            d = _day(m.get("date"))
+            if d is not None and start < d <= until:
+                days.add(d)
+    low = {}
+    for d in sorted(days):
+        for club, men in registered(squads, d).items():
+            low[club] = min(low.get(club, len(men)), len(men))
+    return low
+
+
 def other_packs_people(root: Path, pack: str) -> set:
     ids = set()
     for p in earlier_packs(root, pack):
@@ -290,24 +401,54 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
+    # START-89b: a club's squad minimum is its contract band's `minimumSquad` (never below an eleven)
+    contracts = _read(sdir / "contracts.json")
+    if contracts is None:
+        contracts = _inherit(core, season, "contracts.json")
+    league = set()
+    for ed in season_rec.get("editions", []):
+        if str(ed.get("competition", "")).startswith("football-league"):
+            league |= set(ed.get("participants") or [])
+    low = thinnest(squads, start, opening_day(season_rec, start))
     generated = []
     for sq in squads:
         for f in STRIP:
             sq.pop(f, None)
-        short = XI - len(on_start[sq["club"]])
-        if short <= 0:
+        club = sq["club"]
+        target = max(XI, minimum_squad(contracts, club, club in league))
+        # sourced moves out in the close season (and the men a club signs back) are history: top up so the squad
+        # holds `target` at its thinnest day between the start and the first League Saturday
+        need = target - low[club]
+        if need <= 0:
             continue
-        # fill_squad counts the squad row it reads from staging; give it the men registered on the start day
-        batch = _fill(sq, season, len(sq.get("players") or []) - len(on_start[sq["club"]]) + XI, staging, taken)
+        # fill_squad counts the squad row it reads from staging: give it only the men registered on the start day
+        here = set(on_start[club])
+        row = {"club": club, "players": [p for p in sq.get("players") or [] if p in here],
+               "positions": {k: v for k, v in (sq.get("positions") or {}).items() if k in here}}
+        batch = _fill(row, season, len(row["players"]) + need, staging, taken)
         for person in batch["people"]:
             taken.add(person["id"])
-            person["notes"] = (f"Generated man for {sq['club']} {season} (START-89, D65: a start-season squad of at "
-                               f"least eleven): not a real man; name from the game's pool, birth year estimated. "
-                               f"Replace when research finds the real one.")
+            person["notes"] = (f"Generated man for {club} {season} (START-89, D65: a start-season squad of at "
+                               f"least the band's minimum): not a real man; name from the game's pool, birth year "
+                               f"estimated. Replace when research finds the real one.")
         generated += batch["people"]
         sq["players"] = list(sq.get("players") or []) + batch["squad"]["players"]
         sq.setdefault("positions", {}).update(batch["squad"]["positions"])
         sq.setdefault("ratings", {}).update(batch["squad"]["ratings"])
+    # START-89b (placeholder, D30): each club's start balance covers its April wage bill and the summer to September
+    economies = _read(sdir / "economy.json")
+    if economies is None:
+        economies = _inherit(core, season, "economy.json")
+    on_after = registered(squads, start)
+    for sq in squads:
+        club = sq["club"]
+        sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
+        sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "
+                       f"club's {len(on_after[club])} men at about {LEAGUE_COST_PER_MAN} pounds a League man keep it "
+                       f"at or above nought on 1 September with no player action.").strip()
+    free = free_agents(season, league, taken, root, staging)
+    generated += free
+    season_rec["freeAgents"] = [p["id"] for p in free]
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
@@ -325,10 +466,6 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
 
     # every club plays somewhere: a ground without a capacity, or a squad without a ground, gets a generated one
     # (D67: a generated, labelled ground capacity counts at L1/L2); League clubs a larger placeholder
-    league = set()
-    for ed in season_rec.get("editions", []):
-        if str(ed.get("competition", "")).startswith("football-league"):
-            league |= set(ed.get("participants") or [])
     ground_of = {sq.get("ground"): sq["club"] for sq in squads if sq.get("ground")}
     for g in added["ground"]:
         if g.get("capacity") is None:
