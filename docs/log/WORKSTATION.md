@@ -1460,3 +1460,4 @@
 - 2026-12-05 · CLAIM · W-11
 - 2026-12-05 · MERGE · CAREER-05 @ 548d5a36 · secretary style familiarity (SecretaryCraft.styles; grows at half the club rate, 40-match half-life fade), lifts the new club's book at hireStaff (player + AI + SecretaryMoves), why line names the old club, profile best three styles; clean merge. Branch deleted.
 - 2026-12-05 · RED · Windows Soak #136 (90228fa7): GameplayLongTests seed 101 unexplained 2.5 payment Everton 1889-12-23; SoakTests 100819/100821 18/35 clubs in debt 1890-04-27. WS owns (merges since FIX-SOAK3). CLAIM · FIX-SOAK4 (Opus).
+- 2026-12-05 · MERGE · W-11 @ 481b20f9 · Sandbox Rule book (RuleBookPanel at New Career + Authorities page; SandboxRules -> EraSchedule/ledger how=SANDBOX; ignore floors; S events hidden outside Sandbox; labels on Load list/records); Historical/Living guard; clean merge. Branch deleted. CLAIM · W-12.
