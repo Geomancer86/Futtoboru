@@ -743,3 +743,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-792 | 1898-99: sourced economy (league wage/admission/prize, gates, fees) + dated capacities | merged (research) | 78d14443: 4 evidence rows (Settle 400 pounds Bury->Everton Apr 1899, Villa avg 23,045, WBA avg 5,020, Div 1 avg 10,004); no league wage/admission/prize row; no dated capacity for the 20 failing grounds |
 | R-793 | 1905-06 start season: evidence apps (0%) + positions (41.5%) from 1905-06 club season pages, 1906 FA Cup final, champions | running | `ws/R-R-793` 2026-12-05 |
 | R-794 | 1905-06: exact-birth refinements (42.5%) + placeholder births from own articles | running | `ws/R-R-794` 2026-12-05 |
+| R-795 | Evidence apps from the men's own career-statistics tables for 1892-93, 1893-94, 1898-99 men with no season apps row (Needham lesson: tier 2/c0 -> tier 5/c0.9) | running | `ws/R-R-795` 2026-12-05 |
