@@ -13,6 +13,7 @@
     "aliases.json",
     "areas.json",
     "authorities.json",
+    "career/difficulty.json",
     "club/stature.json",
     "clubs.json",
     "competitions.json",

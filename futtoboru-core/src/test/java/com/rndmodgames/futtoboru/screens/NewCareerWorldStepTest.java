@@ -288,6 +288,59 @@ class NewCareerWorldStepTest extends BaseTest {
         }
     }
 
+    /** DIFF-01: the difficulty row: Normal by default, a live table of the modifier rows in words, badged when not Normal */
+    @Test
+    void theDifficultyRowShowsItsModifierRowsLive() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                screen.buildStepNow(NewCareerScreen.WORLD, false);
+                layout(screen.stage(), size[0], size[1]);
+                for (String name : new String[] { "difficulty-dial", "difficulty-why", "difficulty-table" }) {
+                    Actor actor = screen.stage().getRoot().findActor(name);
+                    assertNotNull(actor, name);
+                    float right = actor.localToStageCoordinates(new Vector2(actor.getWidth(), 0)).x;
+                    assertTrue(right <= size[0] + EPS, size[0] + ": " + name + " ends at " + right);
+                }
+            }
+            ShellChoice dial = screen.stage().getRoot().findActor("difficulty-dial");
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.Difficulty.NORMAL.ordinal(), dial.selected());
+            assertNull(screen.stage().getRoot().findActor("difficulty-badge"), "Normal is not badged");
+            Group table = screen.stage().getRoot().findActor("difficulty-table");
+            int rows = com.rndmodgames.futtoboru.system.newgame.DifficultyMods.rows().size();
+            assertEquals(rows * 3, table.getChildren().size, "name, value and label per row");
+            assertFalse(labels(table).contains(LanguageModLoader.getValue("difficulty_label_aid")), "no label on Normal");
+
+            screen.pickDifficulty(com.rndmodgames.futtoboru.system.newgame.Difficulty.EASY.ordinal());
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.Difficulty.EASY, screen.choices().difficulty());
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.Difficulty.EASY.ordinal(), dial.selected());
+            assertTrue(labels(table).contains(LanguageModLoader.getValue("difficulty_label_aid")), "Game aid on Easy");
+            assertTrue(labels(table).contains("one band kinder"));
+            Label why = screen.stage().getRoot().findActor("difficulty-why");
+            assertTrue(why.getText().toString().contains(LanguageModLoader.getValue("difficulty_easy_sub")));
+            assertNotNull(screen.stage().getRoot().findActor("difficulty-badge"), "Easy is badged in the summary");
+
+            screen.pickDifficulty(com.rndmodgames.futtoboru.system.newgame.Difficulty.HARD.ordinal());
+            assertTrue(labels(table).contains(LanguageModLoader.getValue("difficulty_label_burden")), "Game burden on Hard");
+            assertEquals(rows * 3, table.getChildren().size, "the table is rebuilt, not grown");
+
+            screen.pickDifficulty(com.rndmodgames.futtoboru.system.newgame.Difficulty.NORMAL.ordinal());
+            assertNull(screen.stage().getRoot().findActor("difficulty-badge"));
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    private static java.util.List<String> labels(Group group) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (Actor child : group.getChildren()) {
+            if (child instanceof Label label) {
+                out.add(label.getText().toString());
+            }
+        }
+        return out;
+    }
+
     private static int indexOf(String mode) {
         return java.util.Arrays.asList(Inflation.MODES).indexOf(mode);
     }
