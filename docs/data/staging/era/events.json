@@ -20514,7 +20514,7 @@
   },
   {
     "id": "press-1907-fa-cup-final-sheffield-wednesday-everton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1907-04-20",
     "effective": "1907-04-20",
@@ -20528,7 +20528,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1907_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 20 April 1907, Crystal Palace, attendance 84,584, referee N. Whittaker: The Wednesday 2-1 Everton (James Stewart 20th, George Simpson 86th; Jack Sharp 45th for Everton). The Wednesday (captain Tommy Crawshaw, manager Arthur Dickinson): Jack Lyall; Willie Layton (printed Billy Layton), Harry Burton; Tom Brittleton, Tommy Crawshaw, Bill Bartlett; Harry Chapman, Frank Bradshaw, Andrew Wilson, James Stewart, George Simpson. Everton (captain Jack Taylor): Billy Scott; Walter Balmer, Bob Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. The fetched page printed the two XIs under swapped headings; assigned by the scorers (Stewart and Simpson are in the Wednesday XI) and the clubs' known players. Wednesday's route: Wolverhampton Wanderers 3-2, Southampton 1-1 and 3-1, Sunderland 0-0 and 1-0 away, Liverpool 1-0, semi-final Woolwich Arsenal 3-1. Everton's route: Sheffield United 1-0, West Ham United 2-1 away, Bolton Wanderers 0-0 and 3-0 away, Crystal Palace 1-1 and 4-0, semi-final West Bromwich Albion 2-1. Wednesday's first Cup since 1896."
+    "notes": "FA Cup final, 20 April 1907, Crystal Palace, attendance 84,584, referee N. Whittaker: The Wednesday 2-1 Everton (James Stewart 20th, George Simpson 86th; Jack Sharp 45th for Everton). The Wednesday (captain Tommy Crawshaw, manager Arthur Dickinson): Jack Lyall; Willie Layton (printed Billy Layton), Harry Burton; Tom Brittleton, Tommy Crawshaw, Bill Bartlett; Harry Chapman, Frank Bradshaw, Andrew Wilson, James Stewart, George Simpson. Everton (captain Jack Taylor): Billy Scott; Walter Balmer, Bob Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. The fetched page printed the two XIs under swapped headings; assigned by the scorers (Stewart and Simpson are in the Wednesday XI) and the clubs' known players. Wednesday's route: Wolverhampton Wanderers 3-2, Southampton 1-1 and 3-1, Sunderland 0-0 and 1-0 away, Liverpool 1-0, semi-final Woolwich Arsenal 3-1. Everton's route: Sheffield United 1-0, West Ham United 2-1 away, Bolton Wanderers 0-0 and 3-0 away, Crystal Palace 1-1 and 4-0, semi-final West Bromwich Albion 2-1. Wednesday's first Cup since 1896. PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1915-copa-del-rey-final-athletic-espanyol",
@@ -21636,7 +21636,7 @@
   },
   {
     "id": "press-1908-fa-cup-final-wolverhampton-newcastle",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1908-04-25",
     "effective": "1908-04-25",
@@ -21650,7 +21650,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1908_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 25 April 1908, Crystal Palace, attendance 74,967, referee T. P. Campbell: Wolverhampton Wanderers 3-1 Newcastle United (Kenneth Hunt 40th, George Hedley 43rd, Billy Harrison 85th; James Howie 73rd for Newcastle). Wolves (captain Billy Wooldridge, manager Jack Addenbrooke), Second Division ninth in 1907-08: Tommy Lunn; Jackery Jones, Ted Collins; Kenneth Hunt, Billy Wooldridge, Alf Bishop; Billy Harrison, Jack Shelton, George Hedley, Wally Radford, Jack Pedley. Newcastle (captain Colin Veitch, manager Frank Watt), fourth in the First Division: Jimmy Lawrence; Billy McCracken, Dick Pudan; Alex Gardner, Colin Veitch, Peter McWilliam; Jock Rutherford, James Howie, Bill Appleyard, Finlay Speedie, George Wilson. The page prints the two XIs under swapped headings; assigned by the scorers (Hunt, Hedley, Harrison are in the Wolves XI, Howie in Newcastle's). Wolves' route: Bradford City 1-1 and 1-0 (replay), Bury 2-0, Swindon Town 2-0, Stoke 1-0 away, semi-final Southampton 2-0 at Stamford Bridge. Newcastle's route: Nottingham Forest 2-0, West Ham United 2-0, Liverpool 3-1, Grimsby Town 5-1, semi-final Fulham 6-0 at Anfield (still the record semi-final win). The trophy was presented to Wooldridge by the Lord Mayor of London, Sir John Bell. Wolves' third Cup."
+    "notes": "FA Cup final, 25 April 1908, Crystal Palace, attendance 74,967, referee T. P. Campbell: Wolverhampton Wanderers 3-1 Newcastle United (Kenneth Hunt 40th, George Hedley 43rd, Billy Harrison 85th; James Howie 73rd for Newcastle). Wolves (captain Billy Wooldridge, manager Jack Addenbrooke), Second Division ninth in 1907-08: Tommy Lunn; Jackery Jones, Ted Collins; Kenneth Hunt, Billy Wooldridge, Alf Bishop; Billy Harrison, Jack Shelton, George Hedley, Wally Radford, Jack Pedley. Newcastle (captain Colin Veitch, manager Frank Watt), fourth in the First Division: Jimmy Lawrence; Billy McCracken, Dick Pudan; Alex Gardner, Colin Veitch, Peter McWilliam; Jock Rutherford, James Howie, Bill Appleyard, Finlay Speedie, George Wilson. The page prints the two XIs under swapped headings; assigned by the scorers (Hunt, Hedley, Harrison are in the Wolves XI, Howie in Newcastle's). Wolves' route: Bradford City 1-1 and 1-0 (replay), Bury 2-0, Swindon Town 2-0, Stoke 1-0 away, semi-final Southampton 2-0 at Stamford Bridge. Newcastle's route: Nottingham Forest 2-0, West Ham United 2-0, Liverpool 3-1, Grimsby Town 5-1, semi-final Fulham 6-0 at Anfield (still the record semi-final win). The trophy was presented to Wooldridge by the Lord Mayor of London, Sir John Bell. Wolves' third Cup. PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1908-charity-shield-first-match-manchester-united-qpr",
@@ -21762,7 +21762,7 @@
   },
   {
     "id": "press-1909-fa-cup-final-manchester-united-bristol-city",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1909-04-24",
     "effective": "1909-04-24",
@@ -21776,7 +21776,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1909_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 24 April 1909, Crystal Palace, attendance 71,401, referee Jim Mason (Staffordshire; some sources name T. P. Campbell): Manchester United 1-0 Bristol City (Sandy Turnbull 22nd); man of the match Billy Meredith. Manchester United (manager Ernest Mangnall, captain Charlie Roberts): Harry Moger; George Stacey, Vince Hayes; Dick Duckworth, Charlie Roberts, Alex Bell; Billy Meredith, Harold Halse, Jimmy Turnbull, Sandy Turnbull, George Wall. Bristol City (manager Harry Thickett): Harry Clay; Archie Annan, Joe Cottle; Pat Hanlin, Billy Wedlock, Arthur Spear; Fred Staniforth, Bob Hardy, Sam Gilligan, Andy Burton, Frank Hilton. The page prints the XIs under swapped headings; assigned by the scorer and the managers. United's route: Brighton and Hove Albion 1-0, Everton 1-0, Blackburn Rovers 6-1, Burnley 3-2 away, semi-final Newcastle United 1-0. City's route: Southampton 1-1 and 2-0, Bury 2-2 and 1-0, Norwich City 2-0, Glossop North End 0-0 and 1-0, semi-final Derby County 1-1 and 2-1. Manchester United's first FA Cup."
+    "notes": "FA Cup final, 24 April 1909, Crystal Palace, attendance 71,401, referee Jim Mason (Staffordshire; some sources name T. P. Campbell): Manchester United 1-0 Bristol City (Sandy Turnbull 22nd); man of the match Billy Meredith. Manchester United (manager Ernest Mangnall, captain Charlie Roberts): Harry Moger; George Stacey, Vince Hayes; Dick Duckworth, Charlie Roberts, Alex Bell; Billy Meredith, Harold Halse, Jimmy Turnbull, Sandy Turnbull, George Wall. Bristol City (manager Harry Thickett): Harry Clay; Archie Annan, Joe Cottle; Pat Hanlin, Billy Wedlock, Arthur Spear; Fred Staniforth, Bob Hardy, Sam Gilligan, Andy Burton, Frank Hilton. The page prints the XIs under swapped headings; assigned by the scorer and the managers. United's route: Brighton and Hove Albion 1-0, Everton 1-0, Blackburn Rovers 6-1, Burnley 3-2 away, semi-final Newcastle United 1-0. City's route: Southampton 1-1 and 2-0, Bury 2-2 and 1-0, Norwich City 2-0, Glossop North End 0-0 and 1-0, semi-final Derby County 1-1 and 2-1. Manchester United's first FA Cup. PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1898-genoa-first-championship-final",
@@ -22951,7 +22951,7 @@
   },
   {
     "id": "press-1912-fa-cup-final-barnsley-west-bromwich-albion",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1912-04-20",
     "effective": "1912-04-20",
@@ -22965,11 +22965,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-93: FA Cup final, 20 April 1912, Crystal Palace, attendance 54,434, referee J. R. Schumacher: Barnsley 0-0 West Bromwich Albion (after 90 minutes; replay needed, see press-1912-fa-cup-final-replay-barnsley-west-bromwich-albion). The Wikipedia page prints one XI per club for both matches under swapped team headings (the block labelled West Bromwich Albion holds Barnsley's Cooper, Tufnell, Lillycrop and Travers); assigned by the replay scorer Tufnell. Barnsley (captain Archie Taylor, manager Arthur Fairclough), Second Division sixth in 1911-12: Jack Cooper; Dickie Downs, Archie Taylor; Bob Glendenning, Philip Bratley, George Utley; Wilfred Bartrop, Harry Tufnell, George Lillycrop, George Travers, Jimmy Moore. West Bromwich Albion (captain Jesse Pennington, secretary-manager Fred Everiss), First Division ninth: Hubert Pearson; Arthur Cook, Jesse Pennington; George Baddeley, Fred Buck, Bobby McNeal; Claude Jephcott, Harry Wright, Bob Pailor, Sid Bowser, Ben Shearman. Barnsley's route: Birmingham 0-0 and 3-1 (replay), Leicester Fosse 1-0, Bolton Wanderers 2-1 away, Bradford City 0-0 and two replays then 3-2 after extra time, semi-final Swindon Town 0-0 and 1-0 (replay). West Brom's route: Tottenham Hotspur 3-0, Leeds City 1-0 away, Sunderland 2-1 away, Fulham 3-1, semi-final Blackburn Rovers 0-0 and 1-0 (replay). The Barnsley players gave the match ball to the Rev. Tiverton Preedy, who founded the club."
+    "notes": "R-93: FA Cup final, 20 April 1912, Crystal Palace, attendance 54,434, referee J. R. Schumacher: Barnsley 0-0 West Bromwich Albion (after 90 minutes; replay needed, see press-1912-fa-cup-final-replay-barnsley-west-bromwich-albion). The Wikipedia page prints one XI per club for both matches under swapped team headings (the block labelled West Bromwich Albion holds Barnsley's Cooper, Tufnell, Lillycrop and Travers); assigned by the replay scorer Tufnell. Barnsley (captain Archie Taylor, manager Arthur Fairclough), Second Division sixth in 1911-12: Jack Cooper; Dickie Downs, Archie Taylor; Bob Glendenning, Philip Bratley, George Utley; Wilfred Bartrop, Harry Tufnell, George Lillycrop, George Travers, Jimmy Moore. West Bromwich Albion (captain Jesse Pennington, secretary-manager Fred Everiss), First Division ninth: Hubert Pearson; Arthur Cook, Jesse Pennington; George Baddeley, Fred Buck, Bobby McNeal; Claude Jephcott, Harry Wright, Bob Pailor, Sid Bowser, Ben Shearman. Barnsley's route: Birmingham 0-0 and 3-1 (replay), Leicester Fosse 1-0, Bolton Wanderers 2-1 away, Bradford City 0-0 and two replays then 3-2 after extra time, semi-final Swindon Town 0-0 and 1-0 (replay). West Brom's route: Tottenham Hotspur 3-0, Leeds City 1-0 away, Sunderland 2-1 away, Fulham 3-1, semi-final Blackburn Rovers 0-0 and 1-0 (replay). The Barnsley players gave the match ball to the Rev. Tiverton Preedy, who founded the club. PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1912-fa-cup-final-replay-barnsley-west-bromwich-albion",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1912-04-24",
     "effective": "1912-04-24",
@@ -22983,11 +22983,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-93: FA Cup final replay, 24 April 1912, Bramall Lane, Sheffield, attendance 38,555, referee J. R. Schumacher: Barnsley 1-0 West Bromwich Albion after extra time, Harry Tufnell in the 118th minute. Same XIs as the first match (see press-1912-fa-cup-final-barnsley-west-bromwich-albion; the page prints one XI per club for both matches, headings swapped, assigned by the scorer)."
+    "notes": "R-93: FA Cup final replay, 24 April 1912, Bramall Lane, Sheffield, attendance 38,555, referee J. R. Schumacher: Barnsley 1-0 West Bromwich Albion after extra time, Harry Tufnell in the 118th minute. Same XIs as the first match (see press-1912-fa-cup-final-barnsley-west-bromwich-albion; the page prints one XI per club for both matches, headings swapped, assigned by the scorer). PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1913-fa-cup-final-aston-villa-sunderland",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1913-04-19",
     "effective": "1913-04-19",
@@ -23001,7 +23001,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
     ],
-    "notes": "R-93: FA Cup final, 19 April 1913, 15:00, Crystal Palace, record attendance 121,919, referee A. Adams (Nottingham): Aston Villa 1-0 Sunderland, Tommy Barber 78th minute from a Charlie Wallace cross; Wallace had earlier missed a penalty. The page prints the XIs under swapped headings (Villa's players, including the scorer Barber, captain Bache and manager Kyle, appear under 'Sunderland'); assigned by the scorer and captains. Aston Villa (captain Joe Bache, manager Bob Kyle; 2nd in the League): Sam Hardy; Tom Lyons, Tommy Weston; Tommy Barber, Jimmy Harrop, Jimmy Leach; Charlie Wallace, Clem Stephenson, Harry Hampton, Harold Halse, Joe Bache. Sunderland (captain Charlie Thomson, secretary-manager George Ramsay; League champions): Joe Butler; Charlie Gladwin, Harry Ness; Frank Cuggy, Charlie Thomson, Harry Low; Jackie Mordue, Charlie Buchan, James Richardson, George Holley, Henry Martin. Villa's route: Derby County 3-1 away, West Ham United 5-0, Crystal Palace 5-0, Bradford Park Avenue 5-0 away (quarter-final), Oldham Athletic 1-0 at Ewood Park (semi-final). Sunderland's route: Clapton Orient 6-0, Manchester City 2-0, Swindon Town 4-2, Newcastle United 0-0, 2-2 and 3-0 (quarter-final, two replays), semi-final Burnley 0-0 at Bramall Lane and 3-2 at St Andrew's (replay). Sunderland missed the double. The page does not name the presenter."
+    "notes": "R-93: FA Cup final, 19 April 1913, 15:00, Crystal Palace, record attendance 121,919, referee A. Adams (Nottingham): Aston Villa 1-0 Sunderland, Tommy Barber 78th minute from a Charlie Wallace cross; Wallace had earlier missed a penalty. The page prints the XIs under swapped headings (Villa's players, including the scorer Barber, captain Bache and manager Kyle, appear under 'Sunderland'); assigned by the scorer and captains. Aston Villa (captain Joe Bache, manager Bob Kyle; 2nd in the League): Sam Hardy; Tom Lyons, Tommy Weston; Tommy Barber, Jimmy Harrop, Jimmy Leach; Charlie Wallace, Clem Stephenson, Harry Hampton, Harold Halse, Joe Bache. Sunderland (captain Charlie Thomson, secretary-manager George Ramsay; League champions): Joe Butler; Charlie Gladwin, Harry Ness; Frank Cuggy, Charlie Thomson, Harry Low; Jackie Mordue, Charlie Buchan, James Richardson, George Holley, Henry Martin. Villa's route: Derby County 3-1 away, West Ham United 5-0, Crystal Palace 5-0, Bradford Park Avenue 5-0 away (quarter-final), Oldham Athletic 1-0 at Ewood Park (semi-final). Sunderland's route: Clapton Orient 6-0, Manchester City 2-0, Swindon Town 4-2, Newcastle United 0-0, 2-2 and 3-0 (quarter-final, two replays), semi-final Burnley 0-0 at Bramall Lane and 3-2 at St Andrew's (replay). Sunderland missed the double. The page does not name the presenter. PM 2026-12-05 (D61 PM): relabelled rule -> authority (press news, no effects), as with press-1899."
   },
   {
     "id": "press-1912-charity-shield-blackburn-rovers-qpr",
