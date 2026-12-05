@@ -78,9 +78,10 @@ public class CandidatesScreenTable extends VisTable {
     }
 
     /** QOL2-U8: the width of the detail panel at the right, and of each list column (all fixed, so UiFit may shrink them) */
-    static final float PANEL_W = 330f;
+    static final float PANEL_W = 300f;
     /** marker, name, age, position, trainer, committee, tipped by, action */
-    private static final float[] COL_W = { 40f, 144f, 30f, 58f, 120f, 96f, 84f, 84f };
+    // QOL2 after-tour: the trainer column holds a word plus five stars (~165 px); at 120 the stars ran over the committee
+    private static final float[] COL_W = { 36f, 126f, 30f, 46f, 166f, 88f, 72f, 66f };
 
     /** QOL2-U8: the "?" help block is open */
     private boolean helpOpen;
