@@ -362,6 +362,71 @@
     ]
   },
   {
+    "id": "league-1892-first-division-sixteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.topDivisionClubs",
+        "op": "set",
+        "value": 16
+      }
+    ],
+    "message": {
+      "key": "era.league-1892-first-division-sixteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://www.stevesfootballstats.uk/football_league_history.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "The 1892 annual meeting enlarged the League (from 1892-93 the First Division) from 14 to 16 clubs and formed a Second Division of 12 (Steve's Football Stats: 'it was agreed to have a 16-club First Division and a 12-strong Second Division'). Day: the meeting was reported by the Sheffield Independent of Saturday 14 May 1892 p. 7 'The Football League' (cited by Wikipedia Football_Alliance, not read) and playupliverpool files its Field Sports item under 13 May 1892, so Friday 13 May 1892 is inferred, certainty month. Place not found. The Second Division size (12) and test matches need baseline params that core lacks (league.secondDivisionClubs, league.testMatchPairs: see proposed/league_1892_reference.json); core league-1892-second-division already sets league.divisions 2 and league.promotion TEST_MATCHES.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
+  },
+  {
+    "id": "league-1893-second-division-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1893-05-31",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1893-second-division-fifteen"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://blog.woolwicharsenal.co.uk/?p=1158"
+    ],
+    "notes": "The Second Division grew from 12 to 15 clubs for 1893-94 (Liverpool, Middlesbrough Ironopolis, Newcastle United, Rotherham Town and Woolwich Arsenal elected; the 31 May 1893 day is Woolwich Arsenal's election, the others assumed the same meeting, month certain). Staged as league-1893-second-division-expanded-to-15 (news only) and PROMO-01's league-1893-second-division-fifteen; PACK-92b moves both effects to core. The 1892 size of 12 is the baseline league.secondDivisionClubs."
+  },
+  {
     "id": "ifab-1892-keeper-charge",
     "kind": "rule",
     "authority": "ifab",

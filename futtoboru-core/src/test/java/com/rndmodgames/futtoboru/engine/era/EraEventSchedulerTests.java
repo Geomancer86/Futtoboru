@@ -120,4 +120,15 @@ class EraEventSchedulerTests extends BaseTest {
             }
         }
     }
+
+    /** PACK-92b: the 1893 Second Division enlargement reaches the inbox once, however often the days are replayed. */
+    @Test
+    void theSecondDivisionEnlargementFiresOnce() {
+        EngineTestWorld world = world();
+        EraEventScheduler scheduler = new EraEventScheduler(world.engine.era(), world.engine.getMessageManager());
+        world.game.setGameStartDate(LocalDateTime.of(1893, 4, 1, 0, 0));
+        scheduler.announce(world.game, LocalDate.of(1893, 5, 30), LocalDate.of(1893, 6, 2));
+        scheduler.announce(world.game, LocalDate.of(1893, 5, 30), LocalDate.of(1893, 6, 2));
+        assertEquals(1, ids(world.game).stream().filter("league-1893-second-division-fifteen"::equals).count());
+    }
 }

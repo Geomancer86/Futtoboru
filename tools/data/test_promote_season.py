@@ -156,7 +156,7 @@ def test_staged_era_event_and_start_season_apply_to_the_copy_only(tmp_path):
     events = json.loads((out / "core" / "era" / "events.json").read_text(encoding="utf-8"))
     assert any(e["id"] == "league-1889-test-second" for e in events)
     base = json.loads((out / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
-    assert base["parameters"]["league"]["secondDivisionClubs"] == 0
+    assert base["parameters"]["league"]["secondDivisionClubs"] == 12
     assert "1893-94" in pseason.START_SEASONS
     real = json.loads((validate.DEFAULT_ROOT / "core" / "era" / "events.json").read_text(encoding="utf-8"))
     assert not any(e["id"] == "league-1889-test-second" for e in real)
