@@ -10,7 +10,8 @@
     "argentina",
     "brazil",
     "bolivia",
-    "peru"
+    "peru",
+    "uruguay"
   ],
   "editions": [
     {
@@ -130,6 +131,29 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
       ],
       "notes": "Thirteen clubs, two rounds, 27 May to November 1917 (es Wikipedia; no closing date). Order from RSSSF (no figures) and es Wikipedia (points only, same order). The points total 37, far short of a double round robin of 13 clubs: points as printed, nothing inferred; no played/W-D-L, no results. RSSSF: Unión Miraflores, Sport José Gálvez and Escuela de Artes y Oficios did not enter 1918; promoted Sport Vitarte, Sportivo Lima, Sport Progreso, Association Alianza (es Wikipedia is inconsistent on the promotions). RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "uruguayan-primera-division-1917",
+      "competition": "uruguayan-primera-division",
+      "name": "1917 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "universal-montevideo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "dublin-montevideo",
+        "central-football-club-montevideo",
+        "charley-montevideo",
+        "reformers-montevideo",
+        "defensor-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917",
+        "https://1891.uy/campeonatos/1/1917/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Table as printed by RSSSF; es Wikipedia prints Penarol 15-2-1, 33-10, 32 pts (RSSSF 14-2-2, 31-12, 30 pts), the 18 Penarol rows equal es Wikipedia. Rows staged: the 18 Penarol matches only (1891.uy). Wanderers print 19 points for 6-5-7 (es Wikipedia footnote \"2 bonus points?\"). Defensor relegated, Misiones promoted."
     }
   ],
   "countryCalendars": [
@@ -234,6 +258,33 @@
         "notes": "No match date is printed; the bounds are the championship period of es Wikipedia. Closing date: es Wikipedia prints only \"November\"; 30 Nov is a placeholder bound (D30)."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1917/partidos",
+          "notes": "First printed match 1917-04-19 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1917/partidos",
+          "notes": "Last printed match within the year 1917-11-11. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1917/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted)."
     }
   ]
 }

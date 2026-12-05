@@ -26,3 +26,8 @@ New clubs (`clubs.json`): `misiones-football-club-montevideo`, `belgrano-montevi
 
 ## Not found / next
 Dates for the 56 non-Penarol 1916 matches; any printed fixture list for 1917-1920 (Nacional's database; el Siglo/La Manana press scans). 1904 still has no source.
+
+## Fold (R-833, 2026-12-05)
+- `incoming/R-833/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
