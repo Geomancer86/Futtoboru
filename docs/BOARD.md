@@ -28,7 +28,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
-| S2-READY: season-2 screens/letters (final table, re-election, retained list, annual meeting, 1889-90 fixtures/Home) headless tests + fixes, for the producer's weekend season-2 playtest | BOOK3PRO | `b3/S2-READY` | 2026-12-04 |
 | RAT-E5 (D62, B3 next #1): men with no evidence row get the c=0 prior (club + position reserve) in the loader, replacing the RAT-02 coin; -Dfuttoboru.ratings=off kept | BOOK3PRO | `b3/RAT-E5` | 2026-12-04 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
