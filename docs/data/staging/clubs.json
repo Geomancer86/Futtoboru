@@ -82204,5 +82204,45 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
     ],
     "notes": "R-820: Buenos Aires club of Floresta, promoted from the Segunda Division as its champion for 1908 (es Wikipedia). It played two Primera matches in 1908 (v Reformer on 10 May, v Lomas on 17 May, both annulled in RSSSF) and was disaffiliated by the Asociacion because it had no playing field in suitable condition. Named 'Nacional' by RSSSF; listed as disqualified and later disaffiliated in the 1909 es Wikipedia footnote. Founding year not researched (not printed in the sources used)."
+  },
+  {
+    "id": "comercio-football-club-buenos-aires",
+    "name": "Comercio",
+    "fullName": "Comercio Football Club",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Nunez, Buenos Aires (RSSSF lists it as 'Comercio FBC (Nunez, C)', ground at Nunez). Played the 1913 AFA Primera. Founding year not researched."
+  },
+  {
+    "id": "ferrocarril-sud-buenos-aires",
+    "name": "Ferrocarril Sud",
+    "fullName": "Club Atletico del Ferrocarril Sud",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Talleres, Buenos Aires province (RSSSF 'Ferrocarril Sud (Talleres, B)'). Played the 1913 AFA Primera. Founding year not researched."
+  },
+  {
+    "id": "olivos-buenos-aires",
+    "name": "Olivos",
+    "fullName": "Club Atletico Olivos",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Vicente Lopez, Buenos Aires province (RSSSF 'Olivos (Vicente Lopez, B)'). Played the 1913 AFA Primera and was relegated. Founding year not researched."
+  },
+  {
+    "id": "riachuelo-buenos-aires",
+    "name": "Riachuelo",
+    "fullName": "Club Atletico Riachuelo",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Barracas, Buenos Aires (RSSSF 'Riachuelo (Barracas, C)'); its ground hosted AFA matches in 1913. Played the 1913 AFA Primera and was relegated. Founding year not researched."
   }
 ]

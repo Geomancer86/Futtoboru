@@ -97,7 +97,8 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
     return out
 
 
-LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "uruguayan-primera-division": "_uruguay",
+LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
+"uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
                  "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
                  "la-paz-football-association-championship": "_bolivia",
@@ -183,7 +184,7 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
            # a row with a printed score always counts (an abandoned match whose score stood)
            "void_rows": sum(1 for r in results if not (r.get("home_goals") or "").strip()
                             and any(w in (r.get("source") or "").lower()
-                                    for w in ("annulled", "void", "abandoned", "suspended", "cancel")))}
+                                    for w in ("annulled", "void", "abandoned", "suspended", "cancel", "not played:")))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)

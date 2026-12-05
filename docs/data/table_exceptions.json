@@ -843,5 +843,97 @@
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
     ],
     "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1911",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "porteno-athletic-club",
+      "belgrano-athletic-club"
+    ],
+    "reason": "RSSSF prints the 19 November Porteno v Belgrano Athletic as wp:lp (Belgrano withdrew), no score. results_1911_argentina.csv keeps it without goals, so the computed games, W and L of the two clubs lack it; with it added both equal the printed 16 games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Alumni and Porteno are level on 23 points and the printed positions are 1 and 1; the playoff in results_1911_argentina_playoff.csv decides.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg11.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1912",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "quilmes-cricket-club",
+      "racing-club-avellaneda",
+      "estudiantes-buenos-aires",
+      "belgrano-athletic-club",
+      "river-plate-buenos-aires",
+      "club-atletico-san-isidro"
+    ],
+    "reason": "AFA 1912. RSSSF prints the walkovers (Belgrano on 26 September and 6 October, Quilmes on 3 November) as wp:lp with no score, and the n/p of Estudiantes (BA) v San Isidro; the rows keep them without goals, so the computed games, W and L lack them. With the walkovers added every club equals the printed games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Alumni's three matches (two awarded wp:lp, one annulled, round 3) and the matches of Estudiantes de La Plata, Gimnasia y Esgrima BA and Porteno (annulled 17 July) are rows without goals (printed score in the note) and are in no table; the printed table has six clubs.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1912",
+    "competition": "argentine-faf-primera-division",
+    "clubs": [
+      "sociedad-sportiva-argentina",
+      "porteno-athletic-club",
+      "argentino-de-quilmes",
+      "kimberley-athletic-club",
+      "club-atletico-independiente",
+      "gimnasia-y-esgrima-buenos-aires",
+      "club-atletico-atlanta"
+    ],
+    "reason": "FAF 1912. Seven results are awards without a score (Sportiva Argentina's withdrawals: 30 August, 13 October, 1 November and three undated; Atlanta v Gimnasia on 3 November). The rows keep them without goals, so the computed games, W and L lack them; with them added every club equals the printed 14 games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Independiente and Porteno are level on 20 points (printed positions 1 and 1); the playoff in results_1912_argentina-faf_playoff.csv is the 22 December abandoned 1-1 and the 23 December award to Porteno.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "belgrano-athletic-club",
+      "quilmes-cricket-club",
+      "river-plate-buenos-aires",
+      "boca-juniors",
+      "club-atletico-san-isidro",
+      "estudiantil-porteno",
+      "estudiantes-buenos-aires",
+      "comercio-football-club-buenos-aires",
+      "banfield-athletic-club",
+      "platense",
+      "racing-club-avellaneda",
+      "ferrocarril-sud-buenos-aires",
+      "olivos-buenos-aires",
+      "ferro-carril-oeste"
+    ],
+    "reason": "AFA 1913. RSSSF prints 15 results as awards without a score (lp:wp / wp:lp: the withdrawals of Belgrano and Quilmes, Olivos v Boca, Ferrocarril Sud v Racing and v Olivos/Ferro, Estudiantil Porteno v Comercio, Estudiantes v Boca) and the annulled 5 October Comercio v Banfield (printed 1:1). The rows keep them without goals, so the computed games, W and L lack them; with them added every club equals the printed games and W-D-L (the printed table is headed 'Non official table'), and GF/GA of the scored rows equal the printed table. The table is the printed combined one of three groups (A: Racing, River, Platense, Belgrano, Banfield; B: San Isidro, Boca, Quilmes, Estudiantes, Estudiantil Porteno, Comercio; C: Ferro, Ferrocarril Sud, Olivos, Riachuelo) after the council resolution of 8 October; positions are as printed (Group A odd places, Group B even places plus Comercio 11th). San Isidro (32 points) is printed 2nd and Racing (31) 1st: the final decides, results_1913_argentina_playoff.csv. Single source: RSSSF read; es Wikipedia not read in time.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "argentine-faf-primera-division",
+    "clubs": [
+      "sociedad-sportiva-argentina",
+      "kimberley-athletic-club",
+      "argentino-de-quilmes",
+      "hispano-argentino",
+      "club-atletico-atlanta"
+    ],
+    "reason": "FAF 1913. Four results are awards without a score (Sportiva Argentina's forfeits on 21 September, 9 November and 21 December, and Hispano wp:lp Atlanta on 7 December), kept as rows without goals, so the computed games, W and L lack them; with them added every club equals the printed 18 games and W-D-L, and GF/GA of the scored rows equal the printed table. Kimberley v Porteno (27 July, 3:1) carries a note that an abandoned 0:0 was annulled and replayed on 15 August; the printed 3:1 is kept and the table adds up with it. Matches printed as friendlies (RSSSF list 'originally official matches played as friendlies') are not in the results. Single source: RSSSF read; es Wikipedia not read in time.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ]
   }
 ]
