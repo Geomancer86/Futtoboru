@@ -1459,3 +1459,4 @@
 - 2026-12-05 · MERGE · DIFF-03 @ 0d9187e2 · Custom panel (rows as words, summary line), Settings ease-only per row to its Easy value, bounds refused at record and load, difficultyStart -> 'made easier', tags on Load list + Committee career card; DifficultyReadersTests custom values moved in-bounds. Clean merge. Branch deleted.
 - 2026-12-05 · CLAIM · W-11
 - 2026-12-05 · MERGE · CAREER-05 @ 548d5a36 · secretary style familiarity (SecretaryCraft.styles; grows at half the club rate, 40-match half-life fade), lifts the new club's book at hireStaff (player + AI + SecretaryMoves), why line names the old club, profile best three styles; clean merge. Branch deleted.
+- 2026-12-05 · RED · Windows Soak #136 (90228fa7): GameplayLongTests seed 101 unexplained 2.5 payment Everton 1889-12-23; SoakTests 100819/100821 18/35 clubs in debt 1890-04-27. WS owns (merges since FIX-SOAK3). CLAIM · FIX-SOAK4 (Opus).
