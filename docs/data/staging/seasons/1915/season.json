@@ -1,0 +1,402 @@
+{
+  "id": "1915",
+  "name": "1915 Season",
+  "description": "Staged pack for the 1915 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1915-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "argentina",
+    "chile",
+    "paraguay",
+    "bolivia",
+    "peru"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1915",
+      "competition": "uruguayan-primera-division",
+      "name": "1915 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "universal-montevideo",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "central-football-club-montevideo",
+        "reformers-montevideo",
+        "bristol-montevideo",
+        "independencia-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
+        "https://1891.uy/campeonatos/1/1915/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Rows staged: the 18 Penarol matches only (1891.uy); RSSSF and es Wikipedia tables agree. Bristol and Independencia relegated, Dublin promoted."
+    },
+    {
+      "id": "campeonato-paulista-1915",
+      "competition": "campeonato-paulista",
+      "name": "1915 Campeonato Paulista (LPF)",
+      "participants": [
+        "germania-sao-paulo",
+        "associacao-atletica-campos-eliseos-sao-paulo",
+        "internacional-sao-paulo",
+        "luzitano-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "maranhao-sao-paulo",
+        "vicentino-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+        "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+      ],
+      "notes": "LPF: Campos Eliseos, Germania, Internacional, Luzitano, Maranhao (new), Minas Gerais, Vicentino (new); 42 rows, double round-robin of 12 matches each. Germania champions. Table as printed by RSSSF (pt Wikipedia prints Germania 30-13, rows and RSSSF 32-14); Maranhao and Vicentino goals as printed do not equal the rows. A rival league (APEA) ran the same year. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1915",
+      "competition": "campeonato-paulista-apea",
+      "name": "1915 Campeonato Paulista (APEA)",
+      "participants": [
+        "athletica-das-palmeiras-sao-paulo",
+        "mackenzie-college-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "clube-athletico-paulistano",
+        "scottish-wanderers-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(APEA)",
+        "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+      ],
+      "notes": "APEA: AA das Palmeiras, Mackenzie, Paulistano, Sao Bento, Scottish Wanderers, Ypiranga; 30 rows. The 6 June Sao Bento 1-1 Scottish Wanderers was played but points were awarded to Sao Bento; Paulistano-Sao Bento (28 October) was not played (row without score). AA das Palmeiras champions. RSSSF and pt Wikipedia print the same rows; the table is pt Wikipedia's (RSSSF prints Paulistano 10 games and Sao Bento 1 point). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1915",
+      "competition": "argentine-primera-division",
+      "name": "1915 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "club-atletico-san-isidro",
+        "river-plate-buenos-aires",
+        "porteno-athletic-club",
+        "platense",
+        "estudiantes-la-plata",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "estudiantes-buenos-aires",
+        "ferro-carril-oeste",
+        "argentino-de-quilmes",
+        "gimnasia-y-esgrima-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "boca-juniors",
+        "banfield-athletic-club",
+        "quilmes-cricket-club",
+        "hispano-argentino",
+        "club-atletico-tigre",
+        "estudiantil-porteno",
+        "belgrano-athletic-club",
+        "club-atletico-atlanta",
+        "kimberley-athletic-club",
+        "club-atletico-defensores-de-belgrano",
+        "comercio-football-club-buenos-aires",
+        "floresta-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg15.html"
+      ],
+      "notes": "One league after the AFA and FAF merged, 25 clubs, single double round-robin of 24 matches each (300 matches; RSSSF page arg15.html). Racing Club and San Isidro finished level on 46 points; Racing won the championship playoff 1-0 on 6 January 1916 (results_1915_argentina_playoff.csv; the playoff is not in the printed table). Racing's last league match was 2 January 1916. Kimberley, Defensores de Belgrano, Comercio and Floresta were relegated. Quilmes v Estudiantes (BA) of 18 April (printed 0:4) was annulled and replayed on 1 November. Five matches are printed as awards without a score (wp-lp / lp-wp) and three printed scores carry a note that a club lost the points (Banfield v Porteno 10 October, Banfield v San Isidro 31 October, Racing v Independiente 12 December); the printed scores are kept and the table counts the points as awarded. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1915",
+      "competition": "campeonato-carioca",
+      "name": "1915 Campeonato Carioca",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "rio-cricket-and-athletic-association",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+      ],
+      "notes": "Seven clubs, two turns of six matches each (first-turn champion and overall champion Flamengo), 2 May to 31 Oct 1915 (42 matches) plus a 1 Nov replay of the 18 Jul match America-Fluminense (annulled after a pitch invasion; America won the replay 5-3 per the RSSSF notes). RSSSF prints a first-turn table and a second-turn table that runs over all 12 matches, which is the final table staged. The 2 May Flamengo 2-2 Rio Cricket was awarded to Flamengo (Rio Cricket fielded E. Calvert, not yet 30 days registered); 11 Jul Sao Cristovao did not attend (WO) against Rio Cricket. Rio Cricket, last, lost the relegation play-off to the second-division champion Andarahy (three rows in results_1915_rio_playoff.csv). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1915",
+      "competition": "football-association-of-chile-championship",
+      "name": "1915 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1915",
+      "competition": "santiago-football-association-league",
+      "name": "1915 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Instituto Nacional champion, runner-up Gimnástico (Asociación de Football de Santiago page list). No table, participants or results read."
+    },
+    {
+      "id": "paraguayan-primera-division-1915",
+      "competition": "paraguayan-primera-division",
+      "name": "1915 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
+      ],
+      "notes": "Six clubs. RSSSF prints 14 league rows (25 Jul to 7 Nov; one \"lt\", one abandoned at 3-0 after 28 minutes) and a table with played and points (Cerro Porteno and Olimpia 12, Guarani 11, Sol de America 10, Nacional 9, River Plate 6), plus a 25 Sep mid-season table with W-D-L (not staged, uncertain entries). Playoff: 25 Nov Cerro Porteno 1-1 Olimpia, replay 5 Dec Cerro Porteno 7-3 after extra time (3-3 after 90); es Wikipedia prints two legs, 1-1 and 7-4 (3-0 in extra time) without dates: conflict kept. Segunda Division Marte Atletico; Liga Centenario Atlantida (not staged). Season start 1 January is the calendar-year convention."
+    },
+    {
+      "id": "la-paz-football-association-championship-1915",
+      "competition": "la-paz-football-association-championship",
+      "name": "1915 La Paz Football Association Championship",
+      "participants": [
+        "colegio-militar-la-paz",
+        "the-strongest",
+        "nimbles-sport-la-paz",
+        "la-paz-united",
+        "national-club-la-paz",
+        "tidy-la-paz",
+        "the-law-players-la-paz",
+        "workmen-la-paz",
+        "union-la-paz",
+        "juniors-la-paz",
+        "new-runners-la-paz",
+        "new-fighters-la-paz",
+        "old-boys-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol1915.html",
+        "https://www.rsssf.org/tablesb/bolchamp.html"
+      ],
+      "notes": "Thirteen clubs as printed in a numbered list under \"Championship of the La Paz FA\" (RSSSF); the page prints no points, results or dates and does not say the numbers are final positions, but the RSSSF list of champions gives Colegio Militar champions and The Strongest runners-up, as the list does. Position order only. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1915",
+      "competition": "peruvian-primera-division",
+      "name": "1915 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-jose-galvez-lima",
+        "atletico-peruano-lima",
+        "alianza-lima",
+        "union-miraflores-lima",
+        "sport-inca-lima",
+        "jorge-chavez-no-2-lima",
+        "sporting-fry-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1915.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915"
+      ],
+      "notes": "Seven clubs, two rounds, 5 May to 8/9 September 1915 (es Wikipedia; infobox 8 September, text 9 September). Order from RSSSF (no figures) and es Wikipedia (points only; they agree on the order). The points total 63, short of a complete double round robin of 84 (2 a win), and no played/W-D-L is printed: points as printed, nothing inferred. RSSSF: Sporting Fry relegated; Sport Tacna Nº 1, Juan Bielovucic and Jorge Chávez Nº 1 promoted. No results printed. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1915/partidos",
+          "notes": "First printed match 1915-04-19 (Penarol round 1). Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1915/partidos",
+          "notes": "Last printed match 1915-11-28. Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1915/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+          "notes": "First match printed 1915-04-04 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+          "notes": "Last match printed 1915-12-19 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+          "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg15.html",
+          "notes": "First match printed 4 April 1915 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg15.html",
+          "notes": "Last league match of the calendar year 26 December 1915; two more fall in January 1916 (league 2 January, playoff 6 January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg15.html"
+        ],
+        "notes": "Matches on Sundays with midweek rounds (Thursdays in May, Tuesday 29 June, Saturday and Monday dates printed); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 25 July 1915 (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 5 December 1915 (playoff replay) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1915.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1915.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol1915.html"
+        ],
+        "notes": "No match date is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-09",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ]
+}

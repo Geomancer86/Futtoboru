@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1910-10-09,reforma-athletic-club-mexico-city,cf-pachuca,1,1,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 0-1
+1910-10-16,club-mexico-city-1910,british-popo-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex1911.html
+1910-10-30,reforma-athletic-club-mexico-city,club-mexico-city-1910,3,0,,SRC:https://www.rsssf.org/tablesm/mex1911.html
+1910-11-01,cf-pachuca,british-popo-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1911.html
+1910-11-13,reforma-athletic-club-mexico-city,club-mexico-city-1910,3,0,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 3-0
+1910-11-20,british-popo-mexico-city,cf-pachuca,2,7,,SRC:https://www.rsssf.org/tablesm/mex1911.html
+1910-12-04,reforma-athletic-club-mexico-city,british-popo-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 1-0
+1910-12-12,cf-pachuca,club-mexico-city-1910,2,2,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 1-1
+1910-12-18,british-popo-mexico-city,club-mexico-city-1910,2,1,,SRC:https://www.rsssf.org/tablesm/mex1911.html
+1911-01-01,club-mexico-city-1910,cf-pachuca,1,0,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 1-0
+1911-03-05,reforma-athletic-club-mexico-city,british-popo-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex1911.html;half-time 1-0

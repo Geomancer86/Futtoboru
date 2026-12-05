@@ -97,3 +97,14 @@ def test_cli_help():
     with pytest.raises(SystemExit) as e:
         rr.main(["--help"])
     assert e.value.code == 0
+
+
+def test_division_column_and_compare_section():
+    rows = [dict(row("a1", club="a", R=0.9), division=1), dict(row("b1", club="b", R=0.8), division=2),
+            dict(row("b2", club="b", R=0.7), division=2)]
+    res = build(rows)
+    assert "| Div |" not in rr.render(S, res)
+    text = rr.render(S, res, True)
+    assert "| Div |" in text and "| 2 | b1 | b | 2 |" in text
+    cmp_text = rr.render_compare(S, {"off": rows, "pool": rows}, 1)
+    assert "### Mode pool: top 1 per division" in cmp_text and "Division 2: b1 (b)" in cmp_text

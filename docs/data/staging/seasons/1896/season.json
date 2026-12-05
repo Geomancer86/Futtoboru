@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
   ],
   "countries": [
-    "argentina"
+    "argentina",
+    "chile"
   ],
   "editions": [
     {
@@ -27,6 +28,26 @@
         "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
       ],
       "notes": "Five clubs as printed by RSSSF (Championship Cup: Lomas Academy, Flores Athletic, Lomas Athletic, Belgrano Athletic, Retiro Athletic) and en Wikipedia. Format as printed by en Wikipedia: a league of five teams, each playing each other twice (eight matches per club; RSSSF lists 16 rounds and 20 matches, en says 21 matches). Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). Dates 10 May (Flores Athletic 4-2 Retiro Athletic) to 15 August (RSSSF round dates are bracketed, i.e. reconstructed; round 16 is dated 5 July, out of sequence). Belgrano Athletic debuts. 'Championship Cup' is the RSSSF heading; no separate cup edition. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "chilean-challenge-cup-1896",
+      "competition": "chilean-challenge-cup",
+      "name": "1896 Challenge Cup (Chile)",
+      "participants": [
+        "valparaiso-fc",
+        "victoria-rangers-valparaiso",
+        "mackay-and-sutherland",
+        "valparaiso-wanderers",
+        "chilian-fc",
+        "national-valparaiso",
+        "santiago-club-fc",
+        "santiago-athletic-club"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+        "https://asifuch.cl/challenge-cup-1896-el-primer-campeonato-de-futbol-de-la-historia-en-chile/"
+      ],
+      "notes": "Knockout, Football Association of Chile, 14 May to 15 August 1896, no table. es Wikipedia: the infobox says 6 teams but the listings name eight (above); they are all kept. First round: National 0-1 Mackay and Sutherland (14 May), Victoria Rangers 8-0 Valparaíso Wanderers (31 May), Chilian v Santiago Club and Valparaíso v Santiago Athletic walkovers (no date, no score printed). Semi-finals: Victoria Rangers 1-1 Valparaíso (21 June), Chilian 0-5 Mackay and Sutherland (29 June), replay Valparaíso 3-1 Victoria Rangers (29 June). Final Valparaíso 3-1 Mackay and Sutherland, 15 August (half-time 1-1), Valparaíso Sporting Club, Viña del Mar; Valparaíso champion. Read through the fetch tool; the page cites asifuch.cl (Núñez and Saldivia, 2020) and Marín (1995)."
     }
   ],
   "countryCalendars": [
@@ -55,6 +76,11 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1896, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1896, every month in the start year (inverted). A cup only (14 May to 15 August 1896, es Wikipedia); no league calendar."
     }
   ]
 }

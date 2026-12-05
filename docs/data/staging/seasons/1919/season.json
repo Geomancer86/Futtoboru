@@ -1,0 +1,375 @@
+{
+  "id": "1919",
+  "name": "1919 Season",
+  "description": "Staged pack for the 1919 season (calendar-year season): the Argentine Primera Division (AFA and the dissident Asociacion Amateurs) (rules and reference; start state stays 1888-89).",
+  "start": "1919-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg19.html"
+  ],
+  "countries": [
+    "argentina",
+    "brazil",
+    "peru",
+    "uruguay",
+    "chile",
+    "paraguay"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1919",
+      "competition": "argentine-primera-division",
+      "name": "1919 Argentine Primera Division",
+      "participants": [
+        "boca-juniors",
+        "estudiantes-la-plata",
+        "club-atletico-huracan",
+        "eureka-buenos-aires",
+        "hispano-argentino",
+        "porteno-athletic-club",
+        "club-atletico-atlanta",
+        "sportivo-barracas",
+        "atletico-estudiantes-buenos-aires",
+        "club-atletico-defensores-de-belgrano",
+        "estudiantil-porteno",
+        "san-lorenzo-de-almagro",
+        "platense",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "club-atletico-san-isidro",
+        "club-atletico-tigre",
+        "club-atletico-independiente",
+        "gimnasia-y-esgrima-la-plata"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg19.html"
+      ],
+      "notes": "The AFA (Asociacion Argentina de Football) championship of the split year, RSSSF arg19.html. The first stage (19 clubs, 16 March to 7 September) was annulled when the Superior Council disaffiliated Independiente, Racing Club, River Plate, Platense, Tigre and Estudiantil Porteno (9 Sep) and expelled seven more clubs (19 Sep), who joined the dissident Asociacion Amateurs; its rows are annulled rows without goals (printed score in the note) and reproduce the interim table of RSSSF for all 19 clubs. The restarted championship (six clubs: Boca Juniors, Estudiantes de La Plata, Huracan, Eureka, Sportivo de Almagro = Columbian renamed 15 July, Porteno) was declared over on 20 January 1920 with 12 matches not played; Boca Juniors champions. Estudiantes de La Plata v Porteno (30 November) is an award (lp:wp). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "argentine-aam-primera-division-1919",
+      "competition": "argentine-aam-primera-division",
+      "name": "1919 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "velez-sarsfield",
+        "club-atletico-atlanta",
+        "river-plate-buenos-aires",
+        "club-atletico-defensores-de-belgrano",
+        "san-lorenzo-de-almagro",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-independiente",
+        "platense",
+        "sportivo-barracas",
+        "estudiantil-porteno",
+        "club-atletico-tigre",
+        "club-atletico-san-isidro",
+        "atletico-estudiantes-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg19.html"
+      ],
+      "notes": "The dissident Asociacion Amateurs de Football (1919-26), 14 clubs: the clubs disaffiliated or expelled from the AFA in September 1919 plus Velez Sarsfield (joined 8 October, expelled by the AFA 24 October). 13 rounds, 91 scheduled matches (RSSSF arg19.html, 2nd level, O. Gorgazzi). Racing Club champions with 13 wins; the table was fixed by the resolution of 7 January 1920. Awards: Velez v Sportivo Barracas, Atletico Estudiantes lp Defensores de Belgrano, San Isidro lp River Plate; several abandoned matches carry the printed (resolved) score. Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "campeonato-carioca-1919",
+      "competition": "campeonato-carioca",
+      "name": "1919 Campeonato Carioca",
+      "participants": [
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "villa-isabel-rio",
+        "bangu-athletic-club",
+        "carioca-rio",
+        "fluminense-football-club",
+        "mangueira-rio",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1919.htm"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 matches each (90 rows to 6 Jan 1920); Fluminense champions (title match 21 Dec). Two walkovers (Bangu awarded) are rows without goals. Relegation play-off Carioca v Palmeiras: the 11 Jan 1920 leg was annulled by the Metropolitana (void row), the 21 Mar 1920 match Palmeiras 4-2 Carioca promoted Palmeiras; both in the _playoff file. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1919",
+      "competition": "campeonato-paulista-apea",
+      "name": "1919 Campeonato Paulista (APEA)",
+      "participants": [
+        "athletica-das-palmeiras-sao-paulo",
+        "mackenzie-college-sao-paulo",
+        "internacional-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "clube-athletico-paulistano",
+        "palestra-italia-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1919.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
+      ],
+      "notes": "Ten clubs, 84 rows, organised by the APEA (pt Wikipedia); Paulistano champions. Two walkovers (Mackenzie-Minas Gerais awarded to Minas Gerais; Minas Gerais 0 x WO Santos counted by both tables as a Minas Gerais win) are rows without goals. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "peruvian-primera-division-1919",
+      "competition": "peruvian-primera-division",
+      "name": "1919 Liga Peruana de Football, Primera División",
+      "participants": [
+        "alianza-lima",
+        "sport-saenz-pena-lima",
+        "sport-juan-bielovucic-lima",
+        "sport-vitarte-lima",
+        "atletico-peruano-lima",
+        "sport-progreso-lima",
+        "sport-inca-lima",
+        "sportivo-jorge-chavez-lima",
+        "sport-jose-galvez-lima",
+        "association-alianza-lima",
+        "jorge-chavez-lima",
+        "sport-huascar-lima",
+        "sport-calavera-lima",
+        "alianza-chorrillos-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1919.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919"
+      ],
+      "notes": "Fourteen clubs, two rounds (26 played each), 13 April to 16 November 1919 (es Wikipedia). Only the champion row has W-D-L, goals and points (49-24, 39 = 17*2+5); RSSSF lists positions 1-2 and the other twelve unranked, es Wikipedia the full order with \"?\" for the rest. RSSSF: Juan Bielovucic, Sport Vitarte, Atlético Peruano, Sport Calavera and Alianza Chorrillos did not enter 1920. es Wikipedia is inconsistent on José Gálvez (also listed as retired in 1918). RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "uruguayan-primera-division-1919",
+      "competition": "uruguayan-primera-division",
+      "name": "1919 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "universal-montevideo",
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "central-football-club-montevideo",
+        "dublin-montevideo",
+        "river-plate-fc-montevideo",
+        "belgrano-montevideo",
+        "reformers-montevideo",
+        "charley-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919",
+        "https://1891.uy/campeonatos/1/1919/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Universal-Penarol of 6 Jul awarded to Penarol (printed walkover; es Wikipedia: Universal left the field at 0-0). RSSSF counts it differently from es Wikipedia (see table_exceptions). Rows staged: the 18 Penarol matches only (1891.uy). Liverpool and Uruguay Onward promoted."
+    },
+    {
+      "id": "paraguayan-primera-division-1919",
+      "competition": "paraguayan-primera-division",
+      "name": "1919 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sastre-sport-asuncion",
+        "marte-atletico-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs (single round, 90 matches). Points only; Sol de America's figure is not printed (estimated 23 by the source, giving 180 in all). 1 row: River Plate 16-0 Marte Atletico, 12 Oct. Cerro Porteno top (champions by position: RSSSF states no champion). Marte Atletico last, relegated. The 1918 relegation playoff is staged in results_1919_paraguay_playoff.csv. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1919",
+      "competition": "football-association-of-chile-championship",
+      "name": "1919 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed)."
+    },
+    {
+      "id": "santiago-football-association-league-1919",
+      "competition": "santiago-football-association-league",
+      "name": "1919 Asociacion de Football de Santiago",
+      "participants": [
+        "gimnastico-arturo-prat-santiago",
+        "liverpool-santiago",
+        "arco-iris-santiago",
+        "eleuterio-ramirez-santiago",
+        "maestranza-atletico-santiago",
+        "cinco-de-abril-santiago",
+        "britania-santiago",
+        "maestranza-electrica-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1919"
+      ],
+      "notes": "Copa Union: eight clubs, single round of 9 dates (as printed; seven games each); points only. Gimnastico, Liverpool and Arco Iris level on 11 and all named champions ('after tying'), no playoff or tiebreak printed; the infobox names Eleuterio Ramirez runner-up although the table puts it 4th with 9. No match results."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg19.html",
+          "notes": "First match printed 1919-03-16 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg19.html",
+          "notes": "Last league match of the calendar year 1919-12-28; the printed matches run on to 1920-01-04 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg19.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "notes": "First match printed 1919-04-27 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "notes": "Last match printed 1919-12-31 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1919.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1919/partidos",
+          "notes": "First printed match 1919-06-22 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-25",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1919/partidos",
+          "notes": "Last printed match within the year 1919-12-25. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1919/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "10-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 12.10 of 1919 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    }
+  ]
+}

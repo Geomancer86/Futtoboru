@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1904,1,sao-paulo-athletic-club,11,9,2,0,29,4,20,champions (won the play-off); printed table includes the play-off,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904
+1904,2,clube-athletico-paulistano,11,8,2,1,20,7,18,lost the play-off; printed table includes the play-off,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904
+1904,3,internacional-sao-paulo,10,6,0,4,22,15,12,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904
+1904,4,mackenzie-college-sao-paulo,10,3,0,7,11,21,6,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904
+1904,5,germania-sao-paulo,10,2,0,8,11,18,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904
+1904,6,athletica-das-palmeiras-sao-paulo,10,1,0,9,6,34,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904

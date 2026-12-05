@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,22 @@
         "notes": "1906-07: preliminary round Sat 1906-09-22, qualifying rounds 6 Oct, 20 Oct, 3 Nov, 24 Nov and 8 Dec (five; the fifth qualifying round was reintroduced this season and cut the non-League challengers in the main draw from 24 to 12), 304 entrants (six withdrew without playing). Round 1 proper Sat 1907-01-12: 36 League clubs of 40 (Burton United, Burslem Port Vale and Glossop entered at the fifth qualifying round; Clapton Orient entered the preliminary round and withdrew), the 12 qualifiers and 16 byes (15 Southern League First Division clubs plus Oxford City, Amateur Cup holders, whose bye was new this season). Replays 14, 16, 17 and 21 January; R2 02-02 (replays 6, 7, 11 Feb), R3 02-23 (replay 02-27), R4 03-09 (replay 03-13), SF 03-23, F 04-20."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1906-07.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1906-07",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1906-07 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "british-club-mexico-city",
+        "puebla-athletic-club",
+        "mexico-country-club",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1907.html"
+      ],
+      "notes": "Five clubs; Mexico Country Club ground inaugurated 21 October 1906. Two awards (Pachuca dns, Rounds 11 and 19) kept without goals. Puebla dissolved and Mexico Country Club divided afterwards (RSSSF). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +244,6 @@
       }
     ],
     "notes": "R-504: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

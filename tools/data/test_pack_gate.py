@@ -80,6 +80,23 @@ def test_calendar_year_season_window_and_listing(tmp_path):
     assert pack_gate.calendar_seasons(staging) == ["1893"]
 
 
+def test_void_row_rule():
+    """Results rows that are not matches of the printed table (LATAM leagues, 5 Dec)."""
+    import pack_ready
+    v = pack_ready._void_row
+    assert v({"home_goals": "", "source": "SRC:x;printed 1:1; annulled on 17 July"})
+    assert v({"home_goals": "", "source": "SRC:x;awarded to a (wp-lp); Alumni withdrew; annulled on 28 April"})
+    assert not v({"home_goals": "", "source": "SRC:x;awarded to a (wp-lp as printed), no score"})
+    assert not v({"home_goals": "", "source": "SRC:x;abandoned at 85', awarded to b"})
+    assert v({"home_goals": "", "source": "SRC:x;not played (nao realizado)"})
+    assert not v({"home_goals": "4", "source": "SRC:x;asked for the result to be annulled; the league upheld it"})
+    assert not v({"home_goals": "", "source": "SRC:x;replay at River Plate of the annulled 26 Oct match; score not printed"})
+    assert not v({"home_goals": "", "source": "SRC:x;continuation of the match suspended at 42 on 1922-12-24"})
+    assert v({"home_goals": "", "source": "SRC:x;suspended, then continued or played again: printed 0:1 at suspension"})
+    assert not v({"home_goals": "", "source": "SRC:x;decided on points for a (printed 1-1 when suspended at 44)"})
+    assert v({"home_goals": "", "source": "SRC:x;first part of a suspended match (printed 0-1); the continuation row follows"})
+
+
 def test_argentine_division_files():
     import pack_ready
     sj = {"editions": [{"competition": "argentine-primera-division"}]}

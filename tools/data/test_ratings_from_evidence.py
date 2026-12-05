@@ -100,3 +100,70 @@ def test_later_evidence_files_fill_nulls_and_union_lists(tmp_path):
     rows = {r["person"]: r for r in rfe.merged_evidence(tmp_path)}
     assert rows["a"]["leagueApps"] == 20 and rows["a"]["caps"] == 4 and rows["a"]["source"] == ["s1", "s2"]
     assert rows["a"]["honours"] == [{"kind": "cup-finalist", "year": 1893}] and rows["b"]["caps"] == 2
+
+
+# ---- RAT-E9: division mode (off / input / pool) ----------------------------------------------------------------------
+DIV = {"f1": 1, "f2": 1, "s1": 2, "s2": 2}
+
+
+def div_rows(second_goals=None):
+    """Two clubs per division, three forwards each; `second_goals` (default: same as the first) sets the goals of the
+    second-division men, so a weaker second division can be built."""
+    rows = []
+    for club in ("f1", "f2", "s1", "s2"):
+        for i, apps in enumerate((22, 16, 10)):
+            rows.append(ev(f"{club}-m{i}", apps=apps, goals=(apps // 2) if club[0] == "f" or second_goals is None else second_goals[i], club=club))
+    return rows
+
+
+def div_build(mode, divisions=DIV, second=None):
+    rows = div_rows(second)
+    pos = {r["person"]: "forward" for r in rows}
+    return {r["person"]: r for r in rfe.build_season(S, rows, pos, {}, divisions, mode)}
+
+
+def test_division_off_is_byte_identical_and_adds_no_fields():
+    rows = div_rows()
+    pos = {r["person"]: "forward" for r in rows}
+    base = rfe.build_season(S, rows, pos, {})
+    assert json.dumps(rfe.build_season(S, rows, pos, {}, DIV, "off")) == json.dumps(base)
+    assert json.dumps(rfe.build_season(S, rows, pos, {}, None, "off")) == json.dumps(base)
+    assert all("division" not in r for r in base)
+
+
+def test_division_input_lowers_a_second_division_man_against_an_equal_first_division_man():
+    off, inp = div_build("off"), div_build("input")
+    assert off["f1-m0"]["R"] == off["s1-m0"]["R"]
+    assert inp["s1-m0"]["R"] < inp["f1-m0"]["R"]
+    assert inp["f1-m0"]["division"] == 1 and inp["s1-m0"]["division"] == 2 and inp["s1-m0"]["divisionMode"] == "input"
+    assert inp["f1-m0"]["R"] == off["f1-m0"]["R"] or inp["f1-m0"]["R"] > off["f1-m0"]["R"]
+
+
+def test_division_pool_gives_each_division_its_own_top_tier():
+    weak = (3, 1, 0)  # the second division scores less than the first
+    off, pool = div_build("off", second=weak), div_build("pool", second=weak)
+    top = lambda d, div: max((r for r in d.values() if r["club"][0] == div), key=lambda r: r["R"])
+    assert top(off, "s")["tier"] < top(off, "f")["tier"]  # one mixed pool: the second division's best is below the first's
+    assert top(pool, "s")["tier"] == top(pool, "f")["tier"] and top(pool, "s")["P"] == top(pool, "f")["P"] >= 0.9  # tied best men share the mid-rank
+    assert all("division" not in r for r in off.values())
+
+
+def test_division_unknown_club_counts_as_top_and_no_tables_means_no_change():
+    inp = div_build("input", {"s1": 2})
+    assert inp["f1-m0"]["division"] == 1
+    none = div_build("input", {})
+    assert none["f1-m0"]["division"] is None
+    assert {k: v["R"] for k, v in none.items()} == {k: v["R"] for k, v in div_build("off").items()}
+
+
+def test_division_mode_rejects_unknown_value():
+    import pytest
+    with pytest.raises(ValueError):
+        rfe.build_season(S, div_rows(), {}, {}, DIV, "bogus")
+
+
+def test_division_map_reads_league_tables_level_only(tmp_path):
+    (tmp_path / f"league_table_{S}_first.csv").write_text("season,pos,club_id\n1892-93,1,sunderland\n", encoding="utf-8")
+    (tmp_path / f"league_table_{S}_second.csv").write_text("season,pos,club_id\n1892-93,1,small-heath\n", encoding="utf-8")
+    assert rfe.division_map(S, tmp_path) == {"sunderland": 1, "small-heath": 2}
+    assert rfe.division_map("1888-89", tmp_path) == {}

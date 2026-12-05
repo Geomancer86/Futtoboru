@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1905-06,1,reforma-athletic-club-mexico-city,8,7,1,0,22,3,15,champions,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-06,2,mexico-country-club,8,4,2,2,7,3,10,"printed ""Mexico Country Club""",SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-06,3,cf-pachuca,8,3,4,1,6,4,10,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-06,4,british-club-mexico-city,8,2,0,6,7,13,4,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-06,5,puebla-athletic-club,8,0,1,7,1,20,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html

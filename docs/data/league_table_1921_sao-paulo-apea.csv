@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1921,1,clube-athletico-paulistano,22,19,1,2,98,14,39,champions (page text); Palestra Italia and Corinthians both printed 2nd with 38 points,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,2,palestra-italia-sao-paulo,22,19,0,3,81,23,38,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,3,sport-club-corinthians-paulista,22,18,2,2,79,22,38,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,4,associacao-atletica-sao-bento-sao-paulo,22,11,3,8,42,41,25,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,5,club-athletico-ypiranga-sao-paulo,22,9,4,9,35,58,22,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,6,minas-gerais-sao-paulo,22,8,5,9,39,41,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,7,esporte-clube-sirio,22,9,2,11,40,55,20,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,8,mackenzie-portuguesa-sao-paulo,22,7,3,12,25,48,17,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,9,athletica-das-palmeiras-sao-paulo,22,5,4,13,33,40,14,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,10,santos-futebol-clube,22,5,3,14,26,61,13,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,11,internacional-sao-paulo,22,4,2,16,36,83,8,RSSSF prints 8 points (4-2-16 would be 10; pt Wikipedia prints 10),SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm
+1921,12,germania-sao-paulo,22,2,3,17,19,67,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1921.htm

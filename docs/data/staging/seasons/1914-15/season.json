@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,21 @@
         "notes": "1914-15: extra preliminary round Sat 12 Sep 1914, preliminary round 26 Sep, five more qualifying rounds 10 Oct, 24 Oct, 7 Nov, 21 Nov, 5 Dec and a sixth qualifying round 19 Dec 1914 (calendar table; more than 90 early ties were not contested because of withdrawals and forfeits). Round 1 proper Sat 9 January 1915 (36 League clubs + 12 sixth-round winners + 16 Southern League clubs with byes), R2 Sat 30 Jan, R3 Sat 20 Feb, R4 Sat 6 Mar, semi-finals Sat 27 Mar 1915, final Sat 24 Apr 1915 at Old Trafford (moved from Crystal Palace). Individual ties carry their own printed dates in docs/data/facup_1914-15.csv."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1914-15.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`. `goole-town` is a minimal record added by R-541. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1914-15",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1914-15 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "cf-pachuca",
+        "rovers-fc-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1915.html"
+      ],
+      "notes": "Four clubs, 12 matches, a lap each at Parque Espana, Campo Pachuca and others; 'Mexico FC' as printed is Club Mexico (San Pedro de los Pinos, the page's own club list). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -225,5 +241,6 @@
       }
     ],
     "notes": "R-541: calendar rules of 1914-15 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

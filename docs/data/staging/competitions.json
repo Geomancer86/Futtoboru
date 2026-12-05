@@ -428,5 +428,216 @@
       "https://www.rsssf.org/tablesm/mex1903.html"
     ],
     "notes": "R-815. First Mexican league (RSSSF: formed 19 July 1902, five teams, single round robin). The 1902-03 season opened 19 October 1902. RSSSF title 'Mexico Association Foot-ball League'; the Liga Mexicana de Football Amateur Association is the es Wikipedia name staged on the club records."
+  },
+  {
+    "id": "chilean-challenge-cup",
+    "name": "Challenge Cup (Chile)",
+    "longName": "Challenge Cup of the Football Association of Chile",
+    "type": "CUP",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://asifuch.cl/challenge-cup-1896-el-primer-campeonato-de-futbol-de-la-historia-en-chile/"
+    ],
+    "notes": "R-816. First Chilean competition: the Football Association of Chile (founded 19 June 1895, Valparaíso) held no 1895 tournament; the Challenge Cup 1896 was knockout, 14 May to 15 August 1896, Valparaíso champion. 1897 was knockout too (Valparaíso champion). Name \"Challenge Cup (Chile)\" is a series label, not a printed title."
+  },
+  {
+    "id": "football-association-of-chile-championship",
+    "name": "Football Association of Chile Championship",
+    "longName": "Challenge Cup 1898 (first league format), Football Association of Chile",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-816. First Chilean competition played as a league: es Wikipedia calls the 1898 Challenge Cup a round-robin (\"todos contra todos\"), its first in that format; later editions (1900 Copa McClelland) kept it. Name is a series label."
+  },
+  {
+    "id": "venezuelan-primera-division",
+    "name": "Venezuelan Primera Division",
+    "longName": "Campeonato de Primera División de Venezuela (amateur era)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816. First tournament of the amateur era, 1921, Caracas, organised by the Federación Venezolana de Fútbol (es Wikipedia); the page says little information was found. Name is a series label."
+  },
+  {
+    "id": "colombian-primera-division",
+    "name": "Colombian Primera Division",
+    "longName": "Campeonato Profesional Colombiano (Dimayor)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816. First national league, 1948: Dimayor set up on 27 June 1948 in Barranquilla (Adefútbol meeting); ten clubs, home and away, 90 matches, 15 August to 19 December 1948. Points 2 for a win, 1 for a draw (implied by the printed table). Name is a series label."
+  },
+  {
+    "id": "guayaquil-amateur-championship",
+    "name": "Guayaquil Amateur Championship",
+    "longName": "Campeonato Amateur de Guayaquil (Federación Deportiva del Guayas)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816. First championship in Ecuador printed by es Wikipedia: began 1922, organised by the Federación Deportiva del Guayas; replaced by the professional Campeonato de Guayaquil (Asoguayas) in 1951. The 1922 season page there is a red link. Format unknown, so type LEAGUE is a placeholder. Name is a series label."
+  },
+  {
+    "id": "argentine-faf-primera-division",
+    "name": "Argentine FAF Primera Division",
+    "longName": "The Federacion Argentina de Football championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
+    ],
+    "notes": "R-821. The top league of the dissident Federacion Argentina de Football, which ran beside the AFA Primera Division in 1912 (first season) and in the years after; RSSSF heads it 'FAF'. Name follows the es Wikipedia article title (Campeonato de Primera Division de la FAF)."
+  },
+  {
+    "id": "campeonato-paulista-apea",
+    "name": "Campeonato Paulista (APEA)",
+    "longName": "The Sao Paulo championship of the Associacao Paulista de Esportes Atleticos (rival league to the Liga Paulista, 1913-1917)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+    ],
+    "notes": "R-825. From 1913 two Sao Paulo championships ran side by side: the LPF (competition campeonato-paulista) and the APEA, founded by Paulistano, Mackenzie and AA das Palmeiras. The FPF (founded 1941) recognised both as official editions (pt Wikipedia footnote)."
+  },
+  {
+    "id": "campeonato-carioca-afrj",
+    "name": "Campeonato Carioca (AFRJ)",
+    "longName": "The 1912 championship of the Associacao de Football do Rio de Janeiro, a breakaway league of the Campeonato Carioca",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824. Rival league to the LMSA in 1912 (Botafogo champions); the clubs rejoined the merged Metropolitana in 1913."
+  },
+  {
+    "id": "santiago-football-association-league",
+    "name": "Asociación de Football de Santiago League",
+    "longName": "Primera División of the Asociación de Football de Santiago (Copa Subercaseaux 1903-05, Copa Unión from 1906 per es Wikipedia)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827. Santiago's top amateur league, from 1903 (knockout in 1903, round-robin from 1904). Name is a series label, not a printed title. The es Wikipedia season pages print standings (points only, mostly) and no match lists."
+  },
+  {
+    "id": "argentine-aam-primera-division",
+    "name": "Argentine AAm Primera Division",
+    "longName": "The Asociacion Amateurs de Football championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html",
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828. The top league of the dissident Asociacion Amateurs de Football (later Asociacion Amateur de Football), which ran beside the AFA Primera Division from 1919 to 1926; RSSSF heads the 1919 league 'Asociacion Amateurs de Football' (second level page by O. Gorgazzi) and the 1920 one 'Asociacion Amateur'. Name follows the dissident association."
+  },
+  {
+    "id": "uruguayan-fuf-primera-division",
+    "name": "Uruguayan FUF Primera Division",
+    "longName": "Federacion Uruguaya de Football championship (dissident league)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+    ],
+    "notes": "R-837. Dissident league of the Federacion Uruguaya de Football (FUF), founded by Penarol and Central after their disaffiliation from the AUF (es Wikipedia 1923); not officially recognised by the AUF. 1923: 32 clubs, 31 matches each (Atletico Wanderers champions, Penarol 2nd); 1924: 17 clubs, 32 matches each (Penarol champions; the last match, the replay of an annulled Penarol one, was played on 7 Jun 1925). RSSSF lists no 1925 championship and the FUF was dissolved for the unified 1926 season (RSSSF)."
+  },
+  {
+    "id": "campeonato-carioca-amea",
+    "name": "Campeonato Carioca (AMEA)",
+    "longName": "The championship of the Associacao Metropolitana de Esportes Athleticos, rival of the LMDT league of the Campeonato Carioca (1924-1925)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ],
+    "notes": "R-836. From 1924 two Rio championships ran side by side: the LMDT (competition campeonato-carioca) and the AMEA (Fluminense champions 1924, Flamengo 1925). pt Wikipedia names the AMEA as organiser of the 1925 championship; the 1925 LMDT tournament (unofficial per RSSSF Brasil) has no printed table and is not staged."
+  },
+  {
+    "id": "campeonato-paulista-laf",
+    "name": "Campeonato Paulista (LAF)",
+    "longName": "The Sao Paulo championship of the Liga de Amadores de Futebol, rival of the APEA championship (1926-1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839. From 1926 to 1929 two Sao Paulo championships ran side by side: the APEA (competition campeonato-paulista-apea) and the LAF (Paulistano champions 1926, 1927, 1929; SC Internacional 1928 after a playoff). The 1929 LAF was interrupted before the end and the two leagues merged (page note); 1930 prints one league."
+  },
+  {
+    "id": "liga-central-de-football-de-santiago",
+    "name": "Liga Central de Football de Santiago",
+    "longName": "Primera Division of the Liga Central de Football de Santiago (Serie de Honor 1927, series A-F 1928, one table 1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1928",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929"
+    ],
+    "notes": "R-843. A separately named league: es Wikipedia puts 1927-1929 under the Liga Central de Football de Santiago, the Asociacion de Football de Santiago again in 1930 (santiago-football-association-league). Name is a series label."
+  },
+  {
+    "id": "liga-nacional-de-football-association-mexico",
+    "name": "Liga Nacional de Football Association (Mexico)",
+    "longName": "Liga Nacional de Aficionados al Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html",
+      "https://www.rsssf.org/tablesm/mex22.html"
+    ],
+    "notes": "R-846. Unofficial league formed by Club Espana beside the official Liga Mexicana for 1920-21 and 1921-22 (RSSSF), Mexico City clubs, mostly at Parque Espana; both seasons were annulled when the leagues merged on 28 August 1922. The name is the RSSSF heading (1921-22: 'Liga Nacional de Aficionados al Football Association')."
+  },
+  {
+    "id": "campeonato-de-primera-fuerza-mexico",
+    "name": "Campeonato de Primera Fuerza (Mexico)",
+    "longName": "Campeonato de Primera Fuerza de la Federacion Mexicana de Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex23.html",
+      "https://www.rsssf.org/tablesm/mex30.html"
+    ],
+    "notes": "R-846. Created on 28 August 1922 by the merger of the Liga Mexicana and the Liga Nacional (RSSSF mex22); from 1923-24 the Federacion Central de Futbol (RSSSF mex23). Mexico City clubs, 1922-23 to 1929-30; the amateur era before the 1943 professional league."
+  },
+  {
+    "id": "campeonato-carioca-lcf",
+    "name": "Campeonato Carioca (LCF)",
+    "longName": "The professional championship of the Liga Carioca de Football (1933-1935), rival of the amateur AMEA championship and, from 1935, of the FMD",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1934.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. From 1933 Rio ran two championships side by side: the professional LCF (Bangu champions 1933, Vasco 1934, America 1935) and the amateur AMEA (Botafogo 1933-34). RSSSF Brasil prints both without labelling either official; the LCF is staged as its own competition."
+  },
+  {
+    "id": "campeonato-carioca-fmd",
+    "name": "Campeonato Carioca (FMD)",
+    "longName": "The championship of the Federacao Metropolitana de Desportos, 1935-1936 (rival of the LCF in 1935)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints the 1935 FMD championship (Botafogo champions, matches until 26 Jan 1936) next to the LCF one; the FMD ran the 1935-36 season. Staged as its own competition, rows kept in the 1935 file."
+  },
+  {
+    "id": "campeonato-paulista-lpf-pro",
+    "name": "Campeonato Paulista (LPF, professional)",
+    "longName": "The professional Sao Paulo championship of the Liga Paulista de Futebol (from 1933)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1933.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints one Paulista table for 1933 and 1934 without naming the organiser (staged here as the professional LPF, assumed) and for 1935 names the LPF (professional) and the APEA (amateur) separately; Palestra Italia champions 1933-34, Santos 1935."
   }
 ]

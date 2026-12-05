@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-12-04,real-club-espana-mexico-city,tigres-fc-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex22.html
+1921-12-11,luz-y-fuerza-mexico-city,club-america-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1921-12-18,club-america-mexico-city,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1922-01-01,real-club-espana-mexico-city,luz-y-fuerza-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1922-01-01,reforma-athletic-club-mexico-city,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1922-01-22,tigres-fc-mexico-city,luz-y-fuerza-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1922-01-29,club-america-mexico-city,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk"")"
+1922-02-26,luz-y-fuerza-mexico-city,club-america-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk""); round number not printed"
+1922-02-26,lamicale-francaise-mexico-city-1920,reforma-athletic-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;result unknown (printed ""unk""); round number not printed"

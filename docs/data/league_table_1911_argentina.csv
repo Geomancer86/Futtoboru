@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1911,1,buenos-aires-english-high-school,16,11,1,4,48,15,23,champions (playoff v Porteno),SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,2,porteno-athletic-club,16,10,3,3,26,12,23,lost the playoff,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,3,club-atletico-san-isidro,16,7,4,5,29,25,18,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,4,racing-club-avellaneda,16,6,5,5,26,24,17,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,5,river-plate-buenos-aires,16,6,4,6,22,31,16,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,6,gimnasia-y-esgrima-buenos-aires,16,5,4,7,28,31,14,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,7,belgrano-athletic-club,16,4,5,7,23,28,13,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,8,estudiantes-buenos-aires,16,2,8,6,20,36,12,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)
+1911,9,quilmes-cricket-club,16,2,4,10,23,43,8,,SRC:https://www.rsssf.org/tablesa/arg11.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)

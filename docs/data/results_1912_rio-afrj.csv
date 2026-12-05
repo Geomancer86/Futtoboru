@@ -1,0 +1,36 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1912-05-12,cattete-rio,paulistano-football-club-rio,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-05-13,sport-club-americano-rio,botafogo-football-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-05-19,internacional-football-club-rio-afrj,germania-football-club-rio,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-05-26,petropolitano-petropolis,internacional-football-club-rio-afrj,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; Petropolitano withdrew from the AFRJ after three games; not in the printed final table; void: results disregarded in the printed table (printed 2-2, PM 2026-12-05)"
+1912-06-02,botafogo-football-club,cattete-rio,6,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-06-09,paulistano-football-club-rio,sport-club-americano-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; annulled, printed score 1-1, no goals recorded; annulled by the Association (general confusion on the field); replayed 11/08"
+1912-06-16,petropolitano-petropolis,germania-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; Petropolitano withdrew from the AFRJ after three games; not in the printed final table; void: results disregarded in the printed table (printed 6-0, PM 2026-12-05)"
+1912-06-23,paulistano-football-club-rio,internacional-football-club-rio-afrj,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-06-30,petropolitano-petropolis,cattete-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; Petropolitano withdrew from the AFRJ after three games; not in the printed final table; void: results disregarded in the printed table (printed 1-2, PM 2026-12-05)"
+1912-07-07,germania-football-club-rio,botafogo-football-club,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-07-07,sport-club-americano-rio,cattete-rio,5,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-07-14,germania-football-club-rio,paulistano-football-club-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-07-21,paulistano-football-club-rio,botafogo-football-club,0,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-07-21,internacional-football-club-rio-afrj,sport-club-americano-rio,1,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-07-28,germania-football-club-rio,sport-club-americano-rio,1,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-08-04,botafogo-football-club,internacional-football-club-rio-afrj,9,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-08-11,cattete-rio,germania-football-club-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-08-11,paulistano-football-club-rio,sport-club-americano-rio,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; replay of the 9 June match
+1912-08-18,internacional-football-club-rio-afrj,cattete-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; walkover awarded to internacional-football-club-rio-afrj as printed, no score printed; Cattete did not attend (printed WO)"
+1912-08-18,botafogo-football-club,sport-club-americano-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; second round
+1912-09-01,paulistano-football-club-rio,cattete-rio,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-01,germania-football-club-rio,internacional-football-club-rio-afrj,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-07,cattete-rio,internacional-football-club-rio-afrj,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-08,botafogo-football-club,paulistano-football-club-rio,8,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-15,cattete-rio,sport-club-americano-rio,1,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-22,sport-club-americano-rio,internacional-football-club-rio-afrj,10,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-29,botafogo-football-club,germania-football-club-rio,10,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-09-29,internacional-football-club-rio-afrj,paulistano-football-club-rio,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-10-06,sport-club-americano-rio,germania-football-club-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-10-13,paulistano-football-club-rio,germania-football-club-rio,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912-10-13,botafogo-football-club,cattete-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; walkover awarded to botafogo-football-club as printed, no score printed; Cattete did not attend (printed WO)"
+1912-10-20,botafogo-football-club,internacional-football-club-rio-afrj,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; walkover awarded to botafogo-football-club as printed, no score printed; Internacional did not attend (printed WO)"
+1912-10-20,sport-club-americano-rio,paulistano-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; annulled, printed score 2-2, no goals recorded; annulled (procedural error) by AFRJ; the referee added more than 10 minutes to regulation time"
+1912-10-27,germania-football-club-rio,cattete-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm; walkover awarded to germania-football-club-rio as printed, no score printed; Cattete did not attend (printed WO)"
+1912-10-27,sport-club-americano-rio,paulistano-football-club-rio,0,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm

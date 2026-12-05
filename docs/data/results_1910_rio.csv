@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1910-05-01,america-football-club-rio,fluminense-football-club,2,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-05-15,riachuelo-rio,haddock-lobo-rio,7,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-05-22,america-football-club-rio,botafogo-football-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-05-29,haddock-lobo-rio,rio-cricket-and-athletic-association,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-06-05,botafogo-football-club,riachuelo-rio,9,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-06-05,haddock-lobo-rio,fluminense-football-club,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-06-19,fluminense-football-club,rio-cricket-and-athletic-association,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-06-19,riachuelo-rio,america-football-club-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-06-26,fluminense-football-club,botafogo-football-club,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-03,america-football-club-rio,rio-cricket-and-athletic-association,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-03,botafogo-football-club,haddock-lobo-rio,7,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-10,botafogo-football-club,rio-cricket-and-athletic-association,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-10,fluminense-football-club,riachuelo-rio,7,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-17,haddock-lobo-rio,america-football-club-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-07-24,riachuelo-rio,rio-cricket-and-athletic-association,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm; walkover awarded to riachuelo-rio as printed, no score printed; Rio Cricket did not attend (printed 0-WO)"
+1910-07-31,fluminense-football-club,america-football-club-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-08-07,rio-cricket-and-athletic-association,botafogo-football-club,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-08-07,haddock-lobo-rio,riachuelo-rio,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-08-21,rio-cricket-and-athletic-association,fluminense-football-club,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-09-04,riachuelo-rio,botafogo-football-club,1,15,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-09-04,rio-cricket-and-athletic-association,haddock-lobo-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-09-11,botafogo-football-club,america-football-club-rio,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-09-18,america-football-club-rio,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm; walkover awarded to america-football-club-rio as printed, no score printed; Riachuelo did not attend (printed 0-WO)"
+1910-09-25,botafogo-football-club,fluminense-football-club,6,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-10-02,haddock-lobo-rio,botafogo-football-club,0,11,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-10-02,rio-cricket-and-athletic-association,america-football-club-rio,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-10-09,riachuelo-rio,fluminense-football-club,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm; walkover awarded to fluminense-football-club as printed, no score printed; Riachuelo did not attend (printed WO-0)"
+1910-10-16,america-football-club-rio,haddock-lobo-rio,10,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm
+1910-10-20,fluminense-football-club,haddock-lobo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm; walkover awarded to fluminense-football-club as printed, no score printed; Haddock Lobo did not attend (printed 0-WO)"
+1910-10-30,rio-cricket-and-athletic-association,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1910.htm; walkover awarded to rio-cricket-and-athletic-association as printed, no score printed; Riachuelo did not attend (printed 0-WO)"

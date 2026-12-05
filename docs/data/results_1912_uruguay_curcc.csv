@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1912-12-08,curcc,dublin-montevideo,,,,SRC:https://1891.uy/campeonatos/1/1912/partidos;printed WO (walkover); the row does not name the winner; Dublin left the tournament after its 10th match (es Wikipedia); no goals entered
+1912-11-24,curcc,river-plate-fc-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos;players of both clubs left after a brawl at 75 min and Peñarol was declared winner; the page calls the 2-0 largely symbolic; score kept as printed
+1912-11-10,montevideo-wanderers-uruguay,curcc,4,3,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-11-03,universal-montevideo,curcc,0,4,,SRC:https://1891.uy/campeonatos/1/1912/partidos;suspended at 46 min by heavy rain and the loser's withdrawal; score kept as printed
+1912-08-04,curcc,central-football-club-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos;M. Caballero left in disagreement with the referee at 72 min; score kept as printed
+1912-07-28,curcc,nacional-uruguay,0,3,,SRC:https://1891.uy/campeonatos/1/1912/partidos;suspended at 84 min when the referee left after an invasion by the Peñarol crowd; score kept as printed
+1912-07-21,curcc,bristol-montevideo,1,1,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-06-23,bristol-montevideo,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-06-16,dublin-montevideo,curcc,1,3,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-06-09,nacional-uruguay,curcc,2,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-06-02,curcc,central-football-club-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-05-18,curcc,universal-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-05-12,river-plate-fc-montevideo,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1912/partidos
+1912-05-05,curcc,montevideo-wanderers-uruguay,2,1,,SRC:https://1891.uy/campeonatos/1/1912/partidos

@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-12-04,asturias-mexico-city,tranvias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Asturias won"", score not printed"
+1921-12-11,asturias-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Germania won"", score not printed"
+1921-12-18,tranvias-mexico-city,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Tranvias won"", score not printed"
+1922-01-08,tranvias-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Germania won"", score not printed"
+1922-01-15,club-mexico-city-1910,asturias-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex22.html
+1922-01-22,club-mexico-city-1910,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Club Mexico won"", score not printed"
+1922-01-29,tranvias-mexico-city,asturias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Asturias won"", score not printed"
+1922-02-05,germania-fv-mexico-city,asturias-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex22.html
+1922-02-12,club-mexico-city-1910,tranvias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;tie, score not printed"
+1922-02-19,germania-fv-mexico-city,tranvias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Germania won"", score not printed"
+1922-02-26,asturias-mexico-city,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex22.html;""Asturias won"", score not printed"
+1922-03-05,germania-fv-mexico-city,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex22.html

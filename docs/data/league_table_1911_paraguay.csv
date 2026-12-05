@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1911,1,nacional-asuncion,9,6,3,0,28,16,15,"champions, unbeaten (es Wikipedia: invicto); W-D-L and GF-GA equal the nine played rows exactly",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1911
+1911,2,atlantida-sport-club-asuncion,10,,,,,,13,only played and points printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1911,3,sol-de-america-asuncion,10,,,,,,12,only played and points printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1911,4,guarani-asuncion,10,,,,,,9,only played and points printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1911,5,olimpia-asuncion,10,,,,,,8,only played and points printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1911,6,libertad-asuncion,9,0,1,8,,,1,"relegated (RSSSF); es Wikipedia: Libertad withdrew/disaffiliated during the season (bubonic plague in its lead, forced to keep playing in its body); the 20 Aug match v Nacional not played",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1911

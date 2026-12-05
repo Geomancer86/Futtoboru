@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1923%E2%80%9324_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -232,6 +233,26 @@
         ],
         "notes": "1923-24: two preliminary rounds (Sat 8 and 22 September 1923) and six qualifying rounds (6 and 20 Oct, 3, 17 Nov, 1 and 15 Dec 1923); round 1 proper Sat 12 January 1924 (40 of the 44 First and Second Division clubs joined the qualifiers; Corinthian received a bye to bring the number to 64), R2 Sat 2 Feb (replays 6, 11 Feb; Derby County v Newcastle United and Crystal Palace v Notts County went to a third replay, 12 and 18 Feb), R3 Sat 23 Feb (replays 27 Feb), R4 Sat 8 March (replays 12 March), SF Sat 29 March, F Sat 26 April 1924. Doncaster Rovers and Bournemouth, newly elected, withdrew."
       }
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1923-24",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1923-24 Campeonato de Primera Fuerza",
+      "participants": [
+        "asturias-mexico-city",
+        "necaxa-mexico-city",
+        "guerra-y-marina-mexico-city",
+        "club-mexico-city-1910",
+        "real-club-espana-mexico-city",
+        "reforma-athletic-club-mexico-city",
+        "club-america-mexico-city",
+        "aurrera-mexico-city",
+        "germania-fv-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex24.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -293,5 +314,6 @@
       }
     ],
     "notes": "R-567: league dates from the Wikipedia League page and four club season pages; cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -200,6 +201,38 @@
         "notes": "1920-21: extra preliminary round Sat 11 Sep 1920, preliminary round 25 Sep, six qualifying rounds 9 Oct to 18 Dec 1920, round 1 proper Sat 8 January 1921 (64 clubs). Individual ties carry their own printed dates in docs/data/facup_1920-21.csv."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1920-21.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham not in the round, Leicester City `leicester-fosse`, Millwall `millwall-athletic`, Port Vale not in the round. `eccles-united` is a minimal record added by R-564. Replays are rows R1R..R4R and SFR; the Round 1 Chelsea v Reading tie and the Round 3 Plymouth Argyle v Chelsea tie needed a second replay (coded R1R/R3R again, the date separates them). The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1920-21",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1920-21 Liga Mexicana (official)",
+      "participants": [
+        "deportivo-internacional-mexico-city",
+        "club-mexico-city-1910",
+        "asturias-mexico-city",
+        "germania-fv-mexico-city",
+        "morelos-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex21.html"
+      ],
+      "notes": "Official Liga Mexicana, all matches at Parque Asturias, 70-minute matches; Asturias champions. Table printed as of 13 March 1921 with no goals. RSSSF: the 1920-21 and 1921-22 seasons of both leagues were later annulled (August 1922)."
+    },
+    {
+      "id": "liga-nacional-de-football-association-mexico-1920-21",
+      "competition": "liga-nacional-de-football-association-mexico",
+      "name": "1920-21 Liga Nacional (unofficial)",
+      "participants": [
+        "club-america-mexico-city",
+        "lamicale-francaise-mexico-city-1920",
+        "real-club-espana-mexico-city",
+        "reforma-athletic-club-mexico-city",
+        "luz-y-fuerza-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex21.html"
+      ],
+      "notes": "Liga Nacional, formed by Club Espana beside the official league (RSSSF: unofficial), mostly at Parque Espana; Real Club Espana champions. Staged as its own competition. L'Amicale Francaise is staged under a new id (the 1913-14 club of that name was recorded as dissolved)."
     }
   ],
   "calendar": {
@@ -261,5 +294,6 @@
       }
     ],
     "notes": "R-564: calendar rules of 1920-21 from the dates on the Wikipedia pages read and from dated club pages."
-  }
+  },
+  "countryCalendars": []
 }

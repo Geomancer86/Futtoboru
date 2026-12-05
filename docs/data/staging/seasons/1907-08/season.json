@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,21 @@
         "notes": "1907-08: preliminary round Sat 1907-09-21, qualifying rounds 5 Oct, 19 Oct, 2 Nov, 23 Nov and 7 Dec (five; the fifth had 23 clubs, 12 qualified, Worksop Town had a bye). Round 1 proper Sat 1908-01-11: 36 League clubs, the 12 qualifiers (Glossop, Chesterfield and Oldham Athletic entered at the fifth qualifying round, with Woking, Rotherham Town, Carlisle United, Stockton, Coventry City, Hastings & St Leonards United, Northampton Town, New Brompton and Worksop Town) and 16 exempt Southern League clubs. Replays 15, 16 and 20 January; R2 02-01 (replays 5 and 10 Feb), R3 02-22 (replay 02-26), R4 03-07 (replay 03-11), SF 03-28, F 04-25."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1907-08.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1907-08",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1907-08 Mexico Association Foot-ball League",
+      "participants": [
+        "british-club-mexico-city",
+        "mexico-fc-mexico-city",
+        "cf-pachuca",
+        "reforma-athletic-club-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1908.html"
+      ],
+      "notes": "Four clubs, double round robin of 12 matches; Mexico FC (Churubusco) appears after the Country Club division. The first Tower Cup was played alongside (cup, not staged here; Pachuca won). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +243,6 @@
       }
     ],
     "notes": "R-504: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }
