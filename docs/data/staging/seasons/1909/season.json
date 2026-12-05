@@ -8,7 +8,8 @@
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "argentina"
   ],
   "editions": [
     {
@@ -33,6 +34,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
       ],
       "notes": "Eleven clubs, double round-robin of 20 matches each; Central, Colon and Oriental promoted. Final table only; RSSSF and es Wikipedia agree on every figure (RSSSF prints Central and Bristol both 6th and skips 8th)."
+    },
+    {
+      "id": "argentine-primera-division-1909",
+      "competition": "argentine-primera-division",
+      "name": "1909 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "river-plate-buenos-aires",
+        "quilmes-cricket-club",
+        "estudiantes-buenos-aires",
+        "belgrano-athletic-club",
+        "club-atletico-san-isidro",
+        "porteno-athletic-club",
+        "argentino-de-quilmes",
+        "reformer-athletic-club",
+        "lomas-athletic"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1909.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1909_(Argentina)"
+      ],
+      "notes": "Ten clubs, double round-robin, 90 results (RSSSF; es Wikipedia prints only the table, same figures). Alumni won with 32 points. Five results are awarded without a score (Reformer, San Isidro, Argentino de Quilmes and Porteno withdrew); the last three, in the round of 21 November, have no separate date printed. Estudiantes v River Plate of 5 September was suspended at 0-0 and finished on 11 November. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -40,6 +63,32 @@
       "country": "uruguay",
       "inverted": true,
       "notes": "Calendar-year season: label 1909, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1909.html",
+          "notes": "First match printed 2 May 1909 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1909.html",
+          "notes": "Last round printed 21 November 1909 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1909.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1909_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
     }
   ]
 }

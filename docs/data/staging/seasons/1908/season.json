@@ -8,7 +8,8 @@
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "argentina"
   ],
   "editions": [
     {
@@ -32,6 +33,29 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
       ],
       "notes": "Ten clubs, double round-robin of 18 rounds (90 fixtures, es Wikipedia); 69 scored matches staged, 20 walkovers and one unplayed match (CURCC v Nacional) without a score. Printed RSSSF table and es Wikipedia table differ in a few goals, see table_exceptions_R-819.json. CURCC left after its 10th match, Nacional after its 14th, Intrepido disaffiliated. Montevideo = teutonia-montevideo."
+    },
+    {
+      "id": "argentine-primera-division-1908",
+      "competition": "argentine-primera-division",
+      "name": "1908 Argentine Primera Division",
+      "participants": [
+        "belgrano-athletic-club",
+        "buenos-aires-english-high-school",
+        "argentino-de-quilmes",
+        "club-atletico-san-isidro",
+        "estudiantes-buenos-aires",
+        "quilmes-cricket-club",
+        "porteno-athletic-club",
+        "reformer-athletic-club",
+        "lomas-athletic",
+        "san-martin-athletic-club",
+        "nacional-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1908.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+      ],
+      "notes": "Eleven clubs started; Nacional (new, promoted from the Segunda) was disaffiliated after two matches and its results are annulled (RSSSF prints no table row; es Wikipedia counts them), leaving ten in a double round-robin of 90 results (RSSSF). Nine results are awarded without a score. San Martin (3-2 Porteno, 10 May) and Estudiantes (2-2 Belgrano, 23 Aug) later lost their matches and had 2 points each deducted: the rows keep the printed scores. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -56,6 +80,32 @@
         "sources": [
           "https://www.rsssf.org/tablesu/uruhist.html",
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1908.html",
+          "notes": "First match printed 26 April 1908 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-11",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1908.html",
+          "notes": "Last match printed 11 November 1908 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1908.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
         ],
         "notes": "No midweek day or no-match day is printed."
       },

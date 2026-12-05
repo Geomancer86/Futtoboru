@@ -179,7 +179,11 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
     out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
            "table_rows": len(table_rows), "mismatches": [], "exception_notes": [],
            "table_rows_data": table_rows,
-           "void_rows": sum(1 for r in results if any(w in (r.get("source") or "").lower() for w in ("annulled", "void", "abandoned")))}
+           # a row without goals that the source marks annulled / void / abandoned / suspended is not a match;
+           # a row with a printed score always counts (an abandoned match whose score stood)
+           "void_rows": sum(1 for r in results if not (r.get("home_goals") or "").strip()
+                            and any(w in (r.get("source") or "").lower()
+                                    for w in ("annulled", "void", "abandoned", "suspended")))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)
