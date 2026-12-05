@@ -9,7 +9,8 @@
   "countries": [
     "ecuador",
     "argentina",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "editions": [
     {
@@ -109,6 +110,47 @@
         "https://www.rsssf.org/tablesa/arg22.html"
       ],
       "notes": "The Asociacion Amateurs de Football Primera Division 1922 (RSSSF arg22.html): 21 clubs, 40 matches each over 57 printed rounds; Independiente champions with 65 points. Matches run to 13 October 1923. Withdrawals (Quilmes, Defensores de Belgrano, Palermo) are awards without a score; three suspended matches decided on points are rows without goals; suspended matches continued or played again are a row without goals plus the later played row; a suspended match printed not continued keeps its printed score. Points 2 a win, 1 a draw. The Palermo of this league is mapped to palermo-buenos-aires (the Palermo of the 1920 AAF, disaffiliated); not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1922",
+      "competition": "campeonato-carioca",
+      "name": "1922 Campeonato Carioca (Serie A)",
+      "participants": [
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "clube-de-regatas-do-flamengo",
+        "andarahy-rio",
+        "botafogo-football-club",
+        "fluminense-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1922.htm"
+      ],
+      "notes": "Serie A only: 7 clubs, 12 matches each; America champions. 43 rows: the 4 Jun Fluminense-America match (printed 0-0) was annulled on 12 Aug (void row) and its replay on 1 Sep is printed 0-WO (no goals; the table counts it as a Fluminense win, see exceptions). Serie B (Vasco champions) is not staged; the Vasco v Sao Cristovao qualifier of 5 Nov is in the _playoff file. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1922",
+      "competition": "campeonato-paulista-apea",
+      "name": "1922 Campeonato Paulista (APEA)",
+      "participants": [
+        "germania-sao-paulo",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "mackenzie-portuguesa-sao-paulo",
+        "clube-athletico-paulistano",
+        "minas-gerais-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "esporte-clube-sirio",
+        "internacional-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1922.htm"
+      ],
+      "notes": "First round of 12 clubs (66 matches), second round of the best 8 (28 matches, to 4 Feb 1923); the printed table adds both. Corinthians champions. 94 rows; table equals the rows for every club. Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -188,6 +230,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1922.htm",
+          "notes": "First match printed 1922-04-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1922.htm",
+          "notes": "Last match printed 1922-12-31 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1922.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1922.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1922, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ]
 }

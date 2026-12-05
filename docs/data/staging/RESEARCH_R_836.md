@@ -28,3 +28,9 @@ As R-830: walkover/award rows have no goals and the note quotes what is printed;
 - New clubs (`clubs.json`): River (Rio), Mackenzie (Rio), Helenico (Rio), Syrio e Libanez (Rio), Engenho de Dentro, Bras (Sao Paulo), Auto-Audax (Sao Paulo). Vasco da Gama, Sirio (Sao Paulo), Portuguesa (1923 on, `portuguesa-sao-paulo`) and Sport Club Brasil use existing ids. 1921-1922 "Mackenzie-Portuguesa" stays the R-830 record `mackenzie-portuguesa-sao-paulo` (no source read links it to Portuguesa); Rio "Mackenzie" is not Mackenzie College of Sao Paulo.
 - `competitions.json`: new `campeonato-carioca-amea`; the description of `campeonato-paulista-apea` (1913-1917) is untouched.
 - Not staged: Rio Serie B/C and second divisions, the printed top scorers, line-ups.
+
+## Fold (R-836, 2026-12-05)
+- `incoming/R-836/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

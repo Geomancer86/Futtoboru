@@ -2086,5 +2086,124 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg23.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "america-football-club-rio",
+      "fluminense-football-club"
+    ],
+    "reason": "The 1 Sep replay of the match annulled on 12 Aug (Fluminense-America, first played 4 Jun, printed 0-0) is printed \"0-WO\" with the marker on America (America would not play the match it thought unjustly annulled); the row has no goals and the page does not state the credited side. The printed table counts it as a Fluminense win and an America loss (America 12-9-0-3, Fluminense 12-7-2-3); the computed table without it has 11 played for both.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1922.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "vasco-da-gama",
+      "andarahy-rio",
+      "sao-cristovao-rio",
+      "botafogo-football-club"
+    ],
+    "reason": "Two matches were awarded by the League because Andarahy fielded an irregular player (15 Apr Vasco-Andarahy printed 1-1, awarded to Vasco; 22 Apr Andarahy-Sao Cristovao printed 0-0, awarded to Sao Cristovao); the rows have no goals and the printed table counts the awards as wins and the printed goals (Vasco GF 32 GA 19 include the 1-1). The 26 Aug Andarahy 0-WO Botafogo (Botafogo did not appear) has no goals and the table counts a win for Andarahy and a loss for Botafogo. The 29 Apr Andarahy-America 0-0 (award reversed on appeal) and the 22 Jul Andarahy-Fluminense 2-2 (award not confirmed) keep their scores and equal the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1923.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "carioca-rio",
+      "villa-isabel-rio"
+    ],
+    "reason": "The 2 Nov Carioca 0-WO Villa Isabel (marker on Villa Isabel) has no goals and no explanation; the printed LMDT Serie A table counts it as a Carioca win (4-4-6) and a Villa Isabel loss (7-2-5), which the computed table (without the row) lacks.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "botafogo-football-club",
+      "bangu-athletic-club"
+    ],
+    "reason": "Two walkovers are printed with the marker on the side that did not play: 1 Nov Fluminense 0-WO America (America did not play because of the death of its president) and 20 Dec Botafogo 0-WO Bangu (no note). The rows have no goals; the printed table counts wins for Fluminense and Botafogo and losses for America and Bangu.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "club-athletico-ypiranga-sao-paulo",
+      "internacional-sao-paulo"
+    ],
+    "reason": "The printed table (RSSSF and pt Wikipedia print the same figures) has Paulistano 19-1-2 and Ypiranga 9-4-9; the 132 rows (both sources give the same match scores) give Paulistano 20-1-1 and Ypiranga 8-4-10 with goals equal to the table; the points printed (39 and 22) follow the table. One win and loss are swapped between the two clubs in the table; not decided. RSSSF also prints SC Internacional 8 points (10 by pt Wikipedia and by W-D-L). PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: internacional-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1921.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "palestra-italia-sao-paulo",
+      "esporte-clube-sirio",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "germania-sao-paulo",
+      "portuguesa-sao-paulo"
+    ],
+    "reason": "Paulistano abandoned after 8 matches and the printed table drops it; the rows keep those matches void. The RSSSF table differs from the rows in goals: Palestra Italia GF 44 GA 22 (rows 41-19; the difference equals the goals of the void 3-3 with Paulistano), Sao Bento GA 33 (30), Portuguesa GF 25 GA 25 (24-21), Sirio GA 20 (18), Germania GF 27 (28); pt Wikipedia prints the rows figures. The 16 Sep Palestra Italia 0 x WO Corinthians (printed note \"awarded 0-1\") has no goals; RSSSF counts a Corinthians win (14-1-2, GF 53), pt Wikipedia 13-2-2.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "associacao-atletica-sao-bento-sao-paulo",
+      "santos-futebol-clube",
+      "portuguesa-sao-paulo",
+      "germania-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "Two walkovers (4 Jan 1925 Sao Bento 0 x WO Portuguesa, 11 Jan Santos 0 x WO Portuguesa, marker on Portuguesa, no explanation) have no goals; the printed table counts a win for Sao Bento and for Santos and two losses for Portuguesa. The printed table also differs from the 25 May list row Germania 2-1 AA das Palmeiras: Germania 2-1-7 GF 16 GA 21 and Palmeiras 5-0-5 GF 22 GA 27 as if the match had gone to Palmeiras; the row keeps the printed list score. Palestra Italia abandoned on 3 May (two void rows), not in the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "germania-sao-paulo",
+      "palestra-italia-sao-paulo"
+    ],
+    "reason": "The 7 Jun Palestra Italia 1-1 Germania row is a draw; the printed table counts it as a Germania win and a Palestra Italia loss (Germania 3-0-7, Palestra 5-1-4; rows 2-1-7 and 5-2-3), goals equal. AA das Palmeiras abandoned and the table cancels its matches (7 void rows).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+    ]
   }
 ]

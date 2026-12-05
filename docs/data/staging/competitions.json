@@ -533,5 +533,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
     ],
     "notes": "R-837. Dissident league of the Federacion Uruguaya de Football (FUF), founded by Penarol and Central after their disaffiliation from the AUF (es Wikipedia 1923); not officially recognised by the AUF. 1923: 32 clubs, 31 matches each (Atletico Wanderers champions, Penarol 2nd); 1924: 17 clubs, 32 matches each (Penarol champions; the last match, the replay of an annulled Penarol one, was played on 7 Jun 1925). RSSSF lists no 1925 championship and the FUF was dissolved for the unified 1926 season (RSSSF)."
+  },
+  {
+    "id": "campeonato-carioca-amea",
+    "name": "Campeonato Carioca (AMEA)",
+    "longName": "The championship of the Associacao Metropolitana de Esportes Athleticos, rival of the LMDT league of the Campeonato Carioca (1924-1925)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ],
+    "notes": "R-836. From 1924 two Rio championships ran side by side: the LMDT (competition campeonato-carioca) and the AMEA (Fluminense champions 1924, Flamengo 1925). pt Wikipedia names the AMEA as organiser of the 1925 championship; the 1925 LMDT tournament (unofficial per RSSSF Brasil) has no printed table and is not staged."
   }
 ]

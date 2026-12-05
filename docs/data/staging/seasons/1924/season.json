@@ -8,7 +8,8 @@
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1924"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "editions": [
     {
@@ -63,6 +64,67 @@
         "https://1891.uy/campeonatos/1/1924/partidos"
       ],
       "notes": "Dissident FUF league: 17 clubs, 32 matches each; Penarol champions (RSSSF). Rows staged: the 33 Penarol rows (1891.uy): 32 counted (26-5-1, GF 82, GA 13) and one void row without goals (4 May 1924 v Uruguayo, annulled, replayed 7 Jun 1925). Printed table 25-6-1, 80-14. The season ran into 1925 (last match 7 Jun 1925); RSSSF lists no 1925 championship at all. The RSSSF GA column sums to 638 against 648 GF (the page prints 648 goals): printed as is."
+    },
+    {
+      "id": "campeonato-carioca-1924",
+      "competition": "campeonato-carioca",
+      "name": "1924 Campeonato Carioca (LMDT Serie A)",
+      "participants": [
+        "vasco-da-gama",
+        "villa-isabel-rio",
+        "palmeiras-rio",
+        "river-rio",
+        "carioca-rio",
+        "andarahy-rio",
+        "mackenzie-rio",
+        "mangueira-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+      ],
+      "notes": "LMDT Serie A only: 8 clubs, 14 matches each, 56 rows; Vasco won all 14 and the LMDT final phase (the two rounds are in the _playoff file). One walkover (Carioca-Villa Isabel, 2 Nov) is a row without goals. Series B and C of the LMDT are not staged. Rival league: campeonato-carioca-amea. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-amea-1924",
+      "competition": "campeonato-carioca-amea",
+      "name": "1924 Campeonato Carioca (AMEA)",
+      "participants": [
+        "sport-club-brasil-rio",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "helenico-rio",
+        "clube-de-regatas-do-flamengo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+      ],
+      "notes": "AMEA league: 8 clubs, 14 matches each, 56 rows; Fluminense champions (the 12 Oct Fluminense 7-0 SC Brasil match is both the title match on the page and a league row, entered once). Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1924",
+      "competition": "campeonato-paulista-apea",
+      "name": "1924 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "germania-sao-paulo",
+        "internacional-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "bras-sao-paulo",
+        "esporte-clube-sirio",
+        "santos-futebol-clube",
+        "clube-athletico-paulistano",
+        "palestra-italia-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+      ],
+      "notes": "First round of 11 clubs, then a second round of 8; Palestra Italia abandoned on 3 May (two void rows); Corinthians champions. The three-way tie-break for the 7th and 8th places (12, 19, 26 Oct) is in the _playoff file. Two walkovers (printed 0 x WO, marker on Portuguesa) are rows without goals. Competition assumed APEA as in 1917-1920; the page lists no other league. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -91,6 +153,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "notes": "First match printed 1924-04-20 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "notes": "Last match printed 1924-12-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ]
 }

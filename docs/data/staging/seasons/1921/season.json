@@ -9,7 +9,8 @@
   "countries": [
     "venezuela",
     "argentina",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "editions": [
     {
@@ -103,6 +104,48 @@
         "https://1891.uy/campeonatos/1/1921/partidos"
       ],
       "notes": "Twelve clubs, double round-robin of 22 rounds (132 matches, 300 goals); Penarol champions, Reformers relegated, Rampla Juniors promoted (RSSSF). Rows staged: the 24 Penarol rows (1891.uy): 22 counted (18-3-1, GF 55, GA 11) plus two void rows without goals (14 Aug v Universal annulled by a later Tribunal ruling, printed 1-2; 15 May v Universal, printed 1-1, not counted in the 22 of the table). The 7 Aug Universal match carries the same round (Fecha 4) as the 15 May one and is staged as its replay. Printed table 18-3-1, 56-12: GF and GA differ from the rows by one each."
+    },
+    {
+      "id": "campeonato-carioca-1921",
+      "competition": "campeonato-carioca",
+      "name": "1921 Campeonato Carioca (Serie A)",
+      "participants": [
+        "andarahy-rio",
+        "bangu-athletic-club",
+        "clube-de-regatas-do-flamengo",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1921.htm"
+      ],
+      "notes": "Serie A only: 7 clubs, double round of 12 matches each, 42 rows; Flamengo champions after the 4 Sep tie-break with America (in the _playoff file with the Fluminense v Villa Isabel qualifier of 7 Sep). Serie B (7 clubs, Villa Isabel champions) is a lower level and is not staged. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1921",
+      "competition": "campeonato-paulista-apea",
+      "name": "1921 Campeonato Paulista (APEA)",
+      "participants": [
+        "internacional-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "clube-athletico-paulistano",
+        "santos-futebol-clube",
+        "mackenzie-portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "esporte-clube-sirio",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1921.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
+      ],
+      "notes": "12 clubs, double round-robin of 22 matches each (132 rows); Paulistano champions. Rows equal the printed table except one win/loss pair of Paulistano and Ypiranga (RSSSF and pt Wikipedia print the same table; see exceptions). Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -182,6 +225,33 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1921.htm",
+          "notes": "First match printed 1921-04-03 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-25",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1921.htm",
+          "notes": "Last match printed 1921-12-25 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1921.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1921.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1921, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ]
 }

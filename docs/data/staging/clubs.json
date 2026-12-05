@@ -83362,5 +83362,84 @@
       "https://www.rsssf.org/tablesa/arg23.html"
     ],
     "notes": "R-835: AAF Copa Campeonato 1923 (20th of 23, 18 points) per RSSSF \"Argentino de Banfield\". Founding and full name not researched; not identified with banfield-athletic-club (a different club in the same town, in the Amateurs league the same year)."
+  },
+  {
+    "id": "river-rio",
+    "name": "River",
+    "fullName": "River Atletico Clube (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: LMDT Serie A club in 1924 (14 games, 13 points); the RSSSF Brasil 1925 page lists River Football Club (Piedade) as a LMDT Serie A participant; nothing else read."
+  },
+  {
+    "id": "mackenzie-rio",
+    "name": "Mackenzie",
+    "fullName": "Mackenzie (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ],
+    "notes": "R-836: LMDT Serie A club in 1924 (14 games, 8 points); a Rio club, not the Sao Paulo Mackenzie College (mackenzie-college-sao-paulo); no source read says more."
+  },
+  {
+    "id": "helenico-rio",
+    "name": "Helenico",
+    "fullName": "Helenico (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: AMEA club in 1924 (14 games, 9 points) and 1925 (18 games, 8 points); printed Helenico or Hellenico by RSSSF Brasil."
+  },
+  {
+    "id": "syrio-e-libanez-rio",
+    "name": "Syrio e Libanez",
+    "fullName": "Syrio e Libanez (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: AMEA club in 1925 (18 games, 8 points); a Rio club, separate from the Sao Paulo Sirio (esporte-clube-sirio) as no source links them."
+  },
+  {
+    "id": "engenho-de-dentro-rio",
+    "name": "Engenho de Dentro",
+    "fullName": "Engenho de Dentro Athletico Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ],
+    "notes": "R-836: LMDT Serie C winner 1924; played the 23 Nov 1924 first round of the LMDT final phase (0-5 Vasco)."
+  },
+  {
+    "id": "bras-sao-paulo",
+    "name": "Bras",
+    "fullName": "Bras (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+    ],
+    "notes": "R-836: APEA Paulista club in 1924 (16 games in the final table, 10 points; Sao Paulo district of Bras)."
+  },
+  {
+    "id": "auto-audax-sao-paulo",
+    "name": "Auto-Audax",
+    "fullName": "Auto-Audax (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+    ],
+    "notes": "R-836: APEA Paulista club in 1925 (10 games, 3 points, last of the table)."
   }
 ]
