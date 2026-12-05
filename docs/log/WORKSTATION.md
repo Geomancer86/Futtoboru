@@ -1259,3 +1259,5 @@
 
 - 2026-12-05 · DECISION · D68: no date gate on core data (producer); CLAUDE.md item 4 updated. CLAIM · PROMO-LAWS, PACK-92. B3: START-1892 no longer waits for a 16 Dec core push; PACK-92 brings the 1892-93 pack.
 - 2026-12-05 · NOTE · **Soak red on develop 79aa8717 (Windows Soak #134), not from WS lanes.** WS reds are fixed (FIX-SOAK, DISMISS-1891, FIX-SOAK2; DEV #430 green at 1354d22f). New since: (1) difficulty.json `policyEasy` etc. unknown to the GameData spec (CAREER-04a), which logs errors in GameplayLongTests; (2) FA Cup without a winner at 1891-03-29, seeds 100804/100808 (suspects RULE-EFF1, START-89); (3) 18/35 in debt, seed 100809, 1890 (borderline). Owners: the lanes that merged them (D57: 30 min, then revert). Sent to the D61 session.
+
+- 2026-12-05 · FIX · FIX-SOAK3a (difficulty_mod spec, soak #134 red 1) pushed; FIX-SOAK3 lane on reds 2-3. CLAIM · PROMO-BODIES. Queue after PACK-92: PROMO-PEOPLE (core births R-710/722/725/729/733, R-726 core-id dedupes, Kelso by hand), then follow-on packs 1894-98, START 1898-99.
