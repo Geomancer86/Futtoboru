@@ -1380,3 +1380,4 @@
 - 2026-12-04 · MERGE (research) · R-760 · grounds L1 passed for 1898-99 (91.7%), 1919-20 (97.7%), 1925-26 (94.3%); 9 weak rows held; capacity 28-39% (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · CLAIM (research) · R-763 capacities (non-Wikipedia sources), R-764 held ground rows; no todo queue left (D61 Q-5), waiting on the D61 PM for next priorities.
 - 2026-12-04 · DONE (research) · R-763 · 0 dated capacities from non-Wikipedia sources (nothing pushed); capacity is the last free-source L1 blocker — options sent to the D61 PM.
+- 2026-12-04 · MERGE (research) · R-764 @ b79407b6 · 8 held ground rows resolved; grounds 1919-20/1925-26 100%, 1898-99 97.2% (validate 0 errors); branch deleted (D49).

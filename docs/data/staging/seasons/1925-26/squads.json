@@ -1335,7 +1335,9 @@
       "walter-holmes-1892",
       "william-birrell-1897",
       "william-shaw-fairhurst-1902"
-    ]
+    ],
+    "ground": "ayresome-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium"
   },
   {
     "club": "portsmouth",
@@ -1879,7 +1881,9 @@
       "jack-french-1903",
       "tom-sayles-1892",
       "william-shaw-1897"
-    ]
+    ],
+    "ground": "the-kursaal-southend",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Kursaal_(amusement_park) https://en.wikipedia.org/wiki/Southend_United_F.C. https://en.wikipedia.org/wiki/Southend_Stadium"
   },
   {
     "club": "chesterfield-fc",
@@ -1896,7 +1900,9 @@
       "tommy-broome-chesterfield-fc-1865",
       "horace-wass-chesterfield-fc-1865",
       "norman-whitfield-chesterfield-fc-1865"
-    ]
+    ],
+    "ground": "saltergate",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Saltergate https://en.wikipedia.org/wiki/Chesterfield_F.C."
   },
   {
     "club": "doncaster-rovers",
@@ -2273,7 +2279,8 @@
       "jonathan-montague-wilkinson-1908",
       "martin-john-james-johnson-1906"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Holiday_Park,_Durham https://en.wikipedia.org/wiki/Durham_City_A.F.C.",
+    "ground": "holiday-park-durham"
   },
   {
     "club": "hartlepools-united",
@@ -2343,7 +2350,8 @@
       "john-richard-smith-1898",
       "william-taylor-1898"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare) https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C. https://en.wikipedia.org/wiki/Aberdare",
+    "ground": "athletic-ground-aberdare"
   },
   {
     "club": "accrington-stanley",

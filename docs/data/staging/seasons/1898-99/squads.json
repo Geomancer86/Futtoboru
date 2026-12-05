@@ -1067,7 +1067,8 @@
       "robert-fish-1871",
       "willie-mciver-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Ellis_Hargreaves https://en.wikipedia.org/wiki/Rupert_Cawthorne https://en.wikipedia.org/wiki/Thomas_Woolfall R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Billy_Greer_(footballer) https://en.wikipedia.org/wiki/Billy_Joy https://en.wikipedia.org/wiki/Robert_Fish_(footballer) https://en.wikipedia.org/wiki/Willie_McIver https://footballfacts.co.uk/clubs/england/darwen/darwen.php"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Ellis_Hargreaves https://en.wikipedia.org/wiki/Rupert_Cawthorne https://en.wikipedia.org/wiki/Thomas_Woolfall R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Billy_Greer_(footballer) https://en.wikipedia.org/wiki/Billy_Joy https://en.wikipedia.org/wiki/Robert_Fish_(footballer) https://en.wikipedia.org/wiki/Willie_McIver https://footballfacts.co.uk/clubs/england/darwen/darwen.php Ground source: https://en.wikipedia.org/wiki/Darwen_F.C._(1870) https://en.wikipedia.org/wiki/Barley_Bank",
+    "ground": "barley-bank"
   },
   {
     "club": "new-brighton-tower",
@@ -1097,7 +1098,8 @@
       "john-nichols-loughborough-1865",
       "maurice-parry-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer) R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer) R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C.",
+    "ground": "athletic-ground-loughborough"
   },
   {
     "club": "glossop-north-end",
