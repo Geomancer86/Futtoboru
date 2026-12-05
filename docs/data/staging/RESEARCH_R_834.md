@@ -23,3 +23,8 @@ Source: RSSSF `tablesm/mex<end year>.html` (1903-04 = mex1904 ... 1918-19 = mex1
 | 1919-20 | 9 | 22 (15) | 6/6 | Tigres matches annulled |
 
 Notes: `Mexico FC` of 1907-08 and 1914-15 are two different clubs (the first is a Country Club offshoot; the second is Club Mexico per the page's own club list). Centro Union (1918-19) is Club America by the RSSSF 1919-20 note ("reverted to its original name") and is staged under `club-america-mexico-city` with a note. 12 new club records with sources and no identity by position (San Pedro GC vs Mexico Country Club, Espanola B vs Espana de Veracruz left separate). The Tower Cup, the annual England v Scotland match and friendlies are not staged (cups). The 1911-12 title playoff is staged apart.
+
+## Fold (R-834, 2026-12-05)
+- `incoming/R-834/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

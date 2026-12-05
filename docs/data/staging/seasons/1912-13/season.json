@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1912%E2%80%9313_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,22 @@
         "notes": "1912-13: Round 1 proper Sat 1913-01-11; replays 15, 16 and 22 January; R2 02-01 (replays 5, 6 and 10 Feb), R3 02-22 (replays 26 Feb), R4 03-08 (replays 12 and 17 March), SF 03-29 (replay 04-02), F 04-19. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1912-13.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Chesterfield `chesterfield-town`, Port Vale `burslem-port-vale`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1912-13",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1912-13 Mexico Association Foot-ball League",
+      "participants": [
+        "club-mexico-city-1910",
+        "cf-pachuca",
+        "rovers-fc-mexico-city",
+        "reforma-athletic-club-mexico-city",
+        "real-club-espana-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1913.html"
+      ],
+      "notes": "Five clubs: Club Mexico, Pachuca, Rovers FC, Reforma, Espana FC (Real Club Espana's founding name); 20 matches, double round robin. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +244,6 @@
       }
     ],
     "notes": "R-540: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1909%E2%80%9310_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,21 @@
         "notes": "1909-10: Round 1 proper Sat 1910-01-15; replays 19, 20 and 24 January; R2 02-05 (replays 9 Feb), R3 02-19 (replay 02-24), R4 03-05 (no replays), SF 03-26 (replay 03-31), F 04-23 (replay 04-28). Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1909-10.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1909-10",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1909-10 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "popo-fc-mexico-city",
+        "british-club-mexico-city",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1910.html"
+      ],
+      "notes": "Four clubs, 12 matches; Popo FC joined. One award (British dns v Popo) kept without goals. Table prints position 3 twice. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +243,6 @@
       }
     ],
     "notes": "R-537: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }
