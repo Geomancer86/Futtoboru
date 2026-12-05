@@ -20,3 +20,8 @@ Everton: Jack Taylor, Jimmy Settle, Tom Booth, Bob Balmer. Newcastle: Colin Veit
 
 ## Not reached
 About 135 articles (Bury, Preston, Bolton, Blackburn, Wolves, Middlesbrough, Villa, Arsenal, Bristol City remainders) were not read; the hit rate outside Sunderland, Wednesday and Forest articles was nil. Everton, Newcastle, Sheffield United and Bristol City men have only infobox totals. Skipped for shared names: Harry Makepeace (Everton), Jimmy Lawrence (Newcastle), Bill McCracken, Charlie Morris (Derby, two staged ids), William Bartlett (Wednesday, two ids).
+
+## Fold (R-796, 2026-12-05)
+- `incoming/R-796/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-796.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
