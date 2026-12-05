@@ -24,7 +24,7 @@ class MenuEntriesTests {
     @Test
     void managerMenu() {
         assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
-                GameScreenId.SCHEDULE, GameScreenId.CALENDAR, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
+                GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
                 GameScreenId.HISTORY, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
                 GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.CANDIDATES,
                 GameScreenId.REGISTRATIONS,
@@ -74,6 +74,8 @@ class MenuEntriesTests {
             assertTrue(entryScreens.contains(entry), "drill-down " + drillDown + " maps to a non-entry " + entry);
         });
         assertEquals(GameScreenId.COMPETITIONS, MenuEntries.entryScreenFor(GameScreenId.CUP_PLAYOFFS));
+        // QOL2-U4: the Calendar is merged into Fixtures; the old id highlights it
+        assertEquals(GameScreenId.SCHEDULE, MenuEntries.entryScreenFor(GameScreenId.CALENDAR));
         assertEquals(GameScreenId.INBOX, MenuEntries.entryScreenFor(GameScreenId.INBOX));
         // UI-LINKS-A (LINK-03): the country page highlights the Personal details entry (its usual source)
         assertEquals(GameScreenId.PERSON_DETAILS, MenuEntries.entryScreenFor(GameScreenId.COUNTRY));
