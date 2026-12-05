@@ -1,0 +1,90 @@
+{
+  "id": "1930",
+  "name": "1930 Season",
+  "description": "Staged pack for the 1930 season (calendar-year season): the Rio de Janeiro and Sao Paulo championships (rules and reference; start state stays 1888-89).",
+  "start": "1930-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-amea-1930",
+      "competition": "campeonato-carioca-amea",
+      "name": "1930 Campeonato Carioca (AMEA)",
+      "participants": [
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "syrio-e-libanez-rio",
+        "clube-de-regatas-do-flamengo",
+        "bonsucesso-rio",
+        "andarahy-rio",
+        "sport-club-brasil-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1930.htm"
+      ],
+      "notes": "R-839: 11 clubs in the printed table, 111 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table botafogo-football-club. The table differs from the rows for 1 clubs (table_exceptions)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1930",
+      "competition": "campeonato-paulista-apea",
+      "name": "1930 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "santos-futebol-clube",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "internacional-sao-paulo",
+        "atletico-santista-santos",
+        "juventus-sao-paulo",
+        "esporte-clube-sirio",
+        "ce-america-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "germania-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+      ],
+      "notes": "R-839: 14 clubs in the printed table, 182 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. The table differs from the rows for 8 clubs (table_exceptions). The page names no organiser; assumed APEA."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+          "notes": "First match printed 1930-03-16 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1930.htm",
+          "notes": "Last match printed 1930-12-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1930, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ]
+}

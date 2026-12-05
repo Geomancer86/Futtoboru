@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1930,1,sport-club-corinthians-paulista,26,20,4,2,94,33,44,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,2,sao-paulo-futebol-clube,26,15,10,1,74,27,40,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,3,palestra-italia-sao-paulo,26,17,6,3,85,27,40,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,4,santos-futebol-clube,26,18,4,4,80,38,40,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,5,portuguesa-sao-paulo,26,13,4,9,67,56,30,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,6,guarani-campinas,26,13,3,10,66,52,29,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,7,internacional-sao-paulo,26,10,5,11,45,43,25,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,8,atletico-santista-santos,26,9,4,13,53,65,22,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,9,juventus-sao-paulo,26,10,1,15,39,61,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,10,esporte-clube-sirio,26,9,3,14,65,60,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,11,ce-america-sao-paulo,26,7,2,17,33,73,16,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,12,club-athletico-ypiranga-sao-paulo,26,4,3,19,29,100,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,13,germania-sao-paulo,26,5,1,20,44,79,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm
+1930,14,associacao-atletica-sao-bento-sao-paulo,26,4,3,19,34,94,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1930.htm

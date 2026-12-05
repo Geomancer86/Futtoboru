@@ -1,0 +1,196 @@
+[
+  {
+    "id": "silex-sao-paulo",
+    "name": "Silex",
+    "fullName": "Silex (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: APEA club 1926-1930 (printed Silex in 1926 and 1929, Selex in 1927); the 1927 LAF page says Silex abandoned the LAF and joined the APEA. City not read; one id for both spellings because the page treats them as one club."
+  },
+  {
+    "id": "independencia-sao-paulo",
+    "name": "Independencia",
+    "fullName": "Independencia (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929; left the LAF in 1927 (joined the APEA per the page), back in the LAF 1928; on 24 Jun 1928 merged with Sant'Anna (printed Independencia/Sant'Anna). City not read."
+  },
+  {
+    "id": "antarctica-sao-paulo",
+    "name": "Antarctica",
+    "fullName": "Antarctica (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929 (printed Antarctica / Antartica). Nothing else read."
+  },
+  {
+    "id": "atletico-santista-santos",
+    "name": "Atletico Santista",
+    "fullName": "Atletico Santista (Santos)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929, the 1930 APEA table. Santos-based by the name; nothing else read. Not Santos FC."
+  },
+  {
+    "id": "paulista-jundiai",
+    "name": "Paulista",
+    "fullName": "Paulista (Jundiai)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929, printed Paulista (Jundiai)."
+  },
+  {
+    "id": "britannia-sao-paulo",
+    "name": "Britannia",
+    "fullName": "Britannia (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm"
+    ],
+    "notes": "R-839: LAF club 1926 (last in the table, 2 points). Printed Britannia; the Sao Paulo location is the page's league only."
+  },
+  {
+    "id": "barra-funda-sao-paulo",
+    "name": "Barra Funda",
+    "fullName": "Barra Funda (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (11 games). Nothing else read."
+  },
+  {
+    "id": "sp-alpargatas-sao-paulo",
+    "name": "SP Alpargatas",
+    "fullName": "SP Alpargatas (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (printed SP Alpargatas). Nothing else read."
+  },
+  {
+    "id": "comercial-sp-sao-paulo",
+    "name": "Comercial (SP)",
+    "fullName": "Comercial (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: printed once, 18 Dec 1927 APEA row 'Comercial (SP) 1-3 Corinthians'; the table has only Comercial (RP). Kept separate: not decided that it is the Ribeirao Preto club."
+  },
+  {
+    "id": "primeiro-de-maio-sao-paulo",
+    "name": "Primeiro de Maio",
+    "fullName": "Primeiro de Maio (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (12 games). City not read."
+  },
+  {
+    "id": "republica-sao-paulo",
+    "name": "Republica",
+    "fullName": "Republica (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (13 games). City not read."
+  },
+  {
+    "id": "corinthians-sbc-sao-paulo",
+    "name": "Corinthians (SBC)",
+    "fullName": "Corinthians (SBC)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 printed Corinthians (SBC), distinct from Corinthians Paulista in the same table. SBC presumably Sao Bernardo do Campo; not read."
+  },
+  {
+    "id": "taubate-sao-paulo",
+    "name": "Taubate",
+    "fullName": "Taubate (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: LAF club 1927 (left the league, matches void). Not merged with ec-taubate on name alone."
+  },
+  {
+    "id": "hespanha-sao-paulo",
+    "name": "Hespanha",
+    "fullName": "Hespanha (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1927-1929 (match lists print Espanha, the tables Hespanha). One id."
+  },
+  {
+    "id": "sant-anna-sao-paulo",
+    "name": "Sant'Anna",
+    "fullName": "Sant'Anna (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm"
+    ],
+    "notes": "R-839: LAF club 1927 and early 1928; merged with Independencia on 24 Jun 1928."
+  },
+  {
+    "id": "ce-america-sao-paulo",
+    "name": "America (SP)",
+    "fullName": "CE America (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+    ],
+    "notes": "R-839: APEA club 1930 (match list CE America, table America (SP)). Nothing else read."
+  }
+]
