@@ -1,0 +1,244 @@
+{
+ "_comment": "R-788: club staff as printed (Wikipedia and lfchistory only; books restricted). Role is the nearest allowed slot; see duties.",
+ "confidence": "unverified",
+ "staff": [
+  {
+   "id": "joe-grierson-aston-villa-trainer",
+   "person": null,
+   "namePrinted": "Joe Grierson",
+   "club": "aston-villa",
+   "role": "trainer",
+   "from": "1893",
+   "to": "1915",
+   "duties": "Fitness training; 'a position as fitness trainer in 1893'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joe_Grierson"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "joe-grierson-middlesbrough-ironopolis-trainer",
+   "person": null,
+   "namePrinted": "Joe Grierson",
+   "club": "middlesbrough-ironopolis",
+   "role": "trainer",
+   "from": "1889",
+   "to": null,
+   "duties": "'became a trainer for the newly formed' club; no duties given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joe_Grierson"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "john-devey-aston-villa-assistant-trainer",
+   "person": null,
+   "namePrinted": "John Devey",
+   "club": "aston-villa",
+   "role": "trainer",
+   "from": "1901",
+   "to": null,
+   "duties": "Former Villa captain, Grierson's assistant from 1901 (after 1900; kept for the role).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joe_Grierson"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "william-mcgregor-aston-villa-committee",
+   "person": "william-mcgregor-1846",
+   "namePrinted": "William McGregor",
+   "club": "aston-villa",
+   "role": "committee",
+   "from": null,
+   "to": null,
+   "duties": "Ramsay page: the committee (McGregor, Fred Rinder, later Devey and Howard Spencer) selected the team each week. Dates not printed there.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "fred-rinder-aston-villa-committee",
+   "person": "frederick-william-rinder-1858",
+   "namePrinted": "Fred Rinder",
+   "club": "aston-villa",
+   "role": "committee",
+   "from": null,
+   "to": null,
+   "duties": "Club member 1881, described as committee member (no start date); led the Barwick Street meeting Feb 1893 after which all fourteen committee members resigned and a five-person committee replaced them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Rinder"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "fred-rinder-aston-villa-financial-secretary",
+   "person": "frederick-william-rinder-1858",
+   "namePrinted": "Fred Rinder",
+   "club": "aston-villa",
+   "role": "assistant-secretary",
+   "from": "1892",
+   "to": null,
+   "duties": "Financial secretary 'in 1892' (nearest slot, not literally assistant secretary); installed turnstiles at Perry Barr; worked with Ramsay on player acquisitions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Rinder"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "fred-rinder-aston-villa-chairman",
+   "person": "frederick-william-rinder-1858",
+   "namePrinted": "Fred Rinder",
+   "club": "aston-villa",
+   "role": "chairman",
+   "from": "1898",
+   "to": "1925",
+   "duties": "Infobox 1898-1925, predecessor J. E. Margoschis; enforced discipline, improved facilities, helped sign players, Villa Park development.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Rinder"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "je-margoschis-aston-villa-chairman",
+   "person": null,
+   "namePrinted": "J. E. Margoschis",
+   "club": "aston-villa",
+   "role": "chairman",
+   "from": null,
+   "to": "1898",
+   "duties": "Named only as Rinder's predecessor in the infobox; start not printed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Rinder"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "dick-molyneux-everton-secretary-manager",
+   "person": "dick-molyneux-1858",
+   "namePrinted": "Dick Molyneux",
+   "club": "everton",
+   "role": "clerk",
+   "from": "1889-08-23",
+   "to": "1901-09-11",
+   "duties": "Secretary-manager (nearest paid-secretary slot); managed the team, helped drive the 1892 move to Goodison Park; suspended by the board 1901 for suspected drunkenness; Football League Management Committee 1893-1899.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dick_Molyneux"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "harry-lockett-stoke-manager-secretary",
+   "person": "harry-lockett-1855",
+   "namePrinted": "Harry Lockett",
+   "club": "stoke",
+   "role": "clerk",
+   "from": "1884-04",
+   "to": "1890-08",
+   "duties": "Manager-secretary (nearest slot); ran football operations incl. player pay (half a crown a week 1885, five shillings after a strike threat), fixtures, represented Stoke at league meetings; succession box says 1884-91; first Football League secretary from 1888 to 1902.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harry_Lockett"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "william-sudell-preston-chairman",
+   "person": "william-sudell-1850",
+   "namePrinted": "William Sudell",
+   "club": "preston-north-end",
+   "role": "chairman",
+   "from": "1874",
+   "to": "1893",
+   "duties": "Chairman 'in 1874 or 1875'; 'took responsibility for the management of the team' from 1881; left 1893; League honorary treasurer until 1892.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Sudell"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "arthur-dickinson-sheffield-wednesday-manager",
+   "person": "arthur-dickinson-1865",
+   "namePrinted": "Arthur Dickinson",
+   "club": "sheffield-wednesday",
+   "role": "clerk",
+   "from": "1891",
+   "to": "1920",
+   "duties": "First manager 1891 (nearest slot); honorary secretary from 1893.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arthur_Dickinson_(football_manager)"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "jack-addenbrooke-wolves-secretary-manager",
+   "person": "jack-addenbrooke-1865",
+   "namePrinted": "Jack Addenbrooke",
+   "club": "wolverhampton-wanderers",
+   "role": "clerk",
+   "from": "1885-08",
+   "to": "1922",
+   "duties": "'first-ever paid secretary-manager'; no job description printed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jack_Addenbrooke"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "william-connell-liverpool-trainer",
+   "person": null,
+   "namePrinted": "William Connell",
+   "club": "liverpool",
+   "role": "trainer",
+   "from": null,
+   "to": null,
+   "duties": "Club trainer, pall-bearer at Watson's funeral 1915; start not printed.",
+   "sources": [
+    "https://www.lfchistory.net/managers/2"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "john-mckenna-liverpool-boardroom",
+   "person": null,
+   "namePrinted": "John McKenna",
+   "club": "liverpool",
+   "role": "committee",
+   "from": "1896",
+   "to": null,
+   "duties": "Watson's predecessor, 'retired to the boardroom' when Watson arrived; later role not given.",
+   "sources": [
+    "https://www.lfchistory.net/managers/2"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "tom-watson-liverpool-duties",
+   "person": "tom-watson-1859",
+   "namePrinted": "Tom Watson",
+   "club": "liverpool",
+   "role": "clerk",
+   "from": "1896",
+   "to": "1915",
+   "duties": "Secretary duties: arranging fixtures, keeping records, submitting match details to local papers; team selection, tactics, recruitment (a manager in all but name); strict diet and training regime. Secretary-manager, nearest slot.",
+   "sources": [
+    "https://www.lfchistory.net/managers/2"
+   ],
+   "confidence": "unverified"
+  },
+  {
+   "id": "harry-bradshaw-burnley-committee",
+   "person": "harry-bradshaw-1853",
+   "namePrinted": "Harry Bradshaw",
+   "club": "burnley",
+   "role": "committee",
+   "from": "1887",
+   "to": "1894",
+   "duties": "Committee member from 1887; became manager Aug 1894 (end of committee seat not printed).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harry_Bradshaw_(football_manager)"
+   ],
+   "confidence": "unverified"
+  }
+ ]
+}
