@@ -14,3 +14,11 @@ Chile 1896 walkover winners and scores of two ties; all Chilean 1898 matches; Ve
 
 ## Next
 Chile 1899 and 1900 (cup/league, 1900 prints no table); Santiago AFS 1904 onward; Venezuela 1922-23; Ecuador 1957 national; Colombia pre-1948 regional championships.
+
+## Fold (R-816, 2026-12-05)
+- `incoming/R-816/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
