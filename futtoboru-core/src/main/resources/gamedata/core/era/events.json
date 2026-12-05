@@ -563,6 +563,28 @@
     "activation": "Q"
   },
   {
+    "id": "press-1893-sfa-professionalism-legalised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-05-02",
+    "effective": "1893-05-02",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-sfa-professionalism-legalised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Scottish_football",
+      "https://en.wikipedia.org/wiki/Scotch_Professors",
+      "https://electricscotland.com/history/sport/football/chapter27.htm"
+    ],
+    "notes": "SCOT-PRO: promoted from docs/data/staging/era/events.json. The SFA legalised professionalism in May 1893 (560 men registered as professionals, History of Scottish football); the day (the SFA's May meeting) is a month-level placeholder. Ends the Scotch professors lever: the sfa-professional-ban rule of recruitment/rules.json runs until 1893-05."
+  },
+  {
     "id": "league-1893-second-division-fifteen",
     "kind": "authority",
     "authority": "football-league",

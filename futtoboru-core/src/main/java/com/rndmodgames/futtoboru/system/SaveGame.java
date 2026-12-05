@@ -267,6 +267,8 @@ public class SaveGame implements Serializable {
 
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+    /** SCOT-PRO: men sent north to lure a Scot south before 1893 (engine/recruitment/ScotchProfessors). Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> scotchApproaches = new ArrayList<>();
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
     /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
@@ -796,6 +798,14 @@ public class SaveGame implements Serializable {
             promises = new ArrayList<>();
         }
         return promises;
+    }
+
+    /** @return the SCOT-PRO approaches to Scots (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> getScotchApproaches() {
+        if (scotchApproaches == null) {
+            scotchApproaches = new ArrayList<>();
+        }
+        return scotchApproaches;
     }
 
     /** @return the close-season approaches (never null) */

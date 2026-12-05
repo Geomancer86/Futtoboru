@@ -732,4 +732,15 @@ public class Player implements Serializable {
     public void setGentlemanAmateur(boolean gentlemanAmateur) {
         this.gentlemanAmateur = gentlemanAmateur ? Boolean.TRUE : null;
     }
+
+    /** SCOT-PRO: barred by the SFA (went south as a professional before 1893): no Scottish club, no Scotland cap. Optional in saves. */
+    private Boolean sfaBanned;
+
+    public boolean isSfaBanned() {
+        return Boolean.TRUE.equals(sfaBanned);
+    }
+
+    public void setSfaBanned(boolean sfaBanned) {
+        this.sfaBanned = sfaBanned ? Boolean.TRUE : null;
+    }
 }
