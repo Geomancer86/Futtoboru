@@ -1,0 +1,125 @@
+{
+ "_comment": "R-795: League/FA Cup apps and goals from the men's own Wikipedia career-statistics tables (season row; totals checked where printed). R-790 shape; null where not printed or where the page's totals disagree. Proposal only.",
+ "rows": [
+  {
+   "person": "steve-bloomer-1874",
+   "season": "1898-99",
+   "club": "derby-county",
+   "leagueApps": 28,
+   "leagueGoals": 24,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Derby County table row 1898-99; League and FA Cup columns of the 14 Derby rows sum to the printed totals 376/240 and 42/32. FA Cup goals printed: 6.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics)"
+   ]
+  },
+  {
+   "person": "grenville-morris-1877",
+   "season": "1898-99",
+   "club": "nottingham-forest",
+   "leagueApps": 17,
+   "leagueGoals": 7,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Forest table row 1898-99 First Division; League and FA Cup columns of the 15 rows sum to the printed totals 421/199 and 38/18 (the row's own Total-apps cell prints 19, a page typo; not used). FA Cup goals printed: 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Grenville_Morris (career statistics)"
+   ]
+  },
+  {
+   "person": "fred-wheldon-1869",
+   "season": "1898-99",
+   "club": "aston-villa",
+   "leagueApps": 33,
+   "leagueGoals": 16,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Aston Villa table row 1898-99; rows sum to printed totals 123/68 and 14/6. FA Cup goals printed: 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Fred_Wheldon (career statistics)"
+   ]
+  },
+  {
+   "person": "arthur-capes-1865-2",
+   "season": "1898-99",
+   "club": "nottingham-forest",
+   "leagueApps": 28,
+   "leagueGoals": 3,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Forest table row 1898-99; League columns sum to printed totals 168/33. FA Cup columns do NOT sum to the printed total (rows 21 apps/8 goals vs printed 23/9), so the printed 1898-99 FA Cup 3 apps/1 goal is not used.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Arthur_Capes (career statistics)"
+   ]
+  },
+  {
+   "person": "fred-forman-1873",
+   "season": "1898-99",
+   "club": "nottingham-forest",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Forest table row 1898-99; rows sum to printed totals 157/31 and 23/6. FA Cup goals printed: 2.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Fred_Forman (career statistics)"
+   ]
+  },
+  {
+   "person": "jimmy-turner-1865-2",
+   "season": "1892-93",
+   "club": "bolton-wanderers",
+   "leagueApps": 29,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Bolton table row 1892-93 First Division; rows sum to printed totals 96/8 and 7/3. FA Cup goals printed: 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)"
+   ]
+  },
+  {
+   "person": "jimmy-turner-1865-2",
+   "season": "1893-94",
+   "club": "bolton-wanderers",
+   "leagueApps": 24,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Bolton table row 1893-94 First Division; rows sum to printed totals 96/8 and 7/3. FA Cup goals printed: 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1893-94",
+   "club": "northwich-victoria",
+   "leagueApps": 11,
+   "leagueGoals": 5,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Table row 1893-94 for Northwich Victoria (league as the page prints it, 11 apps 5 goals, FA Cup 0); agrees with the infobox spell Northwich Victoria 1892-94 (11/5); the table has no 1892-93 row. FA Cup goals printed: 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Meredith (career statistics)"
+   ]
+  }
+ ]
+}
