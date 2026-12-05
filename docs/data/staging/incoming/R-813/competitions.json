@@ -1,0 +1,12 @@
+[
+  {
+    "id": "irish-league",
+    "name": "Irish League",
+    "longName": "The Irish Football League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "R-813: first season 1890-91, eight clubs (Linfield, Ulster, Distillery, Cliftonville, Glentoran, Oldpark, Clarence, Milford), 14 games each, two points a win (Wikipedia). AI competition record; the player never sits in it."
+  }
+]
