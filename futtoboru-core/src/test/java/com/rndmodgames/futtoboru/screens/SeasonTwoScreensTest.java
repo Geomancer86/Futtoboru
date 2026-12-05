@@ -22,7 +22,12 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Group;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.tables.club.ClubInfoScreenTable;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.autotest.PlayerBot;
 import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
@@ -104,9 +109,10 @@ class SeasonTwoScreensTest extends SaveScreenHarness {
         if (!bad.isEmpty()) {
             fail(where + ": raw keys " + bad);
         }
-        if (stale && shown.contains("1888-89") && id != GameScreenId.HISTORY && id != GameScreenId.SEASON_PAGE
+        String live = liveText(stage().getRoot());
+        if (stale && live.contains("1888-89") && id != GameScreenId.HISTORY && id != GameScreenId.SEASON_PAGE
                 && id != GameScreenId.INBOX && id != GameScreenId.LEAGUE_DETAIL /* its Past champions rows name 1888-89 by design */) {
-            stale1888.add(where + ": 1888-89 text in season two:\n" + lines(shown, "1888-89"));
+            stale1888.add(where + ": 1888-89 text in season two:\n" + lines(live, "1888-89"));
         }
     }
 
@@ -114,6 +120,38 @@ class SeasonTwoScreensTest extends SaveScreenHarness {
     private void soundButMainButton(String where) {
         assertFits(where);
         noErrors(where);
+    }
+
+    /** the visible text without the club's history cards (ground story, history, records), which name past seasons by design */
+    private static String liveText(Actor a) {
+        if (!a.isVisible() || ClubInfoScreenTable.HISTORY_CARD.equals(a.getName())) {
+            return "";
+        }
+        StringBuilder sb = new StringBuilder();
+        if (a instanceof Label) {
+            sb.append(((Label) a).getText()).append('\n');
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                sb.append(liveText(c));
+            }
+        }
+        return sb.toString();
+    }
+
+    @Test
+    void theStaleCheckSkipsHistoryCardsButCatchesLiveText() {
+        Table root = new Table();
+        Table history = new Table();
+        history.setName(ClubInfoScreenTable.HISTORY_CARD);
+        history.add(new VisLabel("54 in 1888-89"));
+        Table live = new Table();
+        live.add(new VisLabel("Played in 1888-89 table"));
+        root.add(history);
+        root.add(live);
+        String shown = liveText(root);
+        assertTrue(shown.contains("Played in 1888-89 table"), "live text is checked");
+        assertTrue(!shown.contains("54 in"), "history cards are skipped");
     }
 
     private final List<String> stale1888 = new ArrayList<>();
