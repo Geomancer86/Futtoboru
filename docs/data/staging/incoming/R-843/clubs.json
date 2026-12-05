@@ -1,0 +1,328 @@
+[
+  {
+    "id": "mariscal-lopez-asuncion",
+    "name": "Mariscal Lopez",
+    "fullName": "Mariscal Lopez",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1916 (7th, 3 points) and 1917 (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "marte-atletico-asuncion",
+    "name": "Marte Atletico",
+    "fullName": "Marte Atletico",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1917, 1918 (7th) and 1919 (last, relegated) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "sastre-sport-asuncion",
+    "name": "Sastre Sport",
+    "fullName": "Sastre Sport",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1919 (9th), 1920 (last, relegated), 1923, 1924 (relegated) and 1926 (last, relegated); es Wikipedia 1918: champion of the second division and promoted (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "atletico-triunfo-asuncion",
+    "name": "Atletico Triunfo",
+    "fullName": "Atletico Triunfo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1921 (last, 5 points assumed by RSSSF, relegated) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "general-caballero-asuncion",
+    "name": "General Caballero",
+    "fullName": "General Caballero",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1924 (10th, relegated), 1929 and 1930 (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "vencedor-luque",
+    "name": "Vencedor",
+    "fullName": "Vencedor",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in the 1918 relegation playoff v Sol de America (5-2, played in 1919); es Wikipedia calls it the winner from Luque (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "presidente-alvear-paraguay",
+    "name": "Presidente Alvear",
+    "fullName": "Presidente Alvear",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1930 (final round, Libertad 2-1 Presidente Alvear) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "cinco-de-abril-santiago",
+    "name": "Cinco de Abril",
+    "fullName": "Cinco de Abril",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916 (8th), 1917 champions (first title), 1918-19 (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "liverpool-santiago",
+    "name": "Liverpool",
+    "fullName": "Liverpool",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916-1919 (1919 co-champions); possibly the Liverpool Wanderers of 1928-30, kept as a separate id until a source says so (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "maestranza-atletico-santiago",
+    "name": "Maestranza Atletico",
+    "fullName": "Maestranza Atletico",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1917-1919 and 1928 (Serie F) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "maestranza-electrica-santiago",
+    "name": "Maestranza Electrica",
+    "fullName": "Maestranza Electrica",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1918-1919 and 1928 (Serie A, 9th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "morning-star-santiago",
+    "name": "Morning Star",
+    "fullName": "Morning Star",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916-1917 and 1928 (Serie F) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "benjamin-davila-santiago",
+    "name": "Benjamin Davila",
+    "fullName": "Benjamin Davila",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916 and 1928 (Serie E) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "britania-santiago",
+    "name": "Britania",
+    "fullName": "Britania",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1918-1919 (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "brigada-central-santiago",
+    "name": "Brigada Central",
+    "fullName": "Brigada Central",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: Club Atletico Brigada Central, champions 1921 (shared), 1922 (shared), 1925, 1926, 1927 (Serie de Honor) and 1928 (Serie B); renamed Carabineros de Chile during the 1929 championship; dissolved in early 1930 (es Wikipedia 1930) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "santiago-fc-santiago",
+    "name": "Santiago",
+    "fullName": "Santiago",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1926 (Copa Chile champions) and 1927-1930; 'Santiago' in the es Wikipedia tables; not merged with santiago-club-fc or santiago-athletic-club (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "liverpool-wanderers-santiago",
+    "name": "Liverpool Wanderers",
+    "fullName": "Liverpool Wanderers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 2nd) to 1930; came up from the Segunda Division (es Wikipedia 1929) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "mac-kay-santiago",
+    "name": "Union Sportivo Mac Kay",
+    "fullName": "Union Sportivo Mac Kay",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie B, 2nd) and 1929 (last, relegated) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "la-cruz-santiago",
+    "name": "La Cruz",
+    "fullName": "La Cruz",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 4th); a Santiago club of the Liga Central, not the Valparaiso La Cruz (la-cruz-valparaiso) unless a source says so (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "independencia-santiago",
+    "name": "Independencia",
+    "fullName": "Independencia",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 5th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "deutscher-santiago",
+    "name": "Deutscher",
+    "fullName": "Deutscher",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 6th); not merged with deutscher-turnverein-santiago (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "independiente-santiago",
+    "name": "Independiente",
+    "fullName": "Independiente",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 7th); es Wikipedia 1930: 1929 Segunda champion, not promoted (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "gold-cross-santiago",
+    "name": "Gold Cross",
+    "fullName": "Gold Cross",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 8th, eliminado); not merged with gold-cross-valparaiso (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "barcelona-santiago",
+    "name": "Barcelona",
+    "fullName": "Barcelona",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, last) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "iberico-balompie-santiago",
+    "name": "Iberico Balompie",
+    "fullName": "Iberico Balompie",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1920 Copa Chile champions and Copa Union co-champions (with Magallanes); merged in 1922 with Union Espanola per its club page (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "internado-santiago",
+    "name": "Internado",
+    "fullName": "Internado",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1920 Copa Chile runner-up, 1921 Copa Chile co-champions, 1923 Copa Union and Copa Chile champions, 1925 Copa Chile runner-up (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "jorge-v-santiago",
+    "name": "Jorge V",
+    "fullName": "Jorge V",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1924 Copa Republica champions; 1928 Serie C (9th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "artilleria-de-costa-valparaiso",
+    "name": "Artilleria de Costa",
+    "fullName": "Artilleria de Costa",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-843: Liga de Valparaiso champions 1920 (RSSSF). Nothing else read; not merged with any club of a similar name."
+  },
+  {
+    "id": "ferroviarios-valparaiso",
+    "name": "Valparaiso Ferroviarios",
+    "fullName": "Valparaiso Ferroviarios",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-843: Liga de Valparaiso champions 1927 (RSSSF: CD Valparaiso Ferroviarios). Nothing else read; not merged with any club of a similar name."
+  }
+]

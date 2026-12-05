@@ -1,0 +1,200 @@
+{
+  "id": "1930",
+  "name": "1930 Season",
+  "description": "Staged pack for the 1930 season (calendar-year season): the Rio de Janeiro and Sao Paulo championships (rules and reference; start state stays 1888-89).",
+  "start": "1930-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1930.htm",
+    "https://www.rsssf.org/tablesp/parahist.html",
+    "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+  ],
+  "countries": [
+    "brazil",
+    "chile",
+    "paraguay"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-amea-1930",
+      "competition": "campeonato-carioca-amea",
+      "name": "1930 Campeonato Carioca (AMEA)",
+      "participants": [
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "syrio-e-libanez-rio",
+        "clube-de-regatas-do-flamengo",
+        "bonsucesso-rio",
+        "andarahy-rio",
+        "sport-club-brasil-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1930.htm"
+      ],
+      "notes": "R-839: 11 clubs in the printed table, 111 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table botafogo-football-club. The table differs from the rows for 1 clubs (table_exceptions)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1930",
+      "competition": "campeonato-paulista-apea",
+      "name": "1930 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "santos-futebol-clube",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "internacional-sao-paulo",
+        "atletico-santista-santos",
+        "juventus-sao-paulo",
+        "esporte-clube-sirio",
+        "ce-america-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "germania-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+      ],
+      "notes": "R-839: 14 clubs in the printed table, 182 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. The table differs from the rows for 8 clubs (table_exceptions). The page names no organiser; assumed APEA."
+    },
+    {
+      "id": "paraguayan-primera-division-1930",
+      "competition": "paraguayan-primera-division",
+      "name": "1930 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "libertad-asuncion",
+        "river-plate-asuncion",
+        "olimpia-asuncion",
+        "sportivo-luqueno",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "general-caballero-asuncion",
+        "presidente-hayes-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Twelve-plus clubs, half season from 21 Sep 1930. RSSSF prints only the top two rows (columns unlabeled: Libertad 13 | 22, River Plate 13 | 21: read as played and points, not verified) and the final round of 30 Nov 1930 (Olimpia 3-1 River Plate, Libertad 2-1 Presidente Alvear). Libertad champions. Also in the field without a record or row: C.A.L.T., Presidente Alvear (record added), Universo. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1930",
+      "competition": "football-association-of-chile-championship",
+      "name": "1930 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1930",
+      "competition": "santiago-football-association-league",
+      "name": "1930 Asociacion de Football de Santiago",
+      "participants": [
+        "colo-colo",
+        "badminton-santiago",
+        "union-espanola",
+        "green-cross-santiago",
+        "audax-italiano",
+        "magallanes",
+        "liverpool-wanderers-santiago",
+        "santiago-fc-santiago",
+        "gimnastico-arturo-prat-santiago",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930"
+      ],
+      "notes": "Division de Honor, ten clubs, single round from 13 Apr 1930, full table and 40 of 45 matrix rows (five blank pairings: exception). Colo-Colo champions (third title), Badminton runner-up; Carabineros de Chile (Brigada Central) dissolved in early 1930. Conflict kept: standings and intro relegate Gimnastico Arturo Prat and Santiago National to the Primera Division, the 'Relevos' section says Mac Kay (not in the table) went down to the Segunda and Gimnastico was promoted from it."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+          "notes": "First match printed 1930-03-16 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1930.htm",
+          "notes": "Last match printed 1930-12-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1930.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1930, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930",
+          "notes": "Printed start 13 April 1930 (es Wikipedia)."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1930, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "09-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 21.09 of 1930 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1930, every month in the start year (inverted)."
+    }
+  ]
+}
