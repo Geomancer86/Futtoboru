@@ -258,6 +258,12 @@ public class MainGameMenuTable extends VisTable {
             }
         });
         
+        moreButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                showMoreMenu();
+            }
+        });
         // dynamic main button
         setMainContainerButton();
         
@@ -305,7 +311,7 @@ public class MainGameMenuTable extends VisTable {
         // PT-E06: the busy bar overlays the bottom edge of the buttons, so it adds no height: the row stays level
         com.badlogic.gdx.scenes.scene2d.ui.Stack buttonStack = new com.badlogic.gdx.scenes.scene2d.ui.Stack();
         buttonStack.add(mainButtonContainer);
-        buttonAndProgressContainer.add(buttonStack).center();
+        buttonAndProgressContainer.add(buttonStack).center().row();
         
         // Add BusyBar directly below button (hidden by default)
         if (!skin.isStock()) {
@@ -314,9 +320,9 @@ public class MainGameMenuTable extends VisTable {
         processingBusyBar.setVisible(false);
         processingBusyBar.setWidth(UiTheme.size("busybar.w"));
         com.badlogic.gdx.scenes.scene2d.ui.Container<BusyBar> busyBarBox = new com.badlogic.gdx.scenes.scene2d.ui.Container<>(processingBusyBar);
-        busyBarBox.bottom().fillX().height(UiTheme.size("busybar.h"));
+        busyBarBox.fillX();
         busyBarBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
-        buttonStack.add(busyBarBox);
+        buttonAndProgressContainer.add(busyBarBox).growX().height(UiTheme.size("busybar.h")); // QOL2-U1: below the text, not through it
         
         refreshFacts();
         rightMenu.add(facts).right().center().padRight(UiTheme.space("md"));
@@ -333,12 +339,7 @@ public class MainGameMenuTable extends VisTable {
         dateTimeWidget.dress(skin);
         skin.quiet(backButton);
         skin.quiet(forwardButton);
-        skin.primary(continueGameButton);
-        skin.primary(matchPreviewButton);
-        skin.primary(matchResultButton);
-        skin.quiet(previewAgainButton);
-        skin.quiet(playAndContinueButton);
-        skin.primary(drawButton);
+        // QOL2-U1: every action button has the same bordered look (plain), whichever is the primary one
         skin.dressGame(this);
     }
 
@@ -376,13 +377,13 @@ public class MainGameMenuTable extends VisTable {
         // PT1-03: a long club name ends in "..." before the top bar runs past the window at 1280x720
         Label titleLabel = new WrapLabel(title, skin.headingTextStyle);
         titleLabel.setEllipsis(true);
-        names.add(titleLabel).minWidth(UiTheme.size("col.long")).row();
+        names.add(titleLabel).minWidth(UiTheme.size("col.short")).growX().row();
         if (club != null && owner != null) {
             Label ownerLabel = new WrapLabel(owner, skin.smallDimStyle);
             ownerLabel.setEllipsis(true);
-            names.add(ownerLabel).minWidth(UiTheme.size("col.short")).row();
+            names.add(ownerLabel).minWidth(UiTheme.size("col.short")).growX().row();
         }
-        identity.add(names).left();
+        identity.add(names).left().growX();
     }
 
     /** DESK-02: the balance and the next fixture, the two facts looked up most often */
@@ -390,24 +391,30 @@ public class MainGameMenuTable extends VisTable {
     private final Label balanceLabel = new com.kotcrab.vis.ui.widget.VisLabel("");
     private final Label fixtureLabel = new com.kotcrab.vis.ui.widget.VisLabel("");
 
+    /** QOL2-U1 tests: the balance line and the next-fixture line */
+    public Label balanceLine() {
+        return balanceLabel;
+    }
+
+    public Label fixtureLine() {
+        return fixtureLabel;
+    }
+
     /** DESK-02: the balance and "Sat 15 Sep v Accrington (H)" again (after each day, a match, a new post) */
     public void refreshFacts() {
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
         if (facts.getChildren().size == 0) {
             facts.defaults().right();
-            fixtureLabel.setEllipsis(true);
-            balanceLabel.setEllipsis(true);
             fixtureLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
             balanceLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
             // PT1-03: full width when the window has room, narrower (long names end in "...") before the top bar
             // runs past the window at 1280x720
-            float wide = UiTheme.size("col.club");
             // PT-FIX-SQUASH: on a match day the bar's buttons are wider (Preview + Play and continue); the facts give
             // way first, or the bar asked for more than the window and pushed the whole screen out of it
-            float narrow = UiTheme.size("col.mid");
-            facts.add(balanceLabel).right().prefWidth(wide).minWidth(narrow).row();
-            facts.add(fixtureLabel).right().prefWidth(wide).minWidth(narrow);
+            // QOL2-U1: the balance and the date never truncate: the cell is as wide as its text; the club name gives way first
+            facts.add(balanceLabel).right().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth).row();
+            facts.add(fixtureLabel).right().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth);
         }
         facts.setVisible(club != null);
         if (club == null) {
@@ -607,7 +614,7 @@ public class MainGameMenuTable extends VisTable {
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);
         
-        mainButtonContainer.clear();
+        shown.clear();
         
         switch(nextGameAction) {
         
@@ -621,19 +628,17 @@ public class MainGameMenuTable extends VisTable {
             } else {
                 continueGameButton.setDisabled(false);
             }
-            mainButtonContainer.add(continueGameButton).growY();
             continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
             continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : busy.busy());
-            mainButtonContainer.add(continueToEventButton).growY();
+            setActions(continueGameButton, continueGameButton, continueToEventButton);
 
             break;
 
         case FuttoboruGameEngine.MATCH_PREVIEW_ACTION:
 
             // Set match preview button
-            mainButtonContainer.add(matchPreviewButton);
             playAndContinueButton.setDisabled(busy.busy());
-            mainButtonContainer.add(playAndContinueButton);
+            setActions(playAndContinueButton, matchPreviewButton, playAndContinueButton);
             
             break;
             
@@ -660,12 +665,13 @@ public class MainGameMenuTable extends VisTable {
                 });
             }
             
-            mainButtonContainer.add(drawButton);
+            setActions(drawButton, drawButton);
             
             break;
             
         default:
             Log.warn(Log.UI_MENU, "GAME ACTION " + nextGameAction + " NOT IMPLEMENTED!");
+            rebuildActions();
         }
     }
 
@@ -849,8 +855,7 @@ public class MainGameMenuTable extends VisTable {
             // CMP-01 / MD-01e: minute by minute (one press skips to the report), or the report at once
             showPlayedMatch();
             resetProcessingState("Match result");
-            mainButtonContainer.clear();
-            mainButtonContainer.add(continueGameButton);
+            setActions(continueGameButton, continueGameButton);
         });
     }
 
@@ -949,8 +954,7 @@ public class MainGameMenuTable extends VisTable {
         // the match just played (not one opened earlier from Match History, G-03)
         mainMenuManager.showLatestMatchResult();
         
-        mainButtonContainer.clear();
-        mainButtonContainer.add(continueGameButton);
+        setActions(continueGameButton, continueGameButton);
         
         // TODO: after a match the continue game button should take the player back to a screen
     }
@@ -967,9 +971,7 @@ public class MainGameMenuTable extends VisTable {
         
         // PT1-05: Match Result is the main action now; "Match preview" stays beside it, so leaving the preview for
         // the team sheet, the squad or any menu never loses the way back before the match is played
-        mainButtonContainer.clear();
-        mainButtonContainer.add(previewAgainButton);
-        mainButtonContainer.add(matchResultButton);
+        setActions(matchResultButton, previewAgainButton, matchResultButton);
     }
     
     /**
@@ -1061,7 +1063,96 @@ public class MainGameMenuTable extends VisTable {
     }
 
     private boolean contains(Actor button) {
-        return button.getParent() == mainButtonContainer;
+        return button instanceof VisTextButton && shown.contains((VisTextButton) button, true);
+    }
+
+    // ---------------------------------------------------------------------------- QOL2-U1: the action buttons
+
+    /** the bar's actions in display order, and the one that stays when the bar is short (the rest go to the "..." menu) */
+    private final com.badlogic.gdx.utils.Array<VisTextButton> shown = new com.badlogic.gdx.utils.Array<>();
+    private VisTextButton primaryAction;
+    private boolean overflowed;
+    private final VisTextButton moreButton = new VisTextButton(LanguageModLoader.getValue("topbar_more"));
+
+    /** the bar's actions now: {@code primary} is the one kept when the bar has no room for all of them */
+    private void setActions(VisTextButton primary, VisTextButton... all) {
+        shown.clear();
+        for (VisTextButton b : all) {
+            shown.add(b);
+        }
+        primaryAction = primary;
+        rebuildActions();
+    }
+
+    private void rebuildActions() {
+        mainButtonContainer.clear();
+        if (!overflowed || shown.size <= 1) {
+            for (VisTextButton b : shown) {
+                mainButtonContainer.add(b).growY();
+            }
+        } else if (autoAdvancing) {
+            mainButtonContainer.add(continueToEventButton).growY(); // the Stop of a run stays in reach
+        } else {
+            mainButtonContainer.add(primaryAction).growY();
+            mainButtonContainer.add(moreButton).growY();
+        }
+        invalidateHierarchy();
+    }
+
+    /** whether the bar has no room for all its actions beside the facts, the Find box and the date */
+    boolean needsOverflow() {
+        if (shown.size <= 1 || getWidth() <= 0f) {
+            return false;
+        }
+        float others = getMinWidth() - mainButtonContainer.getMinWidth();
+        float buttons = 0f;
+        for (VisTextButton b : shown) {
+            buttons += b.getPrefWidth() + UiTheme.space("sm");
+        }
+        return others + buttons > getWidth();
+    }
+
+    @Override
+    public void layout() {
+        boolean need = needsOverflow();
+        if (need != overflowed) {
+            overflowed = need;
+            rebuildActions();
+        }
+        super.layout();
+    }
+
+    /** the "..." menu: every action but the primary one */
+    private void showMoreMenu() {
+        com.kotcrab.vis.ui.widget.PopupMenu menu = new com.kotcrab.vis.ui.widget.PopupMenu();
+        for (VisTextButton b : shown) {
+            if (b == primaryAction) {
+                continue;
+            }
+            com.kotcrab.vis.ui.widget.MenuItem item = new com.kotcrab.vis.ui.widget.MenuItem(b.getText().toString());
+            item.setDisabled(b.isDisabled());
+            item.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    runSecondary(b);
+                }
+            });
+            menu.addItem(item);
+        }
+        if (getStage() != null) {
+            com.badlogic.gdx.math.Vector2 at = moreButton.localToStageCoordinates(new com.badlogic.gdx.math.Vector2(0, 0));
+            menu.showMenu(getStage(), at.x, at.y);
+        }
+    }
+
+    private void runSecondary(VisTextButton b) {
+        if (b == continueToEventButton) {
+            if (!busy.busy() && !continueToEventButton.isDisabled() && !continueGameButton.isDisabled()) {
+                startAutoAdvance();
+            }
+        } else if (b == matchPreviewButton || b == previewAgainButton) {
+            matchPreview();
+        }
     }
 
     /**
