@@ -9,17 +9,15 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
-import com.rndmodgames.futtoboru.system.data.RuleEff1Fixture;
 
 /**
  * RULE-EFF1 on the instant result (Classic): pushing a penalty offence from 1893 gives a few more kicks; dangerous play
  * a foul from 1892 a few fewer knocks. The other 1889-1893 laws have nothing to act on there (no appeals, restarts,
- * pitch or ball; a kick is one draw with no rebound): see the era events' notes. Both laws still wait in staging (D42):
- * driven here by core plus {@link RuleEff1Fixture}; the shipped core leaves them off.
+ * pitch or ball; a kick is one draw with no rebound): see the era events' notes. Driven by the shipped core.
  */
 class RuleEff1InstantTest {
 
-    private static final EraProfile ERA = RuleEff1Fixture.profile();
+    private static final EraProfile ERA = EraProfile.loadDefault();
 
     private static EraProfile.Resolved at(int y, int m, int d) {
         return ERA.at(LocalDate.of(y, m, d), null, "football-league");
@@ -33,15 +31,16 @@ class RuleEff1InstantTest {
         assertEquals(PenaltyKicks.AWARD_PER_HALF * (1 + PenaltyKicks.PUSHING_SHARE), after, 1e-12);
         assertTrue(after > before);
         assertEquals(PenaltyKicks.AWARD_PER_HALF, PenaltyKicks.awardPerHalf(null, null), 1e-12);
-        assertEquals(PenaltyKicks.AWARD_PER_HALF, PenaltyKicks.awardPerHalf(LocalDate.of(1893, 9, 1), "football-league"),
-                1e-12, "shipped core: not yet promoted");
+        assertEquals(PenaltyKicks.AWARD_PER_HALF * (1 + PenaltyKicks.PUSHING_SHARE),
+                PenaltyKicks.awardPerHalf(LocalDate.of(1893, 9, 1), "football-league"), 1e-12, "shipped core: on");
     }
 
     @Test
     void dangerousPlayCutsKnocksFrom1892() {
         assertEquals(1.0, MatchInjuries.lawKnockFactor(at(1892, 8, 31)), 1e-12);
         assertEquals(MatchInjuries.DANGEROUS_PLAY_KNOCK_FACTOR, MatchInjuries.lawKnockFactor(at(1892, 9, 1)), 1e-12);
-        assertEquals(1.0, MatchInjuries.lawKnockFactor(LocalDate.of(1892, 9, 1)), 1e-12, "shipped core: not yet");
+        assertEquals(MatchInjuries.DANGEROUS_PLAY_KNOCK_FACTOR, MatchInjuries.lawKnockFactor(LocalDate.of(1892, 9, 1)),
+                1e-12, "shipped core: on");
         assertEquals(1.0, MatchInjuries.lawKnockFactor((LocalDate) null), 1e-12);
         assertTrue(MatchInjuries.DANGEROUS_PLAY_KNOCK_FACTOR < 1);
     }

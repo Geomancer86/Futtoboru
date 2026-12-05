@@ -59,7 +59,8 @@ class EraEventSchedulerTests extends BaseTest {
             world.engine.continueGame();
         }
         // 1 June: league-1891-fourteen-clubs; 2 June: the two IFAB laws
-        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen"),
+        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen",
+                "ifab-1891-penalty-area-markings"),
                 ids(world.game));
         Message penalty = era(world.game).get(1);
         assertEquals(MessageCategory.AUTHORITY, penalty.getCategory());
