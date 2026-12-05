@@ -356,6 +356,29 @@ public class ReElectionManager {
         return standing >= FIRST_ONLY_STANDING && dice.nextDouble() < FIRST_ONLY_CHANCE;
     }
 
+    /**
+     * FIX-SOAK3: from 1889-90 the League closes before the Cup final (and a drawn final's replay comes later still), so
+     * the holder may be unknown when the vote opens. At the meeting (which waits for the Cup, {@link #waitsForCup}) a
+     * holder among the retiring clubs is excused as {@link #excusedCupHolder} would have done; nobody takes its turn.
+     */
+    private void settleCupHolder(League league, CompetitionEdition season, ReElection vote) {
+        if (vote.getCupHolderExcusedId() != null || season.getStartDate() == null || vote.getRetiringIds().isEmpty()) {
+            return;
+        }
+        int startYear = season.getStartDate().getYear();
+        Divisions split = divisions.apply(league, AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate());
+        if (split == null || !split.cupHolderExempt()) {
+            return;
+        }
+        Long holder = cupHolder.apply(startYear);
+        if (holder == null || !vote.getRetiringIds().remove(holder)) {
+            return;
+        }
+        vote.setCupHolderExcusedId(holder);
+        vote.setPlaces(Math.max(0, vote.getPlaces() - 1));
+        Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": the Cup holder is excused at the meeting");
+    }
+
     /** LG-1892b: the Cup holder when it is among the bottom {@code retiring} clubs, else null. */
     private Long excusedCupHolder(List<Club> standings, int retiring, int startYear) {
         Long holder = cupHolder.apply(startYear);
@@ -466,6 +489,39 @@ public class ReElectionManager {
         }
         ReElection v = same.getReElection();
         return v != null && v.getMeeting() != null && !now.toLocalDate().isAfter(v.getMeeting().toLocalDate());
+    }
+
+    /**
+     * FIX-SOAK3: an English league's annual meeting waits while the same season's FA Cup is undecided (from 1889-90
+     * the League closes on 22 Mar and the final is a week later: a drawn final's replay fell after a meeting held
+     * seven days after the last League match). Never more than {@link #MAX_WAIT_DAYS} past the meeting day.
+     */
+    boolean waitsForCup(League league, CompetitionEdition season, LocalDateTime now) {
+        LocalDateTime meeting = season.getReElection().getMeeting();
+        if (meeting != null && now.isAfter(meeting.plusDays(MAX_WAIT_DAYS))) {
+            return false;
+        }
+        return cupUndecided(save(), league, season);
+    }
+
+    /** @return true when the FA Cup edition of the season's start year has started and has no winner yet */
+    static boolean cupUndecided(SaveGame save, League league, CompetitionEdition season) {
+        if (save == null || save.getAllCups() == null || season == null || season.getStartDate() == null
+                || (league.getCountryDataId() != null && !"england".equals(league.getCountryDataId()))) {
+            return false;
+        }
+        int year = season.getStartDate().getYear();
+        for (com.rndmodgames.futtoboru.data.Competition cup : save.getAllCups()) {
+            if (cup == null || !"fa-cup".equals(cup.getDataId()) || cup.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : cup.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year) {
+                    return e.getChampionsId() == null;
+                }
+            }
+        }
+        return false;
     }
 
     private static CompetitionEdition editionStarting(League league, int year) {
@@ -661,8 +717,11 @@ public class ReElectionManager {
                 if (waitsForEarlierMeeting(league, season, now)) {
                     continue; // ALL-01c: the Alliance meets after the League
                 }
-                if (now.toLocalDate().isAfter(season.getReElection().getMeeting().toLocalDate())
-                        && earlierLeague(rules.apply(league)) != null) {
+                if (waitsForCup(league, season, now)) {
+                    continue; // FIX-SOAK3: the meeting is held once the season's Cup is decided
+                }
+                // held after its day (it waited for the earlier league or the Cup): held on the day it met
+                if (now.toLocalDate().isAfter(season.getReElection().getMeeting().toLocalDate())) {
                     season.getReElection().setMeeting(now.toLocalDate().atStartOfDay()); // held on the day it met
                 }
                 hold(league, season, now);
@@ -695,6 +754,7 @@ public class ReElectionManager {
 
     void hold(League league, CompetitionEdition season, LocalDateTime now) {
         ReElection vote = season.getReElection();
+        settleCupHolder(league, season, vote); // FIX-SOAK3
         settleCandidates(league, season, vote); // ALL-01c
         List<Long> candidates = vote.candidates();
         Map<Long, Club> clubs = new LinkedHashMap<>();

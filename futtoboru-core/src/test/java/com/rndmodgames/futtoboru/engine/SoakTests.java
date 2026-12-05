@@ -146,10 +146,33 @@ class SoakTests extends BaseTest {
             }
             String where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
             checkSeason(where, game, season - 1);
+            // FIX-SOAK3: money is judged on a fixed day of the season, the last Sunday before the world's rollover day
+            // (1 May): the end of April's last gate week, before Monday's wages, as every check before START-89 fell.
+            // From 1889-90 the League closes on 22 Mar, and a check in its closing week missed April's gates (seed
+            // 100809: 18 of 35 in debt on 30 Mar 1890); on a weekday the clubs near nothing dip under it by the wage
+            // bill (100809, 1889: 14 on Sunday 28 Apr, 18 on Monday 29 Apr)
+            java.time.LocalDate moneyDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                    .forSeason(finishedSeasonStartYear(game, season - 1)).rolloverDay().minusDays(1)
+                    .with(java.time.temporal.TemporalAdjusters.previousOrSame(java.time.DayOfWeek.SUNDAY));
+            for (int extra = 0; extra < 60 && game.getGameDate().toLocalDate().isBefore(moneyDay); extra++) {
+                NewGameFixture.play(app, game, 1, true);
+            }
+            where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
             checkMoney(where, game);
             checkSolvency(where, game);
             checkSaveRoundTrip(where, game);
         }
+    }
+
+    /** FIX-SOAK3: the start year of the season whose editions {@code index} just finished (the first league's) */
+    static int finishedSeasonStartYear(SaveGame game, int index) {
+        for (League league : game.getMainAuthority().getLeagues()) {
+            if (league != null && league.getEditions().size() > index
+                    && league.getEditions().get(index).getStartDate() != null) {
+                return league.getEditions().get(index).getStartDate().getYear();
+            }
+        }
+        return game.getGameDate().getYear() - 1;
     }
 
     /** @return true when no running league's edition {@code index} (started, not lapsed) still lacks its final table */

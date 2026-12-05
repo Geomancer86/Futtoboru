@@ -238,6 +238,24 @@ class SecondDivisionBallotTests extends BaseTest {
     }
 
     @Test
+    void aFinalPlayedAfterTheLeagueClosesStillExcusesTheTrueHolderAtTheMeeting() {
+        // FIX-SOAK3: the vote opens before the Cup final; the holder is known only by the meeting
+        build(2, 10, new Divisions(12, true), null);
+        Long[] holder = { null };
+        rm().setCupHolder(year -> year == 1891 ? holder[0] : null);
+        ReElection vote = open();
+        assertNull(vote.getCupHolderExcusedId(), "no holder yet when the League closes");
+        assertEquals(4, vote.getRetiringIds().size());
+        assertEquals(6, vote.getPlaces());
+        holder[0] = world.club(12).getId(); // 13th of 14 wins the final (or its replay) after the League closed
+        meet(vote);
+        assertEquals(holder[0], vote.getCupHolderExcusedId());
+        assertEquals(List.of(world.club(10).getId(), world.club(11).getId(), world.club(13).getId()),
+                vote.getRetiringIds(), "the other three retire; the 10th does not take its turn");
+        assertTrue(world.league.getLeagueClubs().contains(world.club(12)), "the holder sits on");
+    }
+
+    @Test
     void theCupHolderIsTheFaCupEditionsChampions() {
         build(1, 0, null, null);
         Competition cup = new Competition();
