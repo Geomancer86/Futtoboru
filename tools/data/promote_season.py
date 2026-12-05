@@ -332,7 +332,7 @@ def _generate(core: Path, season: str, added: set, res: Result) -> None:
                 p["generated"] = True
                 p["notes"] = (p.get("notes", "") + " " + gen_fill.BIRTH_NOTE).strip()
                 res.generated["births"] += 1
-        need = gen_fill.topup_count(len(sourced))
+        need = gen_fill.topup_count(len(sq.get("players") or []))  # GEN-WAR2: staged generated men count too
         crec = clubs.get(sq.get("club")) or {}
         country = crec.get("country", "england")
         try:
