@@ -118,6 +118,34 @@ def test_the_1905_pack_starts_with_two_divisions_of_twenty_and_1899_1905_as_hist
         assert all(r.get("date") for r in results), s
 
 
+def test_the_1919_pack_starts_with_two_divisions_of_twentytwo_and_1906_19_as_history():
+    """PACK-19: season-1919-20 holds 22 + 22 League clubs that each field eleven; 1906-07..1914-15 ride along with
+    their real results, the wartime 1915-19 seasons as history records only (no League results, never startable)."""
+    pack = validate.DEFAULT_ROOT / "season-1919-20"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1919-20"]
+    assert manifest["seasons"] == [f"{y}-{(y + 1) % 100:02d}" for y in range(1906, 1920)]
+    rec = json.loads((pack / "seasons/1919-20/season.json").read_text(encoding="utf-8"))
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+    assert sizes["football-league"] == 22 and sizes["football-league-second"] == 22
+    squads = json.loads((pack / "seasons/1919-20/squads.json").read_text(encoding="utf-8"))
+    on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
+    assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
+    for s in manifest["seasons"]:
+        path = pack / f"seasons/{s}/results.json"
+        if "1915" <= s < "1919":
+            assert not path.exists(), s
+            continue
+        results = json.loads(path.read_text(encoding="utf-8"))
+        assert {r["edition"] for r in results} >= {f"football-league-{s}", f"football-league-second-{s}"}, s
+        assert all(r.get("date") for r in results), s
+    # Port Vale took over Leeds City's fixtures and record in October 1919 (TAKEOVER)
+    second = [r for r in json.loads((pack / "seasons/1919-20/results.json").read_text(encoding="utf-8"))
+              if r["edition"] == "football-league-second-1919-20"]
+    assert len(second) == 462 and not any("leeds-city" in (r["home"], r["away"]) for r in second)
+    assert sum("burslem-port-vale" in (r["home"], r["away"]) for r in second) == 42
+
+
 def test_date_placeholders_take_the_earliest_saturday_neither_club_plays():
     """PACK-05: PACK-92b's rule, in file order; a match dated here counts for the next one."""
     import date_placeholders as dp

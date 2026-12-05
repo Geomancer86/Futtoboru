@@ -14,79 +14,234 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1919-09-06,newcastle-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-09-06,newton-heath,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-09-06,sheffield-united,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1919-09-06,blackburn-rovers,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-06,bradford-city,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-06,burnley,liverpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-06,middlesbrough,notts-county,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-06,oldham-athletic,preston-north-end,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-06,sheffield-wednesday,west-bromwich-albion,0,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-09-08,ardwick,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-09-08,derby-county,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-09-08,royal-arsenal,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-09-08,sheffield-wednesday,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1919-09-08,middlesbrough,burnley,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-08,notts-county,blackburn-rovers,5,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-08,preston-north-end,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-08,sheffield-united,bradford-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-08,sunderland,everton,2,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-08,west-bromwich-albion,bradford-park-avenue,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,newcastle-united,burnley,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,notts-county,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,oldham-athletic,everton,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,preston-north-end,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,sheffield-united,liverpool,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,sheffield-wednesday,bradford-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,sunderland,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-09,west-bromwich-albion,middlesbrough,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-09-10,sunderland,chelsea,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
+1919-09-10,notts-county,derby-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-10,oldham-athletic,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-10,preston-north-end,bradford-park-avenue,0,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-10,sheffield-united,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-10,sheffield-wednesday,burnley,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-10,west-bromwich-albion,bradford-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,notts-county,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,oldham-athletic,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,preston-north-end,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,sheffield-united,bolton-wanderers,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,sheffield-wednesday,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,sunderland,bradford-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-11,west-bromwich-albion,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,oldham-athletic,middlesbrough,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,preston-north-end,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,sheffield-united,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,sheffield-wednesday,bolton-wanderers,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,sunderland,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-12,west-bromwich-albion,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-09-13,ardwick,bolton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-09-13,chelsea,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-09-13,liverpool,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-09-13,preston-north-end,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-09-13,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-09-13,blackburn-rovers,bradford-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-13,bradford-park-avenue,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-13,derby-county,everton,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-13,middlesbrough,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-13,notts-county,sheffield-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-13,west-bromwich-albion,sheffield-wednesday,1,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-15,preston-north-end,middlesbrough,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-15,sheffield-united,burnley,1,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-15,sheffield-wednesday,bradford-park-avenue,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-15,sunderland,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-15,west-bromwich-albion,blackburn-rovers,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-16,preston-north-end,newcastle-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-16,sheffield-united,middlesbrough,5,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-16,sheffield-wednesday,everton,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-16,sunderland,burnley,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-16,west-bromwich-albion,bolton-wanderers,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-17,sheffield-wednesday,liverpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-17,sunderland,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-17,west-bromwich-albion,burnley,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-18,sheffield-wednesday,middlesbrough,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-18,sunderland,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-18,west-bromwich-albion,everton,4,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-19,sheffield-wednesday,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-19,sunderland,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-19,west-bromwich-albion,notts-county,8,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-09-20,aston-villa,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-09-20,bolton-wanderers,ardwick,6,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-09-20,newcastle-united,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-09-20,newton-heath,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-09-20,royal-arsenal,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-09-20,blackburn-rovers,bradford-park-avenue,3,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-20,bradford-city,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-20,derby-county,middlesbrough,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-20,everton,notts-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-20,oldham-athletic,sheffield-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-22,sunderland,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-22,west-bromwich-albion,preston-north-end,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-23,west-bromwich-albion,newcastle-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-24,west-bromwich-albion,sheffield-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-09-27,ardwick,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-09-27,blackburn-rovers,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-09-27,bradford-park-avenue,aston-villa,6,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-09-27,chelsea,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-09-27,middlesbrough,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1919-09-27,bolton-wanderers,bradford-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-27,derby-county,liverpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-27,everton,newcastle-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-27,oldham-athletic,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-27,preston-north-end,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-09-27,sunderland,west-bromwich-albion,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-10-04,aston-villa,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-10-04,burnley,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-10-04,newton-heath,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-10-04,notts-county,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-10-04,royal-arsenal,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-10-04,bolton-wanderers,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-04,bradford-city,everton,3,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-04,liverpool,newcastle-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-04,oldham-athletic,sunderland,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-04,preston-north-end,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-04,sheffield-united,west-bromwich-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-10-11,ardwick,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-10-11,chelsea,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-10-11,everton,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-10-11,preston-north-end,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
+1919-10-11,blackburn-rovers,burnley,2,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,bolton-wanderers,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,bradford-city,derby-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,middlesbrough,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,notts-county,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,sheffield-united,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-11,west-bromwich-albion,sunderland,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-10-18,aston-villa,preston-north-end,2,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-10-18,liverpool,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-10-18,newton-heath,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-10-18,royal-arsenal,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-10-18,blackburn-rovers,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,bolton-wanderers,burnley,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,bradford-city,middlesbrough,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,bradford-park-avenue,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,notts-county,sheffield-wednesday,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,oldham-athletic,west-bromwich-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-18,sheffield-united,sunderland,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-10-25,ardwick,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-10-25,bradford-park-avenue,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-10-25,middlesbrough,aston-villa,1,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-10-25,royal-arsenal,bradford-city,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-10-25,sheffield-united,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1919-10-25,blackburn-rovers,everton,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-25,bolton-wanderers,liverpool,0,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-25,burnley,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-25,newcastle-united,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-10-25,preston-north-end,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-11-01,aston-villa,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-11-01,bradford-city,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-11-01,chelsea,bradford-park-avenue,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-11-01,newton-heath,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-11-01,sheffield-wednesday,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1919-11-01,blackburn-rovers,liverpool,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-01,bolton-wanderers,everton,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-01,burnley,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-01,derby-county,notts-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-01,preston-north-end,sunderland,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-01,west-bromwich-albion,oldham-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-11-08,ardwick,blackburn-rovers,8,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-11-08,burnley,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-11-08,preston-north-end,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-11-08,royal-arsenal,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-11-08,bradford-city,liverpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-08,bradford-park-avenue,derby-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-08,everton,middlesbrough,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-08,newcastle-united,oldham-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-08,notts-county,sunderland,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-08,sheffield-wednesday,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-11-10,west-bromwich-albion,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-11-15,aston-villa,west-bromwich-albion,2,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-11-15,blackburn-rovers,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-11-15,bolton-wanderers,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-11-15,chelsea,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-11-15,newton-heath,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1919-11-15,bradford-city,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-15,bradford-park-avenue,everton,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-15,derby-county,oldham-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-15,liverpool,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-15,sheffield-united,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-15,sheffield-wednesday,sunderland,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-11-22,ardwick,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-11-22,middlesbrough,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-11-22,oldham-athletic,newton-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-11-22,royal-arsenal,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-11-22,sheffield-united,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
+1919-11-22,blackburn-rovers,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-22,bolton-wanderers,preston-north-end,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-22,bradford-city,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-22,bradford-park-avenue,liverpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-22,burnley,everton,5,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-11-29,aston-villa,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-11-29,chelsea,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-11-29,derby-county,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-11-29,notts-county,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-11-29,blackburn-rovers,oldham-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-29,bolton-wanderers,newcastle-united,0,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-29,bradford-city,preston-north-end,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-29,bradford-park-avenue,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-29,burnley,sunderland,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-11-29,everton,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-12-06,ardwick,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-12-06,aston-villa,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season https://www.thevillablog.co.uk/results/1919-20/
 1919-12-06,royal-arsenal,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
+1919-12-06,blackburn-rovers,middlesbrough,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,bolton-wanderers,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,bradford-city,oldham-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,bradford-park-avenue,preston-north-end,3,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,burnley,sheffield-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,derby-county,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,everton,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-06,liverpool,sunderland,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-12-13,chelsea,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-12-13,newton-heath,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season https://www.thevillablog.co.uk/results/1919-20/
 1919-12-13,west-bromwich-albion,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1919-12-13,blackburn-rovers,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,bolton-wanderers,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,bradford-city,sheffield-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,bradford-park-avenue,oldham-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,burnley,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,derby-county,sheffield-wednesday,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,everton,sunderland,1,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-13,newcastle-united,liverpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-12-20,aston-villa,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-12-20,newton-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-12-20,royal-arsenal,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1919-12-20,sheffield-united,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1919-12-20,sunderland,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1919-12-20,blackburn-rovers,preston-north-end,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-20,bolton-wanderers,west-bromwich-albion,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-20,bradford-city,notts-county,3,4,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-20,bradford-park-avenue,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-20,derby-county,burnley,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-20,liverpool,everton,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1919-12-25,ardwick,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1919-12-25,aston-villa,chelsea,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season https://www.thevillablog.co.uk/results/1919-20/
 1919-12-25,derby-county,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
@@ -99,6 +254,11 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1919-12-27,newcastle-united,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1919-12-27,oldham-athletic,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1919-12-27,sheffield-wednesday,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1919-12-27,blackburn-rovers,west-bromwich-albion,1,5,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-27,bradford-city,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-27,bradford-park-avenue,notts-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-27,burnley,middlesbrough,5,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1919-12-27,derby-county,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-01-01,ardwick,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-01-01,liverpool,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-01-01,newcastle-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
@@ -106,19 +266,64 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1920-01-03,aston-villa,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-01-03,newton-heath,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-01-03,royal-arsenal,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1920-01-03,blackburn-rovers,sheffield-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,bolton-wanderers,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,bradford-city,sunderland,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,bradford-park-avenue,west-bromwich-albion,0,4,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,everton,derby-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,liverpool,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,middlesbrough,preston-north-end,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-03,newcastle-united,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,blackburn-rovers,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,bolton-wanderers,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,bradford-city,west-bromwich-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,bradford-park-avenue,sunderland,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,burnley,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,everton,oldham-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,liverpool,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-10,newcastle-united,middlesbrough,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-01-17,ardwick,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-01-17,burnley,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-01-17,chelsea,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-01-17,blackburn-rovers,sunderland,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,bolton-wanderers,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,bradford-park-avenue,bradford-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,derby-county,sheffield-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,everton,preston-north-end,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,liverpool,oldham-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,middlesbrough,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-17,notts-county,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-01-24,ardwick,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-01-24,bradford-city,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-01-24,royal-arsenal,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://www.thevillablog.co.uk/results/1919-20/
 1920-01-24,west-bromwich-albion,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-01-24,bolton-wanderers,blackburn-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,bradford-park-avenue,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,burnley,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,derby-county,sunderland,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,liverpool,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,newcastle-united,everton,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-24,sheffield-wednesday,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,bolton-wanderers,sunderland,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,bradford-city,blackburn-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,burnley,bradford-park-avenue,2,6,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,derby-county,west-bromwich-albion,0,4,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,everton,sheffield-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,liverpool,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,newcastle-united,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-01-31,notts-county,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-02-04,chelsea,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-02-07,ardwick,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-02-07,bolton-wanderers,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-02-07,everton,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-02-07,royal-arsenal,oldham-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1920-02-07,sunderland,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-02-07,bradford-park-avenue,blackburn-rovers,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-07,derby-county,bradford-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-07,liverpool,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-07,middlesbrough,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-07,newcastle-united,west-bromwich-albion,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-07,notts-county,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-02-11,aston-villa,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://www.thevillablog.co.uk/results/1919-20/
 1920-02-11,newton-heath,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-02-14,aston-villa,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
@@ -126,21 +331,53 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1920-02-14,chelsea,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-02-14,newton-heath,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-02-14,oldham-athletic,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-02-14,derby-county,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-14,liverpool,bradford-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-14,middlesbrough,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-14,newcastle-united,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-14,notts-county,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-14,sheffield-wednesday,preston-north-end,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-02-18,middlesbrough,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-02-21,royal-arsenal,newton-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-02-21,bradford-park-avenue,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,burnley,blackburn-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,everton,bradford-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,liverpool,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,middlesbrough,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,newcastle-united,sunderland,2,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,oldham-athletic,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-21,sheffield-united,preston-north-end,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-02-25,newton-heath,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-02-28,aston-villa,bradford-city,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-02-28,chelsea,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-02-28,newton-heath,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/ https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-02-28,preston-north-end,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
+1920-02-28,burnley,bolton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-28,derby-county,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-28,everton,west-bromwich-albion,2,5,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-28,middlesbrough,liverpool,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-28,oldham-athletic,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-02-28,sunderland,notts-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-03-06,newton-heath,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-03-06,sheffield-united,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-03-06,burnley,bradford-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,derby-county,bolton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,liverpool,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,middlesbrough,sunderland,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,newcastle-united,bradford-park-avenue,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,preston-north-end,notts-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-06,sheffield-wednesday,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-03-11,blackburn-rovers,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-03-13,ardwick,bradford-park-avenue,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-03-13,bolton-wanderers,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-03-13,everton,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-03-13,notts-county,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-03-13,royal-arsenal,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-03-13,burnley,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-13,middlesbrough,blackburn-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-13,newcastle-united,bradford-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-13,oldham-athletic,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-13,preston-north-end,liverpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-03-17,ardwick,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-03-17,bradford-city,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-03-17,chelsea,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
@@ -149,16 +386,35 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1920-03-20,liverpool,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-03-20,middlesbrough,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1920-03-20,newton-heath,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-03-20,burnley,west-bromwich-albion,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-20,everton,bolton-wanderers,3,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-20,newcastle-united,derby-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-20,notts-county,bradford-park-avenue,0,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-20,sheffield-united,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-20,sunderland,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-03-22,bradford-park-avenue,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-03-27,ardwick,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-03-27,bradford-city,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-03-27,royal-arsenal,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-03-27,everton,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-27,newcastle-united,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-27,notts-county,burnley,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-27,oldham-athletic,bradford-park-avenue,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-27,preston-north-end,derby-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-03-27,sunderland,sheffield-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-04-02,chelsea,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season https://www.thevillablog.co.uk/results/1919-20/
 1920-04-02,newton-heath,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-04-03,aston-villa,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-04-03,burnley,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1920-04-03,chelsea,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-04-03,newton-heath,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
+1920-04-03,everton,bradford-park-avenue,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,middlesbrough,bradford-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,newcastle-united,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,oldham-athletic,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,preston-north-end,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,sheffield-united,derby-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-03,sunderland,sheffield-wednesday,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-04-05,aston-villa,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-04-05,bradford-city,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-04-05,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
@@ -170,16 +426,32 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1920-04-10,bolton-wanderers,newton-heath,3,5,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-04-10,notts-county,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-04-10,royal-arsenal,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-04-10,liverpool,bradford-park-avenue,3,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-10,middlesbrough,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-10,oldham-athletic,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-10,preston-north-end,bradford-city,1,5,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-10,sheffield-united,newcastle-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-10,sheffield-wednesday,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-04-15,blackburn-rovers,aston-villa,5,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-04-17,aston-villa,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://www.thevillablog.co.uk/results/1919-20/
 1920-04-17,chelsea,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-04-17,newcastle-united,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-04-17,newton-heath,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-04-17,preston-north-end,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-04-17,everton,burnley,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-17,liverpool,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-17,middlesbrough,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-17,notts-county,bradford-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-17,sunderland,bradford-park-avenue,2,0,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-04-24,ardwick,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season
 1920-04-24,blackburn-rovers,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-04-24,derby-county,chelsea,5,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-04-24,royal-arsenal,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
+1920-04-24,liverpool,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-24,middlesbrough,bolton-wanderers,1,3,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-24,notts-county,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-24,oldham-athletic,bradford-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1920-04-24,sheffield-united,bradford-park-avenue,2,2,,"SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1920-04-26,aston-villa,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season https://www.thevillablog.co.uk/results/1919-20/
 1920-04-26,chelsea,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
 1920-04-26,newton-heath,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
@@ -189,275 +461,3 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1920-05-01,notts-county,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_United_F.C._season
 1920-05-01,royal-arsenal,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://dailyafc.com/results/1919-20/
 1920-05-01,west-bromwich-albion,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League date:https://en.wikipedia.org/wiki/1919%E2%80%9320_Chelsea_F.C._season
-,blackburn-rovers,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,bradford-city,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,bradford-park-avenue,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,burnley,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,blackburn-rovers,west-bromwich-albion,1,5,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bolton-wanderers,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,everton,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,notts-county,3,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-city,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,preston-north-end,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,bradford-park-avenue,west-bromwich-albion,0,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,bradford-park-avenue,2,6,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,everton,5,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,burnley,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,derby-county,west-bromwich-albion,0,4,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,bradford-city,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,middlesbrough,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,oldham-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,everton,west-bromwich-albion,2,5,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,bradford-city,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,bradford-park-avenue,3,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,liverpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,bradford-city,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,notts-county,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,middlesbrough,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,bradford-city,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,bradford-park-avenue,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,newcastle-united,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,blackburn-rovers,5,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,bradford-city,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,bradford-park-avenue,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,notts-county,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,bradford-city,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,bradford-park-avenue,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,oldham-athletic,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,bradford-city,1,5,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,preston-north-end,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,bradford-park-avenue,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-united,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sheffield-wednesday,west-bromwich-albion,0,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,sunderland,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,bradford-city,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,burnley,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,everton,4,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,notts-county,8,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,sheffield-wednesday,1,3,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League
-,west-bromwich-albion,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League

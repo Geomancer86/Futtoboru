@@ -1,0 +1,105 @@
+[
+  {
+    "id": "history-league-table-1906-07-first",
+    "kind": "other",
+    "date": "1907",
+    "clubs": [
+      "newcastle-united",
+      "bristol-city",
+      "everton",
+      "sheffield-united",
+      "aston-villa",
+      "bolton-wanderers",
+      "royal-arsenal",
+      "newton-heath",
+      "small-heath",
+      "sunderland",
+      "middlesbrough",
+      "blackburn-rovers",
+      "sheffield-wednesday",
+      "preston-north-end",
+      "liverpool",
+      "bury",
+      "ardwick",
+      "notts-county",
+      "derby-county",
+      "stoke"
+    ],
+    "summary": "Final 1906-07 First Division table (position, club, points): 1 newcastle-united 51; 2 bristol-city 48; 3 everton 45; 4 sheffield-united 45; 5 aston-villa 44; 6 bolton-wanderers 44; 7 royal-arsenal 44; 8 newton-heath 42; 9 small-heath 38; 10 sunderland 37; 11 middlesbrough 36; 12 blackburn-rovers 35; 13 sheffield-wednesday 35; 14 preston-north-end 35; 15 liverpool 33; 16 bury 32; 17 ardwick 32; 18 notts-county 31; 19 derby-county 27; 20 stoke 26. Champions: Newcastle United (51; their second title). Relegated: Derby County (19th, 27) and Stoke (20th, 26) per the page; Bristol City (2nd, 48) were the runners-up in their first First Division season.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1906-07_first.csv. Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`, Birmingham `small-heath`."
+  },
+  {
+    "id": "history-league-table-1906-07-second",
+    "kind": "other",
+    "date": "1907",
+    "clubs": [
+      "nottingham-forest",
+      "chelsea",
+      "leicester-fosse",
+      "west-bromwich-albion",
+      "bradford-city",
+      "wolverhampton-wanderers",
+      "burnley",
+      "barnsley",
+      "hull-city",
+      "leeds-city",
+      "grimsby-town",
+      "stockport-county",
+      "blackpool",
+      "gainsborough-trinity",
+      "glossop-north-end",
+      "burslem-port-vale",
+      "clapton-orient",
+      "chesterfield-town",
+      "lincoln-city",
+      "burton-united"
+    ],
+    "summary": "Final 1906-07 Second Division table (position, club, points): 1 nottingham-forest 60; 2 chelsea 57; 3 leicester-fosse 48; 4 west-bromwich-albion 47; 5 bradford-city 47; 6 wolverhampton-wanderers 41; 7 burnley 40; 8 barnsley 38; 9 hull-city 37; 10 leeds-city 36; 11 grimsby-town 35; 12 stockport-county 35; 13 blackpool 33; 14 gainsborough-trinity 33; 15 glossop-north-end 32; 16 burslem-port-vale 31; 17 clapton-orient 30; 18 chesterfield-town 29; 19 lincoln-city 28; 20 burton-united 23. Champions: Nottingham Forest (60; their first Second Division title), promoted with Chelsea (57). Bottom three as printed: Burslem Port Vale (16th, 31 points: \"Resigned\" in the page's result field and `status` relegated; the City Ground list says Fail, replaced by Oldham Athletic), Chesterfield Town (18th, 29; third election, Pass), Lincoln City (19th, 28; fifth election, Pass) and Burton United (20th, 23; third election, Fail, replaced by Fulham). The 1906-07 Wikipedia page lists Port Vale as resigned in one field and relegated in another (conflict, both kept).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1906-07_second.csv. Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`, Birmingham `small-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1906-07",
+    "date": "1907-04-20",
+    "clubs": [
+      "sheffield-wednesday",
+      "everton"
+    ],
+    "summary": "1906-07 FA Cup final: The Wednesday 2-1 Everton (holders), Crystal Palace, Sat 20 April 1907 (84,584). Semi-finals Sat 23 March 1907 (The Wednesday 3-1 Woolwich Arsenal at St Andrew's, Birmingham; Everton 2-1 West Bromwich Albion at Burnden Park, Bolton). Round 1 proper Sat 12 January 1907 (64 clubs, 32 ties), 2 February, 23 February, 9 March.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1907",
+    "kind": "agm",
+    "date": "1907",
+    "clubs": [
+      "burslem-port-vale",
+      "chesterfield-town",
+      "lincoln-city",
+      "burton-united",
+      "oldham-athletic",
+      "fulham"
+    ],
+    "summary": "1907 annual meeting (year only; no day, vote count, venue or proposer printed on any page read). City Ground list of re-elections for 1906-07 (Second Division): Burslem Port Vale 16th (fifth election) Fail, replaced with Oldham Athletic; Chesterfield 18th (third election) Pass; Lincoln City 19th (fifth election) Pass; Burton United 20th (third election) Fail, replaced with Fulham. Wikipedia 1906-07 Football League: Burton United \"failed re-election\"; Port Vale marked both resigned and relegated on the same page. New clubs for 1907-08: Oldham Athletic and Fulham (Wikipedia 1907-08 infobox).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+  }
+]

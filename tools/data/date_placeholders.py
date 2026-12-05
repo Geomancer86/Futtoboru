@@ -53,7 +53,7 @@ def place(rows: list, season: str, lane: str = "PACK-05") -> int:
     return n
 
 
-def run(season: str) -> int:
+def run(season: str, lane: str = "PACK-05") -> int:
     total = 0
     for suffix in ("", "_first", "_second"):
         path = DOCS / f"results_{season}{suffix}.csv"
@@ -62,7 +62,7 @@ def run(season: str) -> int:
         text = path.read_text(encoding="utf-8")
         reader = csv.DictReader(io.StringIO(text))
         rows = list(reader)
-        n = place(rows, season)
+        n = place(rows, season, lane)
         if n:
             rows.sort(key=lambda r: r["date"] or "9999")  # stable: a day's sourced rows keep their order
             out = io.StringIO()
@@ -76,5 +76,11 @@ def run(season: str) -> int:
 
 
 if __name__ == "__main__":
-    for s in sys.argv[1:]:
-        run(s)
+    args = sys.argv[1:]
+    lane = "PACK-05"
+    if "--lane" in args:  # PACK-19: the lane named in the row's note
+        i = args.index("--lane")
+        lane = args[i + 1]
+        del args[i:i + 2]
+    for s in args:
+        run(s, lane)

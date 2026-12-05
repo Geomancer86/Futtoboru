@@ -1,0 +1,169 @@
+{
+  "id": "1911-12",
+  "name": "1911-12 Season",
+  "description": "The 1911-12 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1911-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League",
+    "https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1911-12",
+      "competition": "football-league",
+      "name": "1911-12 Football League First Division",
+      "participants": [
+        "blackburn-rovers",
+        "everton",
+        "newcastle-united",
+        "bolton-wanderers",
+        "sheffield-wednesday",
+        "aston-villa",
+        "middlesbrough",
+        "sunderland",
+        "west-bromwich-albion",
+        "royal-arsenal",
+        "bradford-city",
+        "tottenham-hotspur",
+        "newton-heath",
+        "sheffield-united",
+        "ardwick",
+        "notts-county",
+        "liverpool",
+        "oldham-athletic",
+        "preston-north-end",
+        "bury"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1911-12_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1911-12",
+      "competition": "football-league-second",
+      "name": "1911-12 Football League Second Division",
+      "participants": [
+        "derby-county",
+        "chelsea",
+        "burnley",
+        "clapton-orient",
+        "wolverhampton-wanderers",
+        "barnsley",
+        "hull-city",
+        "fulham",
+        "grimsby-town",
+        "leicester-fosse",
+        "bradford-park-avenue",
+        "small-heath",
+        "bristol-city",
+        "blackpool",
+        "nottingham-forest",
+        "stockport-county",
+        "huddersfield-town",
+        "glossop-north-end",
+        "leeds-city",
+        "gainsborough-trinity"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1911-12_second.csv, checked against the 380 results). Birmingham is `small-heath`, Glossop `glossop-north-end`, Bradford Park Avenue `bradford-park-avenue`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1911-12",
+      "competition": "fa-cup",
+      "name": "1911-12 FA Cup",
+      "participants": [
+        "small-heath",
+        "barnsley",
+        "darlington",
+        "brighton-and-hove-albion",
+        "bury",
+        "millwall-athletic",
+        "liverpool",
+        "leyton",
+        "preston-north-end",
+        "ardwick",
+        "southampton",
+        "coventry-city",
+        "watford",
+        "wolverhampton-wanderers",
+        "nottingham-forest",
+        "bradford-park-avenue",
+        "blackburn-rovers",
+        "norwich-city",
+        "aston-villa",
+        "walsall",
+        "bolton-wanderers",
+        "royal-arsenal",
+        "southport-central",
+        "reading",
+        "crewe-alexandra",
+        "blackpool",
+        "middlesbrough",
+        "sheffield-wednesday",
+        "west-bromwich-albion",
+        "tottenham-hotspur",
+        "sunderland",
+        "plymouth-argyle",
+        "derby-county",
+        "newcastle-united",
+        "lincoln-city",
+        "stockport-county",
+        "luton-town",
+        "notts-county",
+        "swindon-town",
+        "sutton-junction",
+        "queens-park-rangers",
+        "bradford-city",
+        "fulham",
+        "burnley",
+        "brentford",
+        "crystal-palace",
+        "bristol-rovers",
+        "portsmouth",
+        "northampton-town",
+        "bristol-city",
+        "west-ham-united",
+        "gainsborough-trinity",
+        "newton-heath",
+        "huddersfield-town",
+        "leeds-city",
+        "glossop-north-end",
+        "clapton-orient",
+        "everton",
+        "oldham-athletic",
+        "hull-city",
+        "chelsea",
+        "sheffield-united",
+        "croydon-common",
+        "leicester-fosse"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 7,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia 1911-12 FA Cup: \"37 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Stockport County, Watford, Reading, Walsall, Crewe Alexandra, Lincoln City, Southport Central, Croydon Common, Brentford, Darlington and Sutton Junction) and fifteen Southern League sides given byes\"). Exempt count 52 = 37 + 15 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup"
+        ],
+        "notes": "1911-12: two preliminary rounds (Sat 9 and 16 September 1911) and five qualifying rounds (30 Sep, 14 Oct, 4 Nov, 18 Nov and 2 Dec 1911). Round 1 proper Sat 13 January 1912: 37 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Stockport County, Watford, Reading, Walsall, Crewe Alexandra, Lincoln City, Southport Central, Croydon Common, Brentford, Darlington and Sutton Junction) and fifteen Southern League sides given byes to make 64. Replays 16-25 January (a second replay Crewe Alexandra v Blackpool at Hyde Road, 25 January); R2 Sat 3 Feb (replays 7-8 Feb), R3 Sat 24 Feb (replays 28-29 Feb), R4 Sat 9 Mar (replays 13-21 Mar: Barnsley v Bradford City needed three replays), SF Sat 30 Mar (replays Wed 3 April), F Sat 20 Apr 1912 (replay Wed 24 Apr at Bramall Lane)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1911-12.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ]
+}

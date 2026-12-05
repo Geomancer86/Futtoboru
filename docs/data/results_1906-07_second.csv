@@ -6,28 +6,55 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-09-01,grimsby-town,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-09-01,leeds-city,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-09-01,wolverhampton-wanderers,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-09-01,barnsley,blackpool,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-01,burton-united,clapton-orient,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-01,lincoln-city,stockport-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-03,burnley,bradford-city,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-09-03,leicester-fosse,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-09-03,wolverhampton-wanderers,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-09-03,hull-city,burslem-port-vale,4,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-03,stockport-county,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-03,west-bromwich-albion,burton-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-04,hull-city,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-04,lincoln-city,burslem-port-vale,4,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-04,stockport-county,chesterfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-05,lincoln-city,hull-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-05,stockport-county,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-05,west-bromwich-albion,chesterfield-town,5,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-06,west-bromwich-albion,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-07,west-bromwich-albion,clapton-orient,5,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-08,blackpool,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-09-08,glossop-north-end,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-09-08,leicester-fosse,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-09-08,nottingham-forest,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-09-08,stockport-county,gainsborough-trinity,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-09-08,west-bromwich-albion,leeds-city,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
+1906-09-08,barnsley,bradford-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-08,burton-united,chesterfield-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-08,clapton-orient,grimsby-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-08,hull-city,lincoln-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-10,leeds-city,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
+1906-09-10,west-bromwich-albion,hull-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-15,burnley,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-09-15,chelsea,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-09-15,clapton-orient,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-09-15,gainsborough-trinity,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-09-15,leeds-city,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-09-15,wolverhampton-wanderers,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-09-15,barnsley,burslem-port-vale,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-15,burton-united,grimsby-town,2,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-15,chesterfield-town,lincoln-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-15,stockport-county,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-22,bradford-city,wolverhampton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-09-22,glossop-north-end,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-09-22,leicester-fosse,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-09-22,lincoln-city,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-09-22,nottingham-forest,leeds-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-09-22,west-bromwich-albion,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
+1906-09-22,blackpool,burslem-port-vale,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-22,burton-united,hull-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-22,chesterfield-town,clapton-orient,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-22,grimsby-town,stockport-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-09-29,barnsley,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-09-29,burnley,burton-united,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-09-29,chelsea,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
@@ -35,6 +62,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-09-29,lincoln-city,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-09-29,stockport-county,glossop-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-09-29,wolverhampton-wanderers,west-bromwich-albion,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-09-29,bradford-city,burslem-port-vale,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-29,chesterfield-town,grimsby-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-09-29,clapton-orient,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-10-04,nottingham-forest,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-10-06,bradford-city,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-10-06,burton-united,leeds-city,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
@@ -42,6 +72,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-10-06,grimsby-town,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-10-06,leicester-fosse,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-10-06,nottingham-forest,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1906-10-06,barnsley,chesterfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-06,blackpool,clapton-orient,1,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-06,burslem-port-vale,lincoln-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-06,west-bromwich-albion,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-10-13,burnley,burslem-port-vale,6,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-10-13,chelsea,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-10-13,clapton-orient,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
@@ -49,6 +83,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-10-13,glossop-north-end,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-10-13,leeds-city,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-10-13,wolverhampton-wanderers,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-10-13,barnsley,burton-united,6,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-13,blackpool,bradford-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-13,hull-city,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-10-20,blackpool,glossop-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-10-20,burslem-port-vale,leeds-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-10-20,burton-united,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
@@ -56,6 +93,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-10-20,leicester-fosse,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-10-20,lincoln-city,wolverhampton-wanderers,0,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-10-20,nottingham-forest,clapton-orient,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1906-10-20,barnsley,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-20,bradford-city,hull-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-10-24,gainsborough-trinity,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-10-27,chelsea,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-10-27,gainsborough-trinity,nottingham-forest,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
@@ -63,6 +102,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-10-27,leeds-city,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-10-27,stockport-county,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-10-27,wolverhampton-wanderers,burton-united,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-10-27,barnsley,clapton-orient,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-27,blackpool,chesterfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-27,burslem-port-vale,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-10-27,lincoln-city,west-bromwich-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-11-03,burnley,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-11-03,burslem-port-vale,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-11-03,chesterfield-town,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
@@ -71,17 +114,27 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-11-03,lincoln-city,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-11-03,nottingham-forest,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-11-03,west-bromwich-albion,glossop-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
+1906-11-03,blackpool,burton-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-03,bradford-city,clapton-orient,5,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-11-10,barnsley,leeds-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-11-10,chelsea,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1906-11-10,gainsborough-trinity,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-11-10,glossop-north-end,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-11-10,hull-city,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-11-10,wolverhampton-wanderers,burslem-port-vale,6,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-11-10,blackpool,grimsby-town,4,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-10,bradford-city,chesterfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-10,clapton-orient,lincoln-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-11-17,burnley,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-11-17,gainsborough-trinity,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-11-17,leeds-city,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-11-17,leicester-fosse,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-11-17,nottingham-forest,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1906-11-17,barnsley,hull-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-17,bradford-city,burton-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-17,burslem-port-vale,chesterfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-17,clapton-orient,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-17,west-bromwich-albion,lincoln-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-11-24,blackpool,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-11-24,bradford-city,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-11-24,chelsea,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
@@ -89,6 +142,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-11-24,gainsborough-trinity,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-11-24,glossop-north-end,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-11-24,wolverhampton-wanderers,leeds-city,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-11-24,burton-united,stockport-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-24,chesterfield-town,hull-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-11-24,grimsby-town,west-bromwich-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-12-01,barnsley,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-12-01,burnley,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-12-01,burton-united,glossop-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
@@ -96,12 +152,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-12-01,leeds-city,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-12-01,leicester-fosse,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-12-01,nottingham-forest,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1906-12-01,blackpool,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-01,burslem-port-vale,grimsby-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-01,stockport-county,lincoln-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-12-05,blackpool,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-12-08,gainsborough-trinity,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-12-08,leicester-fosse,chesterfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-12-08,stockport-county,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-12-08,west-bromwich-albion,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-12-08,wolverhampton-wanderers,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-12-08,barnsley,lincoln-city,6,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-08,bradford-city,blackpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-08,burslem-port-vale,burton-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-08,grimsby-town,clapton-orient,1,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-12-15,barnsley,gainsborough-trinity,6,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-12-15,burnley,hull-city,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-12-15,burslem-port-vale,glossop-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
@@ -109,12 +172,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-12-15,leeds-city,stockport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-12-15,nottingham-forest,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-12-15,wolverhampton-wanderers,chesterfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1906-12-15,blackpool,lincoln-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-15,bradford-city,grimsby-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-15,burton-united,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-12-22,chesterfield-town,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-12-22,clapton-orient,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1906-12-22,gainsborough-trinity,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1906-12-22,glossop-north-end,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-12-22,hull-city,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1906-12-22,leicester-fosse,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
+1906-12-22,barnsley,stockport-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-22,blackpool,west-bromwich-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-22,burslem-port-vale,bradford-city,2,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-22,grimsby-town,burton-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1906-12-25,barnsley,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1906-12-25,burnley,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1906-12-25,gainsborough-trinity,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
@@ -132,6 +202,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-12-29,leicester-fosse,burslem-port-vale,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1906-12-29,nottingham-forest,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1906-12-29,west-bromwich-albion,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
+1906-12-29,blackpool,barnsley,2,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-29,burton-united,lincoln-city,3,4,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1906-12-29,stockport-county,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-01-01,blackpool,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-01-01,bradford-city,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-01-01,glossop-north-end,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
@@ -142,27 +215,52 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-01-05,gainsborough-trinity,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-01-05,leeds-city,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-01-05,wolverhampton-wanderers,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-01-05,bradford-city,barnsley,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-05,chesterfield-town,burton-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-05,grimsby-town,hull-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-05,lincoln-city,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,barnsley,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,blackpool,stockport-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,bradford-city,lincoln-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,burslem-port-vale,clapton-orient,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,grimsby-town,chesterfield-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-12,hull-city,burton-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-01-19,blackpool,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1907-01-19,glossop-north-end,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-01-19,hull-city,gainsborough-trinity,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-01-19,leicester-fosse,leeds-city,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-01-19,nottingham-forest,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1907-01-19,bradford-city,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-19,burslem-port-vale,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-19,chesterfield-town,west-bromwich-albion,2,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-19,grimsby-town,lincoln-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-01-26,barnsley,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-01-26,burnley,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-01-26,chelsea,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-01-26,gainsborough-trinity,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-01-26,leeds-city,nottingham-forest,1,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-01-26,wolverhampton-wanderers,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-01-26,burslem-port-vale,blackpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-26,chesterfield-town,stockport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-26,clapton-orient,burton-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-01-26,hull-city,grimsby-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-02-02,burton-united,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-02-02,glossop-north-end,stockport-county,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-02-02,leeds-city,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-02-02,leicester-fosse,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
+1907-02-02,bradford-city,west-bromwich-albion,4,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-02,chesterfield-town,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-02,clapton-orient,burslem-port-vale,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-02,lincoln-city,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-02-09,burnley,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-02-09,chelsea,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-02-09,gainsborough-trinity,bradford-city,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-02-09,hull-city,glossop-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-02-09,leeds-city,burton-united,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-02-09,wolverhampton-wanderers,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-02-09,burslem-port-vale,stockport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-09,chesterfield-town,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-09,clapton-orient,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-02-12,glossop-north-end,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-02-16,burslem-port-vale,burnley,4,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-02-16,chesterfield-town,glossop-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
@@ -171,6 +269,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-02-16,lincoln-city,chelsea,0,5,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-02-16,nottingham-forest,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1907-02-16,west-bromwich-albion,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
+1907-02-16,burton-united,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-16,hull-city,blackpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-16,stockport-county,bradford-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-02-23,burnley,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-02-23,chelsea,burton-united,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-02-23,clapton-orient,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
@@ -178,11 +279,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-02-23,glossop-north-end,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-02-23,leeds-city,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-02-23,wolverhampton-wanderers,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-02-23,grimsby-town,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-02-23,hull-city,bradford-city,0,3,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-03-02,bradford-city,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-03-02,burnley,leeds-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-03-02,burton-united,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1907-03-02,grimsby-town,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-03-02,nottingham-forest,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1907-03-02,burslem-port-vale,west-bromwich-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-02,clapton-orient,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-02,hull-city,barnsley,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-02,lincoln-city,chesterfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-03-04,chelsea,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-03-09,chelsea,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-03-09,gainsborough-trinity,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
@@ -190,17 +297,28 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-03-09,leeds-city,chesterfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-03-09,stockport-county,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-03-09,wolverhampton-wanderers,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-03-09,burton-united,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-09,clapton-orient,bradford-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-09,west-bromwich-albion,barnsley,3,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-03-16,burnley,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-03-16,burslem-port-vale,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1907-03-16,burton-united,gainsborough-trinity,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-03-16,leeds-city,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-03-16,leicester-fosse,glossop-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-03-16,nottingham-forest,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1907-03-16,chesterfield-town,bradford-city,3,4,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-16,clapton-orient,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-16,grimsby-town,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-03-19,bradford-city,chelsea,6,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
 1907-03-23,blackpool,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-03-23,chelsea,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-03-23,glossop-north-end,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-03-23,wolverhampton-wanderers,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-03-23,burton-united,bradford-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-23,chesterfield-town,burslem-port-vale,4,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-23,hull-city,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-23,lincoln-city,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-23,stockport-county,grimsby-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-03-29,blackpool,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-03-29,burton-united,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-03-29,chelsea,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html
@@ -214,6 +332,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-03-30,leicester-fosse,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-03-30,lincoln-city,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-03-30,nottingham-forest,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1907-03-30,hull-city,chesterfield-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-30,stockport-county,burton-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-03-30,west-bromwich-albion,grimsby-town,6,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-04-01,burton-united,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-04-01,clapton-orient,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-04-01,grimsby-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
@@ -227,12 +348,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-04-06,glossop-north-end,burton-united,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-04-06,west-bromwich-albion,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-04-06,wolverhampton-wanderers,barnsley,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
+1907-04-06,grimsby-town,burslem-port-vale,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-06,lincoln-city,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-06,stockport-county,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-04-13,burnley,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-04-13,chelsea,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
 1907-04-13,chesterfield-town,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
 1907-04-13,grimsby-town,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-04-13,leeds-city,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-04-13,nottingham-forest,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
+1907-04-13,burton-united,burslem-port-vale,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-13,lincoln-city,bradford-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-04-16,glossop-north-end,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-04-18,barnsley,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-04-20,chesterfield-town,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Wolves.html
@@ -242,140 +368,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1907-04-20,hull-city,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html
 1907-04-20,leicester-fosse,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-04-20,stockport-county,leeds-city,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
+1907-04-20,grimsby-town,bradford-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-20,lincoln-city,burton-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-20,west-bromwich-albion,blackpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1907-04-24,nottingham-forest,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NottinghamForest.html
 1907-04-27,burnley,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Glossop.html
 1907-04-27,chelsea,gainsborough-trinity,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Gainsborough.html
 1907-04-27,leeds-city,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeedsCity.html
 1907-04-27,lincoln-city,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.LeicesterFosse.html
-,barnsley,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,bradford-city,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,burton-united,6,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,chesterfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,hull-city,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,lincoln-city,6,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,barnsley,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,barnsley,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,burton-united,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,clapton-orient,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,blackpool,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,burton-united,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,chesterfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,clapton-orient,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,bradford-city,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,bradford-city,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,burton-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,chesterfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burslem-port-vale,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,lincoln-city,3,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,burton-united,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,bradford-city,3,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,chesterfield-town,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,burton-united,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,chesterfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,clapton-orient,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,bradford-city,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,burton-united,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,clapton-orient,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,hull-city,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,grimsby-town,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,bradford-city,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,burslem-port-vale,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,burton-united,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,chesterfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,hull-city,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,bradford-city,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,chesterfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,lincoln-city,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,bradford-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,chesterfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,stockport-county,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,burton-united,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,chesterfield-town,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,clapton-orient,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,grimsby-town,6,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
-,west-bromwich-albion,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1907-04-27,clapton-orient,chesterfield-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-27,stockport-county,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1907-04-27,west-bromwich-albion,bradford-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "history-wartime-table-1917-18-lancashire-principal",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "stoke",
+      "liverpool",
+      "everton",
+      "ardwick",
+      "stockport-county",
+      "rochdale",
+      "bolton-wanderers",
+      "newton-heath",
+      "oldham-athletic",
+      "preston-north-end",
+      "burslem-port-vale",
+      "blackpool",
+      "southport-central",
+      "bury",
+      "burnley",
+      "blackburn-rovers"
+    ],
+    "summary": "Football League Lancashire Section, Principal Tournament 1917-18, final table as printed (position, club, played, points): 1 stoke 30 48; 2 liverpool 30 48; 3 everton 30 44; 4 ardwick 30 38; 5 stockport-county 30 37; 6 rochdale 30 37; 7 bolton-wanderers 30 30; 8 newton-heath 30 30; 9 oldham-athletic 30 28; 10 preston-north-end 30 27; 11 burslem-port-vale 30 26; 12 blackpool 30 25; 13 southport-central 30 22; 14 bury 30 21; 15 burnley 30 14; 16 blackburn-rovers 30 5. First stoke.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-midland-principal",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "leeds-city",
+      "sheffield-united",
+      "small-heath",
+      "hull-city",
+      "nottingham-forest",
+      "bradford-park-avenue",
+      "leicester-fosse",
+      "huddersfield-town",
+      "rotherham-county",
+      "notts-county",
+      "sheffield-wednesday",
+      "grimsby-town",
+      "bradford-city",
+      "lincoln-city",
+      "barnsley"
+    ],
+    "summary": "Football League Midland Section, Principal Tournament 1917-18, final table as printed (position, club, played, points): 1 leeds-city 28 47; 2 sheffield-united 28 41; 3 small-heath 28 34; 4 hull-city 28 34; 5 nottingham-forest 28 30; 6 bradford-park-avenue 28 30; 7 leicester-fosse 28 29; 8 huddersfield-town 28 26; 9 rotherham-county 28 25; 10 notts-county 28 23; 11 sheffield-wednesday 28 23; 12 grimsby-town 28 21; 13 bradford-city 28 20; 14 lincoln-city 28 19; 15 barnsley 28 18. First leeds-city.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-london-principal",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "chelsea",
+      "west-ham-united",
+      "fulham",
+      "tottenham-hotspur",
+      "royal-arsenal",
+      "brentford",
+      "crystal-palace",
+      "queens-park-rangers",
+      "millwall-athletic",
+      "clapton-orient"
+    ],
+    "summary": "London Combination, Principal Tournament 1917-18, final table as printed (position, club, played, points): 1 chelsea 36 50; 2 west-ham-united 36 49; 3 fulham 36 47; 4 tottenham-hotspur 36 46; 5 royal-arsenal 36 37; 6 brentford 36 35; 7 crystal-palace 36 30; 8 queens-park-rangers 36 30; 9 millwall-athletic 36 28; 10 clapton-orient 36 8. First chelsea.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-lancashire-subsidiary-a",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "liverpool",
+      "everton",
+      "stockport-county",
+      "southport-central"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group A 1917-18, final table as printed (position, club, played, points): 1 liverpool 6 10; 2 everton 6 10; 3 stockport-county 6 4; 4 southport-central 6 0. First liverpool.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-lancashire-subsidiary-b",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "ardwick",
+      "newton-heath",
+      "stoke",
+      "burslem-port-vale"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group B 1917-18, final table as printed (position, club, played, points): 1 ardwick 6 9; 2 newton-heath 6 7; 3 stoke 6 6; 4 burslem-port-vale 6 2. First ardwick.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-lancashire-subsidiary-c",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "preston-north-end",
+      "blackpool",
+      "burnley",
+      "blackburn-rovers"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group C 1917-18, final table as printed (position, club, played, points): 1 preston-north-end 6 9; 2 blackpool 6 8; 3 burnley 6 5; 4 blackburn-rovers 6 2. First preston-north-end.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-lancashire-subsidiary-d",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "bolton-wanderers",
+      "oldham-athletic",
+      "rochdale",
+      "bury"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group D 1917-18, final table as printed (position, club, played, points): 1 bolton-wanderers 6 7; 2 oldham-athletic 6 7; 3 rochdale 6 6; 4 bury 6 4. First bolton-wanderers.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-midland-subsidiary-a",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "grimsby-town",
+      "hull-city",
+      "lincoln-city",
+      "gainsborough-trinity"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group A 1917-18, final table as printed (position, club, played, points): 1 grimsby-town 6 9; 2 hull-city 6 8; 3 lincoln-city 6 7; 4 gainsborough-trinity 6 0. First grimsby-town.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-midland-subsidiary-b",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "notts-county",
+      "small-heath",
+      "leicester-fosse",
+      "nottingham-forest"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group B 1917-18, final table as printed (position, club, played, points): 1 notts-county 6 8; 2 small-heath 6 6; 3 leicester-fosse 6 5; 4 nottingham-forest 6 5. First notts-county.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-midland-subsidiary-c",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "sheffield-wednesday",
+      "barnsley",
+      "sheffield-united",
+      "rotherham-county"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group C 1917-18, final table as printed (position, club, played, points): 1 sheffield-wednesday 6 8; 2 barnsley 6 7; 3 sheffield-united 6 5; 4 rotherham-county 6 4. First sheffield-wednesday.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-midland-subsidiary-d",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "leeds-city",
+      "huddersfield-town",
+      "bradford-city",
+      "bradford-park-avenue"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group D 1917-18, final table as printed (position, club, played, points): 1 leeds-city 6 8; 2 huddersfield-town 6 7; 3 bradford-city 6 6; 4 bradford-park-avenue 6 3. First leeds-city.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1917-18-scottish-league",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "rangers",
+      "celtic",
+      "kilmarnock",
+      "greenock-morton",
+      "motherwell",
+      "partick-thistle",
+      "dumbarton",
+      "queens-park",
+      "clydebank",
+      "heart-of-midlothian",
+      "st-mirren",
+      "hamilton-academical",
+      "third-lanark",
+      "falkirk",
+      "airdrieonians",
+      "hibernian",
+      "clyde",
+      "ayr-united"
+    ],
+    "summary": "Scottish League Division One 1917-18, final table as printed (position, club, played, points): 1 rangers 34 56; 2 celtic 34 55; 3 kilmarnock 34 43; 4 greenock-morton 34 43; 5 motherwell 34 41; 6 partick-thistle 34 40; 7 dumbarton 34 34; 8 queens-park 34 34; 9 clydebank 34 33; 10 heart-of-midlothian 34 32; 11 st-mirren 34 29; 12 hamilton-academical 34 28; 13 third-lanark 34 27; 14 falkirk 34 27; 15 airdrieonians 34 26; 16 hibernian 34 25; 17 clyde 34 20; 18 ayr-united 34 19. First rangers.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day. Played and points computed from W D L (the page prints neither)."
+  },
+  {
+    "id": "history-wartime-table-1917-18-belfast-district",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "linfield",
+      "glentoran",
+      "distillery",
+      "belfast-united",
+      "cliftonville",
+      "glenavon"
+    ],
+    "summary": "Belfast and District League 1917-18, final table as printed (position, club, played, points): 1 linfield 10 18; 2 glentoran 10 16; 3 distillery 10 10; 4 belfast-united 10 6; 5 cliftonville 10 6; 6 glenavon 10 4. First linfield.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1917-18.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-championship-final-1917-18",
+    "kind": "other",
+    "date": "1918",
+    "clubs": [
+      "leeds-city",
+      "stoke"
+    ],
+    "summary": "Championship Final 1917-18 between the Midland Section champions Leeds City and the Lancashire Section champions Stoke, printed by RSSSF as \"Leeds City 2-0 0-1 Stoke\" (two legs; which ground hosted which leg is not printed); Wikipedia: Leeds won 2-1 on aggregate.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html",
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_in_English_football"
+    ],
+    "notes": "Reference only (D17). No dates, venues or crowds printed. Year only."
+  }
+]
