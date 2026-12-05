@@ -665,7 +665,7 @@
     },
     "confidence": "verified",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -813,7 +813,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]

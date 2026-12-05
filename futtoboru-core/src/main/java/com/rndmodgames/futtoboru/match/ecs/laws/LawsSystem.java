@@ -98,6 +98,9 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private final RandomSource discipline;
     /** CAL-E: whether a zone foul is punished with a penalty kick ({@link LawsParams#penaltyAwardShare}). */
     private final RandomSource penaltyAward;
+    /** RULE-EFF2: whether the referee plays the advantage (1903+); null before, so no fork is made or read. */
+    private final RandomSource advantageRandom;
+    private long advantagesPlayed;
     private final Adjudicator adjudicator;
     private final Adjudicator.Noise offsideNoise;
     private final Adjudicator.Noise foulNoise;
@@ -144,6 +147,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.appealRandom = world.random().fork("laws:appeal");
         this.discipline = world.random().fork("laws:discipline");
         this.penaltyAward = world.random().fork("laws:penalty-award");
+        this.advantageRandom = rules.advantage() ? world.random().fork("laws:advantage") : null;
         this.adjudicator = new Adjudicator(world.random().fork("officials:noise"));
         adjudicator.setLinesmen(lp.linesmanLeanFactor, lp.flagTrust); // ENG-LINESMEN: 1891+ flags
         adjudicator.setFullControl(rules.refereeFullControl()); // ERA-94: 1895+ no appeal need be heard
@@ -632,7 +636,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             pushesGiven++;
         }
         // RULE-EFF1: a push is a penalty offence only from IFAB 1893 (the 1891 law: tripping, holding, handling)
-        award(rec, freeKick(wronged, c.x, c.y, true, kind != LawRecord.FOUL_PUSH || rules.penaltyForPushing()), now);
+        awardOrAdvantage(rec, wronged,
+                freeKick(wronged, c.x, c.y, true, kind != LawRecord.FOUL_PUSH || rules.penaltyForPushing()), now);
         if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
             sendOff(offender, c.x, c.y, now);
         }
@@ -682,7 +687,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             dangerousGiven++;
         }
         // RULE-EFF1: dangerous play (1892) is a free kick, never a penalty offence
-        award(rec, freeKick(wronged, c.x, c.y, true, !dangerousRough), now);
+        awardOrAdvantage(rec, wronged, freeKick(wronged, c.x, c.y, true, !dangerousRough), now);
         if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
             sendOff(offender, c.x, c.y, now);
         }
@@ -896,9 +901,20 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (half <= 0) {
             return;
         }
-        if (state.half == 1 && now + 1 >= half) {
+        if (rules.addedTime() && state.phase != PlayStateComponent.IN_PLAY) {
+            state.deadTicksThisHalf++; // RULE-EFF2: time lost, counted only from 1898
+        }
+        if (state.half == 1 && now + 1 >= state.secondHalfFrom()) {
+            if (addTime(now, true)) {
+                return;
+            }
+            state.addedDecided = false;
+            state.deadTicksThisHalf = 0;
             halfTime(now);
-        } else if (state.half == 2 && now + 1 >= 2 * half) {
+        } else if (state.half == 2 && now + 1 >= state.fullTimeAt()) {
+            if (addTime(now, false)) {
+                return;
+            }
             state.phase = PlayStateComponent.FULL_TIME;
             clearSnapshot();
             if (poss != null && poss.held) {
@@ -911,6 +927,26 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
                 rec.y = ball.y;
             }
         }
+    }
+
+    /**
+     * RULE-EFF2: at the end of a half's 45 minutes, from IFAB 1898, the referee adds the time lost once: a share of the
+     * half's dead-ball time ({@link LawsParams#addedTimeShare}, at most {@link LawsParams#addedTimeMaxSeconds}). True
+     * while the half runs on. Before 1898 it adds nothing and the half ends on the minute, as ever.
+     */
+    private boolean addTime(long now, boolean first) {
+        if (!rules.addedTime() || state.addedDecided) {
+            return false;
+        }
+        state.addedDecided = true;
+        long cap = Math.round(lp.addedTimeMaxSeconds * pp.tickHz);
+        long added = Math.min(cap, Math.round(state.deadTicksThisHalf * lp.addedTimeShare));
+        if (first) {
+            state.addedFirst = added;
+        } else {
+            state.addedSecond = added;
+        }
+        return now + 1 < (first ? state.secondHalfFrom() : state.fullTimeAt());
     }
 
     private void halfTime(long now) {
@@ -1032,6 +1068,33 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     /** RULE-EFF1: fouls and handballs the referee took up himself, unappealed (1889 dangerous play, 1891+). */
     public long ownCalls() {
         return ownCalls;
+    }
+
+    /**
+     * RULE-EFF2: from IFAB 1903 ({@link RulesProfile#advantage}) the referee lets play go on after an upheld foul when
+     * the wronged side last played the ball and it is in the offenders' half ({@link LawsParams#advantageShare}); never
+     * instead of a penalty kick. Before 1903 nothing is drawn.
+     */
+    private void awardOrAdvantage(LawRecord rec, Team wronged, Restart kick, long now) {
+        if (playsAdvantage(wronged, kick)) {
+            advantagesPlayed++; // RULE-EFF2: the foul stands in the record, with no restart (restartType -1)
+        } else {
+            award(rec, kick, now);
+        }
+    }
+
+    private boolean playsAdvantage(Team wronged, Restart kick) {
+        if (advantageRandom == null || kick.type() == RestartType.PENALTY_KICK || poss == null
+                || poss.lastTouchTeam != wronged.ordinal()) {
+            return false;
+        }
+        boolean attacking = ball.x * ends.endDefendedBy(wronged.other()).sign() > 0;
+        return attacking && advantageRandom.nextDouble() < lp.advantageShare;
+    }
+
+    /** RULE-EFF2: upheld fouls the referee let go for the advantage (1903+). */
+    public long advantagesPlayed() {
+        return advantagesPlayed;
     }
 
     /** RULE-EFF1: dangerous fair charges given as fouls (1892+). */
