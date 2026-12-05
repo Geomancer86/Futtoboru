@@ -1238,3 +1238,5 @@
 - 2026-12-04 · CLAIM · GATE-GEN2 (D67)
 - 2026-12-04 · NOTE · CAREER-02/03 merge: local fast tier 3316, 1 fail (TacticSaveTests saveVersion 6 -> 7, fixed)
 - 2026-12-04 · CLAIM · DIFF-01, CAREER-06
+- 2026-12-04 · MERGE · GATE-GEN2 @ 6e16ae12 (research) · generated capacity + inherit-sourced/generated wage-min/prize money at L1/L2; staged economy rebuilt; validate_staging 0 errors. G2 = L2 for 1892-93, 1893-94, 1898-99, 1905-06, 1919-20, 1925-26; G1 waits on promotion (after 15 Dec); G3 rule effects = F6. Branch deleted.
+- 2026-12-04 · CLAIM · RULE-EFF1 (F6 batch 1, Opus)
