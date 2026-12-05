@@ -122,7 +122,7 @@ public class SquadDepthTable extends VisTable {
         card.addSeparator().padBottom(UiTheme.space("xxs")).row();
 
         int need = placesInShape(line);
-        VisLabel count = new WrapLabel(LanguageModLoader.format("squad_depth_count", men.size(), need));
+        VisLabel count = new WrapLabel(GameFormat.plural("squad_depth_count", men.size(), men.size(), need));
         count.setColor(UiTheme.color("text.secondary"));
         card.add(count).left().row();
 

@@ -50,7 +50,7 @@ public class PlayerDetailScreenTable extends VisTable {
     private AttributeChangeCalculator changeCalculator;
     
     // Formatting
-    private DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
+    private DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
     
     // UI Components
     private VisLabel playerNameLabel;

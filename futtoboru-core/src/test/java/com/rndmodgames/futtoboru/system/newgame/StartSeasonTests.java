@@ -71,20 +71,21 @@ class StartSeasonTests extends BaseTest {
     @Test
     void theStartSeasonsComeFromTheData() {
         GameData shipped = GameData.loadDefault();
-        assertEquals(List.of("1888-89"), shipped.startableSeasons(), "core offers 1888-89 only before 16 Dec");
-        assertFalse(shipped.chooseStartSeason(START_1892), "no 1892-93 pack, no 1892-93 start");
-        assertEquals("1888-89", shipped.startSeason());
+        assertFalse(shipped.startableSeasons().contains(START_1892), "no 1892-93 pack before 16 Dec");
+        shipped.useStartSeason(START_1892);
+        assertEquals("1888-89", shipped.startSeason(), "no 1892-93 pack, no 1892-93 start");
 
         GameData data = withPack();
         assertEquals(List.of(), data.getReport().getErrors(), "the fixture pack is valid data");
-        assertEquals(List.of("1888-89", START_1892), data.startableSeasons(), "a pack's start season appears");
+        List<String> starts = data.startableSeasons();
+        assertEquals("1888-89", starts.get(0));
+        assertEquals(START_1892, starts.get(starts.size() - 1), "a pack's start season appears, after the shipped");
         assertEquals("1888-89", data.startSeason(), "the default stays 1888-89");
-        assertEquals(START_1892, data.startableSeasonOfYear(1892));
-        assertNull(data.startableSeasonOfYear(1890));
-        assertFalse(data.chooseStartSeason("1889-90"), "not a start season");
-        assertTrue(data.chooseStartSeason(START_1892));
+        data.useStartSeason("1890-91");
+        assertEquals("1888-89", data.startSeason(), "not a start season");
+        data.useStartSeason(START_1892);
         assertEquals(START_1892, data.startSeason());
-        assertTrue(data.chooseStartSeason(null));
+        data.useStartSeason(null);
         assertEquals("1888-89", data.startSeason());
     }
 
@@ -94,21 +95,21 @@ class StartSeasonTests extends BaseTest {
         application.prepareNewGame();
         NewCareerBuilder builder = new NewCareerBuilder(application);
         List<NewCareerBuilder.SeasonOption> options = builder.seasons();
-        assertEquals(2, options.size());
+        NewCareerBuilder.SeasonOption last = options.get(options.size() - 1);
         assertEquals("1888-89", options.get(0).season().getDataId());
-        assertTrue(builder.isBuiltFor(options.get(0).season()), "the world is built for 1888-89");
-        Season later = options.get(1).season();
+        assertTrue(built(options.get(0).season()), "the world is built for 1888-89");
+        Season later = last.season();
         assertEquals(START_1892, later.getDataId());
-        assertFalse(builder.isBuiltFor(later), "1892-93 is a stand-in until picked");
-        assertEquals(LocalDate.of(1892, 4, 1), options.get(1).startDate().toLocalDate());
-        assertTrue(options.get(1).countries() > 0);
+        assertFalse(built(later), "1892-93 is a stand-in until picked");
+        assertEquals(LocalDate.of(1892, 4, 1), last.startDate().toLocalDate());
+        assertTrue(last.countries() > 0);
         assertEquals(List.of(1, 12), List.of(builder.leagueShape(options.get(0).season())[0],
                 builder.leagueShape(options.get(0).season())[1]));
         assertEquals(List.of(2, 28), List.of(builder.leagueShape(later)[0], builder.leagueShape(later)[1]));
 
-        Season built = builder.chooseSeason(START_1892);
+        Season built = useSeason(builder, START_1892);
         assertNotNull(built);
-        assertTrue(builder.isBuiltFor(built));
+        assertTrue(built(built));
         DatabaseLoader db = DatabaseLoader.getInstance();
         assertEquals(1, db.getSeasons().size());
         assertEquals(START_1892, db.getSeasons().get(0).getDataId());
@@ -215,8 +216,8 @@ class StartSeasonTests extends BaseTest {
         DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
         application.prepareNewGame(SEED);
         NewCareerBuilder builder = new NewCareerBuilder(application);
-        assertNotNull(builder.chooseSeason(START_1892));
-        assertNotNull(builder.chooseSeason("1888-89"));
+        assertNotNull(useSeason(builder, START_1892));
+        assertNotNull(useSeason(builder, "1888-89"));
         String round = SaveCodec.encode(career("1888-89", "preston-north-end"), "start", SAVED_AT);
         assertTrue(direct.contains("preston-north-end"));
         assertEquals(direct, round, "picking 1892-93 and back gives the same 1888-89 world");
@@ -224,23 +225,34 @@ class StartSeasonTests extends BaseTest {
 
     @Test
     void aSaveIsRebuiltOnItsOwnStartSeason() {
-        DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
-        GameData data = DatabaseLoader.getInstance().getGameData();
-        DatabaseLoader.chooseStartSeasonOfYear("1892");
-        assertEquals(START_1892, data.startSeason());
-        DatabaseLoader.chooseStartSeasonOfYear("1888");
-        assertEquals("1888-89", data.startSeason());
-        DatabaseLoader.chooseStartSeasonOfYear("1892");
-        DatabaseLoader.chooseStartSeasonOfYear(null);
-        assertEquals("1888-89", data.startSeason(), "an older save without the option is an 1888 career");
-        DatabaseLoader.chooseStartSeasonOfYear("1901");
-        assertEquals("1888-89", data.startSeason(), "a start no pack offers falls back to the default");
+        GameData data = withPack();
+        assertEquals(START_1892, DatabaseLoader.startSeasonOf(data, LocalDateTime.of(1892, 4, 1, 4, 0)));
+        assertEquals(START_1892, DatabaseLoader.startSeasonOf(data, LocalDateTime.of(1892, 8, 1, 4, 0)),
+                "an August start is in its April season");
+        assertEquals("1888-89", DatabaseLoader.startSeasonOf(data, LocalDateTime.of(1888, 4, 1, 4, 0)));
+        assertFalse(START_1892.equals(DatabaseLoader.startSeasonOf(data, LocalDateTime.of(1891, 4, 1, 4, 0))));
+    }
+
+    /** the database is built for this season (its start state is loaded) */
+    private static boolean built(Season season) {
+        return season != null && DatabaseLoader.getInstance().getSeasonByDataId(season.getDataId()) == season;
+    }
+
+    /** the season step's pick of {@code seasonId} (START-89's useSeason builds its world) */
+    private static Season useSeason(NewCareerBuilder builder, String seasonId) {
+        for (NewCareerBuilder.SeasonOption option : builder.seasons()) {
+            if (option.season().getDataId().equals(seasonId)) {
+                Season season = builder.useSeason(option.season());
+                return built(season) ? season : null;
+            }
+        }
+        return null;
     }
 
     /** a new career in {@code seasonId} as secretary-manager of {@code clubDataId} */
     private static SaveGame career(String seasonId, String clubDataId) {
         NewCareerBuilder builder = new NewCareerBuilder(application);
-        Season season = builder.chooseSeason(seasonId);
+        Season season = useSeason(builder, seasonId);
         assertNotNull(season, seasonId);
         DatabaseLoader db = DatabaseLoader.getInstance();
         Country england = db.getCountryByDataId("england");

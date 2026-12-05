@@ -35,6 +35,9 @@ import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Difficulty;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -610,7 +613,61 @@ public class SettingsScreen implements Screen {
         if (WorldOptions.anachronism(current)) {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
         }
+        buildDifficulty(pane, current, help);
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
+    }
+
+    /**
+     * DIFF-01 (D67): the career's difficulty, read-only, with its modifier rows in words, the easiest level ever played
+     * (when it differs) and "Make it easier": lowering only, never raising; it asks first and builds the tab again.
+     */
+    private void buildDifficulty(Table pane, SaveGame current, String help) {
+        Difficulty level = DifficultyOptions.level(current);
+        String shown = text(level.labelKey());
+        if (level.subtitleKey() != null) {
+            shown += " (" + text(level.subtitleKey()) + ")";
+        }
+        worldRow(pane, text("difficulty"), shown, help);
+        Difficulty floor = DifficultyOptions.floor(current);
+        if (floor != level) {
+            worldRow(pane, text("settings_difficulty_floor"), text(floor.labelKey()), text("settings_difficulty_floor_help"));
+        }
+        for (DifficultyMods.Row row : DifficultyMods.rows()) {
+            String tag = row.labelAt(level);
+            String value = DifficultyMods.words(row, level)
+                    + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
+            worldRow(pane, row.name(), value, row.description());
+        }
+        Difficulty easier = level.oneEasier();
+        VisTextButton ease = new VisTextButton(text("difficulty_make_easier"));
+        ease.setName("difficulty-easier");
+        ease.setDisabled(easier == null);
+        ease.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (easier != null) {
+                    confirmEasier(current, easier);
+                }
+            }
+        });
+        row(pane, null, text("difficulty_make_easier"), ease,
+                easier == null ? text("difficulty_easiest") : text("difficulty_make_easier_help"));
+    }
+
+    /** DIFF-01: asks, then lowers the career's difficulty (the floor keeps the easiest level ever played) */
+    private void confirmEasier(SaveGame current, Difficulty easier) {
+        skin.dialog(UiDialogs.confirm(stage, text("difficulty_make_easier"),
+                LanguageModLoader.format("difficulty_make_easier_text", text(easier.labelKey())),
+                new String[] { text("difficulty_make_easier_yes"), text("cancel") },
+                new Boolean[] { Boolean.TRUE, Boolean.FALSE }, Boolean.FALSE, yes -> {
+                    if (Boolean.TRUE.equals(yes) && DifficultyOptions.lowerTo(current, easier)) {
+                        Gdx.app.postRunnable(() -> {
+                            if (!leaving) {
+                                build();
+                            }
+                        });
+                    }
+                }));
     }
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
@@ -768,7 +825,9 @@ public class SettingsScreen implements Screen {
             dot.setVisible(false);
         }
         pane.add(dot).width(UiTheme.size("settings.dot"));
-        pane.add(new WrapLabel(label, skin.textStyle)).width(UiTheme.size("settings.label.w"));
+        Label caption = new WrapLabel(label, skin.textStyle);
+        caption.setWrap(true); // a long name (World tab rows) breaks into lines in its column
+        pane.add(caption).width(UiTheme.size("settings.label.w")).padRight(UiTheme.space("sm")); // QOL2-U9
         pane.add(control).expandX();
         pane.row();
         if (help != null) {

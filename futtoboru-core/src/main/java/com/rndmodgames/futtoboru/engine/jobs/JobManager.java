@@ -834,9 +834,24 @@ public class JobManager {
         return offer;
     }
 
-    /** CAREER-06 hook: the club's letter has gone to the player (his committee may hear of it). Nothing yet. */
+    /** CAREER-06: the club's letter has gone to the player: the paper may hear of it and his committee reacts */
     void approachMade(Club club, JobOffer offer) {
-        // CAREER-06: the committee's reaction (match, grumble, wish well) goes here
+        CommitteeReaction.made(currentGame, random(), club, offer);
+    }
+
+    /**
+     * CAREER-06: "Show the committee": he shows the approach letter to his own committee (a little trust; a counter-offer
+     * may follow).
+     *
+     * @return false when it is not a live approach or was shown already
+     */
+    public boolean showToCommittee(JobOffer offer) {
+        if (offer == null || !isLive(offer)) {
+            return false;
+        }
+        JobOpening opening = getJobOpeningById(offer.getJobOpeningId());
+        Club club = opening != null ? currentGame.getClubById(opening.getClubId()) : null;
+        return club != null && CommitteeReaction.show(currentGame, club, offer);
     }
 
     /** @return true when {@code person} was ever offered the post of {@code opening} (any status, a counter-offer aside) */

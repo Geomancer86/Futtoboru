@@ -18,11 +18,32 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
+| GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
+| CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
+| CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
+| CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+| START-89: producer 4 Dec (D-2 B for 1889-90): New Game offers 1889-90 as a start season (own pack folder from staging, thin squads topped up with generated men, 1888-89 as history) | WORKSTATION | `ws/START-89` | 2026-12-04 |
+| CARRY-89: producer 4 Dec: New Game > 1889-90 > "Carry on my 1888-89 career": the player's club, men, honours and played 1888-89 from a season-1 save, the rest of the world from the 1889-90 data | WORKSTATION | `ws/CARRY-89` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| DIFF-01: D67 difficulty enum + data file + save keys + New Career row (no effect yet) | WORKSTATION | `ws/DIFF-01` | 2026-12-04 |
-| CAREER-06: D66 committee reacts to an approach (match, grumble, wish well), Show the committee, paper prints it | WORKSTATION | `ws/CAREER-06` | 2026-12-04 |
-| RAT-E1 (D62): tools/data/ratings_from_evidence.py per RATINGS_FROM_EVIDENCE §7, built and tested on a synthetic fixture shaped like R-702; runs on R-702 when it lands | BOOK3PRO | `b3/RAT-E1` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
+| RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
+| RAT-E8 (D62, B3 next #2): player page 'rated from: 14 League apps, 2 goals, 1 cap' + confidence stars (D46 why line), headless layout test | BOOK3PRO | `b3/RAT-E8` | 2026-12-04 |
+## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
+| # | Card | Goal | Model | Needs / source |
+|---|---|---|---|---|
+| 3 | RAT-E6 | tools/data/rating_review.py: top-30 and the five review flags per season, one md each (club finish a flag only) + pytest | Sonnet | §7, D62 Q6-7 |
+| 4 | RAT-E2b | validate_staging.py: leagueApps <= club games, caps monotonic, null never 0 + test | Sonnet | §7 RAT-E2 |
+| 5 | GBH-02 | bodies schema v2 at load (kind, country, authority, parents, dated members, powers, offices, dissolved, founding, majority) + validate.py; old bodies.json loads unchanged | Sonnet | GOVERNING_BODIES, D64; no core rows before 15 Dec |
+| 6 | GBH-04 | Bodies.owner(power, country, date); events get optional `power`; meetings pick the owner; identity test 1888-1939 | Opus | after GBH-02 |
+| 7 | GBH-05 | Authorities page tree (parents, members, powers by date, next meeting) + layout test | Sonnet | after GBH-02 |
+| 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
+| 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
+| 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
+| 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
+| CAREER-04a: D66/D67 skills grow by doing on Normal (growth core, delegation split 35/20, anti-exploit, caps) | WORKSTATION | `ws/CAREER-04a` | 2026-12-04 |
+| CAREER-07: D66 Q5 background at New Game (5 fixed choices, default clerk) | WORKSTATION | `ws/CAREER-07` | 2026-12-04 |
+Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
+
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|

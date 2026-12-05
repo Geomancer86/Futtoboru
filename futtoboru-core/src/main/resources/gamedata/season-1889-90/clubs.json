@@ -1,0 +1,649 @@
+[
+  {
+    "id": "alloa-athletic",
+    "name": "Alloa Athletic",
+    "fullName": "Alloa Athletic Football Club",
+    "founded": 1880,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C.",
+      "https://londonhearts.com/scores/games/188911091.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910321.html"
+    ],
+    "notes": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-38: James 'Jock' Hepburn, capped v Wales on 21 Mar 1891 (Scotland XI of that match), was an Alloa Athletic man; staged in the 1890-91 squad as james-hepburn-1865 (the R-34 placeholder james-hepburn-1865-2 in the 1889-90 squad may be the same man; unchecked)."
+  },
+  {
+    "id": "arbroath",
+    "name": "Arbroath",
+    "fullName": "Arbroath Football Club",
+    "country": "scotland",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arbroath_F.C."
+    ],
+    "notes": "R-38: founded 1 July 1878; first Forfarshire Cup winners 1883; beat Bon Accord 36-0 in the Scottish Cup on 12 Sep 1885 (Jocky Petrie 13), a world record; Northern League winners 1891-92. Original ground Lesser Gayfield, near the present Gayfield Park (opening year not on the page). Nicknames The Red Lichties, The Smokies; maroon. Ned Doig, capped v Ireland 9 Mar 1889, was an Arbroath goalkeeper."
+  },
+  {
+    "id": "bangor",
+    "name": "Bangor",
+    "fullName": "Bangor Football Club",
+    "country": "wales",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Founded 1876 (later Bangor City). Played at Maes-y-Dref, Hirael, before 1919. Welsh Cup winners 1888-89: beat St Asaph 7-0, Ruthin 4-1, Wrexham 3-2 (semi-final, Chester) and Northwich Victoria 2-1 in the final (22 April 1889, Racecourse Ground, Wrexham; Whitley-Hughes and R. O. Roberts scored). 1889-90 semi-finalists (lost to Wrexham 3-1). 1891-92 lost to Chirk 1-0 in round three. Four Bangor men played for Wales in 1889 (Hughes, R. O. Jones, W. Lewis, Leary). PM: later name(s) Bangor City printed without a year (held in proposed/held_corrections.json)."
+  },
+  {
+    "id": "belfast-ymca",
+    "name": "Belfast YMCA",
+    "fullName": "Belfast Young Men's Christian Association Football Club",
+    "founded": 1883,
+    "country": "ireland",
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/YMCA_F.C._(Belfast)",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Formed 1883 by Belfast YMCA members. 1891-92 Irish League: bottom with 1 point; resigned 19 December 1891; folded 1892. The club page (YMCA_F.C._(Belfast)) was seen only as a search snippet, so details are unverified; early league membership unconfirmed. | R-427: the club page was read (2026-12-03): founded 1883; grounds Prospect 1883-87, Shaftesbury Ground 1887-89, Enfield on the Crumlin Road 1891; colours Cambridge blue shirts and white knickers; folded 1889 (most players joined Cliftonville), reformed 1891 (Enfield ground acquired to revive the team for 1891-92), resigned from the Irish League before Christmas 1891 (Irish League table: bottom, 1 point), 'appears to have folded in 1892'. No name change printed. The R-425 Irish League 1891-92 row 'YMCA' is this club."
+  },
+  {
+    "id": "builth",
+    "name": "Builth",
+    "fullName": "Builth Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Builth_Wells"
+    ],
+    "notes": "Breconshire (Builth Wells) club that supplied the forward Edmund Gwynne Howell to Wales in 1890 and 1891. The Wikipedia page of Builth Wells names only the modern Builth Wells F.C.; no founding date or ground for the 1888-92 club was found. Name-only record."
+  },
+  {
+    "id": "burslem-port-vale",
+    "name": "Burslem Port Vale",
+    "fullName": "Burslem Port Vale Football Club",
+    "country": "england",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id."
+  },
+  {
+    "id": "chester",
+    "name": "Chester",
+    "fullName": "Chester Football Club",
+    "founded": 1885,
+    "country": "england",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "Formed August 1885 by the merger of Chester Rovers and Old King's Scholars at Faulkner Street. Only friendlies and cup ties for the first years; joined The Combination in 1890. This is the 1885 club (the page names no nickname for this era). Capped men for Wales: Bob Lee Roberts and Sam Jones (1890), Ben Lewis (1891)."
+  },
+  {
+    "id": "chirk",
+    "name": "Chirk",
+    "fullName": "Chirk Association Football Club",
+    "country": "wales",
+    "founded": 1876,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk_AAA_F.C.",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "Chirk AAA (\"The Colliers\"), founded 1876, founder member of the FAW; early teams drawn from Chirk Castle and Black Park Colliery workers. Welsh Cup winners 1886-87, 1887-88, 1889-90 and 1891-92 (finals v Davenham, Newtown, Wrexham, Westminster Rovers); semi-finalists 1888-89 and 1890-91. Combination 7th in 1891-92. Wikipedia counts twenty Wales internationals from the club (Billy Owen, Peter Griffiths, Jack Mates, Joe Davies, William Egan in 1889-92). | R-427: the Combination row 'Chirk AAA' (R-425, 1891-92 7th, 1892-93 4th, RSSSF 'left' in 1892-93; newly admitted 1890-91) is this club: the page title is Chirk AAA F.C. Ground Holyhead Road, Chirk (no dates); colours not printed; no name change printed. Champions of the Combination 1899-1900."
+  },
+  {
+    "id": "clapton",
+    "name": "Clapton",
+    "fullName": "Clapton Football Club",
+    "country": "england",
+    "founded": 1877,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton_F.C."
+    ],
+    "notes": "Founded 1877 as Downs FC, renamed Clapton the next year; The Tons. From 1887 at the Old Spotted Dog Ground, Forest Gate (first match there 29 Sept 1888, 1-1 v Old Carthusians, 700). FA Cup from 1888-89. 1890: first British club to play on the Continent (7-0 v a Belgian XI at Antwerp). London Senior Cup and Middlesex Senior Cup 1888-89, Essex Senior Cup 1890-91. Amateur; no league before 1894 (Southern League founder). The Forest 14-0 FA Cup tie is in staged era events."
+  },
+  {
+    "id": "cliftonville",
+    "name": "Cliftonville",
+    "fullName": "Cliftonville Football Club",
+    "founded": 1879,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League",
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "Founded 20 September 1879 in north Belfast by John McAlery. Irish Cup winners 1883; at Solitude from 1890; played under electric light in 1891; County Antrim Shield 1891-92. League founder member; 4th in 1890-91, 5th in 1891-92. R-273: first recorded game 29 September 1879 (lost 2-1 to Quidnunces); lost the first Irish Cup final 1-0 to Moyola Park 9 April 1881; Irish League inaugural meeting 14 March 1890 (M. McNeice, first president); league titles 1905-06 (shared), 1909-10, 1997-98; Irish Cup 1882-83, 1887-88, 1896-97, 1899-1900, 1900-01, 1906-07, 1908-09, 1978-79; Solitude capacity 6,000 as printed."
+  },
+  {
+    "id": "corinthians",
+    "name": "Corinthians",
+    "fullName": "Corinthian Football Club",
+    "founded": 1882,
+    "country": "england",
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Corinthian_F.C."
+    ],
+    "notes": "Founded in London on 28 September 1882 by Nicholas Lane Jackson, assistant secretary of the FA, to gather the best amateurs (first proposed name 'the Wednesday Club'). Strictly amateur: its constitution barred it from any challenge cup or prize, so it played NO league and NO cup (not the FA Cup until 1922-23), only friendlies and charity matches, and avoided Saturdays so men could turn out for their own clubs. Most England caps of the 1880s went to Corinthians (29 cap appearances in the 1888-92 Home Championship XIs read here). No fixed ground in 1888-92 (Queen's Club, the Oval and Crystal Palace are named later by the page). Origin 'old-boys' is an interpretation (public-school and university men). | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources."
+  },
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "fullName": "Darwen Football Club",
+    "founded": 1870,
+    "country": "england",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Founded 1870 as a football and cricket club; an association football club from 1875. Lost the 1888 vote for the League's twelfth place to Accrington by one vote; Football Alliance member 1889-92; League 1891-99. | 1890-91 lane: Founded 1870, an association club from 1875; founder member of the Football Alliance in 1889; elected to the Football League in 1891 when it grew to fourteen clubs. Origin enum 'other' because the source gives none."
+  },
+  {
+    "id": "derby-midland",
+    "name": "Derby Midland",
+    "fullName": "Derby Midland Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland Railway works team (the Railwaymen, the Mids), ground at Midland Station, Derby. In The Combination 1888-89; Midland League founder, 2nd 1889-90 (19 games), 4th 1890-91. Last-16 FA Cup 1889-90 (lost 2-1 at Bootle). Wound up 1891 when the railway stopped employing professionals."
+  },
+  {
+    "id": "distillery",
+    "name": "Distillery",
+    "fullName": "Distillery Football Club",
+    "founded": 1880,
+    "country": "ireland",
+    "origin": "works",
+    "nameHistory": [
+      {
+        "name": "Distillery",
+        "from": 1880,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
+      },
+      {
+        "name": "Lisburn Distillery",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded November 1880 by members of the V.R. Distillery Cricket Club (Dunville's whiskey distillery, Belfast) to stay active in winter. First Irish Cup 1883-84. League founder member; 3rd in 1890-91; in 1891-92 fined GBP 10 and docked 2 points for an ineligible player v Linfield. Lisburn Distillery from 1999. R-273: grounds Daisy Hill 1880-82, Broadway 1882-87, Grosvenor Park 1887-1920 and 1927-71, York Park 1922-27, New Grosvenor Stadium (Ballyskeagh) from 1980; league titles 1895-96, 1898-99, 1900-01, 1902-03, 1905-06 (shared), 1962-63; 12 Irish Cups (1883-84 to 1970-71); Lisburn Distillery from 1999."
+  },
+  {
+    "id": "doncaster-rovers",
+    "name": "Doncaster Rovers",
+    "fullName": "Doncaster Rovers Football Club",
+    "country": "england",
+    "founded": 1879,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05. R-82: elected back to the Second Division for 1904-05 after a season in the Midland League (11th); finished 18th with 8 points (3-2-29, 23-81) and failed re-election in 1905 (Burton United re-elected), returning to the Midland League."
+  },
+  {
+    "id": "druids",
+    "name": "Druids",
+    "fullName": "Druids Football Club",
+    "country": "wales",
+    "founded": 1872,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C.",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+    ],
+    "notes": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger. R-329: Cefn Druids (staged `cefn-druids`) claims descent from this club; its page says Druids FC ceased after the First World War when it merged with Rhosymedre; not merged."
+  },
+  {
+    "id": "dumbarton-athletic",
+    "name": "Dumbarton Athletic",
+    "fullName": "Dumbarton Athletic Football Club",
+    "country": "scotland",
+    "founded": 1881,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton_Athletic_F.C."
+    ],
+    "notes": "R-38: founded 1881 (perhaps at the Denny shipyard); St James' Park on Glasgow Road, Burnside Park 1885-86, back to St James' Park from 1887-88; Scottish Cup quarter-finalists 1888-89; won the Greenock Charity Cup 1887-88. Dissolved 8 Aug 1889 when it merged into Dumbarton (took over debts of 168 pounds). Alex Latta, capped v Scotland 13 Apr 1889, was its man."
+  },
+  {
+    "id": "east-stirlingshire",
+    "name": "East Stirlingshire",
+    "fullName": "East Stirlingshire Football Club",
+    "founded": 1881,
+    "country": "scotland",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C.",
+      "https://londonhearts.com/scores/games/189012201.html"
+    ],
+    "notes": "Founded as Bainsford Britannia (infobox 1 October 1880; official formation 1881) by the Bainsford Bluebonnets cricket club, Falkirk; took its present name after its first match in August 1881. Nickname The Shire. Stirlingshire Cup winners four years running from the first final (a 9-0 win v Falkirk in 1888); Scottish Cup quarter-finals 1888-89 and 1890-91; regional leagues 1891-99 (Midland League, Central Combination); elected to the Scottish League second tier in 1900-01. Black and white hoops from 1882. Capped men: Humphrey Jones (Wales, 1889-90), Archibald Ritchie (Scotland, 1891). R-34 minimal record: Founded as Bainsford Britannia (infobox date 1 Oct 1880; the article text gives 1881 as the official formation year; 1881 used). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
+  },
+  {
+    "id": "hibernian",
+    "name": "Hibernian",
+    "fullName": "Hibernian Football Club",
+    "founded": 1875,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+      "https://londonhearts.com/scores/games/188811241.html",
+      "https://en.wikipedia.org/wiki/Easter_Road",
+      "https://en.wikipedia.org/wiki/1914_Scottish_Cup_final"
+    ],
+    "notes": "R-26 minimal record: founded 6 August 1875 in Edinburgh (Wikipedia). Needed as the opponent in Hearts matches of 1888-89 and later; ground, history and origins not researched here. | R-77: Easter Road (easter-road) first used 4 Feb 1893; Division One champions 1902-03 (first league title, 37 points, 16-5-1); in 1902 considered moving to Aberdeen; 1913-14 Scottish Cup finalists (lost 4-1 to Celtic in the replay). | Colours 1888-93 (R-456): green and white hoops adopted 1876 (original kit white with an Irish harp); green and white colours since 1875"
+  },
+  {
+    "id": "kilbirnie",
+    "name": "Kilbirnie",
+    "fullName": "Kilbirnie Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "Ayrshire (North Ayrshire) club of the 1880s that supplied Frank Watt to Scotland in 1889, 1890 and 1891 (also Queen's Park and Rangers). Founding date, ground and history not sourced: the Wikipedia page of Kilbirnie Ladeside (founded 1901) is a different, later junior club. Name-only record."
+  },
+  {
+    "id": "leicester-fosse",
+    "name": "Leicester Fosse",
+    "fullName": "Leicester Fosse Football Club",
+    "country": "england",
+    "founded": 1884,
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1884 by old boys of Wyggeston School; five grounds to 1891 including Victoria Park, then Filbert Street (1891). Midland League 1891-92 (11th of 11).",
+    "nameHistory": [
+      {
+        "name": "Leicester Fosse",
+        "from": 1884,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+        ]
+      },
+      {
+        "name": "Leicester City",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leith-athletic",
+    "name": "Leith Athletic",
+    "fullName": "Leith Athletic Football Club",
+    "founded": 1887,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 1887 in the Port of Leith, Edinburgh. Replaced Cowlairs in the League in 1891 and finished 4th in 1891-92 (25 points). Relegated 1895, wound up 1905. Exact founding date not stated."
+  },
+  {
+    "id": "lincoln-city",
+    "name": "Lincoln City",
+    "fullName": "Lincoln City Football Club",
+    "founded": 1884,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Founded 1884 after Lincoln Rovers disbanded, as an amateur club; turned professional in 1891-92, the year they joined the Football Alliance (9th); founder member of the League's Second Division in 1892. Origin not given by the source."
+  },
+  {
+    "id": "motherwell",
+    "name": "Motherwell",
+    "fullName": "Motherwell Football Club",
+    "founded": 1886,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motherwell_F.C.",
+      "https://londonhearts.com/scores/games/189003221.html",
+      "https://londonhearts.com/scores/games/189101101.html",
+      "https://en.wikipedia.org/wiki/Fir_Park"
+    ],
+    "notes": "R-34 minimal record: Formed 17 May 1886 by the merger of the works teams Glencairn and Alpha at Baillie's pub, Merry Street (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: Fir Park (fir-park) from 1895/96; Division Two runners-up 1902-03 and promoted for 1903-04; 17th of 18 in Division One 1910-11 (20 points); claret and amber from 1913. History text added in R-77."
+  },
+  {
+    "id": "newcastle-west-end",
+    "name": "Newcastle West End",
+    "fullName": "Newcastle West End Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Football section of West End Cricket Club, August 1882. Town Moor, then St James' Park from 1885. Northern League founder, 2nd 1889-90, 7th 1890-91, 8th 1891-92. Lost to Grimsby in the 1889-90 FA Cup first round. Dissolved 1892 (not merged with East End)."
+  },
+  {
+    "id": "newmilns",
+    "name": "Newmilns",
+    "fullName": "Newmilns Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newmilns"
+    ],
+    "notes": "R-38: Ayrshire (Irvine Valley) club; Hugh 'Lalty' Wilson was capped from it v Wales on 22 Mar 1890 (London Hearts) before joining Sunderland in 1890. The Newmilns page names only later clubs (Vesuvius AFC); founding date, ground and history of the 1890 club not found. Name-only record."
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "fullName": "Newton Heath LYR Football Club",
+    "founded": 1878,
+    "country": "england",
+    "origin": "works",
+    "nameHistory": [
+      {
+        "name": "Newton Heath LYR",
+        "from": 1878,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      },
+      {
+        "name": "Manchester United",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here). R-75: renamed Manchester United on 24 April 1902 (see event press-1902-newton-heath-become-manchester-united); the staged club id stays newton-heath. Second Division 1901-02 15th (28 points), 1902-03 as Manchester United 5th (38 points). | R-80: North Road to 1893, Bank Street, Clayton 1893-1910 (bank-street-clayton), then Old Trafford (old-trafford) from the first match on 19 February 1910 (v Liverpool, 3-4); the Old Trafford stadium was financed by chairman John Henry Davies and designed by Archibald Leitch. | Colours (R-456), conflict: 1892 team photograph 'believed to show' red-and-white quartered jerseys and navy blue knickerbockers; green and gold jerseys 1894 to 1896 (green and gold the railway company colours 1880); white with blue cord in 1879. 1888-91 not stated"
+  },
+  {
+    "id": "oswestry",
+    "name": "Oswestry",
+    "fullName": "Oswestry Football Club",
+    "country": "england",
+    "founded": 1875,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Shropshire border club formed out of Oswestry Cricket Club on 4 September 1875 (claimed 1870); ground the Oswestry Cricket Ground. First English club to win the Welsh Cup (1883-84, 0-0 and 1-0 v Druids), finalists 1885. Secretary J. N. Whittaker. The page says the club was dissolved in 1891 and succeeded by Oswestry United, but it still entered the Welsh Cup 1890-91 and 1891-92 (scratched to Chirk). Seth Powell (Wales, later West Bromwich) was an Oswestry man. Not the 1920 Oswestry Town club."
+  },
+  {
+    "id": "oxford-university",
+    "name": "Oxford University",
+    "fullName": "Oxford University Association Football Club",
+    "founded": 1871,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
+    ],
+    "notes": "Formed 9 November 1871. FA Cup winners 1874 (2-0 v Royal Engineers), runners-up 1873, 1877, 1880 (last Cup year). Plays the annual Varsity match v Cambridge from 30 March 1874. Ground in 1888-92 not stated (Iffley Road only from 1921, shared with the rugby club). Amateur students; origin 'other' (university). Supplied England men (Currey, Jackson, Wilkinson, Hammond, Wreford-Brown) to the 1889-91 XIs. | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources."
+  },
+  {
+    "id": "partick-thistle",
+    "name": "Partick Thistle",
+    "fullName": "Partick Thistle Football Club",
+    "founded": 1876,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C.",
+      "https://en.wikipedia.org/wiki/Firhill_Stadium",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One"
+    ],
+    "notes": "Formed 1876 in the then independent burgh of Partick, first recorded match a February win over Valencia at Overnewton Park. Moved 'from home to home' (Kelvingrove, Jordanvale, Muirpark, Inchview; no dates read), so no ground is staged for 1888-92. Joined the Scottish Football Alliance in 1891 (not the Scottish League of 1890); first honour the Second Division 1897. Blue with red and white trimmings until 1900. Nicknames The Jags, The Maryhill Magyars. Capped men: William Paul (1889, 1890), John McCorkindale (1891). Origin 'other' is an interpretation. | R-77: Meadowside (meadowside-partick) 1891-1908, then Firhill (firhill) from September 1909; relegated from Division One 1900-01, promoted 1901-02, 18th and last in 1908-09 (8 points, 2-4-28)."
+  },
+  {
+    "id": "queen-of-the-south-wanderers",
+    "name": "Queen of the South Wanderers",
+    "fullName": "Queen of the South Wanderers Football Club",
+    "founded": 1876,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
+    ],
+    "notes": "Dumfries club founded 1876 (the name from a poet's phrase for the town). Grounds: Nunholm 1879-86, Caledonian Park 1886-87, Cresswell Park 1887-89. Its stalwart David Calderhead was capped by Scotland v Ireland on 9 Mar 1889 (7-0). Dissolved in 1889: the Scottish FA expelled the club, its committee and two players for professionalism; a new club Leafield Swifts later took the name Queen of the South Wanderers (this record is the 1876-89 club as named in the cap source)."
+  },
+  {
+    "id": "queens-park",
+    "name": "Queen's Park",
+    "fullName": "Queen's Park Football Club",
+    "founded": 1867,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C.",
+      "https://londonhearts.com/scores/games/189302041.html",
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Hampden_Park",
+      "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+    ],
+    "notes": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history). R-29: first played at the Queen's Park recreation ground, Crosshill (1867); first enclosed Hampden Park 1873, lost to the Cathcart Circle railway in 1883 (a year at Clydesdale's Titwood), second Hampden Park opened October 1884 (hampden-park-1884). Strictly amateur: motto 'Ludere causa ludendi', declined to join the Scottish League formed in 1890 (joined 1900), so no league in 1890-92. Scottish Cup winners 1874-76, 1880-82, 1884, 1886, 1890, 1893 (runners-up 1892); Glasgow Cup 1889 and 1890; Glasgow Merchants Charity Cup 1891; FA Cup finalists 1884 and 1885. 13 men capped in the 1888-92 Home Championship XIs. Colours black and white hoops from 1873 (David Wotherspoon), nickname 'the Spiders'. | R-77: Third Hampden (hampden-park-1903) opened 31 October 1903 (1-0 v Celtic); last in Division One in 1905-06 (14 points), 1910-11 (14) and 1912-13 (13), 17th in 1911-12 (25 points); received 500 pounds from the SFA after the 1909 Cup final riot (press-1909-hampden-riot-cup-withheld).",
+    "origin": "other"
+  },
+  {
+    "id": "rotherham-town",
+    "name": "Rotherham Town",
+    "fullName": "Rotherham Town Football Club",
+    "country": "england",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896. R-329: merged in 1925 with Rotherham County to form Rotherham United (staged `rotherham-united`)."
+  },
+  {
+    "id": "royal-arsenal",
+    "name": "Royal Arsenal",
+    "fullName": "Royal Arsenal Football Club",
+    "founded": 1886,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+      "https://londonhearts.com/scores/games/189103301.html",
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)",
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "notes": "R-26 minimal record, enriched in R-54: formed 1886 by workers at the Royal Arsenal, Woolwich as Dial Square (first match 11 Dec 1886, 6-0 v Eastern Wanderers; David Danskin led), Royal Arsenal soon after, Woolwich Arsenal from 1893 (limited company; the Arsenal page says 1891, conflict). Professional 1891; Invicta Ground 1890-93, Manor Ground 1888-90 and from 1893; elected to the Second Division 31 May 1893, the first southern League club. 9th of 15 in 1893-94. Hearts beat Royal Arsenal 5-1 at the Invicta Grounds on 30 March 1891 (London Hearts page). | R-80: Manor Ground, Plumstead (manor-ground-plumstead) to 1913; as Woolwich Arsenal moved to Highbury (highbury) for 1913-14, opening 6 September 1913 (2-1 v Leicester Fosse), a 21-year lease of St John's College of Divinity's fields arranged by chairman Henry Norris.",
+    "nameHistory": [
+      {
+        "name": "Dial Square",
+        "from": 1886,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Royal Arsenal",
+        "from": 1886,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Woolwich Arsenal",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ruthin",
+    "name": "Ruthin",
+    "fullName": "Ruthin Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33"
+    ],
+    "notes": "Welsh Cup finalist 1880 (lost 2-1 to Druids). 1888-89: beat Holywell 4-2 and Mold 9-0 (replay 3-0), lost 4-1 to Bangor in round three. Richard Jarrett (Ruthin) hat-trick for Wales v Ireland, 27 April 1889. Table-only record."
+  },
+  {
+    "id": "sheffield-united",
+    "name": "Sheffield United",
+    "fullName": "Sheffield United Football Club",
+    "country": "england",
+    "founded": 1889,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "notes": "Founded 22 March 1889 at the Adelphi Hotel, Sheffield by Charles Clegg, as the football offshoot of Sheffield United Cricket Club; home Bramall Lane (core ground bramall-lane). Midland League 1890-91 (5th); Northern League 1891-92 (3rd, new club); Football League Second Division founder in 1892. Nickname The Cutlers 1889-1912, now The Blades. Football Alliance 1891 not confirmed by the pages read. | R-80: Home Bramall Lane (bramall-lane) throughout 1895-1914 (John Street stand 1896, Shoreham Street stand 1897, cycle track removed 1901, Bramall Lane End roofed 1911); the ground hosted England 1-2 Scotland on 4 April 1903 and the 1912 FA Cup final replay (Barnsley 1-0 West Bromwich Albion). | Colours (R-456): white shirts and blue shorts at first (undated); narrow red stripes 1890-91, all-white 1891-92 (red crest on white shirt), stripes returned 1892-93"
+  },
+  {
+    "id": "shrewsbury-town",
+    "name": "Shrewsbury Town",
+    "fullName": "Shrewsbury Town Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C.",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Formed 1886 (Lion Hotel or Turf Hotel). Racecourse, Monkmoor 1886-89, Ambler's Field, Copthorne 1889-93. Founder member of the Shropshire & District League 1890-91. Won the Welsh Cup 1890-91 (final 5-2 v Wrexham at the Oswestry Cricket Field, Easter Monday 30 March 1891, 3,000), reaching it past Builth 4-1, Oswestry 4-1 (replay) and Mold 5-0. Semi-finalists 1891-92 (lost to Westminster Rovers). 18-0 v Wellington Town on 22 Feb 1890: Bowdler 8, Phasey 3, Gosson 3, Rowlands 2, Aston, Murphy. Bowdler, Albert Davies and Bastock won Wales caps from the club. Welsh Cup entry reason not stated on the page."
+  },
+  {
+    "id": "st-bernards",
+    "name": "St Bernard's",
+    "fullName": "St Bernard's Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Bernard%27s_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scottish_Football_Alliance"
+    ],
+    "notes": "Founded 1878 in Edinburgh by the merger of United FC and the rugby club St Bernard's; named after St Bernard's Well. Not elected to the League in 1890; expelled from the SFA in 1890 for concealed professionalism (the cause of Renton's expulsion), rejoined 1892, played in the Scottish Alliance; Division One 1893-94; Scottish Cup winners 1895."
+  },
+  {
+    "id": "st-columbs-court",
+    "name": "St Columb's Court",
+    "fullName": "St Columb's Court Football Club",
+    "country": "ireland",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
+    ],
+    "notes": "R-38: Derry club formed 1886 (first match a defeat by a Limavady reserve XI), a founder of the County Derry FA and in the IFA from 1888; red shirts; first ground Lone Moor Road (Celtic Park 1894-1900, Brandywell from 1900); won the County Londonderry Cup 1890-91 and 1891-92; one Irish League season (1901-02); defunct by June 1960. Capped men: James Wilton (1889, 1890) and Robert Stewart (1890)."
+  },
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "fullName": "Sunderland Association Football Club",
+    "founded": 1879,
+    "country": "england",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Sunderland and District Teachers A.F.C.",
+        "from": 1879,
+        "to": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "notes": "Founded October 1879 by schoolmaster James Allan; Wikipedia says evidence suggests the club was formally created on 25 September 1880. Elected to the Football League for 1890-91 in place of Stoke. Distinct from Sunderland Albion (core id sunderland-albion). The name change from the Teachers club is not dated by the source (dates here are the founding years only). | R-80: Newcastle Road (newcastle-road) to 1898, then Roker Park (roker-park), opened 10 September 1898 (first match a friendly v Liverpool, 1-0). Squads dated 1898-99 or later belong at roker-park. | Colours (R-456): red and white stripes from 1887-88 (all blue to 1884, red and white halves 1884 to 1887)"
+  },
+  {
+    "id": "ulster",
+    "name": "Ulster",
+    "fullName": "Ulster Football Club",
+    "founded": 1877,
+    "country": "ireland",
+    "origin": "rugby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ulster_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1877 in Ballynafeigh, Belfast as a rugby club by members of Ulster Cricket Club; association football from 1882-83. League founder member; runners-up 1890-91 and 1891-92. Irish Cup winners 1886-87. Six league seasons (1890-94, 1901-03)."
+  },
+  {
+    "id": "wellingborough-grammar-school",
+    "name": "Wellingborough Grammar School",
+    "fullName": "Wellingborough Grammar School",
+    "country": "england",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_School"
+    ],
+    "notes": "R-38: school in Wellingborough, Northamptonshire (founded 1595); John Challen, a Corinthian and master on the school staff, is listed 'Wellingborough G.S. staff' for Wales v England on 15 Mar 1890. The school page has no football history: school team, not a club, with no founding date for football. Name-only record."
+  },
+  {
+    "id": "wynnstay",
+    "name": "Wynnstay",
+    "fullName": "Wynnstay Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C."
+    ],
+    "notes": "R-38: Ruabon club named for the Wynnstay estate (Wynnstay Park is Druids' ground, staged as wynnstay-park); William P. Jones is listed 'Wynnstay' in the Wales v Scotland line-up of 22 Mar 1890 (he is otherwise Druids). Whether Wynnstay was a separate club or a name for Druids' side is not shown by any source read: name-only record."
+  }
+]

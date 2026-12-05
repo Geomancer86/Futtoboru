@@ -122,7 +122,7 @@ public class ShortlistScreenTable extends VisTable {
             }
         });
         top.add(back).left();
-        VisLabel count = new WrapLabel(LanguageModLoader.format("shortlist_count", list.size()));
+        VisLabel count = new WrapLabel(GameFormat.plural("shortlist_count", list.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()

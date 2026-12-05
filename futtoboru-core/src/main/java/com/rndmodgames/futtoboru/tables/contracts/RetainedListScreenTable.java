@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.contracts;
 
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -166,15 +168,17 @@ public class RetainedListScreenTable extends VisTable {
         this.add(bulkBar(manager)).left().row();
 
         buildRows(manager, ending);
+        UiFit.fit(rows);
         VisScrollPane scroll = UiScroll.vertical(rows);
         scroll.setFadeScrollBars(false);
+        UiFit.open(scroll);
         this.add(scroll).grow().row();
 
         this.add(termsPanel(manager, season)).left().row();
 
         int ready = counts.ready();
-        VisTextButton send = new VisTextButton(ready > 0 ? LanguageModLoader.format("retained_send_count", ready)
-                : text("retained_send_none"), UiTheme.style("button.primary"));
+        String sendText = ready > 0 ? GameFormat.plural("retained_send_count", ready) : text("retained_send_none");
+        VisTextButton send = new VisTextButton(sendText, UiTheme.style("button.primary"));
         send.setName("send");
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(send, "tip_ux_retained_send");
         send.addListener(new ChangeListener() {
@@ -266,8 +270,10 @@ public class RetainedListScreenTable extends VisTable {
             rows.row();
         }
         content.add(rows).left().top();
+        UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
+        UiFit.open(scroll);
         this.add(scroll).grow().row();
         this.align(Align.top);
     }
@@ -315,6 +321,7 @@ public class RetainedListScreenTable extends VisTable {
     /** An in-game link (INTERFACE_GUIDE): the man's player screen */
     private LinkLabel nameLink(Player p) {
         LinkLabel name = new LinkLabel(p.getPerson().getName() + " " + p.getPerson().getLastname());
+        name.setEllipsis(true); // UiFit shrinks the column on a small screen; the link still opens the man
         name.setListener(new LinkLabel.LinkLabelListener() {
             @Override
             public void clicked(String url) {

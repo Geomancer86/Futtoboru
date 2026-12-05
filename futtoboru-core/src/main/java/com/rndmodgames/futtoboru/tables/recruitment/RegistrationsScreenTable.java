@@ -99,12 +99,22 @@ public class RegistrationsScreenTable extends VisTable {
 
     private void renderBlocks() {
         headings.clear();
-        headings.add(sorter.heading("man", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
-        headings.add(sorter.heading("other", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
-        headings.add(sorter.heading("date", this::renderBlocks)).left().minWidth(UiTheme.size("col.wide"));
         blocks.clear();
         SaveGame save = shownSave;
         LocalDateTime today = shownToday;
+        boolean nothing = true;
+        for (Section s : Section.values()) {
+            nothing &= RegistrationsData.rows(save, currentClub, s, today).isEmpty();
+        }
+        if (nothing) {
+            // QOL2-U6: four empty sections under column headers say nothing: one empty state, no headers
+            blocks.add(new com.rndmodgames.futtoboru.ui.EmptyState(text("regs_none_title"), text("regs_none_why"),
+                    null, null)).top().left().pad(UiTheme.space("sm"));
+            return;
+        }
+        headings.add(sorter.heading("man", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
+        headings.add(sorter.heading("other", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
+        headings.add(sorter.heading("date", this::renderBlocks)).left().minWidth(UiTheme.size("col.wide"));
         VisTable content = blocks;
         block(content, save, today, Section.REGISTRATIONS, "regs_heading_registrations", "regs_none_registrations");
         block(content, save, today, Section.APPROACHES, "regs_heading_approaches", "regs_none_approaches");

@@ -150,6 +150,9 @@ game's start season) and by calibration tests; never to schedule or decide a mat
 An optional `ratings` object on a squad entry, keyed like `positions`: `{ "<person id>": { "tier": 1-5, "roles": [...],
 "source": "..." } }`. Tier and roles set the man's attributes at load from his own seed fork; no entry = the generated
 attributes. Method, tier rules and tables: [data/history/RATINGS_1888-89.md](data/history/RATINGS_1888-89.md).
+RAT-E4 (D62): an entry scored from evidence carries `"R"` (0-1) and `"confidence"` (0-1) instead of a tier: key
+attributes centred on 9 + 10R with the physical/mental age step ([design/RATINGS_FROM_EVIDENCE.md](design/RATINGS_FROM_EVIDENCE.md)
+3.3, 3.5); shown as tier 1 + floor(4.999R). A hand `tier` wins over `R` when both are given. One of the two is required.
 
 ## Positions and dribbling (E-01)
 Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by a person id of that squad's `players`:

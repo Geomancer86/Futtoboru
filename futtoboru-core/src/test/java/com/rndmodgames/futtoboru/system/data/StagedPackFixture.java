@@ -24,9 +24,9 @@ public final class StagedPackFixture {
 
     /** The shipped data with the given staged seasons in core (their files exist in the fixture folder). */
     public static GameData load(String... seasons) {
-        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only, its staged seasons go in core
         GameData.Source fixture = new GameData.ClasspathSource(ROOT);
-        GameData shipped = GameData.loadDefault();
+        GameData shipped = GameData.load(base);
         List<String> files = new ArrayList<>();
         Set<String> missing = new LinkedHashSet<>();
         for (String s : seasons) {

@@ -96,28 +96,25 @@ public final class NewCareerBuilder {
     }
 
     /**
-     * START-1892 (D60 P7): the seasons a career can start in, from the data ({@link GameData#startableSeasons()}, in
-     * data order). The one the database is built for is its real {@link Season}; another is a stand-in read from its
-     * {@code season.json} until it is picked ({@link #chooseSeason}), which builds the world for it.
+     * START-89: the seasons a career can start in, every {@code pack.json} {@code startSeasons} entry with a
+     * {@code season.json}, in load order. The season the database is built for is its own {@link Season}; another is
+     * a preview built from its data (name, start, countries) until {@link #useSeason} builds the world for it.
+     * Data without declared start seasons (tests, old mods): the database's seasons, as before.
      */
     public List<SeasonOption> seasons() {
         List<SeasonOption> out = new ArrayList<>();
         DatabaseLoader db = database();
         GameData data = db.getGameData();
-        List<Season> listed = new ArrayList<>();
-        if (data != null) {
-            for (String id : data.startableSeasons()) {
-                Season built = db.getSeasonByDataId(id);
-                Season season = built != null ? built : standIn(db, data.get(GameData.SEASON, id));
-                if (season != null) {
-                    listed.add(season);
-                }
-            }
+        List<String> ids = data != null ? data.startableSeasons() : Collections.emptyList();
+        List<Season> list = new ArrayList<>();
+        if (ids.isEmpty()) {
+            list.addAll(db.getSeasons());
         }
-        if (listed.isEmpty()) {
-            listed.addAll(db.getSeasons());
+        for (String id : ids) {
+            Season built = db.getSeasonByDataId(id);
+            list.add(built != null ? built : previewSeason(data, id));
         }
-        for (Season season : listed) {
+        for (Season season : list) {
             out.add(new SeasonOption(season, season.getName(), season.getDescription(), season.getStartDate(),
                     season.getUrlSource(), season.getCountries() != null ? season.getCountries().size() : 0,
                     researchDepth(season)));
@@ -125,25 +122,47 @@ public final class NewCareerBuilder {
         return out;
     }
 
-    /** START-1892: a season card's stand-in for a start season the database is not built for (never played) */
-    private static Season standIn(DatabaseLoader db, DataRecord r) {
-        if (r == null || r.str("start") == null) {
-            return null;
-        }
+    /** START-89: a start season the database is not built for, from its {@code season.json} (no clubs, no scripts) */
+    private Season previewSeason(GameData data, String id) {
+        DataRecord r = data.get(GameData.SEASON, id);
         Season season = new Season();
+        season.setId(r.runtimeId());
         season.setDataId(r.id());
         season.setName(r.str("name"));
         season.setDescription(r.str("description"));
         season.setUrlSource(r.first("sources"));
         season.setStartDate(LocalDateTime.parse(r.str("start")));
         season.setCountries(new ArrayList<>());
-        for (String countryId : r.refs("countries")) {
-            Country country = db.getCountryByDataId(countryId);
-            if (country != null) {
-                season.getCountries().add(country);
+        for (String country : r.refs("countries")) {
+            Country c = database().getCountryByDataId(country);
+            if (c != null) {
+                season.getCountries().add(c);
             }
         }
         return season;
+    }
+
+    /**
+     * START-89: builds the world for a picked start season when the database holds another one (the same steps and
+     * seed as the main menu's New career, {@link Futtoboru#prepareNewGame(Long, String)}), so the next steps list that
+     * season's clubs. Same seed and season = the same world.
+     *
+     * @return the database's season for it (the one given when nothing was rebuilt or it is not a start season)
+     */
+    public Season useSeason(Season season) {
+        if (season == null || season.getDataId() == null) {
+            return season;
+        }
+        DatabaseLoader db = database();
+        GameData data = db.getGameData();
+        if (data == null || !data.isStartSeason(season.getDataId())
+                || season.getDataId().equalsIgnoreCase(db.getStartSeason()) && db.getSeasonByDataId(season.getDataId()) != null) {
+            Season built = db.getSeasonByDataId(season.getDataId());
+            return built != null ? built : season;
+        }
+        app.prepareNewGame(app.getSeed(), season.getDataId());
+        Season built = database().getSeasonByDataId(season.getDataId());
+        return built != null ? built : season;
     }
 
     /**
@@ -164,33 +183,6 @@ public final class NewCareerBuilder {
             }
         }
         return new int[] { divisions, clubs };
-    }
-
-    /** START-1892: true when the database is built for this season (its start state is loaded) */
-    public boolean isBuiltFor(Season season) {
-        return season != null && season.getDataId() != null
-                && database().getSeasonByDataId(season.getDataId()) == season;
-    }
-
-    /**
-     * START-1892: builds the world for a start season the player picked (the same seed, so picking 1888-89 again
-     * gives the same 1888-89 world). The season of the rebuilt database is returned; null when the data does not
-     * offer it as a start.
-     */
-    public Season chooseSeason(String seasonId) {
-        DatabaseLoader db = database();
-        if (seasonId == null || db.getGameData() == null) {
-            return null;
-        }
-        Season built = db.getSeasonByDataId(seasonId);
-        if (built != null && seasonId.equals(db.getGameData().startSeason())) {
-            return built;
-        }
-        if (!DatabaseLoader.chooseStartSeason(seasonId)) {
-            return null;
-        }
-        app.prepareNewGame(app.getSeed());
-        return database().getSeasonByDataId(seasonId);
     }
 
     /** NG-WORLD (DIV-03): how well the season's data is researched, from the game data's confidence counts */
@@ -489,15 +481,22 @@ public final class NewCareerBuilder {
      */
     void applySeed(NewCareerChoices choices) {
         Long seed = choices.seed();
-        if (seed == null || seed == app.getSeed()) {
+        Season season = choices.season();
+        // START-89: a season other than the one the database is built for rebuilds it too
+        String seasonId = season != null ? season.getDataId() : null;
+        boolean otherSeason = seasonId != null && database().getGameData() != null
+                && database().getGameData().isStartSeason(seasonId)
+                && (!seasonId.equalsIgnoreCase(database().getStartSeason())
+                        || database().getSeasonByDataId(seasonId) == null);
+        boolean otherSeed = seed != null && seed != app.getSeed();
+        if (!otherSeed && !otherSeason) {
             return;
         }
-        Season season = choices.season();
         List<Country> countries = new ArrayList<>(choices.countries());
         Country starting = choices.startingCountry();
         Profession profession = choices.profession();
         Club club = choices.club();
-        app.prepareNewGame(seed);
+        app.prepareNewGame(otherSeed ? seed : app.getSeed(), otherSeason ? seasonId : database().getStartSeason());
         DatabaseLoader db = database();
         if (season != null && season.getDataId() != null && db.getSeasonByDataId(season.getDataId()) != null) {
             choices.season(db.getSeasonByDataId(season.getDataId()));
@@ -602,6 +601,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
+        DifficultyOptions.record(currentGame, choices.difficulty(), null); // DIFF-01: Normal leaves no mark
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)
         com.rndmodgames.futtoboru.engine.era.Meetings.ensureSeeded(currentGame);
 

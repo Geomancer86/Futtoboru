@@ -48,6 +48,8 @@ import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.Difficulty;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -127,6 +129,10 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
+    private ShellChoice difficultyChoice;
+    private Label difficultyWhy;
+    private VisTable difficultyTable;
     // DESK-PRESET: the desk preset dial of the Your start step and its why line
     private Label deskWhy;
     /** START-AUG: the start choice's why line */
@@ -159,14 +165,7 @@ public class NewCareerScreen implements Screen {
         seasons = builder.seasons();
         managers = builder.savedManagers();
         if (!seasons.isEmpty()) {
-            Season built = seasons.get(0).season();
-            for (SeasonOption option : seasons) { // START-1892: the season the world is built for
-                if (builder.isBuiltFor(option.season())) {
-                    built = option.season();
-                    break;
-                }
-            }
-            pickSeason(built);
+            pickSeason(seasons.get(0).season());
         }
         this.birthDate = new DateOfBirthSelectBox(GameFormat.locale(), careerStartYear());
         // the newest profile (the one just made), as the old season screen picked it
@@ -226,27 +225,24 @@ public class NewCareerScreen implements Screen {
 
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
-        if (season != null && !builder.isBuiltFor(season) && season.getDataId() != null) {
-            // START-1892: another start season: the world is built for it (same seed), the cards read again
-            Season built = builder.chooseSeason(season.getDataId());
-            if (built == null) {
-                return;
-            }
-            season = built;
-            seasons.clear();
-            seasons.addAll(builder.seasons());
-            Profession picked = choices.profession();
-            choices.profession(null);
-            for (Profession p : builder.professions()) {
-                if (picked != null && p.getDataId() != null && p.getDataId().equals(picked.getDataId())) {
-                    choices.profession(p);
+        // START-89: a start season the database is not built for builds its world now (its clubs for the next steps)
+        Season built = builder.useSeason(season);
+        if (built != season) {
+            for (int i = 0; i < seasons.size(); i++) {
+                SeasonOption o = seasons.get(i);
+                if (o.season() == season) {
+                    seasons.set(i, new SeasonOption(built, o.name(), o.description(), o.startDate(), o.urlSource(),
+                            o.countries(), o.research()));
                 }
             }
-            if (choices.profession() == null && !builder.professions().isEmpty()) {
-                choices.profession(builder.professions().get(0));
+            Profession p = choices.profession();
+            if (p != null && p.getDataId() != null) {
+                Profession fresh = game.getSession().database().getProfessionByDataId(p.getDataId());
+                choices.profession(fresh != null ? fresh : p);
             }
             choices.club(null);
         }
+        season = built;
         choices.season(season);
         countries = builder.countries(season);
         List<Country> selected = new ArrayList<>();
@@ -613,6 +609,25 @@ public class NewCareerScreen implements Screen {
         worldModeWhy.setName("world-mode-why");
         worldModeWhy.setWrap(true);
         shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // DIFF-01 (D67): the difficulty; Normal is the vision, Easy and Hard are named aids and burdens, all in words
+        content.add(caption("difficulty")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        Difficulty[] levels = Difficulty.values();
+        String[] levelLabels = new String[levels.length];
+        for (int i = 0; i < levels.length; i++) {
+            levelLabels[i] = text(levels[i].labelKey());
+        }
+        difficultyChoice = skin.segmented(levelLabels, choices.difficulty().ordinal(), this::pickDifficulty);
+        difficultyChoice.setName("difficulty-dial");
+        content.add(difficultyChoice).left().row();
+        difficultyWhy = new WrapLabel(difficultyWhyText(), skin.smallDimStyle);
+        difficultyWhy.setName("difficulty-why");
+        difficultyWhy.setWrap(true);
+        shareWidth(content.add(difficultyWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        difficultyTable = new VisTable();
+        difficultyTable.setName("difficulty-table");
+        fillDifficultyTable();
+        shareWidth(content.add(difficultyTable), UiTheme.size("newcareer.content.w")).left().padTop(UiTheme.space("xs"))
+                .row();
         // CRAM-INFLATION: money and inflation, a world option fixed at New Game
         content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         String[] modes = new String[Inflation.MODES.length];
@@ -702,6 +717,51 @@ public class NewCareerScreen implements Screen {
         return sub == null ? why : text(sub) + ". " + why;
     }
 
+    /** DIFF-01: the difficulty picked; its why line and the modifier table follow (the preset dial is not touched) */
+    void pickDifficulty(int index) {
+        choices.difficulty(Difficulty.values()[index]);
+        if (difficultyChoice != null) {
+            difficultyChoice.select(choices.difficulty().ordinal());
+        }
+        if (difficultyWhy != null) {
+            difficultyWhy.setText(difficultyWhyText());
+        }
+        fillDifficultyTable();
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** DIFF-01: the subtitle ("A kindly committee") and the one-line why of the chosen level */
+    private String difficultyWhyText() {
+        Difficulty level = choices.difficulty();
+        String why = text(level.whyKey());
+        String sub = level.subtitleKey();
+        return sub == null ? why : text(sub) + ". " + why;
+    }
+
+    /** DIFF-01: one row per modifier of the chosen level: what it changes, its value in words, Game aid / Game burden */
+    private void fillDifficultyTable() {
+        if (difficultyTable == null) {
+            return;
+        }
+        difficultyTable.clearChildren();
+        Difficulty level = choices.difficulty();
+        float width = UiTheme.size("newcareer.content.w");
+        for (DifficultyMods.Row row : DifficultyMods.rows()) {
+            Label name = new WrapLabel(row.name(), skin.textStyle);
+            name.setWrap(true);
+            Label value = new WrapLabel(DifficultyMods.words(row, level), skin.smallDimStyle);
+            value.setWrap(true);
+            String tag = row.labelAt(level);
+            Label label = new WrapLabel(tag == null ? "" : text(DifficultyMods.labelKey(tag)), skin.smallAccentStyle);
+            label.setWrap(true);
+            shareWidth(difficultyTable.add(name), width * 0.45f).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(value), width * 0.30f).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(label), width * 0.20f).left().row();
+        }
+    }
+
     /** W-01 (D63 Q2): true when WORLD_DIVERGENCE option B may be picked with the chosen world setting (else greyed) */
     boolean divergenceGuidedAllowed() {
         return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
@@ -713,6 +773,19 @@ public class NewCareerScreen implements Screen {
         }
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
+        }
+    }
+
+    /** START-89: the season cards in order (what the season step shows) */
+    List<SeasonOption> seasonOptions() {
+        return seasons;
+    }
+
+    /** START-89: a season card clicked (its world is built when the database holds another season) */
+    void pickSeasonAt(int index) {
+        SeasonOption option = seasons.get(index);
+        if (option.season() != choices.season()) {
+            pickSeason(option.season());
         }
     }
 
@@ -1082,6 +1155,13 @@ public class NewCareerScreen implements Screen {
             badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();
         }
+        // DIFF-01: a level other than Normal is badged
+        if (choices.difficulty().nonDefault()) {
+            summaryRow("difficulty", text(choices.difficulty().labelKey()));
+            Label badge = new WrapLabel(text("newcareer_sum_badge_difficulty"), skin.smallAccentStyle);
+            badge.setName("difficulty-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
         if (Inflation.nonDefault(Inflation.selectedId())) {
             summaryRow("inflation", text(Inflation.labelKey(Inflation.selectedId())));
             summary.add(new WrapLabel(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
@@ -1355,7 +1435,7 @@ public class NewCareerScreen implements Screen {
         }
         List<String> parts = new ArrayList<>(option.leagues());
         parts.addAll(option.cups());
-        parts.add(LanguageModLoader.format("newcareer_country_clubs", option.clubs()));
+        parts.add(GameFormat.plural("newcareer_country_clubs", option.clubs()));
         parts.add(LanguageModLoader.format("newcareer_country_players", option.estimatedPlayers()));
         return String.join(" · ", parts);
     }

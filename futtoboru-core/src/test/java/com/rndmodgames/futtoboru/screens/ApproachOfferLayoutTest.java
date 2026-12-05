@@ -126,6 +126,38 @@ class ApproachOfferLayoutTest {
         }
     }
 
+    /** CAREER-06: the Show the committee button, and the committee's reaction line with its why */
+    @Test
+    void showTheCommitteeAnswersWithAReactionLine() {
+        SaveGame game = NewGameFixture.newGame(application);
+        JobOffer offer = approachFromDerby(game);
+        offer.setSalary(new java.math.BigDecimal("5.00"));
+        game.getCurrentClub().getCommittee().setConfidence(70);
+        game.getOwner().setReputation(80);
+        Stage stage = stageOf(1280, 720);
+        try {
+            JobOfferScreenTable table = new JobOfferScreenTable(application);
+            table.setFillParent(true);
+            stage.addActor(table);
+            stage.act(0f);
+            table.layout();
+            assertNull(table.findActor(JobOfferScreenTable.NAME_REACTION), "no reaction until he shows it");
+            Actor show = table.findActor(JobOfferScreenTable.NAME_SHOW);
+            assertNotNull(show, "Show the committee");
+            assertTrue(table.getPrefWidth() <= stage.getWidth() + 1, "the letter fits 1280 with the button");
+
+            show.fire(new ChangeListener.ChangeEvent());
+            stage.act(0f);
+            table.layout();
+            assertTrue(offer.isShown());
+            assertNotNull(table.findActor(JobOfferScreenTable.NAME_REACTION), "the committee's answer and why");
+            assertNull(table.findActor(JobOfferScreenTable.NAME_SHOW), "once only");
+            assertTrue(table.getPrefWidth() <= stage.getWidth() + 1);
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void acceptingTheApproachMovesTheSecretary() {
         SaveGame game = NewGameFixture.newGame(application);

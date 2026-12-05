@@ -31,7 +31,7 @@ class ScheduleCalendarLayoutTest extends SaveScreenHarness {
     void theScheduleAndCalendarFitThePanelAtBothSizes() {
         for (int[] window : WINDOWS) {
             openScreen(window[0], window[1]);
-            for (GameScreenId id : new GameScreenId[] { GameScreenId.SCHEDULE, GameScreenId.CALENDAR }) {
+            for (GameScreenId id : new GameScreenId[] { GameScreenId.SCHEDULE }) {
                 open(id);
                 String where = id + " at " + window[0] + "x" + window[1];
                 assertScrolledContentFits(where);

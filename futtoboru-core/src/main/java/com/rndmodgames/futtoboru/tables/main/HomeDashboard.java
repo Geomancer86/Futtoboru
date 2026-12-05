@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.FinancialSnapshot;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.TeamSheet;
@@ -47,7 +48,7 @@ public final class HomeDashboard {
 
     /** The club's last played match. {@code competition} is the league/cup name, or null for a friendly. */
     public record Result(LocalDateTime date, String opponent, boolean home, int goalsFor, int goalsAgainst,
-            int matchType, String competition) {
+            int matchType, String competition, String scorers, int attendance) {
     }
 
     /** The club's place in its league table (1 = top). */
@@ -82,7 +83,7 @@ public final class HomeDashboard {
      * week's net ({@code trendSign} +1/0/-1 with its word key) and how the wage bill sits against income (a word
      * key). {@code periodNet} is the period's income less outgoings, shown only when "Show figures" is on.
      */
-    public record BalanceCue(String trendKey, int trendSign, BigDecimal periodNet, String wageKey) {
+    public record BalanceCue(String trendKey, int trendSign, BigDecimal periodNet, String wageKey, BigDecimal wageBill) {
     }
 
     /** HOME-WIDGETS: rows of the league slice either side of the player's club. */
@@ -267,7 +268,31 @@ public final class HomeDashboard {
                 : competitionName(game, last.getCompetitionId());
         return new Result(last.getMatchDateTime(), opponent != null ? opponent.getName() : null, home,
                 home ? last.getHomeGoals() : last.getAwayGoals(), home ? last.getAwayGoals() : last.getHomeGoals(),
-                matchType(last), competition);
+                matchType(last), competition, scorersOf(club, home ? last.getHomeScorerIds() : last.getAwayScorerIds()),
+                last.getAttendance() != null ? last.getAttendance() : 0);
+    }
+
+    /** QOL2-U7: our scorers of a match as "Smith 2, Jones", or null when none is known (old saves, a goalless side). */
+    static String scorersOf(Club club, List<Long> ids) {
+        if (club == null || ids == null || ids.isEmpty()) {
+            return null;
+        }
+        java.util.Map<Long, Player> squad = com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(club);
+        java.util.Map<String, Integer> goals = new java.util.LinkedHashMap<>();
+        for (Long id : ids) {
+            Player p = id != null ? squad.get(id) : null;
+            if (p != null) {
+                String last = p.getPerson() != null && p.getPerson().getLastname() != null ? p.getPerson().getLastname()
+                        : com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p);
+                goals.merge(last, 1, Integer::sum);
+            }
+        }
+        if (goals.isEmpty()) {
+            return null;
+        }
+        StringBuilder out = new StringBuilder();
+        goals.forEach((name, n) -> out.append(out.length() > 0 ? ", " : "").append(name).append(n > 1 ? " " + n : ""));
+        return out.toString();
     }
 
     /** The club's place in its league table, or null when it is in none (PT-C01-3: the preview reads it too). */
@@ -366,7 +391,7 @@ public final class HomeDashboard {
             wageKey = ratio < 0.6 ? "dashboard_wages_within"
                     : ratio <= 1.0 ? "dashboard_wages_tight" : "dashboard_wages_over";
         }
-        return new BalanceCue(trendKey, sign, net, wageKey);
+        return new BalanceCue(trendKey, sign, net, wageKey, wages);
     }
 
     private static boolean contains(League league, Club club) {

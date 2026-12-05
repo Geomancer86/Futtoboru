@@ -88,7 +88,11 @@ class UxWalkerTest {
             "ellipsised label [A-Za-z]+ \".*\" in VisTable VisTable VisTable MainGameMenuTable needs",
             "PT1-03: the top bar's club name ends in \"...\" at 1280 logical width (whole at 1920)",
             "ellipsised label [A-Za-z]+ \".*\" in VisTable VisTable MainGameMenuTable VisTable needs",
-            "PT-FIX-SQUASH: the top bar's balance and next fixture give way first at 1280 logical width");
+            "PT-FIX-SQUASH: the top bar's balance and next fixture give way first at 1280 logical width",
+            "ellipsised label LinkLabel \".*\" in VisTable PlayersListTable AutoFocusScrollPane SquadScreenTable needs",
+            "QOL2-U2: a long name in the squad list ends in \"...\" so the vs button keeps its column; the link opens the man",
+            "ellipsised label LinkLabel \".*\" in VisTable VisTable AutoFocusScrollPane RetainedListScreenTable needs",
+            "QOL2-U2: a long name in the retained list ends in \"...\" when UiFit shrinks the column; the link opens the man");
 
     @TempDir
     static Path folder;

@@ -1,7 +1,6 @@
 package com.rndmodgames.futtoboru.menu.topmenu;
 
 import java.time.LocalDate;
-import java.time.format.DateTimeParseException;
 import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.BiConsumer;
@@ -14,7 +13,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisRadioButton;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
-import com.kotcrab.vis.ui.widget.VisTextField;
+import com.rndmodgames.components.DayPicker;
 import com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -38,12 +37,14 @@ public final class CommitteeHolidayDialog extends VisDialog {
 
     private final LocalDate today;
     private final Map<CommitteeHoliday.Until, VisRadioButton> choices = new EnumMap<>(CommitteeHoliday.Until.class);
-    private final VisTextField dateField = new VisTextField();
+    private final DayPicker dateField;
     private final VisLabel error = new WrapLabel("");
 
     public CommitteeHolidayDialog(LocalDate today, BiConsumer<CommitteeHoliday.Until, LocalDate> onStart) {
         super(LanguageModLoader.getValue("holiday_title"));
         this.today = today;
+        // QOL2-U5: a day is picked, never typed; the years cover the two seasons the holiday may last
+        dateField = new DayPicker(GameFormat.locale(), today.getYear(), 3, today.plusDays(28));
         setModal(true);
         setMovable(false);
 
@@ -66,10 +67,8 @@ public final class CommitteeHolidayDialog extends VisDialog {
         choices.get(CommitteeHoliday.Until.LEAGUE_OPENING).setChecked(true);
 
         dateField.setName(DATE_FIELD);
-        dateField.setMessageText(LanguageModLoader.getValue("holiday_date_hint"));
-        dateField.setText(today.plusDays(28).toString());
         VisTable dateRow = new VisTable(true);
-        dateRow.add(dateField).width(UiTheme.size("newcareer.field.w")).left();
+        dateRow.add(dateField).left();
         dateRow.add(new com.rndmodgames.futtoboru.ui.WrapLabel(LanguageModLoader.getValue("holiday_date_hint"))).left();
         body.add(dateRow).left().padLeft(UiTheme.space("lg")).row();
 
@@ -133,11 +132,7 @@ public final class CommitteeHolidayDialog extends VisDialog {
 
     /** The day written in the field, or null when it is not a valid end. */
     LocalDate pickedDate() {
-        try {
-            LocalDate d = LocalDate.parse(dateField.getText().trim());
-            return CommitteeHoliday.validDate(today, d) ? d : null;
-        } catch (DateTimeParseException e) {
-            return null;
-        }
+        LocalDate d = dateField.getDate();
+        return CommitteeHoliday.validDate(today, d) ? d : null;
     }
 }

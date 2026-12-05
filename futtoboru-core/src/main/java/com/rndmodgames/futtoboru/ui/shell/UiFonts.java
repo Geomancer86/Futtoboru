@@ -47,6 +47,10 @@ final class UiFonts implements Disposable {
     final BitmapFont gameHeading;
     final BitmapFont gameTitle;
     final BitmapFont gameDisplay;
+    /** QOL2-U5: the body font at the heading, title and display sizes, for money (Cinzel draws "s" and "d" as small capitals) */
+    final BitmapFont gameMoneyHeading;
+    final BitmapFont gameMoneyTitle;
+    final BitmapFont gameMoneyDisplay;
 
     UiFonts(ShellTheme theme, int scale) {
         BitmapFont skinFont = VisUI.getSkin().getFont("default-font");
@@ -65,6 +69,9 @@ final class UiFonts implements Disposable {
         gameHeading = font(theme.headingFont, sized(game[3], k), scale, skinFont);
         gameTitle = font(theme.headingFont, sized(game[4], k), scale, skinFont);
         gameDisplay = font(theme.headingFont, sized(game[5], k), scale, skinFont);
+        gameMoneyHeading = font(theme.bodyFont, sized(game[3], k), scale, skinFont);
+        gameMoneyTitle = font(theme.bodyFont, sized(game[4], k), scale, skinFont);
+        gameMoneyDisplay = font(theme.bodyFont, sized(game[5], k), scale, skinFont);
     }
 
     static int sized(int size, float factor) {
