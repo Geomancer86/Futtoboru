@@ -839,6 +839,9 @@ public class FriendlyArranger {
 
     /** True when {@code club} has an unplayed match other than {@code except} on {@code day}. */
     public static boolean hasMatchOn(Club club, LocalDate day, Match except) {
+        if (com.rndmodgames.futtoboru.engine.travel.Tours.awayOn(club, day)) {
+            return true; // TOUR-01: the first team is abroad
+        }
         if (club.getScheduledMatches() == null) {
             return false;
         }
