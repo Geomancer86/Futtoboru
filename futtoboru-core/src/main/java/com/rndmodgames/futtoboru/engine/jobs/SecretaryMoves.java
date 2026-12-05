@@ -44,6 +44,8 @@ public final class SecretaryMoves {
     public static final int MOVES_PER_WEEK = 3;
     /** the chance a secretary who could apply does, placeholder (D30) */
     static final double APPLY_CHANCE = 0.5;
+    /** CAREER-03: the chance a serving man who did not apply is approached by the vacant club instead, placeholder (D30) */
+    static final double APPROACH_CHANCE = 0.25;
     /** standing a serving man gains per step of his club's standing, placeholder (D30) */
     static final int SERVING_BONUS = 6;
     /** a man the club generates for a post has the default standing (Person's) */
@@ -59,6 +61,8 @@ public final class SecretaryMoves {
     private final JobManager jobs;
     private final RandomSource root;
     private int movesPerWeek = MOVES_PER_WEEK;
+    /** the men of the last {@link #applicants} call whom the club approached (they did not apply) */
+    private final java.util.Set<Long> approachedIds = new java.util.HashSet<>();
 
     public SecretaryMoves(SaveGame game, ClubStaffManager staff, JobManager jobs, RandomSource root) {
         this.game = game;
@@ -111,6 +115,7 @@ public final class SecretaryMoves {
      */
     List<Person> applicants(Club club, Profession post, int pickWeight, String key) {
         List<Person> out = new ArrayList<>();
+        approachedIds.clear();
         Map<Person, Integer> weights = new LinkedHashMap<>();
         Person owner = game.getOwner();
         int rank = rank(game, club);
@@ -132,6 +137,11 @@ public final class SecretaryMoves {
             if (root.fork("secretary-apply:" + key + ":" + man.getId()).nextDouble() < APPLY_CHANCE) {
                 out.add(man);
                 weights.put(man, weight);
+            } else if (root.fork("secretary-approach:" + key + ":" + man.getId()).nextDouble() < APPROACH_CHANCE) {
+                // CAREER-03: AI parity: a club writes to a man who holds a post and did not apply
+                out.add(man);
+                weights.put(man, weight);
+                approachedIds.add(man.getId());
             }
         }
         out.sort(Comparator.comparing((Person p) -> -weights.get(p)).thenComparing(Person::getId));
@@ -162,7 +172,9 @@ public final class SecretaryMoves {
         LocalDateTime today = game.getGameDate();
         game.getSecretaryMoves().removeIf(m -> m == null || m.getDate() == null
                 || m.getDate().isBefore(today.minusDays(KEEP_DAYS)));
-        game.getSecretaryMoves().add(new SecretaryMove(today, man.getId(), from.getId(), club.getId()));
+        SecretaryMove record = new SecretaryMove(today, man.getId(), from.getId(), club.getId());
+        record.setApproached(approachedIds.contains(man.getId()));
+        game.getSecretaryMoves().add(record);
         JobOpening advert = jobs.createJobOpening(from, post);
         if (advert != null) {
             advert.setHeldOpen(true); // filled the same way at its deadline; the player may apply meanwhile
