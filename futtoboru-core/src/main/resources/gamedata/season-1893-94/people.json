@@ -90,19 +90,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "alex-paton-1865",
-    "firstName": "Alex",
-    "lastName": "Paton",
-    "born": "1869-08-13",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/Alex_Paton"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: half-back."
-  },
-  {
     "id": "alex-sands-burslem-port-vale-1865",
     "firstName": "Alex",
     "lastName": "Sands",
@@ -773,19 +760,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: half-back, 1894 final."
   },
   {
-    "id": "charlie-partridge-1865",
-    "firstName": "Charlie",
-    "lastName": "Partridge",
-    "born": "1867",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
-      "https://en.wikipedia.org/wiki/Charles_Partridge_(footballer)"
-    ],
-    "notes": "Goalkeeper, 3 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
-  },
-  {
     "id": "charlie-quinn-1865",
     "firstName": "Charlie",
     "lastName": "Quinn",
@@ -898,19 +872,6 @@
       "https://londonhearts.com/scores/games/189412221.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "david-howat-1865",
-    "firstName": "David",
-    "lastName": "Howat",
-    "born": "1870-10-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189103301.html",
-      "https://en.wikipedia.org/wiki/David_Howat"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (royal-arsenal, 1890-91); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "david-mcinroy-1865",
@@ -1381,20 +1342,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page. Merged duplicate george-eccles-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
   },
   {
-    "id": "gavin-crawford-1865",
-    "firstName": "Gavin",
-    "lastName": "Crawford",
-    "born": "1869-01-24",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
-      "https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer)",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page). Merged duplicate gavin-crawford-1867. R-409: Wikidata P54 span royal-arsenal 1891-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Gavin_Crawford_(footballer))."
-  },
-  {
     "id": "george-bowman-1872",
     "firstName": "George",
     "lastName": "Bowman",
@@ -1849,19 +1796,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "hughie-clifford-1866",
-    "firstName": "Hughie",
-    "lastName": "Clifford",
-    "born": "1866-01-26",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hughie_Clifford",
-      "https://www.wikidata.org/wiki/Q5933529"
-    ],
-    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified."
-  },
-  {
     "id": "isaac-lithgow-1865",
     "firstName": "Isaac",
     "lastName": "Lithgow",
@@ -1913,20 +1847,6 @@
       "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
     ],
     "notes": "R-409: Wikidata P54 span notts-county 1894-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Chadburn). Merged duplicate john-chadburn-1865. R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
-  },
-  {
-    "id": "jack-earp-1865",
-    "firstName": "Jack",
-    "lastName": "Earp",
-    "born": "1872-09-06",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189101031.html",
-      "https://en.wikipedia.org/wiki/Jack_Earp",
-      "https://londonhearts.com/scores/games/189411121.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (nottingham-forest, 1890-91); full name as printed, no birth source found (1865 placeholder). Merged duplicate jack-earp-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
     "id": "jack-mates-northwich-victoria-1865",
@@ -2301,20 +2221,6 @@
       "https://en.wikipedia.org/wiki/Jimmy_Grewer"
     ],
     "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865."
-  },
-  {
-    "id": "jimmy-mclachlan-1865",
-    "firstName": "Jimmy",
-    "lastName": "McLachlan",
-    "born": "1870",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/Jimmy_McLachlan"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
   },
   {
     "id": "jimmy-stott-1865",

@@ -73,7 +73,8 @@ class ScottishLeagueFoundingTests extends BaseTest {
         assertEquals(1890, SeasonCalendar.startYearOf(LocalDate.of(1891, 5, 31), "scotland"));
         assertEquals(1891, SeasonCalendar.startYearOf(LocalDate.of(1891, 6, 1), "scotland"));
         assertEquals(LocalDate.of(1889, 5, 1), SeasonCalendar.forSeason(1888).rolloverDay(), "England unchanged");
-        assertEquals(LocalDate.of(1890, 9, 13), SeasonCalendar.forSeason(1890, "england").leagueOpening());
+        // PACK-90: the 1890-91 pack's own calendar (the real first League Saturday, 6 Sep 1890)
+        assertEquals(LocalDate.of(1890, 9, 6), SeasonCalendar.forSeason(1890, "england").leagueOpening());
     }
 
     @Test
@@ -117,10 +118,14 @@ class ScottishLeagueFoundingTests extends BaseTest {
         }
         LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
         g.setGameDate(FOUNDED);
-        League sl = LeagueFoundingDay.daily(ctx, g.getGameDate()).get(0);
+        League sl = scottish(LeagueFoundingDay.daily(ctx, g.getGameDate()));
         for (Club c : sl.getLeagueClubs()) {
             assertTrue(realMen(c) >= 14, c.getName() + " real men in the career");
         }
+    }
+
+    private static League scottish(List<League> leagues) {
+        return leagues.stream().filter(l -> SCOTTISH.equals(l.getDataId())).findFirst().orElse(null);
     }
 
     private static long realMen(Club club) {
@@ -136,18 +141,20 @@ class ScottishLeagueFoundingTests extends BaseTest {
         int clubs = g.getAllClubs().size();
 
         g.setGameDate(FOUNDED.minusDays(1));
-        assertTrue(LeagueFoundingDay.daily(ctx, g.getGameDate()).isEmpty(), "nothing the day before");
-        assertEquals(clubs, g.getAllClubs().size());
+        // PACK-90: the Irish League (14 March 1890) is founded when the day jumps past it; Scotland waits
+        assertNull(scottish(LeagueFoundingDay.daily(ctx, g.getGameDate())), "nothing the day before");
+        clubs = g.getAllClubs().size(); // the Irish founders who entered on that call
 
         g.setGameDate(FOUNDED);
         List<League> founded = LeagueFoundingDay.daily(ctx, g.getGameDate());
-        assertEquals(1, founded.size());
-        League sl = founded.get(0);
+        League sl = scottish(founded);
+        assertNotNull(sl);
         assertEquals("Scottish League", sl.getName());
         assertEquals("scotland", sl.getCountryDataId());
         assertTrue(g.getMainAuthority().getLeagues().contains(sl));
         assertEquals(sl, Leagues.byDataId(g, SCOTTISH));
         assertEquals(11, sl.getLeagueClubs().size());
+        assertEquals(1, founded.size());
         assertEquals(clubs + 11, g.getAllClubs().size(), "the founders enter the world");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty());
         for (Club c : sl.getLeagueClubs()) {

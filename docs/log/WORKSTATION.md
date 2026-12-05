@@ -1594,3 +1594,7 @@
 - 2026-12-05 · CLAIM · PACK-90, RULE-90 · Season 3 non-lever cards (levers SCOT-PRO/VOTE-91 wait for 9 Dec; CARRY-90 after PACK-90)
 - 2026-12-05 · CLAIM+DONE · FIX-ECSGOLD (match-engine-council-review PM) · develop red EcsSideFactorsTest settled golden; bisect: PASS-WHY (stats T3) moved only the stats hash, score and engine snapshot unchanged; re-pinned with reason. Full fast tier 3671 green (2 ModPackLoad failures were a stale target/ fixture locally).
 - 2026-12-05 · CLAIM · S1 green streak (WS PM match-engine-council-review): 5 green DEV + 3 green Windows Soaks before v0.6.2 (15 Dec); red-fix lane at once on any red. v0.6.2 release-notes draft written (private), to finalise at tag time.
+
+- 2026-12-05 · DONE · PACK-90 · merged (gamedata/season-1890-91 follow-on, block 810k; Irish League AI founded 14 Mar 1890; pack L2 counting generated). **B3 PACK-89 note:** PACK-90 moved 1890-91 records out of season-1892-93 (history now 1891-92 only) via build_start_pack --follow-on; if PACK-89 conflicts, take develop's season packs + index.txt and re-run `python tools/data/build_start_pack.py --season 1890-91 --follow-on` (deterministic).
+- 2026-12-05 · DONE · RULE-90 · merged (McCrum penalty deferred, coded; G3 1890-91 100%; effective date 1890-09-01, announced 2 Jun 1890 kept in notes)
+- 2026-12-05 · CLAIM · CARRY-90

@@ -150,6 +150,33 @@
     ]
   },
   {
+    "id": "ifab-1890-mccrum-penalty-deferred",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1890-06-02",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyKickProposed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1890-mccrum-penalty-deferred",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "pressure": "scoring",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "William McCrum's penalty-kick idea (Milford, Co. Armagh, 1890) was put to the 1890 IFAB meeting by the Irish FA and deferred to 1891. The penalty itself is NOT in force in 1890-91: adopted 2 June 1891, effective 1891-92 (core ifab-1891-penalty-kick). The 1890 meeting day is not given by the page (2 June is the date core uses for the 1890 IFAB meeting); month certainty. RULE-90 (D68 promotion): effective is the first season played with the proposal on the table (1890-91, as ifab-1890-no-goal-from-goal-kick), not the 1891 meeting; rules.penaltyKickProposed makes close matches' reports carry the cry for the kick (MatchReport, EraRules.penaltyKickDebated) until rules.penaltyKick holds."
+  },
+  {
     "id": "press-1891-first-goal-nets",
     "kind": "equipment",
     "authority": "press",

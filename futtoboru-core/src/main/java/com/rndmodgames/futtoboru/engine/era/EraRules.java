@@ -118,6 +118,23 @@ public final class EraRules {
         return date != null && !"UMPIRES_AND_REFEREE".equals(at(date).getString("rules.officials"));
     }
 
+    /** RULE-90: the era parameter of the penalty kick proposed but not yet law (McCrum, IFAB June 1890, put off). */
+    public static final String PENALTY_KICK_PROPOSED = "rules.penaltyKickProposed";
+
+    /**
+     * RULE-90: true when the penalty kick is on the table but not the law on {@code date}: the Irish FA's proposal
+     * (William McCrum) was put off by the Board in June 1890, so 1890-91 is played without it while the papers argue
+     * for it; false once {@code rules.penaltyKick} holds (1891-92, or a Living History meeting's vote) and before 1890.
+     */
+    public static boolean penaltyKickDebated(LocalDate date) {
+        if (date == null) {
+            return false;
+        }
+        EraProfile.Resolved r = at(date);
+        return r.has(PENALTY_KICK_PROPOSED) && r.getBoolean(PENALTY_KICK_PROPOSED)
+                && !r.getBoolean("rules.penaltyKick");
+    }
+
     /**
      * FROST-01: the multiplier on the frozen-ground chance on {@code date} ({@code weather.frostShare}); 1 (off) when
      * the era data sets none, so seeded results do not move outside the 1890-91 hard winter.
