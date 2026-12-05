@@ -101,6 +101,16 @@ class ForeignLeaguesTests {
     }
 
     @Test
+    void aClubShowsTheNameItBoreThatSeason() {
+        String id = "buenos-aires-english-high-school";
+        assertEquals("Buenos Aires English High School", ForeignLeagues.clubName(id, 1893));
+        assertEquals("English High School Athletic Club", ForeignLeagues.clubName(id, 1900));
+        assertEquals("Alumni Athletic Club", ForeignLeagues.clubName(id, 1901));
+        assertEquals("Alumni Athletic Club", ForeignLeagues.clubName(id, 1905));
+        assertEquals("Lomas Athletic", ForeignLeagues.clubName("lomas-athletic", 1901));
+    }
+
+    @Test
     void thePaperHasTheWeeksResultsAndTheChampions() {
         java.util.function.Function<String, String> text = key -> switch (key) {
         case "foreign_argentina_name" -> "Argentine";

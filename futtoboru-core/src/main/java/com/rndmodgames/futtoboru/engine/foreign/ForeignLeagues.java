@@ -47,6 +47,7 @@ public final class ForeignLeagues {
 
     private static final String RESOURCE = "/foreign/argentina.csv";
     private static final Map<String, String> NAMES = new LinkedHashMap<>();
+    private static final Map<String, List<NameSpan>> SPANS = new LinkedHashMap<>();
     private static final Map<Integer, List<Result>> REAL = new TreeMap<>();
     private static final Map<Integer, List<Row>> REAL_TABLES = new TreeMap<>();
     private static final Map<Integer, List<Result>> REAL_PLAYOFFS = new TreeMap<>();
@@ -139,6 +140,24 @@ public final class ForeignLeagues {
         return REAL.isEmpty() ? FIRST_YEAR - 1 : ((TreeMap<Integer, List<Result>>) REAL).lastKey();
     }
 
+    /** A club's name in force from {@code from} to {@code to} (inclusive; null = on), from the club's nameHistory. */
+    private record NameSpan(int from, Integer to, String name) {
+    }
+
+    /** @return the name a club bore in {@code year} (its nameHistory), else its usual display name */
+    public static synchronized String clubName(String id, int year) {
+        load();
+        String best = null;
+        int bestFrom = Integer.MIN_VALUE;
+        for (NameSpan s : SPANS.getOrDefault(id, List.of())) {
+            if (s.from() <= year && (s.to() == null || year <= s.to()) && s.from() > bestFrom) {
+                best = s.name();
+                bestFrom = s.from();
+            }
+        }
+        return best != null ? best : clubName(id);
+    }
+
     /** @return the display name of a club of the league */
     public static synchronized String clubName(String id) {
         load();
@@ -229,12 +248,12 @@ public final class ForeignLeagues {
                 break;
             }
             boolean sim = season(seed, r.date().getYear()).generated();
-            lines.add(fill(text.apply("paper_abroad_row"), league, clubName(r.home()), r.homeGoals(), r.awayGoals(),
-                    clubName(r.away())) + (sim ? fill(text.apply("paper_abroad_sim")) : ""));
+            lines.add(fill(text.apply("paper_abroad_row"), league, clubName(r.home(), r.date().getYear()),
+                    r.homeGoals(), r.awayGoals(), clubName(r.away(), r.date().getYear())) + (sim ? fill(text.apply("paper_abroad_sim")) : ""));
         }
         Season ended = endedBetween(seed, from, to);
         if (ended != null && ended.champion() != null) {
-            lines.add(fill(text.apply("paper_abroad_champions"), clubName(ended.champion()), league, ended.year())
+            lines.add(fill(text.apply("paper_abroad_champions"), clubName(ended.champion(), ended.year()), league, ended.year())
                     + (ended.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
         }
         return lines;
@@ -282,6 +301,8 @@ public final class ForeignLeagues {
                 String[] f = line.split(",", -1);
                 switch (f[0]) {
                 case "n" -> NAMES.put(f[1], line.substring(line.indexOf(',', 2) + 1));
+                case "y" -> SPANS.computeIfAbsent(f[1], k -> new ArrayList<>()).add(new NameSpan(Integer.parseInt(f[2]),
+                        f[3].isEmpty() ? null : Integer.valueOf(f[3]), line.split(",", 5)[4]));
                 case "m" -> REAL.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
                 case "p" -> REAL_PLAYOFFS.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
                 case "t" -> REAL_TABLES.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>())
