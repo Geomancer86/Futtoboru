@@ -31,10 +31,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 6 | GBH-04 | TAKEN by WORKSTATION (ws/GBH-04 running) | - | - |
 | 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
-| PACK-92: D68/D61 F1: start packs season-1892-93 and season-1893-94 from staging (START-89 pipeline), gate report; unblocks B3 START-1892 | WORKSTATION | `ws/PACK-92` | 2026-12-05 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-| CAREER-12: D66 Q8 succession in 1.0: on retirement (or death/sacking with no post) the player continues as a next secretary, same save, legacy carried | WORKSTATION | `ws/CAREER-12` | 2026-12-05 |
 | CAREER-08: D66 Secretary profile page (five audiences, skills, career spells) + full dressing-room view Person.dressingRoom (promises, retained list, selection, discipline, training load, results) | WORKSTATION | `ws/CAREER-08` | 2026-12-05 |
+| PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
+| PROMO-PEOPLE: D68: core births R-710/722/725/729/733, R-726 core-id dedupes (Kelso by hand), R-747 core restores | WORKSTATION | `ws/PROMO-PEOPLE` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
