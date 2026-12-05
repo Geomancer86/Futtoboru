@@ -67,7 +67,8 @@ class SoakTests extends BaseTest {
     static final BigDecimal MONEY_LIMIT = new BigDecimal("1e12");
     static final List<String> report = new ArrayList<>();
     /** GATE-01 placeholder (D30): the share of clubs that may end a season in debt. */
-    static final double MAX_INSOLVENT_SHARE = Double.parseDouble(System.getProperty("soak.maxInsolventShare", "0.5"));
+    static final double MAX_INSOLVENT_SHARE = Double.parseDouble(System.getProperty("soak.maxInsolventShare",
+            String.valueOf(SeasonGuards.MAX_INSOLVENT_SHARE)));
     /** GATE-01 placeholder (D30): the champion's points over the most it could have won. */
     static final double MIN_CHAMPION_SHARE = 0.5;
     static final double MAX_CHAMPION_SHARE = 0.97;
@@ -130,37 +131,50 @@ class SoakTests extends BaseTest {
         Futtoboru app = new Futtoboru(seed);
         SaveGame game = NewGameFixture.newGameInSession(app); // prepareNewGame: fresh database + engine, the forced seed
         for (int season = 1; season <= seasons; season++) {
-            int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
-            int day = 0;
-            while (app.getGameEngine().getAuthorityManager().getSeasonRollovers() == before) {
-                assertTrue(++day <= DAY_BUDGET, "seed " + seed + " season " + season + " did not roll over within "
-                        + DAY_BUDGET + " days (now " + game.getGameDate() + ")");
-                NewGameFixture.play(app, game, 1, true);
-            }
-            // the next season's edition is generated after the annual meeting (G-08), some weeks after the rollover
-            // POST-01: one league can finish (and roll over) days before another whose last match was rearranged
-            // past its closing (FIX-RED: seed 100619, the Alliance on 19 Apr, the League on 21 Apr): wait for all
-            for (int extra = 0; extra < 200 && !(nextEditionsExist(game, season - 1) && leaguesFinished(game,
-                    season - 1)); extra++) {
-                NewGameFixture.play(app, game, 1, true);
-            }
+            playToSeasonEnd(app, game, "seed " + seed + " season " + season, season - 1);
             String where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
             checkSeason(where, game, season - 1);
-            // FIX-SOAK3: money is judged on a fixed day of the season, the last Sunday before the world's rollover day
-            // (1 May): the end of April's last gate week, before Monday's wages, as every check before START-89 fell.
-            // From 1889-90 the League closes on 22 Mar, and a check in its closing week missed April's gates (seed
-            // 100809: 18 of 35 in debt on 30 Mar 1890); on a weekday the clubs near nothing dip under it by the wage
-            // bill (100809, 1889: 14 on Sunday 28 Apr, 18 on Monday 29 Apr)
-            java.time.LocalDate moneyDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
-                    .forSeason(finishedSeasonStartYear(game, season - 1)).rolloverDay().minusDays(1)
-                    .with(java.time.temporal.TemporalAdjusters.previousOrSame(java.time.DayOfWeek.SUNDAY));
-            for (int extra = 0; extra < 60 && game.getGameDate().toLocalDate().isBefore(moneyDay); extra++) {
-                NewGameFixture.play(app, game, 1, true);
-            }
+            playToMoneyDay(app, game, season - 1);
             where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
             checkMoney(where, game);
             checkSolvency(where, game);
             checkSaveRoundTrip(where, game);
+        }
+    }
+
+    /**
+     * Plays to the season's rollover, then on until every running league of edition {@code index} has its final table
+     * and the next editions exist (SOAK-GUARDS: shared with {@link SeasonGuardsSeasonTests}).
+     */
+    static void playToSeasonEnd(Futtoboru app, SaveGame game, String label, int index) {
+        int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
+        int day = 0;
+        while (app.getGameEngine().getAuthorityManager().getSeasonRollovers() == before) {
+            assertTrue(++day <= DAY_BUDGET, label + " did not roll over within " + DAY_BUDGET + " days (now "
+                    + game.getGameDate() + ")");
+            NewGameFixture.play(app, game, 1, true);
+        }
+        // the next season's edition is generated after the annual meeting (G-08), some weeks after the rollover
+        // POST-01: one league can finish (and roll over) days before another whose last match was rearranged
+        // past its closing (FIX-RED: seed 100619, the Alliance on 19 Apr, the League on 21 Apr): wait for all
+        for (int extra = 0; extra < 200 && !(nextEditionsExist(game, index) && leaguesFinished(game, index)); extra++) {
+            NewGameFixture.play(app, game, 1, true);
+        }
+    }
+
+    /**
+     * FIX-SOAK3: money is judged on a fixed day of the season, the last Sunday before the world's rollover day
+     * (1 May): the end of April's last gate week, before Monday's wages, as every check before START-89 fell.
+     * From 1889-90 the League closes on 22 Mar, and a check in its closing week missed April's gates (seed
+     * 100809: 18 of 35 in debt on 30 Mar 1890); on a weekday the clubs near nothing dip under it by the wage
+     * bill (100809, 1889: 14 on Sunday 28 Apr, 18 on Monday 29 Apr)
+     */
+    static void playToMoneyDay(Futtoboru app, SaveGame game, int index) {
+        java.time.LocalDate moneyDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                .forSeason(finishedSeasonStartYear(game, index)).rolloverDay().minusDays(1)
+                .with(java.time.temporal.TemporalAdjusters.previousOrSame(java.time.DayOfWeek.SUNDAY));
+        for (int extra = 0; extra < 60 && game.getGameDate().toLocalDate().isBefore(moneyDay); extra++) {
+            NewGameFixture.play(app, game, 1, true);
         }
     }
 
@@ -236,9 +250,7 @@ class SoakTests extends BaseTest {
             CompetitionEdition edition = cup.getEditions().get(index);
             // CHARITY-01: a charity cup opens in April and runs on past the season's end (4 rounds and a replay reach
             // into May), so it is held to a winner only once its own last day (the edition's end date) has passed
-            if (edition.getChampionsId() == null && com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)
-                    && edition.getEndDate() != null && game.getGameDate() != null
-                    && edition.getEndDate().isAfter(game.getGameDate())) {
+            if (SeasonGuards.stillRunningCharity(cup, edition, game.getGameDate())) {
                 continue;
             }
             assertNotNull(edition.getChampionsId(), where + " " + cup.getName() + ": cup winner");
@@ -366,7 +378,7 @@ class SoakTests extends BaseTest {
     }
 
     static boolean insolventShareOk(int inDebt, int clubs) {
-        return clubs == 0 || (double) inDebt / clubs <= MAX_INSOLVENT_SHARE;
+        return inDebt <= SeasonGuards.debtBound(clubs, MAX_INSOLVENT_SHARE); // SOAK-GUARDS: one rule
     }
 
     static void checkSaveRoundTrip(String where, SaveGame game) {

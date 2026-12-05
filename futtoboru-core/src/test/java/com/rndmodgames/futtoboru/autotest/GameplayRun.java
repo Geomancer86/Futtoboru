@@ -432,13 +432,8 @@ public final class GameplayRun {
      * grew after the bound of 5 was set for 35 clubs: the Alliance 1889, Scotland and the non-league clubs 1890.
      */
     int dismissalBound(SaveGame g) {
-        int clubs = 0;
-        for (Club c : g.getAllClubs()) {
-            if (c.getCommittee() != null) {
-                clubs++;
-            }
-        }
-        return Math.max(plan.dismissalsPerSeason, (clubs + 4) / 5);
+        return com.rndmodgames.futtoboru.engine.SeasonGuards.dismissalBound(
+                com.rndmodgames.futtoboru.engine.SeasonGuards.committeeClubs(g.getAllClubs()), plan.dismissalsPerSeason);
     }
 
     private void rolloverBookkeeping() {
