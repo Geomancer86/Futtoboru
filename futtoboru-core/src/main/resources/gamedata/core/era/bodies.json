@@ -1,27 +1,41 @@
 {
-  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar.",
+  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar. GBH-02/03 (GOVERNING_BODIES 5.1): optional `kind`, `authority` (authorities.json id), `parents`, dated `members`, `powers` (the fixed list, dated), `offices`, `dissolved`, `founding`, and `majority` as a share or {default, <power>: share}. A body with no `meets` never holds a yearly meeting (sfa, faw, ifa and scottish-league sit nowhere yet: no V event names them).",
   "bodies": [
     {
       "id": "ifab",
       "name": "International Football Association Board",
       "meets": "06-02",
       "from": "1886-06-02",
+      "kind": "international",
+      "authority": "ifab",
+      "parents": [],
+      "powers": [
+        {
+          "power": "laws",
+          "from": "1886-06-02",
+          "note": "R-734: decisions bind all four associations; a Law change needs the Board (charter 1892)"
+        }
+      ],
       "members": [
         {
           "id": "fa",
-          "weight": 1
+          "weight": 1,
+          "from": "1886-06-02"
         },
         {
           "id": "sfa",
-          "weight": 1
+          "weight": 1,
+          "from": "1886-06-02"
         },
         {
           "id": "faw",
-          "weight": 1
+          "weight": 1,
+          "from": "1886-06-02"
         },
         {
           "id": "ifa",
-          "weight": 1
+          "weight": 1,
+          "from": "1886-06-02"
         }
       ],
       "majority": 0.75,
@@ -131,10 +145,55 @@
       "name": "The Football Association",
       "meets": "06-01",
       "from": "1863-10-26",
+      "kind": "national",
+      "authority": "football-association",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1871-07-20",
+          "note": "the Challenge Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1872-11-30",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1885-07-20",
+          "note": "professionals legal and registered; registration rules in the 1892 handbook (R-734)"
+        },
+        {
+          "power": "discipline",
+          "from": "1863-10-26",
+          "note": "the Council suspends and fines; printed in the 1892 handbook (R-734)"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1901-05-01",
+          "note": "maximum wage rule (verify, R-730); transfer registration and wage limits printed in 1906 (R-734)"
+        }
+      ],
       "memberClubs": "*",
       "country": "england",
       "seats": 40,
       "majority": 0.667,
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Football_Association"
@@ -266,6 +325,26 @@
       "name": "Football League annual general meeting",
       "meets": "05-25",
       "from": "1888-04-17",
+      "kind": "league",
+      "authority": "football-league",
+      "parents": [
+        {
+          "id": "fa",
+          "from": "1888-04-17"
+        }
+      ],
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1888-04-17",
+          "note": "format, election and re-election of its members"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1893-06-01",
+          "note": "retain-and-transfer (event league-1893-retain-and-transfer)"
+        }
+      ],
       "memberClubs": "football-league",
       "seats": 12,
       "majority": 0.75,
@@ -286,6 +365,227 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sfa",
+      "name": "Scottish Football Association",
+      "from": "1873-03-13",
+      "kind": "national",
+      "country": "scotland",
+      "authority": "scottish-fa",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1873-03-13",
+          "note": "the Scottish Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1873-03-13",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1873-03-13",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1873-03-13",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1873-03-13",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "faw",
+      "name": "Football Association of Wales",
+      "from": "1876-02-02",
+      "kind": "national",
+      "country": "wales",
+      "authority": "fa-wales",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1876-02-02",
+          "note": "the Welsh Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1876-02-02",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1876-02-02",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1876-02-02",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1876-02-02",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "ifa",
+      "name": "Irish Football Association",
+      "from": "1880-11-18",
+      "kind": "national",
+      "country": "ireland",
+      "authority": "irish-fa",
+      "parents": [
+        {
+          "id": "ifab",
+          "from": "1886-06-02"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 12,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1880-11-18",
+          "note": "the Irish Cup (placeholder)"
+        },
+        {
+          "power": "internationals",
+          "from": "1880-11-18",
+          "note": "placeholder"
+        },
+        {
+          "power": "eligibility",
+          "from": "1880-11-18",
+          "note": "amateur status; professionalism and registration dates are research (R-730)"
+        },
+        {
+          "power": "discipline",
+          "from": "1880-11-18",
+          "note": "placeholder"
+        }
+      ],
+      "offices": [
+        {
+          "id": "council",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1880-11-18",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irish_Football_Association"
+      ],
+      "notes": "GBH-03 (D68): a full body, no yearly meeting yet (no `meets`): AGM date, council and officers come from R-730 (D30 placeholders: seats, majority, powers). Founded on its authorities.json date."
+    },
+    {
+      "id": "scottish-league",
+      "name": "Scottish Football League",
+      "from": "1890-04-30",
+      "kind": "league",
+      "country": "scotland",
+      "authority": "scottish-football-league",
+      "parents": [
+        {
+          "id": "sfa",
+          "from": "1890-04-30"
+        }
+      ],
+      "memberClubs": "scottish-league",
+      "seats": 11,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1890-04-30",
+          "note": "format and re-election of its members (placeholder)"
+        }
+      ],
+      "offices": [
+        {
+          "id": "committee",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1890-04-30",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scottish_Football_League"
+      ],
+      "notes": "GBH-03 (D68): founded 30 April 1890 by the eleven founders of competitions.json `scottish-league` (sourced). No yearly meeting yet (no `meets`; the June re-election meeting is research, R-730). Seats, majority and powers are D30 placeholders."
     }
   ]
 }

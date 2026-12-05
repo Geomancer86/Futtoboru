@@ -355,7 +355,7 @@ public final class Delegate {
             return sent;
         }
         LocalDate ahead = today.plusDays(LETTER_DAYS);
-        for (Body body : data.bodies()) {
+        for (Body body : data.meetingBodies()) {
             if (ahead.equals(body.meeting(ahead.getYear())) && !ahead.isBefore(body.from())
                     && !game.getDelegateBook().containsKey("letter " + ahead.getYear() + " " + body.id())) {
                 Brief b = brief(game, data, era, body.id(), ahead.getYear());
