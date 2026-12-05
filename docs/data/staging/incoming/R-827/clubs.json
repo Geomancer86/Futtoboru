@@ -1,0 +1,46 @@
+[
+  {
+    "id": "thunder-santiago",
+    "name": "Thunder",
+    "fullName": "Thunder",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, second in the Asociación de Football de Santiago 1904 (8 points) and 1905 (8 points). Nothing else read."
+  },
+  {
+    "id": "coquimbo-santiago",
+    "name": "Coquimbo",
+    "fullName": "Coquimbo",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club (es Wikipedia lists its city as Santiago), fourth in the Asociación de Football de Santiago 1905. Not Coquimbo Unido (staged coquimbo-unido). Nothing else read."
+  },
+  {
+    "id": "deutscher-turnverein-santiago",
+    "name": "Deutscher Turnverein",
+    "fullName": "Deutscher Turnverein",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, in the Asociación de Football de Santiago 1903 to 1905 (1904 last with 1 point, 1905 fifth with 1 point). Nothing else read."
+  },
+  {
+    "id": "tucapel-santiago",
+    "name": "Tucapel",
+    "fullName": "Tucapel",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, in the Asociación de Football de Santiago 1903 to 1905 (1905 sixth, 1 point). Nothing else read."
+  }
+]
