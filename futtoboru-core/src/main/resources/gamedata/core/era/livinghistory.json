@@ -21,6 +21,13 @@
     "ifa": {"injuries": 0.0, "crowd-safety": 0.0, "scoring": -0.05, "competitiveness": 0.0}
   },
   "outlookNote": "W-07 placeholders (D30): each association's era lean per pressure word, added to the support; + favours a law on that word, - resists it.",
+  "hazards": {
+    "crowd-collapse": {"base": 0.002, "gateDays": 60, "fullFrom": 0.8, "ageYears": 40, "deadMax": 6, "injuredPerDead": 8,
+      "lossShare": 0.2, "fine": 50, "followUpDays": 30, "pressure": "crowd-safety", "bump": 0.15, "windowMonths": 12},
+    "club-collapse": {"base": 0.01, "minDebtLevel": 2, "followUpDays": 30, "pressure": "solvency", "bump": 0.15,
+      "windowMonths": 12}
+  },
+  "hazardsNote": "W-09 placeholders (D30): monthly base chance x cause per club; cause measures in engine/era/Hazards.",
   "confidence": "placeholder",
   "sources": [
     "docs/design/WORLD_SETTINGS.md section 4.4",

@@ -2030,6 +2030,16 @@ def check_livinghistory(data, where: str, rep: Report):
         for assoc, words in outlook.items():
             if not isinstance(words, dict) or any(not is_num(v) or not -0.5 <= v <= 0.5 for v in words.values()):
                 rep.error(f"{where}.outlook.{assoc}", "expected word -> number in -0.5..0.5")
+    # W-09: optional hazards: kind -> numbers (base chance 0..1, the pressure word it feeds)
+    hazards = data.get("hazards", {})
+    if not isinstance(hazards, dict):
+        rep.error(f"{where}.hazards", "expected an object of kind -> numbers")
+    else:
+        for kind, h in hazards.items():
+            if not isinstance(h, dict) or not is_num(h.get("base")) or not 0 <= h["base"] <= 1:
+                rep.error(f"{where}.hazards.{kind}.base", "expected a number 0..1")
+            elif h.get("pressure") not in ERA_PRESSURES:
+                rep.error(f"{where}.hazards.{kind}.pressure", f"expected one of {sorted(ERA_PRESSURES)}")
     if data.get("confidence") not in ERA_CONFIDENCE:
         rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 

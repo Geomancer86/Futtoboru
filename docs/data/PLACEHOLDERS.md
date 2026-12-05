@@ -94,7 +94,7 @@ In the game's words: a guess 2897 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1214 marked lines in 374 files.
+1216 marked lines in 376 files.
 
 | File | Lines |
 |---|---|
@@ -145,6 +145,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/discipline/RuleBook.java` | 31, 47, 49, 57, 59, 65, 292, 294 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/discipline/Temperament.java` | 15, 19, 21 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Delegate.java` | 37, 57, 59 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Hazards.java` | 49 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/PressureLedger.java` | 32, 52 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Stances.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/fans/FanMeter.java` | 24, 91, 104 |
@@ -420,6 +421,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/discipline/HealthRumoursTests.java` | 113 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/EcsFourSeasonSoakTests.java` | 71 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/DelegateTests.java` | 55 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/HazardsTests.java` | 229 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/MeetingsTests.java` | 164 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/MinutesTests.java` | 48 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/StanceTests.java` | 68 |
