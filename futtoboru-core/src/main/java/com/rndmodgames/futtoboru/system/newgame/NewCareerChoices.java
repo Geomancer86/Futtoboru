@@ -89,6 +89,14 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** W-11: the Sandbox rule book picks of the new career (only read when the world setting is Sandbox) */
+    private final com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxPicks =
+            new com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks();
+
+    public com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxPicks() {
+        return sandboxPicks;
+    }
+
     /** W-01: the world setting (Historical by default; a preset sets it, a hand pick turns the dial to Custom) */
     private WorldMode worldMode = WorldMode.DEFAULT;
 

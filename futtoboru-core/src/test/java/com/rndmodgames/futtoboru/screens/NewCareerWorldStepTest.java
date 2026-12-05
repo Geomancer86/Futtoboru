@@ -288,6 +288,44 @@ class NewCareerWorldStepTest extends BaseTest {
         }
     }
 
+    /** W-11: the Sandbox preset opens the rule book at New Career; it fits 1280x720 and 2560x1440; a pick is kept */
+    @Test
+    void theSandboxPresetOpensTheRuleBook() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            screen.buildStepNow(NewCareerScreen.WORLD, false);
+            layout(screen.stage(), 1280, 720);
+            Group holder = screen.stage().getRoot().findActor("rule-book");
+            assertEquals(0, holder.getChildren().size, "no rule book outside Sandbox");
+
+            screen.pickPreset(RealismPreset.SANDBOX.ordinal());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                layout(screen.stage(), size[0], size[1]);
+                assertTrue(holder.getChildren().size > 0, "the rule book is on the page");
+                String id = com.rndmodgames.futtoboru.engine.era.SandboxRules.rows().get(0).id();
+                for (String name : new String[] { "rulebook-row-" + id, "rulebook-pick-" + id,
+                        com.rndmodgames.futtoboru.tables.authority.RuleBookPanel.FLOORS }) {
+                    Actor actor = screen.stage().getRoot().findActor(name);
+                    assertNotNull(actor, name);
+                    float right = actor.localToStageCoordinates(new Vector2(actor.getWidth(), 0)).x;
+                    assertTrue(right <= size[0] + EPS, size[0] + ": " + name + " ends at " + right);
+                }
+            }
+            var first = com.rndmodgames.futtoboru.engine.era.SandboxRules.rows().get(0);
+            ShellChoice pick = screen.stage().getRoot().findActor("rulebook-pick-" + first.id());
+            pick.button(3).setChecked(true);
+            pick.button(3).fire(new ChangeEvent());
+            assertEquals(com.rndmodgames.futtoboru.engine.era.SandboxRules.Mode.NEVER,
+                    screen.choices().sandboxPicks().get(first).mode(), "never, in words");
+
+            screen.pickPreset(RealismPreset.HISTORICAL.ordinal());
+            assertEquals(0, holder.getChildren().size, "the rule book goes with Sandbox");
+        } finally {
+            Inflation.select(Inflation.DEFAULT);
+            screen.dispose();
+        }
+    }
+
     /** DIFF-01: the difficulty row: Normal by default, a live table of the modifier rows in words, badged when not Normal */
     @Test
     void theDifficultyRowShowsItsModifierRowsLive() {

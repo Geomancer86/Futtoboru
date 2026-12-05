@@ -80,6 +80,10 @@ public final class ClubRecordsPanel {
         Cards.section(card, LanguageModLoader.getValue("career_heading"), 2);
         CareerRecord c = game != null && game.getCareerRecord() != null ? game.getCareerRecord() : new CareerRecord();
         Cards.fact(card, LanguageModLoader.getValue("career_difficulty"), difficultyTag(game)); // DIFF-03
+        String sandbox = com.rndmodgames.futtoboru.engine.era.SandboxRules.tag(game); // W-11
+        if (sandbox != null) {
+            Cards.fact(card, LanguageModLoader.getValue("career_world"), sandbox);
+        }
         Cards.fact(card, LanguageModLoader.getValue("career_seasons"), GameFormat.integer(c.getSeasons()));
         Cards.fact(card, LanguageModLoader.getValue("career_cups"), GameFormat.integer(c.getCups()));
         Cards.fact(card, LanguageModLoader.getValue("career_men"), GameFormat.integer(c.getMenSigned()));

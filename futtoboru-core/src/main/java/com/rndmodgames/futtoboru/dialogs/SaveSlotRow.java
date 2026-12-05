@@ -83,6 +83,11 @@ final class SaveSlotRow {
         return s.isMadeEasier() ? LanguageModLoader.format("difficulty_tag_made_easier", name) : name;
     }
 
+    /** W-11: @return "Sandbox: the penalty kick from 1888", or null when the career is not a Sandbox one */
+    public static String sandbox(SaveSummary s) {
+        return s.getSandboxTag();
+    }
+
     /** @return the real date and time it was saved, or null */
     static String savedAt(SaveSummary s) {
         return s.getSavedAt() != null ? GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt())

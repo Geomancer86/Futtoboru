@@ -54,6 +54,8 @@ public class AuthorityScreenTable extends VisTable {
     private static final String APPLIES_KEY = "authority_applies_";
     /** W-06: the name of the Meeting card (headless tests find it). */
     public static final String MEETING_CARD_NAME = "authority-meeting-card";
+    /** W-11: the name of the Sandbox rule book (headless tests find it). */
+    public static final String RULE_BOOK_NAME = "authority-rule-book";
     /** the suffixes of an era event's message keys */
     private static final String TITLE = ".title";
     private static final String BODY = ".body";
@@ -121,6 +123,21 @@ public class AuthorityScreenTable extends VisTable {
             VisTable cardTable = meetingCard(card);
             cardTable.setName(MEETING_CARD_NAME);
             content.add(cardTable).growX().padLeft(pad()).row();
+        }
+
+        if (com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)) { // W-11: the rule book
+            section(text("sandbox_book"));
+            VisTable book = new VisTable(false);
+            book.setName(RULE_BOOK_NAME);
+            book.top().left();
+            String tag = com.rndmodgames.futtoboru.engine.era.SandboxRules.tag(currentGame);
+            book.add(new WrapLabel(tag)).left().padBottom(UiTheme.space("xs")).row();
+            for (String line : com.rndmodgames.futtoboru.engine.era.SandboxRules.labels(currentGame)) {
+                book.add(new WrapLabel(line)).left().row();
+            }
+            book.add(new RuleBookPanel(com.rndmodgames.futtoboru.engine.era.SandboxRules.picks(currentGame),
+                    currentGame, null)).left().padTop(UiTheme.space("sm")).row();
+            content.add(book).growX().padLeft(pad()).row();
         }
 
         section(text("authority_circulars"));
