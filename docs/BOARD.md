@@ -25,8 +25,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | START-89: producer 4 Dec (D-2 B for 1889-90): New Game offers 1889-90 as a start season (own pack folder from staging, thin squads topped up with generated men, 1888-89 as history) | WORKSTATION | `ws/START-89` | 2026-12-04 |
 | CARRY-89: producer 4 Dec: New Game > 1889-90 > "Carry on my 1888-89 career": the player's club, men, honours and played 1888-89 from a season-1 save, the rest of the world from the 1889-90 data | WORKSTATION | `ws/CARRY-89` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| DIFF-01: D67 difficulty enum + data file + save keys + New Career row (no effect yet) | WORKSTATION | `ws/DIFF-01` | 2026-12-04 |
-| CAREER-06: D66 committee reacts to an approach (match, grumble, wish well), Show the committee, paper prints it | WORKSTATION | `ws/CAREER-06` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
 | RAT-E4 (D62): RatingProfile takes a continuous R + confidence (tier kept for hand entries), five tiers shown as words + stars from R; validator accepts the fields; shipped ratings unchanged | BOOK3PRO | `b3/RAT-E4` | 2026-12-04 |
