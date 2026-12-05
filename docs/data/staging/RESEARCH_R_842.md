@@ -17,3 +17,7 @@ Sources: pt Wikipedia season pages (one fetch each, through a summarising tool) 
 - 1925 APEA: table (Palestra 5-1-4, Germania 3-0-7) printed the same in both; list has the 1-1 draw; conflict stays.
 - 1906: RSSSF and pt Wikipedia disagree on the date of Paulistano 2-5 Palmeiras (22 Jul v 02/07; staged 2 Jul, undecided) and on the table (RSSSF prints 3 clubs, e.g. Germania 12 points 8 games 16-8); both recorded, nothing changed.
 - 1909: RSSSF read for the first time (staged rested on pt Wikipedia alone): same 30 matches, walkover credit printed in both; table figures confirmed except Paulistano loss (corrected). Palmeiras GF/GA and Germania GF/GA still differ from rows by one goal, both printed tables agree; the pattern would fit 27 Jun Palmeiras-Germania 3-0 but both lists print 2-1: not decided.
+
+## Fold (R-842, 2026-12-05)
+- `incoming/R-842/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
