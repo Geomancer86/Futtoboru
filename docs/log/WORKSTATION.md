@@ -1501,3 +1501,4 @@
 - 2026-12-05 · FIX (research) · ifab-1925-offside-two-staged-notes relabelled rule -> authority (news-only companion of core ifab-1925-offside-two); 1925-26 G3 50% -> 100% (validate 0 errors).
 - 2026-12-05 · MERGE (research) · R-797 @ 43512c9a · 1919-20 evidence 0 -> 14.9%, positions 41.4 -> 44.7%; validate 0 errors; branch deleted (D49).
 - 2026-12-05 · MERGE (research) · R-798 @ 74ee21db · 1925-26 evidence 0 -> 14.4%, positions 35.6 -> 40.4%, G3 100%; validate 0 errors; branch deleted (D49).
+- 2026-12-05 · CLAIM (research) · R-799 short-name pass; HOLD on 1899-1906 staging files until PACK-05 merges (D61 PM).
