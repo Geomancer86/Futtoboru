@@ -90,6 +90,7 @@ public final class SandboxRules {
     public static final class Picks {
         private final Map<String, Pick> map = new LinkedHashMap<>();
         private boolean ignoreFloors;
+        private boolean hazards;
 
         public Picks put(String id, Pick pick) {
             map.put(id, pick);
@@ -103,6 +104,16 @@ public final class SandboxRules {
 
         public boolean ignoreFloors() {
             return ignoreFloors;
+        }
+
+        /** W-10: the world rolls hazards (disasters and scandals) in this Sandbox; off by default */
+        public Picks hazards(boolean on) {
+            this.hazards = on;
+            return this;
+        }
+
+        public boolean hazards() {
+            return hazards;
         }
 
         /** the pick for {@code e}: his, else the default */
@@ -166,6 +177,7 @@ public final class SandboxRules {
             return picks;
         }
         picks.ignoreFloors(ignoreFloors(game));
+        picks.hazards("true".equals(game.getWorld().get(Hazards.SANDBOX_KEY)));
         String text = game.getWorld().get(RULES_KEY);
         if (text != null) {
             for (String part : text.split(";")) {
@@ -235,7 +247,7 @@ public final class SandboxRules {
         }
         List<EraProfile.Event> rows = rows();
         Picks stored = picks(game);
-        Picks use = new Picks().ignoreFloors(picks.ignoreFloors());
+        Picks use = new Picks().ignoreFloors(picks.ignoreFloors()).hazards(picks.hazards());
         LocalDate from = underWay ? today.plusDays(1) : today;
         for (EraProfile.Event e : rows) {
             use.put(e.id(), underWay && locked(game, e, today) ? stored.get(e) : picks.get(e));
@@ -269,6 +281,11 @@ public final class SandboxRules {
             game.getWorld().put(FLOORS_KEY, "true");
         } else {
             game.getWorld().remove(FLOORS_KEY);
+        }
+        if (use.hazards()) {
+            game.getWorld().put(Hazards.SANDBOX_KEY, "true"); // W-10: the tick of the rule book
+        } else {
+            game.getWorld().remove(Hazards.SANDBOX_KEY);
         }
         return changed.size();
     }

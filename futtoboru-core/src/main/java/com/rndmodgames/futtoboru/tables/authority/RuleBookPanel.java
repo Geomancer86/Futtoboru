@@ -32,6 +32,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class RuleBookPanel extends VisTable {
 
     public static final String FLOORS = "rulebook-floors";
+    public static final String HAZARDS = "rulebook-hazards";
     public static final String ROW = "rulebook-row-";
     public static final String PICK = "rulebook-pick-";
     public static final String DATE = "rulebook-date-";
@@ -84,6 +85,23 @@ public final class RuleBookPanel extends VisTable {
                 skin.smallDimStyle);
         floorsHint.setWrap(true);
         add(floorsHint).width(w).left().padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("sm")).row();
+
+        VisCheckBox hazards = new VisCheckBox(LanguageModLoader.getValue("sandbox_book_hazards")); // W-10
+        hazards.setName(HAZARDS);
+        hazards.setProgrammaticChangeEvents(false);
+        hazards.setChecked(picks.hazards());
+        hazards.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                picks.hazards(hazards.isChecked());
+                changedPick();
+            }
+        });
+        add(hazards).left().row();
+        WrapLabel hazardsHint = new WrapLabel(LanguageModLoader.getValue("sandbox_book_hazards_hint"),
+                skin.smallDimStyle);
+        hazardsHint.setWrap(true);
+        add(hazardsHint).width(w).left().padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("sm")).row();
 
         for (EraProfile.Event e : SandboxRules.rows()) {
             add(rule(e, w)).width(w).left().padBottom(UiTheme.space("sm")).row();

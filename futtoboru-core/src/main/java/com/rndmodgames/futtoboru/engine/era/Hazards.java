@@ -16,11 +16,18 @@ import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.GroundBuilt;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.fans.Derbies;
+import com.rndmodgames.futtoboru.engine.season.Ageing;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -44,6 +51,18 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li>{@link #CLUB}: cause = the club's debt level (BudgetManager; level 2 and 3). Effect: the club is taken over, its
  * debt written off (the club is never deleted: no place opens). Feeds {@code solvency}.</li>
  * </ul>
+ * W-10 adds three more kinds, each with its own reader (a hazard whose cause measure the game does not track is not
+ * rolled: "fraud by an official" needs an auditor, and there is none):
+ * <ul>
+ * <li>{@link #SCANDAL}: cause = the club's debt level (BudgetManager). Effect: a player banned by the FA, a points
+ * deduction. Feeds {@code discipline} and {@code solvency}.</li>
+ * <li>{@link #ACCIDENT}: cause = the club's own injury-days per 1 000 player-matches over the era baseline in its last
+ * matches. Effect: a squad player dies (he leaves for good); the inquest follows. Feeds {@code injuries}.</li>
+ * <li>{@link #RIOT}: cause = the biggest gate of a home derby (rivals, RIV-01) against the ground's capacity. Effect: a
+ * fine and a closed end (the capacity is cut). Feeds {@code officiating-disputes} and {@code crowd-safety}.</li>
+ * </ul>
+ * {@link #CLUB} folds the club (no takeover) when its debt is past {@code foldBalance} and it sits in a league: it leaves
+ * the table at the next re-election, which opens its place ({@link #takeFolds}); the player's club is only ever taken over.
  * The news goes to the secretary on the day, the follow-up (inquest or campaign, a letter) {@code followUpDays} later.
  * Each hazard is a line of {@link SaveGame#getHazardLog()} (optional), and raises the pressure word it feeds
  * ({@link #bump}) for {@code windowMonths}, so W-05's meetings can respond. Numbers are placeholders (D30), read from
@@ -53,7 +72,11 @@ public final class Hazards {
 
     public static final String CROWD = "crowd-collapse";
     public static final String CLUB = "club-collapse";
-    public static final List<String> KINDS = List.of(CROWD, CLUB);
+    public static final String SCANDAL = "bribery-scandal";
+    public static final String ACCIDENT = "fatal-accident";
+    public static final String RIOT = "pitch-riot";
+    /** the rolled kinds; fraud by an official is not rolled (no auditor in the state) */
+    public static final List<String> KINDS = List.of(CROWD, CLUB, SCANDAL, ACCIDENT, RIOT);
 
     /** world key: "true" turns hazards on in a Sandbox career (its hazards tick) */
     public static final String SANDBOX_KEY = "sandboxHazards";
@@ -69,6 +92,19 @@ public final class Hazards {
         double num(String key, double dflt) {
             Double v = n.get(key);
             return v == null ? dflt : v;
+        }
+
+        /** true when this kind feeds the pressure word (a kind may feed several, comma separated) */
+        boolean feeds(String word) {
+            if (pressure == null || word == null) {
+                return false;
+            }
+            for (String p : pressure.split(",")) {
+                if (word.equals(p.trim())) {
+                    return true;
+                }
+            }
+            return false;
         }
     }
 
@@ -177,6 +213,81 @@ public final class Hazards {
         return level < min ? 0 : level - min + 1;
     }
 
+    /** W-10 scandal cause: the club's debt level, 0 below {@code minDebtLevel} (default 1: in overdraft). */
+    public static double scandalCause(Club club, Kind k) {
+        int level = BudgetManager.debtLevel(club);
+        int min = (int) k.num("minDebtLevel", 1);
+        return level < min ? 0 : level - min + 1;
+    }
+
+    /**
+     * W-10 accident cause: the club's own injury-days per 1 000 player-matches over the last {@code injuryDays} days,
+     * as a multiple of the era baseline; 0 under {@code minMatches} matches or under {@code minRatio} times it.
+     */
+    public static double accidentCause(Club club, LocalDate today, Kind k) {
+        if (club.getPlayedMatches() == null || club.getId() == null) {
+            return 0;
+        }
+        int matches = 0;
+        long days = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || !Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null) {
+                continue;
+            }
+            LocalDate d = m.getMatchDateTime().toLocalDate();
+            if (d.isAfter(today) || d.isBefore(today.minusDays((long) k.num("injuryDays", 90)))) {
+                continue;
+            }
+            matches++;
+            days += daysOut(club.getId().equals(m.getHomeClubId()) ? m.getHomeInjuries() : m.getAwayInjuries());
+        }
+        if (matches < k.num("minMatches", 4)) {
+            return 0;
+        }
+        double base = Math.max(1, k.num("baseline", PressureLedger.BASE_INJURY_DAYS_PER_1000));
+        double ratio = days * 1000.0 / (matches * 11.0) / base;
+        return ratio < k.num("minRatio", 1.0) ? 0 : Math.min(k.num("maxCause", 10), ratio);
+    }
+
+    private static long daysOut(List<MatchInjury> list) {
+        long d = 0;
+        if (list != null) {
+            for (MatchInjury i : list) {
+                if (i != null && i.getDaysOut() != null) {
+                    d += i.getDaysOut();
+                }
+            }
+        }
+        return d;
+    }
+
+    /**
+     * W-10 riot cause: the biggest gate of a home derby in the last {@code gateDays} days over the ground's capacity,
+     * from {@code fullFrom} (as {@link #crowdCause}, without the ground's age); 0 when the club played no home derby.
+     */
+    public static double riotCause(SaveGame game, Club club, LocalDate today, Kind k) {
+        Stadium s = club.getStadium();
+        if (s == null || s.getCapacity() == null || s.getCapacity() <= 0 || club.getPlayedMatches() == null
+                || club.getId() == null) {
+            return 0;
+        }
+        double best = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || !Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null
+                    || m.getAttendance() == null || !club.getId().equals(m.getHomeClubId())
+                    || !Derbies.isDerby(game, m)) {
+                continue;
+            }
+            LocalDate d = m.getMatchDateTime().toLocalDate();
+            if (d.isAfter(today) || d.isBefore(today.minusDays((long) k.num("gateDays", 60)))) {
+                continue;
+            }
+            best = Math.max(best, (double) m.getAttendance() / s.getCapacity());
+        }
+        double from = k.num("fullFrom", 0.8);
+        return Math.min(2.0, Math.max(0, (best - from) / (1 - from)));
+    }
+
     /** The monthly chance of a club's hazard: {@code base x cause}, at most 1. */
     public static double chance(Kind k, double cause) {
         return Math.min(1.0, k.num("base", 0) * cause);
@@ -213,7 +324,7 @@ public final class Hazards {
                     if (club.getId() == null) {
                         continue;
                     }
-                    double cause = CROWD.equals(id) ? crowdCause(club, today, k) : clubCause(club, k);
+                    double cause = cause(game, club, today, k);
                     RandomSource draw = stream.fork("club" + club.getId());
                     if (cause > 0 && draw.nextDouble() < chance(k, cause)) {
                         fired.add(strike(game, club, k, cause, today, draw, messages));
@@ -225,18 +336,60 @@ public final class Hazards {
         return fired;
     }
 
+    private static double cause(SaveGame game, Club club, LocalDate today, Kind k) {
+        return switch (k.id()) {
+            case CROWD -> crowdCause(club, today, k);
+            case CLUB -> clubCause(club, k);
+            case SCANDAL -> scandalCause(club, k);
+            case ACCIDENT -> accidentCause(club, today, k);
+            case RIOT -> riotCause(game, club, today, k);
+            default -> 0;
+        };
+    }
+
     private static String strike(SaveGame game, Club club, Kind k, double cause, LocalDate today, RandomSource rng,
             MessageManager messages) {
         StringBuilder v = new StringBuilder("cause=").append(String.format(Locale.ROOT, "%.2f", cause));
-        if (CROWD.equals(k.id())) {
+        switch (k.id()) {
+        case CROWD -> {
             int dead = 1 + rng.nextInt((int) Math.max(1, k.num("deadMax", 6)));
             int injured = dead * (2 + rng.nextInt((int) Math.max(1, k.num("injuredPerDead", 8))));
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.2))));
             club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 50))));
             v.append(";dead=").append(dead).append(";injured=").append(injured);
-        } else {
-            club.setClubBalance(BigDecimal.ZERO);
+        }
+        case CLUB -> {
+            if (folds(game, club, k)) {
+                v.append(";fold=pending");
+            } else {
+                club.setClubBalance(BigDecimal.ZERO);
+            }
+        }
+        case SCANDAL -> {
+            int off = (int) k.num("pointsOff", 2);
+            club.setPoints(Math.max(0, club.getPoints() - off));
+            Player banned = pick(club, rng);
+            if (banned != null) {
+                banned.setFaBanUntil(today.plusDays((long) k.num("banDays", 90)).atStartOfDay());
+                v.append(";who=").append(who(banned));
+            }
+            v.append(";points=").append(off);
+        }
+        case ACCIDENT -> {
+            Player lost = pick(club, rng);
+            if (lost != null) {
+                v.append(";who=").append(who(lost));
+                Ageing.leaveForGood(game, club, lost, CommitteeManager.footballYear(today.atStartOfDay()));
+            }
+        }
+        case RIOT -> {
+            Stadium s = club.getStadium();
+            s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.1))));
+            club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 30))));
+        }
+        default -> {
+        }
         }
         LocalDate follow = today.plusDays((long) k.num("followUpDays", 30));
         v.append(";follow=").append(follow);
@@ -246,6 +399,82 @@ public final class Hazards {
             messages.deliverMessage(message(MSG_NEWS, k, club, today, fields(v.toString()), false));
         }
         return key;
+    }
+
+    /** a squad player drawn by id order (null for an empty squad) */
+    private static Player pick(Club club, RandomSource rng) {
+        List<Player> squad = new ArrayList<>();
+        if (club.getPlayers() != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getPerson() != null && ContractManager.idOf(p) != null) {
+                    squad.add(p);
+                }
+            }
+        }
+        if (squad.isEmpty()) {
+            return null;
+        }
+        squad.sort(Comparator.comparing(ContractManager::idOf));
+        return squad.get(rng.nextInt(squad.size()));
+    }
+
+    private static String who(Player p) {
+        String n = ((p.getPerson().getName() == null ? "" : p.getPerson().getName()) + " "
+                + (p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname())).trim();
+        return n.replaceAll("[;=]", " ");
+    }
+
+    // ------------------------------------------------------------------------------------------------ the fold
+
+    /**
+     * True when the club folds instead of being taken over: it sits in a league, is not the player's club, and its
+     * balance is below {@code -foldBalance} (the deeper threshold; absent: always taken over).
+     */
+    static boolean folds(SaveGame game, Club club, Kind k) {
+        double depth = k.num("foldBalance", 0);
+        if (depth <= 0 || game == null || club.getId() == null
+                || game.getCurrentClub() != null && club.getId().equals(game.getCurrentClub().getId())
+                || Leagues.of(game, club) == null) {
+            return false;
+        }
+        return balance(club).compareTo(BigDecimal.valueOf(-depth)) < 0;
+    }
+
+    /** True when the club folded (a hazard of the log marks it); a folded club does not apply for a place. */
+    public static boolean folded(SaveGame game, Club club) {
+        if (game == null || club == null || club.getId() == null) {
+            return false;
+        }
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (e.getKey().endsWith(" " + CLUB + " " + club.getId()) && e.getValue().contains("fold=")) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * The re-election of {@code league} calls this: the clubs of the league that folded leave its table now (their
+     * place is voted on). Each is taken once ({@code fold=pending} becomes {@code fold=done}).
+     */
+    public static List<Club> takeFolds(SaveGame game, League league) {
+        List<Club> out = new ArrayList<>();
+        if (game == null || league == null) {
+            return out;
+        }
+        for (Map.Entry<String, String> e : new ArrayList<>(game.getHazardLog().entrySet())) {
+            String[] key = e.getKey().split(" ");
+            if (key.length < 3 || !CLUB.equals(key[1]) || !e.getValue().contains("fold=pending")) {
+                continue;
+            }
+            Club club = game.getClubById(Long.valueOf(key[2]));
+            if (club != null && Leagues.lists(league, club)) {
+                Leagues.leave(league, club);
+                game.getHazardLog().put(e.getKey(), e.getValue().replace("fold=pending", "fold=done"));
+                out.add(club);
+            }
+        }
+        return out;
     }
 
     private static BigDecimal balance(Club club) {
@@ -271,9 +500,9 @@ public final class Hazards {
     private static Message message(String type, Kind k, Club club, LocalDate when, Map<String, String> f,
             boolean followUp) {
         String what = followUp ? "followup" : "news";
-        String stem = "hazard_" + k.id().replace('-', '_') + "_" + what;
+        String stem = "hazard_" + k.id().replace('-', '_') + (f.containsKey("fold") ? "_fold" : "") + "_" + what;
         Object[] args = { club.getName(), f.getOrDefault("dead", "0"), f.getOrDefault("injured", "0"),
-                GameFormat.mediumDate(when) };
+                GameFormat.mediumDate(when), f.getOrDefault("who", ""), f.getOrDefault("points", "0") };
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);
@@ -314,7 +543,7 @@ public final class Hazards {
         for (String key : game.getHazardLog().keySet()) {
             String[] p = key.split(" ");
             Kind k = p.length < 3 ? null : data.get(p[1]);
-            if (k == null || !word.equals(k.pressure())) {
+            if (k == null || !k.feeds(word)) {
                 continue;
             }
             LocalDate d = LocalDate.parse(p[0]);
