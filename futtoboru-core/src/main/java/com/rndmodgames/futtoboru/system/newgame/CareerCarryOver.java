@@ -61,8 +61,8 @@ import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
  * <li>the secretary: his person (reputation, fame), career record and moves, his notes on men;</li>
  * <li>history: every edition of a season before the new one, as PLAYED in the save (final table, champion, cup
  * winner), replaces the fresh world's (the real results are reference data, D17), and every club's record book is
- * the one the save played; the game's start date stays the save's, so the history screens show the played season,
- * not the real one;</li>
+ * the one the save played; the game's start date is the new season's (CARRY-89b: the world's scripts run from it)
+ * and the history screens show the played season from its carried edition, not the real one;</li>
  * <li>the rest of the world (other clubs, AI squads, Alliance, rules) is the fresh world's. A man of the player's club
  * who also stands in an AI squad stays with the player: the AI club loses him and, under eleven, signs a generated
  * local man. The fresh club's own men who were not in the save leave for the free-agent pool.</li>
@@ -118,7 +118,15 @@ public final class CareerCarryOver {
      *         its season must be finished first
      */
     public static boolean needsSeasonEnd(SaveGame played, SaveGame fresh) {
-        LocalDate rollover = SeasonCalendar.forSeason(seasonOf(fresh.getGameDate()) - 1).rolloverDay();
+        return needsSeasonEnd(played, fresh.getGameDate());
+    }
+
+    /**
+     * CARRY-89b: {@link #needsSeasonEnd(SaveGame, SaveGame)} before the fresh world exists (New Game finishes the save's
+     * season on its own database, then builds the new season's): {@code freshStart} is the new season's start.
+     */
+    public static boolean needsSeasonEnd(SaveGame played, LocalDateTime freshStart) {
+        LocalDate rollover = SeasonCalendar.forSeason(seasonOf(freshStart) - 1).rolloverDay();
         return played.getGameDate().toLocalDate().isBefore(rollover);
     }
 
@@ -311,9 +319,8 @@ public final class CareerCarryOver {
         }
         carryNotes(played, fresh, to, remap);
         carrySnapshots(played, fresh, to, remap, walker);
-        if (played.getGameStartDate() != null) {
-            fresh.setGameStartDate(played.getGameStartDate()); // the career began in the save's season
-        }
+        // CARRY-89b: the game's start date stays the fresh world's (its scripts, League founding, fixtures and
+        // meetings run from it); the played seasons show in History from their carried editions, not the real ones
 
         // 7. history: the seasons as played, every club's record book
         int carried = replaceEditions(fresh, editions);

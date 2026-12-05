@@ -247,6 +247,117 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * CARRY-89b: the 1889-90 card carries "Fresh start", "Carry on my 1888-89 career" and the why line inside the card;
+     * the save picker (one 1888-89 save, then none) fits at 1280x720 and 2560x1440 with its rows inside the window.
+     */
+    @Test
+    void carryOnChoiceAndSavePickerFit() throws java.io.IOException {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        java.io.File previous = com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder();
+        java.io.File folder = java.nio.file.Files.createTempDirectory("futtoboru-carry-layout").toFile();
+        try {
+            int index = screen.seasonOptions().size() - 1;
+            assertEquals("1889-90", screen.seasonOptions().get(index).season().getDataId());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(0, false);
+                String where = size[0] + "x" + size[1] + " season step";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group card = (Group) ((Group) screen.stage().getRoot().findActor("card-grid")).getChildren().get(index);
+                for (String name : new String[] { "carry-fresh", "carry-on", "carry-why" }) {
+                    Actor a = card.findActor(name);
+                    assertNotNull(a, where + ": " + name);
+                    assertTrue(a.getWidth() > 0f && a.getHeight() > 0f, where + ": " + name + " laid out");
+                    assertTrue(left(a) >= left(card) - EPS && left(a) + a.getWidth() <= left(card) + card.getWidth() + EPS,
+                            where + ": " + name + " inside its card");
+                    float bottom = a.localToStageCoordinates(new Vector2(0, 0)).y;
+                    float cardBottom = card.localToStageCoordinates(new Vector2(0, 0)).y;
+                    assertTrue(bottom >= cardBottom - EPS, where + ": " + name + " below its card");
+                }
+                com.badlogic.gdx.scenes.scene2d.ui.Label why = card.findActor("carry-why");
+                assertTrue(why.getText().toString().contains("1888-89") && why.getText().toString().contains("1889-90"),
+                        why.getText().toString());
+            }
+
+            com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(folder);
+            java.io.File saves = com.rndmodgames.futtoboru.system.SaveLoadSystem.getSavesFolder();
+            assertTrue(saves.mkdirs());
+            for (boolean withSave : new boolean[] { true, false }) {
+                java.io.File file = new java.io.File(saves, "autumn.json");
+                if (withSave) {
+                    try (java.io.InputStream raw = getClass().getClassLoader()
+                            .getResourceAsStream("saves/v0.6.1_1888-89_autumn.json.gz");
+                            java.io.InputStream in = new java.util.zip.GZIPInputStream(raw)) {
+                        java.nio.file.Files.write(file.toPath(), in.readAllBytes());
+                    }
+                } else {
+                    assertTrue(file.delete());
+                }
+                CarryOverSavePicker picker = screen.carryOnPicker(index, stage());
+                try {
+                    assertEquals(withSave ? 1 : 0, picker.saves().size());
+                    for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                        String where = size[0] + "x" + size[1] + " picker " + (withSave ? "one save" : "empty");
+                        assertPickerFits(picker.stage(), size, where);
+                        Actor row = picker.stage().getRoot().findActor("carry-save-0");
+                        assertEquals(withSave, row != null, where + ": the save's row");
+                        assertEquals(!withSave, picker.stage().getRoot().findActor("carry-empty") != null,
+                                where + ": the empty line");
+                        assertNotNull(picker.stage().getRoot().findActor("carry-go"), where);
+                        assertNotNull(picker.stage().getRoot().findActor("carry-back"), where);
+                    }
+                } finally {
+                    picker.dispose();
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(previous);
+            for (java.io.File f : java.util.Objects.requireNonNull(folder.listFiles())) {
+                for (java.io.File g : java.util.Objects.requireNonNull(f.listFiles())) {
+                    g.delete();
+                }
+                f.delete();
+            }
+            folder.delete();
+            screen.dispose();
+        }
+    }
+
+    /** the picker at this size: nothing scrolls sideways, every actor of the root inside the window */
+    private static void assertPickerFits(Stage stage, int[] size, String where) {
+        stage.getViewport().update(size[0], size[1], true);
+        for (int i = 0; i < 6; i++) {
+            validate(stage.getRoot());
+        }
+        ScrollPane overflow = null;
+        for (Actor child : stage.getRoot().getChildren()) {
+            if (child instanceof ScrollPane) {
+                overflow = (ScrollPane) child;
+            }
+        }
+        assertNotNull(overflow, where);
+        assertEquals(0f, overflow.getMaxX(), EPS, where + ": the screen scrolls sideways");
+        List<Actor> all = new ArrayList<>();
+        collectAll(overflow.getActor(), all);
+        for (Actor a : all) {
+            if (a.isVisible() && a.getWidth() > 0f) {
+                assertTrue(left(a) >= -EPS && left(a) + a.getWidth() <= size[0] + EPS,
+                        where + ": " + a + " " + left(a) + ".." + (left(a) + a.getWidth()));
+            }
+        }
+    }
+
+    private static void collectAll(Actor actor, List<Actor> out) {
+        out.add(actor);
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collectAll(child, out);
+            }
+        }
+    }
+
     /** DESK-PRESET: the Your start step carries the desk dial (Secretary's desk first) and its why line, fitting */
     @Test
     void deskPresetDialFitsAndFollowsThePick() {

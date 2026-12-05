@@ -232,7 +232,8 @@ class CareerCarryOverTests extends BaseTest {
     void theSeasonAsPlayedReplacesTheRealOneAndTheNewSeasonStays() throws IOException {
         Run r = run(AUTUMN);
         SaveGame g = r.result.game();
-        assertEquals(r.save.getGameStartDate(), g.getGameStartDate(), "the career began in 1888: real 1888-89 hidden");
+        // CARRY-89b: the start date stays the new world's (its scripts run from it); History shows the played season
+        assertEquals(START_1889, g.getGameStartDate(), "the world's own start");
         Competition league = footballLeague(g);
         List<CompetitionEdition> old = league.getEditions().stream()
                 .filter(e -> CareerCarryOver.seasonOf(e) == 1888).toList();

@@ -55,6 +55,7 @@ import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -441,7 +442,8 @@ public class NewCareerScreen implements Screen {
                         .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
             }
             card.add().expandY().row();
-            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
+            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm")).row();
+            carryOnChoice(card, option);
             grid.addActor(card);
         }
         content.add(grid).growX().left();
@@ -777,6 +779,73 @@ public class NewCareerScreen implements Screen {
         if (option.season() != choices.season()) {
             pickSeason(option.season());
         }
+    }
+
+    // ------------------------------------------------------------------ CARRY-89b: carry on a career
+
+    /**
+     * CARRY-89b: a season that follows another start season offers two starts on its card, "Fresh start" (the season
+     * as New Game builds it) and "Carry on my 1888-89 career" (the save picker), and says what a carry-on keeps.
+     */
+    private void carryOnChoice(Button card, SeasonOption option) {
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        if (from == null) {
+            return;
+        }
+        final int index = seasons.indexOf(option);
+        String fromLabel = Season.label(SeasonCalendar.startYearOf(from.startDate().toLocalDate()));
+        String toLabel = Season.label(SeasonCalendar.startYearOf(option.startDate().toLocalDate()));
+        Label why = new WrapLabel(LanguageModLoader.format("newcareer_carry_why", fromLabel, toLabel),
+                skin.smallDimStyle);
+        why.setName("carry-why");
+        why.setWrap(true);
+        card.add(why).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+        TextButton fresh = new VisTextButton(text("newcareer_carry_fresh"));
+        fresh.setName("carry-fresh");
+        fresh.addListener(changed(() -> freshStartAt(index)));
+        TextButton carry = skin.primary(new VisTextButton(LanguageModLoader.format("newcareer_carry_on", fromLabel)));
+        carry.setName("carry-on");
+        carry.addListener(changed(() -> openCarryOn(index)));
+        ownClick(fresh);
+        ownClick(carry);
+        card.add(fresh).growX().padTop(UiTheme.space("xs")).row();
+        card.add(carry).growX().padTop(UiTheme.space("xxs"));
+    }
+
+    /** a button on a card: its press stays its own (the card under it is not picked as well) */
+    private static void ownClick(Actor button) {
+        button.addListener(new InputListener() {
+            @Override
+            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
+                event.stop();
+                return false;
+            }
+        });
+    }
+
+    /** CARRY-89b: "Fresh start" on a season card: the season picked (its world built), then the next step */
+    void freshStartAt(int index) {
+        pickSeasonAt(index);
+        refresh();
+        next();
+    }
+
+    /** CARRY-89b: "Carry on my career" on a season card: the save picker for the season before opens */
+    void openCarryOn(int index) {
+        if (leaving) {
+            return;
+        }
+        leaving = true;
+        Gdx.app.postRunnable(() -> game.setScreen(carryOnPicker(index, null)));
+    }
+
+    /** CARRY-89b: the save picker for the card at {@code index} (on {@code stage}; null = its own stage) */
+    CarryOverSavePicker carryOnPicker(int index, Stage on) {
+        SeasonOption option = seasons.get(index);
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        int fromYear = SeasonCalendar.startYearOf(from.startDate().toLocalDate());
+        return on == null ? new CarryOverSavePicker(game, option.season(), fromYear)
+                : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }
 
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
