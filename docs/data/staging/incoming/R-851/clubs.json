@@ -1,0 +1,140 @@
+[
+  {
+    "id": "calt-asuncion",
+    "name": "C.A.L.T.",
+    "fullName": "C.A.L.T.",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in the 1932 Torneo pro Hospital del Chaco (named as a participant) and in the 1935 half championship (RSSSF: excluded in July 1935 for having no field in Asuncion, later readmitted). Name as printed; the full name is not printed on the page read; no founding data; not merged with any other club."
+  },
+  {
+    "id": "atletico-corrales-asuncion",
+    "name": "Atletico Corrales",
+    "fullName": "Atletico Corrales",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1935"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in 1931 and 1935 (es Wikipedia participant lists). No founding data read; city not printed; not merged with any other club."
+  },
+  {
+    "id": "universo-asuncion",
+    "name": "Universo",
+    "fullName": "Universo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in 1930-31 (es Wikipedia 1931 participants; RSSSF names Universo among the 1930 field). No founding data read; city not printed; not merged with any other club."
+  },
+  {
+    "id": "carlos-walker-santiago",
+    "name": "Carlos Walker",
+    "fullName": "Carlos Walker",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (and the 1935 Serie B). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "ferroviarios-santiago",
+    "name": "Ferroviarios",
+    "fullName": "Ferroviarios",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (and the 1935 Serie B). Not merged with Valparaiso Ferroviarios (ferroviarios-valparaiso). No founding data read."
+  },
+  {
+    "id": "deportivo-aleman-santiago",
+    "name": "Deportivo Aleman",
+    "fullName": "Deportivo Aleman",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (relegated). Not merged with Deutscher (deutscher-santiago): the pages print different names. No founding data read."
+  },
+  {
+    "id": "las-zorras-valparaiso",
+    "name": "Las Zorras",
+    "fullName": "Las Zorras",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club (runner-up 1931; fourth in 1935), printed 'CD Las Zorras' / 'CS Las Zorras' (RSSSF). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "societa-sportiva-italiana-valparaiso",
+    "name": "Societa Sportiva Italiana",
+    "fullName": "Societa Sportiva Italiana",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league champion 1932 and runner-up 1935; RSSSF notes it was a merger of Ciclista Italiana de Vina del Mar and Veloce Ciclista Italiano de Valparaiso. Not merged with any other club."
+  },
+  {
+    "id": "vina-del-mar-valparaiso",
+    "name": "Vina del Mar",
+    "fullName": "Vina del Mar",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club (runner-up 1932, third in 1935), printed 'Vina del Mar' (RSSSF). Not merged with Everton or any other Vina del Mar club."
+  },
+  {
+    "id": "florida-valparaiso",
+    "name": "Florida",
+    "fullName": "Florida",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935 (RSSSF). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "ued-valparaiso",
+    "name": "UED",
+    "fullName": "UED",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935, printed 'UED' (RSSSF); the full name is not printed. Not merged with any other club."
+  },
+  {
+    "id": "jorge-v-valparaiso",
+    "name": "Jorge V",
+    "fullName": "Jorge V",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935, printed 'Jorge V.' (RSSSF). Not merged with jorge-v-santiago: the page names no city."
+  }
+]
