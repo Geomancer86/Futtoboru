@@ -14,3 +14,8 @@ Sources: RSSSF `tablesp/parahist.html`, `tablesc/chile34.html`, `chile35.html`, 
 - Professional league (chilean-primera-division): 1933 8 clubs, 28 rows with dates + playoff row; equals rows 5/8 (the two award rows; exception). 1934 12 clubs, 66 rows (RSSSF, 37 dated from es Wikipedia, 3 es Wikipedia matches with differing scores unused); W-D-L and goals equal for all 12, points adjusted for 4 (exception); Morning Star 2 points (es Wikipedia) v 3 (RSSSF as read). 1935 6 clubs, 30 rows undated; W-D-L and goals equal, points adjusted for 4 (exception).
 - Valparaiso: champions only 1931-1934 (Everton; Societa Sportiva Italiana; Santiago Wanderers; Santiago Wanderers); 1935 table 10 clubs (P W D L Pts, all rows check, no results).
 - Gaps: AFS amateur Division de Honor 1933-35, Apertura 1934, Serie B 1934-35 (1935 table printed, not staged), 1931 Valparaiso runner-up only in notes, match dates for 1931-32 and 1934-35, home/away in 1931-32 (not printed), 1935 es Wikipedia results page (404). New clubs: C.A.L.T., Atletico Corrales, Universo (Paraguay); Carlos Walker, Ferroviarios, Deportivo Aleman (Santiago); Las Zorras, Societa Sportiva Italiana, Vina del Mar, Florida, UED, Jorge V (Valparaiso); none merged on name.
+
+## Fold (R-851, 2026-12-05)
+- `incoming/R-851/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

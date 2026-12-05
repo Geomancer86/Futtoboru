@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -63,6 +64,33 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1933, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-22",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados",
+          "notes": "Opening match 22 July 1933 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados",
+          "notes": "Playoff 5 November 1933 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+          "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Round dates printed for the 28 matches; Santiago amateur league not staged."
+      },
+      "notes": "Calendar-year season: label 1933, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -144,6 +172,38 @@
         "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
       ],
       "notes": "R-849: 8 clubs in the printed table, 56 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1933",
+      "competition": "chilean-primera-division",
+      "name": "1933 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "magallanes",
+        "colo-colo",
+        "badminton-santiago",
+        "union-espanola",
+        "audax-italiano",
+        "morning-star-santiago",
+        "green-cross-santiago",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+        "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados"
+      ],
+      "notes": "R-851: first professional season, 8 clubs, 22 July to 5 November 1933; 28 rows (2 without goals: Magallanes v Badminton award, Morning Star v Badminton disputed) + playoff row (Magallanes 2-1 Colo-Colo, 5 Nov, results_1933_chile-pro_playoff.csv). Magallanes champions. Table equals the rows for 5 of 8 clubs (table_exceptions: the two award rows). The eight clubs left the AFS over the percentage dispute; the AFS Division de Honor (amateur) of 1933 is not staged. Rangers (Talca) asked to join but was not integrated."
+    },
+    {
+      "id": "football-association-of-chile-championship-1933",
+      "competition": "football-association-of-chile-championship",
+      "name": "1933 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-851: Champion only, no CSV: Santiago Wanderers (RSSSF; runner-up not printed)."
     }
   ]
 }

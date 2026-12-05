@@ -3271,5 +3271,76 @@
       "https://www.rsssf.org/tablesa/arg31a.html"
     ],
     "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "santiago-football-association-league",
+    "clubs": [
+      "colo-colo",
+      "liverpool-wanderers-santiago"
+    ],
+    "reason": "Division de Honor 1931. Liverpool Wanderers v Colo-Colo is a row without goals (an award: Liverpool Wanderers credited with a 1-0 win because Colo-Colo fielded an ineligible player; Colo-Colo had won 7-1 on the field); the printed table counts the 1-0: Colo-Colo GA 10 (rows 9), Liverpool Wanderers GF 12 (rows 11), W-D-L and points agree. The 1-1 of Audax Italiano v Liverpool Wanderers on 21 June 1931 is a void row (the replay, 4-1, is the counted match).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1932",
+    "competition": "santiago-football-association-league",
+    "clubs": [
+      "union-espanola"
+    ],
+    "reason": "Division de Honor 1932. The printed table gives Union Deportiva Espanola 12 played, 6-4-2, 50-34, 16 points; the 14 matrix rows give 14 played, 6-4-4 with 50 GF, 34 GA and 16 points (points, wins, draws and goals agree; played and losses are 2 short in the printed table, probably a typo in the page's table). The decisive Audax Italiano v Colo-Colo (abandoned at 35 minutes, printed 1-2, title shared) is a void row without goals and agrees with both clubs' 13 played.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "magallanes",
+      "badminton-santiago",
+      "morning-star-santiago"
+    ],
+    "reason": "1933 professional Primera Division. Two matches are rows without goals: Magallanes v Badminton (officially awarded 1-0 to Magallanes by regulation; the suspended 1-1 friendly was annulled) and Morning Star v Badminton of 29 October (score disputed: 1-0 Badminton in most sources including RSSSF, 'probably awarded by regulation'; Don Severo reports 2-1 Morning Star), so no goals and no credited side are taken from the table. The printed table counts both: Magallanes GF 23 (rows 22), Badminton played 7, 4-1-2, 23-12, 9 points (rows 6 played, 3-1-2, 22-11, 7 points), Morning Star played 7, 2-1-4, 12-18 (rows 6 played, 2-1-3, 12-17).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1934",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "audax-italiano",
+      "colo-colo",
+      "union-espanola",
+      "badminton-santiago"
+    ],
+    "reason": "1934 professional Primera Division. W-D-L and goals equal the 66 rows for every club; the printed points carry administrative adjustments RSSSF says are of unclear reason: Audax Italiano +1 and -2 (rows 20 points, printed 19), Colo-Colo +1 (16, printed 17), Union Espanola +2 (14, printed 16), Badminton -2 (15, printed 13). RSSSF suggests Union Espanola may have been awarded both points of its round-4 match v Audax Italiano (rows 1-3) and Audax Italiano and Colo-Colo two points each for their matches v Badminton (rounds 8 and 7); no row is changed. Morning Star: es Wikipedia prints 2 points, RSSSF read as 3 (2 kept, equals 0-2-9).",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago",
+      "colo-colo",
+      "union-espanola"
+    ],
+    "reason": "1935 professional Primera Division (6 clubs, 30 rows). W-D-L and goals equal the rows for every club; the printed points carry administrative adjustments of unknown reason (RSSSF): Audax Italiano -1 (rows 14 points, printed 13), Colo-Colo -1 (12, printed 11), Badminton +1 (11, printed 12), Union Espanola +1 (5, printed 6). RSSSF suggests Badminton and Union Espanola gained two points from their matches v Santiago and Santiago was awarded two points for its matches v Audax Italiano and Colo-Colo; no row is changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ]
   }
 ]

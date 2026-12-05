@@ -649,5 +649,18 @@
       "https://www.rsssf.org/tablesa/arg31a.html"
     ],
     "notes": "R-850. The amateur league of 1931 (RSSSF arg31a.html): the Copa Campeonato of the Asociacion Amateurs Argentina de Football (34 clubs) opened on 10 May 1931 and was abandoned (RSSSF heads it 'Abandoned Championship'; its 17 first-round matches are printed annulled); the Copa Campeonato of the Asociacion Argentina de Football (Amateurs y Profesionales) then ran with 16 clubs from 28 June. Name follows the amateur association; the professional league is argentine-primera-division."
+  },
+  {
+    "id": "chilean-primera-division",
+    "name": "Chilean Primera Division",
+    "longName": "Primera Division of the Liga Profesional de Football de Santiago (1933-35; Campeonato Oficial / Campeonato Nacional)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ],
+    "notes": "R-851. The professional league founded in 1933 when eight clubs left the Asociacion de Football de Santiago; the Federacion de Football de Chile recognised the Liga Profesional de Football de Santiago on 29 July 1933. Single round robin each year (8 clubs 1933, 12 in 1934, 6 in 1935). Name is a series label (es Wikipedia 'Primera Division de Chile'); the amateur AFS Division de Honor of the same years is not staged."
   }
 ]

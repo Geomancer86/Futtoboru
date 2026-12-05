@@ -11,7 +11,9 @@
   "countries": [
     "uruguay",
     "brazil",
-    "argentina"
+    "argentina",
+    "chile",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -89,6 +91,58 @@
           "https://www.rsssf.org/tablesa/arg31.html"
         ],
         "notes": "Matches mostly on Sundays, a few on other weekdays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1931, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931",
+          "notes": "Printed start 26 April 1931 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-27",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931",
+          "notes": "Printed end 27 November 1931 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Match dates mostly not printed."
+      },
+      "notes": "Calendar-year season: label 1931, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Season started 3 May 1931 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "RSSSF: ran to 26 June 1932 after a long interruption (political circumstances); the calendar-year season has no later bound, placeholder. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931"
+        ],
+        "notes": "No match dates printed."
       },
       "notes": "Calendar-year season: label 1931, every month in the start year (inverted)."
     }
@@ -221,6 +275,63 @@
         "https://www.rsssf.org/tablesa/arg31a.html"
       ],
       "notes": "R-850: 16 clubs, 15 matches each, Estudiantil Porteno champions after a playoff (3-1 over Almagro, 27 Dec 1931, at Sportivo Barracas); San Fernando relegated. The May 1931 championship of 34 clubs was abandoned: its 12 printed matches are annulled rows without goals (printed score in the note). Argentino de Banfield was renamed Argentino de Lomas (printed): one id."
+    },
+    {
+      "id": "paraguayan-primera-division-1931",
+      "competition": "paraguayan-primera-division",
+      "name": "1931 Paraguayan Liga",
+      "participants": [
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "cerro-porteno",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "atlantida-sport-club-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "sportivo-luqueno",
+        "presidente-hayes-asuncion",
+        "general-caballero-asuncion",
+        "atletico-corrales-asuncion",
+        "presidente-alvear-paraguay",
+        "universo-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931"
+      ],
+      "notes": "R-851: champion only, no CSV: Olimpia (eighth title, es Wikipedia; RSSSF's 'Top Final Ranking' lists Olimpia first, Libertad second, no points or other columns). Season 3 May 1931 to 26 June 1932 with a long interruption (political circumstances, RSSSF). 14 participants named by es Wikipedia, no table or result printed on either page. Runner-up Libertad, third Guarani (es Wikipedia list of champions)."
+    },
+    {
+      "id": "santiago-football-association-league-1931",
+      "competition": "santiago-football-association-league",
+      "name": "1931 Asociacion de Football de Santiago (Division de Honor)",
+      "participants": [
+        "audax-italiano",
+        "magallanes",
+        "colo-colo",
+        "badminton-santiago",
+        "union-espanola",
+        "green-cross-santiago",
+        "liverpool-wanderers-santiago",
+        "santiago-fc-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931"
+      ],
+      "notes": "R-851: 8 clubs, single round robin, 26 April to 27 November 1931; 29 rows (28 matches: 1 award row without goals, Liverpool Wanderers v Colo-Colo; 1 void row, the 1-1 of 21 June later replayed 4-1; matrix home/away not printed). Audax Italiano champions (first title), Santiago relegated (the Relevos section names Gimnastico Arturo Prat and Santiago National instead: conflict kept). Table equals the rows for 6 of 8 clubs (table_exceptions). Colo-Colo and Badminton left in August. Read through the fetch tool's summariser."
+    },
+    {
+      "id": "football-association-of-chile-championship-1931",
+      "competition": "football-association-of-chile-championship",
+      "name": "1931 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "everton-vina-del-mar"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-851: Champion only, no CSV: Everton FC (RSSSF Liga de Valparaiso 1898-1935 'Palmares Primera Division A'; runner-up CD Las Zorras; no table or results printed)."
     }
   ]
 }
