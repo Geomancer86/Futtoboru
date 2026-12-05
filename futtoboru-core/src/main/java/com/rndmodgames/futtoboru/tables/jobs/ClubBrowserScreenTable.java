@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.badlogic.gdx.utils.Align;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -126,6 +128,12 @@ public class ClubBrowserScreenTable extends VisTable {
 
     /** UX-02: draws the rows in the sorter's order; the sorted heading carries an arrow */
     private void render() {
+        drawRows();
+        UiFit.fit(clubsListTable); // QOL2-U2: the columns shrink to the viewport, never outside it
+        UiFit.open(clubsScrollPane);
+    }
+
+    private void drawRows() {
         clubsListTable.clear();
         Club observer = currentGame.getCurrentClub();
         if (rows.isEmpty()) {
@@ -140,7 +148,8 @@ public class ClubBrowserScreenTable extends VisTable {
         clubsListTable.add(sorter.heading("country", this::render)).width(UiTheme.size("col.label"));
         clubsListTable.add(sorter.heading("standing", this::render)).width(UiTheme.size("col.wide"));
         clubsListTable.add(sorter.heading("open", this::render)).width(UiTheme.size("col.label"));
-        clubsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.wide"));
+        UiFit.pinRight(clubsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_actions"), Align.right))
+                .width(UiTheme.size("col.wide")));
         clubsListTable.row();
         clubsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
 
@@ -238,7 +247,7 @@ public class ClubBrowserScreenTable extends VisTable {
                 actionButtons.add(applyButton).pad(UiTheme.space("xxs"));
             }
             
-            clubsListTable.add(actionButtons).width(UiTheme.size("col.wide"));
+            UiFit.pinRight(clubsListTable.add(actionButtons).width(UiTheme.size("col.wide")));
         }
     }
     

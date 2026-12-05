@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.contracts;
 
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -166,8 +167,10 @@ public class RetainedListScreenTable extends VisTable {
         this.add(bulkBar(manager)).left().row();
 
         buildRows(manager, ending);
+        UiFit.fit(rows);
         VisScrollPane scroll = UiScroll.vertical(rows);
         scroll.setFadeScrollBars(false);
+        UiFit.open(scroll);
         this.add(scroll).grow().row();
 
         this.add(termsPanel(manager, season)).left().row();
@@ -266,8 +269,10 @@ public class RetainedListScreenTable extends VisTable {
             rows.row();
         }
         content.add(rows).left().top();
+        UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
+        UiFit.open(scroll);
         this.add(scroll).grow().row();
         this.align(Align.top);
     }
