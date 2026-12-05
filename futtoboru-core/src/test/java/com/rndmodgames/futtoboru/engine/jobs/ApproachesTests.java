@@ -181,6 +181,14 @@ class ApproachesTests extends JobGameTestBase {
     @Test
     void aiClubsApproachEmployedSecretariesUnderTheWeeklyCap() {
         owner.setReputation(0);
+        // CAREER-07: a secretary's fame starts a few points either side of 50 by his background; this scenario is about
+        // the approach rule, so the men of the middling clubs (the only ones who outweigh a leading club's pick) are fit
+        for (Club club : aiClubsOfRank(1)) {
+            com.rndmodgames.futtoboru.data.Person man = staff.getPersonById(club.getStaffId(manager.getId()));
+            if (man != null) {
+                man.setReputation(56);
+            }
+        }
         int approached = 0;
         for (int week = 0; week < 12; week++) {
             for (Club club : List.of(aiClubsOfRank(2).get(0), aiClubsOfRank(2).get(1), aiClubsOfRank(1).get(0),
