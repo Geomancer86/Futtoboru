@@ -42,6 +42,9 @@ public class SecretaryCraft implements Serializable {
     /** the last why lines ({@code engine.inbox.WhyLine} specs), newest last */
     private List<String> why = new ArrayList<>();
 
+    /** CAREER-04c: mentor key to the day (yyyy-mm-dd) he was first seen at the club (the 8-week rule); optional in saves */
+    private Map<String, String> mentorSince = new TreeMap<>();
+
     /** CAREER-11: the language he takes evening classes in (null: none); optional in saves */
     private String classesLanguage;
     /** CAREER-11: language id to the months of credit toward the next level; optional in saves */
@@ -50,6 +53,13 @@ public class SecretaryCraft implements Serializable {
     private Double languageRate;
 
     public SecretaryCraft() {
+    }
+
+    public Map<String, String> getMentorSince() {
+        if (mentorSince == null) {
+            mentorSince = new TreeMap<>();
+        }
+        return mentorSince;
     }
 
     public String getClassesLanguage() {

@@ -317,6 +317,14 @@ public final class CraftLearning {
      * has; each whole point raises the skill, up to the season cap. The practice is spent.
      */
     public static void grow(Person man, CraftRates rates, LocalDate day) {
+        grow(man, rates, day, null);
+    }
+
+    /**
+     * As {@link #grow(Person, CraftRates, LocalDate)} with the staff school (CAREER-04c): a skill's growth is also
+     * multiplied by its {@link StaffSchool.Effect}, and a point gained under it leaves a why line naming the mentor.
+     */
+    public static void grow(Person man, CraftRates rates, LocalDate day, Map<String, StaffSchool.Effect> school) {
         if (man == null || man.getCraft() == null || man.getCraft().getPractice().isEmpty() || day == null) {
             return;
         }
@@ -334,7 +342,8 @@ public final class CraftLearning {
                 continue;
             }
             double progress = c.getProgress().getOrDefault(skill, 0.0)
-                    + K * e.getValue() * headroom(level) * age * rates.rate();
+                    + K * e.getValue() * headroom(level) * age * rates.rate()
+                    * StaffSchool.multiplier(school, skill);
             int gained = c.getSeasonGain().getOrDefault(skill, 0);
             while (progress >= 1) {
                 if (level >= StaffJudgement.MAX) {
@@ -355,6 +364,11 @@ public final class CraftLearning {
                 String kind = c.getLastKind().get(skill);
                 why(man, WhyLine.of("craft_why_grew", WhyLine.word(skillKey(skill)), WhyLine.word(wordKey(level)),
                         WhyLine.word(kind != null ? "craft_kind_" + kind : "craft_kind_work")));
+                StaffSchool.Effect taught = school != null ? school.get(skill) : null;
+                if (taught != null && taught.percent() > 0) {
+                    why(man, WhyLine.of("craft_why_school_" + taught.kind(), taught.name(), "" + taught.percent(),
+                            WhyLine.word("craft_trait_" + skill)));
+                }
                 Log.info(Log.ENGINE_GAME, "CraftLearning", man.getName() + " " + man.getLastname() + ": " + skill
                         + " to " + level);
             }
@@ -384,6 +398,7 @@ public final class CraftLearning {
         if (club != null && game.getOwner() != null) {
             matches(game, club, today);
         }
+        StaffSchool.refresh(game, today); // CAREER-04c: who has been at the club long enough to teach
         CareerLanguages.monthly(game, today); // CAREER-11: living abroad teaches the language
         if (today.getDayOfWeek() == DayOfWeek.MONDAY) {
             weekly(game, today);
@@ -397,9 +412,14 @@ public final class CraftLearning {
             return;
         }
         CraftRates normal = CraftRates.normal();
+        Map<String, StaffSchool.Effect> school = null; // CAREER-04c: the player's club's school, only for his own man
         for (Person p : game.getAllPersons()) {
             if (p != null && p.getCraft() != null && !p.getCraft().getPractice().isEmpty()) {
-                grow(p, p == game.getOwner() ? CraftRates.forMan(game, p) : normal, today);
+                boolean mine = p == game.getOwner();
+                if (mine && school == null) {
+                    school = StaffSchool.forPlayer(game, today);
+                }
+                grow(p, mine ? CraftRates.forMan(game, p) : normal, today, mine ? school : null);
             }
         }
     }
@@ -579,6 +599,11 @@ public final class CraftLearning {
      * by the same formula, Normal numbers and caps, at his club's season review. Not the player's man.
      */
     public static void aiSeason(SaveGame game, Person secretary, LocalDate day) {
+        aiSeason(game, secretary, null, day);
+    }
+
+    /** As above, with the club's staff school (CAREER-04c, D31): his mentors teach him at Normal numbers, all settled. */
+    public static void aiSeason(SaveGame game, Person secretary, Club club, LocalDate day) {
         if (secretary == null || day == null || (game != null && secretary == game.getOwner())) {
             return;
         }
@@ -589,7 +614,7 @@ public final class CraftLearning {
                 c.getLastKind().put(skill, "season");
             }
         }
-        grow(secretary, CraftRates.normal(), day);
+        grow(secretary, CraftRates.normal(), day, StaffSchool.forAi(game, club, secretary));
     }
 
     // ------------------------------------------------------------------------------------------------ words
