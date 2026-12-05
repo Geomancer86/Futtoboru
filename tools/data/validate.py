@@ -247,7 +247,11 @@ SPECS = {
                     "founded": ("datetime", False), "founders": ("refs:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
-                  "founded": ("datetime", True), "sources": ("strs", True)},
+                  "founded": ("datetime", True), "sources": ("strs", True),
+                  # PROMO-BODIES: end date, the dates the parent held it, confidence and notes
+                  "dissolved": ("datetime", False), "parentFrom": ("datetime", False),
+                  "parentUntil": ("datetime", False), "confidence": ("enum:confidence", False),
+                  "notes": ("str", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),
@@ -1807,6 +1811,16 @@ def check_bodies(data, where: str, rep: Report):
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(b.get("sources"), list) or not b["sources"]:
             rep.error(f"{w}.sources", "at least one source")
+        # PROMO-BODIES: the charter rows (R-734): seats, majority, meetings, quorum and powers, each with its own source
+        for j, c in enumerate(b.get("charter", [])):
+            cw = f"{w}.charter[{j}]"
+            if not isinstance(c, dict) or not isinstance(c.get("field"), str) or not isinstance(c.get("text"), str):
+                rep.error(cw, "expected {field, from, text, confidence, sources}")
+                continue
+            if c.get("confidence") not in ERA_CONFIDENCE:
+                rep.error(f"{cw}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+            if not isinstance(c.get("sources"), list) or not c["sources"]:
+                rep.error(f"{cw}.sources", "at least one source")
 
 
 LIVING_HISTORY_SHARES = ("formation", "urgent", "returnBonus", "voteBand", "ownState", "conservatism", "narrowly")

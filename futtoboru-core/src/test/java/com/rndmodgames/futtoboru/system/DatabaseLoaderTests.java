@@ -124,7 +124,7 @@ class DatabaseLoaderTests {
         org.junit.jupiter.api.Assertions.assertNull(ifab.getParent());
         org.junit.jupiter.api.Assertions.assertEquals(java.time.LocalDateTime.of(1886, 6, 2, 19, 30),
                 ifab.getFoundingDate());
-        org.junit.jupiter.api.Assertions.assertEquals(6, db.getAuthorities().size());
+        org.junit.jupiter.api.Assertions.assertEquals(31, db.getAuthorities().size());
         java.util.Set<Long> ids = new java.util.HashSet<>();
         for (com.rndmodgames.futtoboru.data.Authority a : db.getAuthorities()) {
             assertNotNull(a.getId());

@@ -281,7 +281,10 @@ public class GameData {
                 "founded", "datetime", "founders", "refs:club");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
-                "level", "int", "founded", "datetime!", "sources", "strs!");
+                "level", "int", "founded", "datetime!", "sources", "strs!",
+                // PROMO-BODIES: when it ended, the dates its parent held it, how sure the record is
+                "dissolved", "datetime", "parentFrom", "datetime", "parentUntil", "datetime", "confidence",
+                "enum:confidence", "notes", "str");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
