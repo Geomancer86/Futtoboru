@@ -40,3 +40,8 @@ Staging only. Sources fetched: Wikipedia articles (one per man), Spartacus Educa
 1. Balance sheets/AGM reports (bluecorrespondent, playupliverpool) for secretary salaries 1889-1899 per club.
 2. Secretary Alliance clubs and Scottish clubs (Rangers' William Wilton, Hearts, Dundee) with a source other than Wikipedia.
 3. FA Council minutes / League rules 1888-1900 on approaching officials (archive.org public-domain annuals).
+
+## Fold (R-787, 2026-12-05)
+- `incoming/R-787/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -584504,5 +584504,17 @@
       "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
     ],
     "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-brettell-1862",
+    "firstName": "Frank",
+    "lastName": "Brettell",
+    "born": "1862",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Brettell"
+    ],
+    "notes": "Born Smethwick, Staffordshire (year only as printed). R-787."
   }
 ]

@@ -1475,3 +1475,4 @@
 - 2026-12-05 · CLAIM · DIFF-04- 2026-12-05 · MERGE (research) · origin/develop (PROMO-PEOPLE: 6 people now core, kept out of staging) into research; KELSO: robert-robinson-kelso-1865 merged into core bob-kelso-1865 (page: lead Robert Robison Kelso, ref Robert Robinson Kelso, b. 2 Oct 1865, Dundee 1896-98) after removing the wrong Renton 1891-92 entry (page: Renton 1886-88, Everton 1891-96) (validate 0 errors).
 - 2026-12-05 · CLAIM (research) · R-787 CAREER-R, R-788 CAREER-R2, R-789 officials shape (D61 PM next needs); L3 pilot deficits: free sources already exhausted (R-722..R-763), not relaunched.
 - 2026-12-05 · MERGE (research) · R-789 @ 3fea36dd (officials shape) + R-788 @ 572e9050 (career anchors, club staff) (validate 0 errors); branches deleted (D49).
+- 2026-12-05 · MERGE (research) · R-787 · CAREER-R secretaries 1888-1900 (20 rows, 9 moves, 2 wages, backgrounds clerk/schoolmaster/tradesman sourced) (validate 0 errors); branch deleted (D49).
