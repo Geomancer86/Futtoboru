@@ -116,6 +116,9 @@ public class PersonDetailsScreenTable extends VisTable {
                 row();
             }
         }
+        // CAREER-08: his background, the five audiences and his spells in posts
+        add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
+        row();
         add(linksCard(data)).colspan(2).left().top().growX();
         row();
         // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
@@ -139,6 +142,13 @@ public class PersonDetailsScreenTable extends VisTable {
         add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
+        // CAREER-08: any secretary's profile: his skills, background, five audiences and spells
+        if (SecretaryProfileCard.applies(data.person, owner)) {
+            add(craftCard(data.person)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+            add(SecretaryProfileCard.of(save, data.person, owner, data.club)).top().left().growX().uniformX()
+                    .padBottom(gap);
+            row();
+        }
         add().grow();
     }
 

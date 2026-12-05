@@ -69,7 +69,8 @@ public final class MatchEngines {
             return new EcsMatchEngineAdapter();
         }
         com.rndmodgames.futtoboru.data.Club mine = game != null ? game.getCurrentClub() : null;
-        return new InstantMatchEngine(IntervalWords.hook(mine != null ? mine.getId() : null, null));
+        return new InstantMatchEngine(IntervalWords.hook(mine != null ? mine.getId() : null, null,
+                java.util.Map.of(), MatchSimulator.roomShift(game)));
     }
 
     /** E06-PLUMB: {@link #watchAvailable()} for a game: its world or Settings plays on the ECS engine. */

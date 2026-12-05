@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.engine.career.CraftEffects;
+import com.rndmodgames.futtoboru.engine.career.DressingRoom;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
@@ -252,7 +253,7 @@ public final class ContractTerms {
             String worst = REFUSED_ELSEWHERE;
             double low = -CAUSE_EPS;
             for (Map.Entry<String, Double> e : terms.entrySet()) {
-                if (!TERM_HAND.equals(e.getKey()) && e.getValue() < low) {
+                if (!TERM_HAND.equals(e.getKey()) && !TERM_ROOM.equals(e.getKey()) && e.getValue() < low) {
                     low = e.getValue();
                     worst = e.getKey();
                 }
@@ -265,6 +266,8 @@ public final class ContractTerms {
     public static final String TERM_CROWD = "crowd";
     /** CAREER-04b: the term of the club secretary's negotiating (never a cause: it is no one's complaint) */
     public static final String TERM_HAND = "hand";
+    /** CAREER-08: the term of his men's view of the secretary (never a cause either) */
+    public static final String TERM_ROOM = "room";
 
     /**
      * The chance he accepts under {@code standing} ({@link Standing#NEUTRAL}: treatment moves nothing): see
@@ -397,7 +400,8 @@ public final class ContractTerms {
     public static Odds odds(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
         Odds base = odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
                 standingOf(g, club, p, day));
-        return withHand(base, StaffRoles.secretaryOf(g, club));
+        Person secretary = StaffRoles.secretaryOf(g, club);
+        return withRoom(withHand(base, secretary), secretary);
     }
 
     /**
@@ -412,6 +416,21 @@ public final class ContractTerms {
         Map<String, Double> terms = new LinkedHashMap<>(base.terms());
         terms.put(TERM_HAND, hand);
         double chance = Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, base.chance() + hand));
+        return new Odds(chance, terms, base.courtedBy());
+    }
+
+    /**
+     * CAREER-08: his men's view of the club secretary added as a term of its own ({@link DressingRoom#contractTerm});
+     * a neutral standing adds nothing and the odds come back as they were. Never a cause of a refusal.
+     */
+    public static Odds withRoom(Odds base, Person secretary) {
+        double room = DressingRoom.contractTerm(secretary);
+        if (room == 0) {
+            return base;
+        }
+        Map<String, Double> terms = new LinkedHashMap<>(base.terms());
+        terms.put(TERM_ROOM, room);
+        double chance = Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, base.chance() + room));
         return new Odds(chance, terms, base.courtedBy());
     }
 

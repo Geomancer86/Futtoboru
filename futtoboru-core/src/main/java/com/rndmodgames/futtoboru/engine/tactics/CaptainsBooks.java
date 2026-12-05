@@ -102,6 +102,26 @@ public final class CaptainsBooks {
         return captain == null ? 0 : CaptainBook.adherence(leadershipShare(captain), senseShare(captain));
     }
 
+    /** CAREER-08: his adherence when his men's view of the secretary adds {@code shift} to his shares (0 = as before) */
+    public static double adherence(Player captain, double shift) {
+        return captain == null ? 0
+                : CaptainBook.adherence(shifted(leadershipShare(captain), shift), shifted(senseShare(captain), shift));
+    }
+
+    private static double shifted(double share, double shift) {
+        return Math.max(0, Math.min(1, share + shift));
+    }
+
+    /** CAREER-08: {@link #rated(Player)} with the secretary's dressing-room shift on the captain's shares */
+    public static TacticSheetView.Rated rated(Player captain, double shift) {
+        if (captain == null || shift == 0) {
+            return rated(captain);
+        }
+        double a = adherence(captain, shift);
+        int band = PerceptionStars.band(a, ADHERENCE_CUTS);
+        return new TacticSheetView.Rated("tac_book_adherence_" + band, PerceptionStars.whole(band), a);
+    }
+
     /** His adherence in a word and exact stars ({@code tac_book_adherence_1..5}; none with no captain). */
     public static TacticSheetView.Rated rated(Player captain) {
         if (captain == null) {
@@ -179,12 +199,18 @@ public final class CaptainsBooks {
      */
     public static AtInterval atInterval(TeamSheet sheet, Club club, Situation s, Player captain,
             RandomSource stream) {
+        return atInterval(sheet, club, s, captain, stream, 0);
+    }
+
+    /** CAREER-08: as above, his men's view of the secretary adding {@code shift} to the captain's shares (0 = as before) */
+    public static AtInterval atInterval(TeamSheet sheet, Club club, Situation s, Player captain,
+            RandomSource stream, double shift) {
         CaptainsBook book = sheet != null ? sheet.getCaptainsBook() : null;
         if (book == null || book.isEmpty()) {
             return AtInterval.NONE;
         }
-        double lead = leadershipShare(captain);
-        double sense = senseShare(captain);
+        double lead = captain == null ? 0 : shifted(leadershipShare(captain), shift);
+        double sense = captain == null ? 0 : shifted(senseShare(captain), shift);
         IntervalWord word = null;
         Tactic tactic = null;
         boolean planned = false;
