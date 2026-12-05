@@ -155,7 +155,8 @@ public final class CommitteeManager {
                     }
                 }
             }
-            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() : 0)));
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() : 0)
+                    - (man != null ? com.rndmodgames.futtoboru.engine.career.CareerLanguages.firstSeasonHandicap(club, man) : 0))); // CAREER-11
             c.setWarnings(0);
             c.setLastWarning(null);
         }
@@ -218,7 +219,7 @@ public final class CommitteeManager {
      *
      * @return his id, or null (nobody to judge: the day after a dismissal)
      */
-    static Long judgedId(SaveGame game, Club club) {
+    public static Long judgedId(SaveGame game, Club club) {
         Person owner = game.getOwner();
         if (owner != null && owner.getId() != null && club == game.getCurrentClub()) {
             return owner.getId();

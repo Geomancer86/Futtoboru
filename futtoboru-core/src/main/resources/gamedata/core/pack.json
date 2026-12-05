@@ -15,6 +15,7 @@
     "authorities.json",
     "career/difficulty.json",
     "career/backgrounds.json",
+    "career/language_use.json",
     "club/stature.json",
     "clubs.json",
     "competitions.json",

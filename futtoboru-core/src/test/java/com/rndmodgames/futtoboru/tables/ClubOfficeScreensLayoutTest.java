@@ -128,6 +128,40 @@ class ClubOfficeScreensLayoutTest extends ScreenHarness {
         }
     }
 
+    /** CAREER-11: the languages card shows words and stars and an evening classes control that sets and clears the lever */
+    @Test
+    void personalDetailsShowTheLanguagesAndTheEveningClassesLeverAndFit() {
+        Person me = save.getOwner();
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                me.craft().setClassesLanguage(null);
+                PersonDetailsScreenTable screen = new PersonDetailsScreenTable(application);
+                screen.updateDynamicPersonComponents(me);
+                place(stage, size, screen);
+                String where = where("personal details languages", size);
+                assertFits(stage, screen, where);
+                String shown = text(screen);
+                assertTrue(shown.contains(LanguageModLoader.getValue("lang_title")), where + ": the card");
+                assertTrue(shown.contains(LanguageModLoader.getValue("lang_classes_why_off")), where + ": the why line");
+                TextButton classes = null;
+                for (TextButton b : collect(screen, TextButton.class)) {
+                    if (b.getText().toString().equals(LanguageModLoader.format("lang_classes_off", ""))) {
+                        classes = b;
+                    }
+                }
+                org.junit.jupiter.api.Assertions.assertNotNull(classes, where + ": the classes control");
+                press(classes);
+                assertNotNull(me.getCraft().getClassesLanguage(), where + ": pressing it takes classes");
+                place(stage, size, screen);
+                assertFits(stage, screen, where + " (classes on)");
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("lang_classes_why_on")), where + ": why, classes on");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void personalDetailsShowTheWhyLinesOfHisNameAndFit() {
         Person me = save.getOwner();

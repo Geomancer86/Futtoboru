@@ -76,6 +76,7 @@ public final class Approaches {
             why = WHY_NAME;
             whyArg = club.getName();
         }
+        weight += com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, owner); // CAREER-11
         Integer min = JobManager.minStanding(game, club);
         if (weight < pickWeight + APPROACH_MARGIN || JobManager.lacksStanding(owner, min)) {
             return null;
@@ -86,7 +87,7 @@ public final class Approaches {
         List<Person> others = moves.applicants(club, post, pickWeight, key);
         for (Person other : others) {
             Club from = game.getClubById(other.getCurrentClubId());
-            if (from != null && SecretaryMoves.weighed(game, other, from) >= weight) {
+            if (from != null && SecretaryMoves.weighed(game, other, from) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, other) >= weight) {
                 return null; // a better man applies or is approached
             }
         }

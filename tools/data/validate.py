@@ -552,6 +552,9 @@ SPECS = {
                        "policyNormal": ("num", False), "policyHard": ("num", False), "unit": ("str", True), "label": ("str", True),
                        "description": ("str", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
+    # CAREER-11: one language-use number (placeholder, D30)
+    "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
+                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
     "career_background": {"id": ("str", True), "name": ("str", True), "fame": ("int", True), "physical": ("int", True),
                           "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
@@ -614,6 +617,7 @@ PACK_FILES = {
     "health/tuning.json": ("vice_tuning", None),
     "career/difficulty.json": ("difficulty_mod", None),
     "career/backgrounds.json": ("career_background", None),
+    "career/language_use.json": ("language_use", None),
     "club/stature.json": ("stature_tuning", None),
     "cups/charity_cups.json": ("charity_cup", None),
     "cups/charity_tuning.json": ("charity_tuning", None),
