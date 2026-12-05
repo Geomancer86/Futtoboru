@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -173,8 +174,8 @@ public class RetainedListScreenTable extends VisTable {
         this.add(termsPanel(manager, season)).left().row();
 
         int ready = counts.ready();
-        VisTextButton send = new VisTextButton(ready > 0 ? LanguageModLoader.format("retained_send_count", ready)
-                : text("retained_send_none"), UiTheme.style("button.primary"));
+        String sendText = ready > 0 ? GameFormat.plural("retained_send_count", ready) : text("retained_send_none");
+        VisTextButton send = new VisTextButton(sendText, UiTheme.style("button.primary"));
         send.setName("send");
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(send, "tip_ux_retained_send");
         send.addListener(new ChangeListener() {

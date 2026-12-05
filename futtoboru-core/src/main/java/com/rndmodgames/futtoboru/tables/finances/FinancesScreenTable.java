@@ -286,6 +286,7 @@ public class FinancesScreenTable extends VisTable {
         left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
         VisLabel balanceLabel = hover(new WrapLabel(Money.format(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
+        balanceLabel.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
         left.add(balanceLabel).left();
         card.add(left).left().top().expandX().padRight(UiTheme.space("xl"));
@@ -380,6 +381,7 @@ public class FinancesScreenTable extends VisTable {
         t.add(tipped(Cards.header(bare(label)), label)).left().row();
         VisLabel value = hover(new WrapLabel(Money.format(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
+        value.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         value.setColor(UiTheme.color(stateToken(amount)));
         t.add(value).left().padTop(UiTheme.space("xxs"));
         return t;

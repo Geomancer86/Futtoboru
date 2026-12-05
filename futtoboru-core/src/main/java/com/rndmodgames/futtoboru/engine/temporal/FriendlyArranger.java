@@ -964,13 +964,12 @@ public class FriendlyArranger {
         messages.deliverMessage(message);
     }
 
-    /** The date in the language's pattern ({@code schedule_date_pattern}, numeric). */
+    /** The date in words, in the game language (QOL2-U5). */
     public static String formatDate(LocalDateTime date) {
         if (date == null) {
             return "";
         }
-        // U-12: in the game language; a bad pattern in a language file falls back to dd/MM/yyyy
-        return GameFormat.formatter("schedule_date_pattern", "dd/MM/yyyy").format(date);
+        return GameFormat.mediumDate(date);
     }
 
     /** The label with {0}, {1}... replaced by {@code args} (the bundles hold plain patterns). */

@@ -40,6 +40,7 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -128,7 +129,7 @@ public class CandidatesScreenTable extends VisTable {
         });
         top.add(box).left();
         List<Candidate> men = CandidatePools.inRegion(save, regionId);
-        VisLabel count = new WrapLabel(LanguageModLoader.format("candidates_count", men.size()));
+        VisLabel count = new WrapLabel(GameFormat.plural("candidates_count", men.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()

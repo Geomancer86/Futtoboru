@@ -46,7 +46,7 @@ public class PersonDetailsScreenTable extends VisTable {
     private final Game game;
     private MainMenuManager menuManager;
 
-    private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
+    private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
 
     public PersonDetailsScreenTable(Game parent) {
         super(true);
