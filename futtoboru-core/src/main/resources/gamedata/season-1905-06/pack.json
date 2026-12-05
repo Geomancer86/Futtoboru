@@ -1,0 +1,50 @@
+{
+  "id": "season-1905-06",
+  "name": "Season 1905-06 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1899-1900",
+    "1900-01",
+    "1901-02",
+    "1902-03",
+    "1903-04",
+    "1904-05",
+    "1905-06"
+  ],
+  "startSeasons": [
+    "1905-06"
+  ],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1899-1900/history.json",
+    "seasons/1899-1900/results.json",
+    "seasons/1899-1900/season.json",
+    "seasons/1900-01/history.json",
+    "seasons/1900-01/results.json",
+    "seasons/1900-01/season.json",
+    "seasons/1901-02/history.json",
+    "seasons/1901-02/results.json",
+    "seasons/1901-02/season.json",
+    "seasons/1902-03/history.json",
+    "seasons/1902-03/results.json",
+    "seasons/1902-03/season.json",
+    "seasons/1903-04/history.json",
+    "seasons/1903-04/results.json",
+    "seasons/1903-04/season.json",
+    "seasons/1904-05/history.json",
+    "seasons/1904-05/results.json",
+    "seasons/1904-05/season.json",
+    "seasons/1905-06/contracts.json",
+    "seasons/1905-06/economy.json",
+    "seasons/1905-06/history.json",
+    "seasons/1905-06/results.json",
+    "seasons/1905-06/season.json",
+    "seasons/1905-06/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

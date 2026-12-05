@@ -1,0 +1,114 @@
+[
+  {
+    "id": "history-league-table-1903-04-first",
+    "kind": "other",
+    "date": "1904",
+    "clubs": [
+      "sheffield-wednesday",
+      "ardwick",
+      "everton",
+      "newcastle-united",
+      "aston-villa",
+      "sunderland",
+      "sheffield-united",
+      "wolverhampton-wanderers",
+      "nottingham-forest",
+      "middlesbrough",
+      "small-heath",
+      "bury",
+      "notts-county",
+      "derby-county",
+      "blackburn-rovers",
+      "stoke",
+      "liverpool",
+      "west-bromwich-albion"
+    ],
+    "summary": "Final 1903-04 First Division table (position, club, points): 1 sheffield-wednesday 47; 2 ardwick 44; 3 everton 43; 4 newcastle-united 42; 5 aston-villa 41; 6 sunderland 39; 7 sheffield-united 38; 8 wolverhampton-wanderers 36; 9 nottingham-forest 31; 10 middlesbrough 30; 11 small-heath 30; 12 bury 29; 13 notts-county 29; 14 derby-county 28; 15 blackburn-rovers 28; 16 stoke 27; 17 liverpool 26; 18 west-bromwich-albion 24. Champions: The Wednesday (47; their 2nd title). Relegated: Liverpool (17th, 26) and West Bromwich Albion (18th, 24). Manchester City is `ardwick`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-league-table-1903-04-second",
+    "kind": "other",
+    "date": "1904",
+    "clubs": [
+      "preston-north-end",
+      "royal-arsenal",
+      "newton-heath",
+      "bristol-city",
+      "burnley",
+      "grimsby-town",
+      "bolton-wanderers",
+      "barnsley",
+      "gainsborough-trinity",
+      "bradford-city",
+      "chesterfield-town",
+      "lincoln-city",
+      "burslem-port-vale",
+      "burton-united",
+      "blackpool",
+      "stockport-county",
+      "glossop-north-end",
+      "leicester-fosse"
+    ],
+    "summary": "Final 1903-04 Second Division table (position, club, points): 1 preston-north-end 50; 2 royal-arsenal 49; 3 newton-heath 48; 4 bristol-city 42; 5 burnley 39; 6 grimsby-town 36; 7 bolton-wanderers 34; 8 barnsley 32; 9 gainsborough-trinity 31; 10 bradford-city 31; 11 chesterfield-town 30; 12 lincoln-city 30; 13 burslem-port-vale 29; 14 burton-united 29; 15 blackpool 27; 16 stockport-county 27; 17 glossop-north-end 26; 18 leicester-fosse 22. Champions: Preston North End (50), promoted with Woolwich Arsenal (49). Bottom three: Stockport County (16th, 27; fourth election, Fail, replaced by Doncaster Rovers), Glossop (17th, 26; first election, Pass) and Leicester Fosse (18th, 22; first election, Pass) (City Ground list). The Wikipedia page prints \"Failed re-election and demoted\" at Stockport County, lists Glossop under the same heading without saying they were demoted, and \"Re-elected\" at Leicester Fosse. New club in the League: Bradford City. Manchester United (staged id `newton-heath`) 3rd.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1903-04",
+    "date": "1904-04-23",
+    "clubs": [
+      "ardwick",
+      "bolton-wanderers"
+    ],
+    "summary": "1903-04 FA Cup final: Manchester City 1-0 Bolton Wanderers, Crystal Palace, Sat 23 April 1904 (61,374; referee A. J. Barker; Billy Meredith 23). Manchester City's first Cup; the first final between two Lancashire clubs. Semi-finals 19 March 1904 (no replays); round 1 proper 6 February 1904.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1904",
+    "kind": "agm",
+    "date": "1904",
+    "clubs": [
+      "stockport-county",
+      "glossop-north-end",
+      "leicester-fosse",
+      "doncaster-rovers",
+      "preston-north-end",
+      "royal-arsenal",
+      "liverpool",
+      "west-bromwich-albion"
+    ],
+    "summary": "1904 annual meeting (election of the Second Division): of the bottom three of 1903-04, Stockport County (16th, 27 points; fourth election) failed re-election and were replaced by Doncaster Rovers (Midland League; out in 1903, back for 1904-05); Glossop (17th, 26; first election) and Leicester Fosse (18th, 22; first election) were re-elected (City Ground list). Promoted: Preston North End and Woolwich Arsenal; relegated from the First Division: Liverpool and West Bromwich Albion.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place and vote counts NOT printed on any page read; year only. The Wikipedia page leaves Glossop ambiguous (listed under the failed-re-election heading); the City Ground list decides Pass, and Glossop played 1904-05 in the Second Division."
+  },
+  {
+    "id": "history-fa-1904-maximum-wage-removed",
+    "kind": "other",
+    "date": "1904",
+    "clubs": [],
+    "summary": "1904: the Football Association removed the maximum wage from its statutes (Wikipedia, Association Footballers' Union: \"It was removed from the Football Association's statutes in 1904\"). The same page prints that the Football League itself introduced a maximum wage of 4 pounds a week and abolished player bonuses in 1901 (year only for both). Only the year is printed; no meeting day.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_Footballers%27_Union"
+    ],
+    "notes": "Reference only (D17). Year only. The League's own 4-pound maximum stayed (core league-1901-maximum-wage); staged era events fa-1900-maximum-wage-statute and fa-1900-match-bonuses-banned cover the 1900-01 side; this entry is the 1904 FA removal (era event fa-1904-maximum-wage-removed)."
+  }
+]

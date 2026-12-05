@@ -5,9 +5,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-09-02,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-02,sheffield-wednesday,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-09-02,sunderland,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-09-02,bolton-wanderers,bury,4,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-02,derby-county,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-02,preston-north-end,sheffield-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-02,small-heath,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-04,preston-north-end,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-09-04,wolverhampton-wanderers,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-09-04,small-heath,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-04,stoke,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-05,small-heath,middlesbrough,7,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-05,stoke,preston-north-end,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-06,newcastle-united,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
+1905-09-06,small-heath,notts-county,4,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-07,small-heath,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-08,small-heath,sheffield-wednesday,5,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-09,ardwick,nottingham-forest,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-09-09,aston-villa,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-09-09,liverpool,blackburn-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
@@ -15,6 +26,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-09-09,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-09-09,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-09,wolverhampton-wanderers,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-09-09,bolton-wanderers,derby-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-09,bury,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-09,notts-county,sheffield-wednesday,1,3,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-11,aston-villa,liverpool,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1905-09-11,wolverhampton-wanderers,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-09-13,newcastle-united,sheffield-wednesday,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
@@ -24,6 +38,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-09-16,royal-arsenal,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-16,small-heath,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-09-16,sunderland,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-09-16,blackburn-rovers,bolton-wanderers,4,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-16,derby-county,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-16,preston-north-end,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-16,sheffield-united,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-18,royal-arsenal,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-23,aston-villa,everton,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-09-23,bury,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
@@ -33,6 +51,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-09-23,sheffield-united,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-09-23,stoke,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-23,wolverhampton-wanderers,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-09-23,blackburn-rovers,notts-county,1,3,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-23,sheffield-wednesday,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-09-30,ardwick,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-09-30,bury,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-09-30,derby-county,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
@@ -41,6 +61,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-09-30,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-09-30,sheffield-wednesday,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-09-30,sunderland,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-09-30,blackburn-rovers,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-09-30,stoke,small-heath,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-10-05,notts-county,wolverhampton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-10-07,aston-villa,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-10-07,liverpool,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
@@ -49,18 +71,28 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-10-07,sheffield-united,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-10-07,stoke,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-10-07,wolverhampton-wanderers,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
+1905-10-07,blackburn-rovers,bury,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-07,bolton-wanderers,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-07,notts-county,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-10-14,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-10-14,everton,notts-county,6,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-10-14,middlesbrough,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-10-14,nottingham-forest,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-10-14,sheffield-wednesday,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1905-10-14,sunderland,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-10-14,bury,derby-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-14,preston-north-end,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-14,stoke,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-10-21,aston-villa,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-10-21,liverpool,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-10-21,newcastle-united,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-10-21,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-10-21,stoke,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-10-21,wolverhampton-wanderers,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-10-21,bolton-wanderers,notts-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-21,derby-county,preston-north-end,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-21,middlesbrough,sheffield-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-21,sheffield-wednesday,small-heath,4,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-10-28,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-10-28,bury,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-10-28,everton,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
@@ -69,6 +101,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-10-28,preston-north-end,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-10-28,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-10-28,sunderland,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-10-28,derby-county,sheffield-wednesday,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-10-28,notts-county,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-11-04,aston-villa,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-11-04,liverpool,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1905-11-04,newcastle-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
@@ -76,6 +110,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-11-04,royal-arsenal,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-11-04,sheffield-united,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-11-04,wolverhampton-wanderers,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-11-04,blackburn-rovers,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-04,bolton-wanderers,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-11-11,ardwick,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-11-11,derby-county,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-11-11,everton,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
@@ -84,6 +120,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-11-11,nottingham-forest,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-11-11,preston-north-end,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-11-11,small-heath,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-11-11,bolton-wanderers,sheffield-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-11,bury,sheffield-wednesday,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-11-13,stoke,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-11-18,aston-villa,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-11-18,bolton-wanderers,nottingham-forest,6,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
@@ -92,18 +130,29 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-11-18,stoke,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-11-18,sunderland,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-11-18,wolverhampton-wanderers,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-11-18,blackburn-rovers,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-18,bury,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-18,derby-county,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-11-25,ardwick,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-11-25,aston-villa,wolverhampton-wanderers,6,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-11-25,derby-county,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-11-25,everton,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-11-25,newcastle-united,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-11-25,nottingham-forest,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
+1905-11-25,blackburn-rovers,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-25,bury,sheffield-united,2,5,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-25,middlesbrough,notts-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-11-25,sheffield-wednesday,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-12-02,blackburn-rovers,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-12-02,liverpool,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1905-12-02,royal-arsenal,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-12-02,sheffield-united,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-12-02,sunderland,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-12-02,wolverhampton-wanderers,everton,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-12-02,bolton-wanderers,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-02,bury,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-02,derby-county,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-02,notts-county,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-12-09,ardwick,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-12-09,aston-villa,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-12-09,bury,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
@@ -111,6 +160,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-12-09,liverpool,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-12-09,newcastle-united,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-12-09,nottingham-forest,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-12-09,bolton-wanderers,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-09,middlesbrough,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-09,stoke,sheffield-wednesday,4,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-12-16,derby-county,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1905-12-16,everton,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-12-16,notts-county,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
@@ -119,6 +171,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-12-16,small-heath,nottingham-forest,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-12-16,stoke,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1905-12-16,sunderland,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1905-12-16,bolton-wanderers,blackburn-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-16,bury,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-12-23,ardwick,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-12-23,aston-villa,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1905-12-23,bury,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
@@ -127,6 +181,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-12-23,nottingham-forest,everton,4,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1905-12-23,preston-north-end,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1905-12-23,wolverhampton-wanderers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-12-23,blackburn-rovers,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-23,middlesbrough,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1905-12-25,bury,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-12-25,derby-county,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1905-12-25,liverpool,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
@@ -148,6 +204,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1905-12-30,middlesbrough,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1905-12-30,newcastle-united,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1905-12-30,wolverhampton-wanderers,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1905-12-30,bolton-wanderers,stoke,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-30,derby-county,bury,3,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-30,notts-county,preston-north-end,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1905-12-30,sheffield-united,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-01-01,ardwick,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-01-01,blackburn-rovers,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1906-01-01,bolton-wanderers,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
@@ -160,12 +220,24 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-01-06,royal-arsenal,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-01-06,small-heath,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1906-01-06,stoke,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-01-06,bury,bolton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-06,middlesbrough,sheffield-wednesday,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-06,notts-county,derby-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-13,blackburn-rovers,small-heath,5,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-13,bury,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-13,derby-county,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-13,notts-county,sheffield-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-13,preston-north-end,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-01-20,aston-villa,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-01-20,bury,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-01-20,liverpool,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-01-20,newcastle-united,everton,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1906-01-20,notts-county,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-01-20,wolverhampton-wanderers,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-01-20,blackburn-rovers,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-20,middlesbrough,bolton-wanderers,4,4,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-20,preston-north-end,derby-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-01-20,sheffield-united,sheffield-wednesday,0,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-01-27,ardwick,bury,5,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-01-27,bolton-wanderers,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1906-01-27,derby-county,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
@@ -174,6 +246,12 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-01-27,royal-arsenal,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-01-27,small-heath,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-01-27,sunderland,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1906-01-27,notts-county,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-03,bury,blackburn-rovers,5,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-03,derby-county,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-03,middlesbrough,stoke,5,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-03,notts-county,bolton-wanderers,3,3,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-03,sheffield-united,preston-north-end,0,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-02-10,ardwick,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-02-10,derby-county,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-02-10,everton,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
@@ -181,13 +259,22 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-02-10,royal-arsenal,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-02-10,sheffield-wednesday,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-02-10,sunderland,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1906-02-10,middlesbrough,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-10,notts-county,bury,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-10,small-heath,bolton-wanderers,2,5,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-02-17,aston-villa,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-02-17,bolton-wanderers,sunderland,6,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-02-17,liverpool,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-02-17,notts-county,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1906-02-17,royal-arsenal,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-02-17,wolverhampton-wanderers,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-02-17,preston-north-end,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-17,sheffield-united,derby-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-02-24,blackburn-rovers,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-02-24,middlesbrough,bury,5,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-24,preston-north-end,bolton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-24,sheffield-united,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-02-24,sheffield-wednesday,derby-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-02-28,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-03-03,aston-villa,bury,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-03-03,blackburn-rovers,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
@@ -197,9 +284,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-03-03,royal-arsenal,small-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-03-03,sheffield-united,nottingham-forest,1,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-03-03,wolverhampton-wanderers,preston-north-end,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-03-03,sheffield-wednesday,notts-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-03,stoke,derby-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-03-10,ardwick,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-03-10,middlesbrough,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-03-10,sunderland,wolverhampton-wanderers,7,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-03-10,derby-county,blackburn-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-10,preston-north-end,notts-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-10,sheffield-wednesday,bolton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-10,small-heath,bury,0,3,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-03-14,ardwick,aston-villa,1,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-03-14,nottingham-forest,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-03-17,aston-villa,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
@@ -210,6 +303,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-03-17,stoke,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-03-17,sunderland,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-03-17,wolverhampton-wanderers,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-03-17,sheffield-united,bolton-wanderers,5,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-17,sheffield-wednesday,bury,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-03-19,sheffield-united,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1906-03-21,everton,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-03-21,notts-county,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
@@ -220,9 +315,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-03-24,preston-north-end,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-03-24,sheffield-wednesday,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-03-24,small-heath,wolverhampton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-03-24,sheffield-united,blackburn-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-03-31,bolton-wanderers,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-03-31,sunderland,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-03-31,wolverhampton-wanderers,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-03-31,middlesbrough,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-31,preston-north-end,blackburn-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-31,sheffield-united,bury,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-03-31,stoke,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-04-02,bury,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-04-02,royal-arsenal,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-04-03,everton,stoke,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
@@ -231,6 +331,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-04-07,everton,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
 1906-04-07,nottingham-forest,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-04-07,sheffield-wednesday,sunderland,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1906-04-07,preston-north-end,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-07,sheffield-united,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-07,small-heath,derby-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-04-09,liverpool,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1906-04-09,small-heath,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1906-04-13,ardwick,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
@@ -245,6 +348,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-04-14,sheffield-united,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-04-14,sunderland,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
 1906-04-14,wolverhampton-wanderers,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-04-14,sheffield-wednesday,middlesbrough,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-14,small-heath,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-14,stoke,bolton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-04-16,aston-villa,derby-county,6,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.AstonVilla.html
 1906-04-16,bolton-wanderers,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Liverpool.html
 1906-04-16,everton,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
@@ -260,6 +366,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-04-21,middlesbrough,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
 1906-04-21,nottingham-forest,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-04-21,wolverhampton-wanderers,derby-county,7,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Wolves.html
+1906-04-21,sheffield-wednesday,blackburn-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-21,stoke,bury,4,2,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-04-23,sheffield-wednesday,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html
 1906-04-24,newcastle-united,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
 1906-04-25,sunderland,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.WoolwichArsenal.html
@@ -268,114 +376,6 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1906-04-28,everton,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NottinghamForest.html
 1906-04-28,small-heath,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.ManchesterCity.html
 1906-04-28,sunderland,bury,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.Sunderland.html
+1906-04-28,sheffield-wednesday,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
+1906-04-28,stoke,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-05)"
 1906-04-30,newcastle-united,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1905-06/ClubResults/1905-06.NewcastleUnited.html
-,blackburn-rovers,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,blackburn-rovers,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,derby-county,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bolton-wanderers,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,blackburn-rovers,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,sheffield-united,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,bury,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,derby-county,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,bolton-wanderers,4,4,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,bury,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,middlesbrough,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,sheffield-wednesday,1,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,notts-county,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,preston-north-end,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,bolton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,small-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,sheffield-wednesday,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,bolton-wanderers,2,5,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,bury,0,3,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,middlesbrough,7,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,small-heath,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,bury,4,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
-,stoke,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League

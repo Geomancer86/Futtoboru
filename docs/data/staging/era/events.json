@@ -7931,7 +7931,7 @@
   },
   {
     "id": "press-1900-fa-cup-final-bury-southampton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1900-04-21",
     "effective": "1900-04-21",
@@ -7945,11 +7945,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 21 April 1900, Crystal Palace, attendance 68,945, referee Arthur Kingscott: Bury 4-0 Southampton (McLuckie 2, Wood, Plant). Bury (First Division, 12th; captain Jack Pray, secretary Harry Spencer Hamer): Fred Thompson; Johnny Darroch, Tommy Davidson; Jack Pray, Joe Leeming, George Ross; Billy Richards, Willie Wood, Jasper McLuckie, Charlie Sagar, Jack Plant. Southampton (Southern League; captain Jack Farrell, secretary Ernest Arnfield): Jack Robinson; Peter Meechan, Peter Durber; Samuel Meston, Arthur Chadwick, Bob Petrie; Archie Turner, Jimmy Yates, Jack Farrell, Harry Wood, Alf Milward. Goals: McLuckie 9 and 23, Wood 16, Plant 80. Weather hot and dry. Route: Bury beat Burnley 1-0 away, Notts County (0-0, 2-0), Sheffield United (2-2, 2-0) and Nottingham Forest in the semi-final (1-1 at the Victoria Ground, 3-2 replay at Bramall Lane); Southampton, in at the first round proper after a bye through the qualifying rounds, beat Everton 3-0, Newcastle United (first match abandoned, then 4-1), West Bromwich Albion 2-1 and Millwall Athletic in the semi-final (0-0 at Crystal Palace, 3-0 replay at Elm Park)."
+    "notes": "FA Cup final, 21 April 1900, Crystal Palace, attendance 68,945, referee Arthur Kingscott: Bury 4-0 Southampton (McLuckie 2, Wood, Plant). Bury (First Division, 12th; captain Jack Pray, secretary Harry Spencer Hamer): Fred Thompson; Johnny Darroch, Tommy Davidson; Jack Pray, Joe Leeming, George Ross; Billy Richards, Willie Wood, Jasper McLuckie, Charlie Sagar, Jack Plant. Southampton (Southern League; captain Jack Farrell, secretary Ernest Arnfield): Jack Robinson; Peter Meechan, Peter Durber; Samuel Meston, Arthur Chadwick, Bob Petrie; Archie Turner, Jimmy Yates, Jack Farrell, Harry Wood, Alf Milward. Goals: McLuckie 9 and 23, Wood 16, Plant 80. Weather hot and dry. Route: Bury beat Burnley 1-0 away, Notts County (0-0, 2-0), Sheffield United (2-2, 2-0) and Nottingham Forest in the semi-final (1-1 at the Victoria Ground, 3-2 replay at Bramall Lane); Southampton, in at the first round proper after a bye through the qualifying rounds, beat Everton 3-0, Newcastle United (first match abandoned, then 4-1), West Bromwich Albion 2-1 and Millwall Athletic in the semi-final (0-0 at Crystal Palace, 3-0 replay at Elm Park). PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1901-fa-cup-final-tottenham-sheffield-united",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1901-04-27",
     "effective": "1901-04-27",
@@ -7964,7 +7964,7 @@
       "https://en.wikipedia.org/wiki/1901_FA_Cup_final",
       "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
     ],
-    "notes": "FA Cup final, 20 April 1901, Crystal Palace, attendance 110,820: Sheffield United 2-2 Tottenham Hotspur (Priest, Bennett; Brown 2); replay 27 April 1901 at Burnden Park, Bolton: Tottenham Hotspur 3-1 Sheffield United (Cameron, Smith, Brown; Priest). Referee Arthur Kingscott both times. Dated at the replay that decided the Cup. R-63: Tottenham were a Southern League club (champions 1899-1900) and the only non-League winners of the Cup since the Football League began in 1888; staged as club tottenham-hotspur (R-63). Tottenham Hotspur (Southern League; player-manager John Cameron, captain Jack Jones; no secretary named): George Clawley; Harry Erentz, Sandy Tait; Tom Morris, Ted Hughes, Jack Jones; Tom Smith, John Cameron, Sandy Brown, David Copeland, Jack Kirwan. Sheffield United (First Division, 14th, 31 points; captain Ernest Needham, secretary John Nicholson in charge on match days): Willie Foulke; Harry Thickett, Peter Boyle; Harry Johnson, Tommy Morren, Ernest Needham; Walter Bennett, Oakey Field, George Hedley, Fred Priest, Bert Lipsham. Same XIs in the replay. Goals, final: Priest 10, Brown 23, Brown 51, Bennett 52; replay: Priest 40, Cameron 52, Smith 76, Brown 87. Weather fine for the final, windy with showers for the replay. Replay attendance 20,470 in the lead, infobox and Details but 20,740 in the Replay section. Route: United beat Sunderland 2-1 away, Everton 2-0, Wolves 4-0 away, and Aston Villa in the semi-final (2-2 at the City Ground, Nottingham; 3-0 replay at the Baseball Ground, Derby, 11 Apr); Spurs beat Preston (1-1, 4-2 at Deepdale), Bury 2-1, Reading (1-1 away, 3-0 replay at White Hart Lane) and West Bromwich Albion 4-0 in the semi-final at Villa Park on 8 Apr. At the drawn final General Sir Redvers Buller, the guest of honour, spoke instead of presenting the Cup; Lord Kinnaird gave it to Jack Jones after the replay (Buller could not attend). The blue and white ribbon tradition began after the replay."
+    "notes": "FA Cup final, 20 April 1901, Crystal Palace, attendance 110,820: Sheffield United 2-2 Tottenham Hotspur (Priest, Bennett; Brown 2); replay 27 April 1901 at Burnden Park, Bolton: Tottenham Hotspur 3-1 Sheffield United (Cameron, Smith, Brown; Priest). Referee Arthur Kingscott both times. Dated at the replay that decided the Cup. R-63: Tottenham were a Southern League club (champions 1899-1900) and the only non-League winners of the Cup since the Football League began in 1888; staged as club tottenham-hotspur (R-63). Tottenham Hotspur (Southern League; player-manager John Cameron, captain Jack Jones; no secretary named): George Clawley; Harry Erentz, Sandy Tait; Tom Morris, Ted Hughes, Jack Jones; Tom Smith, John Cameron, Sandy Brown, David Copeland, Jack Kirwan. Sheffield United (First Division, 14th, 31 points; captain Ernest Needham, secretary John Nicholson in charge on match days): Willie Foulke; Harry Thickett, Peter Boyle; Harry Johnson, Tommy Morren, Ernest Needham; Walter Bennett, Oakey Field, George Hedley, Fred Priest, Bert Lipsham. Same XIs in the replay. Goals, final: Priest 10, Brown 23, Brown 51, Bennett 52; replay: Priest 40, Cameron 52, Smith 76, Brown 87. Weather fine for the final, windy with showers for the replay. Replay attendance 20,470 in the lead, infobox and Details but 20,740 in the Replay section. Route: United beat Sunderland 2-1 away, Everton 2-0, Wolves 4-0 away, and Aston Villa in the semi-final (2-2 at the City Ground, Nottingham; 3-0 replay at the Baseball Ground, Derby, 11 Apr); Spurs beat Preston (1-1, 4-2 at Deepdale), Bury 2-1, Reading (1-1 away, 3-0 replay at White Hart Lane) and West Bromwich Albion 4-0 in the semi-final at Villa Park on 8 Apr. At the drawn final General Sir Redvers Buller, the guest of honour, spoke instead of presenting the Cup; Lord Kinnaird gave it to Jack Jones after the replay (Buller could not attend). The blue and white ribbon tradition began after the replay. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1899-rangers-league-champions",
@@ -11075,7 +11075,7 @@
   },
   {
     "id": "press-1902-fa-cup-final-sheffield-united-southampton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1902-04-26",
     "effective": "1902-04-26",
@@ -11090,11 +11090,11 @@
       "https://en.wikipedia.org/wiki/1902_FA_Cup_final",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
     ],
-    "notes": "FA Cup final, 19 April 1902, Crystal Palace, attendance 74,479, referee Tom Kirkham: Sheffield United 1-1 Southampton (Common; Harry Wood). Replay 26 April 1902, Crystal Palace, attendance 33,068: Sheffield United 2-1 Southampton (Hedley, Barnes; Albert Brown). Dated at the replay that decided the Cup. R-75: first match line-ups. Sheffield United (First Division, 10th; captain Ernest Needham, secretary John Nicholson): Willie Foulke; Harry Thickitt, Peter Boyle; Ernest Needham, Bernie Wilkinson, Harry Johnson; Walter Bennett, Alf Common, George Hedley, Fred Priest, Bert Lipsham. Southampton (Southern League; captain Harry Wood, secretary Ernest Arnfield): Jack Robinson; C. B. Fry, George Molyneux; Samuel Meston, Tommy Bowman, Bert Lee; Archie Turner, Harry Wood, Albert Brown, Edgar Chadwick, Joe Turner. Goals: Common 55, Wood 88. Referee Tom Kirkham both times, linesmen A. Davis and J. Howcroft; dry, moderate wind. Replay: Southampton unchanged; Sheffield United changed Walter Bennett (ankle) for Billy Barnes at inside right and moved Common to outside right: Foulke; Thickitt, Boyle; Needham, Wilkinson, Johnson; Common, Barnes, Hedley, Priest, Lipsham. Goals: Hedley 2, Brown 70, Barnes 79; the replay had a 30-minute extra-time rule but was settled in 90 minutes; windy and bitterly cold. Kit: in the first match Southampton wore their red and white stripes and United white shirts; for the replay Southampton wore white and United their stripes. Route: United beat Northampton Town 2-0 away, Bolton Wanderers 2-1, Newcastle United (1-1 away, 2-1 home replay) and Derby County in the semi-final (1-1 at The Hawthorns, 1-1 a.e.t. at Molineux, 1-0 at the City Ground); Southampton beat Tottenham Hotspur (1-1, 2-2, 2-1 in a second replay at Elm Park), Liverpool 4-1, Bury 3-2 away and Nottingham Forest 3-1 a.e.t. at White Hart Lane in the semi-final. The final page prints C. B. Fry and \"Er Arnfield\" as initials; the body gives Ernest Arnfield. Final date 26 April is the replay."
+    "notes": "FA Cup final, 19 April 1902, Crystal Palace, attendance 74,479, referee Tom Kirkham: Sheffield United 1-1 Southampton (Common; Harry Wood). Replay 26 April 1902, Crystal Palace, attendance 33,068: Sheffield United 2-1 Southampton (Hedley, Barnes; Albert Brown). Dated at the replay that decided the Cup. R-75: first match line-ups. Sheffield United (First Division, 10th; captain Ernest Needham, secretary John Nicholson): Willie Foulke; Harry Thickitt, Peter Boyle; Ernest Needham, Bernie Wilkinson, Harry Johnson; Walter Bennett, Alf Common, George Hedley, Fred Priest, Bert Lipsham. Southampton (Southern League; captain Harry Wood, secretary Ernest Arnfield): Jack Robinson; C. B. Fry, George Molyneux; Samuel Meston, Tommy Bowman, Bert Lee; Archie Turner, Harry Wood, Albert Brown, Edgar Chadwick, Joe Turner. Goals: Common 55, Wood 88. Referee Tom Kirkham both times, linesmen A. Davis and J. Howcroft; dry, moderate wind. Replay: Southampton unchanged; Sheffield United changed Walter Bennett (ankle) for Billy Barnes at inside right and moved Common to outside right: Foulke; Thickitt, Boyle; Needham, Wilkinson, Johnson; Common, Barnes, Hedley, Priest, Lipsham. Goals: Hedley 2, Brown 70, Barnes 79; the replay had a 30-minute extra-time rule but was settled in 90 minutes; windy and bitterly cold. Kit: in the first match Southampton wore their red and white stripes and United white shirts; for the replay Southampton wore white and United their stripes. Route: United beat Northampton Town 2-0 away, Bolton Wanderers 2-1, Newcastle United (1-1 away, 2-1 home replay) and Derby County in the semi-final (1-1 at The Hawthorns, 1-1 a.e.t. at Molineux, 1-0 at the City Ground); Southampton beat Tottenham Hotspur (1-1, 2-2, 2-1 in a second replay at Elm Park), Liverpool 4-1, Bury 3-2 away and Nottingham Forest 3-1 a.e.t. at White Hart Lane in the semi-final. The final page prints C. B. Fry and \"Er Arnfield\" as initials; the body gives Ernest Arnfield. Final date 26 April is the replay. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1903-fa-cup-final-bury-derby",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1903-04-18",
     "effective": "1903-04-18",
@@ -11108,11 +11108,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 18 April 1903, Crystal Palace, attendance 63,102, referee Jack Adams: Bury 6-0 Derby County (Ross, Sagar, Leeming 2, Wood, Plant). R-75: Bury (First Division, 8th, 35 points; captain George Ross, secretary Harry Spencer Hamer, team picked by a three-man committee, no manager): Hugh Monteith; Jimmy Lindsay, James McEwen; John Johnston, Frank Thorpe, George Ross; Billy Richards, Willie Wood, Charlie Sagar, Joe Leeming, Jack Plant. Derby County (9th, 35 points; captain Archie Goodall, manager Harry Newbould): Jack Fryer; Jimmy Methven, Charlie Morris; Ben Warren, Archie Goodall, Johnny May; Joe Warrington, Charlie York, John Boag, George Richards, George Davis. Goals: Ross 20, Sagar 48, Leeming 56 and 75, Wood 57, Plant 59 (Derby none). Fryer was injured and Methven and Morris took turns in goal; the page's line-up headings are mixed up and were assigned by the match text. Records: biggest winning margin in a final (six) and equal most goals (six, as Blackburn Rovers in 1890); Bury won the Cup without conceding a goal, equalling Preston North End in 1889. Linesmen G. W. Simmons and F. Styles; dry. Kick-off 15:27. Route: Bury beat Wolverhampton Wanderers 1-0 home, Sheffield United 1-0 away, Notts County 1-0 home and Aston Villa 3-0 in the semi-final at Goodison Park, with no replays; Derby beat Small Heath 2-1, Blackburn Rovers 2-0 away, Stoke 3-0 and Millwall Athletic 3-0 in the semi-final at Villa Park. Bury and Derby finished 8th and 9th on 35 points in the First Division, Bury ahead on goal average."
+    "notes": "FA Cup final, 18 April 1903, Crystal Palace, attendance 63,102, referee Jack Adams: Bury 6-0 Derby County (Ross, Sagar, Leeming 2, Wood, Plant). R-75: Bury (First Division, 8th, 35 points; captain George Ross, secretary Harry Spencer Hamer, team picked by a three-man committee, no manager): Hugh Monteith; Jimmy Lindsay, James McEwen; John Johnston, Frank Thorpe, George Ross; Billy Richards, Willie Wood, Charlie Sagar, Joe Leeming, Jack Plant. Derby County (9th, 35 points; captain Archie Goodall, manager Harry Newbould): Jack Fryer; Jimmy Methven, Charlie Morris; Ben Warren, Archie Goodall, Johnny May; Joe Warrington, Charlie York, John Boag, George Richards, George Davis. Goals: Ross 20, Sagar 48, Leeming 56 and 75, Wood 57, Plant 59 (Derby none). Fryer was injured and Methven and Morris took turns in goal; the page's line-up headings are mixed up and were assigned by the match text. Records: biggest winning margin in a final (six) and equal most goals (six, as Blackburn Rovers in 1890); Bury won the Cup without conceding a goal, equalling Preston North End in 1889. Linesmen G. W. Simmons and F. Styles; dry. Kick-off 15:27. Route: Bury beat Wolverhampton Wanderers 1-0 home, Sheffield United 1-0 away, Notts County 1-0 home and Aston Villa 3-0 in the semi-final at Goodison Park, with no replays; Derby beat Small Heath 2-1, Blackburn Rovers 2-0 away, Stoke 3-0 and Millwall Athletic 3-0 in the semi-final at Villa Park. Bury and Derby finished 8th and 9th on 35 points in the First Division, Bury ahead on goal average. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1904-fa-cup-final-manchester-city-bolton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1904-04-23",
     "effective": "1904-04-23",
@@ -11126,7 +11126,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 23 April 1904, Crystal Palace, attendance 61,374, referee A. J. Barker: Manchester City 1-0 Bolton Wanderers (Billy Meredith, 23rd minute). R-82: Manchester City (manager Tom Maley, captain Billy Meredith): Jack Hillman; Johnny McMahon, Herbert Burgess; Sammy Frost, Tommy Hynds, Sam Ashworth; Billy Meredith, George Livingstone, Billie Gillespie, Sandy Turnbull, Frank Booth. Bolton Wanderers: Dai Davies; William Brown, Bob Struthers; Robert Clifford, Sam Greenhalgh, Archie Freebairn; David Stokes, Sam Marsh, Billy Yenson, Wattie White, Bob Taylor (the page's table puts Freebairn at half-back, its text has him moving to a forward flank to cover Meredith; Bolton's captain is not named). Kick-off 3.20 pm. City's route: Sunderland 3-2 (home), Woolwich Arsenal 2-0 (away), Middlesbrough 0-0 and 3-1 (both away), semi-final The Wednesday 3-0 at Goodison Park. Bolton's route: Reading 1-1 (away) and 3-2 (replay, home), Southampton 4-1 (home), Sheffield United 2-0 (away), semi-final Derby County 1-0 at Molineux."
+    "notes": "FA Cup final, 23 April 1904, Crystal Palace, attendance 61,374, referee A. J. Barker: Manchester City 1-0 Bolton Wanderers (Billy Meredith, 23rd minute). R-82: Manchester City (manager Tom Maley, captain Billy Meredith): Jack Hillman; Johnny McMahon, Herbert Burgess; Sammy Frost, Tommy Hynds, Sam Ashworth; Billy Meredith, George Livingstone, Billie Gillespie, Sandy Turnbull, Frank Booth. Bolton Wanderers: Dai Davies; William Brown, Bob Struthers; Robert Clifford, Sam Greenhalgh, Archie Freebairn; David Stokes, Sam Marsh, Billy Yenson, Wattie White, Bob Taylor (the page's table puts Freebairn at half-back, its text has him moving to a forward flank to cover Meredith; Bolton's captain is not named). Kick-off 3.20 pm. City's route: Sunderland 3-2 (home), Woolwich Arsenal 2-0 (away), Middlesbrough 0-0 and 3-1 (both away), semi-final The Wednesday 3-0 at Goodison Park. Bolton's route: Reading 1-1 (away) and 3-2 (replay, home), Southampton 4-1 (home), Sheffield United 2-0 (away), semi-final Derby County 1-0 at Molineux. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1902-sunderland-league-champions",
@@ -19517,7 +19517,7 @@
   },
   {
     "id": "press-1905-fa-cup-final-aston-villa-newcastle",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1905-04-15",
     "effective": "1905-04-15",
@@ -19531,7 +19531,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 15 April 1905 (3 pm), Crystal Palace, attendance 101,117, referee P. R. Harrower: Aston Villa 2-0 Newcastle United, both goals by Harry Hampton (2nd and 76th minutes). Aston Villa (secretary-manager George Ramsay, captain Howard Spencer): Billy George; Howard Spencer, Alf Miles; Joe Pearson, Alex Leake, Jack Windmill; Billy Brawn, Billy Garraty, Harry Hampton, Joe Bache, Bert Hall. Newcastle United (manager Frank Watt, captain Colin Veitch): Jimmy Lawrence; Andy McCombie, Jack Carr; Alex Gardner, Andy Aitken, Peter McWilliam; Jock Rutherford, James Howie, Bill Appleyard, Colin Veitch, Bert Gosnell. Villa's route: Leicester Fosse 5-1 (home), Bury 3-2 (home), Fulham 5-0 (home), semi-final Everton 1-1 at the Victoria Ground, replay 2-1 at the City Ground. Newcastle's route: Plymouth Argyle 1-1, 1-1 (away), 2-0 (home, second replay); Tottenham Hotspur 1-1 (away), 4-0 (home); Bolton Wanderers 2-0; semi-final The Wednesday 1-0 at Hyde Road. Captain markers as printed: Spencer (Villa) and Veitch (Newcastle); the page gives common forms of the names."
+    "notes": "FA Cup final, 15 April 1905 (3 pm), Crystal Palace, attendance 101,117, referee P. R. Harrower: Aston Villa 2-0 Newcastle United, both goals by Harry Hampton (2nd and 76th minutes). Aston Villa (secretary-manager George Ramsay, captain Howard Spencer): Billy George; Howard Spencer, Alf Miles; Joe Pearson, Alex Leake, Jack Windmill; Billy Brawn, Billy Garraty, Harry Hampton, Joe Bache, Bert Hall. Newcastle United (manager Frank Watt, captain Colin Veitch): Jimmy Lawrence; Andy McCombie, Jack Carr; Alex Gardner, Andy Aitken, Peter McWilliam; Jock Rutherford, James Howie, Bill Appleyard, Colin Veitch, Bert Gosnell. Villa's route: Leicester Fosse 5-1 (home), Bury 3-2 (home), Fulham 5-0 (home), semi-final Everton 1-1 at the Victoria Ground, replay 2-1 at the City Ground. Newcastle's route: Plymouth Argyle 1-1, 1-1 (away), 2-0 (home, second replay); Tottenham Hotspur 1-1 (away), 4-0 (home); Bolton Wanderers 2-0; semi-final The Wednesday 1-0 at Hyde Road. Captain markers as printed: Spencer (Villa) and Veitch (Newcastle); the page gives common forms of the names. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1903-campeonato-regional-centro-the-modern-f-c",
@@ -20478,7 +20478,7 @@
   },
   {
     "id": "press-1906-fa-cup-final-everton-newcastle",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1906-04-21",
     "effective": "1906-04-21",
@@ -20492,7 +20492,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1906_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 21 April 1906, Crystal Palace, attendance 75,609, referee Fred Kirkham (Preston): Everton 1-0 Newcastle United, Alex Young 77th minute; Everton's first Cup win (captain Jack Taylor). Everton (secretary William C. Cuff): Billy Scott; Jack Crelley, Walter Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. Newcastle United (captain Colin Veitch, manager Frank Watt): Jimmy Lawrence; Andy McCombie, Jack Carr; Alex Gardner, Andy Aitken, Peter McWilliam; Jock Rutherford, James Howie, Colin Veitch, Ronald Orr, Bert Gosnell. The fetched page printed the two XIs under swapped headings (the Everton scorer Young appears under the Newcastle heading); assigned here by the match result and the clubs' known players. Everton's route: West Bromwich Albion 3-1, Chesterfield 3-0 away, Bradford City 1-0, Sheffield Wednesday 4-3, semi-final Liverpool 2-0. Newcastle's route: Grimsby Town 6-0, Derby County 0-0 and 2-1 (replay), Blackpool 5-0, Birmingham 2-2 and 3-0 (replay), semi-final Woolwich Arsenal 2-0."
+    "notes": "FA Cup final, 21 April 1906, Crystal Palace, attendance 75,609, referee Fred Kirkham (Preston): Everton 1-0 Newcastle United, Alex Young 77th minute; Everton's first Cup win (captain Jack Taylor). Everton (secretary William C. Cuff): Billy Scott; Jack Crelley, Walter Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. Newcastle United (captain Colin Veitch, manager Frank Watt): Jimmy Lawrence; Andy McCombie, Jack Carr; Alex Gardner, Andy Aitken, Peter McWilliam; Jock Rutherford, James Howie, Colin Veitch, Ronald Orr, Bert Gosnell. The fetched page printed the two XIs under swapped headings (the Everton scorer Young appears under the Newcastle heading); assigned here by the match result and the clubs' known players. Everton's route: West Bromwich Albion 3-1, Chesterfield 3-0 away, Bradford City 1-0, Sheffield Wednesday 4-3, semi-final Liverpool 2-0. Newcastle's route: Grimsby Town 6-0, Derby County 0-0 and 2-1 (replay), Blackpool 5-0, Birmingham 2-2 and 3-0 (replay), semi-final Woolwich Arsenal 2-0. PACK-05: kind authority (a cup final, news only), was rule."
   },
   {
     "id": "press-1907-fa-cup-final-sheffield-wednesday-everton",
@@ -618621,7 +618621,7 @@
   },
   {
     "id": "fa-1901-cup-intermediate-round",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1901-01-05",
     "effective": "1901-01-05",
@@ -618635,7 +618635,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
     ],
-    "notes": "R-502: the 1900-01 FA Cup page prints an intermediate round on Saturday 5 January 1901 (replays 9 and 14 January) between the fifth qualifying round (8 December 1900) and round 1 proper (9 February 1901). The page does not say it was newly introduced or who decided it; the 1898-99 and 1899-1900 pages show no such round, so it is staged as a format change seen in the pages, dated by its first printed matches. Byes into that round: Liverpool and Stoke (First Division), Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal (Second Division), Portsmouth and Bristol City (Southern League); its ten winners joined the 22 clubs on byes in round 1 proper. News only: effects empty (the cup format lives in the season pack)."
+    "notes": "R-502: the 1900-01 FA Cup page prints an intermediate round on Saturday 5 January 1901 (replays 9 and 14 January) between the fifth qualifying round (8 December 1900) and round 1 proper (9 February 1901). The page does not say it was newly introduced or who decided it; the 1898-99 and 1899-1900 pages show no such round, so it is staged as a format change seen in the pages, dated by its first printed matches. Byes into that round: Liverpool and Stoke (First Division), Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal (Second Division), Portsmouth and Bristol City (Southern League); its ten winners joined the 22 clubs on byes in round 1 proper. News only: effects empty (the cup format lives in the season pack). PACK-05: kind authority (the FA as the Cup's organiser changed the cup format, which lives in the season pack; not a Law of the Game), was rule."
   },
   {
     "id": "ifab-1902-penalty-area-modern",
@@ -618644,7 +618644,13 @@
     "announced": "1902-06-01",
     "effective": "1902-09-01",
     "dateCertainty": "year",
-    "effects": [],
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "BOX_1902"
+      }
+    ],
     "message": {
       "key": "era.ifab-1902-penalty-area-modern",
       "newsOnly": true
@@ -618654,7 +618660,7 @@
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://en.wikipedia.org/wiki/Penalty_area"
     ],
-    "notes": "R-504: the Laws of the Game page prints, under 1902: \"The goal area and penalty area assume their modern dimensions\" and \"The penalty spot is introduced\". CONFLICT: the Penalty area page says the penalty area (once the full width of the field) was reduced \"to their current dimensions in 1901\" and prints only a pitch plan captioned \"1902\"; neither page gives a day, a meeting or measurements. The 1891 markings are staged as ifab-1891-penalty-area-markings. Year only: the announced and effective days are placeholders (1 June / 1 September, the IFAB convention in core). News only: effects empty."
+    "notes": "R-504: the Laws of the Game page prints, under 1902: \"The goal area and penalty area assume their modern dimensions\" and \"The penalty spot is introduced\". CONFLICT: the Penalty area page says the penalty area (once the full width of the field) was reduced \"to their current dimensions in 1901\" and prints only a pitch plan captioned \"1902\"; neither page gives a day, a meeting or measurements. The 1891 markings are staged as ifab-1891-penalty-area-markings. Year only: the announced and effective days are placeholders (1 June / 1 September, the IFAB convention in core). News only: effects empty. PACK-05: the same law as core ifab-1902-penalty-area (coded there, rules.penaltyArea BOX_1902); the effect mirrors core so the staged record is coded. Never promote it beside the core record (one law, one event)."
   },
   {
     "id": "fa-1904-maximum-wage-removed",
@@ -624442,7 +624448,7 @@
   },
   {
     "id": "fa-1905-cup-strongest-side",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1905-11-18",
     "effective": "1905-11-18",
@@ -624456,11 +624462,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
     ],
-    "notes": "R-533: the 1905-06 FA Cup page prints: after Crystal Palace beat Chelsea 7-1 in the third qualifying round, while Chelsea fielded reserves in a League match, the FA changed its rules so that clubs must field their strongest side in the Cup. The third qualifying round was Saturday 18 November 1905 (printed calendar); the day of the FA decision is not printed, so the date is a placeholder (the match day, the earliest it can be) and the certainty is year. News only: effects empty."
+    "notes": "R-533: the 1905-06 FA Cup page prints: after Crystal Palace beat Chelsea 7-1 in the third qualifying round, while Chelsea fielded reserves in a League match, the FA changed its rules so that clubs must field their strongest side in the Cup. The third qualifying round was Saturday 18 November 1905 (printed calendar); the day of the FA decision is not printed, so the date is a placeholder (the match day, the earliest it can be) and the certainty is year. News only: effects empty. PACK-05: kind authority (an FA Cup competition regulation on team selection, not a Law of the Game; no team-selection lever before sitting 2, D57), was rule."
   },
   {
     "id": "fa-1905-cup-qualifying-cut",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1905-09-23",
     "effective": "1905-09-23",
@@ -624474,7 +624480,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
     ],
-    "notes": "R-533: the 1905-06 FA Cup page prints that the FA reduced the places for non-League clubs in the qualifying rounds, temporarily suspended three qualifying rounds and abolished the Intermediate Round (staged from 1900-01, fa-1901-cup-intermediate-round), so that up to 24 non-League clubs could still reach round 1 proper; eleven Southern League clubs had byes, 64 clubs in round 1 proper. No day or meeting is printed: the date is a placeholder (the preliminary round, Saturday 23 September 1905, the first printed match day) and the certainty is year. News only: effects empty (the cup format lives in the season pack)."
+    "notes": "R-533: the 1905-06 FA Cup page prints that the FA reduced the places for non-League clubs in the qualifying rounds, temporarily suspended three qualifying rounds and abolished the Intermediate Round (staged from 1900-01, fa-1901-cup-intermediate-round), so that up to 24 non-League clubs could still reach round 1 proper; eleven Southern League clubs had byes, 64 clubs in round 1 proper. No day or meeting is printed: the date is a placeholder (the preliminary round, Saturday 23 September 1905, the first printed match day) and the certainty is year. News only: effects empty (the cup format lives in the season pack). PACK-05: kind authority (the FA as the Cup's organiser changed the cup format, which lives in the season pack; not a Law of the Game), was rule."
   },
   {
     "id": "press-1905-chelsea-founded",
@@ -640516,34 +640522,6 @@
       "https://en.wikipedia.org/wiki/1938%E2%80%9339_Scottish_Division_Two"
     ],
     "notes": "R-593: Scottish League 1938-39, two divisions as printed (Wikipedia season pages through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in Division One). Division One (champions rangers): 1 rangers P38 W25 D9 L4 112-55 59; 2 celtic P38 W20 D8 L10 99-53 48; 3 aberdeen P38 W20 D6 L12 91-61 46; 4 heart-of-midlothian P38 W20 D5 L13 98-70 45; 5 falkirk P38 W19 D7 L12 73-63 45; 6 queen-of-the-south P38 W17 D9 L12 70-64 43; 7 hamilton-academical P38 W18 D5 L15 67-71 41; 8 st-johnstone P38 W17 D6 L15 85-83 40; 9 clyde P38 W17 D5 L16 78-70 39; 10 kilmarnock P38 W15 D9 L14 73-86 39; 11 partick-thistle P38 W17 D4 L17 74-87 38; 12 motherwell P38 W16 D5 L17 82-86 37; 13 hibernian P38 W14 D7 L17 68-69 35; 14 ayr-united P38 W13 D9 L16 76-83 35; 15 third-lanark P38 W12 D8 L18 80-96 32; 16 albion-rovers P38 W12 D6 L20 65-90 30; 17 arbroath P38 W11 D8 L19 54-75 30; 18 st-mirren P38 W11 D7 L20 57-80 29; 19 queens-park P38 W11 D5 L22 57-83 27; 20 raith-rovers P38 W10 D2 L26 65-99 22. Division Two (champions cowdenbeath): 1 cowdenbeath P34 W28 D4 L2 120-45 60; 2 alloa-athletic P34 W22 D4 L8 91-46 48; 3 east-fife P34 W21 D6 L7 99-61 48; 4 airdrieonians P34 W21 D5 L8 85-57 47; 5 dunfermline-athletic P34 W18 D5 L11 99-78 41; 6 dundee P34 W15 D7 L12 99-63 37; 7 st-bernards P34 W15 D6 L13 39-39 36; 8 stenhousemuir P34 W15 D5 L14 74-69 35; 9 dundee-united P34 W15 D3 L16 78-69 33; 10 brechin-city P34 W11 D9 L14 82-106 31; 11 dumbarton P34 W9 D12 L13 68-76 30; 12 greenock-morton P34 W11 D6 L17 74-88 28; 13 kings-park P34 W12 D2 L20 87-92 26; 14 montrose P34 W10 D5 L19 82-96 25; 15 forfar-athletic P34 W11 D3 L20 74-138 25; 16 leith-athletic P34 W10 D4 L20 57-83 24; 17 east-stirlingshire P34 W9 D4 L21 89-130 22; 18 edinburgh-city-1928 P34 W6 D4 L24 58-119 16. Division One: the page's results grid (380 results) rebuilds the W-D-L of all 20 rows but is 1 goal short of the printed totals (printed GF = GA = 1,524; grid 1,523): Queen of the South GF 70 v 69 and St Johnstone GA 83 v 82 (their rows and columns were read twice and agree); printed rows kept here, grid kept in the CSV. Division Two: Cowdenbeath and Alloa Athletic carry the note that they were promoted for the abandoned 1939-40 season but were not in Division A when official competitions resumed in 1946-47; St Bernard's and King's Park carry 'left the League'; St Bernard's is printed W15 D6 L13 with 39 goals for and 39 against (a balanced pair, kept as printed). Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
-  },
-  {
-    "id": "league-1905-second-division-twenty",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1905-06-01",
-    "effective": "1905-09-01",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.secondDivisionClubs",
-        "op": "set",
-        "value": 20
-      }
-    ],
-    "message": {
-      "key": "era.league-1905-second-division-twenty"
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
-    ],
-    "notes": "PACK-92b. The Second Division has 20 members from 1905-06 (the season page final table); the day of the enlargement is a month placeholder. Needed by the staged-season size check now that core has league.secondDivisionClubs."
   },
   {
     "id": "league-1919-second-division-twentytwo",
