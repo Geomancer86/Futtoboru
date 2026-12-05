@@ -118,6 +118,6 @@ class AutosaveRotationTests {
     }
 
     private static String read(File file) throws IOException {
-        return new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
+        return SaveLoadSystem.readSaveText(file); // SAVE-DIET: the file is gzipped
     }
 }

@@ -1,7 +1,10 @@
 package com.rndmodgames.futtoboru.system;
 
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -16,6 +19,8 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 import java.util.stream.Stream;
+import java.util.zip.GZIPInputStream;
+import java.util.zip.GZIPOutputStream;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.files.FileHandle;
@@ -38,6 +43,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Saves v1 (P2-5): one file per save slot, {@code <name>.json} in {@code ~/Documents/RndModGames/Futtoboru/savegames/},
  * written by {@link SaveCodec} (versioned, data by id, game objects once). The folder is made on the first save; an
  * old {@code Futtuboru} folder (the earlier spelling) is moved over once, never overwriting.
+ * <p>
+ * SAVE-DIET: the file holds the save's JSON text gzipped ({@link #saveBytes}); a file of plain JSON text (every save
+ * written before SAVE-DIET) still loads, as reading sniffs the gzip magic ({@link #readSaveText}).
  *
  * @author Geomancer86
  */
@@ -197,8 +205,37 @@ public class SaveLoadSystem {
     public static void writeSaveFile(File file, String text) throws IOException {
         Files.createDirectories(file.getParentFile().toPath());
         File tmp = new File(file.getParentFile(), file.getName() + ".tmp");
-        Files.write(tmp.toPath(), text.getBytes(StandardCharsets.UTF_8));
+        Files.write(tmp.toPath(), saveBytes(text));
         Files.move(tmp.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING);
+    }
+
+    /** SAVE-DIET: @return a save's text as the bytes of its file (UTF-8, gzipped) */
+    public static byte[] saveBytes(String text) {
+        ByteArrayOutputStream out = new ByteArrayOutputStream(Math.max(1024, text.length() / 8));
+        try (GZIPOutputStream gz = new GZIPOutputStream(out, 64 * 1024)) {
+            gz.write(text.getBytes(StandardCharsets.UTF_8));
+        } catch (IOException e) {
+            throw new UncheckedIOException(e); // never for an in-memory stream
+        }
+        return out.toByteArray();
+    }
+
+    /**
+     * SAVE-DIET: @return the text of a save file's bytes: gunzipped when they start with the gzip magic, else read
+     *         as plain UTF-8 JSON (a save written before SAVE-DIET)
+     */
+    public static String saveText(byte[] bytes) throws IOException {
+        if (bytes.length >= 2 && (bytes[0] & 0xff) == 0x1f && (bytes[1] & 0xff) == 0x8b) {
+            try (GZIPInputStream in = new GZIPInputStream(new ByteArrayInputStream(bytes), 64 * 1024)) {
+                return new String(in.readAllBytes(), StandardCharsets.UTF_8);
+            }
+        }
+        return new String(bytes, StandardCharsets.UTF_8);
+    }
+
+    /** SAVE-DIET: @return the text of a save file, gzipped or plain (see {@link #saveText}) */
+    public static String readSaveText(File file) throws IOException {
+        return saveText(Files.readAllBytes(file.toPath()));
     }
 
     /** @return the autosave slot's file (U-06; it may not exist yet) */
@@ -226,7 +263,7 @@ public class SaveLoadSystem {
         File older = previousAutosaveFile();
         Files.createDirectories(newest.getParentFile().toPath());
         File tmp = new File(newest.getParentFile(), newest.getName() + ".tmp");
-        Files.write(tmp.toPath(), text.getBytes(StandardCharsets.UTF_8));
+        Files.write(tmp.toPath(), saveBytes(text));
         if (newest.isFile()) {
             Files.move(newest.toPath(), older.toPath(), StandardCopyOption.REPLACE_EXISTING);
         }
@@ -290,7 +327,7 @@ public class SaveLoadSystem {
     public static PendingLoad readSave(File file) {
         String text;
         try {
-            text = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
+            text = readSaveText(file);
         } catch (IOException e) {
             log("could not read " + file + ": " + e.getMessage());
             text = "";
@@ -326,7 +363,7 @@ public class SaveLoadSystem {
         }
         for (File f : files) {
             try {
-                out.add(readSummary(f, new String(Files.readAllBytes(f.toPath()), StandardCharsets.UTF_8)));
+                out.add(readSummary(f, readSaveText(f)));
             } catch (IOException e) {
                 out.add(new SaveSummary(f, null, f.getName(), null, null, null, fileTime(f), LoadResult.Status.UNREADABLE));
             }
