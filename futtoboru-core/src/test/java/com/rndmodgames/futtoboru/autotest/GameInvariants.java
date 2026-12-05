@@ -110,7 +110,7 @@ public final class GameInvariants {
     }
 
     /** Played matches are in exactly the two clubs' lists once; nothing before today is left scheduled. */
-    static void matchesPlayedOnce(String where, SaveGame game, LocalDate today) {
+    public static void matchesPlayedOnce(String where, SaveGame game, LocalDate today) {
         Map<Long, Integer> seen = new HashMap<>();
         for (Club c : game.getAllClubs()) {
             Set<Long> own = new HashSet<>();
@@ -179,7 +179,7 @@ public final class GameInvariants {
      * The live table of each league adds up (W+D+L=P, points from the rules, goals for = goals against) and equals
      * the league matches of the running edition played so far.
      */
-    static void tables(String where, SaveGame game) {
+    public static void tables(String where, SaveGame game) {
         if (game.getMainAuthority() == null) {
             return;
         }
@@ -230,8 +230,14 @@ public final class GameInvariants {
     }
 
     static boolean inEdition(Match m, CompetitionEdition edition) {
+        // ROLL-FLOW: a carried career's first edition is dated from its 1 April start, and the save's own April
+        // matches of the season before sit in those dates: a match of an earlier season (engagements turn on 1 May)
+        // is never the edition's
         return m.getMatchDateTime() != null && edition.getStartDate() != null
                 && !m.getMatchDateTime().toLocalDate().isBefore(edition.getStartDate().toLocalDate())
+                && com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(
+                        m.getMatchDateTime().toLocalDate()) >= com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                                .startYearOf(edition.getStartDate().toLocalDate())
                 && (edition.getEndDate() == null
                         || !m.getMatchDateTime().toLocalDate().isAfter(edition.getEndDate().toLocalDate()));
     }
@@ -255,7 +261,7 @@ public final class GameInvariants {
     }
 
     /** A cup edition that has its winner leaves no tie unplayed in any club's fixtures. */
-    static void finishedCupsLeaveNoTies(String where, SaveGame game) {
+    public static void finishedCupsLeaveNoTies(String where, SaveGame game) {
         Set<Long> finished = new HashSet<>();
         for (Competition c : game.getAllCups()) {
             for (CompetitionEdition e : c.getEditions()) {
@@ -275,7 +281,7 @@ public final class GameInvariants {
     }
 
     /** Each competition has one edition per football year, and no two at once. */
-    static void oneEditionPerSeason(String where, SaveGame game) {
+    public static void oneEditionPerSeason(String where, SaveGame game) {
         List<Competition> all = new ArrayList<>(game.getAllCups());
         all.addAll(game.getAllLeagues());
         for (Competition c : all) {
@@ -318,7 +324,7 @@ public final class GameInvariants {
     }
 
     /** Each man is registered once, at one club (not twice in a squad, not at two clubs, not also a free agent). */
-    static void oneClubPerMan(String where, SaveGame game) {
+    public static void oneClubPerMan(String where, SaveGame game) {
         Map<Long, String> at = new HashMap<>();
         for (Club c : game.getAllClubs()) {
             for (Player p : c.getPlayers()) {
@@ -334,13 +340,13 @@ public final class GameInvariants {
     }
 
     /** ALL-01a: the one-league rule, a club is listed by at most one league at a time. */
-    static void oneLeaguePerClub(String where, SaveGame game) {
+    public static void oneLeaguePerClub(String where, SaveGame game) {
         List<Club> twice = com.rndmodgames.futtoboru.engine.season.Leagues.inTwoLeagues(game);
         check(twice.isEmpty(), where, "clubs in two leagues: " + twice);
     }
 
     /** Engagements: one running engagement per squad man, none for a man who left, no negative pay. */
-    static void contracts(String where, SaveGame game, int runningSeason) {
+    public static void contracts(String where, SaveGame game, int runningSeason) {
         // LG-1892h: after 30 April the rollover may wait for an annual meeting (test-match replays push it into May);
         // a man signed then is engaged for the coming season (CandidatePools.poolSeason), which covers him
         boolean waiting = game.getGameDate() != null && game.getGameDate().toLocalDate()
@@ -731,7 +737,7 @@ public final class GameInvariants {
     }
 
     /** Re-election (G-08): each league's new season has as many clubs as the season before. */
-    static void reElectionFillsPlaces(String where, SaveGame game) {
+    public static void reElectionFillsPlaces(String where, SaveGame game) {
         for (League league : game.getMainAuthority().getLeagues()) {
             List<CompetitionEdition> eds = league.getEditions();
             if (league.isLapsed() || eds.isEmpty()) {

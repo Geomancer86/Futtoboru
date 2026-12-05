@@ -52,7 +52,7 @@ public final class TreatmentLetterActions {
         LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
         for (Treatment tr : treatments) {
             if (!tr.isOpen()) {
-                VisLabel done = new WrapLabel(Treatments.doneText(game, tr));
+                VisLabel done = WrapLabel.wrapped(Treatments.doneText(game, tr));
                 done.setName(DONE_NAME + tr.getId());
                 t.add(done).left().padBottom(UiTheme.space("xs")).row();
                 continue;
@@ -68,7 +68,7 @@ public final class TreatmentLetterActions {
         Player p = Treatments.playerOf(game, tr);
         String name = p != null ? com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p) : "";
         String kind = tr.getKindEnum() != null ? LanguageModLoader.getValue(tr.getKindEnum().labelKey()) : "";
-        VisLabel head = new WrapLabel(LanguageModLoader.format("treat_head", name, kind,
+        VisLabel head = WrapLabel.wrapped(LanguageModLoader.format("treat_head", name, kind,
                 Treatments.daysText(Treatments.daysLeft(tr, Treatments.Option.REST, today))));
         head.setFontScale(UiTheme.fontScale("heading"));
         box.add(head).left().colspan(5).row();
@@ -96,12 +96,13 @@ public final class TreatmentLetterActions {
             box.add(new WrapLabel(LanguageModLoader.getValue(Treatments.riskKey(e.risk())))).left();
             box.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(PerceptionStars.whole(Treatments.safetyStars(e.risk())))).left();
             box.row();
-            VisLabel why = new WrapLabel(Treatments.whyLine(tr, o));
+            VisLabel why = WrapLabel.wrapped(Treatments.whyLine(tr, o));
             why.setColor(UiTheme.color("text.secondary"));
             box.add(why).left().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         Treatments.Advice advice = Treatments.advise(game, tr, today);
-        VisLabel committee = new WrapLabel(LanguageModLoader.format("treat_committee_line",
+        // ROLL-FLOW: the long lines wrap (the committee's line ran past the inbox's right edge at 1280 wide)
+        VisLabel committee = WrapLabel.wrapped(LanguageModLoader.format("treat_committee_line",
                 tr.getDecideBy() != null ? GameFormat.mediumDate(tr.getDecideBy().toLocalDate()) : "",
                 LanguageModLoader.getValue(Treatments.nameKey(advice.option())),
                 LanguageModLoader.getValue(advice.whyKey())));

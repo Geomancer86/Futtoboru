@@ -173,6 +173,27 @@ class RetainedListScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * ROLL-FLOW: an undecided man's presses stack in the decision column, one a row (three side by side ran past the
+     * right edge of the 1280-wide game screen, "Offer what he asks" cut off).
+     */
+    @Test
+    void anUndecidedMansPressesStackInTheirColumn() {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            List<Actor> actions = named(screen, "actions");
+            assertFalse(actions.isEmpty(), "the rows have presses");
+            for (Actor a : actions) {
+                Table t = (Table) a;
+                assertEquals(t.getChildren().size, t.getRows(), "one press a row: " + t.getChildren().size);
+            }
+        } finally {
+            stage.dispose();
+        }
+    }
+
     /** RULE-WAGE: the open list for 1901-02 names the League's maximum wage (£4) and still fits at both sizes */
     @Test
     void theOpenListFor1901NamesTheMaximumWageAndFits() {

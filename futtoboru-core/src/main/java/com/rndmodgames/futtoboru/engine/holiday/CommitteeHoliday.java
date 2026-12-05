@@ -83,6 +83,13 @@ public final class CommitteeHoliday {
         SeasonCalendar cal = SeasonCalendar.forDate(today);
         switch (kind) {
         case SEASON_END: {
+            // ROLL-FLOW: the calendar's season turns on 1 April but the rollover is 1 May, so in April the season
+            // "of today" is the next one: the coming rollover is the season before's (an April holiday ran 13 months,
+            // and a carry-on from an April save had the committee play a whole extra season)
+            LocalDate before = SeasonCalendar.forSeason(cal.getStartYear() - 1).rolloverDay();
+            if (before.isAfter(today)) {
+                return before;
+            }
             LocalDate day = cal.rolloverDay();
             return day.isAfter(today) ? day : SeasonCalendar.forSeason(cal.getStartYear() + 1).rolloverDay();
         }
