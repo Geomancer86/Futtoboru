@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -468,6 +469,10 @@ public class ContractManager {
         // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
         ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
+        // CAREER-04b: the player's own secretary's hand at terms, said once on his page
+        if (game() != null && club == game().getCurrentClub() && odds.terms().containsKey(ContractTerms.TERM_HAND)) {
+            CraftEffects.say(game().getOwner(), CraftEffects.handWhy(odds.terms().get(ContractTerms.TERM_HAND)));
+        }
         c.setAnswer(ContractTerms.accepts(odds.chance(), rng) ? PlayerContract.Answer.ACCEPTED
                 : PlayerContract.Answer.DECLINED);
         // RET-01 / RET-02f: why he said no (the largest term against him), for the row and the letter

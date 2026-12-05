@@ -9,12 +9,15 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.PressBook;
 import com.rndmodgames.futtoboru.data.SupportersMood;
+import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.club.ClubStature;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.fans.Supporters;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
@@ -153,6 +156,16 @@ public final class PressRelations {
      * @return true when given; false (nothing changed) when {@link #whyNot} refuses or the statement is unknown
      */
     public static boolean give(Club club, Press.Paper paper, String statement, LocalDateTime now, PressRules rules) {
+        return give(null, club, paper, statement, now, rules);
+    }
+
+    /**
+     * CAREER-04b: as {@link #give(Club, Press.Paper, String, LocalDateTime, PressRules)}, the club secretary's press
+     * handling moving the relation (a practised hand: praise lands harder and a blow softer; a green one the reverse),
+     * the same for the player's man and an AI secretary. The player's man is told why on his page.
+     */
+    public static boolean give(SaveGame game, Club club, Press.Paper paper, String statement, LocalDateTime now,
+            PressRules rules) {
         if (paper == null || !STATEMENTS.contains(statement) || whyNot(club, now, rules) != null) {
             return false;
         }
@@ -160,7 +173,12 @@ public final class PressRelations {
         double[] move = rules.move(statement);
         PressBook book = c.press();
         PressBook.Entry e = book.entry(paper.id());
-        int delta = (int) Math.round(move[0] * attention(club, rules));
+        Person secretary = StaffRoles.secretaryOf(game, club);
+        double factor = CraftEffects.pressFactor(secretary, move[0]);
+        int delta = (int) Math.round(move[0] * attention(club, rules) * factor);
+        if (game != null && secretary == game.getOwner()) {
+            CraftEffects.say(secretary, CraftEffects.pressWhy(factor));
+        }
         e.setRelation(clamp(e.getRelation() + delta, -LIMIT, LIMIT));
         if (delta < 0) {
             e.setNeedled(e.getNeedled() + 1);
@@ -224,7 +242,7 @@ public final class PressRelations {
                 continue;
             }
             PoolRegion r = CandidatePools.regionOf(club);
-            if (give(club, press.forRegion(r == null ? null : r.dataId()), aiStatement(club, rules), now, rules)) {
+            if (give(game, club, press.forRegion(r == null ? null : r.dataId()), aiStatement(club, rules), now, rules)) {
                 given++;
             }
         }
