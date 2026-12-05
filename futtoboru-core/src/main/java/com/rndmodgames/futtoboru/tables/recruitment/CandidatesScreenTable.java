@@ -80,7 +80,7 @@ public class CandidatesScreenTable extends VisTable {
     /** QOL2-U8: the width of the detail panel at the right, and of each list column (all fixed, so UiFit may shrink them) */
     static final float PANEL_W = 330f;
     /** marker, name, age, position, trainer, committee, tipped by, action */
-    private static final float[] COL_W = { 40f, 110f, 30f, 70f, 160f, 70f, 60f, 84f };
+    private static final float[] COL_W = { 40f, 144f, 30f, 58f, 120f, 96f, 84f, 84f };
 
     /** QOL2-U8: the "?" help block is open */
     private boolean helpOpen;
@@ -337,7 +337,10 @@ public class CandidatesScreenTable extends VisTable {
             VisLabel age = oneLine(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-");
             clickToOpen(age, p);
             put(age, 2);
-            VisLabel pos = oneLine(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown"));
+            VisLabel pos = oneLine(p.getPosition() != null ? text(com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor
+                    .abbreviationKey(p.getPosition())) : "-");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pos, p.getPosition() != null
+                    ? text(p.getPosition().labelKey()) : text("position_unknown"));
             clickToOpen(pos, p);
             put(pos, 3);
             // PT-C04: the trainer's word and its stars (D46: as sure as his own view)
@@ -364,8 +367,13 @@ public class CandidatesScreenTable extends VisTable {
             put(committee, 5);
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
-            VisLabel tip = oneLine(v.tipped() && entry != null ? CandidateSourcesText.suggestedBy(entry)
-                    : text("candidates_no_tip"));
+            boolean tippedBy = v.tipped() && entry != null;
+            VisLabel tip = oneLine(tippedBy && entry.getSuggestedRole() != null
+                    ? text(PerceptionCard.ROLE_KEY + entry.getSuggestedRole())
+                    : tippedBy ? CandidateSourcesText.suggestedBy(entry) : text("candidates_no_tip"));
+            if (tippedBy) {
+                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(tip, CandidateSourcesText.suggestedBy(entry));
+            }
             tip.setColor(UiTheme.color("text.secondary"));
             clickToOpen(tip, p);
             put(tip, 6);
