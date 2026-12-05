@@ -484,7 +484,9 @@ public class GameData {
         // DIFF-01: one difficulty modifier row (Easy / Normal / Hard values, its label and description)
         spec("difficulty_mod", "id", "str!", "group", "str!", "name", "str!", "easy", "num!", "normal", "num!", "hard", "num!",
                 "unit", "str!", "label", "str!", "description", "str!", "confidence", "enum:data_confidence!",
-                "sources", "strs!", "notes", "str");
+                "sources", "strs!", "notes", "str",
+                // CAREER-04a: the standing-policy share of the delegated-learning row (optional)
+                "policyEasy", "num", "policyNormal", "num", "policyHard", "num");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
