@@ -290,7 +290,13 @@
     "announced": "1891-06-02",
     "effective": "1891-09-01",
     "dateCertainty": "month",
-    "effects": [],
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "LINE_1891"
+      }
+    ],
     "message": {
       "key": "era.ifab-1891-penalty-area-markings",
       "newsOnly": true
@@ -9783,7 +9789,13 @@
     "announced": "1892-06-13",
     "effective": "1892-09-01",
     "dateCertainty": "month",
-    "effects": [],
+    "effects": [
+      {
+        "param": "rules.penaltyKickerSecondTouch",
+        "op": "set",
+        "value": false
+      }
+    ],
     "message": {
       "key": "era.ifab-1892-penalty-kicker-no-second-touch"
     },
@@ -9801,7 +9813,13 @@
     "announced": "1892-06-13",
     "effective": "1892-09-01",
     "dateCertainty": "month",
-    "effects": [],
+    "effects": [
+      {
+        "param": "rules.dangerousPlay",
+        "op": "set",
+        "value": true
+      }
+    ],
     "message": {
       "key": "era.ifab-1892-dangerous-play-defined"
     },
@@ -9818,7 +9836,13 @@
     "announced": "1893-06-01",
     "effective": "1893-09-01",
     "dateCertainty": "month",
-    "effects": [],
+    "effects": [
+      {
+        "param": "rules.penaltyForPushing",
+        "op": "set",
+        "value": true
+      }
+    ],
     "message": {
       "key": "era.ifab-1893-penalty-for-pushing"
     },

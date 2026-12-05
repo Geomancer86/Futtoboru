@@ -70,7 +70,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1889-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1890)"
@@ -97,7 +97,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -144,7 +144,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -264,7 +264,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -330,7 +330,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -412,7 +412,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "wages",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://spartacus-educational.com/Ftransfer.htm"
@@ -539,7 +539,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -626,7 +626,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
@@ -842,7 +842,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -876,7 +876,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -952,7 +952,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
@@ -1101,7 +1101,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1131,7 +1131,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -1161,7 +1161,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ]
@@ -1191,7 +1191,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://markmetcalfwfb.blogspot.com/2023/03/1947-when-football-stars-then-being.html"
@@ -1218,7 +1218,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1368,7 +1368,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1937-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://doi.org/10.1007/s12283-025-00521-8"

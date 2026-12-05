@@ -55,6 +55,11 @@ public final class PenaltyKicks {
 
     /** placeholder (D30): the chance a side is given a penalty kick in a half. */
     static final double AWARD_PER_HALF = 0.06;
+    /**
+     * RULE-EFF1, placeholder (D30): from IFAB 1893 ({@code rules.penaltyForPushing}) pushing in the zone is a penalty
+     * offence too, so the chance of a kick in a half grows by this share (the 1891 law: tripping, holding, handling).
+     */
+    static final double PUSHING_SHARE = 0.15;
     /** placeholder (D30): the share of kicks scored by a taker as good as the keeper. */
     static final double BASE_SCORED = 0.72;
     /** placeholder (D30): how much each point of skill over the keeper's adds to the scored share. */
@@ -80,6 +85,30 @@ public final class PenaltyKicks {
     /** True when the fixture is played under laws with the penalty kick. */
     public static boolean inForce(MatchFixture fixture) {
         return fixture.kickOff() != null && inForce(fixture.kickOff().toLocalDate(), fixture.competition());
+    }
+
+    /**
+     * RULE-EFF1: the chance a side is given a kick in a half under the laws on {@code date}: {@link #AWARD_PER_HALF},
+     * more by {@link #PUSHING_SHARE} once pushing is a penalty offence (1893). The kicker's second touch (1892) needs
+     * nothing here: a kick is one draw with no rebound, which is already the 1892 law.
+     */
+    public static double awardPerHalf(LocalDate date, String competition) {
+        if (date == null) {
+            return AWARD_PER_HALF;
+        }
+        return awardPerHalf(EraRules.at(date, competition));
+    }
+
+    /** As {@link #awardPerHalf(LocalDate, String)} for one resolved day of the era data. */
+    public static double awardPerHalf(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r) {
+        boolean pushing = r.has("rules.penaltyForPushing") && r.getBoolean("rules.penaltyForPushing");
+        return AWARD_PER_HALF * (pushing ? 1 + PUSHING_SHARE : 1);
+    }
+
+    /** As {@link #awardPerHalf(LocalDate, String)} for the fixture's day. */
+    public static double awardPerHalf(MatchFixture fixture) {
+        return awardPerHalf(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null,
+                fixture.competition());
     }
 
     /** A man's skill from the spot: penalty kicks first, his nerve (concentration) a little. */
@@ -143,7 +172,13 @@ public final class PenaltyKicks {
      */
     static Kick draw(boolean home, TeamSheet sheet, Map<Long, Player> squad, TeamSheet otherSheet,
             Map<Long, Player> otherSquad, int from, int to, RandomSource stream) {
-        if (stream.nextDouble() >= AWARD_PER_HALF) {
+        return draw(home, sheet, squad, otherSheet, otherSquad, from, to, stream, AWARD_PER_HALF);
+    }
+
+    /** As above with the half's award chance {@code award} ({@link #awardPerHalf}). */
+    static Kick draw(boolean home, TeamSheet sheet, Map<Long, Player> squad, TeamSheet otherSheet,
+            Map<Long, Player> otherSquad, int from, int to, RandomSource stream, double award) {
+        if (stream.nextDouble() >= award) {
             return null;
         }
         int minute = from + 1 + stream.nextInt(to - from);

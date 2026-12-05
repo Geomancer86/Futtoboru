@@ -302,10 +302,13 @@ public class MatchSimulator {
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
         InjuryRules injuryRules = InjuryRules.current();
         RandomSource injuries = root.fork("injuries:" + matchKey);
+        // RULE-EFF1: dangerous play a foul from 1892, a little fewer knocks (1 before: the same draws as ever)
+        double lawKnocks = MatchInjuries.lawKnockFactor(
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null);
         match.setHomeInjuries(MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, homeClub), injuryRules,
-                injuries.fork("home")));
+                injuries.fork("home"), lawKnocks));
         match.setAwayInjuries(MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, awayClub), injuryRules,
-                injuries.fork("away")));
+                injuries.fork("away"), lawKnocks));
 
         // P2-14: a neutral ground (cup semi-final or final) has no home advantage and its own weather
         boolean neutral = NeutralVenues.isNeutral(match);
