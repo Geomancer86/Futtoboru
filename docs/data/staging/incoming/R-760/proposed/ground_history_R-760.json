@@ -1,0 +1,277 @@
+[
+ {
+  "ground": "the-hawthorns",
+  "season": "1919-20",
+  "capacity": 35500,
+  "printed": "\"When opened [1900], the Hawthorns could hold around 35,500 spectators\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Hawthorns"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1900 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "turf-moor",
+  "season": "1919-20",
+  "capacity": 50000,
+  "printed": "\"the developments of 1913-1914 increased the ground's capacity to around 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turf_Moor"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1914 <= season. \"around\"; staged record holds an older 12,000 Not a record attendance."
+ },
+ {
+  "ground": "roker-park",
+  "season": "1919-20",
+  "capacity": 50000,
+  "printed": "\"by 1913 the capacity had risen to 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roker_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "hyde-road",
+  "season": "1919-20",
+  "capacity": 40000,
+  "printed": "\"By 1904 the ground had developed into a 40,000-capacity venue\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1904 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "st-james-park-newcastle",
+  "season": "1919-20",
+  "capacity": 60000,
+  "printed": "1905 \"a doubling of capacity to 60,000\" (1899: \"first official capacity to 30,000 (standing)\")",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_James%27_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1905 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "valley-parade-bradford",
+  "season": "1919-20",
+  "capacity": 40000,
+  "printed": "1908 redevelopment \"raised the capacity to 40,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valley_Parade"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1908 <= season. 1886 original limit 18,000 Not a record attendance."
+ },
+ {
+  "ground": "ewood-park",
+  "season": "1919-20",
+  "capacity": 70886,
+  "printed": "\"bringing the capacity of Ewood Park up to 70,886 with 7,000 seats\" (Riverside Stand, 1913)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ewood_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "white-hart-lane",
+  "season": "1919-20",
+  "capacity": 40000,
+  "printed": "\"By 1904, the ground had an overall capacity of 32,000\"; 1905 \"bringing the capacity up to 40,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_Hart_Lane"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1905 <= season. 1904 figure 32,000 Not a record attendance."
+ },
+ {
+  "ground": "st-andrews-birmingham",
+  "season": "1919-20",
+  "capacity": 75000,
+  "printed": "\"Total capacity was estimated at 75,000\" for the original 1906 ground",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1906 <= season. estimate Not a record attendance."
+ },
+ {
+  "ground": "roker-park",
+  "season": "1925-26",
+  "capacity": 50000,
+  "printed": "\"by 1913 the capacity had risen to 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roker_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "villa-park",
+  "season": "1925-26",
+  "capacity": 40000,
+  "printed": "as built 1897 \"could house 40,000 spectators\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Villa_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1897 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "st-james-park-newcastle",
+  "season": "1925-26",
+  "capacity": 60000,
+  "printed": "1905 \"a doubling of capacity to 60,000\" (1899: \"first official capacity to 30,000 (standing)\")",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_James%27_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1905 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "ewood-park",
+  "season": "1925-26",
+  "capacity": 70886,
+  "printed": "\"bringing the capacity of Ewood Park up to 70,886 with 7,000 seats\" (Riverside Stand, 1913)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ewood_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "the-hawthorns",
+  "season": "1925-26",
+  "capacity": 35500,
+  "printed": "\"When opened [1900], the Hawthorns could hold around 35,500 spectators\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Hawthorns"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1900 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "st-andrews-birmingham",
+  "season": "1925-26",
+  "capacity": 75000,
+  "printed": "\"Total capacity was estimated at 75,000\" for the original 1906 ground",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1906 <= season. estimate Not a record attendance."
+ },
+ {
+  "ground": "white-hart-lane",
+  "season": "1925-26",
+  "capacity": 40000,
+  "printed": "\"By 1904, the ground had an overall capacity of 32,000\"; 1905 \"bringing the capacity up to 40,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_Hart_Lane"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1905 <= season. 1904 figure 32,000 Not a record attendance."
+ },
+ {
+  "ground": "turf-moor",
+  "season": "1925-26",
+  "capacity": 50000,
+  "printed": "\"the developments of 1913-1914 increased the ground's capacity to around 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turf_Moor"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1914 <= season. \"around\"; staged record holds an older 12,000 Not a record attendance."
+ },
+ {
+  "ground": "the-dell-southampton",
+  "season": "1925-26",
+  "capacity": 24500,
+  "printed": "Southampton Observer 1898: \"This totals up to 24,500\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1898 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "valley-parade-bradford",
+  "season": "1925-26",
+  "capacity": 40000,
+  "printed": "1908 redevelopment \"raised the capacity to 40,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valley_Parade"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1908 <= season. 1886 original limit 18,000 Not a record attendance."
+ },
+ {
+  "ground": "seedhill",
+  "season": "1925-26",
+  "capacity": 20000,
+  "printed": "\"Seedhill now had a capacity of 20,000\" after the 1923 stand; tagged citation needed on the page",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seedhill_Football_Ground"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1923 <= season. citation-needed claim Not a record attendance."
+ },
+ {
+  "ground": "belle-vue-doncaster",
+  "season": "1925-26",
+  "capacity": 7000,
+  "printed": "\"The initial capacity was for 7,000 spectators\" (1922 opening paragraph)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1922 <= season. \"initial\" Not a record attendance."
+ },
+ {
+  "ground": "villa-park",
+  "season": "1898-99",
+  "capacity": 40000,
+  "printed": "as built 1897 \"could house 40,000 spectators\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Villa_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1897 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "turf-moor",
+  "season": "1898-99",
+  "capacity": 50000,
+  "printed": "\"the developments of 1913-1914 increased the ground's capacity to around 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turf_Moor"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1914 <= season. \"around\"; staged record holds an older 12,000 Not a record attendance."
+ },
+ {
+  "ground": "ewood-park",
+  "season": "1898-99",
+  "capacity": 70886,
+  "printed": "\"bringing the capacity of Ewood Park up to 70,886 with 7,000 seats\" (Riverside Stand, 1913)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ewood_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ },
+ {
+  "ground": "roker-park",
+  "season": "1898-99",
+  "capacity": 50000,
+  "printed": "\"by 1913 the capacity had risen to 50,000\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roker_Park"
+  ],
+  "confidence": "unverified",
+  "notes": "printed year 1913 <= season.  Not a record attendance."
+ }
+]
