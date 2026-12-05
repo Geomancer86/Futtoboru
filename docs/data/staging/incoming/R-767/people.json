@@ -1,0 +1,758 @@
+[
+ {
+  "id": "john-james-wade-1871",
+  "firstName": "John James",
+  "lastName": "Wade",
+  "born": "1871-06-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Wade_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers darwen 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "george-barnes-1876",
+  "firstName": "George",
+  "lastName": "Barnes",
+  "born": "1876-09-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Barnes_(footballer,_born_1876)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers darwen 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "patrick-murray-1874",
+  "firstName": "Patrick",
+  "lastName": "Murray",
+  "born": "1874-03-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paddy_Murray_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers darwen 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-blackett-1875",
+  "firstName": "Joseph",
+  "lastName": "Blackett",
+  "born": "1875-06-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Blackett"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers loughborough 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-humpage-1873",
+  "firstName": "Joseph",
+  "lastName": "Humpage",
+  "born": "1873-09-22",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Humpage"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers burton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-fisher-1873",
+  "firstName": "William",
+  "lastName": "Fisher",
+  "born": "1873-11-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Fisher_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers burton-swifts 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-chapman-1871",
+  "firstName": "Thomas",
+  "lastName": "Chapman",
+  "born": "1871",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Chapman_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97, grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-bell-1873",
+  "firstName": "John",
+  "lastName": "Bell",
+  "born": "1873-03-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jock_Bell"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "edwin-charles-daw-1875",
+  "firstName": "Edwin Charles",
+  "lastName": "Daw",
+  "born": "1875-01-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Teddy_Daw"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-frith-1870",
+  "firstName": "Thomas",
+  "lastName": "Frith",
+  "born": "1870",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Frith"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97, grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "edward-goldie-1873",
+  "firstName": "Edward",
+  "lastName": "Goldie",
+  "born": "1873-05-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edward_Goldie"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "robert-s-m-gray-1872",
+  "firstName": "Robert S. M.",
+  "lastName": "Gray",
+  "born": "1872-02-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Gray_(footballer,_born_1872)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97, grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-hogan-1871",
+  "firstName": "William",
+  "lastName": "Hogan",
+  "born": "1871",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Hogan_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-leaning-1874",
+  "firstName": "Joseph",
+  "lastName": "Leaning",
+  "born": "1874",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Leaning"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "herve-josse-robinson-1874",
+  "firstName": "Herve Josse",
+  "lastName": "Robinson",
+  "born": "1874",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hervey_Robinson"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97, grimsby-town 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alexander-james-john-wallace-1874",
+  "firstName": "Alexander James John",
+  "lastName": "Wallace",
+  "born": "1874",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Wallace_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers grimsby-town 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "arthur-leonard-bamford-1879",
+  "firstName": "Arthur Leonard",
+  "lastName": "Bamford",
+  "born": "1879",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Leonard"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers leicester-fosse 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "aloysius-ball-1873",
+  "firstName": "Aloysius",
+  "lastName": "Ball",
+  "born": "1873-12-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alf_Ball_(footballer,_born_1873)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers leicester-fosse 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alexander-gillies-1875",
+  "firstName": "Alexander",
+  "lastName": "Gillies",
+  "born": "1875-06-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alec_Gillies"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers leicester-fosse 1897-98, sheffield-wednesday 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "charles-bunyan-sr-1869",
+  "firstName": "Charles",
+  "lastName": "Bunyan Sr.",
+  "born": "1869",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_Bunyan_Sr."
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers walsall 1896-97, walsall 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-richard-yates-walsall-1861",
+  "firstName": "Harry Richard",
+  "lastName": "Yates",
+  "born": "1861-10-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Yates_(footballer,_born_1861)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers walsall 1896-97, walsall 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "edward-henry-peers-1872",
+  "firstName": "Edward Henry",
+  "lastName": "Peers",
+  "born": "1872-03-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ted_Peers_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers walsall 1896-97, walsall 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-webster-gainsborough-trinity-1865",
+  "firstName": "John",
+  "lastName": "Webster",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Webster_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers gainsborough-trinity 1897-98. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "hugh-robertson-1865",
+  "firstName": "Hugh",
+  "lastName": "Robertson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugh_Robertson_(1890s_footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers lincoln-city 1897-98. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "walter-bull-1871",
+  "firstName": "Walter",
+  "lastName": "Bull",
+  "born": "1871-12-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Bull"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers notts-county 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "edgar-sanderson-1874",
+  "firstName": "Edgar",
+  "lastName": "Sanderson",
+  "born": "1874-03-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edgar_Sanderson_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers notts-county 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-george-prescott-1875",
+  "firstName": "Thomas George",
+  "lastName": "Prescott",
+  "born": "1875-01-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Prescott"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers notts-county 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alfred-burton-carter-1877",
+  "firstName": "Alfred Burton",
+  "lastName": "Carter",
+  "born": "1877-10-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alfred_Carter_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers notts-county 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-clegg-bury-1869",
+  "firstName": "Joseph",
+  "lastName": "Clegg",
+  "born": "1869-05-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Clegg"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bury 1896-97, bury 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-henry-brimblecombe-1876",
+  "firstName": "William Henry",
+  "lastName": "Brimblecombe",
+  "born": "1876-01-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Brimblecombe"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bury 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-cust-1874",
+  "firstName": "John",
+  "lastName": "Cust",
+  "born": "1874-12-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Cust_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bury 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-louis-berry-1880",
+  "firstName": "John Louis",
+  "lastName": "Berry",
+  "born": "1880-07-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Berry_(footballer,_born_1880)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bury 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "archibald-nicol-1865",
+  "firstName": "Archibald",
+  "lastName": "Nicol",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Archie_Nicol"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bury 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alexander-mcconnell-1875",
+  "firstName": "Alexander",
+  "lastName": "McConnell",
+  "born": "1875",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_McConnell"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers royal-arsenal 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-caldwell-1874",
+  "firstName": "John",
+  "lastName": "Caldwell",
+  "born": "1874-11-28",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jock_Caldwell"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers royal-arsenal 1896-97, royal-arsenal 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "patrick-farrell-1872",
+  "firstName": "Patrick",
+  "lastName": "Farrell",
+  "born": "1872-04-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrick_Farrell_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers royal-arsenal 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "hugh-wilson-1869",
+  "firstName": "Hugh",
+  "lastName": "Wilson",
+  "born": "1869-03-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hughie_Wilson"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97, sunderland 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "hugh-morgan-1875",
+  "firstName": "Hugh",
+  "lastName": "Morgan",
+  "born": "1875",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1875)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97, sunderland 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "james-chalmers-1877",
+  "firstName": "James",
+  "lastName": "Chalmers",
+  "born": "1877-12-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Chalmers"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "george-hartness-1872",
+  "firstName": "George",
+  "lastName": "Hartness",
+  "born": "1872-12-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Hartness"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "robert-johnstone-sunderland-1865",
+  "firstName": "Robert",
+  "lastName": "Johnstone",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Johnstone_(Scottish_footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-lee-1876",
+  "firstName": "Thomas",
+  "lastName": "Lee",
+  "born": "1876",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Lee_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-mcintosh-1876",
+  "firstName": "John",
+  "lastName": "McIntosh",
+  "born": "1876",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_McIntosh_(English_footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "andrew-hamilton-1873",
+  "firstName": "Andrew",
+  "lastName": "Hamilton",
+  "born": "1873-12-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_Hamilton_(footballer,_born_1873)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-knowles-1872",
+  "firstName": "Joseph",
+  "lastName": "Knowles",
+  "born": "1872-12-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Knowles_(footballer,_born_1872)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-prince-1879",
+  "firstName": "Thomas",
+  "lastName": "Prince",
+  "born": "1879-02-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Prince_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "andrew-wilson-sunderland-1865",
+  "firstName": "Andrew",
+  "lastName": "Wilson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_Wilson_(football_left-back)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sunderland 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "albert-kaye-1872",
+  "firstName": "Albert",
+  "lastName": "Kaye",
+  "born": "1872-04-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Kaye"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sheffield-wednesday 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "henry-davis-1873",
+  "firstName": "Henry",
+  "lastName": "Davis",
+  "born": "1873",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Davis_(footballer,_born_1873)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sheffield-wednesday 1896-97, sheffield-wednesday 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "james-melia-1874",
+  "firstName": "James",
+  "lastName": "Melia",
+  "born": "1874-04-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_Melia_(footballer,_born_1874)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers sheffield-wednesday 1896-97, sheffield-wednesday 1897-98. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "richard-smith-1865",
+  "firstName": "Richard",
+  "lastName": "Smith",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dick_Smith_(footballer,_died_1909)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers newton-heath 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-brown-newton-heath-1865",
+  "firstName": "William",
+  "lastName": "Brown",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rimmer_Brown"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers newton-heath 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-wetherell-1880",
+  "firstName": "Joseph",
+  "lastName": "Wetherell",
+  "born": "1880",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Wetherell"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers newton-heath 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "hillary-griffiths-1871",
+  "firstName": "Hillary",
+  "lastName": "Griffiths",
+  "born": "1871",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hill_Griffiths"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers wolverhampton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "robert-richard-edge-1872",
+  "firstName": "Robert Richard",
+  "lastName": "Edge",
+  "born": "1872",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Edge"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers wolverhampton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "daniel-garbett-nurse-1874",
+  "firstName": "Daniel Garbett",
+  "lastName": "Nurse",
+  "born": "1874-07-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dan_Nurse"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers wolverhampton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-smith-1872",
+  "firstName": "William",
+  "lastName": "Smith",
+  "born": "1872",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Smith_(footballer,_born_1872)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers wolverhampton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-mcmain-1872",
+  "firstName": "Joseph",
+  "lastName": "McMain",
+  "born": "1872-12-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_McMain"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers wolverhampton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-joyce-1877",
+  "firstName": "William",
+  "lastName": "Joyce",
+  "born": "1877-04-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Joyce"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bolton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alexander-patterson-gilligan-1872",
+  "firstName": "Alexander Patterson",
+  "lastName": "Gilligan",
+  "born": "1872",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sandy_Gilligan"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bolton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "david-nicoll-1865",
+  "firstName": "David",
+  "lastName": "Nicoll",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Nicoll_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bolton-wanderers 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "samuel-mccleary-scott-1873",
+  "firstName": "Samuel McCleary",
+  "lastName": "Scott",
+  "born": "1873-11-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samuel_Scott_(footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bolton-wanderers 1896-97. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-miller-bolton-wanderers-1865",
+  "firstName": "Thomas",
+  "lastName": "Miller",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Miller_(1890s_footballer)"
+  ],
+  "notes": "R-767: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row covers bolton-wanderers 1896-97. No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ }
+]
