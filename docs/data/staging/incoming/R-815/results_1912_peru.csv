@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1912-05-05,lima-cricket-and-football-club,sport-vitarte-lima,6,1,,SRC:https://www.rsssf.org/tablesp/peru1912.html;round 1; es Wikipedia fecha 1
+,association-fbc-lima,sport-inca-lima,0,1,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;round 1, ""May ?"" (RSSSF)"
+,jorge-chavez-lima,alianza-lima,2,0,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;round 1, ""May ?"" (RSSSF); printed ""Sport Alianza"""
+,escuela-militar-de-chorrillos-lima,miraflores-sporting-lima,0,2,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;round 1, ""May ?"" (RSSSF)"
+,miraflores-sporting-lima,sport-vitarte-lima,1,0,,SRC:https://www.rsssf.org/tablesp/peru1912.html;round 2 (RSSSF)
+,alianza-lima,sport-inca-lima,1,0,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;round 2 (RSSSF); printed ""Sport Alianza"""
+,lima-cricket-and-football-club,sport-inca-lima,2,0,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;RSSSF round 6, es Wikipedia fecha 3"
+,association-fbc-lima,lima-cricket-and-football-club,0,1,,"SRC:https://www.rsssf.org/tablesp/peru1912.html;RSSSF round 7, es Wikipedia fecha 4"

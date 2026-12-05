@@ -1,0 +1,46 @@
+[
+  {
+    "id": "paraguayan-primera-division",
+    "name": "Paraguayan Primera Division",
+    "longName": "Liga Paraguaya de Fútbol championship (Copa El Diario)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-815. First Paraguayan league season (1906): six clubs, double round robin of ten rounds, first match 8 July 1906 (RSSSF; es Wikipedia 'July to ¿September?'). RSSSF: Liga Paraguaya de Fútbol founded 18 June 1906, the cup was the Copa El Diario. Name 'Paraguayan Primera Division' follows the Argentine record's series-title style, not a printed title."
+  },
+  {
+    "id": "peruvian-primera-division",
+    "name": "Peruvian Primera Division",
+    "longName": "Liga Peruana de Football, Primera División",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1912.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1912"
+    ],
+    "notes": "R-815. First organised Peruvian league season (1912, 'first season with organised league, covering Lima, Callao, and suburbs such as Miraflores and Barranco', RSSSF): eight clubs of Lima, a Segunda División alongside. Name 'Peruvian Primera Division' is a series label, not a printed title."
+  },
+  {
+    "id": "la-paz-football-association-championship",
+    "name": "La Paz Football Association Championship",
+    "longName": "Championship of the La Paz Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol14.html",
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-815. First championship of the La Paz Football Association (founded 22 February 1914 as 'La Paz Football Association', es Wikipedia): eight clubs, seven matches each; champion The Strongest, runner-up Colegio Militar (RSSSF). Also played in 1914: the Torneo Copa Pinto (final Law Player's 5-2 The Strongest) and a Segunda División Copa Bautista Saavedra (not staged). The only Bolivian league of the time (departmental)."
+  },
+  {
+    "id": "liga-mexicana-de-football-amateur-association",
+    "name": "Liga Mexicana de Football Amateur Association",
+    "longName": "Mexico Association Foot-ball League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1903.html"
+    ],
+    "notes": "R-815. First Mexican league (RSSSF: formed 19 July 1902, five teams, single round robin). The 1902-03 season opened 19 October 1902. RSSSF title 'Mexico Association Foot-ball League'; the Liga Mexicana de Football Amateur Association is the es Wikipedia name staged on the club records."
+  }
+]
