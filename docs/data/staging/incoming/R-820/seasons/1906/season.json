@@ -1,0 +1,162 @@
+{
+  "id": "1906",
+  "name": "1906 Season",
+  "description": "Staged pack for the 1906 season (calendar-year season): the first Campeonato Carioca, run by the Liga Metropolitana de Football (rules and reference; start state stays 1888-89).",
+  "start": "1906-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+    "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca",
+    "https://www.rsssf.org/tablesp/parahist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906",
+    "https://www.rsssf.org/tablesa/arg1906.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
+  ],
+  "countries": [
+    "argentina",
+    "brazil",
+    "paraguay"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1906",
+      "competition": "argentine-primera-division",
+      "name": "1906 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "quilmes-cricket-club",
+        "belgrano-athletic-club",
+        "argentino-de-quilmes",
+        "belgrano-athletic-club-b",
+        "lomas-athletic",
+        "san-martin-athletic-club",
+        "estudiantes-buenos-aires",
+        "club-atletico-san-isidro",
+        "reformer-athletic-club",
+        "barracas-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1906.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
+      ],
+      "notes": "Eleven clubs in two groups (RSSSF, es Wikipedia): Group A of six (Lomas, San Martin, Estudiantes, San Isidro, Reformer, Barracas), Group B of five (Alumni, Quilmes, Belgrano, Argentino de Quilmes, Belgrano Extra), each a double round-robin; the group winners met in a final on 7 October (Alumni 4-0 Lomas, results_1906_argentina_playoff.csv). 50 group rows: 30 in Group A, 20 in Group B, one of them (Alumni v Argentino de Quilmes, 30 Sep) awarded without a score. RSSSF prints Belgrano AC Extra, the second Belgrano side, kept as belgrano-athletic-club-b (as in 1897). Barracas had 2 points deducted for fielding an ineligible player (printed 1 point). The Estudiantes v San Martin match of 1 July was first reported 2-2; the signed report showed 2-1, confirmed on 3 October. The final venue differs: RSSSF says CA Porteno, the es Wikipedia match box says the Hipodromo de Palermo. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1906",
+      "competition": "campeonato-carioca",
+      "name": "1906 Campeonato Carioca",
+      "participants": [
+        "fluminense-football-club",
+        "paysandu-cricket-club",
+        "rio-cricket-and-athletic-association",
+        "botafogo-football-club",
+        "bangu-athletic-club",
+        "football-and-athletic-club-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+        "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
+      ],
+      "notes": "Six first-division clubs (RSSSF Brazil; pt Wikipedia spells Paysandu as 'Paissandu'). Double round-robin, ten matches each, 3 May to 28 October 1906 (30 matches), organised by the Liga Metropolitana de Football. Points 2 a win (implied by the printed table). Three matches were walkovers (RSSSF: Rio Cricket v Paysandu 17 June, Paysandu v Bangu 16 September, Football and Athletic v Rio Cricket 28 October); they are rows without goals. The relegation play-off of 4 November (Football and Athletic 5-2 Riachuelo, the second-level champion) is a 31st row, outside the printed table. The 14 October decider (Rio Cricket 1-4 Fluminense) was played at Niteroi. The RSSSF page was read through a summariser; pt Wikipedia agrees on the four matches it lists. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "paraguayan-primera-division-1906",
+      "competition": "paraguayan-primera-division",
+      "name": "1906 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "general-diaz-asuncion",
+        "nacional-asuncion",
+        "14-de-mayo-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
+      ],
+      "notes": "Six clubs as printed by RSSSF and es Wikipedia. Format: es Wikipedia says a home-and-away round robin (10 rounds); RSSSF prints Guaraní 10 played and notes 'one match (of Libertad?) apparently not played'. Points as implied by the printed table: 2 for a win, 1 for a draw (Guaraní 8-2-0 = 18). RSSSF prints only 12 results (two dated, 8 July and 15 July; ten undated) and a full row for Guaraní only; the other five rows are points only. Second-place playoff Olimpia 5-4 Libertad (RSSSF; es Wikipedia prints '4:5' and does not name the winner). RSSSF prints Libertad 12 points, es Wikipedia 14 (tied with Olimpia, hence the playoff); the CSV keeps the RSSSF 12. No cup edition. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1906.html",
+          "notes": "First match printed 29 April 1906 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1906.html",
+          "notes": "Championship final printed 7 October 1906 (RSSSF); the last group match was 30 September (a walkover). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1906.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "notes": "First match printed 3 May 1906 (Paysandu 1-7 Fluminense). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "notes": "Last league match printed 28 October 1906 (a walkover); the relegation play-off was 4 November. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "First match printed 8 July 1906 (Guaraní 1-1 Olimpia). Weekday not printed. The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
+        ],
+        "notes": "Close date not printed (es Wikipedia: \"8 de julio - ¿septiembre de 1906?\"). Liga Paraguaya founded 18 June 1906 (RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
+    }
+  ]
+}
