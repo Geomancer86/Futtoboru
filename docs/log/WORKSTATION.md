@@ -1607,3 +1607,5 @@
 - 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)
 
 - 2026-12-05 · CLAIM · SCOT-PRO, VOTE-91 (producer: levers now, merge asap, pulled forward past D57), S3-TAIL, PACK-91 (Season 4 1891-92 started; RULE-91 + CARRY-91 queued) · WS PM
+
+- 2026-12-05 · DONE · S3-TAIL · merged (border leagues paper test slow, SCO-1890 es keys, Season 3 release notes draft; nets item already core) · CLAIM · RULE-91
