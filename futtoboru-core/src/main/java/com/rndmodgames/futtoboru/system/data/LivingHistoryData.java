@@ -215,6 +215,20 @@ public final class LivingHistoryData {
         return null;
     }
 
+    /**
+     * GBH-04, the power router: the body that decides {@code e} on {@code date}: the holder of the event's {@code power}
+     * in its country, else (no power, or no holder) the body of its {@code authority}, which stays the sourced owner.
+     */
+    public Body ownerOf(EraProfile.Event e, LocalDate date) {
+        if (e.power() != null) {
+            Body b = owner(e.power(), e.countries().size() == 1 ? e.countries().get(0) : null, date);
+            if (b != null) {
+                return b;
+            }
+        }
+        return body(e.authority());
+    }
+
     public Constants constants() {
         return constants;
     }
