@@ -1,0 +1,87 @@
+[
+ {
+  "club": "grimsby-town",
+  "players": [
+   "tom-frith-1866",
+   "sandy-higgins-1865",
+   "john-bell-grimsby-town-1865",
+   "tom-pratt-grimsby-town-1865",
+   "bob-gray-1865",
+   "felix-davis-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4518, https://www.lfchistory.net/games/4537. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "burton-wanderers",
+  "players": [
+   "charlie-watts-1865",
+   "ben-garfield-1871",
+   "norman-brettle-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4529, https://www.lfchistory.net/games/4542. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "darwen",
+  "players": [
+   "henry-briggs-1865",
+   "alan-maxwell-darwen-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4538. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "burton-swifts",
+  "players": [
+   "bob-crone-1865",
+   "john-west-burton-swifts-1865",
+   "joseph-dewey-1865",
+   "charlie-willett-1865",
+   "samuel-jones-burton-swifts-1865",
+   "jock-sorley-burton-swifts-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4524, https://www.lfchistory.net/games/4536. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "rotherham-town",
+  "players": [
+   "thomas-porteous-1865",
+   "dave-porteous-1865",
+   "william-bryant-1865",
+   "johnny-mccormick-1865",
+   "fred-widdowson-1865",
+   "william-mathieson-rotherham-town-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4527, https://www.lfchistory.net/games/4535. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "crewe-alexandra",
+  "players": [
+   "alfred-cope-1865",
+   "harry-simpson-1865",
+   "solomon-riley-1865",
+   "emmanuel-burgoyne-1865",
+   "william-robson-crewe-alexandra-1865",
+   "william-tuxford-1865",
+   "george-batho-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4523, https://www.lfchistory.net/games/4543. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "lincoln-city",
+  "players": [
+   "john-burke-1865",
+   "fred-shearman-1865",
+   "jimmy-frettingham-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4521. Reused a staged id only where the exact name is unique and staged at this club."
+ },
+ {
+  "club": "west-bromwich-albion",
+  "players": [
+   "jack-horton-1865",
+   "tom-higgins-1874",
+   "jack-taggart-1872",
+   "albert-flewitt-1865"
+  ],
+  "notes": "R-769: names printed in match line-ups on https://www.lfchistory.net/games/4859. Reused a staged id only where the exact name is unique and staged at this club."
+ }
+]
