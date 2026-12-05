@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "person",
+  "id": "johnny-darroch-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1871-01-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Darroch"
+  ],
+  "notes": "R-767: Wikipedia article prints Johnny Darroch, born 1871-01-28, infobox row 1896-1901 bury; staged placeholder is at this club; birth as printed"
+ },
+ {
+  "kind": "person",
+  "id": "johnny-darroch-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Darroch"
+  ],
+  "notes": "R-767: birth now sourced, placeholder -> unverified"
+ }
+]
