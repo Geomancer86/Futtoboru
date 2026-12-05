@@ -1,0 +1,250 @@
+package com.rndmodgames.futtoboru.tables.authority;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.function.BiFunction;
+import java.util.function.Function;
+
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * GBH-05 (GOVERNING_BODIES 6): the governing bodies as a tree on the game date. Each body sits under its parent of
+ * that day and shows its kind and country, the powers it holds today in words, the majority it needs, its offices and
+ * its next yearly meeting; its members (seats, and clubs as links) open under a button. Bodies not yet founded or
+ * already dissolved are hidden unless the toggle is pressed. Read-only: it changes nothing in the game.
+ */
+public class BodiesTreeTable extends VisTable {
+
+    public static final String BODY_NAME = "gbh-body-";
+    public static final String MEMBERS_BUTTON = "gbh-members-";
+    public static final String HIDDEN_TOGGLE = "gbh-hidden";
+    private static final int CLUB_COLUMNS = 3;
+
+    private final LivingHistoryData data;
+    private final LocalDate date;
+    private final Function<Body, List<Club>> clubs;
+    private final BiFunction<Club, String, VisLabel> clubLink;
+    private final Set<String> expanded = new HashSet<>();
+    private boolean showHidden;
+
+    /**
+     * @param clubs    the clubs that sit in a body on the date (empty when it lists seats)
+     * @param clubLink builds the link to a club (an {@code EntityLink} in the game)
+     */
+    public BodiesTreeTable(LivingHistoryData data, LocalDate date, Function<Body, List<Club>> clubs,
+            BiFunction<Club, String, VisLabel> clubLink) {
+        this.data = data;
+        this.date = date;
+        this.clubs = clubs;
+        this.clubLink = clubLink;
+        rebuild();
+    }
+
+    private void rebuild() {
+        clear();
+        top().left();
+        defaults().left();
+        float gap = UiTheme.space("xs");
+        add(CompetitionUi.heading(LanguageModLoader.format("gbh_tree_heading", GameFormat.mediumDate(date)))).growX()
+                .row();
+        add(line(LanguageModLoader.getValue("gbh_tree_intro"), true)).width(CompetitionUi.PARAGRAPH_WIDTH).left()
+                .padTop(gap).row();
+        VisTextButton toggle = new VisTextButton(
+                LanguageModLoader.getValue(showHidden ? "gbh_hidden_hide" : "gbh_hidden_show"));
+        toggle.setName(HIDDEN_TOGGLE);
+        toggle.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                showHidden = !showHidden;
+                rebuild();
+            }
+        });
+        add(toggle).left().padTop(gap).padBottom(gap).row();
+        for (BodyTree.Node node : BodyTree.build(data, date, showHidden)) {
+            add(card(node)).left().padTop(gap).row();
+        }
+    }
+
+    private VisTable card(BodyTree.Node node) {
+        Body b = node.body();
+        VisTable row = new VisTable();
+        row.top().left();
+        row.defaults().left();
+        row.add().width(node.depth() * UiTheme.size("col.mid") / 2f);
+        VisTable box = new VisTable();
+        box.top().left();
+        box.defaults().left();
+        box.background(CompetitionUi.card());
+        float pad = UiTheme.space("xs");
+        box.pad(pad);
+        float w = CompetitionUi.PARAGRAPH_WIDTH;
+
+        VisLabel name = new WrapLabel(b.name());
+        name.setName(BODY_NAME + b.id());
+        name.setFontScale(UiTheme.fontScale("subheading"));
+        if (!node.alive()) {
+            name.setColor(UiTheme.color("text.secondary"));
+        }
+        box.add(name).left().row();
+        box.add(line(kindLine(b), true)).width(w).left().row();
+        if (node.parentId() != null) {
+            box.add(line(LanguageModLoader.format("gbh_under", bodyName(node.parentId())), true)).width(w).left()
+                    .row();
+        }
+        if (!node.alive()) {
+            boolean notYet = date.isBefore(b.from());
+            box.add(line(LanguageModLoader.format(notYet ? "gbh_not_yet" : "gbh_dissolved",
+                    GameFormat.mediumDate(notYet ? b.from() : b.dissolved())), true)).width(w).left().row();
+        } else {
+            box.add(line(powersLine(node), false)).width(w).left().row();
+            box.add(line(majorityLine(node), false)).width(w).left().row();
+            if (!b.offices().isEmpty()) {
+                box.add(line(LanguageModLoader.format("gbh_offices", offices(b)), false)).width(w).left().row();
+            }
+            String meeting = node.nextMeeting() == null ? LanguageModLoader.getValue("gbh_no_meeting")
+                    : LanguageModLoader.format("gbh_next_meeting", GameFormat.mediumDate(node.nextMeeting()));
+            box.add(line(meeting, false)).width(w).left().row();
+            box.add(members(node)).left().padTop(pad).row();
+        }
+        row.add(box).left();
+        return row;
+    }
+
+    private static VisLabel line(String text, boolean dim) {
+        VisLabel l = WrapLabel.wrapped(text);
+        if (dim) {
+            l.setColor(UiTheme.color("text.secondary"));
+        }
+        return l;
+    }
+
+    private VisTable members(BodyTree.Node node) {
+        Body b = node.body();
+        List<String> seatNames = new ArrayList<>();
+        for (LivingHistoryData.Member m : b.membersOn(date)) {
+            seatNames.add(bodyName(m.id()));
+        }
+        List<Club> memberClubs = clubs.apply(b);
+        int count = seatNames.size() + memberClubs.size();
+        if (count == 0 && b.members().isEmpty() && b.memberClubs() == null) {
+            count = b.seats();
+        }
+        VisTable t = new VisTable();
+        t.top().left();
+        t.defaults().left();
+        boolean open = expanded.contains(b.id());
+        VisTextButton button = new VisTextButton(
+                LanguageModLoader.format(open ? "gbh_members_hide" : "gbh_members_show", count));
+        button.setName(MEMBERS_BUTTON + b.id());
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!expanded.remove(b.id())) {
+                    expanded.add(b.id());
+                }
+                rebuild();
+            }
+        });
+        t.add(button).left().row();
+        if (!open) {
+            return t;
+        }
+        float gap = UiTheme.space("xs");
+        if (!seatNames.isEmpty()) {
+            t.add(line(LanguageModLoader.format("gbh_members_seats", String.join(", ", seatNames)), false))
+                    .width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(gap).row();
+        }
+        if (!memberClubs.isEmpty()) {
+            VisTable grid = new VisTable(true);
+            grid.top().left();
+            grid.defaults().left();
+            int i = 0;
+            for (Club c : memberClubs) {
+                grid.add(clubLink.apply(c, c.getName())).width(UiTheme.size("col.club") * 0.8f).left();
+                if (++i % CLUB_COLUMNS == 0) {
+                    grid.row();
+                }
+            }
+            t.add(grid).left().padTop(gap).row();
+        } else if (seatNames.isEmpty()) {
+            t.add(line(count == 0 ? LanguageModLoader.getValue("gbh_members_none")
+                    : LanguageModLoader.format("gbh_members_anonymous", count), true))
+                    .width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(gap).row();
+        }
+        return t;
+    }
+
+    private String kindLine(Body b) {
+        String kind = word("gbh_kind_", b.kind());
+        String country = b.country() == null ? null : word("gbh_country_", b.country());
+        if (kind == null) {
+            return country == null ? LanguageModLoader.getValue("gbh_kind_none") : country;
+        }
+        return country == null ? kind : LanguageModLoader.format("gbh_kind_country", kind, country);
+    }
+
+    private String powersLine(BodyTree.Node node) {
+        if (node.powers().isEmpty()) {
+            return LanguageModLoader.getValue("gbh_powers_none");
+        }
+        List<String> words = new ArrayList<>();
+        for (String p : node.powers()) {
+            words.add(word("gbh_power_", p));
+        }
+        return LanguageModLoader.format("gbh_powers", String.join(", ", words));
+    }
+
+    private String majorityLine(BodyTree.Node node) {
+        Body b = node.body();
+        StringBuilder sb = new StringBuilder(LanguageModLoader.format("gbh_majority", percent(b.majority())));
+        for (String p : BodyTree.overriddenPowers(b, node.powers())) {
+            sb.append(LanguageModLoader.format("gbh_majority_for", word("gbh_power_", p), percent(b.majority(p))));
+        }
+        return sb.toString();
+    }
+
+    private static String percent(double share) {
+        return LanguageModLoader.format("gbh_percent", Math.round(share * 100));
+    }
+
+    private static String offices(Body b) {
+        List<String> out = new ArrayList<>();
+        for (LivingHistoryData.Office o : b.offices()) {
+            out.add(word("gbh_office_", o.id()));
+        }
+        return String.join(", ", out);
+    }
+
+    private String bodyName(String id) {
+        Body b = data.body(id);
+        return b == null ? word("gbh_member_", id) : b.name();
+    }
+
+    /** the bundle word for {@code prefix + id}, else the id with a capital (data the bundle does not know yet) */
+    private static String word(String prefix, String id) {
+        if (id == null) {
+            return null;
+        }
+        String v = LanguageModLoader.getValue(prefix + id);
+        if (!v.equals(prefix + id)) {
+            return v;
+        }
+        String s = id.replace('-', ' ');
+        return s.isEmpty() ? s : Character.toUpperCase(s.charAt(0)) + s.substring(1);
+    }
+}
