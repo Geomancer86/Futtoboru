@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.history;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
@@ -129,6 +130,25 @@ class HistoryProviderTests {
         assertEquals("1894", HistoryProvider.season(next));
         assertEquals("1893-94", HistoryProvider.season(english));
         assertEquals(1893, HistoryProvider.startYear(english));
+    }
+
+    /**
+     * PACK-AR93: an English 1893-94 career on its first day (1 April 1893) has 1892-93 as history but not Argentina's
+     * 1893 (played April to August 1893, beside the career); on 1 January 1894 Argentina's 1893 is history too.
+     */
+    @Test
+    void anotherCountrysSeasonIsHistoryOnlyOnceItHasEnded() {
+        LocalDateTime start = LocalDateTime.of(1893, 4, 1, 4, 0);
+        List<String> onDayOne = HistoryProvider.build(data, start, start, null, null, names::get).stream()
+                .map(e -> e.season).distinct().collect(Collectors.toList());
+        assertTrue(onDayOne.contains("1892-93"), "the season before is history: " + onDayOne);
+        assertFalse(onDayOne.contains("1893"), "Argentina 1893 is still to be played: " + onDayOne);
+        List<String> newYear = HistoryProvider.build(data, start, LocalDateTime.of(1894, 1, 1, 4, 0), null, null,
+                names::get).stream().map(e -> e.season).distinct().collect(Collectors.toList());
+        assertTrue(newYear.contains("1893"), "Argentina 1893 has ended: " + newYear);
+        assertFalse(HistoryProvider.seasonOver("1893", LocalDateTime.of(1893, 12, 31, 23, 0)));
+        assertTrue(HistoryProvider.seasonOver("1892-93", start));
+        assertFalse(HistoryProvider.seasonOver("1893-94", start));
     }
 
     @Test
