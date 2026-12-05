@@ -133,6 +133,37 @@ class ScotchProfessorsCardTest extends ScreenHarness {
     }
 
     @Test
+    void elsewhereAHintPointsNorthAndItsButtonOpensScotland() {
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                CandidatesScreenTable screen = new CandidatesScreenTable(application);
+                screen.setCurrentClub(mine);
+                screen.updateDynamicComponents(); // the club's own (English) region
+                place(stage, size, screen);
+                String where = where("scotch hint", size);
+                assertNull(screen.findActor("scotpro-card"), where + ": no block on an English region");
+                Table hint = screen.findActor("scotpro-hint");
+                assertNotNull(hint, where + ": the pointer north");
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(hint, where);
+                press((Button) hint.findActor("scotpro-look-north"));
+                settle(stage);
+                assertNotNull(screen.findActor("scotpro-card"), where + ": Look north shows the Scots");
+                assertNull(screen.findActor("scotpro-hint"), where + ": the hint is gone on Scotland");
+                assertFits(stage, screen, where + " after Look north");
+            } finally {
+                stage.dispose();
+            }
+        }
+        save.setGameDate(LocalDateTime.of(1893, 8, 1, 4, 0));
+        CandidatesScreenTable late = new CandidatesScreenTable(application);
+        late.setCurrentClub(mine);
+        late.updateDynamicComponents();
+        assertNull(late.findActor("scotpro-hint"), "no pointer after May 1893");
+    }
+
+    @Test
     void theBlockIsGoneOnceScotlandAllowsProfessionals() {
         save.setGameDate(LocalDateTime.of(1893, 8, 1, 4, 0));
         Table card = screen().findActor("scotpro-card");

@@ -86,6 +86,27 @@ public final class ScotchProfessorsCard {
         return t;
     }
 
+    /**
+     * SCOT-PRO2: the pointer shown with a non-Scottish region: one muted line and a "Look north" button that switches
+     * the screen to a Scottish region.
+     *
+     * @return the hint, or null when the lever is not open to the club today
+     */
+    public static VisTable hint(Club club, LocalDateTime today, Runnable lookNorth) {
+        if (today == null || !ScotchProfessors.openTo(club, today.toLocalDate())) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName("scotpro-hint");
+        VisLabel line = muted(text("scotpro2_hint"));
+        t.add(line).left().width(UiTheme.size("text.wrap"));
+        VisTextButton go = new VisTextButton(text("scotpro2_hint_button"));
+        go.setName("scotpro-look-north");
+        go.addListener(changed(() -> { }, lookNorth));
+        t.add(go).left();
+        return t;
+    }
+
     private static void row(VisTable t, SaveGame save, Club club, ScotchProfessors.Target target,
             LocalDateTime today, RandomSource root, Runnable refresh) {
         Player p = target.player();
