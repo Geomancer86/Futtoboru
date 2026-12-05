@@ -128,7 +128,7 @@ public final class SecretaryFame {
                 || game.getAllPersons() == null) {
             return;
         }
-        int year = CommitteeManager.footballYear(game.getGameDate());
+        int year = CommitteeManager.seasonOf(game, game.getGameDate());
         Person owner = game.getOwner();
         for (Person p : game.getAllPersons()) {
             if (p != null && (p == owner || !p.getFameLog().isEmpty())) {
@@ -154,7 +154,7 @@ public final class SecretaryFame {
         if (d == 0) {
             return;
         }
-        int year = game.getGameDate() != null ? CommitteeManager.footballYear(game.getGameDate()) : 1888;
+        int year = game.getGameDate() != null ? CommitteeManager.seasonOf(game, game.getGameDate()) : 1888;
         FameLog.add(owner, year, move(owner, Math.max(-20, Math.min(MAX_BACKFILL, d))), List.of(FameLog.HISTORY));
     }
 

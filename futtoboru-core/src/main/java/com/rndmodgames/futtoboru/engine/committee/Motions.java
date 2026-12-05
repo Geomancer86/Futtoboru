@@ -105,10 +105,10 @@ public final class Motions {
         return PressRules.current();
     }
 
-    private static boolean carriedThisSeason(ClubCommittee c, String kind, LocalDateTime now) {
+    private static boolean carriedThisSeason(SaveGame game, ClubCommittee c, String kind, LocalDateTime now) {
         for (CommitteeMotion m : c.getMotions()) {
             if (kind.equals(m.getKind()) && m.isPassed()
-                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.seasonOf(game, now))) {
                 return true;
             }
         }
@@ -159,10 +159,10 @@ public final class Motions {
             if (game == null || !game.getTrainerWages().containsKey(String.valueOf(club.getId()))) {
                 return "motion_no_trainer";
             }
-            return carriedThisSeason(c, kind, now) ? "motion_trainer_enough" : null;
+            return carriedThisSeason(game, c, kind, now) ? "motion_trainer_enough" : null;
         }
         if (CommitteeMotion.FAMOUS_FRIENDLY.equals(kind)) {
-            if (carriedThisSeason(c, kind, now)) {
+            if (carriedThisSeason(game, c, kind, now)) {
                 return "motion_famous_enough";
             }
             if (FamousFriendlies.plan(game, club, now, numbers().getInt(PressRules.FAMOUS_NOTICE_DAYS)) == null) {
@@ -178,7 +178,7 @@ public final class Motions {
             int carried = 0;
             for (CommitteeMotion m : c.getMotions()) {
                 if (CommitteeMotion.WAGE_BAND.equals(m.getKind()) && m.isPassed()
-                        && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                        && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.seasonOf(game, now))) {
                     carried++;
                 }
             }
@@ -215,7 +215,7 @@ public final class Motions {
         int carried = 0;
         for (CommitteeMotion m : c.getMotions()) {
             if (CommitteeMotion.WAGE_MEANS.equals(m.getKind()) && m.isPassed()
-                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.seasonOf(game, now))) {
                 carried++;
             }
         }
@@ -270,7 +270,7 @@ public final class Motions {
         motion.setDetail(weekId);
         motion.setMatchId(tie != null ? tie.getId() : null);
         motion.setPutOn(now);
-        motion.setSeasonYear(CommitteeManager.footballYear(now));
+        motion.setSeasonYear(CommitteeManager.seasonOf(game, now));
         motion.setCostPence(q.totalPence());
         motion.getVotes().addAll(tally(club, CommitteeMotion.WEEK_AWAY, q.totalPence()));
         int yes = 0;
@@ -435,7 +435,7 @@ public final class Motions {
         CommitteeMotion motion = new CommitteeMotion();
         motion.setKind(kind);
         motion.setPutOn(now);
-        motion.setSeasonYear(CommitteeManager.footballYear(now));
+        motion.setSeasonYear(CommitteeManager.seasonOf(game, now));
         motion.setCostPence(costOf(game, club, kind, now));
         motion.getVotes().addAll(tally(club, kind, motion.getCostPence()));
         int yes = 0;

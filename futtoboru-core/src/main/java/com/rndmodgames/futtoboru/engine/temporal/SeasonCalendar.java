@@ -117,6 +117,16 @@ public final class SeasonCalendar {
         return date.getMonthValue() >= CalendarRules.SEASON_TURNS.getValue() ? date.getYear() : date.getYear() - 1;
     }
 
+    /**
+     * FIX-FYEAR: the season a dated event is played and counted in: the calendar turns on 1 April (the new season is
+     * prepared from then) but the season before still runs to its rollover (1 May in England, from the calendar), so
+     * an April League match, offence or decision belongs to the season it closes, not the one being prepared.
+     */
+    public static int playedSeasonOf(LocalDate date) {
+        int year = startYearOf(date);
+        return date.isBefore(CalendarRules.forSeason(year - 1).rolloverDay(year - 1)) ? year - 1 : year;
+    }
+
     /** The same season with the cup methods on the calendar of one cup competition (data id; null = the first) */
     public SeasonCalendar withCup(String competitionDataId) {
         return new SeasonCalendar(startYear, rules, rules.cup(competitionDataId), country);
