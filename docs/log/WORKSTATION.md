@@ -1598,3 +1598,6 @@
 - 2026-12-05 · DONE · PACK-90 · merged (gamedata/season-1890-91 follow-on, block 810k; Irish League AI founded 14 Mar 1890; pack L2 counting generated). **B3 PACK-89 note:** PACK-90 moved 1890-91 records out of season-1892-93 (history now 1891-92 only) via build_start_pack --follow-on; if PACK-89 conflicts, take develop's season packs + index.txt and re-run `python tools/data/build_start_pack.py --season 1890-91 --follow-on` (deterministic).
 - 2026-12-05 · DONE · RULE-90 · merged (McCrum penalty deferred, coded; G3 1890-91 100%; effective date 1890-09-01, announced 2 Jun 1890 kept in notes)
 - 2026-12-05 · CLAIM · CARRY-90
+
+- 2026-12-05 · DONE · FIX-SOAK175 · merged 3d94bb96 (Windows Soak #175 red: Irish League founding took Linfield from the database while the save held its own object -> table on a 0-point copy, save/load mismatch; founders via save.getClubById first). FIX-ECSGOLD (other WS session) fixed DEV #471 (PASS-WHY stats T3 re-pin).
+- 2026-12-05 · CLAIM · FIX-CLUBREF · sweep for the stale-object bug class after load
