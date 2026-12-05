@@ -264,6 +264,5 @@
       ],
       "notes": "R-563: Scottish League Division One, final table as printed (Wikipedia page; P W D L GF GA Pts in docs/data/wartime_tables_1915-16.csv, checked in code: P = W+D+L, Pts = 2W+D, total goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Millwall `millwall-athletic`."
     }
-  ],
-  "historyOnly": true
+  ]
 }

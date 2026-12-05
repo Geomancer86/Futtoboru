@@ -618638,31 +618638,6 @@
     "notes": "R-502: the 1900-01 FA Cup page prints an intermediate round on Saturday 5 January 1901 (replays 9 and 14 January) between the fifth qualifying round (8 December 1900) and round 1 proper (9 February 1901). The page does not say it was newly introduced or who decided it; the 1898-99 and 1899-1900 pages show no such round, so it is staged as a format change seen in the pages, dated by its first printed matches. Byes into that round: Liverpool and Stoke (First Division), Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal (Second Division), Portsmouth and Bristol City (Southern League); its ten winners joined the 22 clubs on byes in round 1 proper. News only: effects empty (the cup format lives in the season pack). PACK-05: kind authority (the FA as the Cup's organiser changed the cup format, which lives in the season pack; not a Law of the Game), was rule."
   },
   {
-    "id": "ifab-1902-penalty-area-modern",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1902-06-01",
-    "effective": "1902-09-01",
-    "dateCertainty": "year",
-    "effects": [
-      {
-        "param": "rules.penaltyArea",
-        "op": "set",
-        "value": "BOX_1902"
-      }
-    ],
-    "message": {
-      "key": "era.ifab-1902-penalty-area-modern",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
-      "https://en.wikipedia.org/wiki/Penalty_area"
-    ],
-    "notes": "R-504: the Laws of the Game page prints, under 1902: \"The goal area and penalty area assume their modern dimensions\" and \"The penalty spot is introduced\". CONFLICT: the Penalty area page says the penalty area (once the full width of the field) was reduced \"to their current dimensions in 1901\" and prints only a pitch plan captioned \"1902\"; neither page gives a day, a meeting or measurements. The 1891 markings are staged as ifab-1891-penalty-area-markings. Year only: the announced and effective days are placeholders (1 June / 1 September, the IFAB convention in core). News only: effects empty. PACK-05: the same law as core ifab-1902-penalty-area (coded there, rules.penaltyArea BOX_1902); the effect mirrors core so the staged record is coded. Never promote it beside the core record (one law, one event)."
-  },
-  {
     "id": "fa-1904-maximum-wage-removed",
     "kind": "authority",
     "authority": "fa",

@@ -962,7 +962,7 @@
     "gameEffect": true
   },
   {
-    "id": "ifab-1902-penalty-area-modern",
+    "id": "ifab-1902-penalty-area",
     "date": "1902-09-01",
     "activation": "T",
     "earliest": "1891-01-01",
@@ -972,7 +972,8 @@
     "reason": "pitch markings",
     "source": "staged",
     "kind": "rule",
-    "gameEffect": true
+    "gameEffect": true,
+    "notes": "PM 2026-12-05: repointed from the retired staged duplicate ifab-1902-penalty-area-modern to the core event."
   },
   {
     "id": "fa-1905-cup-strongest-side",
