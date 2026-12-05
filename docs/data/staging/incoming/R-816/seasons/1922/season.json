@@ -1,0 +1,54 @@
+{
+  "id": "1922",
+  "name": "1922 Season",
+  "description": "Staged pack for the 1922 season (calendar-year season): the first Campeonato Amateur de Guayaquil, Ecuador (rules and reference; start state stays 1888-89).",
+  "start": "1922-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+  ],
+  "countries": [
+    "ecuador"
+  ],
+  "editions": [
+    {
+      "id": "guayaquil-amateur-championship-1922",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1922 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "racing-club-guayaquil",
+        "oriente-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "es Wikipedia (Campeonato Amateur de Guayaquil, Fedeguayas): \"El torneo inició en el año de 1922\"; its results table lists 1922 champion Racing Club, runner-up Oriente, third and fourth \"Sin datos\". Only these two clubs are printed, so the participant list is incomplete; no format, matches, dates or table. The page has no references list, and the 1922 season page is a red link. The results CSV is header only; the table CSV holds the two placings. The page gives the 1925 title to Sporting Packard in one section and to Gral. Córdova in another (not this season). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "No dates printed in the page read; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No dates printed."
+      },
+      "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
+    }
+  ]
+}
