@@ -1592,3 +1592,7 @@
 - 2026-12-05 · NOTE · Jenkins freeze lifted (producer); ws/HOLD-merge-batch merged to develop (ID-SPACE, PLACEHOLDERS, FIX-ABROAD-WEEK; test conflict with ARG-AI-2 resolved: sim season 1906 + [from,to) window); guards + id/foreign/pack tests green, validate 0 errors
 
 - 2026-12-05 · CLAIM · PACK-90, RULE-90 · Season 3 non-lever cards (levers SCOT-PRO/VOTE-91 wait for 9 Dec; CARRY-90 after PACK-90)
+
+- 2026-12-05 · DONE · PACK-90 · merged (gamedata/season-1890-91 follow-on, block 810k; Irish League AI founded 14 Mar 1890; pack L2 counting generated). **B3 PACK-89 note:** PACK-90 moved 1890-91 records out of season-1892-93 (history now 1891-92 only) via build_start_pack --follow-on; if PACK-89 conflicts, take develop's season packs + index.txt and re-run `python tools/data/build_start_pack.py --season 1890-91 --follow-on` (deterministic).
+- 2026-12-05 · DONE · RULE-90 · merged (McCrum penalty deferred, coded; G3 1890-91 100%; effective date 1890-09-01, announced 2 Jun 1890 kept in notes)
+- 2026-12-05 · CLAIM · CARRY-90
