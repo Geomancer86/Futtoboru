@@ -1576,3 +1576,7 @@
 - 2026-12-05 · CLAIM · FIX-FYEAR · D31 fix lane for the April footballYear boundary
 
 - 2026-12-05 · DONE · FIX-FYEAR · merged bf4533aa (April events count in the closing season; rollover-day rule from CalendarRules; auto-merge in Hazards: fix + hazard tests + 9 guards green 188/0)
+
+- 2026-12-05 · DONE · GOLD-DATA (R-812, research) · 1888-89 + 1889-90 placeholders 866 -> 0 (5 sourced, 861 labelled generated D65); register 4797 -> 2288 (generated listed apart). R-813 PACK-90 prep folded (FA Cup Q0-Q4 + exemptions sourced, 92 men rated, Irish League 1890-91 record), not promoted.
+- 2026-12-05 · NOTE · Jenkins · VM overloaded ~18:40-18:50 (no HTTP/SSH, recovered alone, OOM guard held); DEV #468 (888729fa) aborted by timeout in engine.team at the same time; engine.team package green locally on develop 9cc2cf96 (27 classes, 160/0): read as the stall, next DEV build confirms.
+- 2026-12-05 · CLAIM · ID-SPACE · free id blocks before PACK-90 (no number moves)

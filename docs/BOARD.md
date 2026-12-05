@@ -23,7 +23,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | PASS-WHY (R3) | ECS pass completion ~28%: check against the 1888 dribbling game; tune or explain it with a why line in the stats panel | Sonnet | WS engine lock: WS takes it |
-| GOLD-DATA (R8) | 1888-89 + 1889-90 records: zero `placeholder` (sourced or labelled generated, D65) | Sonnet | research PM |
 
 **Producer 5 Dec: performance is not a goal** (slow New Game/Continue is fine): no speed or memory-trim lanes; fix only real freezes.
 
