@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "official-a-shelton-nottingham",
+    "printedName": "A. Shelton",
+    "place": "Nottingham",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-cecil-shelton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-albut",
+    "printedName": "Albut",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-armitt",
+    "printedName": "Armitt",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-armitt-leek",
+      "official-t-armitt-leek"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-armitt-leek",
+    "printedName": "Armitt",
+    "place": "Leek",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-armitt",
+      "official-t-armitt-leek"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-as-ormsrod-accrington",
+    "printedName": "AS.Ormsrod",
+    "place": "Accrington",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-berry",
+    "printedName": "Berry",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-e-berry"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-berry-e",
+    "printedName": "Berry (e)",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-bisseker",
+    "printedName": "Bisseker",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-briscoe-w",
+    "printedName": "Briscoe (w)",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-shaw-w"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-brodie",
+    "printedName": "Brodie",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-browne",
+    "printedName": "Browne",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-brownlow",
+    "printedName": "Brownlow",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/december1888.html"
+    ]
+  },
+  {
+    "id": "official-c-crump-birmingham",
+    "printedName": "C. Crump",
+    "place": "Birmingham",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-crump-birmingham"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-c-gilbert-notts",
+    "printedName": "C. Gilbert",
+    "place": "Notts",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-c-grump",
+    "printedName": "C. Grump",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes",
+    "printedName": "C. J. Hughes",
+    "person": "charles-james-hughes-1853",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes-cheshire",
+      "official-c-j-hughes-cheshire-association",
+      "official-c-j-hughes-northwich",
+      "official-h-j-hughes-northwich",
+      "official-hughes-northwich"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-cheshire",
+    "printedName": "C. J. Hughes",
+    "place": "Cheshire",
+    "confidence": "unverified",
+    "personCandidate": "charles-james-hughes-1853",
+    "candidateNote": "same name and FA Cup role as the staged FA referee, but no source ties this record to him; do not link without evidence",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes",
+      "official-c-j-hughes-cheshire-association",
+      "official-c-j-hughes-northwich",
+      "official-h-j-hughes-northwich",
+      "official-hughes-northwich"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-cheshire-association",
+    "printedName": "C. J. Hughes",
+    "place": "Cheshire Association",
+    "confidence": "unverified",
+    "personCandidate": "charles-james-hughes-1853",
+    "candidateNote": "same name and FA Cup role as the staged FA referee, but no source ties this record to him; do not link without evidence",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes",
+      "official-c-j-hughes-cheshire",
+      "official-c-j-hughes-northwich",
+      "official-h-j-hughes-northwich",
+      "official-hughes-northwich"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-northwich",
+    "printedName": "C.J. Hughes",
+    "place": "Northwich",
+    "confidence": "unverified",
+    "personCandidate": "charles-james-hughes-1853",
+    "candidateNote": "same name and FA Cup role as the staged FA referee, but no source ties this record to him; do not link without evidence",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes",
+      "official-c-j-hughes-cheshire",
+      "official-c-j-hughes-cheshire-association",
+      "official-h-j-hughes-northwich",
+      "official-hughes-northwich"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-c-m-lindsay",
+    "printedName": "C.M. Lindsay",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-c-tillotson-birmingham",
+    "printedName": "C. Tillotson",
+    "place": "Birmingham",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-c-tillotson-birmingham",
+      "official-j-c-tillotson-birmingham-association"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+    ]
+  },
+  {
+    "id": "official-cecil-shelton",
+    "printedName": "Cecil Shelton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-a-shelton-nottingham"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-charles-clegg",
+    "printedName": "Charles Clegg",
+    "person": "charles-clegg-1850",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-clegg",
+      "official-j-c-clegg",
+      "official-j-c-clegg-chairman-of-the-football-association",
+      "official-j-c-clegg-sheffield"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-clegg",
+    "printedName": "Clegg",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-charles-clegg",
+      "official-j-c-clegg",
+      "official-j-c-clegg-chairman-of-the-football-association",
+      "official-j-c-clegg-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+    ]
+  },
+  {
+    "id": "official-cooper",
+    "printedName": "Cooper",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-cooper-blackburn"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/february1889.html"
+    ]
+  },
+  {
+    "id": "official-cooper-blackburn",
+    "printedName": "Cooper",
+    "place": "Blackburn",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-cooper"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-crump-birmingham",
+    "printedName": "Crump",
+    "place": "Birmingham",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-crump-birmingham"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-dallard",
+    "printedName": "Dallard",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-duxbury",
+    "printedName": "Duxbury",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html",
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+    ]
+  },
+  {
+    "id": "official-e-barry",
+    "printedName": "E.Barry",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-e-berry",
+    "printedName": "E Berry",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-berry"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-e-johnson",
+    "printedName": "E. Johnson",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-earlem-davenham",
+    "printedName": "Earlem",
+    "place": "Davenham",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-f-geary-everton",
+    "printedName": "F. Geary",
+    "place": "Everton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-geary"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-f-perry",
+    "printedName": "F Perry",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-f-t-norris",
+    "printedName": "F. T. Norris",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-t-norris-bolton",
+      "official-fitzroy-norris",
+      "official-fitzroy-norris-bolton",
+      "official-norris"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-f-t-norris-bolton",
+    "printedName": "F.T. Norris",
+    "place": "Bolton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-t-norris",
+      "official-fitzroy-norris",
+      "official-fitzroy-norris-bolton",
+      "official-norris"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-fairhurst-bolton",
+    "printedName": "Fairhurst",
+    "place": "Bolton",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris",
+    "printedName": "Fitzroy Norris",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-t-norris",
+      "official-f-t-norris-bolton",
+      "official-fitzroy-norris-bolton",
+      "official-norris"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/december1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris-bolton",
+    "printedName": "Fitzroy Norris",
+    "place": "Bolton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-t-norris",
+      "official-f-t-norris-bolton",
+      "official-fitzroy-norris",
+      "official-norris"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-fox",
+    "printedName": "Fox",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-fox-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/april1892.html"
+    ]
+  },
+  {
+    "id": "official-francis-marindin",
+    "printedName": "Francis Marindin",
+    "person": "francis-marindin-1838",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-frank-sugg",
+    "printedName": "Frank Sugg",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-w-sugg",
+      "official-walter-sugg"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-g-hay",
+    "printedName": "G. Hay",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-hay"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-geary",
+    "printedName": "Geary",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-geary-everton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-h-j-hughes-northwich",
+    "printedName": "H. J. Hughes",
+    "place": "Northwich",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes",
+      "official-c-j-hughes-cheshire",
+      "official-c-j-hughes-cheshire-association",
+      "official-c-j-hughes-northwich",
+      "official-hughes-northwich"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-h-jope",
+    "printedName": "H.Jope",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-jope",
+      "official-jope-birmingham-association",
+      "official-jope-wednesbury",
+      "official-w-h-jope",
+      "official-w-h-jope-wednesbury"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-h-muscroft",
+    "printedName": "H. Muscroft",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-harrison",
+    "printedName": "Harrison",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-heath",
+    "printedName": "Heath",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-heath-hanley"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-heath-hanley",
+    "printedName": "Heath",
+    "place": "Hanley",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-heath"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-helme",
+    "printedName": "Helme",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-t-helme-famworth",
+      "official-t-helme-farnworth"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-holloway",
+    "printedName": "Holloway",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-holloway-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-holloway-sheffield",
+    "printedName": "Holloway",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-holloway"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-hugh-mclntyre",
+    "printedName": "Hugh Mclntyre",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-hughes-northwich",
+    "printedName": "Hughes",
+    "place": "Northwich",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-j-hughes",
+      "official-c-j-hughes-cheshire",
+      "official-c-j-hughes-cheshire-association",
+      "official-c-j-hughes-northwich",
+      "official-h-j-hughes-northwich"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/march1891.html",
+      "https://www.bluecorrespondent.co.uk/1891-92/december1891.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg",
+    "printedName": "J. C Clegg",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-charles-clegg",
+      "official-clegg",
+      "official-j-c-clegg-chairman-of-the-football-association",
+      "official-j-c-clegg-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg-chairman-of-the-football-association",
+    "printedName": "J. C. Clegg",
+    "place": "chairman of the Football Association",
+    "confidence": "unverified",
+    "personCandidate": "charles-clegg-1850",
+    "candidateNote": "same name and FA Cup role as the staged FA referee, but no source ties this record to him; do not link without evidence",
+    "sameSurnamePrinted": [
+      "official-charles-clegg",
+      "official-clegg",
+      "official-j-c-clegg",
+      "official-j-c-clegg-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg-sheffield",
+    "printedName": "J.C. Clegg",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-charles-clegg",
+      "official-clegg",
+      "official-j-c-clegg",
+      "official-j-c-clegg-chairman-of-the-football-association"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-j-c-tillotson-birmingham",
+    "printedName": "J.C. Tillotson",
+    "place": "Birmingham",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-tillotson-birmingham",
+      "official-j-c-tillotson-birmingham-association"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-j-c-tillotson-birmingham-association",
+    "printedName": "J.C. Tillotson",
+    "place": "Birmingham Association",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-c-tillotson-birmingham",
+      "official-j-c-tillotson-birmingham"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-j-fox-sheffield",
+    "printedName": "J.Fox",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-fox"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+    ]
+  },
+  {
+    "id": "official-j-g-hall",
+    "printedName": "J.G. Hall",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-j-hay",
+    "printedName": "J. Hay",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-g-hay"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-j-henry-strawson-lincoln-city",
+    "printedName": "J. Henry Strawson",
+    "place": "Lincoln City",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-j-hindle",
+    "printedName": "J.Hindle",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-j-howcroft-middlesbrough",
+    "printedName": "J. Howcroft",
+    "place": "Middlesbrough",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-howcroft-northumberland"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-j-howcroft-northumberland",
+    "printedName": "J. Howcroft",
+    "place": "Northumberland",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-howcroft-middlesbrough"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley",
+    "printedName": "J. J. Bentley",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-j-bentley-bolton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley-bolton",
+    "printedName": "J.J. Bentley",
+    "place": "Bolton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-j-bentley"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-j-lewis",
+    "printedName": "J. Lewis",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-lewis-blackburn",
+      "official-john-lewis-blackburn",
+      "official-lewis-blackburn"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+    ]
+  },
+  {
+    "id": "official-j-lewis-blackburn",
+    "printedName": "J Lewis",
+    "place": "Blackburn",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-lewis",
+      "official-john-lewis-blackburn",
+      "official-lewis-blackburn"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-j-mcintyre-manchester",
+    "printedName": "J. McIntyre",
+    "place": "Manchester",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-mcintyre-manchester"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-j-tomlinson",
+    "printedName": "J. Tomlinson",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-tomlinson-sheffield",
+      "official-t-a-tomlinson",
+      "official-tomlinson-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-j-tomlinson-sheffield",
+    "printedName": "J. Tomlinson",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-tomlinson",
+      "official-t-a-tomlinson",
+      "official-tomlinson-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-john-lewis-blackburn",
+    "printedName": "John Lewis",
+    "place": "Blackburn",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-lewis",
+      "official-j-lewis-blackburn",
+      "official-lewis-blackburn"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-johnston-stoke",
+    "printedName": "Johnston",
+    "place": "Stoke",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/march1890.html"
+    ]
+  },
+  {
+    "id": "official-johnstone-stoke",
+    "printedName": "Johnstone",
+    "place": "Stoke",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-jones-wednesbury",
+    "printedName": "Jones",
+    "place": "Wednesbury",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-jope",
+    "printedName": "Jope",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-h-jope",
+      "official-jope-birmingham-association",
+      "official-jope-wednesbury",
+      "official-w-h-jope",
+      "official-w-h-jope-wednesbury"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-jope-birmingham-association",
+    "printedName": "Jope",
+    "place": "Birmingham Association",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-h-jope",
+      "official-jope",
+      "official-jope-wednesbury",
+      "official-w-h-jope",
+      "official-w-h-jope-wednesbury"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-jope-wednesbury",
+    "printedName": "Jope",
+    "place": "Wednesbury",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-h-jope",
+      "official-jope",
+      "official-jope-birmingham-association",
+      "official-w-h-jope",
+      "official-w-h-jope-wednesbury"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-jope-wh",
+    "printedName": "Jope (wh)",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-kearsley-j",
+    "printedName": "Kearsley (j)",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-kersley",
+    "printedName": "Kersley",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-lewis-blackburn",
+    "printedName": "Lewis",
+    "place": "Blackburn",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-lewis",
+      "official-j-lewis-blackburn",
+      "official-john-lewis-blackburn"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-lockett",
+    "printedName": "Lockett",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-lockett-secretary-of-the-league",
+      "official-lockett-stoke"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-lockett-secretary-of-the-league",
+    "printedName": "Lockett",
+    "place": "secretary of the League",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-lockett",
+      "official-lockett-stoke"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-lockett-stoke",
+    "printedName": "Lockett",
+    "place": "Stoke",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-lockett",
+      "official-lockett-secretary-of-the-league"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html",
+      "https://www.bluecorrespondent.co.uk/1891-92/december1891.html"
+    ]
+  },
+  {
+    "id": "official-lowles-derby",
+    "printedName": "Lowles",
+    "place": "Derby",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-lythgoe",
+    "printedName": "Lythgoe",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-m-earlam-northwich",
+    "printedName": "M. Earlam",
+    "place": "Northwich",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-m-p-betts",
+    "printedName": "M.P. Betts",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-m-p-betts-london"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-m-p-betts-london",
+    "printedName": "M. P. Betts",
+    "place": "London",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-m-p-betts"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-m-roberts-derby",
+    "printedName": "M. Roberts",
+    "place": "Derby",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-roberts",
+      "official-roberts-chester",
+      "official-roberts-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-mcintyre-manchester",
+    "printedName": "McIntyre",
+    "place": "Manchester",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-mcintyre-manchester"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/february1889.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-moon-wednesbury-old-athletic",
+    "printedName": "Moon",
+    "place": "Wednesbury Old Athletic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-n-j-ross",
+    "printedName": "N. J. Ross",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-norris",
+    "printedName": "Norris",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-f-t-norris",
+      "official-f-t-norris-bolton",
+      "official-fitzroy-norris",
+      "official-fitzroy-norris-bolton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-oldham-o",
+    "printedName": "Oldham (o)",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-ormerod",
+    "printedName": "Ormerod",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-ormerod-accrington",
+      "official-s-ormerod",
+      "official-sam-ormerod"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  },
+  {
+    "id": "official-ormerod-accrington",
+    "printedName": "Ormerod",
+    "place": "Accrington",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-ormerod",
+      "official-s-ormerod",
+      "official-sam-ormerod"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-parkinson",
+    "printedName": "Parkinson",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-r-stockton",
+    "printedName": "R Stockton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-stockton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-ramsey-g",
+    "printedName": "Ramsey (g)",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-richardson",
+    "printedName": "Richardson",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-roberts",
+    "printedName": "Roberts",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-m-roberts-derby",
+      "official-roberts-chester",
+      "official-roberts-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/april1890.html"
+    ]
+  },
+  {
+    "id": "official-roberts-chester",
+    "printedName": "Roberts",
+    "place": "Chester",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-m-roberts-derby",
+      "official-roberts",
+      "official-roberts-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-roberts-derby",
+    "printedName": "Roberts",
+    "place": "Derby",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-m-roberts-derby",
+      "official-roberts",
+      "official-roberts-chester"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-rogers-bootle",
+    "printedName": "Rogers",
+    "place": "Bootle",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  },
+  {
+    "id": "official-s-ormerod",
+    "printedName": "S. Ormerod",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-ormerod",
+      "official-ormerod-accrington",
+      "official-sam-ormerod"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-s-thomas",
+    "printedName": "S. Thomas",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-sam-ormerod",
+    "printedName": "Sam Ormerod",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-ormerod",
+      "official-ormerod-accrington",
+      "official-s-ormerod"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-shaw-w",
+    "printedName": "Shaw (w)",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-briscoe-w"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-stacey-sheffield",
+    "printedName": "Stacey",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-w-h-stacey-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+    ]
+  },
+  {
+    "id": "official-stocklaw",
+    "printedName": "Stocklaw",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-stockton",
+    "printedName": "Stockton",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-r-stockton"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-sudell",
+    "printedName": "Sudell",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-t-a-tomlinson",
+    "printedName": "T.A. Tomlinson",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-tomlinson",
+      "official-j-tomlinson-sheffield",
+      "official-tomlinson-derby"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-t-armitt-leek",
+    "printedName": "T. Armitt",
+    "place": "Leek",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-armitt",
+      "official-armitt-leek"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-t-gunning-london",
+    "printedName": "T. Gunning",
+    "place": "London",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-t-helme-famworth",
+    "printedName": "T. Helme",
+    "place": "Famworth",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-helme",
+      "official-t-helme-farnworth"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-t-helme-farnworth",
+    "printedName": "T. Helme",
+    "place": "Farnworth",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-helme",
+      "official-t-helme-famworth"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-tomlinson-derby",
+    "printedName": "Tomlinson",
+    "place": "Derby",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-j-tomlinson",
+      "official-j-tomlinson-sheffield",
+      "official-t-a-tomlinson"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-torniston",
+    "printedName": "Torniston",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-w-chatterton",
+    "printedName": "W Chatterton",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-w-f-beardshaw",
+    "printedName": "W.F. Beardshaw",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope",
+    "printedName": "W.H.Jope",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-h-jope",
+      "official-jope",
+      "official-jope-birmingham-association",
+      "official-jope-wednesbury",
+      "official-w-h-jope-wednesbury"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope-wednesbury",
+    "printedName": "W. H. Jope",
+    "place": "Wednesbury",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-h-jope",
+      "official-jope",
+      "official-jope-birmingham-association",
+      "official-jope-wednesbury",
+      "official-w-h-jope"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-w-h-proctor-nottingham",
+    "printedName": "W. H. Proctor",
+    "place": "Nottingham",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-w-h-stacey-sheffield",
+    "printedName": "W.H. Stacey",
+    "place": "Sheffield",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-stacey-sheffield"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html",
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+    ]
+  },
+  {
+    "id": "official-w-madon",
+    "printedName": "W. Madon",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-w-orridge",
+    "printedName": "W.Orridge",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-w-sugg",
+    "printedName": "W. Sugg",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-frank-sugg",
+      "official-walter-sugg"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-walter-sugg",
+    "printedName": "Walter Sugg",
+    "confidence": "unverified",
+    "sameSurnamePrinted": [
+      "official-frank-sugg",
+      "official-w-sugg"
+    ],
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-widdoson-notts-forest",
+    "printedName": "Widdoson",
+    "place": "Notts Forest",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  }
+]

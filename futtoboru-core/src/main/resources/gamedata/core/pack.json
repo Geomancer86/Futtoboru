@@ -59,6 +59,8 @@
     "languages.json",
     "names.json",
     "occupations.json",
+    "official_seasons.json",
+    "officials.json",
     "people.json",
     "professions.json",
     "press/papers.json",

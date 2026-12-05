@@ -96,7 +96,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # DATA-INST founding institutions and patrons of clubs (DATA_MODEL.md "Institutions and club links")
          "institution", "club-link",
          # PLACE-01 (D61 F7): towns and cities with a population by year (DATA_MODEL.md "Places")
-         "place"]
+         "place",
+         # REF-02 (D68): real match officials, history only (DATA_MODEL.md "Match officials")
+         "match-official", "official-season"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -152,6 +154,9 @@ INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery",
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
+OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see check_official_season
+OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
+OFFICIAL_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
 PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
@@ -181,6 +186,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
+         "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
 SPECS = {
@@ -188,6 +194,20 @@ SPECS = {
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
                     "founded": ("int", False), "confidence": ("enum:confidence", True), "sources": ("strs", True),
                     "notes": ("str", False)},
+    # REF-02 (D68): a printed official (one man or name), and one row per official, season and role
+    "match_official": {"id": ("str", True), "printedName": ("str", True), "place": ("str", False),
+                       "person": ("ref:person", False), "personCandidate": ("str", False), "candidateNote": ("str", False),
+                       "sameSurnamePrinted": ("refs:match-official", False), "confidence": ("enum:confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
+    "official_season": {"id": ("str", True), "official": ("ref:match-official", True), "season": ("str", True),
+                        "role": ("enum:official_role", True), "association": ("str", False), "place": ("str", False),
+                        "matches": ("list:official_match", False), "confidence": ("enum:confidence", True),
+                        "sources": ("strs", True), "notes": ("str", False)},
+    "official_match": {"date": ("str", True), "competition": ("enum:official_competition", False),
+                       "competitionPrinted": ("str", False), "home": ("str", False), "away": ("str", False),
+                       "homePrinted": ("str", False), "awayPrinted": ("str", False), "eventId": ("str", False),
+                       "printedNote": ("str", False), "matchNote": ("str", False), "flags": ("strs", False),
+                       "printedRole": ("str", False), "source": ("str", False)},
     "club_link": {"id": ("str", True), "club": ("ref:club", True), "institution": ("ref:institution", False),
                   "person": ("ref:person", False), "relation": ("enum:link_relation", True), "from": ("str", True),
                   "until": ("str", False), "channels": ("enums:link_channel", True), "strength": ("int", True),
@@ -636,6 +656,7 @@ PACK_FILES = {
     "training/templates.json": ("training_template", "training-template"),
     "institutions.json": ("institution", "institution"), "club_links.json": ("club_link", "club-link"),
     "places.json": ("place", "place"),
+    "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -677,7 +698,7 @@ def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
                 rep.error(where, f"missing field `{k}`")
             continue
         check_value(rec[k], typ, f"{where}.{k}", rep, refs)
-    id_re = LINK_ID_RE if spec_name == "club_link" else ID_RE
+    id_re = LINK_ID_RE if spec_name in ("club_link", "official_season") else ID_RE
     if "id" in spec and isinstance(rec.get("id"), str) and not id_re.match(rec["id"]):
         rep.error(where, f"bad id `{rec['id']}` (lower-case slug like `preston-north-end`; mods: `author.slug`)")
     if spec_name in SOURCED:
@@ -707,6 +728,46 @@ def check_history_sourced(rec: dict, spec_name: str, where: str, rep: Report):
     a, b = rec.get("from"), rec.get("to")
     if is_int(a) and is_int(b) and a > b:
         rep.error(where, f"`from` {a} is after `to` {b}")
+
+
+def check_official_season(rec: dict, where: str, rep: Report):
+    """REF-02: the season is `yyyy-yy`; each match date falls inside it (1 Jul to 30 Jun). The role follows the era
+    event `ifab-1891-referee-linesmen` (read from era/events.json): `umpire` before its effective day, `linesman` from it;
+    a row that breaks it is a warning (a printed role the source disagrees with keeps `printedRole`)."""
+    season = rec.get("season")
+    if not isinstance(season, str):
+        return
+    if not OFFICIAL_SEASON_RE.match(season) or int(season[5:]) != (int(season[:4]) + 1) % 100:
+        rep.error(f"{where}.season", f"`{season}` is not a season like 1888-89")
+        return
+    start, role = int(season[:4]), rec.get("role")
+    change = official_era_change()
+    for i, m in enumerate(rec.get("matches") or []):
+        d = m.get("date") if isinstance(m, dict) else None
+        if not (isinstance(d, str) and LINK_DATE_RE.match(d) and len(d) == 10):
+            continue
+        if (int(d[:4]) if int(d[5:7]) >= 7 else int(d[:4]) - 1) != start:
+            rep.error(f"{where}.matches[{i}].date", f"{d} is outside the season {season}")
+        if change and ((role == "umpire" and d >= change) or (role == "linesman" and d < change))                 and not (isinstance(m, dict) and "era-role-mismatch" in (m.get("flags") or [])):
+            rep.warn(f"{where}.matches[{i}]", f"role `{role}` on {d} against the era change {change}")
+
+
+_OFFICIAL_ERA = []
+
+
+def official_era_change() -> str | None:
+    """The day referee and linesmen replaced referee and umpires (`ifab-1891-referee-linesmen`, era/events.json)."""
+    if not _OFFICIAL_ERA:
+        found = None
+        try:
+            for ev in json.loads((REPO_ROOT / "futtoboru-core/src/main/resources/gamedata/core/era/events.json")
+                                 .read_text(encoding="utf-8")):
+                if ev.get("id") == "ifab-1891-referee-linesmen":
+                    found = str(ev.get("effective"))[:10]
+        except (OSError, ValueError, AttributeError):
+            pass
+        _OFFICIAL_ERA.append(found)
+    return _OFFICIAL_ERA[0]
 
 
 def check_club_link(rec: dict, where: str, rep: Report):
@@ -836,8 +897,11 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
     elif spec_name == "place":
         check_place(rec, where, rep)
-    elif spec_name == "institution":
+    elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
+    elif spec_name == "official_season":
+        check_link_sources(rec, where, rep)
+        check_official_season(rec, where, rep)
     elif spec_name == "club_link":
         check_club_link(rec, where, rep)
     elif spec_name == "calendar_cup":

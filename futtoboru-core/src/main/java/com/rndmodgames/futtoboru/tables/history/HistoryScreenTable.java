@@ -14,6 +14,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryEntry;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
+import com.rndmodgames.futtoboru.history.OfficialsHistory;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.season.MeetingReport;
@@ -135,7 +136,21 @@ public class HistoryScreenTable extends VisTable {
             heading(selected.season + " " + selected.competition + " - "
                     + t(selected.cup ? "history_results" : "history_final_table") + " (" + sourceLabel(selected) + ")");
             content.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
+            addOfficials(selected.season);
         }
+    }
+
+    /** REF-02 (D68): the real officials of the selected season as the papers printed them, read-only history (D17). */
+    private void addOfficials(String season) {
+        List<OfficialsHistory> rows = OfficialsHistory.of(game.getSession().database().getGameData(), season);
+        if (rows.isEmpty()) {
+            return;
+        }
+        content.addSeparator().pad(UiTheme.space("xs")).row();
+        heading(LanguageModLoader.format("off_title", season));
+        content.add(prose(t("off_note"), "text.secondary")).left().width(UiTheme.size("text.wrap"))
+                .padLeft(UiTheme.space("xs")).row();
+        content.add(OfficialsView.list(rows, false)).left().pad(UiTheme.space("xs")).row();
     }
 
     /** LG-1892g: the annual meetings this game held (ballot one, and ballot two for the Second Division) and the test matches. */
