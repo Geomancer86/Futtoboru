@@ -40,8 +40,8 @@ class GameDataTests {
         assertEquals(List.of("core", "season-1889-90", "season-1892-93", "season-1893-94", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1893"),
                 data.getPacks()); // START-89, PACK-92, PACK-98, PACK-05, PACK-19
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
-        // + PACK-89: 8 league-less Scottish clubs of 1890-91 not in a season pack (11 more are pack records)
-        assertEquals(54, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
+        // + PACK-89: the 19 league-less Scottish clubs of 1890-91 (11 moved in from the season packs, numbers kept)
+        assertEquals(65, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",
                 "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven",
                 // PACK-89: the league-less Scottish clubs enter that day too
@@ -51,8 +51,8 @@ class GameDataTests {
         // + REF-02: Marindin, Clegg and Hughes, men of the match-officials list;
         // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
         // + SCO-1890's staged Scots and generated fillers (206)
-        // + PACK-89: 24 staged Scots and 148 generated fillers of the league-less clubs (926)
-        assertEquals(926, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
+        // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
+        assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(13, data.all(GameData.POOL_REGION).size());
         assertEquals(46, data.records("squad", "1888-89").size());
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
