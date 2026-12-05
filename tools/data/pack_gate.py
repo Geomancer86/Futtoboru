@@ -74,7 +74,19 @@ def _norm(d) -> str:
 
 def window(season: str) -> tuple[str, str]:
     y = int(season[:4])
+    if len(season) == 4:  # calendar-year season (Argentina, D43): every month in the year
+        return f"{y}-01-01", f"{y}-12-31"
     return f"{y}-07-01", f"{y + 1}-06-30"
+
+
+def calendar_seasons(staging: Path = STAGING) -> list[str]:
+    """Staged calendar-year seasons (YYYY folders whose season.json has an inverted countryCalendars entry)."""
+    out = []
+    for d in sorted((staging / "seasons").glob("[12][0-9][0-9][0-9]")):
+        sj = _json(d / "season.json", {})
+        if isinstance(sj, dict) and any(isinstance(c, dict) and c.get("inverted") for c in sj.get("countryCalendars") or []):
+            out.append(d.name)
+    return out
 
 
 def _rows(path: Path) -> list:
@@ -359,10 +371,10 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.all:
         seasons = pack_ready.SEASONS
-    elif a.season in pack_ready.SEASONS:
+    elif a.season in pack_ready.SEASONS or a.season in calendar_seasons(a.staging):
         seasons = [a.season]
     else:
-        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]} or --all")
+        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged calendar-year season, or --all")
     results = [evaluate(s, a.staging, a.core_root) for s in seasons]
     if a.json:
         print(json.dumps(results if a.all else results[0], indent=2))

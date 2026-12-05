@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1899,1,belgrano-athletic-club,6,5,1,0,10,2,11,"champion; RSSSF prints a second table with GF 8 (Belgrano) instead of 10 and Lanus GA 3 instead of 5, no explanation; this file keeps the first version as printed, neither chosen",SRC:https://www.rsssf.org/tablesa/arg1899.html
+1899,2,lobos-athletic-club,6,4,1,1,4,2,9,,SRC:https://www.rsssf.org/tablesa/arg1899.html
+1899,3,lomas-athletic,6,1,1,4,2,8,3,,SRC:https://www.rsssf.org/tablesa/arg1899.html
+1899,4,lanus-athletic-club,6,0,1,5,1,5,1,"see Belgrano note: second RSSSF table prints GA 3, first prints 5",SRC:https://www.rsssf.org/tablesa/arg1899.html

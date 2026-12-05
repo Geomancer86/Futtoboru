@@ -81829,5 +81829,15 @@
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup"
     ],
     "notes": "R-592: Waterford Celtic, as printed in the CSV sources (rows: FAI Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "founded": 1896,
+    "country": "argentina",
+    "id": "belgrano-athletic-club-b",
+    "name": "Belgrano Athletic \"B\"",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "R-806 / PM 2026-12-05: the second team of Belgrano Athletic, which RSSSF prints as a member of the 1897 Argentine league (12 matches). Separate id because it has its own table row."
   }
 ]

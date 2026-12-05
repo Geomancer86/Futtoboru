@@ -30,6 +30,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 public final class HistoryProvider {
 
     private static final Pattern SEASON = Pattern.compile("(\\d{4})-(\\d{2})");
+    /** PACK-AR93: a calendar-year season's edition name carries its year alone ("1893 Argentine ... League") */
+    private static final Pattern YEAR = Pattern.compile("\\b(\\d{4})\\b(?!-)");
 
     private HistoryProvider() {
     }
@@ -52,7 +54,8 @@ public final class HistoryProvider {
             }
             return null;
         };
-        List<HistoryEntry> out = build(data, game.getGameStartDate(), leagues, game.getAllCups(), clubName);
+        List<HistoryEntry> out = build(data, game.getGameStartDate(), game.getGameDate(), leagues, game.getAllCups(),
+                clubName);
         // CARRY-89b: a season carried from a save sits in the league competition (the new season's League is founded
         // later or holds only its own edition): its final table is history too, once
         java.util.Set<Object> shown = new java.util.HashSet<>();
@@ -113,10 +116,21 @@ public final class HistoryProvider {
      */
     public static List<HistoryEntry> build(GameData data, LocalDateTime gameStart, List<League> leagues,
             List<Competition> cups, Function<Long, String> clubName) {
+        return build(data, gameStart, gameStart, leagues, cups, clubName);
+    }
+
+    /**
+     * PACK-AR93: the same on the career's current date {@code today}: a reference season is history only once it has
+     * ended on that date ({@link #seasonOver}), so another country's season still running beside the career (Argentina
+     * 1893 in an English 1893-94 career started on 1 April 1893) is not shown as finished.
+     */
+    public static List<HistoryEntry> build(GameData data, LocalDateTime gameStart, LocalDateTime today,
+            List<League> leagues, List<Competition> cups, Function<Long, String> clubName) {
         List<HistoryEntry> out = new ArrayList<>();
         if (data != null) {
             for (String season : ReferenceResults.seasonsWithResults(data)) {
-                if (isBeforeStart(ReferenceResults.startDate(data, season), gameStart)) {
+                if (isBeforeStart(ReferenceResults.startDate(data, season), gameStart)
+                        && seasonOver(season, today != null ? today : gameStart)) {
                     out.addAll(ReferenceResults.entries(data, season));
                 }
             }
@@ -157,6 +171,27 @@ public final class HistoryProvider {
         return out;
     }
 
+    /**
+     * PACK-AR93: true when the reference season {@code season} has ended on {@code today}: a calendar-year season
+     * ("1893") at the end of its year (1 January 1894), a split season ("1892-93") at the game's season turn of its
+     * second year (1 April 1893, the day an English start season begins). Null today = over (no date to judge by).
+     */
+    static boolean seasonOver(String season, LocalDateTime today) {
+        if (season == null || today == null) {
+            return true;
+        }
+        Matcher split = SEASON.matcher(season);
+        java.time.LocalDate end;
+        if (split.lookingAt()) {
+            end = java.time.LocalDate.of(Integer.parseInt(split.group(1)) + 1, java.time.Month.APRIL, 1);
+        } else if (season.matches("\\d{4}")) {
+            end = java.time.LocalDate.of(Integer.parseInt(season) + 1, java.time.Month.JANUARY, 1);
+        } else {
+            return true;
+        }
+        return !today.toLocalDate().isBefore(end);
+    }
+
     static boolean isBeforeStart(String seasonStart, LocalDateTime gameStart) {
         if (seasonStart == null || gameStart == null) {
             return false;
@@ -189,6 +224,10 @@ public final class HistoryProvider {
         if (m != null && m.find()) {
             return m.group();
         }
+        Matcher year = ed.getName() != null ? YEAR.matcher(ed.getName()) : null;
+        if (year != null && year.find()) {
+            return year.group(1); // PACK-AR93: a calendar-year season ("1893")
+        }
         int y = startYear(ed);
         return com.rndmodgames.futtoboru.data.Season.label(y);
     }
@@ -197,6 +236,10 @@ public final class HistoryProvider {
         Matcher m = ed.getName() != null ? SEASON.matcher(ed.getName()) : null;
         if (m != null && m.find()) {
             return Integer.parseInt(m.group(1));
+        }
+        Matcher year = ed.getName() != null ? YEAR.matcher(ed.getName()) : null;
+        if (year != null && year.find()) {
+            return Integer.parseInt(year.group(1));
         }
         return ed.getStartDate() != null ? ed.getStartDate().getYear() : 0;
     }

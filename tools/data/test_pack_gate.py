@@ -70,6 +70,22 @@ def test_town_present_matches_prefix():
     assert not pack_gate.town_present("bolton-wanderers", "Bolton Wanderers", places)
 
 
+def test_calendar_year_season_window_and_listing(tmp_path):
+    """PACKS_ROADMAP item 3: an Argentine calendar-year season is gated Jan-Dec and listed when its season.json is inverted."""
+    assert pack_gate.window("1893") == ("1893-01-01", "1893-12-31")
+    assert pack_gate.window("1892-93") == ("1892-07-01", "1893-06-30")
+    staging = tmp_path / "staging"
+    _w(staging / "seasons" / "1893" / "season.json", {"id": "1893", "countryCalendars": [{"country": "argentina", "inverted": True}]})
+    _w(staging / "seasons" / "1894" / "season.json", {"id": "1894"})
+    assert pack_gate.calendar_seasons(staging) == ["1893"]
+
+
+def test_argentine_division_files():
+    import pack_ready
+    sj = {"editions": [{"competition": "argentine-primera-division"}]}
+    assert pack_ready.divisions_of("1893", sj) == [("argentine-primera-division", "_argentina")]
+
+
 def test_measure_on_fixture(tmp_path):
     staging, core_root = _fixture(tmp_path)
     m = pack_gate.measure(SEASON, staging, core_root)

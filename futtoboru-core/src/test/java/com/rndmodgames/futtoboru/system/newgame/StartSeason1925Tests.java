@@ -119,7 +119,7 @@ class StartSeason1925Tests extends BaseTest {
 
     @Test
     void newGameOffers1925() {
-        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", SEASON),
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", SEASON, "1893"),
                 startable);
         assertEquals(LocalDateTime.of(1925, 4, 1, 4, 0), gameStart);
     }

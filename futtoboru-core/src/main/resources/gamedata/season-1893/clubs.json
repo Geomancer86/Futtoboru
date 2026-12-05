@@ -1,0 +1,105 @@
+[
+  {
+    "id": "buenos-aires-and-rosario-railway",
+    "name": "Buenos Aires and Rosario Railway",
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
+    ],
+    "notes": "Railway company side (Buenos Aires and Rosario Railway A.C.); 1891 league third, 1893 fifth (retired from the third round), withdrew early in 1894. Merged with St. Lawrence Club on 17 August 1896 to form Belgrano Athletic. Founding year not sourced."
+  },
+  {
+    "id": "buenos-aires-english-high-school",
+    "name": "Buenos Aires English High School",
+    "fullName": "Buenos Aires English High School Athletic",
+    "founded": 1884,
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin64.pdf"
+    ],
+    "notes": "Club (Buenos Aires English Athletic Club) founded 3 Oct 1898; kit white shirt with red stripes (horizontal, vertical from 1901); school at Montes de Oca 21 Barracas 1886-96, Av. Santa Fe 3592 Palermo 1896-1906, a Coghlan site bought for sport after 1898 (CIHF Alumni piece, es Alumni article). Six Lobos men (Armando Coste, Walter Buchanan, Guillermo and Heriberto Jordan, Juan McKechnie) returned to English High in 1900 after the league barred Lobos (30 km rule). | R-51 grounds: Alumni grounds: alumni-sociedad-sportiva-ground (until 18 Aug 1907), alumni-banco-nacion-field (1909-11); from Aug 1907 mostly the Ferro Carril Oeste field (not staged). Finals were also played at Lomas Athletic, Quilmes A.C. and the Sociedad Hípica Argentina grounds.",
+    "nameHistory": [
+      {
+        "name": "English High School Athletic Club",
+        "from": 1898,
+        "to": 1900,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+          "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+        ]
+      },
+      {
+        "name": "Alumni Athletic Club",
+        "from": 1901,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flores-athletic",
+    "name": "Flores Athletic",
+    "fullName": "Flores Athletic Club",
+    "founded": 1893,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://es.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "R-42 (es Wikipedia): founded 1892-93 as a cricket and polo club, later football and rugby; white and black; Primera 1893-1897 and 1903 (promoted by the AAFL, scored in few matches, forfeited points three times; debut lost 5-1 to Quilmes on 26 Apr, last match 10-1 to Lomas on 9 Aug; relegated two categories); dissolved about 1907 after selling part of the facilities to Ferro Carril Oeste for 700 pesos. The 1903 XI of the Alumni title clincher (5 Jul 1903, 0-10) is staged in seasons/1903."
+  },
+  {
+    "id": "lomas-athletic",
+    "name": "Lomas Athletic",
+    "fullName": "Lomas Athletic Club",
+    "founded": 1891,
+    "country": "argentina",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Lomas Academy Athletic Club",
+        "from": 1891,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Colours: blue and white jersey in the first league years, then green, gold and red (adopted 1897 per en footnote). Ground: two fields in 1891 (cricket and tennis; rugby), a field two blocks from the station in 1892, land at Arenales and Alberti from 1897 (en article). | R-51 grounds: ground id lomas-athletic-field; the es page names only the later calle Arenales headquarters and a Longchamps field, nothing for 1891-1914."
+  },
+  {
+    "id": "quilmes-club",
+    "name": "Quilmes Club",
+    "fullName": "Quilmes Club",
+    "founded": 1892,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Formed Sep 1892 by the merger of Rover's Polo Club and Quilmes Athletic Club (CIHF bulletin 41); colours dark blue and orange; secretary A. M. Hudson; member of the 1893 league (third); wound up in July 1894 (liquidators Pembroke Jones, Bailey and Mac Kill). Staged ground not known: a new field by the railway station from Oct 1893."
+  }
+]

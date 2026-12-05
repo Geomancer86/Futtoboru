@@ -216,3 +216,66 @@ def test_the_minimum_squad_comes_from_the_contract_bands():
     assert bsp.minimum_squad(bands, "a", True) == 16
     assert bsp.minimum_squad(bands, "a", False) == 12
     assert bsp.minimum_squad(bands, "x", False) == 13
+
+
+def test_the_argentina_1893_pack_is_a_calendar_year_start_with_five_elevens():
+    """PACK-AR93: season-1893 is a calendar-year start season (Argentina): its five league clubs field eleven (Railway's
+    whole squad and ground generated, D65/D67), the league opens on the country calendar (on or after Sunday 23 April,
+    rollover 1 January), the 1893 real results ride along without the two annulled fixtures, and no free agents."""
+    pack = validate.DEFAULT_ROOT / "season-1893"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1893"] and manifest["seasons"] == ["1893"]
+    rec = json.loads((pack / "seasons/1893/season.json").read_text(encoding="utf-8"))
+    assert rec["name"] == "Argentina 1893" and "freeAgents" not in rec
+    cal = rec["countryCalendars"][0]
+    assert cal["inverted"] and cal["rollover"] == "01-01" and cal["league"]["founding"] == "02-21"
+    assert bsp.opening_day(rec, datetime.date(1893, 1, 1)) == datetime.date(1893, 4, 23)
+    league = bsp.league_clubs(rec, {"argentine-primera-division": {"type": "LEAGUE"}})
+    assert league == {"lomas-athletic", "flores-athletic", "quilmes-club", "buenos-aires-english-high-school",
+                      "buenos-aires-and-rosario-railway"}
+    squads = json.loads((pack / "seasons/1893/squads.json").read_text(encoding="utf-8"))
+    on = bsp.registered(squads, datetime.date(1893, 1, 1))
+    assert set(on) == league and all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items()}
+    grounds = {g["id"]: g for g in json.loads((pack / "grounds.json").read_text(encoding="utf-8"))}
+    railway = next(sq for sq in squads if sq["club"] == "buenos-aires-and-rosario-railway")
+    assert railway["ground"] == "buenos-aires-and-rosario-railway-ground"
+    assert all(isinstance(grounds[sq["ground"]]["capacity"], int) for sq in squads)
+    results = json.loads((pack / "seasons/1893/results.json").read_text(encoding="utf-8"))
+    assert len(results) == 20 and {r["edition"] for r in results} == {"argentine-primera-division-1893"}
+    assert sum(1 for r in results if r.get("walkover")) == 1  # Quilmes v English High School, 25 Aug
+
+
+def test_calendar_year_helpers():
+    """PACK-AR93: a calendar-year season ends on 31 December; an English one on 30 June of its second year."""
+    assert bsp.is_calendar("1893") and not bsp.is_calendar("1893-94")
+    assert bsp.season_end("1893") == "1893-12-31" and bsp.season_end("1893-94") == "1894-06-30"
+    eng = {"id": "1893-94", "editions": [{"competition": "football-league", "participants": ["a"]},
+                                         {"competition": "other-league", "participants": ["b"]}]}
+    assert bsp.league_clubs(eng, {"other-league": {"type": "LEAGUE"}}) == {"a"}  # English packs keep their rule
+
+
+def test_a_generated_ground_is_labelled_and_counted_as_generated():
+    """PACK-AR93: a club no source places anywhere gets a generated ground; its squad row's note marks it generated."""
+    import gen_fill
+    g = gen_fill.generated_ground("x-club", "X Club", ["https://example.org/x"])
+    assert g["id"] == "x-club-ground" and gen_fill.GROUND_GEN_NOTE in g["notes"] and "capacity" not in g
+    assert gen_fill.ground_generated({"notes": "a " + gen_fill.GROUND_GEN_NOTE})
+    assert not gen_fill.ground_generated({"notes": "printed ground"})
+
+
+def test_a_start_pack_takes_a_free_block_never_the_mods_one():
+    """PACK-AR93: 100 000 blocks from 800 000 down while one is free (never 100 000-199 999, the mods' block), then
+    10 000 blocks from 90 000 down in the country area cut from core's old range."""
+    core = (1, 49_999)
+    english = [(k * 100_000, k * 100_000 + 99_999) for k in range(2, 9)]
+    assert bsp.number_block([core]) == (800_000, 100_000)
+    assert bsp.number_block([core] + english[1:]) == (200_000, 100_000)
+    assert bsp.number_block([core] + english) == (90_000, 10_000)
+    assert bsp.number_block([core] + english + [(90_000, 99_999)]) == (80_000, 10_000)
+    shipped = {}
+    for p in validate.DEFAULT_ROOT.iterdir():
+        reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
+        if reg:
+            shipped[p.name] = tuple(reg["range"])
+    assert shipped["season-1893"] == (90_000, 99_999) and shipped["core"] == core
+    assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"

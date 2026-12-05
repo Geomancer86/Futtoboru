@@ -27836,5 +27836,13 @@
       "https://en.wikipedia.org/wiki/Southend_Stadium"
     ],
     "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified."
+  },
+  {
+    "id": "buenos-aires-and-rosario-railway-ground",
+    "name": "Buenos Aires and Rosario Railway ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground for buenos-aires-and-rosario-railway (placeholder, D30): no source names where the club played; a start-season club needs a ground to host its matches. Replace when research finds it."
   }
 ]

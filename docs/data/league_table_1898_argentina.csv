@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1898,1,lomas-athletic,12,8,4,0,20,4,20,"champions after playoff (2-1, 11 Sep)",SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,2,lobos-athletic-club,12,9,2,1,21,6,20,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,3,belgrano-athletic-club,12,8,1,3,24,10,17,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,4,lanus-athletic-club,12,6,1,5,29,12,13,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,5,united-banks,12,4,2,6,16,20,10,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,6,palermo-athletic-club,12,2,0,10,10,47,4,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898,7,banfield-athletic-club,12,0,0,12,3,24,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html

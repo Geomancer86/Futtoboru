@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1896-05-10,flores-athletic,retiro-athletic-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-05-10,lomas-athletic,belgrano-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-05-17,belgrano-athletic-club,retiro-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-05-25,lomas-academy,lomas-athletic,1,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-05-25,flores-athletic,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-05-31,retiro-athletic-club,lomas-athletic,1,5,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-04,flores-athletic,lomas-academy,4,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-13,retiro-athletic-club,lomas-academy,1,2,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-21,flores-athletic,lomas-athletic,4,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-24,lomas-academy,belgrano-athletic-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-29,retiro-athletic-club,flores-athletic,0,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-06-29,lomas-athletic,lomas-academy,0,2,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-07-09,lomas-academy,flores-athletic,2,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html;at Lomas Athletic
+1896-07-11,lomas-academy,retiro-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-07-13,belgrano-athletic-club,lomas-athletic,2,2,,"SRC:https://www.rsssf.org/tablesa/arg1896.html;round 12 date printed ""[Jul 13?]""; at Belgrano Polo Ground; RSSSF notes 1-1 in one source (Iwa) vs 2-2 in Buenos Aires Herald"
+1896-07-26,belgrano-athletic-club,flores-athletic,0,2,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-08-09,lomas-athletic,retiro-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-08-02,retiro-athletic-club,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-08-15,belgrano-athletic-club,lomas-academy,3,0,,SRC:https://www.rsssf.org/tablesa/arg1896.html
+1896-07-05,lomas-athletic,flores-athletic,2,1,,"SRC:https://www.rsssf.org/tablesa/arg1896.html;round 16 dated 5 Jul, out of sequence (RSSSF)"

@@ -100,6 +100,9 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     """(competition, file suffix) per League of a season: from the season.json editions, else the fallback dict."""
     comps = {e.get("competition") for e in (sj or {}).get("editions") or [] if isinstance(e, dict)}
+    if "argentine-primera-division" in comps:
+        # PACKS_ROADMAP item 3 (Argentina 1893, D43): calendar-year seasons, files results_<YYYY>_argentina.csv
+        return [("argentine-primera-division", "_argentina")]
     if "football-league-second" in comps:
         # R-571: the Third Division(s) of 1920-21 and later are Leagues of their own, each with its reference files
         thirds = [(c, x) for c, x in THIRDS if c in comps]
@@ -164,7 +167,9 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
         table_rows += [r for r in _csv(f) if r.get("season") == season]
     members = [r["club_id"] for r in sorted(table_rows, key=lambda r: _int(r.get("pos")) or 0)]
     out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
-           "table_rows": len(table_rows), "mismatches": [], "exception_notes": []}
+           "table_rows": len(table_rows), "mismatches": [], "exception_notes": [],
+           "table_rows_data": table_rows,
+           "void_rows": sum(1 for r in results if any(w in (r.get("source") or "").lower() for w in ("annulled", "void")))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)
@@ -276,7 +281,14 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             blockers.append(f"{d['label']}: {d['results_file']} missing or empty")
         else:
             n = len(d["members"])
-            if n and d["results"] != n * (n - 1):
+            if d["label"] == "argentine-primera-division":
+                # Argentina 1893 (roadmap item 3): no fixed round robin (triple rounds, withdrawals, a scratched round);
+                # the printed table's games played set the count; annulled/void rows are not matches
+                played = sum(_int(r.get("played")) or 0 for r in d.get("table_rows_data") or [])
+                counted = d["results"] - d.get("void_rows", 0)
+                if played and counted != played // 2:
+                    blockers.append(f"{d['label']}: {counted} counted results, the printed table has {played // 2}")
+            elif n and d["results"] != n * (n - 1):
                 blockers.append(f"{d['label']}: {d['results']} results, {n} clubs play {n * (n - 1)}")
         if d["mismatches"]:
             blockers.append(f"{d['label']}: results do not reproduce the table ({len(d['mismatches'])} clubs, "
@@ -303,16 +315,20 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
     if sj is None:
         blockers.append("no season.json (staging or core)")
     else:
-        if not isinstance(sj.get("calendar"), dict):
+        cal_year = any(isinstance(c, dict) and c.get("inverted") for c in sj.get("countryCalendars") or [])
+        if cal_year:  # Argentina (D43): calendar from countryCalendars; no FA Cup in that country
+            if not any(isinstance(c, dict) and (c.get("league") or {}).get("opens") for c in sj.get("countryCalendars") or []):
+                blockers.append("countryCalendars has no `league` opens/closes")
+        elif not isinstance(sj.get("calendar"), dict):
             blockers.append("season.json has no `calendar`")
         else:
             lg = sj["calendar"].get("league") or {}
             if not lg:
                 blockers.append("calendar has no `league` opens/closes")
         cup = next((e for e in sj.get("editions") or [] if e.get("competition") == FA_CUP), None)
-        if cup is None:
+        if cup is None and not cal_year:
             blockers.append("no fa-cup edition")
-        elif not isinstance(cup.get("format"), dict):
+        elif cup is not None and not isinstance(cup.get("format"), dict):
             blockers.append("fa-cup edition has no `format` (qualifying rounds, proper clubs, exemption)")
         eds = {e.get("competition"): e for e in sj.get("editions") or [] if isinstance(e, dict)}
         for comp, _s in divs:

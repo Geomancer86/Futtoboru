@@ -208,5 +208,97 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1893",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "quilmes-club",
+      "buenos-aires-english-high-school"
+    ],
+    "reason": "The printed table counts the 25 Aug 1893 Quilmes v English High School walkover (no score printed; EHS did not show on 30 Jul) as a played match: Quilmes 3 wins, EHS 5 losses, 8 played each. results_1893_argentina.csv keeps the walkover row without goals, so the computed table is one game short for both clubs. The walkover winner is implied by the printed table, not stated.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1894",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "lomas-athletic",
+      "rosario-athletic-club",
+      "flores-athletic",
+      "lobos-athletic-club",
+      "st-andrews-athletic-ar",
+      "retiro-athletic-club"
+    ],
+    "reason": "RSSSF prints four 1894 results without a score (Retiro-Lomas 6 May, Rosario-Retiro 29 Jun, Rosario-St Andrew's 22 Jul: winner printed, score \"not found\"; Lobos v Flores 8 Sep walkover to Lobos). results_1894_argentina.csv keeps them without goals, so the computed table lacks those wins/losses; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. Buenos Aires and Rosario Railway took part but its matches were annulled and the printed table omits it. en Wikipedia's uncited table (Rosario 6-2-2, Flores 6-0-4, Lobos 3-3-4) is not adopted.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1894.html"
+    ]
+  },
+  {
+    "season": "1895",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "lomas-athletic",
+      "lomas-academy",
+      "buenos-aires-english-high-school",
+      "retiro-athletic-club",
+      "quilmes-rovers"
+    ],
+    "reason": "RSSSF prints seven 1895 results without a score (Retiro w-l English High School 25 May; Lomas Academicals w-l English High School 8 Jun; English High School w-l Retiro 15 Jun; Retiro l-w Lomas Academicals 13 Jul; English High School d-d Lomas Academicals 20 Jul; Quilmes Rovers d-d Lomas Athletic 27 Jul; Lomas Academicals w-l Quilmes Rovers 15 Aug) and one walkover (English High School did not show, Lomas Athletic awarded 30 Aug). results_1895_argentina.csv keeps them without goals, so the computed W/D/L of every club except Flores lacks those; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed (provisional ~) table. One scored result (Quilmes Rovers 3-1 Flores) has no single date (printed 'Jun 29 to Aug 30'); its date is blank.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1895.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1897",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "lomas-athletic",
+      "lanus-athletic-club"
+    ],
+    "reason": "The three championship playoff matches (8, 12, 19 Sep: 1-1, 0-0, 1-0 Lomas) are rows in results_1897_argentina.csv but not in the printed league table; excluding them the 42 league rows equal the printed table for every club. Belgrano B has no club id in season.json: its rows use the placeholder id belgrano-b-UNMAPPED (see RESEARCH.md).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1898",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "lomas-athletic",
+      "lobos-athletic-club",
+      "belgrano-athletic-club",
+      "united-banks",
+      "palermo-athletic-club",
+      "banfield-athletic-club"
+    ],
+    "reason": "RSSSF prints two Banfield fixtures as not played (Belgrano 25 May, Lomas 19 Jun: wp-lp to the opponent) and four awarded matches after 3 Jul (Banfield lost to Belgrano, Lobos, Palermo, United Banks), all without score or date; the rows keep no goals, so those W/L are missing from the computed table (Banfield 0-0-6 computed vs 0-0-12 printed; with them added every club equals the printed W-D-L, GF/GA of scored rows equal the printed table). The playoff of 28 Aug (1-0 Lomas, annulled/void, no goals entered) and the replayed playoff of 11 Sep (2-1 Lomas) are rows but not in the printed table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1899",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "belgrano-athletic-club",
+      "lobos-athletic-club",
+      "lomas-athletic",
+      "lanus-athletic-club"
+    ],
+    "reason": "Three forfeits without a score (16 Jun Lobos awarded v Lanus; 6 Aug Lomas awarded v Lanus; 15 Aug Lomas v Lobos awarded to Lobos) are rows without goals; with them added every club equals the printed W-D-L. RSSSF prints two final tables with different goals: Belgrano GF 10 and Lanus GA 5 (first) versus 8 and 3 (second), no explanation; the scored rows equal the first table, and league_table_1899_argentina.csv keeps the first as printed, choosing neither.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1899.html"
+    ],
+    "kind": "conflict"
   }
 ]

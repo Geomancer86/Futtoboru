@@ -54,6 +54,21 @@
       "https://www.rsssf.org/tablesa/arg1893.html",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Condensed from the RSSSF page as read through the fetch tool; the individual match list (23 April to 25 August) is not copied here and the two sources print some scores differently (for example the Quilmes v English High School entry: walkover in both). Reference only (D17)."
+    "notes": "Condensed from the RSSSF page as read through the fetch tool; the individual match list (23 April to 25 August) is not copied here and the two sources print some scores differently (for example the Quilmes v English High School entry: walkover in both). Reference only (D17). Match list in incoming results_1893_argentina.csv (R-803). RSSSF: Quilmes v English High School not played 30 Jul (EHS did not show), then a walkover on 25 Aug; Flores v Lomas 16 Jul (1-2) and Quilmes v Flores 20 Aug annulled 25 Aug. en Wikipedia grid shows 20 fixtures with Quilmes v EHS as W.O. without a winner. Reference only (D17)."
+  },
+  {
+    "id": "history-lomas-athletic-1893-champions",
+    "kind": "other",
+    "date": "1893-08-25",
+    "clubs": [
+      "lomas-athletic"
+    ],
+    "summary": "Lomas Athletic wins the 1893 Argentine Association Football League: 8 played, 7 won, 1 drawn (2-2 v Quilmes), 26 goals for and 2 against, 15 points, unbeaten.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Champion marked in the RSSSF table and en Wikipedia. Date is that of the last RSSSF entry (the third round scratched), not a printed title date. Reference only (D17)."
   }
 ]
