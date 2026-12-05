@@ -118,6 +118,7 @@ public final class CommitteeManager {
             return;
         }
         SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
+        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff); // CAREER-12: retirements, succession
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null) {
@@ -155,7 +156,8 @@ public final class CommitteeManager {
                     }
                 }
             }
-            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() : 0)));
+            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day)
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }

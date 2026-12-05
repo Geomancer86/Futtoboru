@@ -99,6 +99,55 @@ public class Person implements Serializable {
     private String backgroundId;
     /** CAREER-04a: the skills he learns by doing (negotiating, administration, press, tactics) and their ledger; optional */
     private SecretaryCraft craft;
+    /** CAREER-12: the secretary he succeeded / who succeeded him (person ids); optional */
+    private Long predecessorId;
+    private Long successorId;
+    /** CAREER-12: the committee's goodwill a successful predecessor left him (confidence points, once); optional */
+    private Integer legacyTrust;
+    /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
+    private Integer retirementLetter;
+    /** CAREER-12: since when he has had no post (first seen); optional */
+    private LocalDateTime joblessSince;
+
+    public Long getPredecessorId() {
+        return predecessorId;
+    }
+
+    public void setPredecessorId(Long predecessorId) {
+        this.predecessorId = predecessorId;
+    }
+
+    public Long getSuccessorId() {
+        return successorId;
+    }
+
+    public void setSuccessorId(Long successorId) {
+        this.successorId = successorId;
+    }
+
+    public int getLegacyTrust() {
+        return legacyTrust != null ? legacyTrust : 0;
+    }
+
+    public void setLegacyTrust(Integer legacyTrust) {
+        this.legacyTrust = legacyTrust;
+    }
+
+    public int getRetirementLetter() {
+        return retirementLetter != null ? retirementLetter : 0;
+    }
+
+    public void setRetirementLetter(Integer retirementLetter) {
+        this.retirementLetter = retirementLetter;
+    }
+
+    public LocalDateTime getJoblessSince() {
+        return joblessSince;
+    }
+
+    public void setJoblessSince(LocalDateTime joblessSince) {
+        this.joblessSince = joblessSince;
+    }
 
     //
     public Person() {

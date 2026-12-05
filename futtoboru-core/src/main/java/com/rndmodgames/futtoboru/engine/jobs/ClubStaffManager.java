@@ -248,6 +248,7 @@ public class ClubStaffManager {
         List<Person> pool = new ArrayList<>();
         for (Person person : currentGame.getAllPersons()) {
             if (person != null && person != owner && person.getId() != null && person.getCurrentClubId() == null
+                    && !person.isRetired()
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
                     && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())

@@ -107,6 +107,15 @@ public class PersonDetailsScreenTable extends VisTable {
         // CAREER-04a: the skills he learns by doing, as words and stars (D46), with the last why lines
         add(craftCard(person)).colspan(2).left().top().growX().padBottom(gap);
         row();
+        // CAREER-12: retire, or the committee's men to follow him; the men before him
+        if (save != null && game instanceof Futtoboru) {
+            VisTable succession = SuccessionCard.of(save, person, ((Futtoboru) game).random(),
+                    () -> updateDynamicPersonComponents(save.getOwner()));
+            if (succession != null) {
+                add(succession).colspan(2).left().top().growX().padBottom(gap);
+                row();
+            }
+        }
         add(linksCard(data)).colspan(2).left().top().growX();
         row();
         // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
