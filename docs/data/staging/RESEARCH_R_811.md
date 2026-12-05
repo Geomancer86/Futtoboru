@@ -23,3 +23,8 @@ None: every staged value was the 1865 placeholder, so no printed year disagrees 
 Same name, the article prints the birth of the staged dated man, and its career box holds his staged club and the 1965-66 club: Bobby Kennedy, Ralph Brand, Matt Gray (1936), Jimmy Murray (1935), Mick Meagan, Jimmy Nicholson, Jim Herriot, Malcolm Page, Trevor Hockey. Keep = the dated man, drop = the new placeholder man, 1965-66 squad entry moved.
 Named as possible duplicates but not listed (the staged note names no club to check in the career box): Bob McNab, Johnny Quigley, Stan Lynn (their born rows are written; the dates equal the staged ones). Same name and date but not named in the notes: Manuel Sanchis (`manuel-sanchis-1938`) and Raul Savoy (`raul-savoy-1940`).
 Hennessey and Thomson: see above, not tied.
+
+## Fold (R-811, 2026-12-05)
+- `incoming/R-811/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 104 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

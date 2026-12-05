@@ -1546,3 +1546,4 @@
 - 2026-12-05 · CLAIM (WS) · PACK-AR93 Argentina 1893 start pack (roadmap item 3), branch ws/PACK-AR93 from research; research data for 1893-1900 at the free-source ceiling (results/tables/towns done; squads/births/grounds -> generated fill).
 - 2026-12-05 · CLAIM (research) · next pack after Argentina 1893: roadmap item 4 era start 1965-66 (staging had 10 squads, no season.json/CSVs): R-808 season+tables+results, R-809 Div 1 squads, R-810 Div 2 squads.
 - 2026-12-05 · MERGE (research) · R-810 (1965-66 Div 2: 3 clubs, 55 new men); age check 0; CLAIM R-811 births.
+- 2026-12-05 · MERGE (research) · R-808 (1965-66 season + 4 tables + Div1/2 results; competition football-league-fourth) + R-809 + R-811 (56 births); validate 0, age 0; branches deleted (D49). Producer LATAM decisions saved (AI-only real-then-simulated, first-season snapshots, tours+news, sea leg now).

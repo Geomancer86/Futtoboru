@@ -245,10 +245,10 @@
       {
         "competition": "fa-cup",
         "opens": {
-          "onOrAfter": "11-13",
+          "onOrAfter": "11-06",
           "weekday": "saturday",
           "confidence": "placeholder",
-          "notes": "Qualifying round dates not fetched; round 1 proper Sat 13 November 1965 (Wikipedia 1965-66 FA Cup) stands in as the opening."
+          "notes": "PM 2026-12-05: qualifying-round dates not fetched; a placeholder Saturday before the placeholder round-1 draw (round 1 proper Sat 13 November 1965, Wikipedia 1965-66 FA Cup)."
         },
         "firstDraw": {
           "onOrAfter": "11-08",

@@ -19,3 +19,8 @@ Sources: Wikipedia "1965-66 Football League" (final tables and the four results 
 - FA Cup participants: 62 of the 64 round-3 clubs. No club id for Folkestone Town and Corby Town (not invented; the two ties are Folkestone Town 1-5 Crewe Alexandra and Plymouth Argyle 6-0 Corby Town). `altrincham`, `bedford-town`, `hereford-united` exist and are used.
 - Club ids reused from the 1925-26 staging convention: Manchester City `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham City `small-heath`, Leicester City `leicester-fosse`, Leyton Orient `clapton-orient`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Bournemouth `afc-bournemouth`, Millwall `millwall-athletic`, Southport `southport-central` (a second id `southport-fc` also exists), Chesterfield `chesterfield-fc`, Stoke City `stoke`, Workington `workington` (not `workington-afc-original`). Every club of the four divisions has an id.
 - Wikipedia text on 1965-66 mentions no substitutes law on the League page; the law (1965) is not sourced here.
+
+## Fold (R-808, 2026-12-05)
+- `incoming/R-808/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1965-66/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
