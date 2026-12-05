@@ -551,12 +551,10 @@ class RecruitmentScreensLayoutTest extends ScreenHarness {
                 assertFits(stage, screen, where);
                 assertEveryButtonListens(screen, where);
                 String shown = text(screen);
-                for (String key : new String[] { "regs_heading_registrations", "regs_heading_approaches",
-                        "regs_heading_offers", "regs_heading_trips" }) {
-                    assertTrue(shown.contains(LanguageModLoader.getValue(key)), where + ": " + key);
-                }
-                // a new game has nothing in any block: each says so in words
-                assertTrue(shown.contains(LanguageModLoader.getValue("regs_none_offers")), where);
+                // QOL2-U6: a new game has nothing in any block: one empty state says so in words, no empty blocks
+                assertTrue(shown.contains(LanguageModLoader.getValue("regs_none_title")), where);
+                assertTrue(shown.contains(LanguageModLoader.getValue("regs_none_why")), where);
+                assertFalse(shown.contains(LanguageModLoader.getValue("regs_heading_offers")), where);
             } finally {
                 stage.dispose();
             }

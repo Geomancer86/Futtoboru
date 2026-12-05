@@ -617,7 +617,7 @@ public class TeamSheetEditor extends VisTable {
     }
 
     /** {@code position_abbr_centre_forward} */
-    static String abbreviationKey(Position p) {
+    public static String abbreviationKey(Position p) {
         return "position_abbr_" + p.name().toLowerCase(java.util.Locale.ROOT);
     }
 

@@ -343,7 +343,17 @@ public class Futtoboru extends Game {
      * game gets a fresh seed unless one is forced ({@link #reseedForNewGame()}).
      */
     public void prepareNewGame() {
+        DatabaseLoader.chooseStartSeason(null); // START-89: New Game opens on the default start season
         prepareNewGame(null);
+    }
+
+    /**
+     * START-89: {@link #prepareNewGame(Long)} with the database built for a start season ({@code pack.json}
+     * {@code startSeasons} id; null = the default), as New Game's season step picks it.
+     */
+    public void prepareNewGame(Long worldSeed, String startSeason) {
+        DatabaseLoader.chooseStartSeason(startSeason);
+        prepareNewGame(worldSeed);
     }
 
     /**

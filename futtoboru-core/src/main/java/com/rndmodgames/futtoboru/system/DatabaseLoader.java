@@ -202,6 +202,45 @@ public class DatabaseLoader {
 
     }
 
+    /** START-89: the start season the next build uses (a declared {@code startSeasons} id); null = the default. */
+    private String startSeasonChoice;
+
+    /**
+     * START-89: the start season of the next build ({@link #rebuild()}, {@link #load}): a season of {@code pack.json}
+     * {@code startSeasons} (New Game's season step, or the season a loaded save started in); null or an unknown id =
+     * the first declared one (1888-89). Call before the build, like {@link #setRandom}.
+     */
+    public static synchronized void chooseStartSeason(String seasonDataId) {
+        holder().startSeasonChoice = seasonDataId;
+    }
+
+    /** START-89: the start season the database was (or will be) built for: its start state's season data id */
+    public String getStartSeason() {
+        return gameData != null ? gameData.startSeason() : startSeasonChoice;
+    }
+
+    /**
+     * START-89: the declared start season a game that started on {@code gameStart} was built from: the one with the
+     * latest {@code season.json} start on or before it (an August start begins after its season's April start), or
+     * null when none (the default then).
+     */
+    public static String startSeasonOf(GameData data, java.time.LocalDateTime gameStart) {
+        if (data == null || gameStart == null) {
+            return null;
+        }
+        String best = null;
+        LocalDateTime bestStart = null;
+        for (String id : data.startableSeasons()) {
+            DataRecord r = data.get(GameData.SEASON, id);
+            LocalDateTime start = r == null || r.str("start") == null ? null : LocalDateTime.parse(r.str("start"));
+            if (start != null && !start.isAfter(gameStart) && (bestStart == null || start.isAfter(bestStart))) {
+                best = id;
+                bestStart = start;
+            }
+        }
+        return best;
+    }
+
     /**
      * The game's database, built from the default game data on first use.
      *
@@ -371,6 +410,7 @@ public class DatabaseLoader {
 
         clear();
         gameData = data;
+        data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
         press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
@@ -755,7 +795,7 @@ public class DatabaseLoader {
             stadium.setDataId(g.id());
             stadium.setName(g.str("name"));
             stadium.setBuiltYear(g.integer("opened"));
-            stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
+            stadium.setCapacity(capacityOf(data, g, startYear));
             stadium.setValue(g.decimal("value"));
             stadium.setDescription(g.str("description"));
             stadium.setUrlSource(g.first("sources"));
@@ -764,6 +804,21 @@ public class DatabaseLoader {
             stadium.setAnnualRent(g.decimal("annualRent"));
             groundsByDataId.put(g.id(), stadium);
         }
+    }
+
+    /**
+     * GRD-01: a ground's capacity in the start season; START-89: a ground the data gives none (capacity is optional)
+     * holds {@code finances/rules.json} {@code default-ground-capacity} (placeholder), so no reader of
+     * {@code Stadium.getCapacity()} meets a null.
+     */
+    private static Integer capacityOf(GameData data, DataRecord ground, int startYear) {
+        Integer capacity = com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
+        if (capacity != null) {
+            return capacity;
+        }
+        DataRecord rule = data.get(GameData.FINANCE_RULE,
+                com.rndmodgames.futtoboru.engine.finances.FinanceRules.DEFAULT_GROUND_CAPACITY);
+        return rule != null && rule.has("value") ? rule.decimal("value").intValue() : 10_000;
     }
 
     /** GRD-01: the start year of the start season (the year of its start date); 1888 when the pack names none */
@@ -1056,7 +1111,7 @@ public class DatabaseLoader {
                 stadium.setDataId(g.id());
                 stadium.setName(g.str("name"));
                 stadium.setBuiltYear(g.integer("opened"));
-                stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
+                stadium.setCapacity(capacityOf(data, g, startYear));
                 stadium.setValue(g.decimal("value"));
                 stadium.setDescription(g.str("description"));
                 stadium.setUrlSource(g.first("sources"));
