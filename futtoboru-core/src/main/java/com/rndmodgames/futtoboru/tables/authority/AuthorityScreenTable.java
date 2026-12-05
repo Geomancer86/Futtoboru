@@ -99,7 +99,7 @@ public class AuthorityScreenTable extends VisTable {
         Club club = currentGame.getCurrentClub();
         EraProfile era = EraRules.profile();
 
-        content.add(CompetitionUi.title(currentGame.getMainAuthority().getName())).padLeft(pad()).padTop(pad()).row();
+        content.add(CompetitionUi.title(text("authority"))).padLeft(pad()).padTop(pad()).row();
         VisTable facts = new VisTable();
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
         facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();

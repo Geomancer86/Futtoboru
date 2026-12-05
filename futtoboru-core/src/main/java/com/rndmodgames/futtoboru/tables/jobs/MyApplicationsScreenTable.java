@@ -79,9 +79,11 @@ public class MyApplicationsScreenTable extends VisTable {
         List<JobApplication> applications = jobManager.getPlayerApplications(currentGame.getOwner());
         
         if (applications.isEmpty()) {
-            applicationsListTable.row();
-            applicationsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_applications"), "text.secondary"))
-                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+            com.rndmodgames.futtoboru.ui.EmptyState.into(applicationsListTable,
+                    new com.rndmodgames.futtoboru.ui.EmptyState(LanguageModLoader.getValue("jobs_no_applications"),
+                            LanguageModLoader.getValue("jobs_no_applications_why"),
+                            menuManager == null ? null : LanguageModLoader.getValue("job_board"),
+                            () -> menuManager.openMenuEntry(GameScreenId.JOB_BOARD)));
             return;
         }
         

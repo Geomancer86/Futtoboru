@@ -79,4 +79,29 @@ class BreadcrumbTests {
         assertFalse(BackInput.mouseGoesForward(Buttons.FORWARD, true));
         assertFalse(BackInput.mouseGoesForward(Buttons.BACK, false));
     }
+
+    /** QOL2-U6: a page and the one it opens with the same title are one crumb; the last crumb is the page shown */
+    @Test
+    void consecutiveCrumbsWithOneTitleAreOneCrumbAndTheLastIsTheCurrentPage() {
+        NavigationHistory history = new NavigationHistory();
+        history.reset(GameScreenId.COMPETITIONS);
+        Object cup = new Object();
+        history.visit(GameScreenId.CUP_DETAIL, new NavigationHistory.Subject("FA Cup", cup, () -> { }));
+        history.visit(GameScreenId.CUP_PLAYOFFS, new NavigationHistory.Subject("FA Cup", cup, () -> { }));
+        List<Crumb> crumbs = Breadcrumb.crumbs(new ArrayList<>(history.entries()), BreadcrumbTests::title, 4);
+        assertEquals(List.of("COMPETITIONS", "FA Cup"), crumbs.stream().map(Crumb::label).toList());
+        assertEquals(2, crumbs.get(1).index(), "the later page stands for both");
+        assertTrue(crumbs.get(1).current());
+
+        NavigationHistory jobs = new NavigationHistory();
+        jobs.reset(GameScreenId.MY_APPLICATIONS);
+        jobs.visit(GameScreenId.NEGOTIATION);
+        List<Crumb> negotiation = Breadcrumb.crumbs(new ArrayList<>(jobs.entries()),
+                e -> Breadcrumb.titleKey(e.screen()), 4);
+        assertEquals(List.of("my_applications", "crumb_negotiation"), negotiation.stream().map(Crumb::label).toList());
+        assertEquals("crumb_job_offers", Breadcrumb.titleKey(GameScreenId.JOB_OFFER));
+        for (int i = 1; i < negotiation.size(); i++) {
+            assertFalse(negotiation.get(i).label().equals(negotiation.get(i - 1).label()));
+        }
+    }
 }
