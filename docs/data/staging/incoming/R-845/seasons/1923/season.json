@@ -1,0 +1,495 @@
+{
+  "id": "1923",
+  "name": "1923 Season",
+  "description": "Staged pack for the 1923 season (calendar-year season): the Uruguayan Primera Division of the AUF and the dissident FUF league (rules and reference; start state stays 1888-89).",
+  "start": "1923-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923",
+    "https://www.rsssf.org/tablesb/boldeptchamp.html",
+    "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile",
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1923",
+      "competition": "uruguayan-primera-division",
+      "name": "1923 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "bella-vista-montevideo",
+        "belgrano-montevideo",
+        "lito-montevideo",
+        "universal-montevideo",
+        "liverpool-montevideo",
+        "centro-atletico-fenix",
+        "montevideo-wanderers-uruguay",
+        "uruguay-onward-montevideo",
+        "charley-montevideo",
+        "dublin-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+      ],
+      "notes": "Twelve clubs, 22 rounds (269 goals); Nacional champions, Racing promoted and Dublin relegated for 1924 (RSSSF). Penarol and Central were not in this league (they played the FUF). No results rows: no page read prints this league's matches."
+    },
+    {
+      "id": "uruguayan-fuf-primera-division-1923",
+      "competition": "uruguayan-fuf-primera-division",
+      "name": "1923 Uruguayan FUF Primera Division",
+      "participants": [
+        "atletico-wanderers-montevideo",
+        "curcc",
+        "atletico-lito-montevideo",
+        "central-football-club-montevideo",
+        "penarol-del-plata-montevideo",
+        "colon-montevideo",
+        "rosarino-central-montevideo",
+        "olimpia-montevideo",
+        "misiones-football-club-montevideo",
+        "sud-america-montevideo",
+        "defensor-montevideo",
+        "roberto-chery-montevideo",
+        "roland-moor-montevideo",
+        "las-piedras-futbol-club",
+        "uruguayo-montevideo",
+        "oriental-pocitos-montevideo",
+        "solferino-montevideo",
+        "atletico-charley-montevideo",
+        "uruguay-bequelo-montevideo",
+        "sportivo-miramar-montevideo",
+        "sayago-montevideo",
+        "reformers-montevideo",
+        "san-carlos-taurino",
+        "triumph-juniors-montevideo",
+        "treinta-y-tres-uruguay-club",
+        "river-plate-fc-montevideo",
+        "miguelete-montevideo",
+        "belvedere-montevideo",
+        "firestone-montevideo",
+        "livingstone-montevideo",
+        "sportivo-aguada-montevideo",
+        "uruguay-for-ever-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://1891.uy/campeonatos/1/1923/partidos"
+      ],
+      "notes": "Dissident FUF league: 32 clubs, 31 matches each (496 matches, 1200 goals by RSSSF); Atletico Wanderers champions, Penarol 2nd; 15 clubs (Oriental Pocitos to Uruguay Forever) relegated (RSSSF). Rows staged: the 31 Penarol rows (1891.uy): 27-2-2, GF 99, GA 10. The printed table (28-1-2, 100-10) differs: the 23 Dec v Charley match was suspended at 83 min at 0-0 after a protested goal and the printed table counts a win and one more goal. Matches run to 3 Feb 1924."
+    },
+    {
+      "id": "argentine-aam-primera-division-1923",
+      "competition": "argentine-aam-primera-division",
+      "name": "1923 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "barracas-central",
+        "gimnasia-y-esgrima-la-plata",
+        "hispano-argentino",
+        "club-atletico-san-isidro",
+        "velez-sarsfield",
+        "sportivo-buenos-aires",
+        "argentino-del-sud",
+        "club-atletico-tigre",
+        "platense",
+        "quilmes-cricket-club",
+        "club-atletico-atlanta",
+        "banfield-athletic-club",
+        "club-atletico-defensores-de-belgrano",
+        "ferro-carril-oeste",
+        "estudiantil-porteno",
+        "estudiantes-c-buenos-aires",
+        "club-atletico-lanus"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg23.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1923 (RSSSF arg23.html): 21 clubs, 20 matches each (one round shown as 'Round 23?'); San Lorenzo champions with 35 points, declared on 30 December. Matches run to 27 January 1924. Forfeits and matches abandoned or suspended and decided on points are awards without a score; matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw. RSSSF labels Independiente (A), Platense (VL) and Estudiantes (C) without explaining the brackets: mapped to club-atletico-independiente, platense and estudiantes-c-buenos-aires (the label of the 1920 Amateurs); identity of estudiantes-c-buenos-aires with estudiantes-buenos-aires (1922) not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1923",
+      "competition": "argentine-primera-division",
+      "name": "1923 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-huracan",
+        "sportivo-barracas",
+        "sportivo-dock-sud",
+        "palermo-buenos-aires",
+        "estudiantes-la-plata",
+        "nueva-chicago",
+        "argentinos-juniors",
+        "club-atletico-del-plata",
+        "all-boys",
+        "club-atletico-temperley",
+        "club-progresista",
+        "club-el-porvenir",
+        "argentino-de-quilmes",
+        "platense-ii-buenos-aires",
+        "sportivo-palermo-buenos-aires",
+        "club-san-fernando",
+        "club-atletico-alvear",
+        "sportivo-del-norte",
+        "argentino-de-banfield",
+        "boca-alumni",
+        "sportivo-villa-urquiza",
+        "porteno-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg23.html"
+      ],
+      "notes": "The AAF Copa Campeonato 1923 (RSSSF arg23.html): 23 clubs, unequal numbers of matches (14 to 33 printed, RSSSF numbers no rounds); Boca Juniors and Huracan level on 51 points, Boca Juniors champions after play-offs in March-April 1924 (not staged). Palermo (joined from the Amateurs; mapped to palermo-buenos-aires) and Sportivo Palermo are two clubs in the table; Platense (BA) is mapped to platense-ii-buenos-aires. Awards and forfeits are rows without goals; matches suspended and continued or replayed are a row without goals plus the later row. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1923",
+      "competition": "campeonato-carioca",
+      "name": "1923 Campeonato Carioca (Serie A)",
+      "participants": [
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "andarahy-rio",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1923.htm"
+      ],
+      "notes": "Serie A only: 8 clubs, 14 matches each, 56 rows; Vasco da Gama champions (first season in Serie A). Two matches awarded to Vasco and Sao Cristovao (Andarahy fielded an irregular player) and one walkover (Botafogo did not appear) are rows without goals; the table counts them and the goals of the two awarded matches (see exceptions). Serie B (Villa Isabel champions after a tie-break) is not staged; the Botafogo v Villa Isabel qualifier is in the _playoff file. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1923",
+      "competition": "campeonato-paulista-apea",
+      "name": "1923 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "clube-athletico-paulistano",
+        "esporte-clube-sirio",
+        "palestra-italia-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "internacional-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+      ],
+      "notes": "First round of 12 clubs, second round of 8; Paulistano abandoned after 8 matches (void rows, printed table drops it); Corinthians champions. One walkover (Palestra Italia 0 x WO Corinthians, 'awarded 0-1' printed) is a row without goals. The RSSSF table differs from the rows in goals for six clubs (pt Wikipedia equals the rows; see exceptions). Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "paraguayan-primera-division-1923",
+      "competition": "paraguayan-primera-division",
+      "name": "1923 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs, points only (sum 177 of 180). One row dated 6 Jan 1924 (Guarani 2-1 Libertad). Guarani top. (1922: no championship, civil war: RSSSF; nothing staged.) Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1923",
+      "competition": "football-association-of-chile-championship",
+      "name": "1923 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1923",
+      "competition": "santiago-football-association-league",
+      "name": "1923 Asociacion de Football de Santiago",
+      "participants": [
+        "internado-santiago",
+        "brigada-central-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1923"
+      ],
+      "notes": "Series Copa Republica (Brigada Central; runner-up Fundicion Libertad) and Copa Chile (Internado; runner-up Defensor de Chile); Copa Union final 30 May 1924 Brigada Central 0-1 Internado. Internado champions. No tables."
+    },
+    {
+      "id": "la-paz-football-association-championship-1923",
+      "competition": "la-paz-football-association-championship",
+      "name": "1923 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1923",
+      "competition": "venezuelan-primera-division",
+      "name": "1923 Venezuelan Primera División (amateur)",
+      "participants": [
+        "americas-fc-caracas",
+        "centro-atletico-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)"
+      ],
+      "notes": "es Wikipedia: only these two teams apparently played in the first three seasons; Loyola Sport Club possibly also took part (team photo), not staged as a participant. 3rd edition; no table or results of the main tournament (only youth-category scores). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1923",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1923 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "oriente-guayaquil",
+        "ldu-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Third and fourth \"Sin datos\". Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1923/partidos",
+          "notes": "First printed match 1923-05-06 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Only the FUF league has printed dates (Penarol rows); the AUF league prints none.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1923/partidos",
+          "notes": "Last printed match within the year 1923-12-30. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Only the FUF league has printed dates (Penarol rows); the AUF league prints none.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1923/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg23.html",
+          "notes": "First match printed 1923-03-11 (RSSSF, AAF Copa Campeonato); the Asociacion Amateurs starts 1923-07-22. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg23.html",
+          "notes": "Last league matches of the calendar year 1923-12-30 (both leagues); the Amateurs matches run on to 1924-01-27 and the AAF play-offs to 1924-04-27 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg23.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "notes": "First match printed 1923-04-15 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "notes": "Last match printed 1923-10-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. Copied from the 1915 Paraguayan entry."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ]
+}
