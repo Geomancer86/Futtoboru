@@ -36,7 +36,7 @@ def test_the_shipped_pack_is_a_start_season_with_elevens_and_grounds():
     people = json.loads((PACK / "people.json").read_text(encoding="utf-8"))
     assert any(p.get("generated") for p in people), "short squads are topped up with generated men (D65)"
     ids = json.loads((PACK / "ids.json").read_text(encoding="utf-8"))
-    assert ids["range"] == [800000, 899999], "the top block: mods made against core keep 100 000 up"
+    assert ids["range"] == [800000, 809999], "its pack-band block (ID-SPACE: cut from 800 000-899 999, no number moved)"
 
 
 def test_a_dedupe_merge_into_a_loaded_man_keeps_the_loaded_id(tmp_path):
@@ -264,18 +264,21 @@ def test_a_generated_ground_is_labelled_and_counted_as_generated():
 
 
 def test_a_start_pack_takes_a_free_block_never_the_mods_one():
-    """PACK-AR93: 100 000 blocks from 800 000 down while one is free (never 100 000-199 999, the mods' block), then
-    10 000 blocks from 90 000 down in the country area cut from core's old range."""
-    core = (1, 49_999)
-    english = [(k * 100_000, k * 100_000 + 99_999) for k in range(2, 9)]
-    assert bsp.number_block([core]) == (800_000, 100_000)
-    assert bsp.number_block([core] + english[1:]) == (200_000, 100_000)
-    assert bsp.number_block([core] + english) == (90_000, 10_000)
-    assert bsp.number_block([core] + english + [(90_000, 99_999)]) == (80_000, 10_000)
-    shipped = {}
+    """ID-SPACE: blocks of 10 000 in the pack band, the 800 000 slab first and its lowest block first; a reserved block
+    (season-1890-91 = PACK-90) only for its pack; never the mod band 100 000-199 999."""
+    core = (1, 89_999)
+    english = [(k * 100_000, k * 100_000 + 9_999) for k in range(2, 9)]
+    shipped = [core, (90_000, 99_999)] + english
+    assert bsp.number_block([core]) == (800_000, 10_000)
+    assert bsp.number_block(shipped, "season-1890-91") == (810_000, 10_000), "PACK-90's reserved block"
+    assert bsp.number_block(shipped) == (820_000, 10_000), "another pack skips the reserved block"
+    full_top = shipped + [(k, k + 9_999) for k in range(810_000, 900_000, 10_000)]
+    assert bsp.number_block(full_top) == (710_000, 10_000), "then the 700 000 slab"
+    taken = {}
     for p in validate.DEFAULT_ROOT.iterdir():
         reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
         if reg:
-            shipped[p.name] = tuple(reg["range"])
-    assert shipped["season-1893"] == (90_000, 99_999) and shipped["core"] == core
+            taken[p.name] = tuple(reg["range"])
+    assert taken["season-1893"] == (90_000, 99_999) and taken["core"] == core
+    shipped = taken
     assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"

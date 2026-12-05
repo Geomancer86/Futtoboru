@@ -24,6 +24,21 @@ public class IdAllocator implements Serializable {
     /** Highest number a record can have in an {@code ids.json} registry (P2-5). */
     public static final long REGISTRY_MAX = 899_999L;
 
+    /** ID-SPACE: last number of the core band (1 to this), core's alone. */
+    public static final long CORE_LAST = 89_999L;
+
+    /** ID-SPACE: the country band (season-1893), one pack block. */
+    public static final long COUNTRY_FIRST = 90_000L;
+
+    /** ID-SPACE: the mod band (third-party mods, blocks of 10 000), {@link #MOD_FIRST} to {@link #MOD_LAST}. */
+    public static final long MOD_FIRST = 100_000L;
+
+    /** ID-SPACE: last number of the mod band. */
+    public static final long MOD_LAST = 199_999L;
+
+    /** ID-SPACE: first number of the pack band (season packs, blocks of 10 000) up to {@link #REGISTRY_MAX}. */
+    public static final long PACK_FIRST = 200_000L;
+
     /** First runtime id of an object built at load from the data (a copy, a random contract, the IFAB...). */
     public static final long DERIVED_START = 900_000L;
 
@@ -32,6 +47,39 @@ public class IdAllocator implements Serializable {
 
     /** The next id to hand out (the only state, so it serializes as one number). */
     private long next = GAME_START;
+
+    /**
+     * ID-SPACE: the band holding all of an {@code ids.json} range ({@code core}, {@code country}, {@code mod},
+     * {@code pack}), or null when the range crosses a band edge or leaves 1 to {@link #REGISTRY_MAX}.
+     */
+    public static String bandOf(long first, long last) {
+        if (first > last || first < DATA_START || last > REGISTRY_MAX) {
+            return null;
+        }
+        long[][] bands = {{DATA_START, CORE_LAST}, {COUNTRY_FIRST, MOD_FIRST - 1}, {MOD_FIRST, MOD_LAST},
+                {PACK_FIRST, REGISTRY_MAX}};
+        String[] names = {"core", "country", "mod", "pack"};
+        for (int i = 0; i < bands.length; i++) {
+            if (bands[i][0] <= first && last <= bands[i][1]) {
+                return names[i];
+            }
+        }
+        return null;
+    }
+
+    /** ID-SPACE: why a pack's range breaks the bands (core band for core only), or null when it is fine. */
+    public static String bandProblem(String pack, long first, long last) {
+        String band = bandOf(first, last);
+        if (band == null) {
+            return "ids.json range [" + first + ", " + last + "] crosses a band edge (core 1-" + CORE_LAST
+                    + ", country " + COUNTRY_FIRST + "-" + (MOD_FIRST - 1) + ", mod " + MOD_FIRST + "-" + MOD_LAST
+                    + ", pack " + PACK_FIRST + "-" + REGISTRY_MAX + ")";
+        }
+        if (band.equals("core") != "core".equals(pack)) {
+            return "ids.json range [" + first + ", " + last + "]: the core band 1-" + CORE_LAST + " is core's alone";
+        }
+        return null;
+    }
 
     /** Required for de-serializing; starts at {@link #GAME_START}. */
     public IdAllocator() {

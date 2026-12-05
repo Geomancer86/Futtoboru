@@ -627,14 +627,13 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
                 "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     _write(out / "pack.json", manifest)
     if kept_ids is None:
-        # a shipped start pack numbers from the top block down (800 000 for the first), so the blocks from 100 000 up
-        # stay free for the mods a player made against core (assign_ids --mod gives those the first free block)
+        # a shipped start pack takes a pack-band block of 10 000 (ID-SPACE); the mod band 100 000-199 999 stays free
         taken = []
         for p in root.iterdir():
             reg = _read(p / "ids.json") if p.is_dir() and p.name != pack else None
             if isinstance(reg, dict) and isinstance(reg.get("range"), list):
                 taken.append(tuple(reg["range"]))
-        first, size = number_block(taken)
+        first, size = number_block(taken, pack)
         kept_ids = {"range": [first, first + size - 1], "next": first,
                     "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}
     _write(out / "ids.json", kept_ids)
@@ -648,29 +647,11 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
             "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
 
 
-MOD_BLOCK = (100_000, 199_999)  # assign_ids --mod's first free block: never a shipped pack's
-# PACK-AR93: the 100 000 blocks from 200 000 up are all taken by the eight English start packs; a further pack takes a
-# block of 10 000 from the top of the country area (50 000-99 999, cut from core's old 1-99 999; core uses < 2 000)
-SMALL_BLOCK = 10_000
-COUNTRY_AREA = (50_000, 99_999)
-
-
-def number_block(taken: list) -> tuple:
-    """(first number, size) of a new start pack's ids.json range: the highest free block of 100 000 above the mods'
-    block, else the highest free block of 10 000 in the country area. Ranges never overlap `taken` ([a, b] pairs)."""
-    def free(first, size):
-        return not any(a <= first + size - 1 and first <= b for a, b in taken)
-    first = validate.REGISTRY_MAX + 1 - validate.BLOCK
-    while first > MOD_BLOCK[1]:
-        if free(first, validate.BLOCK):
-            return first, validate.BLOCK
-        first -= validate.BLOCK
-    first = COUNTRY_AREA[1] + 1 - SMALL_BLOCK
-    while first >= COUNTRY_AREA[0]:
-        if free(first, SMALL_BLOCK):
-            return first, SMALL_BLOCK
-        first -= SMALL_BLOCK
-    raise SystemExit("no free number block for a new start pack")
+def number_block(taken: list, pack: str | None = None) -> tuple:
+    """(first number, size) of a new start pack's ids.json range (ID-SPACE, validate.free_block): its reserved block,
+    else the next free block of 10 000 of the pack band (800 000 slab first). Never overlaps `taken` ([a, b] pairs)."""
+    first, last = validate.free_block(taken, pack)
+    return first, last - first + 1
 
 
 def _name_pool(country: str):
