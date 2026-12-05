@@ -43,6 +43,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
 | 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
+| CAREER-04a: D66/D67 skills grow by doing on Normal (growth core, delegation split 35/20, anti-exploit, caps) | WORKSTATION | `ws/CAREER-04a` | 2026-12-04 |
+| CAREER-07: D66 Q5 background at New Game (5 fixed choices, default clerk) | WORKSTATION | `ws/CAREER-07` | 2026-12-04 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)

@@ -1245,3 +1245,4 @@
 - 2026-12-04 · CLAIM · RULE-EFF1 (F6 batch 1, Opus)
 - 2026-12-04 · MERGE · CAREER-06 @ a9abf7db · committee reacts to approaches (match/grumble/wish well), Show the committee (+trust, counter-offer), paper leak line, AI counters; local fast tier green. Branch deleted.
 - 2026-12-04 · MERGE · DIFF-01 @ bc66cc55 · Difficulty Easy/Normal/Hard/Custom at New Career + Settings (Make it easier, floor), core/career/difficulty.json (11 rows, placeholder); inert. Guards + pytest tools/data 277 green on the combined tree. Branch deleted.
+- 2026-12-04 · CLAIM · CAREER-04a, CAREER-07
