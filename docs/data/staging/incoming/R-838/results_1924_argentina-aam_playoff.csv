@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1925-01-11,argentino-del-sud,quilmes-cricket-club,2,1,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off (positions 21-23: Argentino del Sud, Quilmes, Ferro Carril Oeste; final standings printed Argentino del Sud 6, Ferro Carril Oeste 4, Quilmes 2 points; the association then changed the rules and Quilmes and Estudiantes BA stayed up) (RSSSF)"
+1925-01-18,quilmes-cricket-club,ferro-carril-oeste,0,0,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off, at Estudiantes de Bernal (RSSSF)"
+1925-01-25,ferro-carril-oeste,argentino-del-sud,1,1,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off, at Liniers SC (RSSSF)"
+1925-02-01,quilmes-cricket-club,argentino-del-sud,1,1,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off (RSSSF)"
+1925-02-08,ferro-carril-oeste,quilmes-cricket-club,2,0,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off, at Liniers SC (RSSSF)"
+1925-02-15,argentino-del-sud,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg24.html;relegation play-off: awarded to argentino-del-sud (wp-lp as printed), no score (RSSSF)"

@@ -1,0 +1,227 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1924-04-13,club-el-porvenir,sportivo-barracas,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,argentinos-juniors,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,club-atletico-temperley,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,boca-juniors,boca-alumni,5,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,club-san-fernando,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,sportivo-villa-urquiza,argentino-de-quilmes,2,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,club-atletico-del-plata,palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,argentino-de-banfield,sportsman-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,sportivo-del-norte,all-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-13,club-atletico-huracan,club-progresista,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo Barracas
+1924-09-21,club-atletico-alvear,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,club-atletico-huracan,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-04-20,porteno-athletic-club,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,platense-ii-buenos-aires,boca-alumni,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,club-atletico-alvear,club-san-fernando,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,club-progresista,sportivo-villa-urquiza,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,sportivo-barracas,argentino-de-banfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,sportsman-buenos-aires,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at El Porvenir
+1924-04-20,sportivo-dock-sud,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,club-atletico-temperley,club-atletico-del-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-20,nueva-chicago,boca-juniors,1,6,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-10-19,palermo-buenos-aires,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,club-el-porvenir,boca-alumni,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,club-san-fernando,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,sportivo-del-norte,sportivo-barracas,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,club-atletico-del-plata,porteno-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,argentinos-juniors,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,sportivo-villa-urquiza,club-atletico-temperley,0,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,club-progresista,palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-04-27,argentino-de-banfield,platense-ii-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-19,sportivo-dock-sud,sportsman-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-21,boca-juniors,club-atletico-alvear,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-28,all-boys,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Huracán
+1924-05-11,sportivo-barracas,porteno-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-11,club-atletico-del-plata,sportivo-del-norte,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-11,club-atletico-temperley,palermo-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-11,sportivo-villa-urquiza,all-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-11,nueva-chicago,boca-alumni,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-21,club-san-fernando,argentino-de-banfield,5,4,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-26,argentinos-juniors,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Alvear
+1924-10-26,platense-ii-buenos-aires,sportivo-dock-sud,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-14,argentino-de-quilmes,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-21,club-el-porvenir,club-progresista,4,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,sportivo-barracas,sportsman-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,club-san-fernando,club-atletico-del-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,palermo-buenos-aires,club-atletico-alvear,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,all-boys,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,porteno-athletic-club,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,boca-alumni,sportivo-villa-urquiza,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-18,platense-ii-buenos-aires,club-atletico-huracan,,,,"SRC:https://www.rsssf.org/tablesa/arg24.html;awarded to club-atletico-huracan (lp-wp as printed), no score (RSSSF)"
+1924-10-19,argentino-de-banfield,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: Suspended at 60; not continued
+1924-05-29,boca-juniors,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,club-el-porvenir,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,club-atletico-alvear,boca-alumni,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,nueva-chicago,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,club-atletico-temperley,sportivo-del-norte,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,all-boys,palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,porteno-athletic-club,club-progresista,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Argentinos Juniors
+1924-05-29,club-san-fernando,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,argentino-de-quilmes,sportivo-barracas,1,4,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-05-29,sportsman-buenos-aires,club-atletico-del-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-05-29,club-atletico-huracan,sportivo-villa-urquiza,5,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo Dock Sud
+1924-06-01,boca-juniors,platense-ii-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,club-el-porvenir,club-atletico-del-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,club-atletico-alvear,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,boca-alumni,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Progresista
+1924-06-01,sportivo-villa-urquiza,palermo-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,sportivo-barracas,all-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,argentino-de-quilmes,club-progresista,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,argentinos-juniors,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,porteno-athletic-club,club-atletico-temperley,1,4,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-01,sportivo-dock-sud,sportivo-del-norte,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: Suspended at 82; not continued
+1924-06-01,sportsman-buenos-aires,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-06-08,club-atletico-huracan,sportivo-del-norte,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Alvear
+1924-06-08,sportivo-dock-sud,club-atletico-del-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,club-el-porvenir,palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,boca-alumni,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,porteno-athletic-club,sportivo-villa-urquiza,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,all-boys,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,nueva-chicago,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-08,sportsman-buenos-aires,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-06-08,platense-ii-buenos-aires,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,club-atletico-del-plata,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,club-atletico-temperley,boca-alumni,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,boca-juniors,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,platense-ii-buenos-aires,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,club-progresista,sportivo-del-norte,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,club-san-fernando,argentino-de-quilmes,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,sportivo-dock-sud,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,palermo-buenos-aires,porteno-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,club-atletico-alvear,sportsman-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-06-15,sportivo-villa-urquiza,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1925-01-04,argentino-de-banfield,club-el-porvenir,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,argentinos-juniors,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-07-27,club-atletico-temperley,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,sportivo-dock-sud,argentino-de-banfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,boca-alumni,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-07-27,sportivo-barracas,club-atletico-alvear,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,argentino-de-quilmes,club-atletico-del-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,all-boys,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,palermo-buenos-aires,platense-ii-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,sportivo-del-norte,sportivo-villa-urquiza,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-07-27,sportsman-buenos-aires,porteno-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Progresista
+1924-08-03,boca-juniors,palermo-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,club-atletico-huracan,argentino-de-banfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo Barracas
+1924-08-03,club-atletico-del-plata,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,nueva-chicago,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,club-el-porvenir,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,club-atletico-alvear,sportivo-dock-sud,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,porteno-athletic-club,all-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,club-progresista,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,argentino-de-quilmes,sportsman-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,sportivo-del-norte,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-03,platense-ii-buenos-aires,sportivo-villa-urquiza,1,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,boca-juniors,club-atletico-del-plata,6,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,all-boys,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,club-atletico-alvear,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,platense-ii-buenos-aires,club-progresista,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,boca-alumni,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-08-10,club-san-fernando,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,argentino-de-banfield,palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,sportivo-del-norte,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,sportivo-barracas,sportivo-villa-urquiza,4,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-10,sportsman-buenos-aires,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Progresista
+1924-08-17,club-atletico-del-plata,all-boys,2,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,argentinos-juniors,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Alvear
+1924-08-17,sportivo-del-norte,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,sportivo-dock-sud,porteno-athletic-club,5,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,argentino-de-quilmes,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,sportsman-buenos-aires,boca-alumni,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo Barracas
+1924-08-17,palermo-buenos-aires,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,sportivo-villa-urquiza,argentino-de-banfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-17,club-el-porvenir,club-atletico-temperley,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,boca-juniors,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,club-atletico-temperley,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,all-boys,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,sportivo-barracas,platense-ii-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,nueva-chicago,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,boca-alumni,palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-08-24,sportsman-buenos-aires,sportivo-del-norte,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Progresista
+1924-08-24,porteno-athletic-club,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,club-san-fernando,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,club-atletico-alvear,club-atletico-del-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-24,sportivo-villa-urquiza,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,porteno-athletic-club,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-08-31,club-atletico-huracan,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,all-boys,club-atletico-alvear,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,palermo-buenos-aires,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,argentino-de-banfield,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,argentino-de-quilmes,boca-alumni,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,sportivo-villa-urquiza,club-el-porvenir,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,club-progresista,sportsman-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-08-31,argentinos-juniors,club-atletico-del-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo del Norte
+1924-08-31,platense-ii-buenos-aires,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-19,sportivo-barracas,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,sportivo-barracas,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,sportivo-dock-sud,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,club-atletico-huracan,palermo-buenos-aires,7,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: Finished at 83
+1924-09-07,nueva-chicago,porteno-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,club-el-porvenir,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,sportsman-buenos-aires,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at All Boys
+1924-09-07,boca-alumni,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-09-07,argentino-de-banfield,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,sportivo-del-norte,club-san-fernando,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: Suspended at 78; not continued
+1924-09-07,club-atletico-alvear,sportivo-villa-urquiza,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-09-07,club-atletico-del-plata,platense-ii-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,boca-juniors,club-el-porvenir,4,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,argentinos-juniors,all-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Alvear
+1924-10-05,club-san-fernando,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,sportivo-barracas,boca-alumni,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,club-progresista,nueva-chicago,3,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,club-atletico-temperley,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Argentino de Banfield
+1924-10-05,argentino-de-quilmes,sportivo-dock-sud,0,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,palermo-buenos-aires,sportsman-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,platense-ii-buenos-aires,sportivo-del-norte,1,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,porteno-athletic-club,club-atletico-alvear,2,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-05,sportivo-villa-urquiza,club-atletico-del-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-26,club-atletico-del-plata,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-26,sportivo-del-norte,palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-10-26,club-progresista,sportivo-barracas,1,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,sportivo-dock-sud,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,all-boys,boca-alumni,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,nueva-chicago,sportivo-del-norte,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,palermo-buenos-aires,argentino-de-quilmes,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,argentino-de-banfield,argentinos-juniors,5,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-02,sportsman-buenos-aires,sportivo-villa-urquiza,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-11-02,porteno-athletic-club,platense-ii-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,boca-juniors,club-san-fernando,4,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,club-atletico-temperley,sportsman-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,argentino-de-banfield,all-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,club-el-porvenir,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,sportivo-del-norte,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,platense-ii-buenos-aires,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,nueva-chicago,sportivo-villa-urquiza,3,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,club-atletico-del-plata,club-progresista,4,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-09,club-atletico-alvear,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-16,palermo-buenos-aires,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-16,club-progresista,club-atletico-alvear,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-16,sportivo-dock-sud,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-16,argentino-de-quilmes,club-atletico-temperley,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-16,club-san-fernando,sportivo-villa-urquiza,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-23,sportivo-del-norte,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-23,argentino-de-quilmes,argentino-de-banfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-23,sportivo-dock-sud,palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-23,boca-alumni,porteno-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Sportivo Barracas
+1924-11-23,argentinos-juniors,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg24.html;awarded to sportivo-barracas (lp-wp as printed), no score (RSSSF);printed note: Argentinos Juniors withdrew"
+1924-11-23,club-atletico-temperley,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-11-23,sportsman-buenos-aires,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at El Porvenir
+1924-11-30,sportivo-del-norte,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-30,all-boys,club-san-fernando,2,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-30,argentinos-juniors,club-progresista,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Porteño
+1924-11-30,boca-alumni,club-atletico-del-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Del Plata
+1924-11-30,nueva-chicago,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-11-30,club-atletico-temperley,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Huracán
+1924-12-07,club-san-fernando,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-07,club-atletico-del-plata,argentino-de-banfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-07,club-progresista,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-07,club-atletico-temperley,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-07,sportivo-villa-urquiza,boca-juniors,0,7,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: Finished at 77; at Boca Juniors
+1924-12-07,club-atletico-huracan,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-14,club-progresista,club-atletico-temperley,0,3,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-14,porteno-athletic-club,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg24.html;printed note: at Boca Juniors
+1924-12-14,club-atletico-huracan,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-21,nueva-chicago,club-atletico-huracan,,,,"SRC:https://www.rsssf.org/tablesa/arg24.html;suspended and decided on points: awarded to nueva-chicago (as printed), no score (RSSSF);printed note: Suspended at 30; Nueva Chicago won points"
+1924-12-28,boca-juniors,sportsman-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg24.html
+1924-12-28,club-el-porvenir,platense-ii-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg24.html;awarded to club-el-porvenir (wp-lp as printed), no score (RSSSF);printed note: Platense II withdrew"
