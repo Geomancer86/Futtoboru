@@ -19330,7 +19330,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Teddy_May"
     ],
-    "notes": "R-726: Edward Henry May b. 26 Sep 1865, Burton Swifts 1891-93 (text: joined 1892); the other id came from his 1888-89 Notts County years."
+    "notes": "R-726: Edward Henry May b. 26 Sep 1865, Burton Swifts 1891-93 (text: joined 1892); the other id came from his 1888-89 Notts County years.",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "harry-wood-1868",
@@ -19349,7 +19351,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)"
     ],
-    "notes": "R-726: Robert Holmes b. 23 June 1867, Preston 1888-1902."
+    "notes": "R-726: Robert Holmes b. 23 June 1867, Preston 1888-1902.",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "jack-gordon-1861",
@@ -19467,7 +19471,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
     ],
-    "notes": "R-726: Robert Robison Kelso b. 2 Oct 1865, Everton 1888-89 and 1891-96."
+    "notes": "R-726: Robert Robison Kelso b. 2 Oct 1865, Everton 1888-89 and 1891-96.",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "john-campbell-1869",
@@ -19486,7 +19492,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Robert_Buchanan_(footballer,_born_1867)"
     ],
-    "notes": "R-726: Robert John Buchanan b. 22 Nov 1867, Burnley 1892-94; one Scotland cap 1891."
+    "notes": "R-726: Robert John Buchanan b. 22 Nov 1867, Burnley 1892-94; one Scotland cap 1891.",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "john-cox-1870",
@@ -19515,7 +19523,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)"
     ],
-    "notes": "R-726: James Turner b. 6 Oct 1866, Bolton 1889-94 (text: joined 1888)."
+    "notes": "R-726: James Turner b. 6 Oct 1866, Bolton 1889-94 (text: joined 1888).",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "alec-brady-1865-2",
@@ -19534,7 +19544,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)"
     ],
-    "notes": "R-726: Daniel Robertson (Bob) Ramsay, year of birth 1864 only, Northwich Victoria 1892-93, Port Vale 1893-94, Stoke 1888-90."
+    "notes": "R-726: Daniel Robertson (Bob) Ramsay, year of birth 1864 only, Northwich Victoria 1892-93, Port Vale 1893-94, Stoke 1888-90.",
+    "applied": true,
+    "core": true
   },
   {
     "keep": "joseph-dewey-1865",

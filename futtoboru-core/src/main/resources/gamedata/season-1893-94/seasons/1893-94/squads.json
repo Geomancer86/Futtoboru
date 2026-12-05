@@ -2326,7 +2326,6 @@
     "ground": "deepdale",
     "players": [
       "james-trainer-1863",
-      "robert-holmes-1867",
       "jimmy-ross-1866",
       "moses-sanders-1873",
       "frank-becton-1873",
@@ -2358,10 +2357,6 @@
       },
       "james-trainer-1863": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "robert-holmes-1867": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "jimmy-ross-1866": {
@@ -2919,7 +2914,6 @@
     "club": "everton",
     "ground": "goodison-park",
     "players": [
-      "bob-kelso-1863",
       "alf-milward-1865",
       "edgar-chadwick-1869",
       "johnny-holt-1865",
@@ -2960,10 +2954,6 @@
     ],
     "balance": 730,
     "positions": {
-      "bob-kelso-1863": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "alf-milward-1865": {
         "position": "full-back",
         "source": "placeholder"
