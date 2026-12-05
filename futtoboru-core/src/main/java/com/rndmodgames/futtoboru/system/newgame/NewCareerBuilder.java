@@ -168,6 +168,26 @@ public final class NewCareerBuilder {
         return built != null ? built : season;
     }
 
+    /**
+     * START-1892: the shape of a start season's League (the "why" line of its card): how many league editions it
+     * opens with and how many clubs play in them, from its {@code season.json}. {0, 0} when the data has none.
+     */
+    public int[] leagueShape(Season season) {
+        GameData data = database().getGameData();
+        DataRecord r = data == null || season == null || season.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        int divisions = 0;
+        int clubs = 0;
+        for (DataRecord e : r == null ? List.<DataRecord>of() : r.children()) {
+            DataRecord competition = data.get(GameData.COMPETITION, e.ref("competition"));
+            if (competition != null && Competition.COMPETITION_LEAGUE.equalsIgnoreCase(competition.str("type"))) {
+                divisions++;
+                clubs += e.refs("participants").size();
+            }
+        }
+        return new int[] { divisions, clubs };
+    }
+
     /** NG-WORLD (DIV-03): how well the season's data is researched, from the game data's confidence counts */
     public ResearchDepth.Counts researchDepth(Season season) {
         return ResearchDepth.of(database().getGameData(), season != null ? season.getDataId() : null);
@@ -658,6 +678,11 @@ public final class NewCareerBuilder {
             Log.error(Log.UI_MENU, TAG, "ERROR creating initial attribute snapshots:", e);
         }
 
+        // Step 12a (START-1892): a league the data founded before the start day (the Scottish League in 1892) exists
+        // from the start; none in 1888-89
+        com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.atStart(
+                new com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context(currentGame, database(),
+                        Futtoboru.randomOf(app), null));
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)

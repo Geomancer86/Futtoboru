@@ -80,6 +80,46 @@ public final class LeagueFoundingDay {
     }
 
     /**
+     * START-1892 (D31, the Scotland gap): at a new career's start, every league the data founded on or before the start
+     * day (the Scottish League of 30 April 1890 in an 1892-93 start) that the start season does not open by its own
+     * edition: it exists from the start, with its founders and its edition for the start season. No letter (it is
+     * old news). An 1888-89 start has none, so nothing is read or drawn there.
+     */
+    public static List<League> atStart(Context ctx) {
+        List<League> out = new ArrayList<>();
+        if (ctx == null || ctx.game() == null || ctx.database() == null || ctx.game().getGameStartDate() == null
+                || ctx.game().getMainAuthority() == null) {
+            return out;
+        }
+        LocalDateTime start = ctx.game().getGameStartDate();
+        for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
+            if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || opensByEdition(ctx.database(), f.competitionDataId())) {
+                continue;
+            }
+            League league = found(new Context(ctx.game(), ctx.database(), ctx.random(), null), f, start);
+            if (league != null) {
+                out.add(league);
+            }
+        }
+        return out;
+    }
+
+    /** true when the start season has a data edition of the competition (its creation script makes the league) */
+    private static boolean opensByEdition(DatabaseLoader db, String competitionDataId) {
+        Competition c = db.getCompetitionByDataId(competitionDataId);
+        if (c == null || c.getEditions() == null) {
+            return false;
+        }
+        for (CompetitionEdition e : c.getEditions()) {
+            if (db.isPlayEdition(e)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * The first season a league founded on {@code founded} plays: the country's season whose opening day is on or after
      * the founding (30 April 1890 is in Scotland's 1889-90 by date; its first season is 1890-91).
      */
@@ -130,7 +170,9 @@ public final class LeagueFoundingDay {
         }
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
 
-        int year = firstSeason(f.founded().toLocalDate(), f.countryDataId());
+        // START-1892: a league older than the career plays the start season, not its first one
+        LocalDateTime from = now.isAfter(f.founded()) ? now : f.founded();
+        int year = firstSeason(from.toLocalDate(), f.countryDataId());
         SeasonCalendar calendar = SeasonCalendar.forSeason(year, f.countryDataId());
         CompetitionEdition first = new CompetitionEdition();
         first.setId(save.getIdAllocator().nextId());
