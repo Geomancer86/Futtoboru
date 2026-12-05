@@ -874,6 +874,12 @@ public class ContractManager {
         }
         ContractBand band = bandOf(g, club, season);
         LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+        if (day != null && day.atStartOfDay().isBefore(start)) {
+            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
+            // today, so their engagement runs from today to the end of that season, as the founders the data lists
+            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
+            start = day.atStartOfDay();
+        }
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
         int signed = 0;

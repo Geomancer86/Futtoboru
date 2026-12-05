@@ -372,6 +372,12 @@ public final class GameInvariants {
                     check(engaged.add(k.getPlayerId()), w, "two running engagements for " + k.getPlayerId());
                 } else if (waiting && k.getSeason() != null && k.getSeason() == runningSeason + 1) {
                     engaged.add(k.getPlayerId());
+                } else if (k.getSeason() != null && k.getSeason() > runningSeason && k.getStartDate() != null
+                        && game.getGameDate() != null && !k.getStartDate().isAfter(game.getGameDate())) {
+                    // CARRY-90: a club founded before its league's first season (the Irish League's founders, 14 March
+                    // 1890) engages its men from the founding day to the end of that first season (SCO-1890 loader):
+                    // already running, so it covers him; the 1 May rollover leaves such a club alone (nothing ends)
+                    check(engaged.add(k.getPlayerId()), w, "two running engagements for " + k.getPlayerId());
                 }
             }
             for (Long id : squad) {
