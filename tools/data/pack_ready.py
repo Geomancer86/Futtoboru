@@ -167,7 +167,9 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
         table_rows += [r for r in _csv(f) if r.get("season") == season]
     members = [r["club_id"] for r in sorted(table_rows, key=lambda r: _int(r.get("pos")) or 0)]
     out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
-           "table_rows": len(table_rows), "mismatches": [], "exception_notes": []}
+           "table_rows": len(table_rows), "mismatches": [], "exception_notes": [],
+           "table_rows_data": table_rows,
+           "void_rows": sum(1 for r in results if any(w in (r.get("source") or "").lower() for w in ("annulled", "void")))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)
@@ -279,7 +281,14 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             blockers.append(f"{d['label']}: {d['results_file']} missing or empty")
         else:
             n = len(d["members"])
-            if n and d["results"] != n * (n - 1):
+            if d["label"] == "argentine-primera-division":
+                # Argentina 1893 (roadmap item 3): no fixed round robin (triple rounds, withdrawals, a scratched round);
+                # the printed table's games played set the count; annulled/void rows are not matches
+                played = sum(_int(r.get("played")) or 0 for r in d.get("table_rows_data") or [])
+                counted = d["results"] - d.get("void_rows", 0)
+                if played and counted != played // 2:
+                    blockers.append(f"{d['label']}: {counted} counted results, the printed table has {played // 2}")
+            elif n and d["results"] != n * (n - 1):
                 blockers.append(f"{d['label']}: {d['results']} results, {n} clubs play {n * (n - 1)}")
         if d["mismatches"]:
             blockers.append(f"{d['label']}: results do not reproduce the table ({len(d['mismatches'])} clubs, "

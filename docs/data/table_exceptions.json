@@ -208,5 +208,19 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1893",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "quilmes-club",
+      "buenos-aires-english-high-school"
+    ],
+    "reason": "The printed table counts the 25 Aug 1893 Quilmes v English High School walkover (no score printed; EHS did not show on 30 Jul) as a played match: Quilmes 3 wins, EHS 5 losses, 8 played each. results_1893_argentina.csv keeps the walkover row without goals, so the computed table is one game short for both clubs. The walkover winner is implied by the printed table, not stated.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ]
   }
 ]
