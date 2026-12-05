@@ -34,6 +34,11 @@ public final class MatchEventLog {
 
     private int[] rows;
     private int size;
+    /**
+     * RULE-EFF2: ticks the referee added to the first half (IFAB 1898), so the second half's minutes count from its own
+     * kick-off; 0 before 1898-99 (and then not in the saved form, which stays as it was).
+     */
+    private int firstHalfAddedTicks;
 
     /**
      * @param surface         {@code Surface.ordinal()}, -1 unknown
@@ -111,17 +116,30 @@ public final class MatchEventLog {
         return wetnessPermille / 1000.0;
     }
 
-    /** The match minute of a tick: 1..half in the first half, half+1..2*half in the second. */
+    /**
+     * The match minute of a tick: 1..half in the first half, half+1..2*half in the second. RULE-EFF2: time the referee
+     * added to a half counts as its last minute.
+     */
     public int minuteOf(long tick) {
         long perMinute = 60L * tickHz;
         long halfTicks = halfMinutes * perMinute;
         if (halfMinutes == 0) {
             return (int) (tick / perMinute) + 1;
         }
-        if (tick < halfTicks) {
+        long secondFrom = halfTicks + firstHalfAddedTicks;
+        if (tick < secondFrom) {
             return (int) Math.min(halfMinutes, tick / perMinute + 1);
         }
-        return halfMinutes + (int) Math.min(halfMinutes, (tick - halfTicks) / perMinute + 1);
+        return halfMinutes + (int) Math.min(halfMinutes, (tick - secondFrom) / perMinute + 1);
+    }
+
+    /** RULE-EFF2: the ticks the referee added to the first half (from 1898-99; 0 before). */
+    public void setFirstHalfAddedTicks(long ticks) {
+        this.firstHalfAddedTicks = (int) Math.max(0, Math.min(Integer.MAX_VALUE, ticks));
+    }
+
+    public int firstHalfAddedTicks() {
+        return firstHalfAddedTicks;
     }
 
     public MatchEventType type(int i) {
@@ -239,6 +257,9 @@ public final class MatchEventLog {
             varint(out, zigzag((short) rows[o + POS]));
             varint(out, rows[o + DATA]);
         }
+        if (firstHalfAddedTicks > 0) { // RULE-EFF2: an optional trailer, read only when present
+            varint(out, firstHalfAddedTicks);
+        }
         return FORMAT + Base64.getUrlEncoder().withoutPadding().encodeToString(out.toByteArray());
     }
 
@@ -277,6 +298,9 @@ public final class MatchEventLog {
                 log.rows[o + DATA] = readVarint(bytes, at);
             }
             log.size = n;
+            if (at[0] < bytes.length) {
+                log.firstHalfAddedTicks = readVarint(bytes, at);
+            }
             return at[0] == bytes.length ? log : null;
         } catch (IllegalArgumentException | ArrayIndexOutOfBoundsException e) {
             return null;

@@ -147,7 +147,8 @@ public final class InstantMatchEngine implements MatchEngine {
         // TAC-03: each captain's toss order (captainDecides, the default, leaves the draw bit for bit)
         MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"), home.tactic.step("toss"),
                 away.tactic.step("toss"));
-        double ground = surface == Surface.MUDDY ? MUD_GOALS : 1.0;
+        // RULE-EFF2: the laws of the day (added time 1898, the advantage 1903); exactly 1 before, bit for bit
+        double ground = (surface == Surface.MUDDY ? MUD_GOALS : 1.0) * LawGoals.factor(fixture);
 
         // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)
         boolean mud = surface == Surface.MUDDY;
