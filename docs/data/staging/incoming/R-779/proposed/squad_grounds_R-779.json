@@ -1,0 +1,965 @@
+[
+  {
+    "season": "1909-10",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"1881, 1890-present\"; lead \"since 1890\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-770 sidecar (not refetched): Tenancy printed: Sheffield United (1889-present) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Sunderland (1898-1997)\"; lead \"home of Sunderland from 1898 to 1997\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenancy \"Notts County F.C. (1873-1877, 1894-1910)\"; text says the club \"finally left in 1910\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Everton (1892-2025)\", Opened 24 August 1892."
+  },
+  {
+    "season": "1909-10",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox Opened 2 September 1899, tenant \"Sheffield Wednesday (1899-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Preston North End F.C. (1878-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Bury (1885-2019, 2023-)\"; lead \"continuous use by Bury until August 2019\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Nottingham Forest (1898-present)\", Opened 3 September 1898; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-764 sidecar (not refetched): Printed (Ayresome Park lead): home to Middlesbrough \"from its construction in time for the 1903-04 season, until the Riverside Stadium opened in 1995\"; infobox Opened 1903, Closed 1995. Range 1903-1995."
+  },
+  {
+    "season": "1909-10",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Royal/Woolwich Arsenal (1888-1890, 1893-1913)\"; text says the club moved back before the start of 1893-94."
+  },
+  {
+    "season": "1909-10",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Bolton Wanderers F.C. (1895-1997)\"; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-776 sidecar (not refetched): Fetched in R-776. Infobox tenants Derby County (1895-1997); lead \"home of Derby County from 1895 until 1997\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Leicester City FC (1891-2002)\", Opened 1891, Closed 2002; body text says the club was then named Leicester Fosse."
+  },
+  {
+    "season": "1909-10",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1909-10",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1909-10",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Wolverhampton Wanderers (1889-present)\", Opened 1889; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1909-10",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"West Bromwich Albion (1900-present)\", Opened 3 September 1900; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Blackpool F.C. (1900, 1901-present)\"; text \"start of the 1901-02 season ... permanent home\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Stockport County (1902-present)\", Opened 1891; text \"moved there from Green Lane in 1902\", first game v Gainsborough Trinity in 1902; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Burnley F.C. (1883-present)\", Opened 17 February 1883; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Lincoln City (1895-present)\", Opened 1895; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-762 sidecar (not refetched): R-762: infobox 'Clapton Orient (1896-1930)'."
+  },
+  {
+    "season": "1909-10",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: infobox tenants \"Leeds City (1904-1919) Football\"; Opened 1897 (fetched)."
+  },
+  {
+    "season": "1909-10",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1909-10",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Grimsby Town (1899-present)\", Opened 2 September 1899; text \"moved into their new Blundell Park stadium in the summer of 1899\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Sunderland (1898-1997)\"; lead \"home of Sunderland from 1898 to 1997\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Everton (1892-2025)\", Opened 24 August 1892."
+  },
+  {
+    "season": "1910-11",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox Opened 2 September 1899, tenant \"Sheffield Wednesday (1899-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1910-11",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-770 sidecar (not refetched): Tenancy printed: Sheffield United (1889-present) infobox."
+  },
+  {
+    "season": "1910-11",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Royal/Woolwich Arsenal (1888-1890, 1893-1913)\"; text says the club moved back before the start of 1893-94."
+  },
+  {
+    "season": "1910-11",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"1881, 1890-present\"; lead \"since 1890\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Preston North End F.C. (1878-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1910-11",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-764 sidecar (not refetched): Printed (Ayresome Park lead): home to Middlesbrough \"from its construction in time for the 1903-04 season, until the Riverside Stadium opened in 1995\"; infobox Opened 1903, Closed 1995. Range 1903-1995."
+  },
+  {
+    "season": "1910-11",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Bury (1885-2019, 2023-)\"; lead \"continuous use by Bury until August 2019\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1910-11",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Nottingham Forest (1898-present)\", Opened 3 September 1898; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"West Bromwich Albion (1900-present)\", Opened 3 September 1900; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Bolton Wanderers F.C. (1895-1997)\"; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-762 sidecar (not refetched): R-762: infobox 'Clapton Orient (1896-1930)'."
+  },
+  {
+    "season": "1910-11",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-776 sidecar (not refetched): Fetched in R-776. Infobox tenants Derby County (1895-1997); lead \"home of Derby County from 1895 until 1997\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Blackpool F.C. (1900, 1901-present)\"; text \"start of the 1901-02 season ... permanent home\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Burnley F.C. (1883-present)\", Opened 17 February 1883; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Wolverhampton Wanderers (1889-present)\", Opened 1889; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1910-11",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: infobox tenants \"Leeds City (1904-1919) Football\"; Opened 1897 (fetched)."
+  },
+  {
+    "season": "1910-11",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1910-11",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1910-11",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Leicester City FC (1891-2002)\", Opened 1891, Closed 2002; body text says the club was then named Leicester Fosse."
+  },
+  {
+    "season": "1910-11",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Stockport County (1902-present)\", Opened 1891; text \"moved there from Green Lane in 1902\", first game v Gainsborough Trinity in 1902; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Barnsley (1887-present)\", Opened 1888; open end, start printed, club still there."
+  },
+  {
+    "season": "1910-11",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Lincoln City (1895-present)\", Opened 1895; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"1881, 1890-present\"; lead \"since 1890\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Everton (1892-2025)\", Opened 24 August 1892."
+  },
+  {
+    "season": "1911-12",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Newcastle United (1892-present)\", Opened 1892; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Bolton Wanderers F.C. (1895-1997)\"; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox Opened 2 September 1899, tenant \"Sheffield Wednesday (1899-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-764 sidecar (not refetched): Printed (Ayresome Park lead): home to Middlesbrough \"from its construction in time for the 1903-04 season, until the Riverside Stadium opened in 1995\"; infobox Opened 1903, Closed 1995. Range 1903-1995."
+  },
+  {
+    "season": "1911-12",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Sunderland (1898-1997)\"; lead \"home of Sunderland from 1898 to 1997\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Royal/Woolwich Arsenal (1888-1890, 1893-1913)\"; text says the club moved back before the start of 1893-94."
+  },
+  {
+    "season": "1911-12",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-770 sidecar (not refetched): Tenancy printed: Sheffield United (1889-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Preston North End F.C. (1878-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Bury (1885-2019, 2023-)\"; lead \"continuous use by Bury until August 2019\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-776 sidecar (not refetched): Fetched in R-776. Infobox tenants Derby County (1895-1997); lead \"home of Derby County from 1895 until 1997\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Burnley F.C. (1883-present)\", Opened 17 February 1883; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-762 sidecar (not refetched): R-762: infobox 'Clapton Orient (1896-1930)'."
+  },
+  {
+    "season": "1911-12",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Wolverhampton Wanderers (1889-present)\", Opened 1889; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Grimsby Town (1899-present)\", Opened 2 September 1899; text \"moved into their new Blundell Park stadium in the summer of 1899\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Leicester City FC (1891-2002)\", Opened 1891, Closed 2002; body text says the club was then named Leicester Fosse."
+  },
+  {
+    "season": "1911-12",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1911-12",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-760 sidecar (not refetched): Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1911-12",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Blackpool F.C. (1900, 1901-present)\"; text \"start of the 1901-02 season ... permanent home\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Nottingham Forest (1898-present)\", Opened 3 September 1898; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenant \"Stockport County (1902-present)\", Opened 1891; text \"moved there from Green Lane in 1902\", first game v Gainsborough Trinity in 1902; open end, start printed, club still there."
+  },
+  {
+    "season": "1911-12",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1911-12",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1911-12",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: infobox tenants \"Leeds City (1904-1919) Football\"; Opened 1897 (fetched)."
+  },
+  {
+    "season": "1911-12",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-779: printed range reused from the R-777 sidecar (not refetched): R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  }
+]
