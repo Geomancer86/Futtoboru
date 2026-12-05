@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.scripts.BasicScript;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
@@ -35,6 +36,8 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
+import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveSummary;
 
 /**
  * U-20e: starts a new career from the player's {@link NewCareerChoices} (the logic that sat in the Start Game click
@@ -699,6 +702,209 @@ public final class NewCareerBuilder {
 
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
+    }
+
+    // ------------------------------------------------------------------------------------------------ carry on
+
+    /** CARRY-89b: why a carry-on could not start (a language key and its one argument, shown in a dialog). */
+    public static final class CarryOnException extends RuntimeException {
+
+        private static final long serialVersionUID = 1L;
+        private final String key;
+        private final String argument;
+
+        public CarryOnException(String key, String argument, String detail) {
+            super(key + ": " + detail);
+            this.key = key;
+            this.argument = argument;
+        }
+
+        /** the language key of the message (one {@code {0}}: the save, club or season named) */
+        public String key() {
+            return key;
+        }
+
+        public String argument() {
+            return argument;
+        }
+    }
+
+    public static final String CARRY_ERROR_LOAD = "carry_error_load";
+    public static final String CARRY_ERROR_SEASON = "carry_error_season";
+    public static final String CARRY_ERROR_NO_CLUB = "carry_error_no_club";
+    public static final String CARRY_ERROR_CLUB_MISSING = "carry_error_club_missing";
+    public static final String CARRY_ERROR_FINISH = "carry_error_finish";
+
+    /**
+     * CARRY-89b: the start season a career can be carried on from into {@code option}: the start season of the year
+     * before (1888-89 for 1889-90), or null (the first season, or no start season the year before).
+     */
+    public static SeasonOption carryFrom(List<SeasonOption> all, SeasonOption option) {
+        if (option == null || option.startDate() == null) {
+            return null;
+        }
+        int year = SeasonCalendar.startYearOf(option.startDate().toLocalDate());
+        for (SeasonOption o : all) {
+            if (o != option && o.startDate() != null
+                    && SeasonCalendar.startYearOf(o.startDate().toLocalDate()) == year - 1) {
+                return o;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * CARRY-89b: whether a save stands in the season starting {@code year} (from April of that year up to the 1 May
+     * rollover that closes it) and can be loaded.
+     */
+    public static boolean savedIn(SaveSummary save, int year) {
+        if (save == null || !save.isLoadable() || save.getGameDate() == null) {
+            return false;
+        }
+        LocalDate day = save.getGameDate().toLocalDate();
+        return !day.isBefore(LocalDate.of(year, java.time.Month.APRIL, 1))
+                && day.isBefore(SeasonCalendar.forSeason(year).rolloverDay());
+    }
+
+    /** CARRY-89b: the saves of the saves folder that stand in the season starting {@code year}, newest first */
+    public static List<SaveSummary> carryOverSaves(int year) {
+        List<SaveSummary> out = new ArrayList<>();
+        for (SaveSummary s : SaveLoadSystem.listSaves()) {
+            if (savedIn(s, year)) {
+                out.add(s);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * CARRY-89b (producer 4 Dec): "Carry on my career". Loads the save, lets the committee finish its season when it
+     * stands before the rollover (on the save's own database), builds the {@code target} season's start world for the
+     * save's club with the save's secretary and background (New Game's own path: {@link Futtoboru#prepareNewGame(Long,
+     * String)} with the save's seed, then {@link #start}), moves club, men and history over
+     * ({@link CareerCarryOver#carryOver}) and makes the carried game the application's current one with fresh engine
+     * managers. The caller resets the navigation and opens the game screen.
+     *
+     * @throws CarryOnException when the save will not load, is not of the season before, has no club or the new
+     *                          season's world lacks the club (the application may be left on another database: New
+     *                          Game builds its own again)
+     */
+    public CareerCarryOver.Result carryOn(File saveFile, Season target) {
+        String name = saveFile.getName();
+        LoadResult loaded = SaveLoadSystem.loadGame(saveFile);
+        if (!loaded.isLoaded() || loaded.getGame() == null) {
+            throw new CarryOnException(CARRY_ERROR_LOAD, name, String.valueOf(loaded.getMessage()));
+        }
+        SaveGame played = loaded.getGame();
+        LocalDateTime targetStart = target.getStartDate();
+        int year = SeasonCalendar.startYearOf(targetStart.toLocalDate());
+        if (played.getGameDate() == null || played.getGameStartDate() == null
+                || SeasonCalendar.startYearOf(played.getGameStartDate().toLocalDate()) != year - 1
+                || !played.getGameDate().toLocalDate().isBefore(SeasonCalendar.forSeason(year - 1).rolloverDay())) {
+            throw new CarryOnException(CARRY_ERROR_SEASON, Season.label(year - 1),
+                    name + " is not a " + Season.label(year - 1) + " career");
+        }
+        Person owner = played.getOwner();
+        Club club = played.getCurrentClub();
+        if (owner == null || club == null) {
+            throw new CarryOnException(CARRY_ERROR_NO_CLUB, name, "no club of the player's");
+        }
+        String clubDataId = club.getDataId();
+        String clubName = club.getName();
+        String professionId = owner.getPrimaryProfession() != null ? owner.getPrimaryProfession().getDataId() : null;
+        String countryId = owner.getCurrentCountry() != null ? owner.getCurrentCountry().getDataId() : null;
+        String birthCountryId = owner.getCountry() != null ? owner.getCountry().getDataId() : null;
+        List<String> countryIds = new ArrayList<>();
+        for (Country c : played.getSelectedCountries()) {
+            if (c != null && c.getDataId() != null) {
+                countryIds.add(c.getDataId());
+            }
+        }
+        Map<String, String> world = new java.util.TreeMap<>(played.getWorld());
+
+        // the save's season is played out first, on the database it was built from
+        if (CareerCarryOver.needsSeasonEnd(played, targetStart)) {
+            try {
+                CareerCarryOver.finishSeason(app, played);
+            } catch (RuntimeException e) {
+                throw new CarryOnException(CARRY_ERROR_FINISH, name, String.valueOf(e.getMessage()));
+            }
+        }
+
+        // the new season's world, from the save's seed
+        app.prepareNewGame(played.getSeed() != null ? played.getSeed() : app.getSeed(), target.getDataId());
+        DatabaseLoader db = database();
+        Season season = db.getSeasonByDataId(target.getDataId());
+        Club startClub = clubDataId != null ? db.getClubByDataId(clubDataId) : null;
+        if (season == null || startClub == null) {
+            throw new CarryOnException(CARRY_ERROR_CLUB_MISSING, clubName, clubDataId + " not in " + target.getDataId());
+        }
+        Profession profession = professionId != null ? db.getProfessionByDataId(professionId) : null;
+        if (profession == null || !hasClub(profession)) {
+            Profession secretary = db.getProfessionByDataId(Profession.SECRETARY);
+            profession = secretary != null ? secretary : db.getProfessionByDataId(Profession.MANAGER);
+        }
+        Country starting = countryId != null && db.getCountryByDataId(countryId) != null
+                ? db.getCountryByDataId(countryId) : startClub.getCountry();
+        List<Country> countries = new ArrayList<>();
+        for (String id : countryIds) {
+            Country c = db.getCountryByDataId(id);
+            if (c != null && !clubsOf(c).isEmpty()) {
+                countries.add(c);
+            }
+        }
+        if (countries.isEmpty()) {
+            for (CountryOption o : countries(season)) {
+                if (o.available()) {
+                    countries.add(o.country());
+                }
+            }
+        }
+        Country birthCountry = birthCountryId != null && db.getCountryByDataId(birthCountryId) != null
+                ? db.getCountryByDataId(birthCountryId) : starting;
+        // a stand-in owner for the start (the save's secretary replaces him in the carry-over, keeping his own id)
+        Person standIn = new Person();
+        standIn.setName(owner.getName());
+        standIn.setLastname(owner.getLastname());
+        standIn.setBirthDate(owner.getBirthDate());
+        standIn.setCountry(birthCountry);
+        NewCareerChoices choices = new NewCareerChoices().season(season).manager(standIn).countries(countries)
+                .startingCountry(starting).profession(profession).club(startClub)
+                .ecsEngine(com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
+                        .equals(world.get(WorldOptions.MATCH_ENGINE)));
+        SaveGame fresh = start(choices);
+        // the career's own options (engine, preset, difficulty, desk...) stay the save's; the start season is the new one
+        for (Map.Entry<String, String> e : world.entrySet()) {
+            String key = e.getKey();
+            if (!WorldOptions.START_SEASON.equals(key) && !StartDate.WORLD_KEY.equals(key)
+                    && !WorldOptions.SEED.equals(key) && !WorldOptions.SEED_TYPED.equals(key)) {
+                fresh.getWorld().put(key, e.getValue());
+            }
+        }
+
+        CareerCarryOver.Result result;
+        try {
+            result = CareerCarryOver.carryOver(app, played, fresh);
+        } catch (IllegalArgumentException e) {
+            throw new CarryOnException(CARRY_ERROR_CLUB_MISSING, clubName, e.getMessage());
+        }
+        // the secretary's background and countries are this world's objects
+        owner.setPrimaryProfession(profession);
+        owner.setCurrentCountry(starting);
+        owner.setCountry(birthCountry);
+        bindCarried(result.game());
+        Log.info(Log.UI_MENU, TAG, "=== CAREER CARRIED ON: " + clubName + " into " + target.getDataId() + " ===");
+        return result;
+    }
+
+    /** CARRY-89b: the carried game becomes the current one with fresh engine managers (as a loaded game is bound) */
+    private void bindCarried(SaveGame game) {
+        app.startLoadedGame(game);
+        com.rndmodgames.futtoboru.engine.ScriptsManager scripts = new com.rndmodgames.futtoboru.engine.ScriptsManager(app);
+        com.rndmodgames.futtoboru.engine.AuthorityManager authority =
+                new com.rndmodgames.futtoboru.engine.AuthorityManager(app);
+        app.setScriptsManager(scripts);
+        app.setGameEngine(new com.rndmodgames.futtoboru.engine.FuttoboruGameEngine(app, scripts, authority));
     }
 
     private static void logScripts(Season season) {
