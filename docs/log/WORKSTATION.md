@@ -1394,3 +1394,4 @@
 - 2026-12-04 · PARKED (research) · R-772 Argentina 1893 structure: validator rejects season id 1893; branch ws/R-R-772 kept unmerged; asked the D61 PM for the calendar-year season id form.
 - 2026-12-05 · MERGE (research) · R-772 @ f872b062 + R-770 @ 4ab0ac67 · TOOL season_rules accepts calendar-year YYYY ids for inverted-calendar countries only (+test, 28 pass); Argentina 1893 structure folded (staging-only, D43); follow-on grounds L1 passed 1894-98, towns 100% (validate 0 errors, validate.py 0 errors); branches deleted (D49).
 - 2026-12-05 · CLAIM (research) · R-774 Argentina 1894-96 structure.
+- 2026-12-05 · MERGE (research) · R-774 @ 083be19d · Argentina 1894-96 season and history files (staging-only, D43) (validate 0 errors); branch deleted (D49).

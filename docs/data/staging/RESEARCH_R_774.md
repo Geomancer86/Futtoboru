@@ -20,3 +20,13 @@ None: all members already staged (Lomas Academicals on RSSSF = lomas-academy; Qu
 - Points rule never stated (2/1 implied); format stated only for 1896 (en). No match lists copied; many results missing or provisional (~) on RSSSF.
 - Match weekdays in the calendars are the calendar day of the first/last printed date (unverified). 1895/1896 first/last dates are bracketed (reconstructed) on RSSSF.
 - en Wikipedia says 1895 was Railway's last tournament, but neither the en 1895 table nor RSSSF 1895 lists Railway (RSSSF lists it, withdrawn, in 1894). Kept as a low-confidence event.
+
+## Fold (R-774, 2026-12-05)
+- `incoming/R-774/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1894/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
