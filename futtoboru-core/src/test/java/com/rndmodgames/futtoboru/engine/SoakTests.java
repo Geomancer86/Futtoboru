@@ -384,6 +384,8 @@ class SoakTests extends BaseTest {
     static void checkSaveRoundTrip(String where, SaveGame game) {
         String text = SaveCodec.encode(game, "soak", LocalDateTime.of(2000, 1, 1, 0, 0));
         LoadResult back = SaveCodec.decode(text);
+        // FIX-CLUBREF: the decode bound the database to the copy; the live game plays on, so it gets the lookups back
+        SaveCodec.rebind(game);
         assertTrue(back.isLoaded(), where + ": the save loads: " + back);
         assertEquals(GameFingerprint.of(game).toString(), GameFingerprint.of(back.getGame()).toString(),
                 where + ": save/load equality");
