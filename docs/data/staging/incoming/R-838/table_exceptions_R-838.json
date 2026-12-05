@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "sportivo-barracas",
+      "club-progresista",
+      "club-atletico-huracan",
+      "nueva-chicago",
+      "argentinos-juniors",
+      "club-el-porvenir",
+      "platense-ii-buenos-aires"
+    ],
+    "reason": "AAF Copa Campeonato 1924. The printed table equals the rows for 20 of 22 clubs. Sportivo Barracas: the table has GA 27, the rows 26; Progresista: the table has GF 23, the rows 21 (W-D-L and points agree); the printed pages give no match or score that explains these goals, and no score is taken from a table. Also listed: clubs with rows without goals (awards and matches decided on points, which count as a win and a loss): Platense II lp-wp Huracan (round 5), Argentinos Juniors lp-wp Sportivo Barracas (round 22, Argentinos Juniors withdrew), El Porvenir wp-lp Platense II (round 27, Platense II withdrew) and Nueva Chicago v Huracan (21 December, suspended at 30 minutes, Nueva Chicago won the points; printed 0-0 not taken). Three matches suspended and not continued keep their printed scores (Argentino de Banfield 2-0 Nueva Chicago at 60, Sportivo Dock Sud 1-1 Sportivo del Norte at 82, Sportivo del Norte 0-2 San Fernando at 78). Five matches were never disputed (All Boys-Boca Juniors, Alvear-Huracan, Huracan-Porteno, Progresista-Boca Juniors, Huracan-Sportsman): no rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "argentino-del-sud",
+      "estudiantil-porteno",
+      "club-atletico-atlanta",
+      "ferro-carril-oeste",
+      "banfield-athletic-club",
+      "sportivo-buenos-aires",
+      "platense",
+      "barracas-central",
+      "velez-sarsfield"
+    ],
+    "reason": "Asociacion Amateurs 1924. The printed table equals the rows for 19 of 24 clubs. Independiente, Argentino del Sud and Estudiantil Porteno: the table counts the goals of the two matches suspended and decided on points (Independiente v Argentino del Sud, printed 1-1 at 74 minutes, Independiente won the points; Argentino del Sud v Estudiantil Porteno, printed 1-1 at 70 minutes, Estudiantil Porteno won the points), the rows hold them as awards without goals (Independiente GF 48 GA 10 against 47 and 9; Estudiantil Porteno 17 and 38 against 16 and 37; Argentino del Sud 25 and 37 against 23 and 35); Argentino del Sud's 12 points are 14 minus the printed 2-point deduction. Atlanta: the table has GF 24, the rows 23, and Ferro Carril Oeste: the table has GA 43, the rows 42 (W-D-L and points agree); no printed match explains the goal and no score is taken from a table. Also listed: Banfield wp-lp Argentino del Sud (19 October, Argentino del Sud withdrew), a row without goals; matches suspended and continued are a row without goals plus the later row (Sportivo Buenos Aires v Velez Sarsfield, printed 0-0 at 1 minute on 13 July, continued 9 November; Platense v Barracas Central, printed 0-0 at 20 minutes on 14 September, continued 26 October). Matches suspended and not continued keep the printed score (Tigre 2-1 Racing Club at 84, Quilmes 1-1 Atlanta at 75, Banfield 2-2 Quilmes at 87, Estudiantes LP 0-1 Sportivo Buenos Aires at 55, River Plate 3-0 Sportivo Buenos Aires at 82).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ]
+  }
+]
