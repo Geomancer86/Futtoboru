@@ -666,7 +666,8 @@
       "bob-parkinson-1873",
       "george-winstanley-1865"
     ],
-    "notes": "R-62: 1896-97 Blackpool squad table (Second Division, 8th on 31 points, first League season; 21 players used). Not copied from another season: only men the page places in 1896-97.  Reused ids (same club already had the man): none. Sources: https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    "notes": "R-62: 1896-97 Blackpool squad table (Second Division, 8th on 31 points, first League season; 21 players used). Not copied from another season: only men the page places in 1896-97.  Reused ids (same club already had the man): none. Sources: https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season Ground source: https://en.wikipedia.org/wiki/Raikes_Hall",
+    "ground": "raikes-hall-blackpool"
   },
   {
     "club": "aston-villa",
@@ -836,8 +837,8 @@
       "tom-booth-1874",
       "tom-nicol-1870"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: text: the following November (1896 implied); month-only not used",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: text: the following November (1896 implied); month-only not used Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park",
     "moves": [
       {
         "person": "tom-nicol-1870",
@@ -869,7 +870,8 @@
       "thomas-miller-bolton-wanderers-1865",
       "jack-shutt-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "burnley",
@@ -898,8 +900,8 @@
       "willie-tatham-burnley-1865",
       "james-almond-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-hartley-1876: infobox: Sunderland 1895-96, Burnley 1896-97 | tommy-morrison-1865: text: Burnley return February 1897",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-hartley-1876: infobox: Sunderland 1895-96, Burnley 1896-97 | tommy-morrison-1865: text: Burnley return February 1897 Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor",
     "moves": [
       {
         "person": "jimmy-hartley-1876",
@@ -938,7 +940,8 @@
       "james-henderson-1865-2",
       "jack-plant-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "darwen",
@@ -971,8 +974,8 @@
       "jimmy-stevenson-1865",
       "john-cox-1870"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-turner-1865-2: infobox: Stoke 1894-96, Derby 1896-98",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-turner-1865-2: infobox: Stoke 1894-96, Derby 1896-98 Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby",
     "moves": [
       {
         "person": "jimmy-turner-1865-2",
@@ -999,7 +1002,8 @@
       "thomas-jenkinson-1877",
       "john-webster-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia James Bagshaw (footballer, born 1874): Gainsborough Trinity 1896-98. Source: https://en.wikipedia.org/wiki/James_Bagshaw_(footballer,_born_1874) R-444: Wikipedia infoboxes: Thomas Jenkinson (Gainsborough Trinity 1896-97, 0 apps), John Webster (1896-98, 47 apps). Not a full squad. Sources: https://en.wikipedia.org/wiki/Thomas_Jenkinson_(footballer,_born_1877), https://en.wikipedia.org/wiki/John_Webster_(footballer)"
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia James Bagshaw (footballer, born 1874): Gainsborough Trinity 1896-98. Source: https://en.wikipedia.org/wiki/James_Bagshaw_(footballer,_born_1874) R-444: Wikipedia infoboxes: Thomas Jenkinson (Gainsborough Trinity 1896-97, 0 apps), John Webster (1896-98, 47 apps). Not a full squad. Sources: https://en.wikipedia.org/wiki/Thomas_Jenkinson_(footballer,_born_1877), https://en.wikipedia.org/wiki/John_Webster_(footballer) Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "grimsby-town",
@@ -1019,7 +1023,8 @@
       "herve-josse-robinson-1874",
       "alexander-james-john-wallace-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "abbey-park"
   },
   {
     "club": "leicester-fosse",
@@ -1033,7 +1038,8 @@
       "billy-dorrell-1865",
       "arthur-howes-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "lincoln-city",
@@ -1083,8 +1089,8 @@
       "joseph-wetherell-1880",
       "thomas-clifford-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: summer of 1896; no month printed | billy-draycott-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1869 | harry-stafford-1869: infobox 1890-96 Crewe, 1896-1903 Newton Heath R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them).",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: summer of 1896; no month printed | billy-draycott-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1869 | harry-stafford-1869: infobox 1890-96 Crewe, 1896-1903 Newton Heath R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Bank_Street_(stadium)",
+    "ground": "bank-street-clayton",
     "moves": [
       {
         "person": "caesar-jenkyns-1866",
@@ -1124,7 +1130,8 @@
       "fred-forman-1873",
       "willie-wragg-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)",
+    "ground": "town-ground-nottingham"
   },
   {
     "club": "notts-county",
@@ -1142,8 +1149,8 @@
       "will-devey-1866",
       "william-smith-1868-2"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. george-kinsey-1866: infobox boundary",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. george-kinsey-1866: infobox boundary Ground source: https://en.wikipedia.org/wiki/Trent_Bridge",
+    "ground": "trent-bridge",
     "moves": [
       {
         "person": "george-kinsey-1866",
@@ -1169,7 +1176,8 @@
       "sandy-tait-1873",
       "sandy-brown-1879"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
@@ -1185,7 +1193,8 @@
       "john-russell-1865-2",
       "james-boyle-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "sheffield-united",
@@ -1209,7 +1218,8 @@
       "fred-priest-1875",
       "walter-bennett-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "sheffield-wednesday",
@@ -1232,7 +1242,8 @@
       "henry-davis-1873",
       "james-melia-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C. https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C. https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "olive-grove"
   },
   {
     "club": "sunderland",
@@ -1257,7 +1268,8 @@
       "andrew-wilson-sunderland-1865",
       "william-milne-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Newcastle_Road_(stadium)",
+    "ground": "newcastle-road"
   },
   {
     "club": "walsall",
@@ -1278,8 +1290,8 @@
       "jack-taggart-1872",
       "edward-henry-peers-1872"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Walsall in 1896-97: Felix Mooney (1896-97, 0 apps), John Paddock (1896-97, 3 apps; the article's stats table prints 1992-93, a conflict not resolved), Arthur Griffin (1896-1900, 82 apps); ids reused (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/Felix_Mooney, https://en.wikipedia.org/wiki/John_Paddock_(footballer), https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. dickie-baugh-1864: text: in 1896 R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them).",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Walsall in 1896-97: Felix Mooney (1896-97, 0 apps), John Paddock (1896-97, 3 apps; the article's stats table prints 1992-93, a conflict not resolved), Arthur Griffin (1896-1900, 82 apps); ids reused (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/Felix_Mooney, https://en.wikipedia.org/wiki/John_Paddock_(footballer), https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. dickie-baugh-1864: text: in 1896 R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall",
     "moves": [
       {
         "person": "dickie-baugh-1864",
@@ -1305,8 +1317,8 @@
       "billy-bassett-1869",
       "roddy-mcleod-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. albert-flewitt-1865: infobox boundary (text: five months after August 1895; month not printed)",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. albert-flewitt-1865: infobox boundary (text: five months after August 1895; month not printed) Ground source: https://en.wikipedia.org/wiki/Stoney_Lane",
+    "ground": "stoney-lane",
     "moves": [
       {
         "person": "albert-flewitt-1865",
@@ -1345,7 +1357,8 @@
       "william-smith-1872",
       "joseph-mcmain-1872"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "burton-swifts",
@@ -1361,7 +1374,8 @@
       "peter-rae-burton-swifts-1865",
       "joseph-dewey-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). R-769: names printed in match line-ups on https://www.lfchistory.net/games/4837. Reused a staged id only where the exact name is unique and staged at this club."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-767: Wikipedia infobox years rows covering 1896-97 (start year <= 1896, end year >= 1897); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). R-769: names printed in match line-ups on https://www.lfchistory.net/games/4837. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "burton-wanderers",

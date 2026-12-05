@@ -618,5 +618,29 @@
     ],
     "confidence": "unverified",
     "notes": "Tenancy printed: Wolverhampton Wanderers (1889-present) infobox; Opened 1889."
+  },
+  {
+    "season": "1896-97",
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: range 1887 to end of 1898-99 — History of SWFC: in 1887 built the Olive Grove ground, opening match The Wednesday v Blackburn Rovers 12 Sep 1887; SWFC: new ground needed for 1899-1900."
+  },
+  {
+    "season": "1897-98",
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: range 1887 to end of 1898-99 — History of SWFC: in 1887 built the Olive Grove ground, opening match The Wednesday v Blackburn Rovers 12 Sep 1887; SWFC: new ground needed for 1899-1900."
   }
 ]

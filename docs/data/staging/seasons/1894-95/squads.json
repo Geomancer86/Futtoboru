@@ -1076,7 +1076,8 @@
       "william-andrews-bolton-wanderers-1865",
       "charlie-henderson-bolton-wanderers-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4504. Reused a staged id only where the exact name is unique and staged at this club."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4504. Reused a staged id only where the exact name is unique and staged at this club. Ground source: https://en.wikipedia.org/wiki/Pikes_Lane",
+    "ground": "pikes-lane"
   },
   {
     "club": "darwen",
@@ -1132,8 +1133,8 @@
       "billy-lindsay-1865",
       "robert-cooper-grimsby-town-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-stott-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1870",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-stott-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1870 Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "abbey-park",
     "moves": [
       {
         "person": "jimmy-stott-1865",
@@ -1157,7 +1158,8 @@
       "william-mcarthur-1865",
       "archie-hughes-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia List of Leicester City players (Jimmy Brown 1893-1899, Jack Lord 1891-1898) and the Jimmy Brown article. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players R-444: Wikipedia infoboxes place these men at Leicester Fosse in 1894-95: Bob Gordon (1894-95, 21 apps), Willie McArthur (1894-96, 55 apps), Archie Hughes (1894-95, 18 apps); ids reused (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/Bob_Gordon_(footballer), https://en.wikipedia.org/wiki/Willie_McArthur, https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia List of Leicester City players (Jimmy Brown 1893-1899, Jack Lord 1891-1898) and the Jimmy Brown article. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players R-444: Wikipedia infoboxes place these men at Leicester Fosse in 1894-95: Bob Gordon (1894-95, 21 apps), Willie McArthur (1894-96, 55 apps), Archie Hughes (1894-95, 18 apps); ids reused (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/Bob_Gordon_(footballer), https://en.wikipedia.org/wiki/Willie_McArthur, https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871) Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "lincoln-city",
@@ -1195,8 +1197,8 @@
       "john-allan-1872",
       "david-calderhead-1864"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-chadburn-1873: infobox boundary",
-    "ground": null,
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-chadburn-1873: infobox boundary Ground source: https://en.wikipedia.org/wiki/Trent_Bridge",
+    "ground": "trent-bridge",
     "moves": [
       {
         "person": "jack-chadburn-1873",
@@ -1221,7 +1223,8 @@
       "james-boyle-1865",
       "robert-stevenson-woolwich-arsenal-1869"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Boyle 1893-1897 and Stevenson 1894-1895 at Woolwich Arsenal."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Boyle 1893-1897 and Stevenson 1894-1895 at Woolwich Arsenal. Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "walsall",
@@ -1242,8 +1245,8 @@
       "peter-campbell-1865",
       "lewis-campbell-1864"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary",
-    "ground": null,
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft",
     "moves": [
       {
         "person": "robert-crone-1870",
@@ -1288,7 +1291,8 @@
       "fred-latham-1865",
       "harry-simpson-1875"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. Ground source: https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "ground": "alexandra-recreation-ground"
   },
   {
     "club": "rotherham-town",

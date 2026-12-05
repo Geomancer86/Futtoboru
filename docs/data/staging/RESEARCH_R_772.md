@@ -24,3 +24,11 @@
 1. Verbatim RSSSF match list into `results.json` for 1893 (needs a source read that prints each line).
 2. 1894 season (Wikipedia/RSSSF arg1894; Rosario Athletic and others join) in the same shape.
 3. Squads for English High School and Railway 1893 (only lomas/flores/quilmes staged).
+
+## Fold (R-772, 2026-12-05)
+- `incoming/R-772/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `competitions.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/bodies_R-772.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

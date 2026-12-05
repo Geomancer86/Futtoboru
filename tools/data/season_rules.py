@@ -10,6 +10,19 @@ import re
 from collections import Counter, defaultdict
 
 SEASON_ID = re.compile(r"^(\d{4})-(\d{2}|\d{4})$")
+CALENDAR_YEAR_ID = re.compile(r"^(\d{4})$")  # a calendar-year season (Argentina...): only for inverted-calendar countries
+
+
+def calendar_year_start(sid, season) -> int | None:
+    """The year of a `YYYY` season id when every country of the season (`countries`) has an inverted `countryCalendars`
+    entry (DATA_MODEL MC-03); None otherwise (2026-12-04, D61 PM: Argentina 1893)."""
+    m = CALENDAR_YEAR_ID.match(sid) if isinstance(sid, str) else None
+    if not m or not isinstance(season, dict):
+        return None
+    countries = [c for c in season.get("countries") or [] if isinstance(c, str)]
+    inverted = {c.get("country") for c in season.get("countryCalendars") or []
+                if isinstance(c, dict) and c.get("inverted") is True}
+    return int(m.group(1)) if countries and all(c in inverted for c in countries) else None
 LEAGUE_COMPETITION = "football-league"
 SECOND_COMPETITION = "football-league-second"  # SJ-91: the Second Division from 1892-93
 LEAGUE_COMPETITIONS = (LEAGUE_COMPETITION, SECOND_COMPETITION)
@@ -172,7 +185,13 @@ def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: di
         w = f"season {sid}"
         y = start_year(sid)
         if y is None:
-            rep.error(w, f"`{sid}` is not a season id (YYYY-YY)")
+            y = calendar_year_start(sid, season)
+        if y is None:
+            if CALENDAR_YEAR_ID.match(str(sid)):
+                rep.error(w, f"`{sid}` is a calendar-year id: allowed only when every country of the season (`countries`) "
+                             "has an inverted `countryCalendars` entry; other seasons use YYYY-YY")
+            else:
+                rep.error(w, f"`{sid}` is not a season id (YYYY-YY)")
             continue
         if not isinstance(season, dict):
             continue
