@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
-| PACE-2 (2.5 R6): match day ~3.8 s -> <=2 s, results unchanged; loading sign on every slow Continue | WORKSTATION | `ws/PACE-2` | 2026-12-05 |
 | SAVE-DIET2 (2.5 S3 follow-up): save text in memory ~30 MB at 1892 -> <=20 MB (event logs, snapshots, old books summarised) | WORKSTATION | `ws/SAVE-DIET2` | 2026-12-05 |
 | ROLL-FLOW (2.5 S4): headless sitting 4: season end + rollover 1888-89 -> 1889-90 -> 1890, fix what breaks | WORKSTATION | `ws/ROLL-FLOW` | 2026-12-05 |
 | W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
@@ -28,7 +27,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PASS-WHY (R3) | ECS pass completion ~28%: check against the 1888 dribbling game; tune or explain it with a why line in the stats panel | Sonnet | WS engine lock: WS takes it |
 | GOLD-DATA (R8) | 1888-89 + 1889-90 records: zero `placeholder` (sourced or labelled generated, D65) | Sonnet | research PM |
 
-**Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
+**Producer call (PACE-2 finding):** a match day = one ECS match (~2 s CPU, already parallel); <=2 s needs result-moving engine cuts + a CAL pass, which reopens D53 C-9 (ECS speed accepted).
+
+**Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 (id block 80,000-89,999, research note 5 Dec) promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
 
 Older leftovers:
 | Card | What | Model | Needs / source |
