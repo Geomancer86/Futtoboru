@@ -10,7 +10,11 @@
   "countries": [
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "editions": [
     {
@@ -114,6 +118,72 @@
         "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930"
       ],
       "notes": "Division de Honor, ten clubs, single round from 13 Apr 1930, full table and 40 of 45 matrix rows (five blank pairings: exception). Colo-Colo champions (third title), Badminton runner-up; Carabineros de Chile (Brigada Central) dissolved in early 1930. Conflict kept: standings and intro relegate Gimnastico Arturo Prat and Santiago National to the Primera Division, the 'Relevos' section says Mac Kay (not in the table) went down to the Segunda and Gimnastico was promoted from it."
+    },
+    {
+      "id": "peruvian-primera-division-1930",
+      "competition": "peruvian-primera-division",
+      "name": "1930 Liga Provincial de Football de Lima, Primera División",
+      "participants": [
+        "alianza-lima",
+        "circolo-sportivo-italiano-lima",
+        "escuela-de-hidroaviacion-lima",
+        "sportivo-union-lima",
+        "universitario-de-deportes",
+        "ciclista-lima",
+        "union-buenos-aires-lima",
+        "sport-progreso-lima",
+        "atletico-chalaco",
+        "sporting-tabaco-lima",
+        "lawn-tennis-de-la-exposicion-lima",
+        "sportivo-tarapaca-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1930",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "Twelve clubs in three groups of four, 14 September to 7 December 1930. The table staged is the three-club title liguilla (goals balance 8-8); the rest is in this note. Group 1: Alianza Lima 6 (8-2), Circolo Sportivo Italiano 3, Escuela de Hidroaviación 2, Sportivo Unión 1. Group 2: Federación Universitaria 5, Ciclista Lima 4, Unión Buenos Aires 2, Sport Progreso 1. Group 3: Atlético Chalaco 6, Sporting Tabaco 4, Lawn Tennis de la Exposición 2, Sportivo Tarapacá 0. Relegation liguilla (2 played each): Sportivo Unión 3, Sportivo Tarapacá 2, Sport Progreso 1 (to División Intermedia 1931). Title liguilla results: Chalaco 2-1 Federación Universitaria (23 Nov), Federación Universitaria 1-1 Alianza Lima (30 Nov), Chalaco 2-1 Alianza Lima (7 Dec); the page also prints a \"title playoff\" Federación Universitaria 3-1 Alianza Lima (no date, not explained) while naming Alianza Lima runner-up: exception filed. Reserve and youth tables not staged. The 9 November Ciclista Lima-Sport Progreso match was annulled (Progreso late) and replayed 23 November, 3-0. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "la-paz-football-association-championship-1930",
+      "competition": "la-paz-football-association-championship",
+      "name": "1930 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1930",
+      "competition": "venezuelan-primera-division",
+      "name": "1930 Venezuelan Primera División (amateur)",
+      "participants": [
+        "centro-atletico-sport-club-caracas",
+        "union-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Venezuela)"
+      ],
+      "notes": "10th edition (\"X Torneo\"). Final Centro Atlético 2-0 Unión SC (Bernardo París 23, Nicolás Cótchico 35; not staged as a result). No table or other matches. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1930",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1930 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "general-cordova-guayaquil",
+        "panama-guayaquil-amateur",
+        "barcelona-guayaquil-amateur",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "The page gives 9 teams for 1930 and 1931. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -193,6 +263,106 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1930, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "09-14",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1930",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1930",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1930"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

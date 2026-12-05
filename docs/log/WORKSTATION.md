@@ -1618,3 +1618,4 @@
 
 - 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)
 - 2026-12-05 · MERGE (research) · R-842 (SP cross-check), R-843 (Chile + Paraguay 1916-30), R-841 (Argentina 1925 AAF, 1926); MERGE-ARG3 content (develop + regenerated argentina.csv 1893-1924, tests green) is on research; develop push blocked by the permission classifier -> asked the producer. CLAIM R-844..R-846.
+- 2026-12-05 · MERGE (research) · R-846 (Mexico 1920-30), R-845 (Peru/Bolivia/Venezuela/Ecuador 1921-30), R-844 (Argentina 1927-28); validate 0. develop merge still waiting on the producer (push to develop blocked by the classifier). CLAIM R-847..R-849.

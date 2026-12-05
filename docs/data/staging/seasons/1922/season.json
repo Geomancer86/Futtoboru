@@ -11,7 +11,9 @@
     "argentina",
     "uruguay",
     "brazil",
-    "chile"
+    "chile",
+    "bolivia",
+    "venezuela"
   ],
   "editions": [
     {
@@ -177,6 +179,33 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1922"
       ],
       "notes": "Series Copa Republica (Brigada Central, 17 points) and Copa Chile (Audax Italiano, 2-0 v General Borgono in its final); Copa Union final 7 Jan 1923 Brigada Central 0-0 Audax Italiano, both named champions. No tables."
+    },
+    {
+      "id": "la-paz-football-association-championship-1922",
+      "competition": "la-paz-football-association-championship",
+      "name": "1922 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1922",
+      "competition": "venezuelan-primera-division",
+      "name": "1922 Venezuelan Primera División (amateur)",
+      "participants": [
+        "centro-atletico-sport-club-caracas",
+        "americas-fc-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1922_(Venezuela)"
+      ],
+      "notes": "es Wikipedia: \"al parecer sólo jugaron dos equipos\" (Centro Atlético and América FBC); 2nd edition, amateur era; no table, results or dates. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -308,6 +337,56 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1922_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1922_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1922_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

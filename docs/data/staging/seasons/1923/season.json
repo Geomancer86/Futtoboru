@@ -12,7 +12,10 @@
     "argentina",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "editions": [
     {
@@ -237,6 +240,46 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1923"
       ],
       "notes": "Series Copa Republica (Brigada Central; runner-up Fundicion Libertad) and Copa Chile (Internado; runner-up Defensor de Chile); Copa Union final 30 May 1924 Brigada Central 0-1 Internado. Internado champions. No tables."
+    },
+    {
+      "id": "la-paz-football-association-championship-1923",
+      "competition": "la-paz-football-association-championship",
+      "name": "1923 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1923",
+      "competition": "venezuelan-primera-division",
+      "name": "1923 Venezuelan Primera División (amateur)",
+      "participants": [
+        "americas-fc-caracas",
+        "centro-atletico-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)"
+      ],
+      "notes": "es Wikipedia: only these two teams apparently played in the first three seasons; Loyola Sport Club possibly also took part (team photo), not staged as a participant. 3rd edition; no table or results of the main tournament (only youth-category scores). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1923",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1923 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "oriente-guayaquil",
+        "ldu-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Third and fourth \"Sin datos\". Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -368,6 +411,81 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1923_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

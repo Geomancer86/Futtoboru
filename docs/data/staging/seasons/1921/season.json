@@ -12,7 +12,8 @@
     "uruguay",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru"
   ],
   "editions": [
     {
@@ -196,6 +197,29 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1921"
       ],
       "notes": "Series Copa Republica (Gimnastico and Magallanes tied on 13, shared) and Copa Chile (Internado and Brigada Central tied on 13, shared); no tables printed. The series deciders were not held (Magallanes and Internado students away); Gimnastico and Brigada Central played the Copa Union and agreed to share it, no score printed."
+    },
+    {
+      "id": "peruvian-primera-division-1921",
+      "competition": "peruvian-primera-division",
+      "name": "1921 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-progreso-lima",
+        "jorge-chavez-no-2-lima",
+        "alianza-lima",
+        "sport-inca-lima",
+        "jorge-chavez-lima",
+        "sport-jose-galvez-lima",
+        "sport-juan-bielovucic-lima",
+        "sport-saenz-pena-lima",
+        "sport-huascar-lima",
+        "union-barranco-lima",
+        "association-alianza-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1921.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1921"
+      ],
+      "notes": "Eleven clubs, 20 played each (es Wikipedia); June to 8 September 1921 in the text, infobox 8 November (start day missing; es Wikipedia is inconsistent). RSSSF prints only positions 1-2 and nine other clubs unordered (\"9, so 11 in total\"); positions 3-11 come from es Wikipedia alone, played only, no W-D-L, goals or points. RSSSF: Sport José Gálvez and Unión Barranco did not enter 1922 and \"that season was eventually cancelled due to the reorganisation of football in Peru\". No results printed. RSSSF \"Sport Alianza\" is staged as alianza-lima (as R-831). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -353,6 +377,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1921, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/peru1921.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "11-08",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/peru1921.html",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/peru1921.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

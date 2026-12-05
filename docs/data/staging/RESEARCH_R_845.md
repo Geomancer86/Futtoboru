@@ -24,3 +24,8 @@ Club ids only from printed names; not merged on name alone (new ids: sportivo-ta
 
 ## Gaps
 All match results (finals, playoffs, liguillas printed only in notes); Peru 1921 W-D-L/goals/points; Peru 1926 goals; full group and promotion tables of 1928 and 1930 as tables; Bolivia, Venezuela and Ecuador participant lists, formats, tables; Peru 1922-25 (no tournament; Division Intermedia / Primera B not staged); Colombia before 1948; DeChalaca, federation and Bolivian history sites not searched.
+
+## Fold (R-845, 2026-12-05)
+- `incoming/R-845/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

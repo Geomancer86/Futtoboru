@@ -11,7 +11,12 @@
     "uruguay",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -114,6 +119,131 @@
           "https://www.rsssf.org/tablesp/parahist.html"
         ],
         "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1927, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1927",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-25",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1927",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1927"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg27.html",
+          "notes": "First match printed 1927-03-20. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg27.html",
+          "notes": "Last match printed within the calendar year 1927-12-31; the rest of the season (postponed matches, continuations and awards) falls in the following January and February. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg27.html"
+        ],
+        "notes": "Matches on Sundays; no midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1927, every month in the start year (inverted)."
     }
@@ -273,6 +403,115 @@
         "https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927"
       ],
       "notes": "Serie de Honor, first edition, five clubs, single round (7 Aug to 20 Nov 1927), David Arellano trophy; Colo-Colo did not take part. 9 rows and the printed table, which equals the rows on every club. Audax Italiano v Union Deportiva Espanola never played. Brigada Central champions (5th title), Audax Italiano runner-up. 2 points a win inferred, not printed."
+    },
+    {
+      "id": "peruvian-primera-division-1927",
+      "competition": "peruvian-primera-division",
+      "name": "1927 Liga Provincial de Football de Lima, Primera División",
+      "participants": [
+        "alianza-lima",
+        "union-buenos-aires-lima",
+        "circolo-sportivo-italiano-lima",
+        "atletico-chalaco",
+        "sportivo-tarapaca-lima",
+        "association-alianza-lima",
+        "sport-progreso-lima",
+        "association-fbc-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1927",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "Eight clubs, single round robin, 22 May to 25 December 1927 (infobox); the FPF board suspended the tournament after three of seven rounds over administrative problems; no relegation. Sources: Diario La Crónica and La Prensa (es Wikipedia). Goals balance (40-40). RSSSF (peruhist) agrees on champion Sport Alianza and runner-up Unión Buenos Aires and calls the tournament unofficial with many matches not played. Table prints \"Alianza Lima\" (RSSSF: Sport Alianza became Alianza Lima for 1928). 2 points a win. No results printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "la-paz-football-association-championship-1927",
+      "competition": "la-paz-football-association-championship",
+      "name": "1927 La Paz Football Association Championship",
+      "participants": [
+        "nimbles-sport-la-paz",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1927",
+      "competition": "venezuelan-primera-division",
+      "name": "1927 Venezuelan Primera División (amateur)",
+      "participants": [
+        "venzoleo-caracas",
+        "centro-atletico-sport-club-caracas",
+        "nueva-esparta-caracas",
+        "deportivo-venezuela-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)"
+      ],
+      "notes": "7th edition. Participants named: Venzóleo, Centro Atlético, Nueva Esparta, Deportivo Venezuela. No table, results or dates. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1927",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1927 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "general-cordova-guayaquil",
+        "patria-guayaquil",
+        "oriente-guayaquil",
+        "rocafuerte-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1927",
+      "competition": "argentine-primera-division",
+      "name": "1927 Argentine Primera Division (Asociacion Amateurs Argentina de Football)",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "boca-juniors",
+        "club-atletico-lanus",
+        "ferro-carril-oeste",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "racing-club-avellaneda",
+        "sportivo-barracas",
+        "sportivo-palermo-buenos-aires",
+        "estudiantes-la-plata",
+        "river-plate-buenos-aires",
+        "quilmes-cricket-club",
+        "argentino-de-quilmes",
+        "platense",
+        "chacarita-juniors",
+        "club-san-fernando",
+        "argentinos-juniors",
+        "banfield-athletic-club",
+        "barracas-central",
+        "sportivo-buenos-aires",
+        "club-almagro",
+        "talleres-remedios-de-escalada",
+        "club-atletico-liberal-argentino",
+        "velez-sarsfield",
+        "gimnasia-y-esgrima-la-plata",
+        "argentino-del-sud",
+        "estudiantil-porteno",
+        "club-atletico-atlanta",
+        "excursionistas-buenos-aires",
+        "club-atletico-defensores-de-belgrano",
+        "club-atletico-tigre",
+        "club-atletico-san-isidro",
+        "estudiantes-buenos-aires",
+        "porteno-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg27.html"
+      ],
+      "notes": "The 1927 Primera Division (RSSSF arg27.html): 34 clubs, 33 matches each, San Lorenzo champions with 57 points; one league (the AAF and Amateurs of 1926 unified). Matches postponed or continued fall in Dec 1927 to Feb 1928; the play-off for 31st place (Defensores de Belgrano v Tigre, 5 and 8 April 1928) is in results_1927_argentina_playoff.csv and is not in the table. Talleres RE 2 points deducted (printed). Awards (wp-lp / lp-wp) and matches decided on points are rows without goals; suspended then continued = a row without goals plus the later row. Almagro is club-almagro (printed Almagro, not the 1926 Sportivo Almagro = hispano-argentino); Porteno is porteno-athletic-club (as the 1926 AAF)."
     }
   ]
 }

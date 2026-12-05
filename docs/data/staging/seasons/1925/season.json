@@ -12,7 +12,10 @@
     "brazil",
     "argentina",
     "chile",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "editions": [
     {
@@ -177,6 +180,48 @@
         "https://www.rsssf.org/tablesa/arg25.html"
       ],
       "notes": "The Asociacion Argentina de Football Copa Campeonato 1925 (RSSSF arg25.html): 23 clubs, uneven match counts (Boca Juniors 7 matches only, away on its European tour; three fixtures never played and 18 not disputed), Huracan and Nueva Chicago level on 38 points, play-off on 22 August 1926 abandoned at 83 minutes with 1-1 on the field when Nueva Chicago left it, awarded to Huracan (results_1925_argentina_playoff.csv, a row without goals). Renames printed on the page: Villa Urquiza became General San Martin (sportivo-villa-urquiza), Sportivo del Norte became Colegiales (sportivo-del-norte), Platense became Retiro, later Universal (retiro-universal-buenos-aires, the 1924 'Platense II'). Awards (withdrawals) and matches suspended and decided on points are rows without goals; matches suspended and continued or played again are a row without goals plus the later row; matches annulled stay as rows without goals. One suspended match (Sportivo Barracas v Boca Alumni, 'indefinite') is a row without goals because the printed table does not count it. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1925",
+      "competition": "la-paz-football-association-championship",
+      "name": "1925 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1925",
+      "competition": "venezuelan-primera-division",
+      "name": "1925 Venezuelan Primera División (amateur)",
+      "participants": [
+        "loyola-sport-club-caracas",
+        "venzoleo-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)"
+      ],
+      "notes": "5th edition. The page says \"El torneo de 1925 fue el último de la era aficionada\", yet es Wikipedia numbers 1926-1930 as amateur-era editions (exception filed). Printed result: the San Agustín stadium opened on 29 July with Unión SC 2-2 Centro Atlético (not staged; league status not stated). No table or other results. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1925",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1925 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "sporting-packard-guayaquil",
+        "general-cordova-guayaquil",
+        "patria-guayaquil",
+        "racing-club-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "The row prints two champions and \"No hubo subcampeón\"; the page does not explain the shared title (exception filed). Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -282,6 +327,81 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1925, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

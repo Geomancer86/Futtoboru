@@ -7,3 +7,7 @@ Sources: RSSSF arg27.html, arg28.html, read through the summarising fetch tool (
 - 1928 Primera Division: 36 clubs, 637 rows (630 matches = the table's 1260 appearances, plus 7 suspended-then-continued first parts); runs 15 April 1928 to 7 July 1929 (postponed matches carry their printed dates). Table equals rows for 34 clubs; Tigre and San Lorenzo differ by the goals of the match decided on points (printed 1-1). club-el-porvenir and argentino-de-banfield are existing records.
 - NOT DONE (time): 1929, 1930 (RSSSF arg29.html, arg30.html).
 - Exceptions in table_exceptions_R-844.json (2). seasons/1927 and 1928 season.json hold all existing editions plus the Argentine ones (country argentina added).
+
+## Fold (R-844, 2026-12-05)
+- `incoming/R-844/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

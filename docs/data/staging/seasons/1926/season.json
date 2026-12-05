@@ -12,7 +12,10 @@
     "brazil",
     "chile",
     "paraguay",
-    "argentina"
+    "argentina",
+    "peru",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -142,6 +145,81 @@
         "notes": "Matches mostly on Sundays, with a few Wednesday dates printed (8 December); no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1926, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-20",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -329,6 +407,60 @@
         "https://www.rsssf.org/tablesa/arg26.html"
       ],
       "notes": "The Asociacion Amateurs Argentina de Football Primera Division 1926 (RSSSF arg26.html): 26 clubs, 25 matches each, Independiente champions with 46 points. Sportivo Almagro is mapped to hispano-argentino (as R-832/R-838), Talleres RE to talleres-remedios-de-escalada. Awards (withdrawals) are rows without goals; matches suspended and continued are a row without goals plus the later row; two matches suspended and decided on points are rows without goals (the printed table counts their one goal). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "peruvian-primera-division-1926",
+      "competition": "peruvian-primera-division",
+      "name": "1926 Liga Provincial de Football de Lima, Primera División",
+      "participants": [
+        "sport-progreso-lima",
+        "alianza-lima",
+        "sportivo-tarapaca-lima",
+        "union-buenos-aires-lima",
+        "atletico-chalaco",
+        "circolo-sportivo-italiano-lima",
+        "jorge-chavez-unnumbered-lima",
+        "teniente-ruiz-lima",
+        "jorge-washington-lima",
+        "deportivo-nacional-lima",
+        "sport-jose-galvez-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "Eleven clubs; 18 July to 7 November 1926 in the text (infobox 20 November). The table is the standing printed from Diario La Prensa of 11 November 1926, with unequal played (5 to 10); the tournament was suspended on 14 November with 13 matches pending and Sport Progreso was proclaimed champion by the FPF on 2 May 1927. The page prints GF and GA as 0 in every row: not goals, left empty. 2 points a win, 1 a draw (rows check). Results are listed on the page by round (15 dates), not staged. The page says \"second consecutive title\" for Progreso while es Wikipedia Primera División says no tournament was played 1922-1925: exception filed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1926",
+      "competition": "venezuelan-primera-division",
+      "name": "1926 Venezuelan Primera División (amateur)",
+      "participants": [
+        "centro-atletico-sport-club-caracas",
+        "venzoleo-caracas",
+        "la-salle-caracas",
+        "deportivo-venezuela-caracas",
+        "el-paraiso-futbol-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)"
+      ],
+      "notes": "6th edition (amateur era). The page does not know how many and which teams took part and names five: Centro Atlético, Venzóleo, La Salle, Deportivo Venezuela, El Paraíso FC. Opening match Centro Atlético v Venzóleo for the Copa Venezuela (Caribbean Petroleum Co.), no score; the Federación Nacional de Fútbol was founded on Sunday 31 January. No table; scores printed only for non-league matches (Centro Atlético 7-2 Centro Alemán de Puerto Cabello; bank-team matches), not staged. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1926",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1926 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "sporting-packard-guayaquil",
+        "guayaquil-sc-guayaquil",
+        "racing-club-guayaquil",
+        "barcelona-guayaquil-amateur"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Footnote: Sporting Packard was called Diablo Rojo from 1926 (the row still says Sporting Packard). Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ]
 }

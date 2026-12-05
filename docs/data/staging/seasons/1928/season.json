@@ -11,7 +11,12 @@
     "uruguay",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -114,6 +119,131 @@
           "https://www.rsssf.org/tablesp/parahist.html"
         ],
         "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1928, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-01",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928",
+          "notes": "Printed period of the whole competition, not match dates; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1928_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1928_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1928_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg28.html",
+          "notes": "First match printed 1928-04-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg28.html",
+          "notes": "Last match printed within the calendar year 1928-12-30; the rest of the season (postponed matches, continuations and awards) falls in the following January and February. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg28.html"
+        ],
+        "notes": "Matches on Sundays; no midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1928, every month in the start year (inverted)."
     }
@@ -267,6 +397,127 @@
         "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1928"
       ],
       "notes": "Six series of nine or ten clubs each (57 listed in all), one round, points only; the bottom three of each series to be disaffiliated. Serie A staged (10 clubs). Series champions: A Union Deportiva Espanola (runner-up Liverpool Wanderers), B Brigada Central (Union Sportivo Mac Kay), C Santiago (Loma Blanca), D Teniente Godoy (Carioca), E Magallanes (Santiago National), F Colo-Colo (Gimnastico Arturo Prat); series B-F tables not staged (clubs mostly without records). The final round of the series champions was not played (the 1 Dec 1928 Talca earthquake among the causes). English dissolved."
+    },
+    {
+      "id": "peruvian-primera-division-1928",
+      "competition": "peruvian-primera-division",
+      "name": "1928 Liga Provincial de Football de Lima, Primera División",
+      "participants": [
+        "alianza-lima",
+        "atletico-chalaco",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "sportivo-union-lima",
+        "alianza-chorrillos-lima",
+        "union-santa-catalina-lima",
+        "lawn-tennis-de-la-exposicion-lima",
+        "association-alianza-lima",
+        "alberto-secada-lima",
+        "sport-progreso-lima",
+        "universitario-de-deportes",
+        "circolo-sportivo-italiano-lima",
+        "ciclista-lima",
+        "union-buenos-aires-lima",
+        "jorge-washington-lima",
+        "jorge-chavez-unnumbered-lima",
+        "alianza-callao",
+        "jose-olaya-lima",
+        "union-futbol-club-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928",
+        "https://www.rsssf.org/tablesp/peruhist.html",
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Per%C3%BA"
+      ],
+      "notes": "Two groups (9 and 10 clubs), then a title liguilla and a promotion/relegation liguilla; 27 May to 1 November 1928. The table staged is the final liguilla (5 clubs, goals balance 33-33); the group tables are in this note only. Group 1 (8 played each): Alianza Lima 16 pts (8-0-0, 26-6), Atlético Chalaco 12, Sportivo Tarapacá Ferrocarril 11, Sportivo Unión 9, Alianza Chorrillos 7, Unión Santa Catalina 6, Lawn Tennis de la Exposición 5, Association Alianza 4, Alberto Secada 2. Group 2 (9 played each): Sport Progreso 15, Federación Universitaria 13, Circolo Sportivo Italiano 13, Ciclista Lima 12, Unión Buenos Aires 11, Jorge Washington 9, Jorge Chávez 9, Alianza Callao 6, José Olaya 1, Unión Fútbol Club 1. Promotion liguilla (3 played, no goals printed): Jorge Chávez 6, Sporting Tabaco (División Intermedia champion) 4, Jorge Washington 2, Unión Santa Catalina 0. Title playoff at the Estadio Nacional: Alianza Lima 1-1 Federación Universitaria (21 Oct; García pen. for Alianza, Góngora for the U), then 2-0 on 1 Nov (Bulnes, Rivero); not staged as results. The infobox lists eight relegated clubs (Santa Catalina, Lawn Tennis, Association Alianza, Alberto Secada, Jorge Washington, Alianza Callao, José Olaya, Unión FC) to Primera B 1929 without mapping them to positions. Federación Universitaria is staged as universitario-de-deportes because the 1929 page names it so; RSSSF lists it as runner-up. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "la-paz-football-association-championship-1928",
+      "competition": "la-paz-football-association-championship",
+      "name": "1928 La Paz Football Association Championship",
+      "participants": [
+        "deportivo-militar-la-paz",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1928",
+      "competition": "venezuelan-primera-division",
+      "name": "1928 Venezuelan Primera División (amateur)",
+      "participants": [
+        "deportivo-venezuela-caracas",
+        "centro-atletico-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1928_(Venezuela)"
+      ],
+      "notes": "8th edition. Final: Deportivo Venezuela 4-1 Centro Atlético (not staged as a result; no date or venue printed). Third-tier champion Dos Caminos. No participant list, table or other results. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1928",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1928 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "general-cordova-guayaquil",
+        "barcelona-guayaquil-amateur",
+        "guayaquil-sc-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1928",
+      "competition": "argentine-primera-division",
+      "name": "1928 Argentine Primera Division (Asociacion Amateurs Argentina de Football)",
+      "participants": [
+        "club-atletico-huracan",
+        "boca-juniors",
+        "estudiantes-la-plata",
+        "club-atletico-independiente",
+        "racing-club-avellaneda",
+        "san-lorenzo-de-almagro",
+        "river-plate-buenos-aires",
+        "quilmes-cricket-club",
+        "club-atletico-tigre",
+        "ferro-carril-oeste",
+        "banfield-athletic-club",
+        "chacarita-juniors",
+        "club-atletico-lanus",
+        "argentinos-juniors",
+        "estudiantil-porteno",
+        "club-almagro",
+        "club-san-fernando",
+        "talleres-remedios-de-escalada",
+        "sportivo-palermo-buenos-aires",
+        "sportivo-barracas",
+        "gimnasia-y-esgrima-la-plata",
+        "excursionistas-buenos-aires",
+        "club-el-porvenir",
+        "sportivo-buenos-aires",
+        "platense",
+        "argentino-de-banfield",
+        "club-atletico-atlanta",
+        "estudiantes-buenos-aires",
+        "barracas-central",
+        "argentino-de-quilmes",
+        "club-atletico-san-isidro",
+        "velez-sarsfield",
+        "argentino-del-sud",
+        "club-atletico-liberal-argentino",
+        "club-atletico-defensores-de-belgrano",
+        "porteno-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg28.html"
+      ],
+      "notes": "The 1928 Primera Division (RSSSF arg28.html): 36 clubs, 35 matches each, Huracan champions with 58 points; Liberal Argentino and Porteno relegated, Argentino del Sud and Defensores de Belgrano not relegated (printed). The season runs 15 April 1928 to 7 July 1929; the many postponed matches are rows of their own with their printed dates. Awards (wp-lp / lp-wp / lp-lp, both lost) and matches decided on points are rows without goals; suspended then continued or played again = a row without goals plus the later row. New club ids in this edition: argentino-de-banfield, club-el-porvenir (both existing records)."
     }
   ]
 }
