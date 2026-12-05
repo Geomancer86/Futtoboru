@@ -37,12 +37,14 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
-        assertEquals(List.of("core", "season-1889-90", "season-1892-93", "season-1893-94", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1893"),
-                data.getPacks()); // START-89, PACK-92, PACK-98, PACK-05, PACK-19
+        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1892-93", "season-1893-94", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1893"),
+                data.getPacks()); // START-89, PACK-90 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
         assertEquals(46, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",
-                "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven"), data.laterClubs("1888-89"));
+                "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven",
+                // PACK-90: the Irish League's founders (14 March 1890) outside the 1888-89 world (Linfield is in it)
+                "clarence", "cliftonville", "distillery", "glentoran", "milford", "oldpark", "ulster"), data.laterClubs("1888-89"));
         // + REF-02: Marindin, Clegg and Hughes, men of the match-officials list;
         // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
         // + SCO-1890's staged Scots and generated fillers (206)

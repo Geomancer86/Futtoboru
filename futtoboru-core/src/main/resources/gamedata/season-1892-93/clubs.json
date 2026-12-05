@@ -1,73 +1,5 @@
 [
   {
-    "id": "93rd-highland-regiment",
-    "name": "93rd Highland Regiment",
-    "fullName": "93rd Highland Regiment Football Club",
-    "founded": 1872,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
-    ],
-    "nicknames": [
-      {
-        "name": "The Highlanders",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
-        ]
-      },
-      {
-        "name": "The Kilties",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
-        ]
-      }
-    ],
-    "notes": "CLUB-STAGE (unverified): the football team of the 93rd (Sutherland) Highlanders, a Scottish infantry regiment; founded 1872 as a rugby club, the regiment having played a form of football since 1851. It has no fixed home: it played where the regiment was posted (Aldershot in 1872-73 and 1890-91, Simla 1891-93, Edinburgh 1893-95, Maryhill Barracks, Stirling Castle, Fort George later). Amateur (a regimental side; no fees). Army Cup winners 1888-89 and 1897-98, runners-up 1890-91. FA Cup 1890-91: four qualifying wins (over Luton Town, Watford, Swindon Town, Ipswich Town), then lost 0-2 away to Sunderland Albion (about 2,000 present, regimental pipers attended); its goalkeeper Robertson signed for Sunderland for 1891-92. Later played in the Highland League (7th of 9 in 1912-13). Country is scotland by regiment; the club played in Aldershot, England, in 1890-91. Colours not found. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
-  },
-  {
-    "id": "ardwick",
-    "name": "Ardwick",
-    "fullName": "Ardwick Association Football Club",
-    "founded": 1880,
-    "country": "england",
-    "origin": "church",
-    "nameHistory": [
-      {
-        "name": "St. Mark's (West Gorton)",
-        "from": 1880,
-        "to": 1887,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
-        ]
-      },
-      {
-        "name": "Ardwick Association Football Club",
-        "from": 1887,
-        "to": 1894,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
-        ]
-      },
-      {
-        "name": "Manchester City",
-        "from": 1894,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
-        ]
-      }
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Ardwick_A.F.C.",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
-      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
-      "https://en.wikipedia.org/wiki/Manchester_City_F.C."
-    ],
-    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words). | R-80: Hyde Road (hyde-road) throughout 1892-1914: Chesters Brewery stands, 40,000 capacity by 1904, 1913 cup-tie record 41,709 (see the ground's notes). Squads of 1901-02 to 1902-03 with no ground belong at hyde-road. | Colours 1892-93 (R-456): 'evidence that the club has worn blue since 1892 or earlier' (sky blue home shirts adopted 1894 as Manchester City); 1884 reports of black jerseys with a white cross; scarlet and black as West Gorton (undated). 1888-91 not stated"
-  },
-  {
     "id": "blackpool",
     "name": "Blackpool",
     "fullName": "Blackpool Football Club",
@@ -105,32 +37,6 @@
     "notes": "Founded 1871, Derby Turn, Burton upon Trent. Midland League 4th 1889-90, 6th 1890-91, 5th 1891-92. Football Alliance membership not confirmed."
   },
   {
-    "id": "casuals",
-    "name": "Casuals",
-    "fullName": "Casuals Football Club",
-    "country": "england",
-    "founded": 1883,
-    "origin": "old-boys",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Casuals_F.C."
-    ],
-    "notes": "Amateur club founded 1883 for old boys of Eton, Westminster and Charterhouse, later any public school or university men. Wandsworth Common first, Wormwood Scrubs from 1890. For the 1890 FA Cup merged with Old Carthusians. Merged with Corinthian in 1939."
-  },
-  {
-    "id": "clarence",
-    "name": "Clarence",
-    "fullName": "Clarence Football Club",
-    "founded": 1882,
-    "country": "ireland",
-    "origin": "church",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Clarence_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
-    ],
-    "notes": "Founded 1882 in Belfast, tied to the Church of Ireland Young Men's Society (named after Clarence Place Hall; the link ended at the start of 1890-91). League founder member (7th in 1890-91); withdrew 1 September 1891; wound up 30 June 1892."
-  },
-  {
     "id": "clyde",
     "name": "Clyde",
     "fullName": "Clyde Football Club",
@@ -145,50 +51,6 @@
       "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
     ],
     "notes": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12. | Colours 1877-1898 (R-456): white and blue (undated pattern), from SFA records quoted on the page"
-  },
-  {
-    "id": "crusaders",
-    "name": "Crusaders",
-    "fullName": "Crusaders Football Club",
-    "founded": 1877,
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
-    ],
-    "nameHistory": [
-      {
-        "name": "Brentwood F.C.",
-        "from": 1877,
-        "to": 1886,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)"
-        ]
-      },
-      {
-        "name": "Crusaders",
-        "from": 1886,
-        "to": 1896,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)"
-        ]
-      }
-    ],
-    "notes": "R-393: the 1890-91 FA Cup page links the Crusaders first-round tie (17 Jan 1891, 0-2 v Birmingham St George's) to Brentwood F.C. (1877), so the staged id is confirmed by the page (not an inference); the Crusaders F.C. (England) 1859 club is a different club."
-  },
-  {
-    "id": "glentoran",
-    "name": "Glentoran",
-    "fullName": "Glentoran Football Club",
-    "founded": 1882,
-    "country": "ireland",
-    "origin": "works",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Glentoran_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
-    ],
-    "notes": "Founded 1882 in East Belfast; Harland and Wolff shipyard workers. Limited company 1889. League founder member; 5th in 1890-91, 4th in 1891-92 (81 goals); fined GBP 15 for refusing a fixture v Distillery. R-273: moved Ormeau Park 1882-86, Westbourne 1886-92, the Oval from 1892; limited company 1889 (Pirrie, Wolff); nicknames The Glens, Cock and Hens; first league title 1894; 23 league titles per the club page; Vienna Cup 1914; never relegated."
   },
   {
     "id": "heanor-town",
@@ -210,28 +72,6 @@
       }
     ],
     "notes": "CLUB-STAGE (unverified): Heanor, Derbyshire; established 1883 at a meeting at the Rays Arms Hotel. Founder member of the Midland Amateur Alliance in 1890, so an amateur club in this era (the page does not say amateur outright; status unverified). FA Cup first round proper 1891-92 (lost 1-4 at Aston Villa), again 1893-94 (0-1 at Nottingham Forest). Midland Amateur Alliance folded 1893; the club then won the Derbyshire Senior League at the first attempt. Whether the 1891-92 entrant is this club is not stated on the page (same name, same town: taken as the same). Ground in 1891: not found (the modern Town Ground, capacity 2,700, dates from 1953). Colours: black and white stripes known from 1896 only; 1891 not found. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page). Alias check: no staged or core id."
-  },
-  {
-    "id": "kidderminster",
-    "name": "Kidderminster",
-    "fullName": "Kidderminster Football Club",
-    "founded": 1890,
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
-    ],
-    "nameHistory": [
-      {
-        "name": "Kidderminster F.C.",
-        "from": 1890,
-        "to": 1891,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
-        ]
-      }
-    ],
-    "notes": "CLUB-STAGE (unverified): Kidderminster, Worcestershire. Formed in 1890 by the merger of Kidderminster Harriers (formed 1886 from an athletics and rugby club, association rules from 1886-87; Aggborough from 1887-88, earlier Chester Road) and Kidderminster Olympic (1887); both were founder members of the Birmingham and District League in 1889. Kidderminster F.C. ran on a full professional basis (professional, sourced) and joined the Midland League; debts of 369 pounds led it to resign and wind up in March 1891, after which Harriers returned as an amateur club in 1891-92. FA Cup 1890-91: four qualifying wins, then lost 1-3 away to Darwen; it protested the pitch, the tie was replayed and lost 0-13. Ground: Aggborough (capacity and opening date not found). Nicknames of the Harriers: the Carpetmen, the Reds. Colours not described. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
   },
   {
     "id": "liverpool",
@@ -276,17 +116,6 @@
       }
     ],
     "notes": "CLUB-STAGE (unverified): Loughborough, Leicestershire; formed 1886 from a merger of Victoria and Athletic, becoming Loughborough Athletic and Football Club after a merger with the local athletics club in November 1887. Midland League from 1891 (3rd of 13 in 1892-93; champions 1894-95, then elected to the Football League Second Division); FA Cup first round proper 1892-93 (lost 1-2 to Northwich Victoria). Amateur or professional in 1892-93: not found on the page (only that the 1900 squad held four professionals and seven amateurs); staged as placeholder professional, to be checked by the fixtures/wage research. Ground: the Athletic Ground (opening year not found, capacity not found). Colours: not described (kit images suggest black stripes). Declared defunct 29 June 1900 after finishing bottom of Division Two in 1899-1900. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
-  },
-  {
-    "id": "loughborough-town",
-    "name": "Loughborough Town",
-    "fullName": "Loughborough Town Football Club",
-    "country": "england",
-    "sources": [
-      "https://rsssf.org/tablese/engmidlandhist.html",
-      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
-    ],
-    "notes": "Midland League newly admitted 1890-91; 8th in 1891-92. Beat Derby Midland in the 1890-91 FA Cup first qualifying round."
   },
   {
     "id": "luton-town",
@@ -344,19 +173,6 @@
       "https://en.wikipedia.org/wiki/Ayresome_Park"
     ],
     "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903. | R-80: moved to Ayresome Park (ayresome-park) for 1903-04, built beside the old Ironopolis Paradise Ground; before that the Linthorpe Road cricket ground. Squads of 1903-04 or later belong at ayresome-park."
-  },
-  {
-    "id": "middlesbrough-ironopolis",
-    "name": "Middlesbrough Ironopolis",
-    "fullName": "Middlesbrough Ironopolis Football Club",
-    "country": "england",
-    "founded": 1889,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
-      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
-    ],
-    "notes": "Founded 1889 by members of Middlesbrough FC wanting a professional club; Paradise Ground on Linthorpe Road (capacity 14,000 in the infobox). Northern League champions 1890-91, 1891-92, 1892-93. 1892 First Division application: one vote. Dissolved 1894."
   },
   {
     "id": "newcastle-east-end",
