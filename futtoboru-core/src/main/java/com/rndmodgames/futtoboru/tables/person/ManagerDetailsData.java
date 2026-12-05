@@ -130,7 +130,10 @@ public final class ManagerDetailsData {
     public final List<Season> seasons;
     public final int titles;
 
-    private ManagerDetailsData(Person person, Club club, LocalDateTime today) {
+    /** QOL2-U3: the club's league, resolved the way the committee and the Home table do (null when in none) */
+    public final League league;
+
+    private ManagerDetailsData(Person person, Club club, LocalDateTime today, League resolved) {
         this.person = person;
         this.club = club;
         this.age = PersonDisplay.age(person, today);
@@ -142,7 +145,8 @@ public final class ManagerDetailsData {
         this.goalsFor = n(club == null ? null : club.getGoalsScored());
         this.goalsAgainst = n(club == null ? null : club.getGoalsConceded());
         this.points = n(club == null ? null : club.getPoints());
-        League league = club == null ? null : club.getCurrentLeague();
+        League league = resolved != null ? resolved : club == null ? null : club.getCurrentLeague();
+        this.league = league;
         List<Club> table = standings(league, club);
         this.leagueSize = table.size();
         this.leaguePosition = club == null ? 0 : table.indexOf(club) + 1;
@@ -165,7 +169,15 @@ public final class ManagerDetailsData {
 
     /** @param club the manager's club, null when he has none; @param today the game date, null allowed */
     public static ManagerDetailsData of(Person person, Club club, LocalDateTime today) {
-        return new ManagerDetailsData(person, club, today);
+        return new ManagerDetailsData(person, club, today, null);
+    }
+
+    /** QOL2-U3: as {@link #of(Person, Club, LocalDateTime)}, the league found through the game when the club names none */
+    public static ManagerDetailsData of(com.rndmodgames.futtoboru.system.SaveGame game, Person person, Club club,
+            LocalDateTime today) {
+        return new ManagerDetailsData(person, club, today,
+                game == null || club == null ? null
+                        : com.rndmodgames.futtoboru.engine.committee.CommitteeManager.leagueOf(game, club));
     }
 
     public boolean hasClub() {

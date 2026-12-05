@@ -109,7 +109,7 @@ public class CommitteeScreenTable extends VisTable {
         // the season's expectations (and the wage band that needs a vote)
         VisTable expectations = Cards.card();
         Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())), 1);
-        for (String line : CommitteeManager.expectationLines(currentGame, c, club)) {
+        for (String line : CommitteeManager.expectationLines(currentGame, c, club, balanceOf(club))) {
             expectations.add(Cards.prose("- " + line, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"))
                     .row();
         }
@@ -630,7 +630,12 @@ public class CommitteeScreenTable extends VisTable {
                     LanguageModLoader.format(CommitteeReadout.moverKey(regret), regret.args(""))));
         }
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, club);
-        if (place != null && c.getTargetPosition() != null) {
+        if (place != null && c.getTargetPosition() != null && place.played() == 0) {
+            lines.add(LanguageModLoader.getValue("league_season_not_started")); // QOL2-U3
+        } else if (place != null && c.getTargetPosition() != null && c.getTargetPosition() >= place.clubs()) {
+            lines.add(LanguageModLoader.format("committee_why_place_any", GameFormat.integer(place.position()),
+                    GameFormat.integer(place.clubs()))); // QOL2-U3: a target that cannot fail is no target
+        } else if (place != null && c.getTargetPosition() != null) {
             lines.add(LanguageModLoader.format("committee_why_place", GameFormat.integer(place.position()),
                     GameFormat.integer(place.clubs()), GameFormat.integer(c.getTargetPosition())));
         }
@@ -677,6 +682,11 @@ public class CommitteeScreenTable extends VisTable {
     private static String confidenceColour(int confidence) {
         return confidence >= 65 ? "state.positive" : confidence >= 35 ? "text.secondary"
                 : confidence >= 20 ? "state.warning" : "state.negative";
+    }
+
+    /** QOL2-U3: the club's live balance (zero for none) */
+    public static java.math.BigDecimal balanceOf(Club club) {
+        return club == null || club.getClubBalance() == null ? java.math.BigDecimal.ZERO : club.getClubBalance();
     }
 
     private static Person personById(SaveGame game, Long id) {

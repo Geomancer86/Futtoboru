@@ -450,7 +450,7 @@ public class InboxScreenTable extends VisTable {
         messagesListTable.top().left();
         messagesListTable.defaults().growX().left();
         String title = filedView ? LanguageModLoader.format("inbox_filed_title", shown.size())
-                : LanguageModLoader.format("inbox_messages_count", shown.size());
+                : InboxData.listTitle(shown);
         listCount.setText(title);
         if (shown.isEmpty()) {
             boolean searching = !com.rndmodgames.futtoboru.tables.main.FindData.fold(query).isEmpty();
