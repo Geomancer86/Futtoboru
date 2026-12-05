@@ -361,5 +361,15 @@
       "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
     ],
     "notes": "R-814. First Campeonato Carioca (1906), six first-division clubs, run by the Liga Metropolitana de Football (LMF); a second level existed (Riachuelo its champion)."
+  },
+  {
+    "id": "irish-league",
+    "name": "Irish League",
+    "longName": "The Irish Football League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "R-813: first season 1890-91, eight clubs (Linfield, Ulster, Distillery, Cliftonville, Glentoran, Oldpark, Clarence, Milford), 14 games each, two points a win (Wikipedia). AI competition record; the player never sits in it."
   }
 ]
