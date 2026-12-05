@@ -1,0 +1,72 @@
+{
+  "id": "1928",
+  "name": "1928 Season",
+  "description": "Staged pack for the 1928 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1928-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1928"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1928/partidos",
+          "notes": "First printed match 1928-05-06 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1928/partidos",
+          "notes": "Last printed match within the year 1928-12-23. Dates are printed for the Penarol matches only (1891.uy club database); the season can run into the following year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1928/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1928, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1928",
+      "competition": "uruguayan-primera-division",
+      "name": "1928 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "rampla-juniors-montevideo",
+        "nacional-uruguay",
+        "cerro-montevideo",
+        "sud-america-montevideo",
+        "defensor-montevideo",
+        "capurro-montevideo",
+        "misiones-football-club-montevideo",
+        "bella-vista-montevideo",
+        "colon-montevideo",
+        "montevideo-wanderers-uruguay",
+        "olimpia-montevideo",
+        "liverpool-montevideo",
+        "uruguay-club-montevideo",
+        "racing-club-montevideo",
+        "lito-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1928",
+        "https://1891.uy/campeonatos/1/1928/partidos"
+      ],
+      "notes": "Sixteen clubs, 30 rounds (240 matches, 562 goals), Peñarol champions, Central promoted; Uruguay Club, Racing and Lito relegated (RSSSF). No championship gap: the 1928 league was played in full (es Wikipedia, RSSSF). Rows staged: the 30 Peñarol rows (1891.uy), all scored, equal to the printed table; the season ran to 28 Feb 1929."
+    }
+  ]
+}
