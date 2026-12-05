@@ -15527,6 +15527,6504 @@
     "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-steele-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3019,
+   "confidence": 0.32,
+   "R": 0.3872,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.87,
+    "stamina": 12.87,
+    "tackling": 12.87,
+    "teamwork": 12.87,
+    "endurance": 12.87
+   },
+   "otherCentre": 9.37,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:alex-steele-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-booth-1882",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6582,
+   "confidence": 0.8,
+   "R": 0.6176,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.18,
+    "longShots": 15.18,
+    "heading": 15.18,
+    "acceleration": 15.18,
+    "positioning": 15.18
+   },
+   "otherCentre": 11.68,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7973,
+    "O": 0.5507
+   },
+   "evidence": [
+    "R-702:frank-booth-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-norgrove-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3585,
+   "confidence": 0.8,
+   "R": 0.3723,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.72,
+    "stamina": 12.72,
+    "tackling": 12.72,
+    "teamwork": 12.72,
+    "endurance": 12.72
+   },
+   "otherCentre": 9.22,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5111,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:frank-norgrove-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-pearson-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0443,
+   "confidence": 0.08,
+   "R": 0.4222,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.22,
+    "longShots": 13.22,
+    "heading": 13.22,
+    "acceleration": 13.22,
+    "positioning": 13.22
+   },
+   "otherCentre": 9.72,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0405,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:frank-pearson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-dorsett-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9623,
+   "confidence": 0.8,
+   "R": 0.8553,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.55,
+    "stamina": 17.55,
+    "tackling": 17.55,
+    "teamwork": 17.55,
+    "endurance": 17.55
+   },
+   "otherCentre": 14.05,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:george-dorsett-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "herbert-burgess-1883",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6316,
+   "confidence": 0.8,
+   "R": 0.5753,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.75,
+    "marking": 14.75,
+    "positioning": 14.75,
+    "strength": 14.75,
+    "heading": 14.75
+   },
+   "otherCentre": 11.25,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6471,
+    "O": 0.8824
+   },
+   "evidence": [
+    "R-702:herbert-burgess-1883:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "irvine-thornley-1883",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9241,
+   "confidence": 0.8,
+   "R": 0.8303,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.8,
+    "longShots": 17.3,
+    "heading": 17.3,
+    "acceleration": 16.8,
+    "positioning": 16.3
+   },
+   "otherCentre": 13.8,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9122,
+    "O": 0.8406
+   },
+   "evidence": [
+    "R-702:irvine-thornley-1883:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-hillman-1871",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5714,
+   "confidence": 0.8,
+   "R": 0.5271,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.27,
+    "areaControl": 14.27,
+    "handToHand": 14.27,
+    "areaPositioning": 14.27,
+    "concentration": 15.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6154,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:jack-hillman-1871:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-buchan-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5781,
+   "confidence": 0.8,
+   "R": 0.5325,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.32,
+    "stamina": 14.32,
+    "tackling": 14.32,
+    "teamwork": 14.32,
+    "endurance": 14.32
+   },
+   "otherCentre": 10.82,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6071,
+    "O": 0.6429
+   },
+   "evidence": [
+    "R-702:james-buchan-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-whittaker-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.566,
+   "confidence": 0.48,
+   "R": 0.4939,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.94,
+    "stamina": 13.94,
+    "tackling": 13.94,
+    "teamwork": 13.94,
+    "endurance": 13.94
+   },
+   "otherCentre": 10.44,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.7917
+   },
+   "evidence": [
+    "R-702:james-whittaker-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-young-1865-4",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1226,
+   "confidence": 0.08,
+   "R": 0.403,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.03,
+    "stamina": 13.03,
+    "tackling": 13.03,
+    "teamwork": 13.03,
+    "endurance": 13.03
+   },
+   "otherCentre": 9.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1333,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:james-young-1865-4:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-bannister-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3671,
+   "confidence": 0.8,
+   "R": 0.3847,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.85,
+    "longShots": 12.85,
+    "heading": 12.85,
+    "acceleration": 12.85,
+    "positioning": 12.85
+   },
+   "otherCentre": 9.35,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4189,
+    "O": 0.4203
+   },
+   "evidence": [
+    "R-702:jimmy-bannister-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-moffatt-1865-2",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.434,
+   "confidence": 0.24,
+   "R": 0.4289,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.29,
+    "stamina": 13.29,
+    "tackling": 13.29,
+    "teamwork": 13.29,
+    "endurance": 13.29
+   },
+   "otherCentre": 9.79,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2778,
+    "O": 0.9583
+   },
+   "evidence": [
+    "R-702:joe-moffatt-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-christie-1865-2",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2105,
+   "confidence": 0.4,
+   "R": 0.2942,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.94,
+    "marking": 11.94,
+    "positioning": 11.94,
+    "strength": 11.94,
+    "heading": 11.94
+   },
+   "otherCentre": 8.44,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2353,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:john-christie-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-edmondson-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7143,
+   "confidence": 0.8,
+   "R": 0.6414,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.41,
+    "areaControl": 15.41,
+    "handToHand": 15.41,
+    "areaPositioning": 15.41,
+    "concentration": 15.41
+   },
+   "otherCentre": 11.91,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6923,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:john-edmondson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "julius-gregory-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1579,
+   "confidence": 0.24,
+   "R": 0.3039,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.04,
+    "marking": 12.04,
+    "positioning": 12.04,
+    "strength": 12.04,
+    "heading": 12.04
+   },
+   "otherCentre": 8.54,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1765,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:julius-gregory-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "lot-jones-1882",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5316,
+   "confidence": 0.8,
+   "R": 0.5163,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.16,
+    "longShots": 14.16,
+    "heading": 14.16,
+    "acceleration": 14.16,
+    "positioning": 14.16
+   },
+   "otherCentre": 10.66,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6486,
+    "O": 0.5217
+   },
+   "evidence": [
+    "R-702:lot-jones-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "r-dearden-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3019,
+   "confidence": 0.32,
+   "R": 0.3872,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.87,
+    "stamina": 12.87,
+    "tackling": 12.87,
+    "teamwork": 12.87,
+    "endurance": 12.87
+   },
+   "otherCentre": 9.37,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:r-dearden-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sammy-frost-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5849,
+   "confidence": 0.8,
+   "R": 0.5534,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.53,
+    "stamina": 14.53,
+    "tackling": 14.53,
+    "teamwork": 14.53,
+    "endurance": 14.53
+   },
+   "otherCentre": 11.03,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4889,
+    "O": 0.7222
+   },
+   "evidence": [
+    "R-702:sammy-frost-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sandy-turnbull-1865-2",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5443,
+   "confidence": 0.8,
+   "R": 0.5265,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.76,
+    "longShots": 14.26,
+    "heading": 14.26,
+    "acceleration": 13.76,
+    "positioning": 13.26
+   },
+   "otherCentre": 10.76,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6757,
+    "O": 0.5072
+   },
+   "evidence": [
+    "R-702:sandy-turnbull-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-hynds-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4688,
+   "confidence": 0.8,
+   "R": 0.445,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.45,
+    "stamina": 13.45,
+    "tackling": 13.45,
+    "teamwork": 13.45,
+    "endurance": 13.45
+   },
+   "otherCentre": 9.95,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7857,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:tommy-hynds-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-banks-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6415,
+   "confidence": 0.8,
+   "R": 0.5987,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.99,
+    "stamina": 14.99,
+    "tackling": 14.99,
+    "teamwork": 14.99,
+    "endurance": 14.99
+   },
+   "otherCentre": 11.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6889,
+    "O": 0.6389
+   },
+   "evidence": [
+    "R-702:willie-banks-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-mcoustra-1865",
+   "season": "1905-06",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3396,
+   "confidence": 0.56,
+   "R": 0.3782,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.78,
+    "stamina": 12.78,
+    "tackling": 12.78,
+    "teamwork": 12.78,
+    "endurance": 12.78
+   },
+   "otherCentre": 9.28,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.4667,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:willie-mcoustra-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-brown-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2152,
+   "confidence": 0.18,
+   "R": 0.3257,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.26,
+    "longShots": 12.26,
+    "heading": 12.26,
+    "acceleration": 12.26,
+    "positioning": 12.26
+   },
+   "otherCentre": 8.76,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1824
+   },
+   "evidence": [
+    "R-702:albert-brown-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-hull-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 1.0,
+   "confidence": 0.7,
+   "R": 0.871,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.71,
+    "stamina": 17.71,
+    "tackling": 17.71,
+    "teamwork": 17.71,
+    "endurance": 17.71
+   },
+   "otherCentre": 14.21,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 1.0
+   },
+   "evidence": [
+    "R-702:arthur-hull-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-birket-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6792,
+   "confidence": 0.8,
+   "R": 0.6574,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.57,
+    "stamina": 14.57,
+    "tackling": 15.57,
+    "teamwork": 16.07,
+    "endurance": 14.57
+   },
+   "otherCentre": 12.07,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.75
+   },
+   "evidence": [
+    "R-702:bob-birket-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-crewdson-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4717,
+   "confidence": 0.7,
+   "R": 0.5012,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.01,
+    "stamina": 14.01,
+    "tackling": 14.01,
+    "teamwork": 14.01,
+    "endurance": 14.01
+   },
+   "otherCentre": 10.51,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.5556
+   },
+   "evidence": [
+    "R-702:bob-crewdson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charles-bennett-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6604,
+   "confidence": 0.7,
+   "R": 0.6332,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.33,
+    "stamina": 15.33,
+    "tackling": 15.33,
+    "teamwork": 15.33,
+    "endurance": 15.33
+   },
+   "otherCentre": 11.83,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.5333,
+    "O": 0.9583
+   },
+   "evidence": [
+    "R-702:charles-bennett-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edward-threlfall-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7642,
+   "confidence": 0.8,
+   "R": 0.7253,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.25,
+    "stamina": 16.25,
+    "tackling": 16.25,
+    "teamwork": 16.25,
+    "endurance": 16.25
+   },
+   "otherCentre": 12.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9667,
+    "O": 0.4861
+   },
+   "evidence": [
+    "R-702:edward-threlfall-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-hancock-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8302,
+   "confidence": 0.8,
+   "R": 0.7781,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.78,
+    "stamina": 16.78,
+    "tackling": 16.78,
+    "teamwork": 16.78,
+    "endurance": 16.78
+   },
+   "otherCentre": 13.28,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7778,
+    "O": 0.8889
+   },
+   "evidence": [
+    "R-702:harry-hancock-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-parkinson-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7642,
+   "confidence": 0.8,
+   "R": 0.7253,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.25,
+    "stamina": 13.25,
+    "tackling": 16.25,
+    "teamwork": 17.25,
+    "endurance": 13.25
+   },
+   "otherCentre": 12.75,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9667,
+    "O": 0.4861
+   },
+   "evidence": [
+    "R-702:jack-parkinson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-scott-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7358,
+   "confidence": 0.8,
+   "R": 0.7027,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.03,
+    "stamina": 15.03,
+    "tackling": 16.03,
+    "teamwork": 16.53,
+    "endurance": 15.03
+   },
+   "otherCentre": 12.53,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8889,
+    "O": 0.5694
+   },
+   "evidence": [
+    "R-702:jack-scott-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-reilly-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0283,
+   "confidence": 0.06,
+   "R": 0.5374,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.37,
+    "stamina": 14.37,
+    "tackling": 14.37,
+    "teamwork": 14.37,
+    "endurance": 14.37
+   },
+   "otherCentre": 10.87,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:james-reilly-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-connor-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8113,
+   "confidence": 0.8,
+   "R": 0.763,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.63,
+    "stamina": 16.63,
+    "tackling": 16.63,
+    "teamwork": 16.63,
+    "endurance": 16.63
+   },
+   "otherCentre": 13.13,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8,
+    "O": 0.8333
+   },
+   "evidence": [
+    "R-702:jimmy-connor-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-jones-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0283,
+   "confidence": 0.06,
+   "R": 0.5374,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.37,
+    "stamina": 14.37,
+    "tackling": 14.37,
+    "teamwork": 14.37,
+    "endurance": 14.37
+   },
+   "otherCentre": 10.87,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:john-jones-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "levi-copestake-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1139,
+   "confidence": 0.12,
+   "R": 0.3217,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.22,
+    "longShots": 12.22,
+    "heading": 12.22,
+    "acceleration": 12.22,
+    "positioning": 12.22
+   },
+   "otherCentre": 8.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.82,
+   "subscores": {
+    "A": 0.1216
+   },
+   "evidence": [
+    "R-702:levi-copestake-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "luke-raisbeck-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6038,
+   "confidence": 0.6,
+   "R": 0.5902,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.9,
+    "stamina": 14.9,
+    "tackling": 14.9,
+    "teamwork": 14.9,
+    "endurance": 14.9
+   },
+   "otherCentre": 11.4,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.1,
+   "subscores": {
+    "A": 0.6
+   },
+   "evidence": [
+    "R-702:luke-raisbeck-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-topping-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2075,
+   "confidence": 0.18,
+   "R": 0.5047,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.05,
+    "stamina": 14.05,
+    "tackling": 14.05,
+    "teamwork": 14.05,
+    "endurance": 14.05
+   },
+   "otherCentre": 10.55,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.2333
+   },
+   "evidence": [
+    "R-702:robert-topping-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-johnson-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6981,
+   "confidence": 0.8,
+   "R": 0.6725,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.72,
+    "stamina": 15.72,
+    "tackling": 15.72,
+    "teamwork": 15.72,
+    "endurance": 15.72
+   },
+   "otherCentre": 12.22,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7556,
+    "O": 0.6111
+   },
+   "evidence": [
+    "R-702:sam-johnson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "teddy-duckworth-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.717,
+   "confidence": 0.8,
+   "R": 0.6876,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.88,
+    "stamina": 15.88,
+    "tackling": 15.88,
+    "teamwork": 15.88,
+    "endurance": 15.88
+   },
+   "otherCentre": 12.38,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7111,
+    "O": 0.6944
+   },
+   "evidence": [
+    "R-702:teddy-duckworth-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-bate-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6226,
+   "confidence": 0.8,
+   "R": 0.6121,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.12,
+    "stamina": 15.12,
+    "tackling": 15.12,
+    "teamwork": 15.12,
+    "endurance": 15.12
+   },
+   "otherCentre": 11.62,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6222,
+    "O": 0.6667
+   },
+   "evidence": [
+    "R-702:thomas-bate-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-anderton-1865",
+   "season": "1905-06",
+   "club": "blackpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1698,
+   "confidence": 0.12,
+   "R": 0.5219,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.22,
+    "stamina": 14.22,
+    "tackling": 14.22,
+    "teamwork": 14.22,
+    "endurance": 14.22
+   },
+   "otherCentre": 10.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.82,
+   "subscores": {
+    "A": 0.2
+   },
+   "evidence": [
+    "R-702:william-anderton-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Blackpool_F.C._season (League apps, FA Cup apps and League goals lists)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "adrian-capes-1873",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3544,
+   "confidence": 0.8,
+   "R": 0.3455,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.46,
+    "longShots": 12.46,
+    "heading": 12.46,
+    "acceleration": 10.46,
+    "positioning": 13.46
+   },
+   "otherCentre": 8.96,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4459,
+    "O": 0.3913
+   },
+   "evidence": [
+    "R-702:adrian-capes-1873:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-cook-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4688,
+   "confidence": 0.8,
+   "R": 0.4487,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.49,
+    "stamina": 13.49,
+    "tackling": 13.49,
+    "teamwork": 13.49,
+    "endurance": 13.49
+   },
+   "otherCentre": 9.99,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3571,
+    "O": 0.9643
+   },
+   "evidence": [
+    "R-702:albert-cook-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-crombie-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2785,
+   "confidence": 0.8,
+   "R": 0.2848,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.85,
+    "longShots": 11.85,
+    "heading": 11.85,
+    "acceleration": 11.85,
+    "positioning": 11.85
+   },
+   "otherCentre": 8.35,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.527,
+    "O": 0.2391
+   },
+   "evidence": [
+    "R-702:alex-crombie-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alfred-hall-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0633,
+   "confidence": 0.08,
+   "R": 0.2902,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.9,
+    "longShots": 11.9,
+    "heading": 11.9,
+    "acceleration": 11.9,
+    "positioning": 11.9
+   },
+   "otherCentre": 8.4,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0676,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:alfred-hall-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-box-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.8571,
+   "confidence": 0.8,
+   "R": 0.7557,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 16.56,
+    "areaControl": 16.56,
+    "handToHand": 16.56,
+    "areaPositioning": 16.56,
+    "concentration": 15.56
+   },
+   "otherCentre": 13.06,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9231,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:arthur-box-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-shelley-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0312,
+   "confidence": 0.08,
+   "R": 0.3418,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.42,
+    "stamina": 12.42,
+    "tackling": 12.42,
+    "teamwork": 12.42,
+    "endurance": 12.42
+   },
+   "otherCentre": 8.92,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0357,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:arthur-shelley-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-eardley-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2658,
+   "confidence": 0.8,
+   "R": 0.2746,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.75,
+    "longShots": 11.75,
+    "heading": 11.75,
+    "acceleration": 11.75,
+    "positioning": 11.75
+   },
+   "otherCentre": 8.25,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5135,
+    "O": 0.2391
+   },
+   "evidence": [
+    "R-702:bert-eardley-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-dorrell-1865-2",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0,
+   "confidence": 0.0,
+   "R": 0.3099,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.1,
+    "longShots": 12.1,
+    "heading": 12.1,
+    "acceleration": 12.1,
+    "positioning": 12.1
+   },
+   "otherCentre": 8.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "A": 0.0
+   },
+   "evidence": [
+    "R-702:billy-dorrell-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ebenezer-grant-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3418,
+   "confidence": 0.4,
+   "R": 0.3227,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.23,
+    "longShots": 12.23,
+    "heading": 12.23,
+    "acceleration": 12.23,
+    "positioning": 12.23
+   },
+   "otherCentre": 8.73,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2973,
+    "O": 0.4565
+   },
+   "evidence": [
+    "R-702:ebenezer-grant-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-aytoun-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2031,
+   "confidence": 0.32,
+   "R": 0.3157,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.16,
+    "stamina": 12.16,
+    "tackling": 12.16,
+    "teamwork": 12.16,
+    "endurance": 12.16
+   },
+   "otherCentre": 8.66,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1964,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:george-aytoun-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-boote-1865-2",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.1429,
+   "confidence": 0.24,
+   "R": 0.3003,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.0,
+    "areaControl": 12.0,
+    "handToHand": 12.0,
+    "areaPositioning": 12.0,
+    "concentration": 12.0
+   },
+   "otherCentre": 8.5,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1538,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:george-boote-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-price-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4304,
+   "confidence": 0.8,
+   "R": 0.4063,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.06,
+    "longShots": 13.06,
+    "heading": 13.06,
+    "acceleration": 13.06,
+    "positioning": 13.06
+   },
+   "otherCentre": 9.56,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8649,
+    "O": 0.3043
+   },
+   "evidence": [
+    "R-702:george-price-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-croxton-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5312,
+   "confidence": 0.8,
+   "R": 0.4988,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.99,
+    "stamina": 13.99,
+    "tackling": 13.99,
+    "teamwork": 13.99,
+    "endurance": 13.99
+   },
+   "otherCentre": 10.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4286,
+    "O": 0.8929
+   },
+   "evidence": [
+    "R-702:harry-croxton-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-mountford-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8861,
+   "confidence": 0.8,
+   "R": 0.7708,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.71,
+    "longShots": 16.71,
+    "heading": 16.71,
+    "acceleration": 16.71,
+    "positioning": 16.71
+   },
+   "otherCentre": 13.21,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8378,
+    "O": 0.7899
+   },
+   "evidence": [
+    "R-702:harry-mountford-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-walley-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2911,
+   "confidence": 0.72,
+   "R": 0.2964,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.96,
+    "longShots": 11.96,
+    "heading": 11.96,
+    "acceleration": 11.96,
+    "positioning": 11.96
+   },
+   "otherCentre": 8.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3649,
+    "O": 0.3333
+   },
+   "evidence": [
+    "R-702:hugh-walley-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-hamilton-1865-4",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8947,
+   "confidence": 0.8,
+   "R": 0.7858,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.86,
+    "marking": 16.86,
+    "positioning": 16.86,
+    "strength": 16.86,
+    "heading": 16.86
+   },
+   "otherCentre": 13.36,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8824,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:james-hamilton-1865-4:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joseph-holyhead-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9062,
+   "confidence": 0.8,
+   "R": 0.7988,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.99,
+    "stamina": 16.99,
+    "tackling": 16.99,
+    "teamwork": 16.99,
+    "endurance": 16.99
+   },
+   "otherCentre": 13.49,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6786,
+    "O": 0.8571
+   },
+   "evidence": [
+    "R-702:joseph-holyhead-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "lucien-boullemier-1865-2",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.322,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.22,
+    "marking": 12.22,
+    "positioning": 12.22,
+    "strength": 12.22,
+    "heading": 12.22
+   },
+   "otherCentre": 8.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:lucien-boullemier-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "philip-smith-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6962,
+   "confidence": 0.8,
+   "R": 0.6189,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.19,
+    "longShots": 15.19,
+    "heading": 15.19,
+    "acceleration": 15.19,
+    "positioning": 15.19
+   },
+   "otherCentre": 11.69,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7027,
+    "O": 0.6377
+   },
+   "evidence": [
+    "R-702:philip-smith-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-carter-1880",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6835,
+   "confidence": 0.8,
+   "R": 0.6088,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.09,
+    "longShots": 15.09,
+    "heading": 15.09,
+    "acceleration": 15.09,
+    "positioning": 15.09
+   },
+   "otherCentre": 11.59,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9459,
+    "O": 0.4928
+   },
+   "evidence": [
+    "R-702:robert-carter-1880:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-whittingham-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.375,
+   "confidence": 0.8,
+   "R": 0.3738,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.74,
+    "stamina": 12.74,
+    "tackling": 12.74,
+    "teamwork": 12.74,
+    "endurance": 12.74
+   },
+   "otherCentre": 9.24,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.75,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:sam-whittingham-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "samuel-ashworth-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.25,
+   "confidence": 0.48,
+   "R": 0.3118,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.12,
+    "stamina": 12.12,
+    "tackling": 12.12,
+    "teamwork": 12.12,
+    "endurance": 12.12
+   },
+   "otherCentre": 8.62,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.25,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:samuel-ashworth-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "vic-horrocks-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3125,
+   "confidence": 0.8,
+   "R": 0.3237,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.24,
+    "stamina": 12.24,
+    "tackling": 12.24,
+    "teamwork": 12.24,
+    "endurance": 12.24
+   },
+   "otherCentre": 8.74,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5357,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:vic-horrocks-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-bradbury-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2031,
+   "confidence": 0.32,
+   "R": 0.3157,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.16,
+    "stamina": 12.16,
+    "tackling": 12.16,
+    "teamwork": 12.16,
+    "endurance": 12.16
+   },
+   "otherCentre": 8.66,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1964,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:william-bradbury-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-cope-1884",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8947,
+   "confidence": 0.8,
+   "R": 0.7858,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.86,
+    "marking": 16.86,
+    "positioning": 15.86,
+    "strength": 16.86,
+    "heading": 16.86
+   },
+   "otherCentre": 13.36,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8824,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:william-cope-1884:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-jones-1865",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1899,
+   "confidence": 0.32,
+   "R": 0.2715,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.72,
+    "longShots": 11.72,
+    "heading": 11.72,
+    "acceleration": 11.72,
+    "positioning": 11.72
+   },
+   "otherCentre": 8.22,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2432,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:william-jones-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-thomas-1865-2",
+   "season": "1905-06",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2532,
+   "confidence": 0.8,
+   "R": 0.2645,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.65,
+    "longShots": 11.65,
+    "heading": 11.65,
+    "acceleration": 11.65,
+    "positioning": 11.65
+   },
+   "otherCentre": 8.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3784,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:william-thomas-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Burslem_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-mackie-1882",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7925,
+   "confidence": 0.8,
+   "R": 0.7323,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.32,
+    "stamina": 16.32,
+    "tackling": 16.32,
+    "teamwork": 16.32,
+    "endurance": 16.32
+   },
+   "otherCentre": 12.82,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9222,
+    "O": 0.5694
+   },
+   "evidence": [
+    "R-702:bob-mackie-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-mcewan-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4151,
+   "confidence": 0.8,
+   "R": 0.4304,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.3,
+    "stamina": 13.3,
+    "tackling": 13.3,
+    "teamwork": 13.3,
+    "endurance": 13.3
+   },
+   "otherCentre": 9.8,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6444,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:bob-mcewan-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-mcroberts-1865-2",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9434,
+   "confidence": 0.8,
+   "R": 0.853,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.53,
+    "stamina": 16.53,
+    "tackling": 17.53,
+    "teamwork": 18.03,
+    "endurance": 16.53
+   },
+   "otherCentre": 14.03,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 0.9167
+   },
+   "evidence": [
+    "R-702:bob-mcroberts-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-whiting-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0714,
+   "confidence": 0.08,
+   "R": 0.3277,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.28,
+    "areaControl": 12.28,
+    "handToHand": 12.28,
+    "areaPositioning": 12.28,
+    "concentration": 12.28
+   },
+   "otherCentre": 8.78,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0769,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:bob-whiting-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charles-donaghy-1865-2",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7089,
+   "confidence": 0.16,
+   "R": 0.5844,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.84,
+    "longShots": 14.84,
+    "heading": 14.84,
+    "acceleration": 14.84,
+    "positioning": 14.84
+   },
+   "otherCentre": 11.34,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1081,
+    "O": 0.9855
+   },
+   "evidence": [
+    "R-702:charles-donaghy-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charles-harris-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1509,
+   "confidence": 0.16,
+   "R": 0.437,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.37,
+    "stamina": 13.37,
+    "tackling": 13.37,
+    "teamwork": 13.37,
+    "endurance": 13.37
+   },
+   "otherCentre": 9.87,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:charles-harris-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-copeland-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4937,
+   "confidence": 0.8,
+   "R": 0.5071,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.07,
+    "longShots": 14.07,
+    "heading": 14.07,
+    "acceleration": 13.07,
+    "positioning": 14.57
+   },
+   "otherCentre": 10.57,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5676,
+    "O": 0.5507
+   },
+   "evidence": [
+    "R-702:david-copeland-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "francis-o-hara-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1266,
+   "confidence": 0.24,
+   "R": 0.4565,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.56,
+    "longShots": 13.56,
+    "heading": 13.56,
+    "acceleration": 13.56,
+    "positioning": 13.56
+   },
+   "otherCentre": 10.06,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1486,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:francis-o-hara-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-pearson-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9114,
+   "confidence": 0.8,
+   "R": 0.8412,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.41,
+    "longShots": 17.41,
+    "heading": 17.41,
+    "acceleration": 17.41,
+    "positioning": 17.41
+   },
+   "otherCentre": 13.91,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8108,
+    "O": 0.8696
+   },
+   "evidence": [
+    "R-702:frank-pearson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-wolff-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.4522,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.52,
+    "stamina": 13.52,
+    "tackling": 13.52,
+    "teamwork": 13.52,
+    "endurance": 13.52
+   },
+   "otherCentre": 10.02,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0
+   },
+   "evidence": [
+    "R-702:frank-wolff-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-henderson-1880",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2264,
+   "confidence": 0.24,
+   "R": 0.4279,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.28,
+    "stamina": 13.28,
+    "tackling": 13.28,
+    "teamwork": 13.28,
+    "endurance": 13.28
+   },
+   "otherCentre": 9.78,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:george-henderson-1880:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-key-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.875,
+   "confidence": 0.8,
+   "R": 0.77,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.7,
+    "stamina": 16.7,
+    "tackling": 16.7,
+    "teamwork": 16.7,
+    "endurance": 16.7
+   },
+   "otherCentre": 13.2,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8214,
+    "O": 0.5714
+   },
+   "evidence": [
+    "R-702:george-key-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-kirwan-1878",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6456,
+   "confidence": 0.8,
+   "R": 0.6286,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.29,
+    "longShots": 15.29,
+    "heading": 15.29,
+    "acceleration": 15.29,
+    "positioning": 15.29
+   },
+   "otherCentre": 11.79,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9122,
+    "O": 0.4783
+   },
+   "evidence": [
+    "R-702:jack-kirwan-1878:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jacky-robertson-1865-2",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8491,
+   "confidence": 0.8,
+   "R": 0.7775,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.78,
+    "stamina": 16.78,
+    "tackling": 16.78,
+    "teamwork": 16.78,
+    "endurance": 16.78
+   },
+   "otherCentre": 13.28,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 0.8611
+   },
+   "evidence": [
+    "R-702:jacky-robertson-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-fletcher-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1226,
+   "confidence": 0.08,
+   "R": 0.462,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.62,
+    "stamina": 13.62,
+    "tackling": 13.62,
+    "teamwork": 13.62,
+    "endurance": 13.62
+   },
+   "otherCentre": 10.12,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1333,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:james-fletcher-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-watson-1865-3",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3962,
+   "confidence": 0.8,
+   "R": 0.4153,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.15,
+    "stamina": 13.15,
+    "tackling": 13.15,
+    "teamwork": 13.15,
+    "endurance": 13.15
+   },
+   "otherCentre": 9.65,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:james-watson-1865-3:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-craigie-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0566,
+   "confidence": 0.16,
+   "R": 0.4219,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.22,
+    "stamina": 13.22,
+    "tackling": 13.22,
+    "teamwork": 13.22,
+    "endurance": 13.22
+   },
+   "otherCentre": 9.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1333
+   },
+   "evidence": [
+    "R-702:jim-craigie-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-robertson-1865-3",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8608,
+   "confidence": 0.8,
+   "R": 0.8007,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.01,
+    "longShots": 17.01,
+    "heading": 17.01,
+    "acceleration": 17.01,
+    "positioning": 17.01
+   },
+   "otherCentre": 13.51,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4865,
+    "O": 0.9565
+   },
+   "evidence": [
+    "R-702:jimmy-robertson-1865-3:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-windridge-1882",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8734,
+   "confidence": 0.8,
+   "R": 0.8109,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.11,
+    "longShots": 17.11,
+    "heading": 17.11,
+    "acceleration": 17.11,
+    "positioning": 17.11
+   },
+   "otherCentre": 13.61,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5811,
+    "O": 0.913
+   },
+   "evidence": [
+    "R-702:jimmy-windridge-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-goodwin-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0253,
+   "confidence": 0.16,
+   "R": 0.475,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.75,
+    "longShots": 13.75,
+    "heading": 13.75,
+    "acceleration": 13.75,
+    "positioning": 13.75
+   },
+   "otherCentre": 10.25,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0405
+   },
+   "evidence": [
+    "R-702:joe-goodwin-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "martin-moran-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4684,
+   "confidence": 0.8,
+   "R": 0.4868,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.87,
+    "longShots": 13.87,
+    "heading": 13.87,
+    "acceleration": 12.87,
+    "positioning": 14.37
+   },
+   "otherCentre": 10.37,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8514,
+    "O": 0.3478
+   },
+   "evidence": [
+    "R-702:martin-moran-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "micky-byrne-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2857,
+   "confidence": 0.32,
+   "R": 0.3294,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.29,
+    "areaControl": 12.29,
+    "handToHand": 12.29,
+    "areaPositioning": 12.29,
+    "concentration": 12.29
+   },
+   "otherCentre": 8.79,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3077,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:micky-byrne-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "peter-proudfoot-1882",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3019,
+   "confidence": 0.32,
+   "R": 0.4308,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.31,
+    "stamina": 13.31,
+    "tackling": 13.31,
+    "teamwork": 13.31,
+    "endurance": 13.31
+   },
+   "otherCentre": 9.81,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3778,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:peter-proudfoot-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-mcdermott-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7215,
+   "confidence": 0.8,
+   "R": 0.6893,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.89,
+    "longShots": 15.89,
+    "heading": 15.89,
+    "acceleration": 15.89,
+    "positioning": 15.89
+   },
+   "otherCentre": 12.39,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5946,
+    "O": 0.7101
+   },
+   "evidence": [
+    "R-702:tommy-mcdermott-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-miller-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4528,
+   "confidence": 0.8,
+   "R": 0.4606,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.61,
+    "stamina": 13.61,
+    "tackling": 13.61,
+    "teamwork": 13.61,
+    "endurance": 13.61
+   },
+   "otherCentre": 10.11,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7333,
+    "O": 0.2222
+   },
+   "evidence": [
+    "R-702:tommy-miller-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-toomer-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0127,
+   "confidence": 0.08,
+   "R": 0.5168,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.17,
+    "longShots": 14.17,
+    "heading": 14.17,
+    "acceleration": 14.17,
+    "positioning": 14.17
+   },
+   "otherCentre": 10.67,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0135
+   },
+   "evidence": [
+    "R-702:walter-toomer-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-porter-1865",
+   "season": "1905-06",
+   "club": "chelsea",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0443,
+   "confidence": 0.08,
+   "R": 0.5194,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.19,
+    "longShots": 14.19,
+    "heading": 14.19,
+    "acceleration": 14.19,
+    "positioning": 14.19
+   },
+   "otherCentre": 10.69,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0405,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:willie-porter-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harold-hardman-1882",
+   "season": "1905-06",
+   "club": "everton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9873,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9091
+   },
+   "evidence": [
+    "R-702:harold-hardman-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-bolton-1865-2",
+   "season": "1905-06",
+   "club": "everton",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8962,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8571
+   },
+   "evidence": [
+    "R-702:hugh-bolton-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-crelley-1865",
+   "season": "1905-06",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 1.0,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 12.5,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 1.0
+   },
+   "evidence": [
+    "R-702:jack-crelley-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-sharp-1878",
+   "season": "1905-06",
+   "club": "everton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9873,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9091
+   },
+   "evidence": [
+    "R-702:jack-sharp-1878:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-taylor-1872",
+   "season": "1905-06",
+   "club": "everton",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9811,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 10.5,
+    "tackling": 12.5,
+    "teamwork": 13.5,
+    "endurance": 10.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 33,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8571
+   },
+   "evidence": [
+    "R-702:jack-taylor-1872:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-settle-1875",
+   "season": "1905-06",
+   "club": "everton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9873,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 11.5,
+    "positioning": 13.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9091
+   },
+   "evidence": [
+    "R-702:jimmy-settle-1875:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sandy-young-1865",
+   "season": "1905-06",
+   "club": "everton",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8962,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8571
+   },
+   "evidence": [
+    "R-702:sandy-young-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-abbott-1865",
+   "season": "1905-06",
+   "club": "everton",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8962,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8571
+   },
+   "evidence": [
+    "R-702:walter-abbott-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-balmer-1865",
+   "season": "1905-06",
+   "club": "everton",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8962,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8571
+   },
+   "evidence": [
+    "R-702:william-balmer-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-scott-1882",
+   "season": "1905-06",
+   "club": "everton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.9643,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.5,
+    "areaControl": 12.5,
+    "handToHand": 12.5,
+    "areaPositioning": 12.5,
+    "concentration": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 1.0
+   },
+   "evidence": [
+    "R-702:william-scott-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4906,
+   "confidence": 0.9,
+   "R": 0.4765,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.77,
+    "stamina": 13.77,
+    "tackling": 13.77,
+    "teamwork": 13.77,
+    "endurance": 13.77
+   },
+   "otherCentre": 10.27,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9222,
+    "O": 0.5278,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:alex-raisbeck-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-west-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.5789,
+   "confidence": 0.9,
+   "R": 0.5561,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.56,
+    "marking": 14.56,
+    "positioning": 14.56,
+    "strength": 14.56,
+    "heading": 14.56
+   },
+   "otherCentre": 11.06,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 1.0,
+    "O": 1.0,
+    "H": 0.1667
+   },
+   "evidence": [
+    "R-702:alf-west-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-goddard-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5063,
+   "confidence": 0.9,
+   "R": 0.5025,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.03,
+    "longShots": 14.03,
+    "heading": 14.03,
+    "acceleration": 14.03,
+    "positioning": 14.03
+   },
+   "otherCentre": 10.53,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.4348,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:arthur-goddard-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-dunlop-1865-2",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.3684,
+   "confidence": 0.9,
+   "R": 0.3666,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.67,
+    "marking": 12.67,
+    "positioning": 13.17,
+    "strength": 12.67,
+    "heading": 12.67
+   },
+   "otherCentre": 9.17,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5294,
+    "O": 0.4118,
+    "H": 0.1667
+   },
+   "evidence": [
+    "R-702:billy-dunlop-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-murray-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1887,
+   "confidence": 0.27,
+   "R": 0.3064,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.06,
+    "stamina": 12.06,
+    "tackling": 12.06,
+    "teamwork": 12.06,
+    "endurance": 12.06
+   },
+   "otherCentre": 8.56,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.2333,
+    "O": 0.2222,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:david-murray-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-fleming-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2547,
+   "confidence": 0.36,
+   "R": 0.3157,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.16,
+    "stamina": 9.16,
+    "tackling": 12.16,
+    "teamwork": 13.16,
+    "endurance": 9.16
+   },
+   "otherCentre": 8.66,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.3222,
+    "O": 0.2222,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:george-fleming-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-latham-1881",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1562,
+   "confidence": 0.54,
+   "R": 0.2454,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.45,
+    "stamina": 11.45,
+    "tackling": 11.45,
+    "teamwork": 11.45,
+    "endurance": 11.45
+   },
+   "otherCentre": 7.95,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.2857,
+    "O": 0.25,
+    "H": 0.1
+   },
+   "evidence": [
+    "R-702:george-latham-1881:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-griffiths-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0849,
+   "confidence": 0.09,
+   "R": 0.3261,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.26,
+    "stamina": 11.76,
+    "tackling": 12.26,
+    "teamwork": 11.26,
+    "endurance": 11.76
+   },
+   "otherCentre": 8.76,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0556,
+    "O": 0.2222,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:harry-griffiths-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-cox-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5823,
+   "confidence": 0.9,
+   "R": 0.5709,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.71,
+    "longShots": 14.71,
+    "heading": 14.71,
+    "acceleration": 14.71,
+    "positioning": 14.71
+   },
+   "otherCentre": 11.21,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7838,
+    "O": 0.6087,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:jack-cox-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-parkinson-1883",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6203,
+   "confidence": 0.9,
+   "R": 0.6051,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.05,
+    "longShots": 15.05,
+    "heading": 15.05,
+    "acceleration": 15.05,
+    "positioning": 15.05
+   },
+   "otherCentre": 11.55,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3514,
+    "O": 0.9275,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:jack-parkinson-1883:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-garside-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2547,
+   "confidence": 0.36,
+   "R": 0.3157,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.16,
+    "stamina": 11.66,
+    "tackling": 12.16,
+    "teamwork": 11.16,
+    "endurance": 11.66
+   },
+   "otherCentre": 8.66,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.3222,
+    "O": 0.2222,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:jimmy-garside-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-gorman-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0849,
+   "confidence": 0.09,
+   "R": 0.3261,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.26,
+    "stamina": 12.26,
+    "tackling": 12.26,
+    "teamwork": 12.26,
+    "endurance": 12.26
+   },
+   "otherCentre": 8.76,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0556,
+    "O": 0.2222,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:jimmy-gorman-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-hewitt-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8481,
+   "confidence": 0.9,
+   "R": 0.8101,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.1,
+    "longShots": 17.1,
+    "heading": 17.1,
+    "acceleration": 17.1,
+    "positioning": 17.1
+   },
+   "otherCentre": 13.6,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.973,
+    "O": 0.8841,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:joe-hewitt-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-carlin-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5696,
+   "confidence": 0.9,
+   "R": 0.5595,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.6,
+    "longShots": 14.6,
+    "heading": 14.6,
+    "acceleration": 14.6,
+    "positioning": 14.6
+   },
+   "otherCentre": 11.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4595,
+    "O": 0.7681,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:john-carlin-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "maurice-parry-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3438,
+   "confidence": 0.9,
+   "R": 0.3444,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.44,
+    "stamina": 12.44,
+    "tackling": 12.44,
+    "teamwork": 12.44,
+    "endurance": 12.44
+   },
+   "otherCentre": 8.94,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9286,
+    "O": 0.5357,
+    "H": 0.1
+   },
+   "evidence": [
+    "R-702:maurice-parry-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ned-doig-1866",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3929,
+   "confidence": 0.72,
+   "R": 0.3809,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.81,
+    "areaControl": 12.81,
+    "handToHand": 12.81,
+    "areaPositioning": 12.81,
+    "concentration": 13.81
+   },
+   "otherCentre": 9.31,
+   "draw": 2,
+   "roles": [],
+   "age": 38,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.4615,
+    "O": 0.4615,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:ned-doig-1866:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robbie-robinson-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5949,
+   "confidence": 0.9,
+   "R": 0.5823,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.82,
+    "longShots": 14.82,
+    "heading": 14.82,
+    "acceleration": 14.82,
+    "positioning": 14.82
+   },
+   "otherCentre": 11.32,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8243,
+    "O": 0.6522,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:robbie-robinson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-hardy-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.6429,
+   "confidence": 0.9,
+   "R": 0.6136,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.14,
+    "areaControl": 15.14,
+    "handToHand": 15.14,
+    "areaPositioning": 15.14,
+    "concentration": 15.14
+   },
+   "otherCentre": 11.64,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8462,
+    "O": 0.4615,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:sam-hardy-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-raybould-1865",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6076,
+   "confidence": 0.9,
+   "R": 0.5937,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.94,
+    "longShots": 14.94,
+    "heading": 14.94,
+    "acceleration": 13.94,
+    "positioning": 15.44
+   },
+   "otherCentre": 11.44,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6622,
+    "O": 0.7464,
+    "H": 0.2727
+   },
+   "evidence": [
+    "R-702:sam-raybould-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-chorlton-1882",
+   "season": "1905-06",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3774,
+   "confidence": 0.54,
+   "R": 0.3648,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.65,
+    "stamina": 12.65,
+    "tackling": 12.65,
+    "teamwork": 12.65,
+    "endurance": 12.65
+   },
+   "otherCentre": 9.15,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.4222,
+    "O": 0.7917,
+    "H": 0.2143
+   },
+   "evidence": [
+    "R-702:tom-chorlton-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-gardner-1865",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7812,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.7
+   },
+   "evidence": [
+    "R-702:alex-gardner-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andy-aitken-1877",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7812,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.7
+   },
+   "evidence": [
+    "R-702:andy-aitken-1877:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andy-mccombie-sunderland-1865",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6842,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 13.0,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.6667
+   },
+   "evidence": [
+    "R-702:andy-mccombie-sunderland-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-gosnell-1880",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7405,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.6818
+   },
+   "evidence": [
+    "R-702:bert-gosnell-1880:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "colin-veitch-1865",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9375,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.7
+   },
+   "evidence": [
+    "R-702:colin-veitch-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-carr-1865",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5283,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5714
+   },
+   "evidence": [
+    "R-702:jack-carr-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-howie-1865",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5283,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5714
+   },
+   "evidence": [
+    "R-702:james-howie-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jock-rutherford-1884",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7405,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.0,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.0,
+    "positioning": 11.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.6818
+   },
+   "evidence": [
+    "R-702:jock-rutherford-1884:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "peter-mcwilliam-1879",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7812,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.7
+   },
+   "evidence": [
+    "R-702:peter-mcwilliam-1879:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ronald-orr-1865-2",
+   "season": "1905-06",
+   "club": "newcastle-united",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5283,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5714
+   },
+   "evidence": [
+    "R-702:ronald-orr-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1906_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-downie-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8438,
+   "confidence": 0.8,
+   "R": 0.745,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.45,
+    "stamina": 16.45,
+    "tackling": 16.45,
+    "teamwork": 16.45,
+    "endurance": 16.45
+   },
+   "otherCentre": 12.95,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:alex-downie-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-robertson-1865-4",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0823,
+   "confidence": 0.08,
+   "R": 0.4958,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.96,
+    "longShots": 13.96,
+    "heading": 13.96,
+    "acceleration": 13.96,
+    "positioning": 13.96
+   },
+   "otherCentre": 10.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0878,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:alex-robertson-1865-4:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-schofield-1865-2",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4557,
+   "confidence": 0.8,
+   "R": 0.4709,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.71,
+    "longShots": 13.71,
+    "heading": 13.71,
+    "acceleration": 13.71,
+    "positioning": 13.71
+   },
+   "otherCentre": 10.21,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7162,
+    "O": 0.4058
+   },
+   "evidence": [
+    "R-702:alf-schofield-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-montgomery-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2143,
+   "confidence": 0.24,
+   "R": 0.3174,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.17,
+    "areaControl": 12.17,
+    "handToHand": 12.17,
+    "areaPositioning": 12.17,
+    "concentration": 13.17
+   },
+   "otherCentre": 8.67,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2308,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:archie-montgomery-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bernard-donaghy-1882",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1519,
+   "confidence": 0.24,
+   "R": 0.4406,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.41,
+    "longShots": 13.41,
+    "heading": 13.41,
+    "acceleration": 13.41,
+    "positioning": 13.41
+   },
+   "otherCentre": 9.91,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2027,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:bernard-donaghy-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-bonthron-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4211,
+   "confidence": 0.8,
+   "R": 0.3875,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.88,
+    "marking": 12.88,
+    "positioning": 12.88,
+    "strength": 12.88,
+    "heading": 12.88
+   },
+   "otherCentre": 9.38,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4118,
+    "O": 0.9412
+   },
+   "evidence": [
+    "R-702:bob-bonthron-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-valentine-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5,
+   "confidence": 0.64,
+   "R": 0.446,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.46,
+    "areaControl": 13.46,
+    "handToHand": 13.46,
+    "areaPositioning": 13.46,
+    "concentration": 13.46
+   },
+   "otherCentre": 9.96,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.5385,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:bob-valentine-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-sagar-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8987,
+   "confidence": 0.8,
+   "R": 0.8253,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.25,
+    "longShots": 17.25,
+    "heading": 17.25,
+    "acceleration": 17.25,
+    "positioning": 17.25
+   },
+   "otherCentre": 13.75,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6149,
+    "O": 0.942
+   },
+   "evidence": [
+    "R-702:charlie-sagar-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "clem-beddow-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8228,
+   "confidence": 0.8,
+   "R": 0.7646,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.65,
+    "longShots": 16.65,
+    "heading": 16.65,
+    "acceleration": 16.65,
+    "positioning": 16.65
+   },
+   "otherCentre": 13.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6149,
+    "O": 0.8116
+   },
+   "evidence": [
+    "R-702:clem-beddow-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-duckworth-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2812,
+   "confidence": 0.8,
+   "R": 0.295,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.95,
+    "stamina": 11.95,
+    "tackling": 11.95,
+    "teamwork": 11.95,
+    "endurance": 11.95
+   },
+   "otherCentre": 8.45,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3929,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:dick-duckworth-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-holden-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4737,
+   "confidence": 0.8,
+   "R": 0.4296,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.3,
+    "marking": 13.3,
+    "positioning": 12.3,
+    "strength": 13.3,
+    "heading": 13.3
+   },
+   "otherCentre": 9.8,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4706,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:dick-holden-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-wombwell-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3924,
+   "confidence": 0.8,
+   "R": 0.4203,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.2,
+    "longShots": 13.2,
+    "heading": 13.2,
+    "acceleration": 13.2,
+    "positioning": 13.2
+   },
+   "otherCentre": 9.7,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7297,
+    "O": 0.2899
+   },
+   "evidence": [
+    "R-702:dick-wombwell-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-lyons-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1392,
+   "confidence": 0.16,
+   "R": 0.4689,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.69,
+    "longShots": 13.69,
+    "heading": 13.69,
+    "acceleration": 13.69,
+    "positioning": 13.69
+   },
+   "otherCentre": 10.19,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1622,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:george-lyons-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-wall-1885",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4062,
+   "confidence": 0.48,
+   "R": 0.377,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.77,
+    "stamina": 12.27,
+    "tackling": 12.77,
+    "teamwork": 11.77,
+    "endurance": 12.27
+   },
+   "otherCentre": 9.27,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.3214,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:george-wall-1885:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-moger-1865-2",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7857,
+   "confidence": 0.8,
+   "R": 0.6986,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.99,
+    "areaControl": 15.99,
+    "handToHand": 15.99,
+    "areaPositioning": 15.99,
+    "concentration": 15.99
+   },
+   "otherCentre": 12.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7692,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:harry-moger-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-williams-1865-2",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3165,
+   "confidence": 0.8,
+   "R": 0.3595,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.6,
+    "longShots": 12.6,
+    "heading": 12.6,
+    "acceleration": 12.6,
+    "positioning": 12.6
+   },
+   "otherCentre": 9.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4324,
+    "O": 0.3188
+   },
+   "evidence": [
+    "R-702:harry-williams-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "horace-blew-1878",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0526,
+   "confidence": 0.08,
+   "R": 0.2374,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.37,
+    "marking": 11.37,
+    "positioning": 11.37,
+    "strength": 11.37,
+    "heading": 11.37
+   },
+   "otherCentre": 7.87,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0588,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:horace-blew-1878:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-allan-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8354,
+   "confidence": 0.48,
+   "R": 0.6775,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.78,
+    "longShots": 15.78,
+    "heading": 15.78,
+    "acceleration": 15.78,
+    "positioning": 15.78
+   },
+   "otherCentre": 12.28,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.3108,
+    "O": 0.9855
+   },
+   "evidence": [
+    "R-702:jack-allan-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-peddie-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9367,
+   "confidence": 0.8,
+   "R": 0.8557,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.56,
+    "longShots": 17.56,
+    "heading": 17.56,
+    "acceleration": 16.56,
+    "positioning": 18.06
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9865,
+    "O": 0.8261
+   },
+   "evidence": [
+    "R-702:jack-peddie-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-picken-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9494,
+   "confidence": 0.8,
+   "R": 0.8658,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.66,
+    "longShots": 17.66,
+    "heading": 17.66,
+    "acceleration": 17.66,
+    "positioning": 17.66
+   },
+   "otherCentre": 14.16,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9595,
+    "O": 0.8551
+   },
+   "evidence": [
+    "R-702:jack-picken-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-dyer-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0823,
+   "confidence": 0.08,
+   "R": 0.4958,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.96,
+    "longShots": 13.96,
+    "heading": 13.96,
+    "acceleration": 13.96,
+    "positioning": 13.96
+   },
+   "otherCentre": 10.46,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0878,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:jimmy-dyer-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-blackstock-1865",
+   "season": "1905-06",
+   "club": "newton-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.3158,
+   "confidence": 0.8,
+   "R": 0.3033,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.03,
+    "marking": 12.03,
+    "positioning": 12.03,
+    "strength": 12.03,
+    "heading": 12.03
+   },
+   "otherCentre": 8.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3529,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:tommy-blackstock-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "aaron-jones-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1646,
+   "confidence": 0.32,
+   "R": 0.3455,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.46,
+    "longShots": 12.46,
+    "heading": 12.46,
+    "acceleration": 12.46,
+    "positioning": 12.46
+   },
+   "otherCentre": 8.96,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2162,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:aaron-jones-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ambrose-hartwell-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2632,
+   "confidence": 0.8,
+   "R": 0.2823,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.82,
+    "marking": 11.82,
+    "positioning": 11.82,
+    "strength": 11.82,
+    "heading": 11.82
+   },
+   "otherCentre": 8.32,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2941,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:ambrose-hartwell-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-mounteney-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7848,
+   "confidence": 0.8,
+   "R": 0.714,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.14,
+    "longShots": 16.14,
+    "heading": 16.14,
+    "acceleration": 16.14,
+    "positioning": 16.14
+   },
+   "otherCentre": 12.64,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6892,
+    "O": 0.7464
+   },
+   "evidence": [
+    "R-702:arthur-mounteney-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "benny-green-1883",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7595,
+   "confidence": 0.8,
+   "R": 0.6937,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.94,
+    "longShots": 15.94,
+    "heading": 15.94,
+    "acceleration": 15.94,
+    "positioning": 15.94
+   },
+   "otherCentre": 12.44,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9324,
+    "O": 0.5942
+   },
+   "evidence": [
+    "R-702:benny-green-1883:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-bidmead-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1053,
+   "confidence": 0.16,
+   "R": 0.3182,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.18,
+    "marking": 12.18,
+    "positioning": 12.18,
+    "strength": 12.18,
+    "heading": 12.18
+   },
+   "otherCentre": 8.68,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1176,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:bill-bidmead-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-beer-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.625,
+   "confidence": 0.8,
+   "R": 0.5973,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.97,
+    "stamina": 14.97,
+    "tackling": 14.97,
+    "teamwork": 14.97,
+    "endurance": 14.97
+   },
+   "otherCentre": 11.47,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5714,
+    "O": 0.7143
+   },
+   "evidence": [
+    "R-702:billy-beer-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-jones-1881",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.962,
+   "confidence": 0.8,
+   "R": 0.8558,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.56,
+    "longShots": 17.56,
+    "heading": 17.56,
+    "acceleration": 17.56,
+    "positioning": 17.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8851,
+    "O": 0.8986
+   },
+   "evidence": [
+    "R-702:billy-jones-1881:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-tickle-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6329,
+   "confidence": 0.8,
+   "R": 0.5925,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.92,
+    "longShots": 14.92,
+    "heading": 14.92,
+    "acceleration": 14.92,
+    "positioning": 14.92
+   },
+   "otherCentre": 11.42,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5405,
+    "O": 0.6812
+   },
+   "evidence": [
+    "R-702:charlie-tickle-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-cornan-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5781,
+   "confidence": 0.8,
+   "R": 0.5598,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.6,
+    "stamina": 14.6,
+    "tackling": 14.6,
+    "teamwork": 14.6,
+    "endurance": 14.6
+   },
+   "otherCentre": 11.1,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.8214
+   },
+   "evidence": [
+    "R-702:frank-cornan-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-stokes-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.5263,
+   "confidence": 0.8,
+   "R": 0.4928,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.93,
+    "marking": 13.93,
+    "positioning": 13.93,
+    "strength": 13.93,
+    "heading": 13.93
+   },
+   "otherCentre": 10.43,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5882,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:frank-stokes-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "freddie-wilcox-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.557,
+   "confidence": 0.8,
+   "R": 0.5317,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.32,
+    "longShots": 14.32,
+    "heading": 14.32,
+    "acceleration": 14.32,
+    "positioning": 14.32
+   },
+   "otherCentre": 10.82,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.473,
+    "O": 0.6232
+   },
+   "evidence": [
+    "R-702:freddie-wilcox-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-anderson-1865-6",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4051,
+   "confidence": 0.8,
+   "R": 0.4102,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.1,
+    "longShots": 13.1,
+    "heading": 13.1,
+    "acceleration": 13.1,
+    "positioning": 13.1
+   },
+   "otherCentre": 9.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6351,
+    "O": 0.3623
+   },
+   "evidence": [
+    "R-702:george-anderson-1865-6:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-southall-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2025,
+   "confidence": 0.4,
+   "R": 0.3394,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.39,
+    "longShots": 12.39,
+    "heading": 12.39,
+    "acceleration": 12.39,
+    "positioning": 12.39
+   },
+   "otherCentre": 8.89,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2568,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:george-southall-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-howard-1865-2",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.125,
+   "confidence": 0.24,
+   "R": 0.3999,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 13.0,
+    "stamina": 13.0,
+    "tackling": 13.0,
+    "teamwork": 13.0,
+    "endurance": 13.0
+   },
+   "otherCentre": 9.5,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1429,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:harry-howard-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-shufflebotham-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.4478,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.48,
+    "stamina": 12.98,
+    "tackling": 13.48,
+    "teamwork": 12.48,
+    "endurance": 12.98
+   },
+   "otherCentre": 9.98,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:jack-shufflebotham-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-smith-1865-3",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4177,
+   "confidence": 0.24,
+   "R": 0.4276,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.28,
+    "longShots": 13.28,
+    "heading": 13.28,
+    "acceleration": 13.28,
+    "positioning": 13.28
+   },
+   "otherCentre": 9.78,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1824,
+    "O": 0.6667
+   },
+   "evidence": [
+    "R-702:jack-smith-1865-3:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-dougherty-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6875,
+   "confidence": 0.8,
+   "R": 0.6473,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.47,
+    "stamina": 15.47,
+    "tackling": 15.47,
+    "teamwork": 15.47,
+    "endurance": 15.47
+   },
+   "otherCentre": 11.97,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7143,
+    "O": 0.6071
+   },
+   "evidence": [
+    "R-702:jim-dougherty-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-glover-1865-2",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7368,
+   "confidence": 0.8,
+   "R": 0.6612,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.61,
+    "marking": 15.61,
+    "positioning": 15.61,
+    "strength": 15.61,
+    "heading": 15.61
+   },
+   "otherCentre": 12.11,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7059,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:john-glover-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-kearns-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0625,
+   "confidence": 0.16,
+   "R": 0.4188,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.19,
+    "stamina": 13.19,
+    "tackling": 13.19,
+    "teamwork": 13.19,
+    "endurance": 13.19
+   },
+   "otherCentre": 9.69,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0714,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:john-kearns-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "nat-robinson-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.9643,
+   "confidence": 0.8,
+   "R": 0.8414,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.41,
+    "areaControl": 17.41,
+    "handToHand": 17.41,
+    "areaPositioning": 17.41,
+    "concentration": 17.41
+   },
+   "otherCentre": 13.91,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:nat-robinson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "oakey-field-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2405,
+   "confidence": 0.56,
+   "R": 0.3242,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.24,
+    "longShots": 12.24,
+    "heading": 12.24,
+    "acceleration": 12.24,
+    "positioning": 12.24
+   },
+   "otherCentre": 8.74,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.3378,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:oakey-field-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "roly-harper-1865",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3038,
+   "confidence": 0.8,
+   "R": 0.3292,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.29,
+    "longShots": 12.29,
+    "heading": 12.29,
+    "acceleration": 12.29,
+    "positioning": 12.29
+   },
+   "otherCentre": 8.79,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.2609
+   },
+   "evidence": [
+    "R-702:roly-harper-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-wigmore-1865-2",
+   "season": "1905-06",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6562,
+   "confidence": 0.8,
+   "R": 0.6223,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.22,
+    "stamina": 13.22,
+    "tackling": 15.22,
+    "teamwork": 16.22,
+    "endurance": 13.22
+   },
+   "otherCentre": 11.72,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6429,
+    "O": 0.6786
+   },
+   "evidence": [
+    "R-702:walter-wigmore-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "adrian-capes-1873",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2278,
+   "confidence": 0.48,
+   "R": 0.3342,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.34,
+    "longShots": 12.34,
+    "heading": 12.34,
+    "acceleration": 10.34,
+    "positioning": 13.34
+   },
+   "otherCentre": 8.84,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.3243,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:adrian-capes-1873:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-sturgess-1882",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7188,
+   "confidence": 0.8,
+   "R": 0.7028,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.03,
+    "stamina": 16.03,
+    "tackling": 16.03,
+    "teamwork": 16.03,
+    "endurance": 16.03
+   },
+   "otherCentre": 12.53,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9643,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:albert-sturgess-1882:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-smith-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1013,
+   "confidence": 0.16,
+   "R": 0.3793,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.79,
+    "longShots": 12.79,
+    "heading": 12.79,
+    "acceleration": 12.79,
+    "positioning": 12.79
+   },
+   "otherCentre": 9.29,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1351,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:alf-smith-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-griffiths-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3291,
+   "confidence": 0.4,
+   "R": 0.391,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.91,
+    "longShots": 12.91,
+    "heading": 12.91,
+    "acceleration": 12.91,
+    "positioning": 12.91
+   },
+   "otherCentre": 9.41,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.277,
+    "O": 0.4565
+   },
+   "evidence": [
+    "R-702:arthur-griffiths-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-davies-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1772,
+   "confidence": 0.32,
+   "R": 0.3507,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.51,
+    "longShots": 12.51,
+    "heading": 12.51,
+    "acceleration": 12.51,
+    "positioning": 12.51
+   },
+   "otherCentre": 9.01,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2297,
+    "O": 0.1087
+   },
+   "evidence": [
+    "R-702:billy-davies-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-burgess-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7895,
+   "confidence": 0.8,
+   "R": 0.7016,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.02,
+    "marking": 16.02,
+    "positioning": 15.02,
+    "strength": 16.02,
+    "heading": 16.02
+   },
+   "otherCentre": 12.52,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7647,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:charlie-burgess-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-rouse-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7722,
+   "confidence": 0.8,
+   "R": 0.7042,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.04,
+    "longShots": 16.04,
+    "heading": 16.04,
+    "acceleration": 16.04,
+    "positioning": 16.04
+   },
+   "otherCentre": 12.54,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7635,
+    "O": 0.6957
+   },
+   "evidence": [
+    "R-702:fred-rouse-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-baddeley-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9278,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.28,
+    "stamina": 17.28,
+    "tackling": 18.28,
+    "teamwork": 18.78,
+    "endurance": 17.28
+   },
+   "otherCentre": 14.78,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8571,
+    "O": 0.9286
+   },
+   "evidence": [
+    "R-702:george-baddeley-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-gallimore-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.481,
+   "confidence": 0.8,
+   "R": 0.4713,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.71,
+    "longShots": 13.71,
+    "heading": 13.71,
+    "acceleration": 13.71,
+    "positioning": 13.71
+   },
+   "otherCentre": 10.21,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5541,
+    "O": 0.5507
+   },
+   "evidence": [
+    "R-702:george-gallimore-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-benson-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8947,
+   "confidence": 0.8,
+   "R": 0.7858,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.86,
+    "marking": 16.86,
+    "positioning": 16.86,
+    "strength": 16.86,
+    "heading": 16.86
+   },
+   "otherCentre": 13.36,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8824,
+    "O": 0.4118
+   },
+   "evidence": [
+    "R-702:harry-benson-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-croxton-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4688,
+   "confidence": 0.8,
+   "R": 0.5028,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.03,
+    "stamina": 14.03,
+    "tackling": 14.03,
+    "teamwork": 14.03,
+    "endurance": 14.03
+   },
+   "otherCentre": 10.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4643,
+    "O": 0.7857
+   },
+   "evidence": [
+    "R-702:harry-croxton-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-benton-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.322,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.22,
+    "areaControl": 12.22,
+    "handToHand": 12.22,
+    "areaPositioning": 12.22,
+    "concentration": 12.72
+   },
+   "otherCentre": 8.72,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:jack-benton-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-hall-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8101,
+   "confidence": 0.8,
+   "R": 0.7346,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.35,
+    "longShots": 16.35,
+    "heading": 16.35,
+    "acceleration": 16.35,
+    "positioning": 16.35
+   },
+   "otherCentre": 12.85,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7635,
+    "O": 0.7246
+   },
+   "evidence": [
+    "R-702:jack-hall-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-miller-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.519,
+   "confidence": 0.8,
+   "R": 0.5016,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.02,
+    "longShots": 14.02,
+    "heading": 14.02,
+    "acceleration": 13.02,
+    "positioning": 14.52
+   },
+   "otherCentre": 10.52,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8851,
+    "O": 0.3768
+   },
+   "evidence": [
+    "R-702:jack-miller-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-whitley-1865-2",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3929,
+   "confidence": 0.32,
+   "R": 0.3637,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.64,
+    "areaControl": 12.64,
+    "handToHand": 12.64,
+    "areaPositioning": 12.64,
+    "concentration": 12.64
+   },
+   "otherCentre": 9.14,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3846,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:jack-whitley-1865-2:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jackie-chalmers-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7975,
+   "confidence": 0.4,
+   "R": 0.5784,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.28,
+    "longShots": 14.78,
+    "heading": 14.78,
+    "acceleration": 13.28,
+    "positioning": 13.28
+   },
+   "otherCentre": 11.28,
+   "draw": 2,
+   "roles": [],
+   "age": 18,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.277,
+    "O": 0.9855
+   },
+   "evidence": [
+    "R-702:jackie-chalmers-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-love-jones-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.443,
+   "confidence": 0.8,
+   "R": 0.4409,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.41,
+    "longShots": 13.41,
+    "heading": 13.41,
+    "acceleration": 13.41,
+    "positioning": 13.41
+   },
+   "otherCentre": 9.91,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3986,
+    "O": 0.5797
+   },
+   "evidence": [
+    "R-702:john-love-jones-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "lloyd-davies-1877",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0938,
+   "confidence": 0.16,
+   "R": 0.5518,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.52,
+    "stamina": 14.52,
+    "tackling": 14.52,
+    "teamwork": 14.52,
+    "endurance": 14.52
+   },
+   "otherCentre": 11.02,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1071,
+    "O": 0.25
+   },
+   "evidence": [
+    "R-702:lloyd-davies-1877:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ross-fielding-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3797,
+   "confidence": 0.8,
+   "R": 0.3903,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.9,
+    "longShots": 12.9,
+    "heading": 12.9,
+    "acceleration": 12.9,
+    "positioning": 12.9
+   },
+   "otherCentre": 9.4,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7432,
+    "O": 0.2754
+   },
+   "evidence": [
+    "R-702:ross-fielding-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-holdcroft-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6709,
+   "confidence": 0.8,
+   "R": 0.6232,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.23,
+    "longShots": 15.23,
+    "heading": 15.23,
+    "acceleration": 15.23,
+    "positioning": 15.23
+   },
+   "otherCentre": 11.73,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3986,
+    "O": 0.7899
+   },
+   "evidence": [
+    "R-702:ted-holdcroft-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-holford-1865",
+   "season": "1905-06",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9688,
+   "confidence": 0.8,
+   "R": 0.9028,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.03,
+    "stamina": 18.03,
+    "tackling": 18.03,
+    "teamwork": 18.03,
+    "endurance": 18.03
+   },
+   "otherCentre": 14.53,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8929,
+    "O": 0.75
+   },
+   "evidence": [
+    "R-702:tom-holford-1865:1905-06",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   }
  ]
 }

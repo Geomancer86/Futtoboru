@@ -31,3 +31,9 @@ herbie-danson (Preston 1905-12) 21 Jun 1883; willie-banks (Man City 1905-07, sta
 Three more men had a bare 1865 birth but confidence `unverified` (R-90 notes: "birth not given, placeholder 1865"): fred-parnell (Leeds City 1905-08) 26 Sep 1883; harry-singleton (Leeds City 1905-07) 8 Sep 1877; jack-lavery (Leeds City 1905-08) 1 Mar 1882. Treated as placeholders (pack_gate counts bare 1865 as placeholder); `born` only, no confidence row. If the PM reads them as conflicts instead, drop those three rows.
 Read and not written: Rowland Codling (article: Clapton Orient in 1905-06, not Aston Villa; 22 Feb 1880); Rab Howell (article is Rab, 1867, Sheffield United to 1898, Liverpool; not 1905-06); Billy Humphreys (Bury, 1884, no day); Bob McEwan, Willie McOustra, James Whittaker, Billy Shearman, Fred Hargrave, Arthur Hull, Bob Crewdson, Thomas Bate, Alfred Hall, Arthur Shelley, Hugh Walley, Billy Dorrell (no full date); the rest have no article or only disambiguation / other men (Tommy Miller, James Fletcher, John Davis, Walter Balmer, Willie Banks (athlete), Ben Frost, Frank Wolff, George Cook, Michael Carney, Tommy McDermott, Willie Porter, Tom Jones, Harry Hall, Bill Martin (other), Jacky Smith...). Initial-only names not searched.
 Also noted: Codling's staged Aston Villa 1905-06 entry looks wrong (article says Clapton Orient 1905-06; Aston Villa from 1906).
+
+## Fold (R-794, 2026-12-05)
+- `incoming/R-794/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_births_R-794.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

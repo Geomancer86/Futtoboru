@@ -48533,7 +48533,7 @@
     "id": "harry-hadley-1877",
     "firstName": "Harry",
     "lastName": "Hadley",
-    "born": "1877",
+    "born": "1877-10-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -50674,7 +50674,7 @@
     "id": "tommy-hynds-1865",
     "firstName": "Tommy",
     "lastName": "Hynds",
-    "born": "1880",
+    "born": "1880-11-05",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -56439,12 +56439,13 @@
     "id": "bill-martin-1865",
     "firstName": "Bill",
     "lastName": "Martin",
-    "born": "1865",
+    "born": "1883-04-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Bill_Martin_(footballer)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -56452,12 +56453,13 @@
     "id": "andrew-raisbeck-1865-2",
     "firstName": "Andrew",
     "lastName": "Raisbeck",
-    "born": "1865",
+    "born": "1881-04-10",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Andrew_Raisbeck"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -56491,12 +56493,13 @@
     "id": "peter-howe-1865",
     "firstName": "Peter",
     "lastName": "Howe",
-    "born": "1865",
+    "born": "1884-10-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Peter_Howe_(footballer)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -56961,11 +56964,12 @@
     "id": "herbie-danson-1865",
     "firstName": "Herbie",
     "lastName": "Danson",
-    "born": "1865",
+    "born": "1883-06-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players",
+      "https://en.wikipedia.org/wiki/Herbie_Danson"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
@@ -70121,11 +70125,12 @@
     "id": "francis-o-hara-1865",
     "firstName": "Francis",
     "lastName": "O'Hara",
-    "born": "1865",
+    "born": "1883-08-31",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/Francis_O%27Hara"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (chelsea); birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -70297,11 +70302,12 @@
     "id": "willie-banks-1865",
     "firstName": "Willie",
     "lastName": "Banks",
-    "born": "1865",
+    "born": "1880-11-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Willie_Banks_(footballer)"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (ardwick); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong)."
   },
@@ -70641,11 +70647,12 @@
     "id": "davy-gordon-1865",
     "firstName": "Davy",
     "lastName": "Gordon",
-    "born": "1865",
+    "born": "1882-12-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Hull_City_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Davy_Gordon"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (hull-city); birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -70689,7 +70696,7 @@
     "id": "patrick-lavery-1865",
     "firstName": "Patrick",
     "lastName": "Lavery",
-    "born": "1884",
+    "born": "1884-02-28",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -80251,7 +80258,7 @@
     "id": "fred-parnell-1865",
     "firstName": "Fred",
     "lastName": "Parnell",
-    "born": "1865",
+    "born": "1883-09-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -80264,7 +80271,7 @@
     "id": "harry-singleton-1865",
     "firstName": "Harry",
     "lastName": "Singleton",
-    "born": "1865",
+    "born": "1877-09-08",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -80277,7 +80284,7 @@
     "id": "jack-lavery-1865",
     "firstName": "Jack",
     "lastName": "Lavery",
-    "born": "1865",
+    "born": "1882-03-01",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -464443,7 +464450,7 @@
     "id": "fred-taylor-gainsborough-trinity-1865",
     "firstName": "Fred",
     "lastName": "Taylor",
-    "born": "1884",
+    "born": "1884-01-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [

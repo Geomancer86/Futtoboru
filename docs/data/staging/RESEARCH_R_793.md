@@ -22,3 +22,9 @@ Every man printed with GK/FB/HB/FW on the season pages already has a row from R-
 
 ## Not done
 Caps: no free page printing 1906 international line-ups was read (englandfootballonline dead; Wikipedia pages print none). Bristol City (Second Division champions) 404. Southern League season pages not read. No site was dead beyond those named.
+
+## Fold (R-793, 2026-12-05)
+- `incoming/R-793/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-793.json`: 203 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-793.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
