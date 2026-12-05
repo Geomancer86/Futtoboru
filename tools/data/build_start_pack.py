@@ -26,6 +26,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import fill_squad  # noqa: E402
+import gen_fill  # noqa: E402
 import promote_season  # noqa: E402
 import validate  # noqa: E402
 
@@ -34,6 +35,30 @@ XI = 11
 LEAGUE_CAPACITY, OTHER_CAPACITY = 10000, 3000  # generated placeholders (finances/rules.json default-ground-capacity)
 FILL_SEED = 1889
 SEASON_ID = re.compile(r"^\d{4}-(\d{2}|\d{4})$")  # an English season; calendar-year ids (1893) are other countries
+CALENDAR_ID = re.compile(r"^\d{4}$")  # PACK-AR93: a calendar-year season (Argentina, D43; DATA_MODEL MC-03)
+
+
+def is_calendar(season: str) -> bool:
+    """PACK-AR93: a calendar-year season (`1893`): January to December, its rules in `countryCalendars`."""
+    return bool(CALENDAR_ID.match(season))
+
+
+def season_end(season: str) -> str:
+    """The last day of a season: 31 December for a calendar-year season, else 30 June of the next year."""
+    return f"{season}-12-31" if is_calendar(season) else f"{int(season[:4]) + 1}-06-30"
+
+
+def league_clubs(season_rec: dict, competitions: dict) -> set:
+    """The clubs of the season's league editions: the Football League's (an English season) or, for a calendar-year
+    season, every edition whose competition is a LEAGUE (`competitions` = {id: record}, core and staging)."""
+    out = set()
+    for ed in season_rec.get("editions", []):
+        comp = str(ed.get("competition", ""))
+        if comp.startswith("football-league") or (
+                is_calendar(str(season_rec.get("id", ""))) and
+                str((competitions.get(comp) or {}).get("type", "")).upper() == "LEAGUE"):
+            out |= set(ed.get("participants") or [])
+    return out
 STRIP = ("amateurDual",)  # validate.py knows it, the Java loader's schema does not (promote_season.JAVA_UNKNOWN)
 
 
@@ -177,8 +202,10 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
 
 
 def opening_day(season_rec: dict, start: datetime.date) -> datetime.date:
-    """The first League Saturday's earliest day: the calendar's `league.opens.onOrAfter` (MM-DD) in the start year."""
-    opens = ((season_rec.get("calendar") or {}).get("league") or {}).get("opens") or {}
+    """The first League Saturday's earliest day: the calendar's `league.opens.onOrAfter` (MM-DD) in the start year
+    (PACK-AR93: a calendar-year season's first `countryCalendars` entry when it has no `calendar`)."""
+    cal = season_rec.get("calendar") or next(iter(season_rec.get("countryCalendars") or []), None) or {}
+    opens = (cal.get("league") or {}).get("opens") or {}
     try:
         month, day = (int(x) for x in str(opens.get("onOrAfter", "09-07")).split("-"))
     except ValueError:
@@ -247,16 +274,25 @@ def _remap_squad(sq: dict, keep: dict) -> dict:
 
 
 def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
-    """Staged seasons after the latest one a loaded pack declares and before `season` (PACK-92)."""
+    """Staged seasons after the latest one a loaded pack declares and before `season` (PACK-92). PACK-AR93: a
+    calendar-year season takes the calendar-year seasons of its own countries (Argentina's 1891 before 1893)."""
+    shape = CALENDAR_ID if is_calendar(season) else SEASON_ID
     declared = set()
     for p in earlier_packs(root, pack):
         m = _read(p / "pack.json")
         if isinstance(m, dict):
-            declared |= set(m.get("seasons") or [])
+            declared |= {s for s in m.get("seasons") or [] if shape.match(s)}
     last = max((s for s in declared if s < season), default=None)
-    return [d.name for d in sorted((staging / "seasons").iterdir())
-            if d.is_dir() and SEASON_ID.match(d.name) and (last is None or d.name > last) and d.name < season
-            and (d / "season.json").exists()]
+    countries = set((_read(staging / "seasons" / season / "season.json") or {}).get("countries") or [])
+    out = []
+    for d in sorted((staging / "seasons").iterdir()):
+        if not (d.is_dir() and shape.match(d.name) and (last is None or d.name > last) and d.name < season
+                and (d / "season.json").exists()):
+            continue
+        if is_calendar(season) and not countries & set((_read(d / "season.json") or {}).get("countries") or []):
+            continue
+        out.append(d.name)
+    return out
 
 
 # PACK-19: Leeds City was expelled after 8 games of 1919-20 and Port Vale took over its fixtures and record (the
@@ -280,13 +316,18 @@ def season_results(season: str, root: Path, editions: set, participants: dict | 
              (f"results_{season}_third.csv", f"football-league-third-{season}", False),
              (f"results_{season}_third_north.csv", f"football-league-third-north-{season}", False),
              (f"results_{season}_third_south.csv", f"football-league-third-south-{season}", False),
-             (f"facup_{season}.csv", f"fa-cup-{season}", True)]
+             (f"facup_{season}.csv", f"fa-cup-{season}", True),
+             # PACK-AR93: the Argentine league of a calendar-year season
+             (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False)]
     for name, edition, cup in files:
         path = rc.DOCS / name
         if edition not in editions or not path.exists():
             continue
         with open(path, encoding="utf-8") as f:
             rows = [r for r in csv.DictReader(f) if not (cup and r["round"].startswith("Q"))]
+        # PACK-AR93: a fixture the source prints as annulled or void (no score, no walkover) was never a result
+        rows = [r for r in rows if not (r["home_goals"] == "" and "walkover" not in r["source"].lower()
+                                        and any(w in r["source"].lower() for w in ("annulled", "void")))]
         # a played match the CSV gives no day for cannot be a result record (validate.check_results), and a League
         # missing one does not add up: the whole edition is left out until research dates it
         if any(not r["date"] and r["home_goals"] != "" for r in rows):
@@ -343,7 +384,7 @@ def league_era_events(staging: Path, root: Path, pack: str, season: str) -> list
     have = {e.get("id") for e in _read(root / "core" / "era" / "events.json") or [] if isinstance(e, dict)}
     for p in earlier_packs(root, pack):
         have |= {e.get("id") for e in _read(p / "era" / "events.json") or [] if isinstance(e, dict)}
-    end = f"{int(season[:4]) + 1}-06-30"
+    end = season_end(season)
     out = []
     for rel in promote_season.DRYRUN_ERA_FILES:
         for ev in _read(staging / rel) or []:
@@ -366,6 +407,11 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     season_rec = _read(sdir / "season.json")
     season_rec["description"] = (f"The {season} season: a career may start here (START-89). Its League members, "
                                  f"squads and money are the start state; the seasons before it are history.")
+    if is_calendar(season):  # PACK-AR93: a calendar-year season, named for its country ("Argentina 1893")
+        country = str((season_rec.get("countries") or ["argentina"])[0]).replace("-", " ").title()
+        season_rec["name"] = f"{country} {season}"
+        season_rec["description"] = (f"The {season} season in {country}, January to December: a career may start "
+                                     f"here (PACK-AR93). Its league members, squads and money are the start state.")
     start = datetime.date.fromisoformat(season_rec["start"][:10])
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")
@@ -435,10 +481,9 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     contracts = _read(sdir / "contracts.json")
     if contracts is None:
         contracts = _inherit(core, season, "contracts.json")
-    league = set()
-    for ed in season_rec.get("editions", []):
-        if str(ed.get("competition", "")).startswith("football-league"):
-            league |= set(ed.get("participants") or [])
+    comps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
+    comps.update({r["id"]: r for r in _read(core / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+    league = league_clubs(season_rec, comps)
     low = thinnest(squads, start, opening_day(season_rec, start))
     generated = []
     for sq in squads:
@@ -476,9 +521,11 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "
                        f"club's {len(on_after[club])} men at about {LEAGUE_COST_PER_MAN} pounds a League man keep it "
                        f"at or above nought on 1 September with no player action.").strip()
-    free = free_agents(season, league, taken, root, staging)
+    # PACK-AR93: an amateur calendar-year league (Argentina 1893) has no retained lists, so no released free men
+    free = [] if is_calendar(season) else free_agents(season, league, taken, root, staging)
     generated += free
-    season_rec["freeAgents"] = [p["id"] for p in free]
+    if free:
+        season_rec["freeAgents"] = [p["id"] for p in free]
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
@@ -499,7 +546,10 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     ground_of = {sq.get("ground"): sq["club"] for sq in squads if sq.get("ground")}
     for g in added["ground"]:
         if g.get("capacity") is None:
-            g["capacity"] = LEAGUE_CAPACITY if ground_of.get(g["id"]) in league else OTHER_CAPACITY
+            if is_calendar(season):  # PACK-AR93: a small amateur ground by the D67 era baseline, seeded by ground
+                g["capacity"] = gen_fill.capacity_for(g["id"], season, size="small")[0]
+            else:
+                g["capacity"] = LEAGUE_CAPACITY if ground_of.get(g["id"]) in league else OTHER_CAPACITY
             g["notes"] = (str(g.get("notes", "")) + " START-89: capacity generated (placeholder, D67); no source "
                           "gave one.").strip()
     ground_ids = {g.get("id") for g in added["ground"]} | {
@@ -584,10 +634,8 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
             reg = _read(p / "ids.json") if p.is_dir() and p.name != pack else None
             if isinstance(reg, dict) and isinstance(reg.get("range"), list):
                 taken.append(tuple(reg["range"]))
-        first = validate.REGISTRY_MAX + 1 - validate.BLOCK
-        while any(a <= first + validate.BLOCK - 1 and first <= b for a, b in taken):
-            first -= validate.BLOCK
-        kept_ids = {"range": [first, first + validate.BLOCK - 1], "next": first,
+        first, size = number_block(taken)
+        kept_ids = {"range": [first, first + size - 1], "next": first,
                     "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}
     _write(out / "ids.json", kept_ids)
     index = root / "index.txt"
@@ -598,6 +646,31 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
     return {"clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
             "generated": len(generated), "numbered": len(numbered), "history seasons": len(hist_recs),
             "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
+
+
+MOD_BLOCK = (100_000, 199_999)  # assign_ids --mod's first free block: never a shipped pack's
+# PACK-AR93: the 100 000 blocks from 200 000 up are all taken by the eight English start packs; a further pack takes a
+# block of 10 000 from the top of the country area (50 000-99 999, cut from core's old 1-99 999; core uses < 2 000)
+SMALL_BLOCK = 10_000
+COUNTRY_AREA = (50_000, 99_999)
+
+
+def number_block(taken: list) -> tuple:
+    """(first number, size) of a new start pack's ids.json range: the highest free block of 100 000 above the mods'
+    block, else the highest free block of 10 000 in the country area. Ranges never overlap `taken` ([a, b] pairs)."""
+    def free(first, size):
+        return not any(a <= first + size - 1 and first <= b for a, b in taken)
+    first = validate.REGISTRY_MAX + 1 - validate.BLOCK
+    while first > MOD_BLOCK[1]:
+        if free(first, validate.BLOCK):
+            return first, validate.BLOCK
+        first -= validate.BLOCK
+    first = COUNTRY_AREA[1] + 1 - SMALL_BLOCK
+    while first >= COUNTRY_AREA[0]:
+        if free(first, SMALL_BLOCK):
+            return first, SMALL_BLOCK
+        first -= SMALL_BLOCK
+    raise SystemExit("no free number block for a new start pack")
 
 
 def _name_pool(country: str):

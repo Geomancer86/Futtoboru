@@ -1,0 +1,61 @@
+[
+  {
+    "standing": "league",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": 100,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+    ],
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "amateur",
+    "clubs": [
+      "lomas-athletic",
+      "flores-athletic",
+      "quilmes-club",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ],
+    "professionalShare": 0,
+    "seasonWageMin": 0,
+    "seasonWageMax": 0,
+    "summerWageMin": 0,
+    "summerWageMax": 0,
+    "summerPayShare": 0,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1893.html"
+    ],
+    "notes": "PACK-AR93: the 1893 Argentine Association Football League was amateur (the Primera Division turned professional in 1931, en Wikipedia Argentine Primera Division): its five clubs pay no wage. Expenses and squad sizes are the English amateur placeholders (D30)."
+  }
+]

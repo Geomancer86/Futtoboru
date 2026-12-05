@@ -160,8 +160,22 @@ def carried_ground(club: str, season: str, squads_by_season: dict, sidecar_rows=
     return (later[1], later[2]) if later else None
 
 
+# PACK-AR93: a club that never printed a ground anywhere (buenos-aires-and-rosario-railway 1893) gets a generated
+# ground record (no capacity: the pack build gives one by capacity_for); the record's and the squad row's notes carry
+# this label (the ground schema has no `generated` field)
+GROUND_GEN_NOTE = "generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground"
+
+
 def ground_generated(row: dict) -> bool:
-    return GROUND_NOTE in str((row or {}).get("notes") or "")
+    notes = str((row or {}).get("notes") or "")
+    return GROUND_NOTE in notes or GROUND_GEN_NOTE in notes
+
+
+def generated_ground(club: str, name: str, sources: list) -> dict:
+    """PACK-AR93: the generated ground record of a club no source places anywhere (D65/D67, labelled `generated`)."""
+    return {"id": f"{club}-ground", "name": f"{name} ground", "sources": list(sources)[:1],
+            "notes": f"{GROUND_GEN_NOTE} for {club} (placeholder, D30): no source names where the club played; a "
+                     f"start-season club needs a ground to host its matches. Replace when research finds it."}
 
 
 def ground_note(from_season: str, season: str = "") -> str:

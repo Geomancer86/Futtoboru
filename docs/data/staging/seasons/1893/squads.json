@@ -69,5 +69,11 @@
       "juan-mckechnie-1865"
     ],
     "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum."
+  },
+  {
+    "club": "buenos-aires-and-rosario-railway",
+    "players": [],
+    "ground": "buenos-aires-and-rosario-railway-ground",
+    "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893."
   }
 ]

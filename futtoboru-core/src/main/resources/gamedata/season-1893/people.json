@@ -1,0 +1,855 @@
+[
+  {
+    "id": "alec-lamont-1865",
+    "firstName": "Alexander",
+    "lastName": "Lamont",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Railway employee (Buenos Aires Great Southern), St. Andrew's player; founder of the 1891 league; secretary of the 1893 league. Birthplace and nationality not sourced ('argentina' = residence). The Watson Hutton page calls him headmaster of St Andrew's Scots School; sources disagree."
+  },
+  {
+    "id": "allen-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "anderson-lomas-1865",
+    "firstName": "Henry B.",
+    "lastName": "Anderson",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1898.html",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "b-guy-1865",
+    "firstName": "B.",
+    "lastName": "Guy",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Vice-president of the 1893 league."
+  },
+  {
+    "id": "barrington-bloomfield-syer-1865",
+    "firstName": "Barrington Bloomfield",
+    "lastName": "Syer",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://www.rsssf.org/tablesa/arg1899.html",
+      "https://www.rsssf.org/tablesa/arg1900.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Referee of the third 1897 playoff (19 Sep), the 9 Sep 1899 Lobos-Belgrano Athletic decider and the 15 Aug 1900 English High School-Quilmes match; probably the 'B. Syers' of the 1893 board and the Syer of Flores' debut line-up (unsure)."
+  },
+  {
+    "id": "bartman-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Bartman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "beaumont-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Beaumont",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893."
+  },
+  {
+    "id": "bridge-lomas-1865",
+    "firstName": "Thomas",
+    "lastName": "Bridge",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "bridger-lomas-1865",
+    "firstName": "Percy Louis Grey",
+    "lastName": "Bridger",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "brown-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "buchanan-lomas-1865",
+    "firstName": "A.",
+    "lastName": "Buchanan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "carter-lomas-1865",
+    "firstName": "F.",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "cowes-lomas-1865",
+    "firstName": "W.",
+    "lastName": "Cowes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "edward-reloar-gifford-1865",
+    "firstName": "Edward Reloar",
+    "lastName": "Gifford",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians back. Not James Gifford (Flores, b. 1864): no source links them."
+  },
+  {
+    "id": "fothergill-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Fothergill",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "fothergill-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Fothergill",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club goalkeeper, 23 Apr 1893. Surname only; the staged Flores list also has a Fothergill (unsure same man)."
+  },
+  {
+    "id": "francis-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Francis",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club captain 23 Apr 1893; possibly F. Francis (St. Andrew's 1891)."
+  },
+  {
+    "id": "frederick-henry-jacobs-1865",
+    "firstName": "Frederick Henry",
+    "lastName": "Jacobs",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas 1897-98; probably the 'F. Jacobs' of Lomas 1893 (jacobs-lomas-1865), unsure so both kept."
+  },
+  {
+    "id": "goddard-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Goddard",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "james-gifford-1864",
+    "firstName": "James",
+    "lastName": "Gifford",
+    "born": "1864-01-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Gifford_(sportsman)",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born Buenos Aires; died 18 April 1931. Flores forward, 1894 top scorer; MCC first-class cricketer 1897-98. The 1894 page gives his nationality as England; his own page says Argentine of English descent."
+  },
+  {
+    "id": "je-gordon-1865",
+    "firstName": "J. E.",
+    "lastName": "Gordon",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893. Probably the staged surname-only gordon-flores-1865. Merged duplicate gordon-flores-1865. Same man as je-gordon-1865 (J. E. Gordon): both are the Gordon of Flores' debut XI of 22 Apr 1893 (en Wikipedia surname list vs the Flores blog list with initials). Squad dedupe on promotion: seasons/1893 flores-athletic, drop gordon-flores-1865 in favour of je-gordon-1865."
+  },
+  {
+    "id": "jordan-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Jordan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "juan-mckechnie-1865",
+    "firstName": "Juan",
+    "lastName": "McKechnie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://www.rsssf.org/tablesa/arg1899.html",
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Goalkeeper: Lomas Academy 1896, Lobos 1899, English High School 1900 (RSSSF as 'J. McKechnie'); Alumni page gives Juan, goalkeeper 1891-94 and 1900-04."
+  },
+  {
+    "id": "leslie-lomas-1865",
+    "firstName": "G.",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "lj-gahan-1865",
+    "firstName": "L. J.",
+    "lastName": "Gahan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893; scored v Quilmes (with Syer). Probably gahan-flores-1865. Merged duplicate gahan-flores-1865. Same man as lj-gahan-1865 (L. J. Gahan): both are the Gahan who scored for Flores v Quilmes on 22 Apr 1893 (en Wikipedia surname list vs the Flores blog list). Squad dedupe on promotion: seasons/1893 flores-athletic, drop gahan-flores-1865 in favour of lj-gahan-1865."
+  },
+  {
+    "id": "m-mcadam-1865",
+    "firstName": "M.",
+    "lastName": "McAdam",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores captain, XI 22 Apr 1893. Perhaps the committee man Joseph Francis Macadam."
+  },
+  {
+    "id": "melville-knox-1865",
+    "firstName": "Melville",
+    "lastName": "Knox",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893."
+  },
+  {
+    "id": "miguel-hughes-1865",
+    "firstName": "Miguel",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893."
+  },
+  {
+    "id": "moffatt-i-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Moffatt",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893 (two Moffatts played; one may be Charles Douglas Moffatt)."
+  },
+  {
+    "id": "moffatt-ii-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Moffatt",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893 (second Moffatt)."
+  },
+  {
+    "id": "morgan-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893; probably E. Morgan, committee man of the 1893 league (Quilmes C.)."
+  },
+  {
+    "id": "muir-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Muir",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893; perhaps F. B. Muir of Rover's A.C. 1895."
+  },
+  {
+    "id": "murphy-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "nobili-lomas-1865",
+    "firstName": "Luis",
+    "lastName": "Nobili",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "penman-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Penman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893; possibly N. C. Penman (St. Andrew's 1891)."
+  },
+  {
+    "id": "rath-lomas-1865",
+    "firstName": "Patrick M.",
+    "lastName": "Rath",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "reynolds-lomas-1865",
+    "firstName": "Charles Williams",
+    "lastName": "Reynolds",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "syer-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Syer",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown. R-24: Possibly the same man as barrington-bloomfield-syer-1865 (referee 1897-1900; \"B. Syers\" on the 1893 league board): no source states it, the Flores 1893 line-up prints only \"Syer\". Kept apart; no squad rewrite."
+  },
+  {
+    "id": "thomas-clement-edward-fowler-1865",
+    "firstName": "Thomas Clement Edward",
+    "lastName": "Fowler",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI of 22 Apr 1893 (first listed)."
+  },
+  {
+    "id": "tucker-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Tucker",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893."
+  },
+  {
+    "id": "william-leslie-1865",
+    "firstName": "William",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://pl.wikipedia.org/wiki/William_Leslie",
+      "https://albicelestes.com/1902/uruguay-argentina"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas forward, top scorer of the 1893 league; in the Lomas 1893 squad (W. Leslie). R-32: pl Wikipedia: Lomas Athletic 1893-95 and 1897-99, Lomas Academy 1896, Quilmes Atletico 1900-04; one cap, 20 Jul 1902; no birth found."
+  },
+  {
+    "id": "wilson-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "wilson-quilmes-1865",
+    "firstName": "(unknown)",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893."
+  },
+  {
+    "id": "william-thompson-1861",
+    "firstName": "William",
+    "lastName": "Thompson",
+    "born": "1861",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Generated man for quilmes-club 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sam-wilson-1873",
+    "firstName": "Sam",
+    "lastName": "Wilson",
+    "born": "1873",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jeremiah-robinson-1869",
+    "firstName": "Jeremiah",
+    "lastName": "Robinson",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jonathan-hall-1873",
+    "firstName": "Jonathan",
+    "lastName": "Hall",
+    "born": "1873",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emanuel-johnson-1869",
+    "firstName": "Emanuel",
+    "lastName": "Johnson",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rowland-carter-1872",
+    "firstName": "Rowland",
+    "lastName": "Carter",
+    "born": "1872",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilson-robinson-1870",
+    "firstName": "Wilson",
+    "lastName": "Robinson",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francis-johnson-1871",
+    "firstName": "Francis",
+    "lastName": "Johnson",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "paul-james-1873",
+    "firstName": "Paul",
+    "lastName": "James",
+    "born": "1873",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ephraim-ward-1874",
+    "firstName": "Ephraim",
+    "lastName": "Ward",
+    "born": "1874",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-allen-1869",
+    "firstName": "Frank",
+    "lastName": "Allen",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luke-evans-1870",
+    "firstName": "Luke",
+    "lastName": "Evans",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-james-1870",
+    "firstName": "George",
+    "lastName": "James",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emanuel-watson-1865",
+    "firstName": "Emanuel",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "abel-clarke-1867",
+    "firstName": "Abel",
+    "lastName": "Clarke",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-white-1871",
+    "firstName": "Frank",
+    "lastName": "White",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "albert-hill-1865",
+    "firstName": "Albert",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-cook-1872",
+    "firstName": "Frank",
+    "lastName": "Cook",
+    "born": "1872",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-clark-1867",
+    "firstName": "Frank",
+    "lastName": "Clark",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "squire-hall-1873",
+    "firstName": "Squire",
+    "lastName": "Hall",
+    "born": "1873",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "amos-brown-1865",
+    "firstName": "Amos",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leonard-harris-1869",
+    "firstName": "Leonard",
+    "lastName": "Harris",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "paul-jones-1867",
+    "firstName": "Paul",
+    "lastName": "Jones",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-james-1872",
+    "firstName": "James",
+    "lastName": "James",
+    "born": "1872",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  }
+]

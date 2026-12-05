@@ -71,8 +71,9 @@ second `baseline.json`) and `startSeasons` (appended; the first loaded start sea
   a `saveVersion`. The `legacyId` / `legacyIds` fields used for the switch are gone (slice 2).
 
 ## Runtime numbers: `ids.json` (P2-5)
-Each pack has an append-only registry `ids.json`: `range` (the pack's block of numbers, core 1-99 999, a mod the
-next free block of 100 000), `next` (the next free number, never lowered), `ids` (kind -> data id -> number) and
+Each pack has an append-only registry `ids.json`: `range` (the pack's block of numbers, core 1-49 999, a mod the
+next free block of 100 000 from 100 000, a start pack a block of 100 000 from 800 000 down, then 10 000 from 99 999
+down to 50 000, PACK-AR93), `next` (the next free number, never lowered), `ids` (kind -> data id -> number) and
 `retired` (kind -> ids removed for good). The game uses the number as the record's runtime id, so a save that holds
 runtime ids keeps pointing at the same records when the data is corrected.
 - **Adding a record:** run `python tools/data/assign_ids.py` (gives it the next free number, touches nothing else).

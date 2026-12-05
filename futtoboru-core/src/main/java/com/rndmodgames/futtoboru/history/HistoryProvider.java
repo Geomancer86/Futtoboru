@@ -30,6 +30,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 public final class HistoryProvider {
 
     private static final Pattern SEASON = Pattern.compile("(\\d{4})-(\\d{2})");
+    /** PACK-AR93: a calendar-year season's edition name carries its year alone ("1893 Argentine ... League") */
+    private static final Pattern YEAR = Pattern.compile("\\b(\\d{4})\\b(?!-)");
 
     private HistoryProvider() {
     }
@@ -189,6 +191,10 @@ public final class HistoryProvider {
         if (m != null && m.find()) {
             return m.group();
         }
+        Matcher year = ed.getName() != null ? YEAR.matcher(ed.getName()) : null;
+        if (year != null && year.find()) {
+            return year.group(1); // PACK-AR93: a calendar-year season ("1893")
+        }
         int y = startYear(ed);
         return com.rndmodgames.futtoboru.data.Season.label(y);
     }
@@ -197,6 +203,10 @@ public final class HistoryProvider {
         Matcher m = ed.getName() != null ? SEASON.matcher(ed.getName()) : null;
         if (m != null && m.find()) {
             return Integer.parseInt(m.group(1));
+        }
+        Matcher year = ed.getName() != null ? YEAR.matcher(ed.getName()) : null;
+        if (year != null && year.find()) {
+            return Integer.parseInt(year.group(1));
         }
         return ed.getStartDate() != null ? ed.getStartDate().getYear() : 0;
     }

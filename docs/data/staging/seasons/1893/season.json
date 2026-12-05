@@ -1,6 +1,6 @@
 {
   "id": "1893",
-  "name": "1893 Season",
+  "name": "Argentina 1893",
   "description": "Staged pack for the 1893 Argentine season (calendar-year season): the first league run by the Argentine Association Football League (rules and reference; start state stays 1888-89).",
   "start": "1893-01-01T04:00:00",
   "sources": [
@@ -33,6 +33,7 @@
     {
       "country": "argentina",
       "inverted": true,
+      "rollover": "01-01",
       "league": {
         "opens": {
           "onOrAfter": "04-23",
@@ -48,13 +49,14 @@
           "source": "https://www.rsssf.org/tablesa/arg1893.html",
           "notes": "Last played date in en Wikipedia is 20 August; RSSSF prints one more entry on 25 August (a walkover, and the date the third round was scratched)."
         },
+        "founding": "02-21",
         "sources": [
           "https://www.rsssf.org/tablesa/arg1893.html",
           "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
         ],
         "notes": "No midweek day or no-match day is printed. Founding day 02-21 (21 February 1893, es Wikipedia)."
       },
-      "notes": "Calendar-year season: label 1893, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1893, every month in the start year (inverted). PACK-AR93: league founding 02-21 is the Argentine Association Football League's founding day (21 February 1893, es Wikipedia infobox, staged history history-argentine-association-football-league-founded-1893); rollover 01-01 is the calendar-year convention (MC-03): the 1894 season is drawn on 1 January 1894, before its April opening."
     }
   ]
 }

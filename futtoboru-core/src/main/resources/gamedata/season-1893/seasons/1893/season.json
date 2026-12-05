@@ -1,0 +1,62 @@
+{
+  "id": "1893",
+  "name": "Argentina 1893",
+  "description": "The 1893 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
+  "start": "1893-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1893.html",
+    "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1893",
+      "competition": "argentine-primera-division",
+      "name": "1893 Argentine Association Football League",
+      "participants": [
+        "lomas-athletic",
+        "flores-athletic",
+        "quilmes-club",
+        "buenos-aires-english-high-school",
+        "buenos-aires-and-rosario-railway"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1893.html",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Five members as printed by RSSSF and en Wikipedia (en names the Quilmes side 'Quilmes Rovers'; RSSSF 'Quilmes Club'; staged as quilmes-club per R-30). Format as printed: each club to play every other three times (RSSSF: 'The association scratched the third round on August 25'); points as implied by the printed table, 2 a win and 1 a draw (neither page states the rule). English High School withdrew after seven matches and Railway after eight (RSSSF). Dates 23 April to 20 August (en Wikipedia; RSSSF lists matches 23 April to 25 August). No cup edition: none is printed for 1893. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "04-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1893.html",
+          "notes": "First matches printed 23 April 1893 (Flores 2-4 Quilmes, Lomas 3-0 Railway). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1893.html",
+          "notes": "Last played date in en Wikipedia is 20 August; RSSSF prints one more entry on 25 August (a walkover, and the date the third round was scratched)."
+        },
+        "founding": "02-21",
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1893.html",
+          "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed. Founding day 02-21 (21 February 1893, es Wikipedia)."
+      },
+      "notes": "Calendar-year season: label 1893, every month in the start year (inverted). PACK-AR93: league founding 02-21 is the Argentine Association Football League's founding day (21 February 1893, es Wikipedia infobox, staged history history-argentine-association-football-league-founded-1893); rollover 01-01 is the calendar-year convention (MC-03): the 1894 season is drawn on 1 January 1894, before its April opening."
+    }
+  ]
+}

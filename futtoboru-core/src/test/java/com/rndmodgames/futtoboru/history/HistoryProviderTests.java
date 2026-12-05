@@ -115,6 +115,22 @@ class HistoryProviderTests {
         assertEquals(HistoryEntry.Source.REFERENCE, all.get(1).source);
     }
 
+    /** PACK-AR93: a calendar-year season's edition ("1893 Argentine ...", "Argentine Primera Division 1894") is "1893" */
+    @Test
+    void aCalendarYearEditionKeepsItsYearAlone() {
+        CompetitionEdition data1893 = new CompetitionEdition();
+        data1893.setName("1893 Argentine Association Football League");
+        CompetitionEdition next = new CompetitionEdition();
+        next.setName("Argentine Primera Division 1894");
+        CompetitionEdition english = new CompetitionEdition();
+        english.setName("Football League 1893-94");
+        assertEquals("1893", HistoryProvider.season(data1893));
+        assertEquals(1893, HistoryProvider.startYear(data1893));
+        assertEquals("1894", HistoryProvider.season(next));
+        assertEquals("1893-94", HistoryProvider.season(english));
+        assertEquals(1893, HistoryProvider.startYear(english));
+    }
+
     @Test
     void missingClubNameAndNoGameAreSafe() {
         assertTrue(HistoryProvider.forGame(null, data).isEmpty());
