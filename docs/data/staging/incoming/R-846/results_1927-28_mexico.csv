@@ -1,0 +1,57 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1927-10-02,real-club-espana-mexico-city,germania-fv-mexico-city,6,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-10-02,asturias-mexico-city,aurrera-mexico-city,6,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-10-09,necaxa-mexico-city,atlante-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;reopening of Parque Asturias I
+1927-10-09,club-america-mexico-city,club-mexico-city-1910,2,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;reopening of Parque Asturias I
+1927-10-16,club-mexico-city-1910,germania-fv-mexico-city,4,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-10-16,real-club-espana-mexico-city,aurrera-mexico-city,8,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-10-23,atlante-mexico-city,asturias-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-10-23,necaxa-mexico-city,club-america-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-10-30,germania-fv-mexico-city,aurrera-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-10-30,real-club-espana-mexico-city,asturias-mexico-city,2,4,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-11-06,club-america-mexico-city,atlante-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-11-06,club-mexico-city-1910,necaxa-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-11-13,aurrera-mexico-city,atlante-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-11-13,asturias-mexico-city,necaxa-mexico-city,4,4,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-11-20,real-club-espana-mexico-city,club-mexico-city-1910,3,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-11-20,club-america-mexico-city,germania-fv-mexico-city,5,3,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-11-27,germania-fv-mexico-city,asturias-mexico-city,2,6,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-11-27,club-mexico-city-1910,atlante-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-12-04,aurrera-mexico-city,necaxa-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-12-04,real-club-espana-mexico-city,club-america-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-12-11,atlante-mexico-city,real-club-espana-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-12-11,asturias-mexico-city,club-america-mexico-city,5,5,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1927-12-18,germania-fv-mexico-city,necaxa-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1927-12-18,club-mexico-city-1910,aurrera-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-01-08,atlante-mexico-city,germania-fv-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex28.html;round 13; originally scheduled for 25 December, postponed due to holidays; Parque Espana IV"
+1928-01-08,necaxa-mexico-city,real-club-espana-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex28.html;round 13; Parque Espana IV
+1928-01-15,club-america-mexico-city,aurrera-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-01-15,asturias-mexico-city,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-01-22,aurrera-mexico-city,asturias-mexico-city,4,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1928-01-22,real-club-espana-mexico-city,germania-fv-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1928-01-29,club-mexico-city-1910,club-america-mexico-city,0,5,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1928-01-29,atlante-mexico-city,necaxa-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1928-02-05,real-club-espana-mexico-city,aurrera-mexico-city,4,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-02-05,germania-fv-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-04-01,club-america-mexico-city,necaxa-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;league interrupted 12 February to 1 April for the visit of Alianza Lima (PER); Parque Asturias I
+1928-04-01,asturias-mexico-city,atlante-mexico-city,5,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-04-15,asturias-mexico-city,real-club-espana-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-04-15,aurrera-mexico-city,germania-fv-mexico-city,4,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-09-16,club-mexico-city-1910,necaxa-mexico-city,4,0,,SRC:https://www.rsssf.org/tablesm/mex28.html;league resumed after the Olympic Games (Amsterdam) break; Parque Espana IV
+1928-09-16,club-america-mexico-city,atlante-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Espana IV
+1928-09-23,asturias-mexico-city,necaxa-mexico-city,3,3,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-09-23,aurrera-mexico-city,atlante-mexico-city,2,3,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-09-30,club-mexico-city-1910,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex28.html;printed ""Club Mexico awd RC Espana"": ""awarded match to Club Mexico""; Club Espana withdrew after the long delay; Parque Asturias I"
+1928-09-30,germania-fv-mexico-city,club-america-mexico-city,3,7,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-07,atlante-mexico-city,club-mexico-city-1910,1,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-07,asturias-mexico-city,germania-fv-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-14,club-america-mexico-city,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex28.html;printed ""America awd RC Espana"": ""awarded match to America""; Parque Asturias I"
+1928-10-14,necaxa-mexico-city,aurrera-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-21,atlante-mexico-city,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex28.html;printed ""Atlante awd RC Espana"": ""awarded match to Atlante""; Parque Asturias I"
+1928-10-21,club-america-mexico-city,asturias-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-28,aurrera-mexico-city,club-mexico-city-1910,0,3,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-10-28,necaxa-mexico-city,germania-fv-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-11-04,real-club-espana-mexico-city,necaxa-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex28.html;printed ""RC Espana awd Necaxa"": ""awarded match to Necaxa""; Parque Asturias I"
+1928-11-04,germania-fv-mexico-city,atlante-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-11-11,club-mexico-city-1910,asturias-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I
+1928-11-11,club-america-mexico-city,aurrera-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex28.html;Parque Asturias I

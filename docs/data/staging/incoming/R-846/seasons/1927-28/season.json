@@ -1,0 +1,318 @@
+{
+  "id": "1927-28",
+  "name": "1927-28 Season",
+  "description": "Staged pack for the 1927-28 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Tottenham Hotspur and Middlesbrough relegated from the First, Manchester City and Leeds United promoted from the Second, Fulham (to the South) and South Shields (to the North) relegated from the Second, the Third champions promoted (Bradford Park Avenue, Millwall) and the bottom two of each Third Division re-elected or replaced (start state stays 1888-89). Everton won the First Division with Dixie Dean's 60 League goals.",
+  "start": "1927-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+    "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1927-28",
+      "competition": "football-league",
+      "name": "1927-28 Football League First Division",
+      "participants": [
+        "everton",
+        "huddersfield-town",
+        "leicester-fosse",
+        "derby-county",
+        "bury",
+        "cardiff-city",
+        "bolton-wanderers",
+        "aston-villa",
+        "newcastle-united",
+        "royal-arsenal",
+        "small-heath",
+        "blackburn-rovers",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "sunderland",
+        "liverpool",
+        "west-ham-united",
+        "newton-heath",
+        "burnley",
+        "portsmouth",
+        "tottenham-hotspur",
+        "middlesbrough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1927-28_first.csv; results in docs/data/results_1927-28_first.csv, 120 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1927-28",
+      "competition": "football-league-second",
+      "name": "1927-28 Football League Second Division",
+      "participants": [
+        "ardwick",
+        "leeds-united",
+        "chelsea",
+        "preston-north-end",
+        "stoke",
+        "swansea-town",
+        "oldham-athletic",
+        "west-bromwich-albion",
+        "burslem-port-vale",
+        "nottingham-forest",
+        "grimsby-town",
+        "bristol-city",
+        "barnsley",
+        "hull-city",
+        "notts-county",
+        "wolverhampton-wanderers",
+        "southampton",
+        "reading",
+        "blackpool",
+        "clapton-orient",
+        "fulham",
+        "south-shields"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1927-28_second.csv; results in docs/data/results_1927-28_second.csv, 42 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1927-28",
+      "competition": "football-league-third-north",
+      "name": "1927-28 Football League Third Division North",
+      "participants": [
+        "bradford-park-avenue",
+        "lincoln-city",
+        "stockport-county",
+        "doncaster-rovers",
+        "tranmere-rovers",
+        "bradford-city",
+        "darlington",
+        "southport-central",
+        "accrington-stanley",
+        "new-brighton",
+        "wrexham",
+        "halifax-town",
+        "rochdale",
+        "rotherham-united",
+        "hartlepools-united",
+        "chesterfield-fc",
+        "crewe-alexandra",
+        "ashington",
+        "barrow",
+        "wigan-borough",
+        "durham-city",
+        "nelson"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1927-28_third_north.csv; results in docs/data/results_1927-28_third_north.csv, 0 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1927-28",
+      "competition": "football-league-third-south",
+      "name": "1927-28 Football League Third Division South",
+      "participants": [
+        "millwall-athletic",
+        "northampton-town",
+        "plymouth-argyle",
+        "brighton-and-hove-albion",
+        "crystal-palace",
+        "swindon-town",
+        "southend-united",
+        "exeter-city",
+        "newport-county",
+        "queens-park-rangers",
+        "charlton-athletic",
+        "brentford",
+        "luton-town",
+        "afc-bournemouth",
+        "watford",
+        "new-brompton",
+        "norwich-city",
+        "walsall",
+        "bristol-rovers",
+        "coventry-city",
+        "merthyr-town",
+        "torquay-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1927-28_third_south.csv; results in docs/data/results_1927-28_third_south.csv, 0 of 462 rows dated from club season pages that print them, the rest undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1927-28",
+      "competition": "fa-cup",
+      "name": "1927-28 FA Cup",
+      "participants": [
+        "afc-bournemouth",
+        "ardwick",
+        "aston-villa",
+        "barnsley",
+        "blackburn-rovers",
+        "blackpool",
+        "bolton-wanderers",
+        "brentford",
+        "bristol-city",
+        "burnley",
+        "burslem-port-vale",
+        "bury",
+        "cardiff-city",
+        "charlton-athletic",
+        "chelsea",
+        "clapton-orient",
+        "corinthians",
+        "crewe-alexandra",
+        "darlington",
+        "derby-county",
+        "everton",
+        "exeter-city",
+        "fulham",
+        "grimsby-town",
+        "huddersfield-town",
+        "hull-city",
+        "leeds-united",
+        "leicester-fosse",
+        "lincoln-city",
+        "liverpool",
+        "london-caledonians",
+        "luton-town",
+        "middlesbrough",
+        "millwall-athletic",
+        "new-brighton",
+        "new-brompton",
+        "newcastle-united",
+        "newton-heath",
+        "northampton-town",
+        "nottingham-forest",
+        "notts-county",
+        "oldham-athletic",
+        "peterborough-and-fletton-united",
+        "portsmouth",
+        "preston-north-end",
+        "reading",
+        "rotherham-united",
+        "royal-arsenal",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "small-heath",
+        "south-shields",
+        "southampton",
+        "southport-central",
+        "stoke",
+        "sunderland",
+        "swansea-town",
+        "swindon-town",
+        "tottenham-hotspur",
+        "tranmere-rovers",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "wolverhampton-wanderers",
+        "wrexham"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "medium",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there: the 44 First and Second Division clubs, Millwall and Brentford (Third Division byes as printed) and Corinthian. Round 1 proper had 68 clubs (34 ties as the page prints them; Torquay United did not enter). The exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 26 November 1927 (68 clubs, 34 ties; four ties on 30 November), R2 10 December (17 ties), R3 14 January 1928 (64 clubs, `properClubs`), R4 28 January, R5 18 February, R6 (quarter-finals) 3 March, SF 24 March, F 21 April 1928. Qualifying: extra preliminary 3 Sep, preliminary 17 Sep, qualifying 1-4 on 1, 15, 29 Oct and 12 Nov 1927."
+      },
+      "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the clubs that went out in rounds 1 and 2 only are in docs/data/facup_1927-28.csv (131 rows)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1927-28",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1927-28 Campeonato de Primera Fuerza",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "germania-fv-mexico-city",
+        "asturias-mexico-city",
+        "aurrera-mexico-city",
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex28.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-27",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Sat 27 August 1927."
+      },
+      "closes": {
+        "onOrBefore": "05-05",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+        "notes": "The same club season pages show the last matches on Sat 5 May 1928."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+      ],
+      "notes": "R-577: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-03",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup",
+          "notes": "Extra preliminary round Saturday 3 September 1927 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-21",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper (21 November 1927) is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-21",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup",
+          "notes": "Blackburn Rovers 3-1 Huddersfield Town, Wembley Stadium, London, Sat 21 April 1928, attendance 92,041 as printed, Roscamp 1' and 82', McLean 22'; Jackson 55'; referee T. G. Bryan. Semi-finals: Blackburn Rovers 1-0 Arsenal (Sat 24 March 1928, Filbert Street, Leicester); Huddersfield Town 2-2 Sheffield United (24 March, Old Trafford), 0-0 (replay 26 March, Goodison Park), 1-0 (second replay 2 April, Maine Road, Manchester)."
+        },
+        "properFrom": "11-26",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+        ],
+        "notes": "R-577: Round 1 proper Sat 26 November 1927 (68 clubs, 34 ties; four ties on 30 November), R2 10 December (17 ties), R3 14 January 1928 (64 clubs, `properClubs`), R4 28 January, R5 18 February, R6 (quarter-finals) 3 March, SF 24 March, F 21 April 1928. Qualifying: extra preliminary 3 Sep, preliminary 17 Sep, qualifying 1-4 on 1, 15, 29 Oct and 12 Nov 1927. Gaps between rounds follow the printed calendar, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-577: league dates from four club season pages; cup dates from the Wikipedia FA Cup page."
+  }
+}
