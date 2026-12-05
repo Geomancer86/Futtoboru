@@ -44,7 +44,7 @@ def test_base_sourced_then_inherited_and_rule_event(tmp_path):
     assert inh["status"] == "inherited" and inh["value"] == 4 and inh["inheritedFrom"] == "1888-89"
     assert _league(b, "1890-91", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
     rec = _league(b, "1891-92", "economy")
-    assert rec["leagueAdmissionPence"] == 6 and rec["provenance"]["leagueAdmissionPence"]["inheritedFrom"] == "1890-91"
+    assert rec["leagueAdmissionPence"] == 6 and rec["provenance"]["leagueAdmissionPence"]["status"] == "rule-in-force"
     assert rec["provenance"]["prizeMoneyPence"]["status"] == "missing"
     other = next(r for r in b["1888-89"]["economy"] if r["standing"] == "other")
     assert other["provenance"]["leagueAdmissionPence"]["status"] == "inherited"

@@ -148,3 +148,50 @@ def test_club_town_sidecar_links_a_club_to_its_place():
     assert pack_gate.town_present("notts-county", "Notts County", places, {"notts-county": "nottingham"})
     assert not pack_gate.town_present("notts-county", "Notts County", places, {"notts-county": "lenton"})  # place must exist
     assert pack_gate.town_present("blackburn-rovers", "Blackburn Rovers", places, {})
+
+
+def test_generated_counts_at_l1_l2_but_not_at_l3(tmp_path):
+    staging, core_root = _fixture(tmp_path)  # 12 men, 8 exact births, no ratings
+    res = pack_gate.evaluate(SEASON, staging, core_root)
+    by = {c["key"]: c for c in res["conditions"]}
+    assert by["G2.births"]["measured"] < 70 and by["G2.births"]["generated"] == 100.0
+    assert by["G2.births"]["pass"] == {"L1": True, "L2": True, "L3": False}  # L3 counts sourced only
+    assert by["G2.ratings"]["measured"] == 0.0 and by["G2.ratings"]["pass"] == {"L1": None, "L2": True, "L3": False}
+    assert by["G2.placeholder"]["pass"]["L2"] is True and by["G2.placeholder"]["pass"]["L3"] is False
+    text = "\n".join(pack_gate.render(res, "L2"))
+    assert "66.7% / 100%" in text  # both shares in the table
+
+
+def test_generated_never_replaces_a_sourced_value():
+    import gen_fill
+    assert gen_fill.birth_for({"id": "a", "born": "1866-11-26"}, SEASON) is None  # sourced exact date kept
+    b = gen_fill.birth_for({"id": "a", "born": "1866"}, SEASON)
+    assert b.startswith("1866-") and len(b) == 10 and not b.endswith("-01-01")  # the sourced year is kept
+    assert gen_fill.birth_for({"id": "a", "born": "1865"}, SEASON) == gen_fill.birth_for({"id": "a", "born": "1865"}, SEASON)
+
+
+def test_squad_under_11_is_topped_up_at_l2_not_l3(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    sq = staging / "seasons" / SEASON / "squads.json"
+    rows = json.loads(sq.read_text(encoding="utf-8"))
+    rows[0]["players"] = rows[0]["players"][:6]
+    _w(sq, rows)
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G1.men11"]["generated"] == 100.0
+    assert by["G1.men11"]["pass"]["L2"] is True and by["G1.men11"]["pass"]["L3"] is False
+
+
+def test_rule_in_force_admission_counts_as_sourced_economy(tmp_path):
+    staging, core_root = _fixture(tmp_path, economy=True)
+    p = staging / "seasons" / SEASON / "economy_provenance.json"
+    rows = json.loads(p.read_text(encoding="utf-8"))
+    rows["economy"]["league"]["leagueAdmissionPence"] = {"status": "rule-in-force", "source": "1890 annual meeting"}
+    _w(p, rows)
+    assert pack_gate.measure(SEASON, staging, core_root)["G2.economy"] == 1
+
+
+def test_generated_positions_count_at_l2_not_l3(tmp_path):
+    staging, core_root = _fixture(tmp_path)  # no positions sidecar
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G2.positions"]["measured"] == 0.0 and by["G2.positions"]["generated"] == 100.0
+    assert by["G2.positions"]["pass"] == {"L1": True, "L2": True, "L3": False}
