@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
@@ -138,7 +139,10 @@ public final class CommitteeManager {
             // a new secretary starts afresh
             c.setSecretaryId(holder);
             c.setSecretarySince(holder != null ? today : null);
-            c.setConfidence(START_CONFIDENCE);
+            // CAREER-07: the player's background is the committee's first impression of him
+            Person owner = game.getOwner();
+            boolean him = holder != null && owner != null && holder.equals(owner.getId());
+            c.setConfidence(clamp(START_CONFIDENCE + (him ? Backgrounds.of(owner).committee() : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }

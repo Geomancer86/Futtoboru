@@ -9,6 +9,7 @@ import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -104,21 +105,22 @@ public final class StaffRoles {
             // D36-9b: a secretary the job board appointed has no judgement yet (he would recruit blind): he gets his own
             Person boardSecretary = holder(game, club, secretary);
             if (boardSecretary != null && boardSecretary != owner && boardSecretary.getJudgement() == null) {
-                boardSecretary.setJudgement(judgementFor(Profession.SECRETARY, networkOf(club),
-                        root.fork("judge:" + boardSecretary.getId())));
+                boardSecretary.setJudgement(judgementOf(boardSecretary, Profession.SECRETARY, networkOf(club), root));
                 RandomSource languages = DatabaseLoader.getRandom() != null ? DatabaseLoader.getRandom() : root;
                 LanguageGenerator.assign(boardSecretary, DatabaseLoader.getInstance().getLanguageData(), null, languages);
             }
             // a secretary-manager the job market appointed (old saves; the fallback of secretaryOf) judges too
             Person secretaryManager = holder(game, club, manager);
             if (secretaryManager != null && secretaryManager != owner && secretaryManager.getJudgement() == null) {
-                secretaryManager.setJudgement(judgementFor(Profession.SECRETARY, networkOf(club),
-                        root.fork("judge:" + secretaryManager.getId())));
+                secretaryManager.setJudgement(judgementOf(secretaryManager, Profession.SECRETARY, networkOf(club), root));
             }
             committeeJudgements(club, root);
         }
         if (owner != null && owner.getJudgement() == null && owner.getId() != null) {
-            owner.setJudgement(judgementFor(Profession.SECRETARY, networkOf(mine), root.fork("judge:" + owner.getId())));
+            if (owner.getBackgroundId() == null) {
+                owner.setBackgroundId(Backgrounds.DEFAULT); // never drawn for the player: an old save is a clerk
+            }
+            owner.setJudgement(judgementOf(owner, Profession.SECRETARY, networkOf(mine), root));
         }
         if (appointed > 0) {
             Log.info(Log.ENGINE_JOBS, "StaffRoles", appointed + " trainers and secretaries appointed");
@@ -229,10 +231,27 @@ public final class StaffRoles {
         person.setPrimaryProfession(post);
         game.assignId(person);
         game.getAllPersons().add(person);
-        person.setJudgement(judgementFor(post.getDataId(), networkOf(club), root.fork("judge:" + person.getId())));
+        person.setJudgement(judgementOf(person, post.getDataId(), networkOf(club), root));
         RandomSource languages = DatabaseLoader.getRandom() != null ? DatabaseLoader.getRandom() : root;
         LanguageGenerator.assign(person, DatabaseLoader.getInstance().getLanguageData(), null, languages);
         return person;
+    }
+
+    /**
+     * CAREER-07: the judgement of a person with his background's differences. A secretary with no background yet gets
+     * one from his own seeded stream ({@code "background:" + id}, so no other stream moves); the player's is the one he
+     * picked at New Game (the clerk for an old save). The same model for every secretary (D31). Trainers and committee
+     * men have none.
+     */
+    public static StaffJudgement judgementOf(Person person, String profession, List<String> network, RandomSource root) {
+        StaffJudgement base = judgementFor(profession, network, root.fork("judge:" + person.getId()));
+        if (!Profession.SECRETARY.equals(profession)) {
+            return base;
+        }
+        if (person.getBackgroundId() == null) {
+            person.setBackgroundId(Backgrounds.draw(root.fork("background:" + person.getId())));
+        }
+        return Backgrounds.apply(base, Backgrounds.of(person));
     }
 
     /** @return the pool regions a man at this club knows men in: the club's region, or none */

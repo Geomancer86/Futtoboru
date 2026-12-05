@@ -165,6 +165,30 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** CAREER-07 (D46): the manager step's background pick shows words and stars for each choice and still fits */
+    @Test
+    void backgroundPickShowsWordsAndStarsAndFits() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            screen.buildStepNow(NewCareerScreen.MANAGER, true);
+            assertEquals(0, screen.backgroundBox().getSelectedIndex(), "clerk is the default");
+            for (int[] size : SIZES) {
+                screen.buildStepNow(NewCareerScreen.MANAGER, true);
+                assertEquals(5, screen.backgroundBox().getItems().size);
+                for (int i = 0; i < 5; i++) {
+                    screen.backgroundBox().setSelectedIndex(i);
+                    String text = screen.backgroundInfo().getText().toString();
+                    String where = size[0] + "x" + size[1] + " background " + i;
+                    assertTrue(text.contains("stars)"), where + ": " + text);
+                    assertTrue(text.contains("\n"), where);
+                    assertFits(screen.stage(), size, where, true);
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
     /** ALL-01f2 (D46): the club step tags the clubs the Alliance will ask, with a why line, and the cards still fit */
     @Test
     void combinationClubsCarryATagAndAWhyLine() {

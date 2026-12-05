@@ -484,6 +484,11 @@ public class GameData {
         spec("difficulty_mod", "id", "str!", "group", "str!", "name", "str!", "easy", "num!", "normal", "num!", "hard", "num!",
                 "unit", "str!", "label", "str!", "description", "str!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
+        // CAREER-07: a secretary's background (starting differences)
+        spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
+                "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
+                "network", "strs!", "weight", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
@@ -566,6 +571,7 @@ public class GameData {
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
+        PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
         PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
@@ -2240,6 +2246,7 @@ public class GameData {
         case "training_tuning":
         case "stature_tuning":
         case "difficulty_mod":
+        case "career_background":
         case "charity_tuning":
         case "travel_tuning":
             checkSourced(v, where);

@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.CountryOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
@@ -106,6 +107,10 @@ public class NewCareerScreen implements Screen {
     private List<CountryOption> countries = new ArrayList<>();
     private SavedManager selectedManager;
     private boolean creatingManager;
+    /** CAREER-07: the background pick of the manager form (its ids in order) and the words under it */
+    private final com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+    private final List<String> backgroundIds = new ArrayList<>();
+    private Label backgroundInfo;
     private boolean unattached;
     /** the furthest step shown: the summary's background and club appear once "Your start" was reached */
     private int reached = SEASON;
@@ -498,6 +503,7 @@ public class NewCareerScreen implements Screen {
         form.add(new WrapLabel(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
         placeOfBirth.setBoxWidth(fieldWidth);
         form.add(placeOfBirth).colspan(2).minWidth(UiTheme.space("none")).padBottom(UiTheme.space("md")).row();
+        addBackgroundPick(form, fieldWidth);
 
         TextButton create = new VisTextButton(text("create_manager"));
         create.addListener(changed(this::createManager));
@@ -513,6 +519,57 @@ public class NewCareerScreen implements Screen {
         form.add(formErrors).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
                 .padTop(UiTheme.space("sm")).row();
         return form;
+    }
+
+    /** CAREER-07: the five backgrounds as a pick (default clerk) with the era line and the effects in words and stars */
+    private void addBackgroundPick(VisTable form, float fieldWidth) {
+        form.add(new WrapLabel(text("career_background"), skin.smallDimStyle)).colspan(2).row();
+        String keep = selectedBackgroundId();
+        backgroundIds.clear();
+        com.badlogic.gdx.utils.Array<String> names = new com.badlogic.gdx.utils.Array<>();
+        for (Backgrounds.Background b : Backgrounds.all()) {
+            backgroundIds.add(b.id());
+            names.add(Backgrounds.name(b));
+        }
+        for (com.badlogic.gdx.scenes.scene2d.EventListener l : backgroundBox.getListeners()) {
+            if (l instanceof com.badlogic.gdx.scenes.scene2d.utils.ChangeListener) {
+                backgroundBox.removeListener(l);
+            }
+        }
+        backgroundBox.setItems(names);
+        int index = backgroundIds.indexOf(keep);
+        backgroundBox.setSelectedIndex(Math.max(0, index));
+        backgroundBox.setName("background-box");
+        backgroundInfo = new WrapLabel("", skin.smallDimStyle);
+        backgroundInfo.setWrap(true);
+        backgroundBox.addListener(changed(this::showBackground));
+        showBackground();
+        form.add(backgroundBox).colspan(2).left().width(fieldWidth).padBottom(UiTheme.space("xs")).row();
+        form.add(backgroundInfo).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
+                .padBottom(UiTheme.space("md")).row();
+    }
+
+    private String selectedBackgroundId() {
+        int i = backgroundBox.getSelectedIndex();
+        return i >= 0 && i < backgroundIds.size() ? backgroundIds.get(i) : Backgrounds.DEFAULT;
+    }
+
+    private void showBackground() {
+        Backgrounds.Background b = Backgrounds.get(selectedBackgroundId());
+        if (b == null || backgroundInfo == null) {
+            return;
+        }
+        backgroundInfo.setText(Backgrounds.description(b) + "\n" + String.join("\n", Backgrounds.effectLines(b)));
+    }
+
+    /** the background box (the layout test picks each one) */
+    com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox() {
+        return backgroundBox;
+    }
+
+    /** the words under the background pick */
+    Label backgroundInfo() {
+        return backgroundInfo;
     }
 
     /** a cell at most {@code width} wide that shrinks with its table (PT1-02: nothing widens the step) */
@@ -1269,7 +1326,8 @@ public class NewCareerScreen implements Screen {
     /** Create manager: checked, saved as a profile (as before) and selected; false with the mistakes shown */
     private boolean createManager() {
         NewManagerForm form = new NewManagerForm(firstNameField.getText(), lastNameField.getText(),
-                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
+                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState(),
+                selectedBackgroundId());
         Season season = choices.season();
         List<String> errors = NewCareerBuilder.validateManager(form, season != null ? season.getStartDate() : null);
         if (!errors.isEmpty()) {
@@ -1295,6 +1353,7 @@ public class NewCareerScreen implements Screen {
         firstNameField.setText("");
         lastNameField.setText("");
         birthDate.reset();
+        backgroundBox.setSelectedIndex(Math.max(0, backgroundIds.indexOf(Backgrounds.DEFAULT)));
         choices.manager(selectedManager.person());
         rebuildLater();
         return true;

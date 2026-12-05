@@ -370,6 +370,10 @@ public final class NewCareerBuilder {
         manager.setBirthDate(parseBirthDate(form.birthDate));
         manager.setCountry(form.country);
         manager.setState(form.state);
+        // CAREER-07: his background and the fame it brings (judging skills follow when his club is known, StaffRoles)
+        Backgrounds.Background background = Backgrounds.get(form.background);
+        manager.setBackgroundId(Backgrounds.idOrDefault(form.background));
+        manager.setReputation(Backgrounds.startFame(background));
         return manager;
     }
 

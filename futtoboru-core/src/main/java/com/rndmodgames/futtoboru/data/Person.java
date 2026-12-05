@@ -95,6 +95,9 @@ public class Person implements Serializable {
     /** R-09: how he judges a footballer (staff, the secretary), null for a man who has never been asked to judge */
     private StaffJudgement judgement;
 
+    /** CAREER-07: his background data id ({@code system.newgame.Backgrounds}); null (old saves) is the clerk */
+    private String backgroundId;
+
     //
     public Person() {
         
@@ -387,5 +390,14 @@ public class Person implements Serializable {
 
     public void setJudgement(StaffJudgement judgement) {
         this.judgement = judgement;
+    }
+
+    /** @return the data id of his background (CAREER-07), or null for none (the clerk) */
+    public String getBackgroundId() {
+        return backgroundId;
+    }
+
+    public void setBackgroundId(String backgroundId) {
+        this.backgroundId = backgroundId;
     }
 }
