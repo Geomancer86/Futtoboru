@@ -27,6 +27,8 @@ import java.time.LocalDateTime;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Difficulty;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -82,6 +84,61 @@ class SettingsWorldTabLayoutTest extends BaseTest {
             WorldOptions.recordSeed(game, true);
             application.setCurrentGame(game);
             checkTab("settings_world_intro", true);
+        } finally {
+            application.setCurrentGame(before);
+        }
+    }
+
+    /** DIFF-01: the difficulty mirror: level, rows in words, "Make it easier" (enabled above Easy), fits both sizes */
+    @Test
+    void theWorldTabMirrorsTheDifficultyAndOffersMakeItEasier() {
+        SaveGame before = application.getCurrentGame();
+        try {
+            SaveGame game = new SaveGame();
+            game.setGameStartDate(LocalDateTime.of(1888, 4, 1, 0, 0));
+            WorldOptions.record(game, seasonOf(1888), "ecs");
+            DifficultyOptions.record(game, Difficulty.HARD, null);
+            application.setCurrentGame(game);
+            for (float[] size : SIZES) {
+                UiScale.setSetting(size[0]);
+                UiScale.setSystemScale(size[1]);
+                int w = (int) size[2];
+                int h = (int) size[3];
+                graphics.set(w, h);
+                SettingsScreen settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+                try {
+                    settings.resize(w, h);
+                    settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_WORLD));
+                    settings.resize(w, h);
+                    settings.render(1 / 60f);
+                    Set<String> texts = new HashSet<>();
+                    check(settings.stage().getRoot(), w + "x" + h, texts);
+                    assertTrue(texts.contains(LanguageModLoader.getValue("difficulty")), "the Difficulty row");
+                    assertTrue(texts.stream().anyMatch(t -> t.startsWith(LanguageModLoader.getValue("difficulty_hard"))
+                            && t.contains(LanguageModLoader.getValue("difficulty_hard_sub"))), "Hard, with its subtitle");
+                    assertTrue(texts.stream().anyMatch(t -> t.endsWith("(" + LanguageModLoader.getValue(
+                            "difficulty_label_burden") + ")")), "a row labelled Game burden");
+                    Actor ease = settings.stage().getRoot().findActor("difficulty-easier");
+                    assertTrue(ease instanceof com.kotcrab.vis.ui.widget.VisTextButton, "Make it easier");
+                    assertFalse(((com.kotcrab.vis.ui.widget.VisTextButton) ease).isDisabled(), "Hard can be lowered");
+                } finally {
+                    settings.dispose();
+                }
+            }
+            // at Easy nothing is lower: the button is off
+            DifficultyOptions.lowerTo(game, Difficulty.EASY);
+            graphics.set(1280, 720);
+            SettingsScreen settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+            try {
+                settings.resize(1280, 720);
+                settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_WORLD));
+                settings.resize(1280, 720);
+                settings.render(1 / 60f);
+                Actor ease = settings.stage().getRoot().findActor("difficulty-easier");
+                assertTrue(((com.kotcrab.vis.ui.widget.VisTextButton) ease).isDisabled(), "Easy cannot go lower");
+            } finally {
+                settings.dispose();
+            }
         } finally {
             application.setCurrentGame(before);
         }

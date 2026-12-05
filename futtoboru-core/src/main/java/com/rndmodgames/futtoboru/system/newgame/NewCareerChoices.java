@@ -101,6 +101,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** DIFF-01: the difficulty level (Normal by default; inert until DIFF-02) */
+    private Difficulty difficulty = Difficulty.DEFAULT;
+
+    public Difficulty difficulty() {
+        return difficulty;
+    }
+
+    public NewCareerChoices difficulty(Difficulty level) {
+        this.difficulty = level != null ? level : Difficulty.DEFAULT;
+        return this;
+    }
+
     public RealismPreset preset() {
         return preset;
     }

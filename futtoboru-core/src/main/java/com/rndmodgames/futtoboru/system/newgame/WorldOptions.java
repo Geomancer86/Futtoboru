@@ -221,6 +221,9 @@ public final class WorldOptions {
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");
         }
+        if (DifficultyOptions.level(game).nonDefault()) {
+            out.put(DifficultyOptions.DIFFICULTY, DifficultyOptions.level(game).id());
+        }
         if (seedTyped(game) && game.getSeed() != null) {
             out.put(SEED, Long.toString(game.getSeed()));
         }
