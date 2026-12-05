@@ -326,6 +326,33 @@ class NewCareerWorldStepTest extends BaseTest {
         }
     }
 
+    /** W-10: the rule book carries the "hazards on/off" tick (off by default); it fits 1280x720 and 2560x1440 and sets the pick */
+    @Test
+    void theRuleBookHasTheHazardsTick() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            screen.buildStepNow(NewCareerScreen.WORLD, false);
+            screen.pickPreset(RealismPreset.SANDBOX.ordinal());
+            assertFalse(screen.choices().sandboxPicks().hazards(), "off by default");
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                layout(screen.stage(), size[0], size[1]);
+                Actor tick = screen.stage().getRoot()
+                        .findActor(com.rndmodgames.futtoboru.tables.authority.RuleBookPanel.HAZARDS);
+                assertNotNull(tick, "the hazards tick");
+                float right = tick.localToStageCoordinates(new Vector2(tick.getWidth(), 0)).x;
+                assertTrue(right <= size[0] + EPS, size[0] + ": the tick ends at " + right);
+            }
+            com.kotcrab.vis.ui.widget.VisCheckBox tick = screen.stage().getRoot()
+                    .findActor(com.rndmodgames.futtoboru.tables.authority.RuleBookPanel.HAZARDS);
+            tick.setChecked(true);
+            tick.fire(new ChangeEvent());
+            assertTrue(screen.choices().sandboxPicks().hazards(), "the pick is kept");
+        } finally {
+            Inflation.select(Inflation.DEFAULT);
+            screen.dispose();
+        }
+    }
+
     /** DIFF-01: the difficulty row: Normal by default, a live table of the modifier rows in words, badged when not Normal */
     @Test
     void theDifficultyRowShowsItsModifierRowsLive() {

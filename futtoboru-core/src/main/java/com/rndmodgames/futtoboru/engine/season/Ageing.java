@@ -198,6 +198,11 @@ public final class Ageing {
         return out;
     }
 
+    /** W-10: a player lost for good (a fatal accident): the same exit as retiring, marked in {@code season}. */
+    public static void leaveForGood(SaveGame g, Club club, Player p, int season) {
+        retire(g, club, p, season);
+    }
+
     /** He leaves his club, its books and the pools for good, marked retired in {@code season}. */
     private static void retire(SaveGame g, Club club, Player p, int season) {
         if (club != null) {

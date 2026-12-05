@@ -24,10 +24,16 @@
   "hazards": {
     "crowd-collapse": {"base": 0.002, "gateDays": 60, "fullFrom": 0.8, "ageYears": 40, "deadMax": 6, "injuredPerDead": 8,
       "lossShare": 0.2, "fine": 50, "followUpDays": 30, "pressure": "crowd-safety", "bump": 0.15, "windowMonths": 12},
-    "club-collapse": {"base": 0.01, "minDebtLevel": 2, "followUpDays": 30, "pressure": "solvency", "bump": 0.15,
-      "windowMonths": 12}
+    "club-collapse": {"base": 0.01, "minDebtLevel": 2, "foldBalance": 300, "followUpDays": 30, "pressure": "solvency",
+      "bump": 0.15, "windowMonths": 12},
+    "bribery-scandal": {"base": 0.004, "minDebtLevel": 1, "pointsOff": 2, "banDays": 90, "followUpDays": 30,
+      "pressure": "discipline,solvency", "bump": 0.12, "windowMonths": 12},
+    "fatal-accident": {"base": 0.004, "injuryDays": 90, "minMatches": 4, "baseline": 40, "minRatio": 1.0,
+      "followUpDays": 30, "pressure": "injuries", "bump": 0.15, "windowMonths": 12},
+    "pitch-riot": {"base": 0.01, "gateDays": 60, "fullFrom": 0.8, "lossShare": 0.1, "fine": 30, "followUpDays": 30,
+      "pressure": "officiating-disputes,crowd-safety", "bump": 0.12, "windowMonths": 12}
   },
-  "hazardsNote": "W-09 placeholders (D30): monthly base chance x cause per club; cause measures in engine/era/Hazards.",
+  "hazardsNote": "W-09/W-10 placeholders (D30): monthly base chance x cause per club; cause measures in engine/era/Hazards.",
   "confidence": "placeholder",
   "sources": [
     "docs/design/WORLD_SETTINGS.md section 4.4",

@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.engine.AuthorityManager;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.era.Hazards;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -193,6 +194,13 @@ public class ReElectionManager {
                 || league.isLapsed()) {
             return false;
         }
+        // W-10: a club that folded (club-collapse hazard) leaves the League's table; its place opens below
+        List<Club> folded = Hazards.takeFolds(save(), league);
+        if (!folded.isEmpty()) {
+            List<Club> rest = new ArrayList<>(standings);
+            rest.removeIf(c -> folded.stream().anyMatch(f -> f.getId().equals(c.getId())));
+            standings = rest;
+        }
         ReElectionRule rule = rules.apply(league);
         int startYear = season.getStartDate() != null ? season.getStartDate().getYear() : now.getYear() - 1;
         boolean covered = rule != null && rule.appliesTo(startYear);
@@ -218,7 +226,9 @@ public class ReElectionManager {
         // ALL-01c: a league with chairs (the Alliance's twelve) also fills the chairs empty now
         int vacant = rule != null && rule.getChairs() != null
                 ? Math.max(0, rule.getChairs() - standings.size() - extra) : 0;
-        int places = Math.max(0, retiring - (excused != null ? 1 : 0)) + extra + vacant;
+        // W-10: a folded place is filled even when the League has no size rule (with one, the growth above covers it)
+        int foldedPlaces = size == null && vacant == 0 ? folded.size() : 0;
+        int places = Math.max(0, retiring - (excused != null ? 1 : 0)) + extra + vacant + foldedPlaces;
         if (places <= 0) {
             return false;
         }
@@ -624,7 +634,7 @@ public class ReElectionManager {
             return false;
         }
         return c.getPlayers() != null && c.getPlayers().size() >= 11 && c.getStadium() != null
-                && !amateurClub(c, bandYear()); // FIX-APPLICANTS
+                && !Hazards.folded(save(), c) && !amateurClub(c, bandYear()); // FIX-APPLICANTS
     }
 
     /** Clubs outside the League, in its country, with a squad that can field an XI; by id. */
@@ -655,7 +665,8 @@ public class ReElectionManager {
             if (countryId != null && (c.getCountry() == null || !countryId.equals(c.getCountry().getId()))) {
                 continue;
             }
-            if (c.getPlayers() == null || c.getPlayers().size() < 11 || c.getStadium() == null) {
+            if (c.getPlayers() == null || c.getPlayers().size() < 11 || c.getStadium() == null
+                    || Hazards.folded(save(), c)) { // W-10: a folded club does not apply
                 continue;
             }
             if (amateurClub(c, year)) {
