@@ -1541,3 +1541,4 @@
 - 2026-12-05 · MERGE (research) · R-803 (Argentina 1893 results/table/history) + R-804 (1894 results/table); 1893 blockers 4 -> 2, 1894 results/table blockers cleared; branches deleted (D49).
 - 2026-12-05 · MERGE (research) · R-802 · Argentina 1893 grounds 20 -> 80%, EHS 1 man; Railway entry dropped (no men, user-wiki ground); branch deleted (D49).
 - 2026-12-05 · NIL (research) · R-805 Argentina 1893 births/positions: nothing printed free; ceiling. Argentine news 1893-1900 already staged (~28 events).
+- 2026-12-05 · MERGE (research) · R-806 · Argentina 1895-1900 results/tables in docs/data, exceptions, Belgrano B club, playoff files; branch deleted (D49).

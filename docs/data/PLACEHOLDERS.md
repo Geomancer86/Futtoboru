@@ -337,7 +337,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/body/Shape.java` | 53 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/events/ChanceDetector.java` | 16, 18 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/events/StatsDetector.java` | 26 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/laws/LawsParams.java` | 25, 78, 80, 87, 93, 99, 105, 111, 117, 121, 124, 141 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/laws/LawsParams.java` | 25, 78, 80, 87, 93, 99, 109, 115, 121, 125, 128, 145 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/laws/RulesProfile.java` | 138 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/PatchPitch.java` | 16, 22 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/PhysicsParams.java` | 59, 68, 76 |
