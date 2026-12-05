@@ -182,6 +182,9 @@ public final class ShellSkin implements Disposable {
     public final BitmapFont gameHeadingFont;
     public final BitmapFont gameTitleFont;
     public final BitmapFont gameDisplayFont;
+    private final BitmapFont gameMoneyHeadingFont;
+    private final BitmapFont gameMoneyTitleFont;
+    private final BitmapFont gameMoneyDisplayFont;
     /** the in-game buttons: the front end's faces in the in-game font; a toggle has the accent rim when checked */
     public final VisTextButtonStyle gameButtonStyle;
     public final VisTextButtonStyle gameToggleStyle;
@@ -495,6 +498,9 @@ public final class ShellSkin implements Disposable {
         gameHeadingFont = fonts.gameHeading;
         gameTitleFont = fonts.gameTitle;
         gameDisplayFont = fonts.gameDisplay;
+        gameMoneyHeadingFont = fonts.gameMoneyHeading;
+        gameMoneyTitleFont = fonts.gameMoneyTitle;
+        gameMoneyDisplayFont = fonts.gameMoneyDisplay;
         skinFont = vis.getFont("default-font");
         visSmallLabel = vis.has("small", LabelStyle.class) ? vis.get("small", LabelStyle.class) : null;
         visToggle = vis.get("toggle", VisTextButtonStyle.class);
@@ -673,6 +679,12 @@ public final class ShellSkin implements Disposable {
     public static final Object KEEP_FONT = new Object();
 
     /**
+     * QOL2-U5: marks a label of money (or any text with lowercase letters that must stay lowercase) in a large size: it
+     * gets the body font at the role's size, not the heading font, whose lowercase is small capitals ("-£12 7S 1D").
+     */
+    public static final Object MONEY = new Object();
+
+    /**
      * U-20h: the in-game walker: the theme on every widget under {@code actor} in the in-game sizes (UiTheme font roles
      * mapped to the theme's fonts), VisUI toggles and primary buttons to the theme's, separators and tooltips in the
      * theme, data tables with row bands and a hover highlight. Cheap when nothing changed: the game screen calls it on
@@ -715,6 +727,20 @@ public final class ShellSkin implements Disposable {
         }
     }
 
+    /** QOL2-U5: like {@link #gameRoleFont} but the body font at the big sizes (money keeps its lowercase s and d) */
+    public BitmapFont gameMoneyFont(float roleScale) {
+        switch (GameDress.role(roleScale)) {
+        case GameDress.DISPLAY:
+            return gameMoneyDisplayFont;
+        case GameDress.TITLE:
+            return gameMoneyTitleFont;
+        case GameDress.HEADING:
+            return gameMoneyHeadingFont;
+        default:
+            return gameRoleFont(roleScale);
+        }
+    }
+
     /** the scale a font of this skin is drawn at in the stage (1 / UI scale for a FreeType font, 1 for the skin's) */
     public float baseScale(BitmapFont f) {
         return f == skinFont ? 1f : UiFonts.drawScale(scale);
@@ -723,7 +749,8 @@ public final class ShellSkin implements Disposable {
     /** whether {@code f} is one of the in-game fonts */
     boolean isGameFont(BitmapFont f) {
         return f != skinFont && (f == gameFont || f == gameSmallFont || f == gameLeadFont || f == gameHeadingFont
-                || f == gameTitleFont || f == gameDisplayFont);
+                || f == gameTitleFont || f == gameDisplayFont || f == gameMoneyHeadingFont || f == gameMoneyTitleFont
+                || f == gameMoneyDisplayFont);
     }
 
     /** the label style {@code old} in {@code f} (the colour kept), one per pair */

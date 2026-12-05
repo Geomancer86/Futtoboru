@@ -26,7 +26,7 @@ import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisRadioButton;
-import com.kotcrab.vis.ui.widget.VisTextField;
+import com.rndmodgames.components.DayPicker;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -100,7 +100,7 @@ class CommitteeHolidayDialogLayoutTest {
                 VisRadioButton opening = dialog.findActor(CommitteeHolidayDialog.CHOICE + "LEAGUE_OPENING");
                 assertTrue(opening.isChecked(), "the next League season is offered first");
                 assertTrue(opening.getText().toString().contains("1889"), opening.getText().toString());
-                VisTextField field = dialog.findActor(CommitteeHolidayDialog.DATE_FIELD);
+                DayPicker field = dialog.findActor(CommitteeHolidayDialog.DATE_FIELD);
                 assertTrue(field.isDisabled(), "the day is written only for that choice");
 
                 dialog.findActor(CommitteeHolidayDialog.START).fire(new ChangeListener.ChangeEvent());
@@ -120,16 +120,16 @@ class CommitteeHolidayDialogLayoutTest {
             dialog.show(stage);
             VisRadioButton date = dialog.findActor(CommitteeHolidayDialog.CHOICE + "DATE");
             date.setChecked(true);
-            VisTextField field = dialog.findActor(CommitteeHolidayDialog.DATE_FIELD);
+            DayPicker field = dialog.findActor(CommitteeHolidayDialog.DATE_FIELD);
             assertFalse(field.isDisabled());
-            field.setText("not a day");
+            field.setDate(TODAY.minusDays(3)); // a day gone by
             Actor start = dialog.findActor(CommitteeHolidayDialog.START);
             start.fire(new ChangeListener.ChangeEvent());
             assertNull(got.get(), "refused");
             VisLabel error = dialog.findActor(CommitteeHolidayDialog.ERROR);
             assertTrue(error.getText().length() > 0, "the line says why");
 
-            field.setText("1889-01-05");
+            field.setDate(LocalDate.of(1889, 1, 5));
             start.fire(new ChangeListener.ChangeEvent());
             assertEquals(LocalDate.of(1889, 1, 5), got.get());
         } finally {

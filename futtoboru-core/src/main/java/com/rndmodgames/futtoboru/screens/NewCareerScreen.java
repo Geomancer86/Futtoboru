@@ -1394,7 +1394,7 @@ public class NewCareerScreen implements Screen {
         }
         List<String> parts = new ArrayList<>(option.leagues());
         parts.addAll(option.cups());
-        parts.add(LanguageModLoader.format("newcareer_country_clubs", option.clubs()));
+        parts.add(GameFormat.plural("newcareer_country_clubs", option.clubs()));
         parts.add(LanguageModLoader.format("newcareer_country_players", option.estimatedPlayers()));
         return String.join(" · ", parts);
     }
