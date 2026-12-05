@@ -1,7 +1,0 @@
-season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
-1906,1,guarani-asuncion,10,8,2,0,33,4,18,"champions, unbeaten; 8-2-0 also in hoy.com.py (two draws v Olimpia). Conflicts kept: es Wikipedia Club Guarani page 32 GF 2 GA (RSSSF and the ten rows 33-4); radioimperio.com.py 8 wins 1 draw",SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia prints P10 Pts 18;https://www.hoy.com.py/deportes/hace-116-anos-se-jugaba-el-primer-partido-oficial-del-futbol-paraguayo (8 wins 2 draws)
-1906,2,olimpia-asuncion,10,,,,,,14,won the second-place playoff 5-4 v Libertad; only points printed by RSSSF,SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia P10 Pts 14
-1906,3,libertad-asuncion,10,,,,,,12,lost the playoff; only points printed by RSSSF; one Libertad match apparently not played (RSSSF),"SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia prints Pts 14, P10"
-1906,4,general-diaz-asuncion,10,,,,,,8,only points printed by RSSSF,SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia P10 Pts 8
-1906,5,nacional-asuncion,10,,,,,,4,only points printed by RSSSF,SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia P10 Pts 4
-1906,6,14-de-mayo-asuncion,10,,,,,,2,only points printed by RSSSF,SRC:https://www.rsssf.org/tablesp/parahist.html;es Wikipedia P10 Pts 2

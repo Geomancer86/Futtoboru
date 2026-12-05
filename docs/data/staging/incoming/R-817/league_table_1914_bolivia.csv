@@ -1,9 +1,0 @@
-season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
-1914,1,the-strongest,7,6,1,0,,,13,champions,"SRC:https://www.rsssf.org/tablesb/bol14.html;W-D-L as printed, goals not printed;second source for 6 wins 1 draw: https://es.wikipedia.org/wiki/Temporadas_del_Club_The_Strongest and https://anotandofutbol.blogspot.com/2013/01/the-strongest-parte-1.html (Liga 1914, 6 victorias y un empate); luchotigerr.blogspot.com 13 points"
-1914,2,colegio-militar-la-paz,7,,,,,,9,runners-up,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,3,club-bolivia-la-paz,7,,,,,,8,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,4,the-law-players-la-paz,7,,,,,,7,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,5,national-club-la-paz,7,,,,,,5,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,6,bolivian-railway-la-paz,7,,,,,,5,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,7,new-fighters-la-paz,7,,,,,,5,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed
-1914,8,nimbles-sport-la-paz,7,,,,,,4,,SRC:https://www.rsssf.org/tablesb/bol14.html;only points printed

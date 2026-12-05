@@ -356,7 +356,7 @@
       "nacional-asuncion",
       "14-de-mayo-asuncion"
     ],
-    "reason": "RSSSF prints only 12 results (Guaraní's ten, Olimpia v Libertad twice, plus the playoff) and a full W-D-L GF-GA row for Guaraní only; the other five rows are printed as points alone (and the played column is es Wikipedia's 10), so they cannot be reproduced from the rows. Guaraní's row equals the ten rows (8-2-0, 33-4, 18). Libertad: RSSSF 12 points, es Wikipedia 14.",
+    "reason": "RSSSF prints only 12 results (Guaraní's ten, Olimpia v Libertad twice, plus the playoff) and a full W-D-L GF-GA row for Guaraní only; the other five rows are printed as points alone (and the played column is es Wikipedia's 10), so they cannot be reproduced from the rows. Guaraní's row equals the ten rows (8-2-0, 33-4, 18). Libertad: RSSSF 12 points, es Wikipedia 14. R-817: es Wikipedia season, Guarani and Olimpia pages, hoy.com.py, radioimperio.com.py, campeoesdofutebol read; no second source prints W-D-L or GF-GA for the five other clubs. Added two dated round-1 rows (8 Jul 1906: General Diaz 3-1 Nacional, Libertad 2-0 14 de Mayo, abandoned 12 min early) from radioimperio.com.py only. Guarani 8-2-0 now also in hoy.com.py. Conflicts kept, none decided: Guarani GF-GA 33-4 (RSSSF, rows) v 32-2 (es Wikipedia Club Guarani); radioimperio 8 wins 1 draw v 8-2-0; Libertad es Wikipedia 14 pts (season page) v RSSSF 12; Guarani v Olimpia ground (es Wikipedia Guarani ground; hoy.com.py Parque Caballero).",
     "sources": [
       "https://www.rsssf.org/tablesp/parahist.html",
       "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
@@ -376,7 +376,7 @@
       "sport-vitarte-lima",
       "escuela-militar-de-chorrillos-lima"
     ],
-    "reason": "RSSSF and es Wikipedia print only eight of the season's results and a points column with no played/W-D-L/GF-GA, so the table cannot be reproduced from the rows. The printed rows are consistent with the table (Cricket 6-1, 2-0, 1-0 = 3 wins; Miraflores two wins = 4 points; Inca one win = 2 of 7; the rest unlisted).",
+    "reason": "RSSSF and es Wikipedia print only eight of the season's results and a points column with no played/W-D-L/GF-GA, so the table cannot be reproduced from the rows. The printed rows are consistent with the table (Cricket 6-1, 2-0, 1-0 = 3 wins; Miraflores two wins = 4 points; Inca one win = 2 of 7; the rest unlisted). R-817: es Wikipedia, RSSSF, es Liga Peruana and Lima Cricket pages checked (es Wikipedia: 'No existe un archivo de resultados'); no second source for played/W-D-L/GF-GA. Only en Wikipedia 1912 Liga Peruana prints more (single source, table marked citation needed, not staged): Miraflores 3-0 Alianza (round 3), Alianza 3-0 Vitarte (round 5), Alianza walkover v Escuela Militar (round 7), Lima Cricket 5-0 Association (head-to-head note; reading of the es Wikiwand text unclear), and Vitarte 0-1 Miraflores in the opposite home/away order. Miraflores 3-0 Alianza would give Miraflores 6 points from three printed wins, against RSSSF 4 and es Wikipedia 7: unresolved, so the rows stay out of results_1912_peru.csv.",
     "sources": [
       "https://www.rsssf.org/tablesp/peru1912.html",
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1912"
@@ -396,9 +396,11 @@
       "new-fighters-la-paz",
       "nimbles-sport-la-paz"
     ],
-    "reason": "RSSSF prints only the final table: played and points for all eight clubs, W-D-L for The Strongest only, no goals and no match results at all. results_1914_bolivia.csv is therefore empty (header only); nothing is invented.",
+    "reason": "RSSSF prints only the final table: played and points for all eight clubs, W-D-L for The Strongest only (6-1-0, also es Wikipedia Temporadas del Club The Strongest and anotandofutbol: 'Liga 1914, 6 victorias y un empate'), no goals. R-817: one match found in two sources, The Strongest 3-0 Nimbles Sport, 5 April 1914 (es Wikipedia, luchotigerr.blogspot.com); results_1914_bolivia.csv now has that single row; the other 27 matches are printed by no source read (es Wikipedia Campeonato Paceno, Historia del Club The Strongest, Nimbles Sport page, historiadelfutbolboliviano.com). Nothing is invented.",
     "sources": [
-      "https://www.rsssf.org/tablesb/bol14.html"
+      "https://www.rsssf.org/tablesb/bol14.html",
+      "https://es.wikipedia.org/wiki/Temporadas_del_Club_The_Strongest",
+      "https://luchotigerr.blogspot.com/"
     ]
   },
   {
