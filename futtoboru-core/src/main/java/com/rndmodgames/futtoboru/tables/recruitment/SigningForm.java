@@ -143,6 +143,7 @@ public final class SigningForm {
                     .colspan(2).row();
             help(t, "rec_read_help_expenses");
         }
+        talks(t, save, club, man, draft, refresh);
         VisLabel terms = new WrapLabel(Signings.terms(draft));
         terms.setWrap(true);
         terms.setColor(UiTheme.color("text.secondary"));
@@ -429,6 +430,33 @@ public final class SigningForm {
         return v;
     }
 
+    /** CAREER-11: no common tongue with the man: say so, and offer an interpreter (a fee) or his club's secretary */
+    private static void talks(VisTable t, SaveGame save, Club club, Player man, Offer draft, Runnable refresh) {
+        if (!com.rndmodgames.futtoboru.engine.career.CareerLanguages.barrier(save, club, man.getPerson())) {
+            draft.setGoBetween(null);
+            return;
+        }
+        String chosen = draft.getGoBetween();
+        VisLabel line = new WrapLabel(LanguageModLoader.format("lang_talks_barrier", CandidateSourcesText.name(man.getPerson())));
+        line.setName("language-barrier");
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.secondary"));
+        t.add(line).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(button(LanguageModLoader.format("lang_talks_alone", checked(chosen == null)), () -> draft.setGoBetween(null),
+                refresh)).left().colspan(2);
+        t.add(button(LanguageModLoader.format("lang_talks_interpreter", checked(com.rndmodgames.futtoboru.engine.career.CareerLanguages.INTERPRETER.equals(chosen)),
+                money(com.rndmodgames.futtoboru.engine.career.CareerLanguages.interpreterFee(save, club, man.getPerson()))), () -> draft.setGoBetween(com.rndmodgames.futtoboru.engine.career.CareerLanguages.INTERPRETER), refresh))
+                .left().colspan(2).row();
+        if (com.rndmodgames.futtoboru.engine.career.CareerLanguages.goBetweenAvailable(save, club, man.getPerson())) {
+            t.add(button(LanguageModLoader.format("lang_talks_secretary", checked(com.rndmodgames.futtoboru.engine.career.CareerLanguages.SECRETARY.equals(chosen))),
+                    () -> draft.setGoBetween(com.rndmodgames.futtoboru.engine.career.CareerLanguages.SECRETARY), refresh)).left().colspan(4).row();
+        }
+    }
+
+    private static String checked(boolean on) {
+        return on ? "[x]" : "[ ]";
+    }
+
     private static Offer copy(Offer d) {
         Offer o = new Offer(d.getClub(), d.getPlayer(), d.getKind());
         o.setWeeklyPence(d.getWeeklyPence());
@@ -437,6 +465,7 @@ public final class SigningForm {
         o.setJob(d.getJob());
         o.setJobPence(d.getJobPence());
         o.setSigningOnPence(d.getSigningOnPence());
+        o.setGoBetween(d.getGoBetween()); // CAREER-11
         return o;
     }
 

@@ -99,10 +99,15 @@ public final class CommitteeReadout {
      *         line, null when it is not falling or the line is beyond {@link #HORIZON_WEEKS}
      */
     public static Integer weeksToNext(ClubCommittee c) {
+        return weeksToNext(c, DISMISS_BELOW);
+    }
+
+    /** DIFF-02: the same with the confidence the player's level dismisses him under */
+    public static Integer weeksToNext(ClubCommittee c, int dismissBelow) {
         if (c == null) {
             return null;
         }
-        int threshold = nextThreshold(c.getWarnings());
+        int threshold = c.getWarnings() >= 2 ? dismissBelow : nextThreshold(c.getWarnings());
         int confidence = c.getConfidence();
         if (confidence < threshold) {
             return 0;

@@ -1016,20 +1016,6 @@
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
   {
-    "id": "bob-ramsay-1865",
-    "firstName": "Bob",
-    "lastName": "Ramsay",
-    "born": "1864",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)",
-      "https://www.mufcinfo.com/"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (17 apps, 0 goals). Nationality as on the page."
-  },
-  {
     "id": "bruce-chalmers-1865",
     "firstName": "Bruce",
     "lastName": "Chalmers",
@@ -5438,19 +5424,6 @@
       "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
     ],
     "notes": "Regular Birmingham St George's goalkeeper who left for Burton Swifts before 1891-92 (club page). Named on the cited page; no birth found, estimated (placeholder 1865)."
-  },
-  {
-    "id": "teddy-may-1865",
-    "firstName": "Teddy",
-    "lastName": "May",
-    "born": "1865-09-26",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Teddy_May",
-      "https://www.wikidata.org/wiki/Q5344371"
-    ],
-    "notes": "RS-SQ90: Wikidata P54 lists Burton Swifts with a club span covering 1892-93; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
   },
   {
     "id": "thomas-chambers-1872",

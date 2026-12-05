@@ -95,6 +95,12 @@ public final class IntervalWords {
      * book stream; {@code AtInterval.NONE} (no draw) for a side with no book.
      */
     public static CaptainsBooks.AtInterval bookAt(HalfTime state, boolean home) {
+        return bookAt(state, home, c -> 0);
+    }
+
+    /** CAREER-08: as {@link #bookAt}, the club's secretary's dressing-room shift on the captain's shares by club */
+    public static CaptainsBooks.AtInterval bookAt(HalfTime state, boolean home,
+            java.util.function.ToDoubleFunction<Club> shift) {
         MatchFixture f = state.fixture();
         TeamSheet sheet = home ? f.homeSheet() : f.awaySheet();
         if (sheet == null || sheet.getCaptainsBook().isEmpty()) {
@@ -120,7 +126,7 @@ public final class IntervalWords {
         RandomSource root = state.book() != null ? state.book()
                 : RandomSource.seeded(f.matchKey() != null ? f.matchKey().hashCode() : 0).fork("book");
         return CaptainsBooks.atInterval(sheet, club, s, CaptainsBooks.captainOf(sheet, club, off),
-                root.fork(home ? "home" : "away"));
+                root.fork(home ? "home" : "away"), club == null ? 0 : shift.applyAsDouble(club));
     }
 
     /**
@@ -138,9 +144,15 @@ public final class IntervalWords {
      * the trainer's advice, as every man of an AI side does, {@link #callsFor}).
      */
     public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls) {
+        return hook(playerClubId, said, calls, c -> 0);
+    }
+
+    /** CAREER-08: the hook with each club's secretary's dressing-room shift on its captain's shares */
+    public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
+            java.util.function.ToDoubleFunction<Club> shift) {
         return state -> {
-            CaptainsBooks.AtInterval home = bookAt(state, true);
-            CaptainsBooks.AtInterval away = bookAt(state, false);
+            CaptainsBooks.AtInterval home = bookAt(state, true, shift);
+            CaptainsBooks.AtInterval away = bookAt(state, false, shift);
             return new IntervalDecisions(wordFor(state, true, playerClubId, said, home),
                     wordFor(state, false, playerClubId, said, away),
                     callsFor(state, true, playerClubId, calls, home.hurtCall()),

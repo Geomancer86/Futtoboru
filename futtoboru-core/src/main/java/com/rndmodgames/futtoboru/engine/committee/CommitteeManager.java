@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyDial;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -88,6 +89,8 @@ public final class CommitteeManager {
     static final int FINAL_WARNING_AFTER_DAYS = 21;
     static final int DISMISS_BELOW = 25;
     static final int DISMISS_AFTER_DAYS = 14;
+    /** DIFF-02: the places of one band of {@code committee.target} (placeholder, D30) */
+    static final int BAND_PLACES = 2;
     static final int RELIEVED_AT = 45;
     /** FIX-AIMONEY: what a week with money in hand ({@link #moneyInHand}) adds to the confidence (placeholder, D30) */
     static final int MONEY_IN_HAND_WEIGHT = 1;
@@ -156,8 +159,10 @@ public final class CommitteeManager {
                     }
                 }
             }
-            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day)
-            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)));
+            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day);
+            // CAREER-11: a man without the club's language starts with a first-season handicap
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)
+                    - (man != null ? com.rndmodgames.futtoboru.engine.career.CareerLanguages.firstSeasonHandicap(club, man) : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }
@@ -220,7 +225,7 @@ public final class CommitteeManager {
      *
      * @return his id, or null (nobody to judge: the day after a dismissal)
      */
-    static Long judgedId(SaveGame game, Club club) {
+    public static Long judgedId(SaveGame game, Club club) {
         Person owner = game.getOwner();
         if (owner != null && owner.getId() != null && club == game.getCurrentClub()) {
             return owner.getId();
@@ -351,7 +356,7 @@ public final class CommitteeManager {
             int sizeRank = sizeRank(club, members);
             Integer last = lastPosition(league, club, year - 1);
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
-            c.setTargetPosition(target(game, league, n, base, sizeRank));
+            c.setTargetPosition(target(game, club, league, n, base, sizeRank));
             c.setLeagueSize(n);
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
@@ -404,7 +409,7 @@ public final class CommitteeManager {
         int n = league.getLeagueClubs().size();
         int sizeRank = sizeRank(club, league.getLeagueClubs());
         int base = place != null ? (int) Math.round((sizeRank + place) / 2.0) : sizeRank;
-        return target(game, league, n, base, sizeRank);
+        return target(game, club, league, n, base, sizeRank);
     }
 
     /**
@@ -413,6 +418,16 @@ public final class CommitteeManager {
      * asked for the top half, the place it needs to make its case for election to the League (placeholder, D30); a
      * small club is asked what its size allows, as in the League.
      */
+    static int target(SaveGame game, Club club, League league, int n, int base, int sizeRank) {
+        int target = target(game, league, n, base, sizeRank);
+        if (ours(game, club)) {
+            // DIFF-02: one band kinder on Easy, sterner on Hard (a band is two places, the committee's own step)
+            int bands = (int) Math.round(DifficultyDial.value(game, DifficultyDial.TARGET, 0));
+            target = Math.max(1, Math.min(n, target + bands * BAND_PLACES));
+        }
+        return target;
+    }
+
     static int target(SaveGame game, League league, int n, int base, int sizeRank) {
         int target = Math.max(1, Math.min(n, base + 2));
         if (isAllianceLeague(game, league) && sizeRank * 2 <= n) {
@@ -687,7 +702,10 @@ public final class CommitteeManager {
         Person secretary = person(game, c.getSecretaryId());
         String name = secretary != null ? fullName(secretary) : "";
 
-        if (warnings >= 2 && confidence < DISMISS_BELOW && sinceWarning >= DISMISS_AFTER_DAYS) {
+        // DIFF-02: the player's committee reads the level's patience (bar and days); every AI committee the Normal ones
+        int dismissBar = ours ? dismissBelow(game) : DISMISS_BELOW;
+        int dismissDays = ours ? dismissAfterDays(game) : DISMISS_AFTER_DAYS;
+        if (warnings >= 2 && confidence < dismissBar && sinceWarning >= dismissDays) {
             dismiss(game, club, c, today, ours, staff, secretary, messages);
             return;
         }
@@ -827,12 +845,12 @@ public final class CommitteeManager {
                         won)).append('\n');
             }
         }
-        if (newMan(c, today)) {
+        if (newMan(c, today, ours ? newManDays(game) : NEW_MAN_DAYS)) {
             delta = 0; // FIX-AGM: a man engaged in the season's last weeks is not judged on a season he did not run
         }
         // CAREER-01: the football world's view of the secretary moves with the season (player and AI alike)
         Person judged = person(game, c.getSecretaryId());
-        if (judged != null && !newMan(c, today)) {
+        if (judged != null && !newMan(c, today, ours ? newManDays(game) : NEW_MAN_DAYS)) {
             Integer fplace = c.getTargetPosition() != null ? lastPosition(leagueOf(game, club), club, year) : null;
             int cup = 0;
             if (c.getCupTiesExpected() > 0) {
@@ -844,7 +862,7 @@ public final class CommitteeManager {
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
             if (!ours) {
                 // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
-                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, today.toLocalDate());
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, club, today.toLocalDate());
             }
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
@@ -867,8 +885,33 @@ public final class CommitteeManager {
      * season at the review and again at the annual meeting, three weeks after engaging him.
      */
     public static boolean newMan(ClubCommittee c, LocalDateTime today) {
+        return newMan(c, today, NEW_MAN_DAYS);
+    }
+
+    /** DIFF-02: the same with the days of grace of the committee's level ({@link #newManDays}) */
+    public static boolean newMan(ClubCommittee c, LocalDateTime today, int days) {
         return c.getSecretarySince() != null && today != null
-                && ChronoUnit.DAYS.between(c.getSecretarySince(), today) <= NEW_MAN_DAYS;
+                && ChronoUnit.DAYS.between(c.getSecretarySince(), today) <= days;
+    }
+
+    /** DIFF-02: the days of grace the player's committee gives a new secretary (the level's row; Normal 150) */
+    public static int newManDays(SaveGame game) {
+        return (int) Math.round(DifficultyDial.value(game, DifficultyDial.NEW_MAN, NEW_MAN_DAYS));
+    }
+
+    /** DIFF-02: the days of poor standing the player's committee bears after its final warning (Normal 14) */
+    public static int dismissAfterDays(SaveGame game) {
+        return (int) Math.round(DifficultyDial.value(game, DifficultyDial.PATIENCE, DISMISS_AFTER_DAYS));
+    }
+
+    /** DIFF-02: the confidence the player's committee dismisses him under (the row's bar: 18, 25, 30) */
+    public static int dismissBelow(SaveGame game) {
+        return (int) Math.round(DifficultyDial.policy(game, DifficultyDial.PATIENCE, DISMISS_BELOW));
+    }
+
+    /** DIFF-02: is {@code club} the player's own club (the only one a difficulty level touches)? */
+    public static boolean ours(SaveGame game, Club club) {
+        return game != null && club != null && club == game.getCurrentClub();
     }
 
     // ------------------------------------------------------------------------------------------ letters
@@ -903,6 +946,12 @@ public final class CommitteeManager {
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 Money.format(Committee.bandWeekly(club))));
+        if (ours(game, club) && c.getTargetPosition() != null) {
+            String why = DifficultyDial.why(game, DifficultyDial.TARGET); // DIFF-02
+            if (!why.isEmpty()) {
+                lines.add(why);
+            }
+        }
         return lines;
     }
 

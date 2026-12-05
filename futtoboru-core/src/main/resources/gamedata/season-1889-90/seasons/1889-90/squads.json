@@ -5,10 +5,10 @@
     "players": [
       "james-trainer-1863",
       "george-drummond-1865",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "bob-howarth-1865",
       "johnny-graham-1857",
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "fred-dewhurst-1863",
       "jack-gordon-1861",
       "jimmy-ross-1866",
@@ -25,7 +25,7 @@
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md). R-437: Kelso (May 1889) and Hendry (January 1890) added to the squad: their Wikipedia pages place them at Preston from those dates. START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "moves": [
       {
-        "person": "bob-kelso-1863",
+        "person": "bob-kelso-1865",
         "from": "everton",
         "to": "preston-north-end",
         "date": "1889-05",
@@ -68,7 +68,7 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "robert-holmes-1867": {
+      "bob-holmes-1867": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -80,7 +80,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "bob-kelso-1863": {
+      "bob-kelso-1865": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -639,7 +639,7 @@
       "arthur-dixon-1867",
       "albert-farmer-1864",
       "billy-hendry-1865",
-      "bob-ramsay-1863",
+      "bob-ramsay-1865",
       "elijah-smith-1863",
       "charlie-baker-1865",
       "peter-coupar-1866",
@@ -698,7 +698,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "bob-ramsay-1863": {
+      "bob-ramsay-1865": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -1211,7 +1211,7 @@
       "di-jones-1867",
       "david-weir-1863",
       "bob-roberts-1864",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "kenny-davenport-1862",
       "alexander-barbour-1862",
       "james-parkinson-1862",
@@ -1262,7 +1262,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "jimmy-turner-1865": {
+      "jimmy-turner-1865-2": {
         "position": "half-back",
         "source": "placeholder"
       },

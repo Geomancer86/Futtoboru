@@ -296,7 +296,7 @@ public class MatchSimulator {
         boolean neutralTie = NeutralVenues.isNeutral(match);
         com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
                 InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
-                match.getMatchDateTime());
+                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub)); // CAREER-11
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
@@ -344,8 +344,15 @@ public class MatchSimulator {
 
     /** E06-PLUMB: the instant result of a prepared match (the fallback when the selected engine fails). */
     MatchOutcome fallback(Prepared p) {
-        return new InstantMatchEngine(IntervalWords.hook(playerClubIdOf(currentGame), null))
+        return new InstantMatchEngine(IntervalWords.hook(playerClubIdOf(currentGame), null, java.util.Map.of(), roomShift(currentGame)))
                 .play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /** CAREER-08: a club's secretary's dressing-room shift on its captain's faithfulness to the book */
+    static java.util.function.ToDoubleFunction<com.rndmodgames.futtoboru.data.Club> roomShift(
+            com.rndmodgames.futtoboru.system.SaveGame game) {
+        return club -> game == null ? 0 : com.rndmodgames.futtoboru.engine.career.DressingRoom.adherenceShift(
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
     }
 
     /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
@@ -369,7 +376,7 @@ public class MatchSimulator {
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, roomShift(currentGame)));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 

@@ -29,6 +29,38 @@ public class SaveSummary {
     private Long seed;
     private boolean seedTyped;
     private Integer played;
+    /** DIFF-03: the difficulty id ({@code easy}, {@code hard}, {@code custom}; null = Normal) and whether it was lowered */
+    private String difficulty;
+    private boolean madeEasier;
+    /** W-11: "Sandbox: the penalty kick from 1888" when the career is a Sandbox one, else null */
+    private String sandboxTag;
+
+    /** W-11: the Sandbox label of the save, from its world options (null outside Sandbox). */
+    public SaveSummary withSandboxTag(String tag) {
+        this.sandboxTag = tag;
+        return this;
+    }
+
+    public String getSandboxTag() {
+        return sandboxTag;
+    }
+
+    /** DIFF-03: the difficulty of the save from its world options (null id = Normal). */
+    public SaveSummary withDifficulty(String difficulty, boolean madeEasier) {
+        this.difficulty = difficulty;
+        this.madeEasier = madeEasier;
+        return this;
+    }
+
+    /** DIFF-03: the difficulty id kept in the save, or null for Normal (and every older save) */
+    public String getDifficulty() {
+        return difficulty;
+    }
+
+    /** DIFF-03: true when the career began on a harder level and was lowered since */
+    public boolean isMadeEasier() {
+        return madeEasier;
+    }
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {

@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1463,
+  "next": 1469,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1178,7 +1178,13 @@
       "john-gallacher-1865": 1459,
       "john-darroch-1865": 1460,
       "jimmy-mclachlan-1865-2": 1461,
-      "william-jackson-1869": 1462
+      "william-jackson-1869": 1462,
+      "teddy-may-1865": 1463,
+      "bob-holmes-1867": 1464,
+      "robert-buchanan-1867": 1465,
+      "jimmy-turner-1865-2": 1466,
+      "bob-ramsay-1865": 1467,
+      "bob-kelso-1865": 1468
     },
     "region": {
       "lancashire": 908,
@@ -1546,7 +1552,13 @@
       "evelyn-lintott-1883",
       "gilbert-smith-1872",
       "harry-linacre-1869",
-      "john-mcpherson-1867"
+      "john-mcpherson-1867",
+      "edward-may-1865",
+      "robert-holmes-1867",
+      "robert-buchanan-1865",
+      "jimmy-turner-1865",
+      "bob-ramsay-1863",
+      "bob-kelso-1863"
     ]
   }
 }

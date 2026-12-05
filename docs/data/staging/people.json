@@ -20173,19 +20173,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "jimmy-turner-1865-2",
-    "firstName": "Jimmy",
-    "lastName": "Turner",
-    "born": "1866-10-06",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189501031.html",
-      "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "samuel-meston-1865",
     "firstName": "Samuel",
     "lastName": "Meston",
@@ -34104,20 +34091,6 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page. Merged duplicate george-eccles-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
-  },
-  {
-    "id": "bob-ramsay-1865",
-    "firstName": "Bob",
-    "lastName": "Ramsay",
-    "born": "1864",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)",
-      "https://www.mufcinfo.com/"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (17 apps, 0 goals). Nationality as on the page."
   },
   {
     "id": "william-rhodes-1865",
@@ -448007,19 +447980,6 @@
     "notes": "RS-SQ90: Wikidata P54 lists Sunderland A with a club span covering 1890-91; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
   },
   {
-    "id": "teddy-may-1865",
-    "firstName": "Teddy",
-    "lastName": "May",
-    "born": "1865-09-26",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Teddy_May",
-      "https://www.wikidata.org/wiki/Q5344371"
-    ],
-    "notes": "RS-SQ90: Wikidata P54 lists Burton Swifts with a club span covering 1892-93; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
-  },
-  {
     "id": "evan-smith-1861",
     "firstName": "Evan",
     "lastName": "Smith",
@@ -448376,21 +448336,6 @@
     "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
-    "id": "robert-buchanan-1867",
-    "firstName": "Robert",
-    "lastName": "Buchanan",
-    "born": "1867-11-22",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7342486",
-      "https://en.wikipedia.org/wiki/Robert_Buchanan_(footballer,_born_1867)",
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
-    ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label. R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
-  },
-  {
     "id": "william-ryan-1865",
     "firstName": "William",
     "lastName": "Ryan",
@@ -448401,18 +448346,6 @@
       "https://www.wikidata.org/wiki/Q8017884"
     ],
     "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
-  },
-  {
-    "id": "bob-kelso-1865",
-    "firstName": "Bob",
-    "lastName": "Kelso",
-    "born": "1865-10-02",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4933003"
-    ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at everton with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
     "id": "fred-nidd-1869",
@@ -450313,19 +450246,6 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-409: Wikidata P54 span sheffield-wednesday 1894-1906 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Ferrier_(Scottish_footballer))."
-  },
-  {
-    "id": "bob-holmes-1867",
-    "firstName": "Bob",
-    "lastName": "Holmes",
-    "born": "1867-06-23",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "R-409: Wikidata P54 span preston-north-end 1888-1902 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Holmes_(footballer))."
   },
   {
     "id": "bob-jack-1876",

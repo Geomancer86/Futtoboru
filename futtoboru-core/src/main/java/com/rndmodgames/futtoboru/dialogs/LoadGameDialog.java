@@ -216,6 +216,16 @@ public class LoadGameDialog extends VisDialog {
         for (SaveList.Badge badge : SaveList.badges(save)) {
             title.add(skin.tag(t(badgeKey(badge)), badge.problem())).padLeft(UiTheme.space("xs"));
         }
+        if (save.isLoadable() && (save.getDifficulty() != null || save.isMadeEasier())) {
+            Table tag = skin.tag(SaveSlotRow.difficulty(save), false); // DIFF-03: Normal needs no tag in the row
+            tag.setName("difficulty-tag");
+            title.add(tag).padLeft(UiTheme.space("xs"));
+        }
+        if (save.isLoadable() && SaveSlotRow.sandbox(save) != null) {
+            Table sandbox = skin.tag(LanguageModLoader.getValue("world_mode_sandbox"), false); // W-11
+            sandbox.setName("sandbox-tag");
+            title.add(sandbox).padLeft(UiTheme.space("xs"));
+        }
         row.add(title).growX().minWidth(UiTheme.space("none")).row();
 
         // F-22: club · date · position in the row; the rest is in the details
@@ -320,6 +330,12 @@ public class LoadGameDialog extends VisDialog {
             fact(facts, "load_version", version(save));
             fact(facts, "load_seed", SaveSlotRow.seed(save)); // POLISH-01
             facts.row();
+            fact(facts, "career_difficulty", SaveSlotRow.difficulty(save)); // DIFF-03: Normal shows as plain Normal
+            facts.row();
+            if (SaveSlotRow.sandbox(save) != null) {
+                fact(facts, "career_world", SaveSlotRow.sandbox(save)); // W-11
+                facts.row();
+            }
         }
         details.add(facts).growX().padTop(UiTheme.space("lg")).row();
     }

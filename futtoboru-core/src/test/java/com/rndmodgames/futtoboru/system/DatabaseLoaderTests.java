@@ -31,6 +31,19 @@ class DatabaseLoaderTests {
         com.rndmodgames.futtoboru.BaseTest.awaitHeadlessCreate(); // create() must finish: DatabaseLoader publishes its instance before loading
     }
     
+    /** PROMO-PEOPLE: a save that holds a core id dropped by the R-726 dedupe maps to the kept man. */
+    @Test
+    void droppedCorePersonIdsFollowTheirAliasToTheKeptMan() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        String[][] pairs = { { "edward-may-1865", "teddy-may-1865" }, { "robert-holmes-1867", "bob-holmes-1867" },
+                { "robert-buchanan-1865", "robert-buchanan-1867" }, { "jimmy-turner-1865", "jimmy-turner-1865-2" },
+                { "bob-ramsay-1863", "bob-ramsay-1865" }, { "bob-kelso-1863", "bob-kelso-1865" } };
+        for (String[] p : pairs) {
+            assertNotNull(db.getPersonByDataId(p[1]), p[1]);
+            org.junit.jupiter.api.Assertions.assertSame(db.getPersonByDataId(p[1]), db.getPersonByDataId(p[0]), p[0]);
+        }
+    }
+
     @Test
     void loadContinentsTest() {
         

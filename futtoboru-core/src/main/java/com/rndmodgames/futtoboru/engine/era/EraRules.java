@@ -29,9 +29,12 @@ public final class EraRules {
     /** Test hook: build the scheduled profile even for an empty schedule (the Historical identity guard). */
     static volatile boolean alwaysScheduled;
 
+    /** Test hook (W-11): the loaded profile of a test, e.g. the shipped events plus a sandbox-only one. */
+    static volatile EraProfile testLoaded;
+
     /** W-03: the last scheduled profile and what it was built from. */
     private record Scheduled(EraProfile base, Map<String, LocalDate> schedule, LocalDate holdAfter,
-            EraProfile profile) {
+            boolean ignoreFloors, EraProfile profile) {
     }
 
     private static volatile Scheduled scheduled;
@@ -56,22 +59,28 @@ public final class EraRules {
         EraProfile base = loadedProfile();
         SaveGame g = game;
         if (g == null || (g.getEraSchedule().isEmpty() && !alwaysScheduled)) {
-            return base;
+            return base.hasSandboxEvents() ? base.withSchedule(Map.of(), null, false) : base; // W-11: S stays hidden
         }
         Map<String, LocalDate> schedule = EraSchedule.dates(g);
         LocalDate holdAfter = WorldOptions.worldMode(g) == WorldMode.HISTORICAL || g.getGameStartDate() == null
                 || g.getEraSchedule().isEmpty() ? null : g.getGameStartDate().toLocalDate();
+        boolean floors = SandboxRules.ignoreFloors(g);
         Scheduled s = scheduled;
-        if (s != null && s.base == base && s.schedule.equals(schedule) && Objects.equals(s.holdAfter, holdAfter)) {
+        if (s != null && s.base == base && s.schedule.equals(schedule) && Objects.equals(s.holdAfter, holdAfter)
+                && s.ignoreFloors == floors) {
             return s.profile;
         }
-        EraProfile p = base.withSchedule(schedule, holdAfter);
-        scheduled = new Scheduled(base, schedule, holdAfter, p);
+        EraProfile p = base.withSchedule(schedule, holdAfter, floors);
+        scheduled = new Scheduled(base, schedule, holdAfter, floors, p);
         return p;
     }
 
     /** The era profile of the loaded data, or the shipped core one when nothing (valid) is loaded. */
     public static EraProfile loadedProfile() {
+        EraProfile forTest = testLoaded;
+        if (forTest != null) {
+            return forTest;
+        }
         GameData data = DatabaseLoader.getInstance().getGameData();
         if (data != null && data.era() != null) {
             return data.era();

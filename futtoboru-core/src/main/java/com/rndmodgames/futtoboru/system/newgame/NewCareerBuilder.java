@@ -608,9 +608,11 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
-        DifficultyOptions.record(currentGame, choices.difficulty(), null); // DIFF-01: Normal leaves no mark
+        DifficultyOptions.record(currentGame, choices.difficulty(), choices.customMods()); // DIFF-01: Normal leaves no mark
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)
         com.rndmodgames.futtoboru.engine.era.Meetings.ensureSeeded(currentGame);
+        // W-11: Sandbox writes the player's rule book into the schedule (nothing in the other settings)
+        com.rndmodgames.futtoboru.engine.era.SandboxRules.seed(currentGame, choices.sandboxPicks());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());

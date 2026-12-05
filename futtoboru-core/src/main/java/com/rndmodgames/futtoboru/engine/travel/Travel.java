@@ -185,6 +185,12 @@ public final class Travel {
      */
     public static Option atKickOff(TravelRules rules, Match match, boolean neutral, Club home, Club away,
             List<Player> men, RandomSource random, LocalDateTime now) {
+        return atKickOff(rules, match, neutral, home, away, men, random, now, 1.0);
+    }
+
+    /** @param costMul CAREER-11: the cost of a journey abroad without the language (1 = as it was) */
+    public static Option atKickOff(TravelRules rules, Match match, boolean neutral, Club home, Club away,
+            List<Player> men, RandomSource random, LocalDateTime now, double costMul) {
         if (!awayTrip(match, neutral) || home == null || away == null || match.getAwayTravelPence() != null) {
             return null;
         }
@@ -193,6 +199,9 @@ public final class Travel {
         int season = now != null ? (now.getMonthValue() >= 7 ? now.getYear() : now.getYear() - 1) : 1888;
         Journey j = journey(rules, from, to, season);
         Option o = option(rules, j, planFor(rules, match, away, j));
+        if (costMul != 1.0) {
+            o = new Option(o.plan(), o.hours(), (int) Math.round(o.costPence() * costMul), o.fatigueAdd(), o.lateChance());
+        }
         double roll = random.nextDouble();
         int span = rules.whole("late-minutes-span");
         int extra = random.nextInt(span + 1);
@@ -215,7 +224,7 @@ public final class Travel {
     }
 
     /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */
-    static void book(Club club, int pence, LocalDateTime now) {
+    public static void book(Club club, int pence, LocalDateTime now) {
         BigDecimal cost = Shortlists.pounds(pence);
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);

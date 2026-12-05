@@ -13,6 +13,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
 import com.rndmodgames.futtoboru.engine.career.CraftLearning;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
@@ -47,6 +48,10 @@ public class PersonDetailsScreenTable extends VisTable {
     private static final int FAME_LINES = 3;
     /** CAREER-04a: why lines of his skills shown, and the cuts of the five skill words (the attribute scale) */
     private static final int CRAFT_LINES = 3;
+    private static final String CLASSES_OFF = "lang_classes_off";
+    private static final String WHY_OFF = "lang_classes_why_off";
+    private static final String WHY_ON = "lang_classes_why_on";
+    private static final String CLASSES_ON = "lang_classes_on";
     private static final double[] CRAFT_CUTS = { 7, 11, 15, 19 };
     private static final Set<GameScreenId> NO_LINK = Set.of(GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY);
 
@@ -116,6 +121,12 @@ public class PersonDetailsScreenTable extends VisTable {
                 row();
             }
         }
+        // CAREER-08: his background, the five audiences and his spells in posts
+        add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
+        row();
+        // CAREER-11: his languages as words and stars, and the evening classes lever with its fee and why line
+        add(languagesCard(person, save)).colspan(2).left().top().growX().padBottom(gap);
+        row();
         add(linksCard(data)).colspan(2).left().top().growX();
         row();
         // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
@@ -139,6 +150,13 @@ public class PersonDetailsScreenTable extends VisTable {
         add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
+        // CAREER-08: any secretary's profile: his skills, background, five audiences and spells
+        if (SecretaryProfileCard.applies(data.person, owner)) {
+            add(craftCard(data.person)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+            add(SecretaryProfileCard.of(save, data.person, owner, data.club)).top().left().growX().uniformX()
+                    .padBottom(gap);
+            row();
+        }
         add().grow();
     }
 
@@ -293,6 +311,59 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
         }
         return card;
+    }
+
+    /** CAREER-11: his languages (words and stars, D46) and the evening classes lever (a weekly fee, off by default) */
+    VisTable languagesCard(Person p, SaveGame save) {
+        VisTable card = Cards.card("lang_title");
+        Cards.paragraph(card, LanguageModLoader.getValue("lang_intro"), paragraph()).colspan(2);
+        card.row();
+        java.util.List<String> ids = new java.util.ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.language.LanguageSkill s : p.getLanguages()) {
+            ids.add(s.getLanguage());
+        }
+        if (ids.isEmpty()) {
+            ids.add(com.rndmodgames.futtoboru.system.data.LanguageData.ENGLISH);
+        }
+        for (String id : ids) {
+            int level = CareerLanguages.speak(p, id);
+            Cards.pair(card, com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(id), PerceptionCard.verdict(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.LANGUAGE_LEVEL_KEY + level), PerceptionStars.whole(level + 1),
+                    GameFormat.integer(level), false));
+        }
+        String learning = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
+        java.util.List<String> choices = CareerLanguages.classChoices(p);
+        String classesKey = learning == null ? CLASSES_OFF : CLASSES_ON;
+        VisTextButton classes = new VisTextButton(LanguageModLoader.format(classesKey, learning == null ? ""
+                : com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(learning),
+                com.rndmodgames.futtoboru.engine.recruitment.Signings.money(CareerLanguages.classesFee())));
+        classes.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                String now = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
+                int next = now == null ? 0 : choices.indexOf(now) + 1;
+                CareerLanguages.setClasses(p, next < choices.size() ? choices.get(next) : null);
+                updateDynamicPersonComponents(p);
+            }
+        });
+        classes.setDisabled(choices.isEmpty());
+        card.add(dimLabel(LanguageModLoader.getValue("lang_classes"))).left();
+        card.add(classes).left();
+        card.row();
+        Cards.paragraph(card, LanguageModLoader.getValue(learning == null ? WHY_OFF : WHY_ON),
+                paragraph()).colspan(2);
+        card.row();
+        for (String spec : CraftLearning.whyLines(p, CRAFT_LINES)) {
+            if (spec.startsWith("lang_why_")) {
+                Cards.paragraph(card, WhyLine.text(spec), paragraph()).colspan(2);
+                card.row();
+            }
+        }
+        return card;
+    }
+
+    private static com.kotcrab.vis.ui.widget.VisLabel dimLabel(String text) {
+        return Cards.dim(text);
     }
 
     private VisTable linksCard(ManagerDetailsData d) {

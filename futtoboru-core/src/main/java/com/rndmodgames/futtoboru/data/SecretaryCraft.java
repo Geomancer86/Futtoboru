@@ -42,7 +42,63 @@ public class SecretaryCraft implements Serializable {
     /** the last why lines ({@code engine.inbox.WhyLine} specs), newest last */
     private List<String> why = new ArrayList<>();
 
+    /** CAREER-04c: mentor key to the day (yyyy-mm-dd) he was first seen at the club (the 8-week rule); optional in saves */
+    private Map<String, String> mentorSince = new TreeMap<>();
+
+    /** CAREER-11: the language he takes evening classes in (null: none); optional in saves */
+    private String classesLanguage;
+    /** CAREER-11: language id to the months of credit toward the next level; optional in saves */
+    private Map<String, Double> languageCredit = new TreeMap<>();
+    /** CAREER-11: how fast he learns languages (null: 1; a "born linguist" pick sets 2) */
+    private Double languageRate;
+
+    /** CAREER-05: style key ({@code engine.team.Familiarity} layer key) to his familiarity 0..100; optional in saves */
+    private Map<String, Double> styles;
+
     public SecretaryCraft() {
+    }
+
+    /** @return his familiarity per style he has run (a copy-free live map; empty for an older save) */
+    public Map<String, Double> getStyles() {
+        if (styles == null) {
+            styles = new TreeMap<>();
+        }
+        return styles;
+    }
+
+    /** @return true when he has run any style (does not create the map) */
+    public boolean hasStyles() {
+        return styles != null && !styles.isEmpty();
+    }
+
+    public Map<String, String> getMentorSince() {
+        if (mentorSince == null) {
+            mentorSince = new TreeMap<>();
+        }
+        return mentorSince;
+    }
+
+    public String getClassesLanguage() {
+        return classesLanguage;
+    }
+
+    public void setClassesLanguage(String classesLanguage) {
+        this.classesLanguage = classesLanguage;
+    }
+
+    public Map<String, Double> getLanguageCredit() {
+        if (languageCredit == null) {
+            languageCredit = new TreeMap<>();
+        }
+        return languageCredit;
+    }
+
+    public double getLanguageRate() {
+        return languageRate != null ? languageRate : 1.0;
+    }
+
+    public void setLanguageRate(Double languageRate) {
+        this.languageRate = languageRate;
     }
 
     public int getNegotiating() {

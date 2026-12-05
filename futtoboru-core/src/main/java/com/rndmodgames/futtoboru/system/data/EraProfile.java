@@ -329,6 +329,25 @@ public final class EraProfile {
      * @param holdVotesAfter V events sourced after this date wait for the schedule; null: none wait
      */
     public EraProfile withSchedule(Map<String, LocalDate> schedule, LocalDate holdVotesAfter) {
+        return withSchedule(schedule, holdVotesAfter, false);
+    }
+
+    /** W-11: true when some event is class S (sandbox only), hidden from every game that does not schedule it. */
+    public boolean hasSandboxEvents() {
+        for (Event e : events) {
+            if ("S".equals(e.activation())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * W-11: {@link #withSchedule(Map, LocalDate)} where the S (sandbox only) events are held out unless the schedule
+     * names them, and, with {@code ignoreFloors} (a Sandbox pick), a T event may be scheduled before its
+     * {@code earliest} without being lifted to it.
+     */
+    public EraProfile withSchedule(Map<String, LocalDate> schedule, LocalDate holdVotesAfter, boolean ignoreFloors) {
         Map<String, LocalDate> s = schedule == null ? Map.of() : schedule;
         List<Event> out = new ArrayList<>(events.size());
         Map<String, LocalDate> clamped = new LinkedHashMap<>();
@@ -340,13 +359,17 @@ public final class EraProfile {
             if (s.containsKey(e.id())) {
                 LocalDate date = s.get(e.id());
                 if (date != null) {
-                    if ("T".equals(e.activation()) && e.earliest() != null && date.isBefore(e.earliest())) {
+                    if (!ignoreFloors && "T".equals(e.activation()) && e.earliest() != null
+                            && date.isBefore(e.earliest())) {
                         clamped.put(e.id(), date); // W-08: no invention before its floor
                         date = e.earliest();
                     }
                     out.add(moved(e, date));
                 }
                 continue; // null: held out
+            }
+            if ("S".equals(e.activation())) {
+                continue; // W-11: a sandbox-only idea is in no game unless its schedule picks it
             }
             if (holdVotesAfter != null && "V".equals(e.activation()) && e.effective().isAfter(holdVotesAfter)) {
                 continue; // a votable law not passed yet

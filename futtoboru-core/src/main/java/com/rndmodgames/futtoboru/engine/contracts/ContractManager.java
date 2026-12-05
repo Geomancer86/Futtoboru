@@ -605,6 +605,7 @@ public class ContractManager {
                     answer(club, p, c, season, day);
                 }
                 boolean held = heldByRetain(g, club, c, season);
+                dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start);
@@ -673,6 +674,28 @@ public class ContractManager {
                             lines(notRetainedElsewhere(g, mine, summary), none), lines(retired, none)),
                     true);
         }
+    }
+
+    /**
+     * CAREER-08: how the secretary dealt with this man at the list, in his men's eyes (the same for an AI club's
+     * secretary, D31): a man the committee settled is never held against him.
+     */
+    private static void dressingRoom(SaveGame g, Club club, Player p, PlayerContract c, ContractBand band,
+            LocalDate day, boolean byCommittee) {
+        if (byCommittee || c.getRetain() == null) {
+            return;
+        }
+        boolean retained = c.getRetain() == PlayerContract.Retain.RETAINED;
+        BigDecimal asking = ContractTerms.askingWage(p, band, day);
+        boolean fair = asking.signum() <= 0 || (c.getOfferedWage() != null && c.getOfferedWage().compareTo(asking) >= 0);
+        boolean regular = false;
+        if (!retained) {
+            RetainedAdvice.TrainerFacts f = RetainedAdvice.trainerFacts(club, p, day);
+            regular = f.clubMatches() >= com.rndmodgames.futtoboru.engine.career.DressingRoom.REGULAR_MIN_MATCHES
+                    && f.picked() >= f.clubMatches() * com.rndmodgames.futtoboru.engine.career.DressingRoom.REGULAR_SHARE;
+        }
+        com.rndmodgames.futtoboru.engine.career.DressingRoom.retained(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(g, club), retained, fair,
+                c.getAnswer() == PlayerContract.Answer.ACCEPTED, regular, day);
     }
 
     /**

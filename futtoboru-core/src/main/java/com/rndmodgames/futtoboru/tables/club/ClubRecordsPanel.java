@@ -58,11 +58,32 @@ public final class ClubRecordsPanel {
         return card;
     }
 
+    /**
+     * DIFF-03: @return the career's difficulty as the record states it: plain "Normal" on Normal; "Easy, made easier"
+     * when it was lowered; "Custom: easier than Normal in 4 ways" for a Custom career
+     */
+    public static String difficultyTag(SaveGame game) {
+        com.rndmodgames.futtoboru.system.newgame.Difficulty level =
+                com.rndmodgames.futtoboru.system.newgame.DifficultyOptions.level(game);
+        String name = LanguageModLoader.getValue(level.labelKey());
+        if (level == com.rndmodgames.futtoboru.system.newgame.Difficulty.CUSTOM) {
+            name = com.rndmodgames.futtoboru.system.newgame.DifficultyMods
+                    .summary(com.rndmodgames.futtoboru.system.newgame.DifficultyOptions.customMods(game));
+        }
+        return com.rndmodgames.futtoboru.system.newgame.DifficultyOptions.madeEasier(game)
+                ? LanguageModLoader.format("difficulty_tag_made_easier", name) : name;
+    }
+
     /** @return the card of the secretary's career: seasons, cups, men signed, clubs that dismissed him */
     public static VisTable career(SaveGame game) {
         VisTable card = Cards.card();
         Cards.section(card, LanguageModLoader.getValue("career_heading"), 2);
         CareerRecord c = game != null && game.getCareerRecord() != null ? game.getCareerRecord() : new CareerRecord();
+        Cards.fact(card, LanguageModLoader.getValue("career_difficulty"), difficultyTag(game)); // DIFF-03
+        String sandbox = com.rndmodgames.futtoboru.engine.era.SandboxRules.tag(game); // W-11
+        if (sandbox != null) {
+            Cards.fact(card, LanguageModLoader.getValue("career_world"), sandbox);
+        }
         Cards.fact(card, LanguageModLoader.getValue("career_seasons"), GameFormat.integer(c.getSeasons()));
         Cards.fact(card, LanguageModLoader.getValue("career_cups"), GameFormat.integer(c.getCups()));
         Cards.fact(card, LanguageModLoader.getValue("career_men"), GameFormat.integer(c.getMenSigned()));

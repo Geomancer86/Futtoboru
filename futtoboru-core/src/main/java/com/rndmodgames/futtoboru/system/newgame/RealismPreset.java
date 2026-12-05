@@ -7,9 +7,10 @@ import java.util.Locale;
  * the default). A preset sets the World options it governs; a hand change of one of them turns the dial to Custom. The
  * chosen preset is kept with the world ({@link WorldOptions#PRESET}).
  *
- * <p>Only options that exist are governed: today that is money and inflation ({@link Inflation}). TODO(post-1.0): the
- * Sandbox preset (fully random divergence, generated world) and the divergence, world source and institution backing
- * rows of each preset, once those options exist; add a field here and apply it in {@link #apply()}.
+ * <p>Only options that exist are governed: today that is money and inflation ({@link Inflation}). The Sandbox
+ * preset (W-11) sets the world setting and starts the player's rule book ({@link #sandboxRules()}); its fully random
+ * divergence and generated world, and the divergence, world source and institution backing rows of each preset, wait
+ * for those options to exist (TODO(post-1.0)): add a field here and apply it in {@link #apply()}.
  */
 public enum RealismPreset {
 
@@ -19,7 +20,7 @@ public enum RealismPreset {
     BALANCED("balanced", Inflation.REDUCED, WorldMode.HISTORICAL),
     /** W-01 (D63): Living History: the world votes its own rules in (rules arrive with W-03 and after) */
     LIVING("living", Inflation.HISTORICAL, WorldMode.LIVING_HISTORY),
-    /** W-01 (D63): Sandbox: anachronism, you choose the rules (rule book arrives with W-11) */
+    /** W-01 (D63): Sandbox: anachronism, you choose the rules (the rule book, W-11) */
     SANDBOX("sandbox", Inflation.HISTORICAL, WorldMode.SANDBOX),
     /** any mix of the rows, set by hand */
     CUSTOM("custom", null, null);
@@ -40,6 +41,11 @@ public enum RealismPreset {
     /** W-01: the world setting this preset sets, or null (Custom keeps what is there) */
     public WorldMode worldMode() {
         return worldMode;
+    }
+
+    /** W-11: the rule book the preset starts with (Sandbox: every rule on its default); null for the other presets */
+    public com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxRules() {
+        return this == SANDBOX ? new com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks() : null;
     }
 
     /** the stable id kept in the save */

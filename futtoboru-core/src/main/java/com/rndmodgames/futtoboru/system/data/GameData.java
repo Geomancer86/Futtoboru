@@ -495,6 +495,9 @@ public class GameData {
                 "sources", "strs!", "notes", "str",
                 // CAREER-04a: the standing-policy share of the delegated-learning row (optional)
                 "policyEasy", "num", "policyNormal", "num", "policyHard", "num");
+        // CAREER-11: one language-use number (placeholder, D30)
+        spec("language_use", "id", "str!", "name", "str!", "value", "num!", "unit", "str!", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -582,6 +585,7 @@ public class GameData {
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
+        PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
@@ -2365,6 +2369,7 @@ public class GameData {
         case "training_tuning":
         case "stature_tuning":
         case "difficulty_mod":
+        case "language_use":
         case "career_background":
         case "charity_tuning":
         case "travel_tuning":

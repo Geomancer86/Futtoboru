@@ -384,6 +384,8 @@ public final class Signings {
                 return VOTED_DOWN;
             }
         }
+        // CAREER-11: an interpreter's fee is charged now (an AI club takes one when it can pay)
+        com.rndmodgames.futtoboru.engine.career.CareerLanguages.settle(game, club, offer, p.getPerson(), Shortlists.isHuman(game, club), now);
         RandomSource rng = root.fork("recruit:offer:" + club.getId() + ":" + p.getId() + ":" + offer.getRound());
         offer.setDue(day.plusDays(rng.nextInt(ANSWER_MIN_DAYS, ANSWER_MAX_DAYS + 1)).atStartOfDay());
         offer.setStatus(Offer.SENT);
@@ -454,6 +456,8 @@ public final class Signings {
         double dist = distance(game, club, p, w);
         double stand = standing(game, club, season);
         boolean gentleman = gentleman(game, p);
+        // CAREER-11: no tongue between the secretary and the man: his terms count less, unless help was taken
+        double talks = com.rndmodgames.futtoboru.engine.career.CareerLanguages.talksFactor(game, club, p.getPerson(), o.getGoBetween());
         if (!o.isPaid()) {
             ContractBand band = ContractManager.bandOf(game, club, season);
             double chance;
@@ -466,7 +470,7 @@ public final class Signings {
             } else {
                 chance = dist <= 1.0 && ContractTerms.age(p, day) < 21 ? AMATEUR_TERMS_ACCEPTED : 0.05;
             }
-            if (u < chance) {
+            if (u < chance * talks) {
                 return new Answer(Offer.ACCEPTED, null, null);
             }
             return new Answer(Offer.REFUSED, gentleman ? REASON_FAR : REASON_WANTS_WAGE, null);
@@ -485,7 +489,7 @@ public final class Signings {
         double extras = o.getSummerPence() / 12.0 * ContractCalendar.SUMMER_WEEKS + jobYear + o.getSigningOnPence() / 12.0;
         double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
-        double r = worth / wanted;
+        double r = worth / wanted * talks;
         if (r >= 1 - 0.1 * u) {
             return new Answer(Offer.ACCEPTED, null, null);
         }

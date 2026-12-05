@@ -372,6 +372,8 @@ public class SaveLoadSystem {
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
                 s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
                 .withSeed(headerSeed(root, s), headerSeedTyped(root, s))
+                .withDifficulty(headerWorld(root, "difficulty"), headerWorld(root, "difficultyStart") != null)
+                .withSandboxTag(headerSandboxTag(root))
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 
@@ -382,6 +384,29 @@ public class SaveLoadSystem {
         }
         JsonValue g = root.get("game");
         return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** W-11: the Sandbox label from the game's world options, or null */
+    private static String headerSandboxTag(JsonValue root) {
+        JsonValue g = root.get("game");
+        JsonValue world = g != null ? g.get("world") : null;
+        if (world == null || !world.isObject() || !"sandbox".equals(world.getString("worldMode", null))) {
+            return null;
+        }
+        java.util.Map<String, String> map = new java.util.TreeMap<>();
+        for (JsonValue v = world.child; v != null; v = v.next) {
+            if (v.isString()) {
+                map.put(v.name, v.asString());
+            }
+        }
+        return com.rndmodgames.futtoboru.engine.era.SandboxRules.tag(map);
+    }
+
+    /** DIFF-03: one text key of the game's world options (the difficulty ones), or null */
+    private static String headerWorld(JsonValue root, String key) {
+        JsonValue g = root.get("game");
+        JsonValue world = g != null ? g.get("world") : null;
+        return world != null && world.isObject() ? world.getString(key, null) : null;
     }
 
     /** POLISH-01: whether the seed was typed at New Career (header flag, else the game's world options). */

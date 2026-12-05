@@ -188,6 +188,17 @@ public class Offer implements Serializable {
         this.reason = reason;
     }
 
+    /** CAREER-11: who carries the talks with a man whose tongue the secretary lacks ({@code interpreter}, {@code secretary}); optional in saves */
+    private String goBetween;
+
+    public String getGoBetween() {
+        return goBetween;
+    }
+
+    public void setGoBetween(String goBetween) {
+        this.goBetween = goBetween;
+    }
+
     public Integer getAskedPence() {
         return askedPence;
     }

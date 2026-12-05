@@ -51,6 +51,7 @@ import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -135,6 +136,8 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
+    private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
     private ShellChoice difficultyChoice;
     private Label difficultyWhy;
@@ -668,6 +671,11 @@ public class NewCareerScreen implements Screen {
         worldModeWhy.setName("world-mode-why");
         worldModeWhy.setWrap(true);
         shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        ruleBook = new VisTable();
+        ruleBook.setName("rule-book");
+        ruleBook.top().left();
+        content.add(ruleBook).left().row();
+        fillRuleBook();
         // DIFF-01 (D67): the difficulty; Normal is the vision, Easy and Hard are named aids and burdens, all in words
         content.add(caption("difficulty")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         Difficulty[] levels = Difficulty.values();
@@ -807,6 +815,10 @@ public class NewCareerScreen implements Screen {
         difficultyTable.clearChildren();
         Difficulty level = choices.difficulty();
         float width = UiTheme.size("newcareer.content.w");
+        if (level == Difficulty.CUSTOM) {
+            fillCustomPanel(width);
+            return;
+        }
         for (DifficultyMods.Row row : DifficultyMods.rows()) {
             Label name = new WrapLabel(row.name(), skin.textStyle);
             name.setWrap(true);
@@ -821,15 +833,80 @@ public class NewCareerScreen implements Screen {
         }
     }
 
+    /**
+     * DIFF-03: the Custom rows panel: every row with its name, its description, one choice of its Easy / Normal / Hard
+     * value in words and its label, then the summary line ("Custom: easier than Normal in 4 ways").
+     */
+    private void fillCustomPanel(float width) {
+        java.util.Map<String, Double> mods = choices.customMods();
+        for (DifficultyMods.Row row : DifficultyMods.rows()) {
+            double[] picks = row.picks();
+            String[] words = new String[picks.length];
+            for (int i = 0; i < picks.length; i++) {
+                words[i] = DifficultyMods.words(row, picks[i]);
+            }
+            int at = row.pickIndex(mods.getOrDefault(row.id(), row.normal()));
+            Label name = new WrapLabel(row.name(), skin.textStyle);
+            name.setWrap(true);
+            Label desc = new WrapLabel(row.description(), skin.smallDimStyle);
+            desc.setWrap(true);
+            VisTable left = new VisTable();
+            left.defaults().left().growX();
+            left.add(name).row();
+            left.add(desc).row();
+            ShellChoice pick = skin.segmented(words, at, index -> pickCustomRow(row.id(), index));
+            pick.setName("difficulty-row-" + row.id());
+            String tag = at < row.normalIndex() ? "aid" : at > row.normalIndex() ? "burden" : null;
+            Label label = new WrapLabel(tag == null ? "" : text(DifficultyMods.labelKey(tag)), skin.smallAccentStyle);
+            label.setWrap(true);
+            shareWidth(difficultyTable.add(left), width * 0.45f).left().padRight(UiTheme.space("sm"))
+                    .padBottom(UiTheme.space("xs"));
+            difficultyTable.add(pick).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(label), width * 0.15f).left().row();
+        }
+        Label sum = new WrapLabel(DifficultyMods.summary(mods), skin.smallAccentStyle);
+        sum.setName("difficulty-summary");
+        sum.setWrap(true);
+        shareWidth(difficultyTable.add(sum), width * 0.9f).colspan(3).left().padTop(UiTheme.space("xs")).row();
+    }
+
+    /** DIFF-03: one Custom row picked (0 = its Easy value); the table and the summary follow */
+    void pickCustomRow(String id, int index) {
+        DifficultyOptions.pick(choices.customMods(), id, index);
+        fillDifficultyTable();
+        if (summary != null) {
+            refresh();
+        }
+    }
+
     /** W-01 (D63 Q2): true when WORLD_DIVERGENCE option B may be picked with the chosen world setting (else greyed) */
     boolean divergenceGuidedAllowed() {
         return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
+    }
+
+    /** W-11: the rule book is on the page while the world setting is Sandbox, gone otherwise */
+    private void fillRuleBook() {
+        if (ruleBook == null) {
+            return;
+        }
+        ruleBook.clear();
+        if (choices.worldMode() == WorldMode.SANDBOX) {
+            ruleBook.add(caption("sandbox_book")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
+                    .row();
+            ruleBook.add(new com.rndmodgames.futtoboru.tables.authority.RuleBookPanel(choices.sandboxPicks(), null,
+                    () -> {
+                        if (summary != null) {
+                            refresh();
+                        }
+                    })).left().row();
+        }
     }
 
     private void showWorldMode() {
         if (worldModeChoice != null) {
             worldModeChoice.select(choices.worldMode().ordinal());
         }
+        fillRuleBook();
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
         }
@@ -1277,6 +1354,12 @@ public class NewCareerScreen implements Screen {
         // W-01: a world setting other than Historical is badged
         if (choices.worldMode().nonDefault()) {
             summaryRow("newcareer_sum_worldmode", text(choices.worldMode().labelKey()));
+            if (choices.worldMode() == WorldMode.SANDBOX) { // W-11
+                int changed = choices.sandboxPicks().changed(
+                        com.rndmodgames.futtoboru.engine.era.SandboxRules.rows()).size();
+                summaryRow("sandbox_book", changed == 0 ? text("sandbox_sum_none")
+                        : LanguageModLoader.format("sandbox_sum_changed", changed));
+            }
             Label badge = new WrapLabel(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
             badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();

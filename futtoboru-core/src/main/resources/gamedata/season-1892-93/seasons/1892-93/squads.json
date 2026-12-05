@@ -122,7 +122,7 @@
       "william-thomas-1865",
       "joey-murray-1865",
       "alex-rennie-1865",
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "james-dewar-1865",
       "albert-chadwick-1866",
       "robert-thompson-1865",
@@ -236,7 +236,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "bob-kelso-1863": {
+      "bob-kelso-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -3713,7 +3713,7 @@
     "club": "preston-north-end",
     "players": [
       "james-trainer-1863",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "nick-ross-1863",
       "moses-sanders-1873",
       "george-drummond-1865",
@@ -3764,7 +3764,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "robert-holmes-1867": {
+      "bob-holmes-1867": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -3839,7 +3839,7 @@
       "di-jones-1867",
       "jim-cassidy-1865",
       "john-sutcliffe-1868",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "kenny-davenport-1862",
       "james-mcnee-1865",
       "harry-gardiner-1865",
@@ -3882,7 +3882,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jimmy-turner-1865": {
+      "jimmy-turner-1865-2": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -4276,7 +4276,7 @@
       "billy-bowes-1865",
       "jimmy-hill-1865",
       "claude-lambie-1868",
-      "robert-buchanan-1865",
+      "robert-buchanan-1867",
       "george-king-1870",
       "jock-espie-1868",
       "james-mullineux-1872",
@@ -4335,7 +4335,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "robert-buchanan-1865": {
+      "robert-buchanan-1867": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -4979,7 +4979,6 @@
       "archie-bastock-1869",
       "ted-hadley-1865",
       "seth-powell-1862",
-      "edward-may-1865",
       "teddy-may-1865",
       "walter-perry-1865",
       "robert-macbeth-1866",
@@ -5042,10 +5041,6 @@
       },
       "seth-powell-1862": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "edward-may-1865": {
-        "position": "inside-left",
         "source": "placeholder"
       },
       "teddy-may-1865": {
@@ -5634,7 +5629,6 @@
       "ike-brookes-1865",
       "jesse-stanley-1865",
       "harry-bradshaw-1873",
-      "bob-ramsay-1863",
       "billy-meredith-1874",
       "josh-hargreaves-1870",
       "bob-ramsay-1865",
@@ -5699,10 +5693,6 @@
       },
       "harry-bradshaw-1873": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bob-ramsay-1863": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "billy-meredith-1874": {

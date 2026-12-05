@@ -609,6 +609,7 @@ public class SettingsScreen implements Screen {
         if (WorldOptions.worldMode(current).nonDefault()) {
             worldRow(pane, text("world_mode"), text(WorldOptions.worldMode(current).labelKey()), help);
         }
+        livingHistoryRows(pane, current, help);
         // TAC-13: the anachronism option (tactic steps outside their era), shown only when the career has it on
         if (WorldOptions.anachronism(current)) {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
@@ -632,11 +633,19 @@ public class SettingsScreen implements Screen {
         if (floor != level) {
             worldRow(pane, text("settings_difficulty_floor"), text(floor.labelKey()), text("settings_difficulty_floor_help"));
         }
-        for (DifficultyMods.Row row : DifficultyMods.rows()) {
-            String tag = row.labelAt(level);
-            String value = DifficultyMods.words(row, level)
-                    + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
-            worldRow(pane, row.name(), value, row.description());
+        if (DifficultyOptions.madeEasier(current)) {
+            worldRow(pane, text("settings_difficulty_start"), text(DifficultyOptions.startLevel(current).labelKey()),
+                    text("difficulty_made_easier"));
+        }
+        if (level == Difficulty.CUSTOM) {
+            buildCustomRows(pane, current);
+        } else {
+            for (DifficultyMods.Row row : DifficultyMods.rows()) {
+                String tag = row.labelAt(level);
+                String value = DifficultyMods.words(row, level)
+                        + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
+                worldRow(pane, row.name(), value, row.description());
+            }
         }
         Difficulty easier = level.oneEasier();
         VisTextButton ease = new VisTextButton(text("difficulty_make_easier"));
@@ -654,6 +663,45 @@ public class SettingsScreen implements Screen {
                 easier == null ? text("difficulty_easiest") : text("difficulty_make_easier_help"));
     }
 
+    /**
+     * DIFF-03: a Custom career's rows with their values in words, the summary line and one "Easier" button per row that
+     * is not at its Easy value (a row is only ever eased, D67); the tab is built again after a press.
+     */
+    private void buildCustomRows(Table pane, SaveGame current) {
+        java.util.Map<String, Double> mods = DifficultyOptions.customMods(current);
+        Label sum = new WrapLabel(DifficultyMods.summary(mods), skin.smallAccentStyle);
+        sum.setName("difficulty-summary");
+        sum.setWrap(true);
+        row(pane, null, text("difficulty_custom"), sum, null);
+        for (DifficultyMods.Row r : DifficultyMods.rows()) {
+            double v = mods.getOrDefault(r.id(), r.normal());
+            int idx = r.pickIndex(v);
+            String tag = idx < r.normalIndex() ? "aid" : idx > r.normalIndex() ? "burden" : null;
+            String value = DifficultyMods.words(r, r.picks()[idx])
+                    + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
+            VisTable control = new VisTable();
+            control.add(new WrapLabel(value, skin.textStyle)).left().padRight(UiTheme.space("sm"));
+            VisTextButton ease = new VisTextButton(text("difficulty_row_easier"));
+            ease.setName("difficulty-row-easier-" + r.id());
+            ease.setDisabled(idx <= 0);
+            ease.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (DifficultyOptions.easeRow(current, r.id())) {
+                        Gdx.app.postRunnable(() -> {
+                            if (!leaving) {
+                                build();
+                            }
+                        });
+                    }
+                }
+            });
+            control.add(ease);
+            row(pane, null, r.name(), control, idx <= 0 ? r.description() + " " + text("difficulty_row_easiest")
+                    : r.description());
+        }
+    }
+
     /** DIFF-01: asks, then lowers the career's difficulty (the floor keeps the easiest level ever played) */
     private void confirmEasier(SaveGame current, Difficulty easier) {
         skin.dialog(UiDialogs.confirm(stage, text("difficulty_make_easier"),
@@ -668,6 +716,24 @@ public class SettingsScreen implements Screen {
                         });
                     }
                 }));
+    }
+
+    /**
+     * W-12: the Living History options (era/livinghistory.json), read only: how fast pressure forms a motion, the vote
+     * margins and how early a law may come. Fixed once the career starts; shown for a Living History career only.
+     */
+    private void livingHistoryRows(Table pane, SaveGame current, String help) {
+        if (WorldOptions.worldMode(current) != com.rndmodgames.futtoboru.system.newgame.WorldMode.LIVING_HISTORY) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData.Constants c = com.rndmodgames.futtoboru.engine.era.Meetings
+                .data().constants();
+        worldRow(pane, text("settings_lh_speed"), LanguageModLoader.format("settings_lh_speed_value", c.streakMonths(),
+                c.streakWindowMonths(), c.streakWindow(), c.boundSeasons()), help);
+        worldRow(pane, text("settings_lh_margins"), LanguageModLoader.format("settings_lh_margins_value",
+                Math.round(c.voteBand() * 100), Math.round(c.narrowly() * 100)), help);
+        worldRow(pane, text("settings_lh_leeway"), LanguageModLoader.format("settings_lh_leeway_value",
+                c.boundSeasons(), c.lawsPerBodyYear()), help);
     }
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
