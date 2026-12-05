@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
 | FIX-FYEAR (D31, found by ROLL-FLOW): CommitteeManager.footballYear turns on 1 April but the rollover is 1 May: April matches count in the next season | WORKSTATION | `ws/FIX-FYEAR` | 2026-12-05 |
-| W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
