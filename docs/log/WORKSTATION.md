@@ -1580,3 +1580,6 @@
 - 2026-12-05 · DONE · GOLD-DATA (R-812, research) · 1888-89 + 1889-90 placeholders 866 -> 0 (5 sourced, 861 labelled generated D65); register 4797 -> 2288 (generated listed apart). R-813 PACK-90 prep folded (FA Cup Q0-Q4 + exemptions sourced, 92 men rated, Irish League 1890-91 record), not promoted.
 - 2026-12-05 · NOTE · Jenkins · VM overloaded ~18:40-18:50 (no HTTP/SSH, recovered alone, OOM guard held); DEV #468 (888729fa) aborted by timeout in engine.team at the same time; engine.team package green locally on develop 9cc2cf96 (27 classes, 160/0): read as the stall, next DEV build confirms.
 - 2026-12-05 · CLAIM · ID-SPACE · free id blocks before PACK-90 (no number moves)
+
+- 2026-12-05 · DONE · CAL-25 · merged (ecs-0.50: 5+ wins 7.8 -> 11.3% (real 11.5), penalties 40 -> 71-73%, bands held by probe; refereeDiscretionShare 0.105; slow CAL-E gate to confirm on Jenkins); STATUS docs conflict merged by hand
+- 2026-12-05 · CLAIM · PASS-WHY · last Season 2.5 card

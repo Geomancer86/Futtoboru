@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 | RAT-E9 (WS ready 5 Dec, D62 §9): division level in ratings from evidence, as an input or pool split; built behind a switch with fixtures, the switch stays off until the 1892-93 pilot review (on research) | BOOK3PRO | `b3/RAT-E9` | 2026-12-05 |
 
@@ -22,7 +21,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Season 2.5 (fixes only, tag `v0.6.2` on 15 Dec):** green streak before the tag = 5 green DEV builds in a row + 3 green Windows soaks (S1, PMs watch).
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| PASS-WHY (R3) | ECS pass completion ~28%: check against the 1888 dribbling game; tune or explain it with a why line in the stats panel | Sonnet | WS engine lock: WS takes it |
 
 **Producer 5 Dec: performance is not a goal** (slow New Game/Continue is fine): no speed or memory-trim lanes; fix only real freezes.
 
