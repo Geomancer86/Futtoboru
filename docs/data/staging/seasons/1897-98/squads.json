@@ -176,7 +176,7 @@
       "james-blessington-1865",
       "john-campbell-1872",
       "george-allan-1865",
-      "alexander-king-1865",
+      "alexander-king-darwen-1871",
       "adam-henderson-1865",
       "hugh-goldie-1865-3",
       "patrick-gilhooly-1865",
@@ -932,9 +932,21 @@
       "alexander-barbour-1862",
       "joe-leeming-1865",
       "george-ross-1865",
-      "jack-pray-1872"
+      "jack-pray-1872",
+      "fred-thompson-1865-3",
+      "tom-pangborn-1865",
+      "billy-barbour-1865",
+      "harry-millar-1873",
+      "joseph-clegg-bury-1869",
+      "james-henderson-1865-2",
+      "william-henry-brimblecombe-1876",
+      "john-cust-1874",
+      "william-garside-1865",
+      "john-louis-berry-1880",
+      "archibald-nicol-1865",
+      "jack-plant-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "darwen",
@@ -942,9 +954,13 @@
     "players": [
       "harry-tyrer-1868",
       "john-leach-1866",
-      "robert-haworth-1879"
+      "robert-haworth-1879",
+      "matt-kingsley-1865",
+      "robert-fish-1871",
+      "billy-joy-1863",
+      "george-barnes-1876"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "everton",
@@ -976,9 +992,11 @@
       "harry-munro-gainsborough-trinity-1865",
       "tom-bayley-1868",
       "walter-wigmore-1865-2",
-      "joe-raby-1873"
+      "joe-raby-1873",
+      "james-bagshaw-1874",
+      "john-webster-gainsborough-trinity-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "grimsby-town",
@@ -987,9 +1005,17 @@
       "walter-whittaker-1878",
       "joe-rogers-1874",
       "billy-lindsay-1865",
-      "stuart-munn-1865"
+      "stuart-munn-1865",
+      "thomas-chapman-1871",
+      "harry-fletcher-1865",
+      "thomas-frith-1870",
+      "edward-goldie-1873",
+      "robert-s-m-gray-1872",
+      "joseph-leaning-1874",
+      "george-mountain-1865",
+      "herve-josse-robinson-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "leicester-fosse",
@@ -998,9 +1024,14 @@
       "george-swift-1870",
       "johnny-mcmillan-1871",
       "harry-bailey-1865",
-      "roddy-mcleod-1865"
+      "roddy-mcleod-1865",
+      "arthur-leonard-bamford-1879",
+      "alfred-ernest-watkins-1878",
+      "billy-dorrell-1865",
+      "aloysius-ball-1873",
+      "alexander-gillies-1875"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "lincoln-city",
@@ -1019,9 +1050,10 @@
       "frank-scott-1876",
       "charlie-bannister-1879",
       "horace-fletcher-1876",
-      "william-wilkinson-lincoln-city-1865"
+      "william-wilkinson-lincoln-city-1865",
+      "hugh-robertson-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "newton-heath",
@@ -1051,9 +1083,15 @@
       "john-murphy-1872",
       "john-brearley-1875",
       "david-calderhead-1864",
-      "tom-boucher-1873"
+      "tom-boucher-1873",
+      "walter-bull-1871",
+      "gordon-coles-grimsby-town-1865",
+      "edgar-sanderson-1874",
+      "thomas-george-prescott-1875",
+      "alfred-burton-carter-1877",
+      "george-lewis-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alec-stewart-1868: infobox: Forest 1893-97, Notts County 1897-98; duplicate of alec-stewart-1865 (same article)",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alec-stewart-1868: infobox: Forest 1893-97, Notts County 1897-98; duplicate of alec-stewart-1865 (same article) R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them).",
     "ground": null,
     "moves": [
       {
@@ -1090,9 +1128,14 @@
       "adam-haywood-1875",
       "frank-mcavoy-1875",
       "fred-davis-1871",
-      "john-anderson-1878"
+      "john-anderson-1878",
+      "fergus-hunt-1876",
+      "alexander-mcconnell-1875",
+      "john-caldwell-1874",
+      "patrick-farrell-1872",
+      "bill-white-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "sheffield-wednesday",
@@ -1102,9 +1145,16 @@
       "archie-brash-1873",
       "bob-ferrier-1874",
       "tommy-crawshaw-1865",
-      "jimmy-massey-1869"
+      "jimmy-massey-1869",
+      "ambrose-langley-1870",
+      "albert-kaye-1872",
+      "jack-earp-1865",
+      "jimmy-jamieson-1865",
+      "harry-brandon-1865",
+      "henry-davis-1873",
+      "james-melia-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "sunderland",
@@ -1113,9 +1163,16 @@
       "billy-dunlop-1865",
       "peter-boyle-1876",
       "philip-bach-1872",
-      "john-brown-1876"
+      "john-brown-1876",
+      "sandy-mcallister-1865",
+      "hugh-wilson-1869",
+      "hugh-morgan-1875",
+      "james-chalmers-1877",
+      "thomas-lee-1876",
+      "tommy-galbraith-1875",
+      "thomas-prince-1879"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "walsall",
@@ -1124,9 +1181,16 @@
       "charles-izon-1870",
       "charlie-aston-1875",
       "jack-aston-1865",
-      "caesar-jenkyns-1866"
+      "caesar-jenkyns-1866",
+      "albert-wilkes-1875",
+      "charles-bunyan-sr-1869",
+      "harry-richard-yates-walsall-1861",
+      "alf-hitch-nottingham-forest-1865",
+      "jack-taggart-1872",
+      "arthur-griffin-1865",
+      "edward-henry-peers-1872"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move.  R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them).",
     "ground": null,
     "moves": [
       {
@@ -1188,17 +1252,23 @@
       "richard-gray-1877",
       "tommy-leigh-1875",
       "harry-ashby-1875",
-      "charlie-satterthwaite-1865-2"
+      "charlie-satterthwaite-1865-2",
+      "fred-waterson-1877",
+      "walter-perry-1865",
+      "william-fisher-1873",
+      "george-goodchild-1875",
+      "micky-noon-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "loughborough",
     "players": [
       "william-smith-1868",
-      "percy-turner-1879"
+      "percy-turner-1879",
+      "horace-pike-1869"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
   },
   {
     "club": "dumbarton",

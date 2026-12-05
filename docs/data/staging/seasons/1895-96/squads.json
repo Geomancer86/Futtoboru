@@ -12,7 +12,7 @@
       "willie-michael-1865",
       "tom-chambers-1865",
       "bob-mclaren-1865",
-      "alexander-king-1865",
+      "alexander-king-darwen-1871",
       "johnny-walker-1865",
       "thomas-keir-1865-2",
       "william-crawford-1865",
@@ -490,7 +490,7 @@
       "harry-bradshaw-1873",
       "ben-bull-1865",
       "thomas-cleghorn-1865",
-      "john-curran-1865",
+      "john-curran-liverpool-1864",
       "billy-dunlop-1865-2",
       "fred-geary-1868",
       "archie-goldie-1865",
@@ -498,7 +498,7 @@
       "johnny-holmes-1865",
       "bill-keech-1865",
       "john-mccartney-1865",
-      "john-mclean-1865",
+      "john-mclean-liverpool-1872",
       "joe-mcque-1873",
       "matthew-mcqueen-1865",
       "malcolm-mcvean-1871",
@@ -886,9 +886,12 @@
       "robert-davies-1876",
       "jim-cassidy-1865",
       "jocky-wright-1865",
-      "john-somerville-1865"
+      "john-somerville-1865",
+      "william-joyce-1877",
+      "robert-neilson-brown-1870",
+      "alexander-patterson-gilligan-1872"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Joyce 1894-1897, R. N. Brown 1895-1902, A. P. Gilligan 1895-1900 at Bolton Wanderers."
   },
   {
     "club": "burnley",
@@ -924,9 +927,13 @@
       "alexander-barbour-1862",
       "fred-nidd-1869",
       "george-ross-1865",
-      "jack-pray-1872"
+      "jack-pray-1872",
+      "harry-millar-1873",
+      "bernard-james-lee-1873",
+      "billy-barbour-1865",
+      "frederick-marginson-collinson-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Millar 1894-1898, B. J. Lee 1894-1896, W. Barbour 1894-1898, F. M. Collinson 1895-1896 at Bury."
   },
   {
     "club": "darwen",
@@ -937,9 +944,11 @@
       "don-lees-1873",
       "harry-tyrer-1868",
       "james-haddow-1872",
-      "john-leach-1866"
+      "john-leach-1866",
+      "michael-mcavoy-1865",
+      "fergus-hunt-darwen-1876"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. don-lees-1873: infobox 1894-95 Lincoln, 1895-96 Darwen (Barnsley St Peter's listed between without years)",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. don-lees-1873: infobox 1894-95 Lincoln, 1895-96 Darwen (Barnsley St Peter's listed between without years) R-766: Wikipedia infobox rows McAvoy 1891-1896 and Hunt 1895-1897 at Darwen.",
     "moves": [
       {
         "person": "don-lees-1873",
@@ -998,9 +1007,11 @@
       "david-skea-1871",
       "harry-bailey-1865",
       "harry-davy-1872",
-      "james-thraves-1869"
+      "james-thraves-1869",
+      "harry-trainer-1865",
+      "william-mcarthur-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Trainer 1895-1897 and McArthur 1894-1896 at Leicester Fosse."
   },
   {
     "club": "lincoln-city",
@@ -1033,9 +1044,12 @@
       "john-mcpherson-1863",
       "albert-carnelly-1865",
       "tom-mcinnes-1873",
-      "fred-forman-1873"
+      "fred-forman-1873",
+      "peter-mccracken-1869",
+      "james-iremonger-1865",
+      "neil-kerr-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows McCracken 1892-1899, Iremonger 1895-1910, Kerr 1895-1896 at Nottingham Forest."
   },
   {
     "club": "notts-county",
@@ -1049,9 +1063,11 @@
       "elijah-allsopp-1865",
       "robert-crone-1870",
       "john-allan-1872",
-      "david-calderhead-1864"
+      "david-calderhead-1864",
+      "neil-mccallum-1868",
+      "walter-bull-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary R-766: Wikipedia infobox rows McCallum 1895-1896 and Bull 1894-1904 at Notts County.",
     "ground": null,
     "moves": [
       {
@@ -1186,9 +1202,10 @@
       "harry-stafford-1869",
       "billy-bennett-1872",
       "owen-jones-1871",
-      "fred-latham-1865"
+      "fred-latham-1865",
+      "arthur-brookfield-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox row Brookfield 1895-1900 Crewe Alexandra."
   },
   {
     "club": "loughborough",
@@ -1213,8 +1230,11 @@
   {
     "club": "rotherham-town",
     "players": [
-      "arthur-mccabe-1865-2"
+      "arthur-mccabe-1865-2",
+      "william-longden-1866",
+      "arthur-wharton-1865",
+      "john-webster-rotherham-town-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox rows Longden 1893-1896, Wharton 1895-1896, Webster 1895-1896 at Rotherham Town."
   }
 ]

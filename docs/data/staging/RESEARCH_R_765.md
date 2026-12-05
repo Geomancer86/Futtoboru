@@ -21,3 +21,13 @@ Checked, not added: Charles Izon (Walsall 1897-???? end unknown), Will Devey (Wa
 Loughborough, Darwen, Barnsley, Luton: the infobox searches (both patterns) return only men already staged or not covering 1898-99; no Wikipedia 1898-99 season article exists for these clubs.
 
 Sites live: en.wikipedia.org API and pages; footballfacts.co.uk (Barnsley and Darwen top scorer cells only; Loughborough 404; Walsall no 1898-99 names); leicestershirefootballarchive.com PDF (Fosse season, surnames for Loughborough); statcity.co.uk (Manchester City line-up only, no opposition); statscrew.com Walsall 1898 roster (empty). Dead list not used.
+
+## Fold (R-765, 2026-12-04)
+- `incoming/R-765/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1898-99/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `glossop-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `loughborough` differs from the top-level record (top-level kept, sources/notes merged)

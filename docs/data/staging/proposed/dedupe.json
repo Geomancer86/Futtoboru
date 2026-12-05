@@ -19788,5 +19788,140 @@
     ],
     "notes": "R-754: two men under one id. thomas-robertson-1865-2 is Tom Robertson, b. 6 Jun 1877, full-back, Stoke 1894-95 and 1897-1900, Liverpool only 1900-02, Southampton 1902-04 (his page). The Liverpool 1897-98/1898-99 and Newton Heath 1903-04 entries are Tommy Robertson, b. 17 Oct 1876, outside left, Liverpool 1898-1902 (signed March 1898, debut April 1898), Manchester United 1903 (his page; the 1898-99 Liverpool season page lists one Robertson, Tommy, MF, Scotland, 33 league apps, 10 goals; the Stoke page lists Tom Robertson FB, 31 apps). He is already staged as tom-robertson-1865 (born 1876-10-17, Hearts and Dundee squads), so no new person is minted; the entries are re-pointed by the incoming squads files of this batch.",
     "applied": true
+  },
+  {
+    "keep": "tom-curry-1894",
+    "drop": "tom-curry-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1894-09-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "robert-stevenson-woolwich-arsenal-1869",
+    "drop": "robert-stevenson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189303041.html",
+      "https://en.wikipedia.org/wiki/Robert_Stevenson_(footballer,_born_1869)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1869-05-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-curran-liverpool-1864",
+    "drop": "john-curran-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189304171.html",
+      "https://en.wikipedia.org/wiki/John_Curran_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1864-03-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alexander-king-darwen-1871",
+    "drop": "alexander-king-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189609051.html",
+      "https://londonhearts.com/scores/games/189610241.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1871-07-27 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-mclean-liverpool-1872",
+    "drop": "john-mclean-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/John_McLean_(footballer,_born_1872)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1872-05-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-hodkinson-1889",
+    "drop": "joe-hodkinson-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-05-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jim-barrett-1907",
+    "drop": "jim-barrett-west-ham-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-WESUN209/y-1925"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1907-01-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "william-brown-1897",
+    "drop": "william-brown-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-05-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "david-hannah-1867",
+    "drop": "david-hannah-liverpool-1867",
+    "confidence": "certain",
+    "notes": "PM 2026-12-04 (R-766 fold): same exact name and the same full printed birth; R-766 minted the -liverpool id because the strict one-staged-man rule saw two ids; the same Wikipedia article ties the man to Liverpool 1894-96.",
+    "applied": true
+  },
+  {
+    "keep": "duncan-mclean-1868",
+    "drop": "duncan-mclean-liverpool-1868",
+    "confidence": "certain",
+    "notes": "PM 2026-12-04 (R-766 fold): same exact name and the same full printed birth; R-766 minted the -liverpool id because the strict one-staged-man rule saw two ids; the same Wikipedia article ties the man to Liverpool 1894-96.",
+    "applied": true
+  },
+  {
+    "keep": "william-joyce-1877",
+    "drop": "william-joyce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312191.html",
+      "https://londonhearts.com/scores/games/190401091.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1877-04-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "hugh-wilson-1869",
+    "drop": "hugh-wilson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/190708171.html",
+      "https://en.wikipedia.org/wiki/Hughie_Wilson"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-03-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-bull-1871",
+    "drop": "walter-bull-notts-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4623",
+      "https://en.wikipedia.org/wiki/Walter_Bull"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1871-12-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

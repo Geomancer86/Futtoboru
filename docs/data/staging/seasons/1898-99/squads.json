@@ -190,7 +190,7 @@
       "james-fisher-1865-2",
       "robert-davidson-1865",
       "bernard-battles-1865",
-      "alexander-king-1865",
+      "alexander-king-darwen-1871",
       "peter-somers-1865",
       "john-divers-1865",
       "harry-marshall-1865",
@@ -746,7 +746,7 @@
       "tom-boucher-1873",
       "harry-fletcher-1865",
       "jack-fraser-1865",
-      "walter-bull-notts-county-1865"
+      "walter-bull-1871"
     ],
     "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4618 https://www.lfchistory.net/games/4623 Ground source: https://en.wikipedia.org/wiki/Notts_County_F.C.",
     "ground": "trent-bridge"
@@ -928,9 +928,10 @@
       "george-mountain-1865",
       "james-cockshutt-1872",
       "tom-stewart-grimsby-town-1865",
-      "tom-pangborn-1865"
+      "tom-pangborn-1865",
+      "thomas-cherry-1873"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Charlie_Richards https://en.wikipedia.org/wiki/Fred_Nidd https://en.wikipedia.org/wiki/Herbert_Chapman https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Wilson_Greenwood R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/James_Cockshutt https://en.wikipedia.org/wiki/Tom_Stewart_(Scottish_footballer) R-510: Tom Pangborn, Wikipedia infobox 1898-1899 Grimsby Town (3 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Tom_Pangborn Ground source: https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)",
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Charlie_Richards https://en.wikipedia.org/wiki/Fred_Nidd https://en.wikipedia.org/wiki/Herbert_Chapman https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Wilson_Greenwood R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/James_Cockshutt https://en.wikipedia.org/wiki/Tom_Stewart_(Scottish_footballer) R-510: Tom Pangborn, Wikipedia infobox 1898-1899 Grimsby Town (3 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Tom_Pangborn Ground source: https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby) R-765: Wikipedia Thomas Cherry, infobox row 1898-1899 Grimsby Town, born 1873.",
     "ground": "abbey-park"
   },
   {
@@ -1051,9 +1052,11 @@
       "alf-dean-1877",
       "tommy-vail-1873",
       "arthur-griffin-1865",
-      "jack-taggart-1872"
+      "jack-taggart-1872",
+      "billy-tennant-1865",
+      "ted-peers-nottingham-forest-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Dean https://en.wikipedia.org/wiki/Caesar_Jenkyns https://en.wikipedia.org/wiki/Jack_Aston R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) https://en.wikipedia.org/wiki/Tommy_Vail Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Dean https://en.wikipedia.org/wiki/Caesar_Jenkyns https://en.wikipedia.org/wiki/Jack_Aston R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) https://en.wikipedia.org/wiki/Tommy_Vail Ground source: https://en.wikipedia.org/wiki/Fellows_Park R-765: Wikipedia Billy Tennant (lead William Tennant, b. 12 July 1865; staged billy-tennant-1865 equal, only staged Billy Tennant; infobox row 1898-1901 Walsall, 100 apps) and Ted Peers (lead Edward Henry Peers; infobox row 1896-1899 Walsall; staged ted-peers-nottingham-forest-1865 is the only staged Ted Peers, Forest 1899-1901 ties; page prints two births, 19 March 1872 and 26 April 1873, so no birth correction written).",
     "ground": "fellows-park-walsall"
   },
   {
@@ -1097,9 +1100,11 @@
       "james-tebbs-1878",
       "horace-pike-1869",
       "john-nichols-loughborough-1865",
-      "maurice-parry-1865"
+      "maurice-parry-1865",
+      "bill-keech-1872",
+      "albert-mumford-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer) R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C.",
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer) R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C. R-765: Wikipedia Bill Keech (lead William Keech, b. 30 April 1872; infobox row 1899 Loughborough on loan, 13 apps, 6 goals, from Leicester Fosse 1898-1899; staged bill-keech-1872 equal, only live staged Bill Keech) and the Leicester Fosse 1898-99 season history at leicestershirefootballarchive.com (1898-99-FL-Second-Division.pdf: 'Fosse loanees (Parry and Keech)' to Loughborough, April 1899; 'Luffs keeper Albert Mumford ... signed from Sheffield Wednesday in 1896', so the core Sheffield Wednesday man albert-mumford-1865, the only Albert Mumford, is tied by club and year).",
     "ground": "athletic-ground-loughborough"
   },
   {
@@ -1113,9 +1118,10 @@
       "joe-lumsden-1865",
       "willie-orr-1875",
       "jack-pryce-1874",
-      "bobby-colvin-1865"
+      "bobby-colvin-1865",
+      "bob-donaldson-1868"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Colville https://en.wikipedia.org/wiki/James_McEwen_(footballer) https://en.wikipedia.org/wiki/Ted_Killean https://en.wikipedia.org/wiki/Thomas_Bartley_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Bobby_Colvin https://en.wikipedia.org/wiki/Jack_Pryce https://en.wikipedia.org/wiki/Joe_Lumsden https://en.wikipedia.org/wiki/Thomas_Clifford_(footballer) https://en.wikipedia.org/wiki/Willie_Orr_(footballer,_born_1875) Ground source: https://en.wikipedia.org/wiki/North_Road_(Glossop)",
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Colville https://en.wikipedia.org/wiki/James_McEwen_(footballer) https://en.wikipedia.org/wiki/Ted_Killean https://en.wikipedia.org/wiki/Thomas_Bartley_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Bobby_Colvin https://en.wikipedia.org/wiki/Jack_Pryce https://en.wikipedia.org/wiki/Joe_Lumsden https://en.wikipedia.org/wiki/Thomas_Clifford_(footballer) https://en.wikipedia.org/wiki/Willie_Orr_(footballer,_born_1875) Ground source: https://en.wikipedia.org/wiki/North_Road_(Glossop) R-765: Wikipedia Bob Donaldson (lead Robert Donaldson, b. 27 August 1868; staged bob-donaldson-1868 equal, only staged Bob Donaldson; infobox row 1898-1899 Glossop North End, 32 apps, 18 goals) and Willie Mercer (row 1898 Glossop, 2 League apps). PM: Willie Mercer dropped (his Glossop row prints only \"1898\", which does not fix the season).",
     "ground": "north-road-glossop"
   }
 ]

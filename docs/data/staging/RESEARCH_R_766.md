@@ -17,3 +17,26 @@ Checked, not added: Duncan McNicol, Tom Lonie (Darwen `1894`), Hope Robertson (W
 Stoke note: arthur-brookfield-1865 is staged at Stoke 1895-96 but the page prints Stoke 1894-95, Crewe 1895-1900.
 
 Sites live: en.wikipedia.org API (CirrusSearch, section 0). Not tried (time) or not needed: club history sites. Dead list not used.
+
+## Fold (R-766, 2026-12-04)
+- `incoming/R-766/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 0 new, 0 identical, 7 differing, 7 squads unioned
+- `seasons/1895-96/squads.json`: 0 new, 0 identical, 8 differing, 8 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1894-95/squads.json: `rotherham-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `rotherham-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)

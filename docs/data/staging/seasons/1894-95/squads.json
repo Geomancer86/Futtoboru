@@ -556,9 +556,11 @@
       "john-mcpherson-1863",
       "albert-carnelly-1865",
       "tom-mcinnes-1873",
-      "fred-forman-1873"
+      "fred-forman-1873",
+      "peter-mccracken-1869",
+      "neil-mccallum-1868"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XI v Everton 17 Sep 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. fred-forman-1873: text: in 1894",
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XI v Everton 17 Sep 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. fred-forman-1873: text: in 1894 R-766: Wikipedia infobox rows McCracken 1892-1899 and McCallum 1892-1895 at Nottingham Forest.",
     "moves": [
       {
         "person": "fred-forman-1873",
@@ -741,9 +743,12 @@
       "tommy-hands-1870",
       "fred-wheldon-1869",
       "billy-ollis-1871",
-      "frank-mobley-1865"
+      "frank-mobley-1865",
+      "alex-leake-1871",
+      "arthur-littleford-1868",
+      "bill-lewis-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Small Heath XIs v Everton 6 Sep and 5 Nov 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Birmingham City list: Jenkyns, Devey 1888-95, Hallam 1890-95, Walton 1889-1902, Hands/Wheldon 1890-96, Ollis 1891-96, Mobley 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Small Heath XIs v Everton 6 Sep and 5 Nov 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Birmingham City list: Jenkyns, Devey 1888-95, Hallam 1890-95, Walton 1889-1902, Hands/Wheldon 1890-96, Ollis 1891-96, Mobley 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html R-766: Wikipedia infobox rows Leake 1894-1902, Littleford 1893-1895, W. J. Lewis 1894-1896 at Small Heath."
   },
   {
     "club": "liverpool",
@@ -753,9 +758,18 @@
       "john-mccartney-1865",
       "matthew-mcqueen-1865",
       "malcolm-mcvean-1871",
-      "harry-bradshaw-1873"
+      "harry-bradshaw-1873",
+      "andrew-hannah-1864",
+      "john-drummond-1865",
+      "neil-kerr-1871",
+      "david-hannah-1867",
+      "john-curran-liverpool-1864",
+      "hugh-henderson-liverpool-1865",
+      "james-cameron-liverpool-1868",
+      "duncan-mclean-1868",
+      "john-mclean-liverpool-1872"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Liverpool XIs v Everton 15 Oct, 19 Nov, 27 Dec 1894, 9 Mar, 15 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Liverpool list: McQue, McCartney 1892-98, McQueen, McVean 1892-97, Bradshaw 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Liverpool XIs v Everton 15 Oct, 19 Nov, 27 Dec 1894, 9 Mar, 15 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Liverpool list: McQue, McCartney 1892-98, McQueen, McVean 1892-97, Bradshaw 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html R-766: Wikipedia infobox rows at Liverpool: A. Hannah 1892-95, Drummond 1894-95, Kerr 1894-95, D. Hannah 1894-97, Curran 1894-95, Henderson 1894-95, Cameron 1894-95, D. McLean 1892-95, J. McLean 1894-97."
   },
   {
     "club": "bury",
@@ -1048,9 +1062,10 @@
       "alex-paton-1865",
       "jimmy-mcgeachan-1871",
       "jim-cassidy-1865",
-      "john-somerville-1865"
+      "john-somerville-1865",
+      "william-joyce-1877"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers."
   },
   {
     "club": "darwen",
@@ -1059,9 +1074,12 @@
       "william-townley-1866",
       "allan-maxwell-1870",
       "james-haddow-1872",
-      "john-leach-1866"
+      "john-leach-1866",
+      "michael-mcavoy-1865",
+      "james-orr-1871",
+      "alexander-king-darwen-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-townley-1866: infobox boundary",
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-townley-1866: infobox boundary R-766: Wikipedia infobox rows McAvoy 1891-1896, Orr 1892-1895, King 1894-1895 at Darwen.",
     "moves": [
       {
         "person": "william-townley-1866",
@@ -1188,9 +1206,11 @@
       "fred-davis-1871",
       "george-groves-1868",
       "henry-boyd-1868",
-      "robert-buchanan-1867"
+      "robert-buchanan-1867",
+      "james-boyle-1865",
+      "robert-stevenson-woolwich-arsenal-1869"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox rows Boyle 1893-1897 and Stevenson 1894-1895 at Woolwich Arsenal."
   },
   {
     "club": "walsall",
@@ -1267,8 +1287,9 @@
       "billy-croxon-1865",
       "edward-cross-rotherham-town-1865",
       "william-wilkinson-rotherham-town-1865",
-      "will-lilley-rotherham-town-1865"
+      "will-lilley-rotherham-town-1865",
+      "william-longden-1866"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox row Billy Longden (lead William Longden) 1893-1896 Rotherham Town."
   }
 ]
