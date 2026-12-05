@@ -14,3 +14,13 @@ Sources read: RSSSF tablesu/uruhist.html (tables 1931-1935), RSSSF uru32..uru35.
 
 ## Not found / next
 Dates for 1932 rounds 2-27 and 1933-35 (club pages, es Wikipedia season pages for 1932-35 if they have grids); a 1931 grid; the missing 1934 round 19 away club; Misiones, Olimpia, Capurro 1931 rows; why the 1932-34 tables differ from the rows.
+
+## Fold (R-848, 2026-12-05)
+- `incoming/R-848/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

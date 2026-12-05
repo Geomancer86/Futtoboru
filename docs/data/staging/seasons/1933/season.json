@@ -1,11 +1,11 @@
 {
-  "id": "1935",
-  "name": "1935 Season",
-  "description": "Staged pack for the 1935 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
-  "start": "1935-01-01T04:00:00",
+  "id": "1933",
+  "name": "1933 Season",
+  "description": "Staged pack for the 1933 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1933-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru35.html"
+    "https://www.rsssf.org/tablesu/uru33.html"
   ],
   "countries": [
     "uruguay"
@@ -19,47 +19,47 @@
           "onOrAfter": "04-02",
           "weekday": "sunday",
           "confidence": "placeholder",
-          "source": "https://www.rsssf.org/tablesu/uru35.html",
+          "source": "https://www.rsssf.org/tablesu/uru33.html",
           "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
         },
         "closes": {
           "onOrBefore": "12-31",
           "weekday": "sunday",
           "confidence": "placeholder",
-          "source": "https://www.rsssf.org/tablesu/uru35.html",
+          "source": "https://www.rsssf.org/tablesu/uru33.html",
           "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
         },
         "sources": [
           "https://www.rsssf.org/tablesu/uruhist.html",
-          "https://www.rsssf.org/tablesu/uru35.html"
+          "https://www.rsssf.org/tablesu/uru33.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
-      "notes": "Calendar-year season: label = start year 1935, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label = start year 1933, every month in the start year (inverted)."
     }
   ],
   "editions": [
     {
-      "id": "uruguayan-primera-division-1935",
+      "id": "uruguayan-primera-division-1933",
       "competition": "uruguayan-primera-division",
-      "name": "1935 Uruguayan Primera Division",
+      "name": "1933 Uruguayan Primera Division",
       "participants": [
-        "curcc",
         "nacional-uruguay",
-        "montevideo-wanderers-uruguay",
+        "curcc",
         "rampla-juniors-montevideo",
+        "montevideo-wanderers-uruguay",
         "defensor-montevideo",
-        "ca-river-plate-montevideo",
         "sud-america-montevideo",
-        "central-football-club-montevideo",
+        "ca-river-plate-montevideo",
         "racing-club-montevideo",
+        "central-football-club-montevideo",
         "bella-vista-montevideo"
       ],
       "sources": [
         "https://www.rsssf.org/tablesu/uruhist.html",
-        "https://www.rsssf.org/tablesu/uru35.html"
+        "https://www.rsssf.org/tablesu/uru33.html"
       ],
-      "notes": "Ten clubs, 18 rounds (90 matches, 274 goals), Penarol champions, no promotion or relegation. All 90 matches staged, undated (RSSSF uru35); the table is reproduced exactly."
+      "notes": "Ten clubs, 27 rounds (135 matches, 399 goals), Nacional and Penarol level on 46 points; Nacional won the playoff (0-0, 0-0, 3-2; May to November 1934, results_1933_uruguay_playoff.csv); no promotion or relegation. All 135 matches staged, undated (RSSSF uru33)."
     }
   ]
 }

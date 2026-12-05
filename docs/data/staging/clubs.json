@@ -84509,5 +84509,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
     ],
     "notes": "R-845: printed \"Panamá\", runner-up 1929 and 1930. Probably panama-sporting-guayaquil but the page prints no link: NOT merged."
+  },
+  {
+    "id": "ca-river-plate-montevideo",
+    "name": "River Plate",
+    "fullName": "Club Atletico River Plate (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru32.html"
+    ],
+    "notes": "R-848: RSSSF 1932 'Capurro and Olimpia merged into CA River Plate' (11 May 1932); in the 1932 Primera 6th of 10. A separate record from river-plate-fc-montevideo (the 1898 club in the 1908-1916 tables): no merge decided on the name. capurro-montevideo and olimpia-montevideo stay as they are. Founding data not read."
   }
 ]

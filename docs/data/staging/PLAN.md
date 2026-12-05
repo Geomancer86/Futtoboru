@@ -796,5 +796,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-845 | Peru, Bolivia, Ecuador, Colombia, Venezuela 1921-1930 league seasons | merged (research) | Peru 1921, 1926-1930 (1922-25 none; tables only), Bolivia 1922-25 + 1927-30 (champion/runner-up), Venezuela 1922-30 and Ecuador/Guayaquil 1923-30 (top places only); no Colombian regional champion printed; 37 new clubs, merge candidates listed |
 | R-846 | Mexico 1920-21..1929-30 | merged (research) | Mexico 1920-21..1929-30 (RSSSF; 1920-22 Liga Mexicana + Liga Nacional (competition liga-nacional-de-football-association-mexico), both annulled at the 1922 merger; from 1922-23 campeonato-de-primera-fuerza-mexico; 4 seasons exact); 7 new clubs |
 | R-847 | Argentina 1929-1930 | running | `ws/R-R-847` 2026-12-05 |
-| R-848 | Uruguay 1931-1935 (professional era from 1932) | running | `ws/R-R-848` 2026-12-05 |
+| R-848 | Uruguay 1931-1935 (professional era from 1932) | merged (research) | Uruguay 1931 (Penarol-only rows) + 1932-1935 professional league full seasons (RSSSF round lists; 1935 exact, 1932-34 small differences; 1934 one row with no printed opponent left out = 134/135); 1933 Nacional-Penarol playoff; ca-river-plate-montevideo (1932 merger) kept apart from river-plate-fc-montevideo |
 | R-849 | Rio + Sao Paulo 1931-1935 | running | `ws/R-R-849` 2026-12-05 |
+| R-850 | Argentina 1931-1935 (professional Liga Argentina + amateur AAAF split) | running | `ws/R-R-850` 2026-12-05 |
