@@ -1615,3 +1615,5 @@
 - 2026-12-05 · DONE · RULE-91 · merged (G3 1891-92 50->100%: League levy Sep 1891 era.levy player+AI, majority ruling text Feb 1892, cup finals re-kinded; CODE_GUIDE day-loop conflict with VOTE-91 resolved, DayOrder/Rule91/PenaltyVote/EraCodedFlag green on merged tree)
 
 - 2026-12-05 · DONE · SCOT-PRO · merged (Scotch professors lever player + AI, SFA ban, counter-offers, 1893 legalisation event to core; numbers D30) · CLAIM · SCOT-PRO2 (pointer to the lever from Candidates/inbox + paper line for AI-AI lures)
+
+- 2026-12-05 · DONE · SCOT-PRO2 · merged (pointer letter + Candidates hint + paper lines; limit: quiet close-season weeks print no paper)
