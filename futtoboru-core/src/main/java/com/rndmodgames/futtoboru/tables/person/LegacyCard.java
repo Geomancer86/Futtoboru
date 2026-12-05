@@ -31,7 +31,13 @@ public final class LegacyCard {
     /** "1889-90: won the League with Preston North End" */
     static String honourLine(Honours.Honour h) {
         String club = h.club().isEmpty() ? PersonDisplay.unknown() : h.club();
-        return LanguageModLoader.format("legacy_honour_" + h.kind(), Season.label(h.year()), club);
+        String key = switch (h.kind()) {
+            case Honours.TITLE -> "legacy_honour_title";
+            case Honours.CUP -> "legacy_honour_cup";
+            case Honours.PROMOTION -> "legacy_honour_promotion";
+            default -> "legacy_honour_testimonial";
+        };
+        return LanguageModLoader.format(key, Season.label(h.year()), club);
     }
 
     /** "Harry Jones, 9 seasons at Preston North End (1888-89 to now)" */

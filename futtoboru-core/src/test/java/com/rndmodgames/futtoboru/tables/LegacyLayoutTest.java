@@ -39,6 +39,9 @@ class LegacyLayoutTest extends ScreenHarness {
         save.setGameDate(LocalDateTime.of(1892, 12, 1, 12, 0));
         mine = save.getCurrentClub();
         assertNotNull(mine);
+        assertNotNull(mine.getCommittee());
+        mine.getCommittee().setSeasonYear(1892);
+        mine.getCommittee().setTargetPosition(6);
     }
 
     private void legacy(Person me) {
@@ -88,7 +91,7 @@ class LegacyLayoutTest extends ScreenHarness {
                 assertFits(stage, screen, where);
                 assertEveryButtonListens(screen, where);
                 String shown = text(screen);
-                assertTrue(shown.contains(LanguageModLoader.getValue("legacy_honours")), where);
+                assertTrue(shown.contains(LanguageModLoader.getValue("legacy_honours")), where + shown);
                 assertTrue(shown.contains(LanguageModLoader.format("legacy_honours_total", "1", "1", "1")), where);
                 assertTrue(shown.contains(LanguageModLoader.format("legacy_longest_at", mine.getName())), where);
                 assertFalse(shown.contains("legacy_"), where + ": no raw key");
