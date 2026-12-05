@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1911-05-07,paysandu-cricket-club,fluminense-football-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-05-14,botafogo-football-club,rio-cricket-and-athletic-association,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table
+1911-05-28,rio-cricket-and-athletic-association,america-football-club-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-06-04,paysandu-cricket-club,botafogo-football-club,0,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table
+1911-06-11,rio-cricket-and-athletic-association,fluminense-football-club,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-06-25,botafogo-football-club,america-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; abandoned or interrupted, printed score 1-1, no goals recorded; interrupted after a fight between players; Botafogo later withdrew; Botafogo results disregarded in the printed table"
+1911-07-02,paysandu-cricket-club,america-football-club-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-07-09,fluminense-football-club,america-football-club-rio,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-07-23,rio-cricket-and-athletic-association,paysandu-cricket-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-08-27,america-football-club-rio,rio-cricket-and-athletic-association,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-09-03,fluminense-football-club,paysandu-cricket-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-09-10,fluminense-football-club,rio-cricket-and-athletic-association,5,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-09-24,america-football-club-rio,paysandu-cricket-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911-10-01,america-football-club-rio,fluminense-football-club,0,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; title match, listed in the table of matches as America 0 x 2 Fluminense and separately as Fluminense 2 x 0 America (home side conflict kept); goals Gallo 74, Ernesto Paranhos 76"
+1911-10-22,paysandu-cricket-club,rio-cricket-and-athletic-association,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
