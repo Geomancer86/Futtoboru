@@ -28,7 +28,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-| FIX-DIV3: Second/Third Division promotion and relegation from 1920-21 (Third champions up, Second bottom two down, section by geography, Second re-election off), league levels from data for new leagues; era law dates aligned to opening day (1920 throw-in, 1924 corner) | WORKSTATION | `ws/FIX-DIV3` | 2026-12-05 |
+| FOUND-DIV3: a career reaching 1920 founds the Third Division (Southern League First Division clubs) and in 1921 the Third North; founders' squads by generated fill; no double founding in 1925-26 starts | WORKSTATION | `ws/FOUND-DIV3` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
