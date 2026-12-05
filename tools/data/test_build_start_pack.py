@@ -99,6 +99,39 @@ def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_hist
         assert all(r.get("date") for r in results), s
 
 
+def test_the_1905_pack_starts_with_two_divisions_of_twenty_and_1899_1905_as_history():
+    """PACK-05: season-1905-06 holds 20 + 20 League clubs that each field eleven, and 1899-1900..1904-05 as history
+    (season, history, real results with every played match dated)."""
+    pack = validate.DEFAULT_ROOT / "season-1905-06"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1905-06"]
+    assert manifest["seasons"] == ["1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05", "1905-06"]
+    rec = json.loads((pack / "seasons/1905-06/season.json").read_text(encoding="utf-8"))
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+    assert sizes["football-league"] == 20 and sizes["football-league-second"] == 20
+    squads = json.loads((pack / "seasons/1905-06/squads.json").read_text(encoding="utf-8"))
+    on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
+    assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
+    for s in manifest["seasons"]:
+        results = json.loads((pack / f"seasons/{s}/results.json").read_text(encoding="utf-8"))
+        assert {r["edition"] for r in results} >= {f"football-league-{s}", f"football-league-second-{s}"}, s
+        assert all(r.get("date") for r in results), s
+
+
+def test_date_placeholders_take_the_earliest_saturday_neither_club_plays():
+    """PACK-05: PACK-92b's rule, in file order; a match dated here counts for the next one."""
+    import date_placeholders as dp
+    rows = [{"date": "1900-09-01", "home_id": "a", "away_id": "b", "home_goals": "1", "away_goals": "0", "source": "S"},
+            {"date": "", "home_id": "a", "away_id": "c", "home_goals": "2", "away_goals": "2", "source": "S"},
+            {"date": "", "home_id": "c", "away_id": "d", "home_goals": "0", "away_goals": "1", "source": "S"},
+            {"date": "", "home_id": "e", "away_id": "f", "home_goals": "", "away_goals": "", "source": "S"}]
+    assert dp.place(rows, "1900-01") == 2
+    assert rows[1]["date"] == "1900-09-08"  # a plays on the 1st
+    assert rows[2]["date"] == "1900-09-01"  # c is free on the 1st
+    assert rows[3]["date"] == ""  # not played: no day
+    assert "date:PLACEHOLDER" in rows[1]["source"]
+
+
 def test_start_squads_meet_the_band_minimum_and_balances_cover_the_close_season():
     """START-89b: League clubs at the band's minimumSquad (16), the others at theirs, a balance that keeps a club out
     of the red to September, and a seeded free-agent list of generated men."""

@@ -1,0 +1,133 @@
+{
+  "id": "1903-04",
+  "name": "1903-04 Season",
+  "description": "The 1903-04 season, history for a career that starts in 1905-06 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1903-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League",
+    "https://en.wikipedia.org/wiki/1903%E2%80%9304_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1903-04",
+      "competition": "football-league",
+      "name": "1903-04 Football League First Division",
+      "participants": [
+        "sheffield-wednesday",
+        "ardwick",
+        "everton",
+        "newcastle-united",
+        "aston-villa",
+        "sunderland",
+        "sheffield-united",
+        "wolverhampton-wanderers",
+        "nottingham-forest",
+        "middlesbrough",
+        "small-heath",
+        "bury",
+        "notts-county",
+        "derby-county",
+        "blackburn-rovers",
+        "stoke",
+        "liverpool",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1903-04",
+      "competition": "football-league-second",
+      "name": "1903-04 Football League Second Division",
+      "participants": [
+        "preston-north-end",
+        "royal-arsenal",
+        "newton-heath",
+        "bristol-city",
+        "burnley",
+        "grimsby-town",
+        "bolton-wanderers",
+        "barnsley",
+        "gainsborough-trinity",
+        "bradford-city",
+        "chesterfield-town",
+        "lincoln-city",
+        "burslem-port-vale",
+        "burton-united",
+        "blackpool",
+        "stockport-county",
+        "glossop-north-end",
+        "leicester-fosse"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Manchester United is staged as `newton-heath` (renamed 1902), Glossop `glossop-north-end`, Woolwich Arsenal `royal-arsenal`, Chesterfield Town `chesterfield-town`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1903-04",
+      "competition": "fa-cup",
+      "name": "1903-04 FA Cup",
+      "participants": [
+        "bristol-city",
+        "sheffield-united",
+        "bury",
+        "newcastle-united",
+        "preston-north-end",
+        "grimsby-town",
+        "southampton",
+        "burslem-port-vale",
+        "stoke",
+        "aston-villa",
+        "reading",
+        "bolton-wanderers",
+        "notts-county",
+        "newton-heath",
+        "blackburn-rovers",
+        "liverpool",
+        "west-bromwich-albion",
+        "nottingham-forest",
+        "everton",
+        "tottenham-hotspur",
+        "stockton",
+        "wolverhampton-wanderers",
+        "royal-arsenal",
+        "fulham",
+        "ardwick",
+        "sunderland",
+        "portsmouth",
+        "derby-county",
+        "plymouth-argyle",
+        "sheffield-wednesday",
+        "millwall-athletic",
+        "middlesbrough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1903%E2%80%9304_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 5,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Round 1 proper: 22 exempt clubs: 17 of the 18 First Division clubs (the page does not name them), Bolton Wanderers of the Second Division and Southampton, Portsmouth, Millwall Athletic and Tottenham Hotspur (non-league / Southern League); with the ten intermediate-round winners they made 32. The previous-run round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1903%E2%80%9304_FA_Cup"
+        ],
+        "notes": "Calendar printed on the Wikipedia page: extra preliminary round Sat 1903-09-12, preliminary round 09-19, qualifying rounds 4 Oct, 17 Oct, 31 Oct, 14 Nov, 28 Nov (five), intermediate round Sat 1903-12-12 (replays 16 and 21 Dec, 11 Jan 1904), R1 proper Sat 1904-02-06 (replays 10 and 13 Feb), R2 02-20 (replays 24 and 29 Feb; Tottenham v Aston Villa abandoned and ordered replayed at Villa Park, 25 Feb), R3 03-05 (replay 03-09), SF 03-19 (no replays), F 04-23."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17)."
+    }
+  ]
+}

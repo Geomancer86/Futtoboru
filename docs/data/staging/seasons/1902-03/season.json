@@ -106,7 +106,17 @@
         "glossop-north-end",
         "stoke",
         "newton-heath",
-        "liverpool"
+        "liverpool",
+        "middlesbrough",
+        "burnley",
+        "west-ham-united",
+        "kidderminster-harriers",
+        "bishop-auckland",
+        "swindon-town",
+        "brentford",
+        "bristol-rovers",
+        "new-brompton",
+        "burton-united"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup"
@@ -127,7 +137,7 @@
         ],
         "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1902-09-20, qualifying rounds 4 Oct, 18 Oct, 1 Nov, 15 Nov, 29 Nov (five), intermediate round Sat 1902-12-13 (replays 17, 18 and 22 Dec), R1 proper Sat 1903-02-07 (replays 11, 12 and 16 Feb), R2 02-21 (replay 02-26), R3 03-07 (no replays), SF 03-21, F 04-18."
       },
-      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17). PACK-05: middlesbrough, burnley, west-ham-united, kidderminster-harriers, bishop-auckland, swindon-town, brentford, bristol-rovers, new-brompton, burton-united added to the participants: they play in the proper rounds of the results (docs/data/facup_1902-03.csv)."
     }
   ],
   "calendar": {

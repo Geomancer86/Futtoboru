@@ -51,7 +51,7 @@ LABELS = {
 }
 # D65: at L1/L2 these conditions count a value as met when it is sourced OR generated (labelled `generated`, see gen_fill.py:
 # `generated: true` on the person, a rating source starting `generated`); at L3 only sourced values count.
-GEN_KEYS = ("G1.men11", "G1.capacity", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings", "G2.positions", "G2.economy")
+GEN_KEYS = ("G1.men11", "G1.grounds", "G1.capacity", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings", "G2.positions", "G2.economy")
 GEN_LEVELS = ("L1", "L2")
 ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
 ECONOMY_GEN_NAMES = {0: "inherit", 1: "filled"}  # D67: sourced, rule-in-force, inherit-sourced or generated
@@ -164,7 +164,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     gh_rows = [r for f in sorted(proposed.glob("ground_history_*.json")) for r in _rows(f) if isinstance(r, dict)]
     gh = {r.get("ground") for r in gh_rows if r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
     gids = {c: (by_club.get(c) or {}).get("ground") for c in members}
-    has_ground = sum(1 for g in gids.values() if g and g in grounds)
+    gen_ground = {c for c in members if gen_fill.ground_generated(by_club.get(c) or {})}  # GEN-GROUNDS: carried forward
+    has_ground_gen = sum(1 for g in gids.values() if g and g in grounds)
+    has_ground = sum(1 for c, g in gids.items() if g and g in grounds and c not in gen_ground)
     has_cap = sum(1 for g in gids.values()
                   if g and (isinstance((grounds.get(g) or {}).get("capacity"), (int, float)) or g in gh))
 
@@ -198,7 +200,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     sizes = [s for _c, _n, s in rep["squads"]]
     gen = {
         "G1.men11": _pct(sum(1 for sz in sizes if sz + gen_fill.topup_count(sz) >= gen_fill.MEN_TARGET), len(sizes)),
-        "G1.capacity": _pct(has_cap_gen, clubs_n),
+        "G1.grounds": _pct(has_ground_gen, clubs_n), "G1.capacity": _pct(has_cap_gen, clubs_n),
         "G2.economy": 1 if econ_gen else 0,
         "G2.sourced": _pct(len(known), n),
         "G2.placeholder": _pct(sum(1 for p in known if is_placeholder(p) and not gen_fill.is_generated(p)
@@ -223,7 +225,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
         "_gen": gen,
         "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ, "economy_filled": econ_gen,
-                    "capacity_generated_by": cap_basis},
+                    "capacity_generated_by": cap_basis, "grounds_generated": sorted(gen_ground)},
     }
 
 

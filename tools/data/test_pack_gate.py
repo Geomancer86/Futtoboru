@@ -260,3 +260,31 @@ def test_economy_filled_counts_at_l2_not_l3(tmp_path):
     _econ_status(staging, prizeMoneyPence="inherited")  # plain inherited is not enough at L2
     by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
     assert by["G2.economy"]["generated"] == 0 and by["G2.economy"]["pass"]["L2"] is False
+
+
+def test_generated_ground_carried_forward_and_counted_as_generated(tmp_path):
+    """GEN-GROUNDS: a member club with no ground takes its last printed ground, labelled; the sourced share stays low."""
+    import fill_grounds
+    staging, core_root = _fixture(tmp_path)
+    prior = {"1891-92": [{"club": "blackburn-rovers", "ground": "ewood", "players": []}],
+             "1892-93": [{"club": "blackburn-rovers", "players": []}]}
+    assert pack_gate.gen_fill.carried_ground("blackburn-rovers", "1892-93", prior) == ("ewood", "1891-92")
+    assert pack_gate.gen_fill.carried_ground("nobody", "1892-93", prior) is None
+    side = [{"club": "x", "ground": "g", "seasons": ["1893-94"]}]
+    assert pack_gate.gen_fill.carried_ground("x", "1894-95", {}, side) == ("g", "1893-94")
+    assert pack_gate.gen_fill.carried_ground("x", "1892-93", {}, side) is None
+    sq = staging / "seasons" / SEASON / "squads.json"
+    rows = json.loads(sq.read_text(encoding="utf-8"))
+    rows[0].pop("ground")
+    sq.write_text(json.dumps(rows), encoding="utf-8")
+    _w(staging / "seasons" / "1891-92" / "squads.json", [{"club": "blackburn-rovers", "ground": "ewood", "players": []}])
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G1.grounds"] == 0.0 and m["_gen"]["G1.grounds"] == 0.0
+    assert fill_grounds.fill(SEASON, staging, core_root, write=True) == [("blackburn-rovers", "ewood", "1891-92")]
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G1.grounds"] == 0.0 and m["_gen"]["G1.grounds"] == 100.0
+    assert m["_detail"]["grounds_generated"] == ["blackburn-rovers"]
+    assert fill_grounds.fill(SEASON, staging, core_root, write=True) == []  # idempotent
+    later = {"1902-03": [{"club": "y", "ground": "stj"}]}  # no earlier ground: the nearest later one is carried back
+    assert pack_gate.gen_fill.carried_ground("y", "1901-02", later) == ("stj", "1902-03")
+    assert "carried back" in pack_gate.gen_fill.ground_note("1902-03", "1901-02")

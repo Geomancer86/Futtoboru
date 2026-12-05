@@ -1,0 +1,558 @@
+[
+  {
+    "id": "1-fc-pforzheim",
+    "name": "1. FC Pforzheim",
+    "fullName": "1. Fußball-Club Pforzheim",
+    "founded": 1896,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Pforzheim",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
+    ],
+    "notes": "Founded 5 May 1896 in Pforzheim. Southern German champion 1906 (beat Karlsruher FV), then beat Cologne FC 99 4-2 and Berlin TuFC Union 4-0 to reach the 1906 final, lost 1-2 to VfB Leipzig at Nuremberg (27 May 1906; Stöhr 26 min). Home later the Stadion im Brötzinger Tal (10,000). Dissolved 30 June 2010 into 1. CfR Pforzheim."
+  },
+  {
+    "id": "aberdeen",
+    "name": "Aberdeen",
+    "fullName": "Aberdeen Football Club",
+    "founded": 1903,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+      "https://en.wikipedia.org/wiki/Pittodrie_Stadium",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_One"
+    ],
+    "notes": "R-66: formed 14 April 1903 by the merger of Aberdeen (1881), Victoria United and Orion. Pittodrie (first used by the old Aberdeen in 1899; first match of the new club 15 Aug 1903, 1-1 v Stenhousemuir, about 8,000), rented until bought in 1920. First season 1903-04: Aberdeenshire Cup, third in the Northern League; elected to Division Two for 1904, then to the enlarged First Division. 1903-04 white shirts; black and gold stripes from 1904-05 (The Wasps, The Black and Golds; The Dons by 1913). The 5 May 1902 match staged under this id is the old Aberdeen FC (1881), the club the merger continued. | R-77: Pittodrie first opened 2 September 1899 (7-1 v Dumbarton, per the Pittodrie page); the merger date differs: the Pittodrie page says 18 April 1903, the staged 14 April stays. Elected to Division Two in 1904 in place of Ayr Parkhouse (ayr-parkhouse); promoted for 1905-06; second in Division One 1910-11 (48 points, four behind Rangers). Ground pittodrie."
+  },
+  {
+    "id": "airdrieonians",
+    "name": "Airdrieonians",
+    "fullName": "Airdrieonians Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Football_League"
+    ],
+    "notes": "R-64: Founded 1878 in Airdrie as Excelsior, renamed Airdrieonians in 1881; Broomfield Park opened 1892; elected to the Scottish League in 1894 (Division Two 1894-95: 18 games, 8 won, 68-45, 18 points, 6th equal; beat Dundee Wanderers 15-1 on 1 December 1894, still the League's record win). Went out of business 1 May 2002; the modern Airdrieonians is the renamed Airdrie United, a different club."
+  },
+  {
+    "id": "barrow",
+    "name": "Barrow",
+    "founded": 1901,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "R-104: founded 16 July 1901 at the old Drill Hall (later the Palais) on the Strand, Barrow-in-Furness. Strawberry Ground, Ainslie Street (Sep 1904), Little Park in Roose (Mar 1905), Holker Street from 1909 (opening match a 5-2 win over Eccles Borough; the site was a rubbish dump and former home of Hindpool Athletic). Lancashire Combination Division Two 1903, Division One 1908, champions 1920-21, then a founder member of the Third Division North in 1921. 15th in 1921-22 (14-5-19, 42-54, 33), 18th in 1922-23 (30)."
+  },
+  {
+    "id": "bishop-auckland",
+    "name": "Bishop Auckland",
+    "fullName": "Bishop Auckland Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Founded 1886 as Auckland Town after a breakaway; The Two Blues. Northern League founder 1889-90 (8th as Auckland Town); no league 1891-93; Durham Challenge Cup 1892. Kingsway from 1892. | R-427: 'Auckland Town' from 1886 until 'changed in 1893 to Bishop Auckland' (Wikipedia; the older line above says Kingsway from 1892, the page says Kingsway 1892-2002). Colours: light (Cambridge) and dark (Oxford) blue, first royal blue with white facings. Nicknames The Bishops and The Two Blues. The R-425 Northern League 1889-90 row 'Auckland Town' (8th) is this club.",
+    "nameHistory": [
+      {
+        "name": "Auckland Town",
+        "from": 1886,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+        ]
+      },
+      {
+        "name": "Bishop Auckland",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bradford-city",
+    "name": "Bradford City",
+    "fullName": "Bradford City Association Football Club",
+    "founded": 1903,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch). R-82: the 1903-04 squad is staged (20 men; manager Robert Campbell, captain Johnny McMillan, 10th with 31 points, first match 1 September 1903 at Grimsby, lost 0-2); 8th in 1904-05 (12-8-14, 45-49, 32 points); Peter O'Rourke became manager during 1904-05."
+  },
+  {
+    "id": "brentford",
+    "name": "Brentford",
+    "fullName": "Brentford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (fourth); Division Two champions 1900-01 (14-2-0, 63-11) and promoted after the test matches."
+  },
+  {
+    "id": "brighton-and-hove-albion",
+    "name": "Brighton & Hove Albion",
+    "fullName": "Brighton & Hove Albion Football Club",
+    "country": "england",
+    "founded": 1901,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/Goldstone_Ground",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: formed 24 June 1901 as Brighton & Hove United and quickly renamed Brighton & Hove Albion, taking the place of the defunct Brighton & Hove Rangers in the Southern League (table-only record brighton-united is a different club, to 1900). First at the Hove County Ground, then the Goldstone Ground from 1902 (first club match there 22 Feb 1902, permanent home from 1902-03). Division Two 1901-02 (third), 1902-03 (second on goal average to Fulham; won the 5-3 test at Watford, promoted), Division One 1903-10; champions 1909-10 (23-13-6, 69-28, 59 points) and as such won the 1910 FA Charity Shield against Aston Villa. Elected to the Football League only in 1920."
+  },
+  {
+    "id": "bristol-rovers",
+    "name": "Bristol Rovers",
+    "fullName": "Bristol Rovers Football Club",
+    "country": "england",
+    "founded": 1883,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: formed at a meeting at the Eastville Restaurant in September 1883 as Black Arabs F.C.; Eastville Rovers from 1884; entered the Bristol and District League in 1892; joined the Southern League in 1899 as Bristol Rovers (exact rename date not given). Grounds: Purdown 1883-84, Three Acres 1884-91, Schoolmasters Cricket Ground 1891-92, Durdham Down 1892-94, Ridgeway 1894-97, Eastville Stadium from 1897. Tenth in 1899-1900, seventh in 1900-01."
+  },
+  {
+    "id": "burton-united",
+    "name": "Burton United",
+    "fullName": "Burton United Football Club",
+    "founded": 1901,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place. R-86: second from bottom in 1904-05 and 1905-06 (19th of 20 in 1905-06, re-elected), 20th with 23 points in 1906-07 and failed re-election; applied for Port Vale's vacancy in 1907 but Oldham Athletic got it."
+  },
+  {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "fullName": "Chelsea Football Club",
+    "country": "england",
+    "founded": 1905,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "notes": "R-80 minimal record: founded 1905 by Gus and Joseph Mears to play at Stamford Bridge (stamford-bridge), which they had leased since 1904 after the London Athletic Club left. Earliest dated match on the Stamford Bridge page September 1905 v West Bromwich Albion. League status, origin and history not researched here."
+  },
+  {
+    "id": "chorley",
+    "name": "Chorley",
+    "country": "england",
+    "founded": 1883,
+    "nicknames": [
+      {
+        "name": "The Magpies",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chorley_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chorley_F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "R-433: Chorley, Lancashire. Wikipedia: 'formed in 1883 after switching from rugby to football' (originally a rugby union club founded 1875, blue and white probably in hoops); joined the Lancashire League in 1894 and won it 1896-97 and 1898-99; Dole Lane Ground (notice to quit in 1898-99); nickname the Magpies (black and white stripes, 'at least since 1898'). No name change printed. The page prints no 1897-98 result."
+  },
+  {
+    "id": "clapton-orient",
+    "name": "Clapton Orient",
+    "fullName": "Clapton Orient Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City. R-329: the club page read confirms Leyton Orient is the same club: renamed Leyton Orient after the Second World War (year not printed), Orient F.C. in 1966 and Leyton Orient again in 1987; Brisbane Road since 1937 (capacity 9,271), staged as `brisbane-road`; Lea Bridge Road 1930-37; Football League 1905-2017, National League champions 2018-19, League Two champions 2022-23; FA Cup semi-finalists 1977-78. The modern name Leyton Orient is carried here, never a second id.",
+    "nameHistory": [
+      {
+        "name": "Glyn Cricket Club",
+        "from": 1881,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Eagle Cricket Club",
+        "from": 1886,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1888,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Clapton Orient",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1966,
+        "to": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Leyton Orient",
+        "from": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crystal-palace",
+    "name": "Crystal Palace",
+    "fullName": "Crystal Palace Football Club",
+    "country": "england",
+    "founded": 1905,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: the professional club was formed 10 Sep 1905 under Edmund Goodman (Sydney Bourne first chairman) on the Crystal Palace Company grounds in Sydenham (staged ground crystal-palace-ground); an unrelated amateur Crystal Palace FC dated from 1861. Southern League Division Two champions 1905-06 (19-4-1, 66-14, 42 points) and promoted; 1906-07 Division One 19th of 20 (not relegated); fourth in 1907-08. Beat holders Wolves in the 1909 FA Cup, the first non-League side to knock out the holders; left the Palace grounds in 1915 for Herne Hill and later The Nest in Croydon (about 1917-18). Football League 1920."
+  },
+  {
+    "id": "falkirk",
+    "name": "Falkirk",
+    "fullName": "Falkirk Football Club",
+    "country": "scotland",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk_F.C.",
+      "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One"
+    ],
+    "notes": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man. | R-77: Division Two runners-up 1904-05 and promoted; second in Division One 1907-08 (51 points, 103 goals) and 1909-10 (52); Scottish Cup winners 1913 (2-0 v Raith Rovers at Celtic Park). Ground brockville-park."
+  },
+  {
+    "id": "fulham",
+    "name": "Fulham",
+    "fullName": "Fulham F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (tenth); runners-up in 1899-1900 (lost the test match 1-5 to Thames Ironworks); fifth in 1900-01."
+  },
+  {
+    "id": "greenock-morton",
+    "name": "Greenock Morton",
+    "fullName": "Greenock Morton Football Club",
+    "founded": 1874,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C.",
+      "https://londonhearts.com/scores/games/189011291.html"
+    ],
+    "notes": "R-34 minimal record: Founded 1874 as Morton Football Club (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
+  },
+  {
+    "id": "hull-city",
+    "name": "Hull City",
+    "fullName": "Hull City Association Football Club",
+    "founded": 1904,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "R-82: founded 28 June 1904; friendlies (44) and the FA Cup in 1904-05 at the Boulevard (Hull F.C.'s ground), then the Circle (West Park cricket ground), then Anlaby Road from March 1906; elected to the Second Division for 1905-06 (5th, first League game 4-1 v Barnsley). Colours traditionally black and amber ('Tigers'); the page gives no earliest colours. First captain Tom Jones (1904-05 squad table); the page names no first manager (Ambrose Langley player-manager in the following years)."
+  },
+  {
+    "id": "kidderminster-harriers",
+    "name": "Kidderminster Harriers",
+    "fullName": "Kidderminster Harriers and Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "rugby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Athletics and rugby club of 1877, merged with Clarence RFC in July 1880 as Kidderminster Harriers and Football Club; association rules from 1886-87 (first game 18 Sept 1886, won 2-1 at Wilden). Played Chester Road, White Wickets (Franche Road), then Aggborough from 1887-88 (the page also says the whole history was at Aggborough). Olympic founded 1887 as a rival; both in the Birmingham and District League 1889; merged 1890 as Kidderminster FC and joined the Midland League. 1890-91 FA Cup: four qualifying wins, lost 3-1 at Darwen, protest upheld, replay lost 13-0. Debts of 369 pounds: resigned and wound up March 1891. | R-591: The 1935-36, 1937-38 and 1938-39 pages link Kidderminster Harriers (Kidderminster Harriers F.C., the staged source article). The article reads as one club: formed 1886; merged with Kidderminster Olympic as Kidderminster F.C. in 1890, wound up in March 1891 with debts of 369 pounds; \"the following season\" it reverted to amateur status as Kidderminster Harriers in the Birmingham and District League (year not printed). It prints no continuity statement and no 1930s Cup tie text; kept as one id by the page. Staged `kidderminster` (1890) is the Olympic merger side."
+  },
+  {
+    "id": "kings-lynn",
+    "name": "King's Lynn",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/King%27s_Lynn_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/King%27s_Lynn_F.C."
+    ],
+    "notes": "R-523: 4 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Wikipedia King%27s_Lynn_Town_F.C. (read 2026-12-04): the page is the 2010 phoenix club; it names the predecessor King's Lynn F.C. (formation year 1881 printed, wound up 2009). The 1900-03 club is taken to be that predecessor by name only; no page read states its 1900-03 ties. | R-591: The 1937-38 page links King's Lynn F.C.: the article of the club formed on 30 August 1881, wound up at the High Court on 25 November 2009 with debts of 77,000 pounds (no `dissolved` field: 2009 in notes), re-formed in January 2010 as Lynn F.C., later King's Lynn Town (the staged source article of this record, a different tie). It prints Norfolk Senior Cup wins in 1936-37 and 1938-39 and the Eastern Counties League founder membership of 1935; no 1937-38 Cup tie text. Name, town and era tie through the link; the 1900-03 ties are the same article.",
+    "founded": 1881
+  },
+  {
+    "id": "leeds-city",
+    "name": "Leeds City",
+    "fullName": "Leeds City Football Club",
+    "country": "england",
+    "founded": 1904,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road",
+      "https://en.wikipedia.org/wiki/Leeds_City_F.C."
+    ],
+    "notes": "R-80 minimal record: formed in August 1904 after Holbeck Rugby Club went under; took the lease of Elland Road (elland-road) on 13 October 1904 at 75 pounds a year (the page places the club at Elland Road 1904-1919). League status and history not researched here."
+  },
+  {
+    "id": "new-crusaders",
+    "name": "New Crusaders",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (New Crusaders 3-6 Plymouth Argyle, 13 January 1906). No club page read: town, founding and history not researched; no link to any modern club claimed. confidence placeholder."
+  },
+  {
+    "id": "northampton-town",
+    "name": "Northampton Town",
+    "fullName": "Northampton Town Football Club",
+    "country": "england",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 6 Mar 1897 (infobox says 9 Mar) by local school teachers and the solicitor A. J. \"Pat\" Darnell at the Princess Royal Inn, Wellingborough Road; first called Northampton FC, renamed Town after objections from the rugby club. Northants League (champions in the second of two seasons), two seasons in the Midland League, then Southern League Division One from 1901-02 (11th, 53-65). County Ground from 1897 (shared with the county cricket club from 1905). Herbert Chapman player-manager 1907-12 and champions 1908-09 (25-5-10, 90-45, 55 points); lost the 1909 Charity Shield 2-0 to Newcastle United at The Oval. Last of 20 in 1906-07 but not relegated; fourth in 1909-10."
+  },
+  {
+    "id": "norwich-city",
+    "name": "Norwich City",
+    "fullName": "Norwich City Football Club",
+    "country": "england",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C.",
+      "https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: formed after a meeting at the Criterion Cafe, Norwich, on 17 June 1902; first match 6 Sep 1902 v Harwich & Parkeston at Newmarket Road; Norfolk & Suffolk League 1902-03. Declared professional by an FA commission and ousted from the amateur game in 1905, then elected to the Southern League later that year (Division One from 1906-07: seventh). Citizens, light blue and white; \"Canaries\" from an April 1905 Eastern Daily Press interview with manager John Bowman, yellow shirts by 1907-08 (the page is inconsistent on the year). A rent dispute at Newmarket Road (record 10,366 v Sheffield Wednesday, FA Cup 1908) sent the club in 1908 to The Nest, Rosary Road; lost 10-2 at Swindon in 1908."
+  },
+  {
+    "id": "oxford-city",
+    "name": "Oxford City",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxford_City_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Oxford_City_F.C. (read 2026-12-03): founded 1882, Marston, Oxford; nickname the Hoops; the page says the club was \"reorganized and reconstituted in 1897\" and prints no 1893-97 FA Cup tie. The 1895-96 tie prints Oxford City; identity implied by the name only."
+  },
+  {
+    "id": "plymouth-argyle",
+    "name": "Plymouth Argyle",
+    "fullName": "Plymouth Argyle Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C.",
+      "https://en.wikipedia.org/wiki/Home_Park",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 1886 as Argyle Football Club (first match 16 Oct 1886, lost 2-0 to Caxton); name from Argyle Terrace or the Argyle Tavern (uncertain). Ceased 1894, revived 1897 within the Argyle Athletic Club; at Home Park from 1901 (the Athletic Club took the lease; first event an athletics meeting at Whit Monday 1901). Fully professional and Plymouth Argyle from 1903 under Bob Jack; Southern League Division One from 1903-04 (ninth, newly elected); first pro match 1 Sep 1903 (2-0 v West Ham United), first home match 5 Sep 1903 (2-0 v Northampton Town, 4,438). Runners-up 1907-08 (19-11-8, 49 points); Southern League champions only in 1912-13. Green and white."
+  },
+  {
+    "id": "port-glasgow-athletic",
+    "name": "Port Glasgow Athletic",
+    "fullName": "Port Glasgow Athletic Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_Two"
+    ],
+    "notes": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged. | R-77: last Division One season 1909-10 (finished bottom on 11 points, relegated); did not apply for re-election to Division Two after 1910-11 and St Johnstone (st-johnstone) took the place for 1911-12."
+  },
+  {
+    "id": "portsmouth",
+    "name": "Portsmouth",
+    "fullName": "Portsmouth Football and Athletic Company",
+    "country": "england",
+    "founded": 1898,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
+      "https://en.wikipedia.org/wiki/Fratton_Park",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: formed 5 Apr 1898 at 12 High Street, Old Portsmouth, as The Portsmouth Football and Athletic Company (chairman John Brickwood; George Lewin Oliver a founder director). Bought a market-garden plot near Goldsmith Avenue, Milton, in 1898; Fratton Park opened to the public 15 Aug 1899; first match a friendly v Southampton on 6 Sep 1899 (2-0, 4,141); first competitive match v Reading on 9 Sep 1899 (2-0). Admitted straight into Southern League Division One for 1899-1900 and finished second to Tottenham (20 wins in 28); third in 1900-01 and Western League Division One winners that year."
+  },
+  {
+    "id": "queens-park-rangers",
+    "name": "Queens Park Rangers",
+    "fullName": "Queens Park Rangers Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: the club counts 1882 (Christchurch Rangers) as its foundation and a merger with St Jude's (formed 1884) around 1886 as the start of the name; the page is inconsistent (1882 schoolboys or 1886 merger). Professional from 1889; Welford Fields 1886-88, several sites in 1888-89, Barn Elms 1891, Kensal Rise Athletic Ground 1899-1901 (then Latimer Road 1901-02). Elected to Southern League Division One for 1899-1900 (eighth, 12 wins in 28); beat Wolverhampton Wanderers 1-0 away in the 1899-1900 FA Cup."
+  },
+  {
+    "id": "stalybridge-rovers",
+    "name": "Stalybridge Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/engcombinationhist.html",
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-433: Stalybridge, Cheshire. Combination 1894-95 and Lancashire League 1895-98 (R-430 events); Wikipedia lists 'Stalybridge Rovers' as a Lancashire League member and champions 1900-01 (no membership years). Decision: separate from staged `stalybridge-celtic`: the Celtic page says 'formation is usually given as 1909', possibly 1905 for an amateur club of the same name, and prints no Stalybridge Rovers. No continuity claimed. Confidence: placeholder (founding year, ground, colours not printed)."
+  },
+  {
+    "id": "staple-hill",
+    "name": "Staple Hill",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staple_Hill_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Staple Hill (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Staple_Hill_F.C. (read 2026-12-03): Staple Hill, Bristol; earliest reference the 1889-90 season; maroon with white stripes in the 1890s; nickname the Hillians; ground Staple Hill Cricket Ground; wound up 1909-10. The page prints no 1893-97 FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "swindon-town",
+    "name": "Swindon Town",
+    "fullName": "Swindon Town Football Club",
+    "country": "england",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Founded 1879 by the Rev William Pitt of Liddington as Swindon AFC; Spartans the next year; Swindon Town from 1883. The Robins. Pitches near Okus Quarry, Lansdown Road, then near The Croft (11 years), the County Ground cricket site from 1893 and permanently 1896. Professional 1894, Southern League 1894."
+  },
+  {
+    "id": "tunbridge-wells-rangers",
+    "name": "Tunbridge Wells Rangers",
+    "fullName": "Tunbridge Wells Rangers Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C."
+    ],
+    "notes": "R-76: table-only record. Elected from the Kent League for 1906-07 (sixth); sixth again in 1907-08, then relegated and resigned. | R-584: Merged: staged tunbridge-wells-rangers-1929 and tunbridge-wells-rangers-fc deleted, their CSV rows (1929-30 to 1931-32) repointed here. The 1929-30, 1930-31 and 1931-32 pages link Tunbridge Wells Rangers to Tunbridge Wells F.C.; the article prints that Rangers were a professional club founded 1903 in the Kent League (separate from the amateur Tunbridge Wells FC of 1886, folded at the First World War), joined the Southern League Division Two for 1906-07 and rejoined the Kent League after two seasons, stayed there until 1931-32 (Southern League Eastern Section), won the Kent League in 1930-31, folded in 1967. The infobox gives 1886 for the combined lineage. Staged `tunbridge-wells` (1902-03 name only) not tied.",
+    "founded": 1903
+  },
+  {
+    "id": "vfb-leipzig",
+    "name": "VfB Leipzig",
+    "fullName": "Verein für Bewegungsspiele Leipzig",
+    "founded": 1896,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfB_Leipzig",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_German_football_championship",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_German_football_championship",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_German_football_championship"
+    ],
+    "notes": "Traces its origin to SC Sportbrüder Leipzig (11 November 1893); VfB Leipzig formed 13 May 1896 from the football department of Allgemeiner Turnverein 1845 Leipzig. First German champion, 7-2 v DFC Prag at Altona on 31 May 1903; champion again 1906 (2-1 Pforzheim) and 1913 (3-1 Duisburger SV); finalist 1911 and 1914 (lost 2-3 a.e.t. to SpVgg Fürth). Men: Heinrich Riso, Karl Uhle, Camillo Ugi, Adalbert Friedrich, Johannes Schneider. Successor line: 1. FC Lokomotive Leipzig (VfB renamed 1991 from SC Leipzig, refounded 2003; 2018 merger claim). Pre-1914 grounds not on the page read."
+  },
+  {
+    "id": "watford",
+    "name": "Watford",
+    "fullName": "Watford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two London 1898-99 (third, 14 wins in 22); Division Two champions 1899-1900 after beating Sheppey United 2-1 in the test match; Division One 1900-01 (14th, kept their place after a 0-0 test match)."
+  },
+  {
+    "id": "west-ham-united",
+    "name": "West Ham United",
+    "fullName": "West Ham United Football Club",
+    "country": "england",
+    "founded": 1895,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01. | R-80: Memorial Grounds (memorial-grounds-west-ham) until 1904, then the Boleyn Ground (boleyn-ground-upton-park), taken over from Old Castle Swifts; from about 1912 rented Green Street House and grounds from the Roman Catholic Church (citation needed on the page)."
+  },
+  {
+    "id": "worcester-city",
+    "name": "Worcester City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup",
+      "https://en.wikipedia.org/wiki/Worcester_City_F.C."
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder. | R-578: Formed 9 September 1902 in Worcester; article: 1925-26 reached the first round again and lost 2-0 to Kettering Town in a second replay.",
+    "founded": 1902
+  }
+]
