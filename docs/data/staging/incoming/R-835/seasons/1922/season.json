@@ -1,0 +1,140 @@
+{
+  "id": "1922",
+  "name": "1922 Season",
+  "description": "Staged pack for the 1922 season (calendar-year season): the first Campeonato Amateur de Guayaquil, Ecuador (rules and reference; start state stays 1888-89).",
+  "start": "1922-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+  ],
+  "countries": [
+    "ecuador",
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "guayaquil-amateur-championship-1922",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1922 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "racing-club-guayaquil",
+        "oriente-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "es Wikipedia (Campeonato Amateur de Guayaquil, Fedeguayas): \"El torneo inició en el año de 1922\"; its results table lists 1922 champion Racing Club, runner-up Oriente, third and fourth \"Sin datos\". Only these two clubs are printed, so the participant list is incomplete; no format, matches, dates or table. The page has no references list, and the 1922 season page is a red link. The results CSV is header only; the table CSV holds the two placings. The page gives the 1925 title to Sporting Packard in one section and to Gral. Córdova in another (not this season). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1922",
+      "competition": "argentine-primera-division",
+      "name": "1922 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "club-atletico-huracan",
+        "sportivo-palermo-buenos-aires",
+        "boca-juniors",
+        "club-atletico-del-plata",
+        "nueva-chicago",
+        "argentinos-juniors",
+        "club-atletico-alvear",
+        "sportivo-dock-sud",
+        "boca-alumni",
+        "sportivo-del-norte",
+        "porteno-athletic-club",
+        "sportivo-barracas",
+        "club-el-porvenir",
+        "estudiantes-la-plata",
+        "club-san-fernando",
+        "club-progresista",
+        "platense-ii-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg22.html"
+      ],
+      "notes": "The AAF Copa Campeonato 1922 (RSSSF arg22.html): 17 clubs, 16 matches each (one bye a round); Huracan champions with 28 points. Matches run to 14 January 1923. Two awards for withdrawals (Sportivo Barracas, Progresista) and one forfeit (Sportivo Barracas) are rows without goals; the two suspended matches decided on points are rows without goals. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1922",
+      "competition": "argentine-aam-primera-division",
+      "name": "1922 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "racing-club-avellaneda",
+        "gimnasia-y-esgrima-la-plata",
+        "platense",
+        "velez-sarsfield",
+        "banfield-athletic-club",
+        "club-atletico-tigre",
+        "club-atletico-atlanta",
+        "club-atletico-san-isidro",
+        "ferro-carril-oeste",
+        "estudiantil-porteno",
+        "hispano-argentino",
+        "club-atletico-defensores-de-belgrano",
+        "barracas-central",
+        "sportivo-buenos-aires",
+        "club-atletico-lanus",
+        "estudiantes-buenos-aires",
+        "palermo-buenos-aires",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg22.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1922 (RSSSF arg22.html): 21 clubs, 40 matches each over 57 printed rounds; Independiente champions with 65 points. Matches run to 13 October 1923. Withdrawals (Quilmes, Defensores de Belgrano, Palermo) are awards without a score; three suspended matches decided on points are rows without goals; suspended matches continued or played again are a row without goals plus the later played row; a suspended match printed not continued keeps its printed score. Points 2 a win, 1 a draw. The Palermo of this league is mapped to palermo-buenos-aires (the Palermo of the 1920 AAF, disaffiliated); not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "No dates printed in the page read; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No dates printed."
+      },
+      "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg22.html",
+          "notes": "First match printed 1922-04-23 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg22.html",
+          "notes": "Last league match of the calendar year 1922-12-10; the printed matches run on to 1923-01-14 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg22.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
+    }
+  ]
+}

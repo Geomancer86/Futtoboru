@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "barracas-central",
+      "club-atletico-atlanta",
+      "estudiantes-buenos-aires",
+      "quilmes-cricket-club",
+      "san-lorenzo-de-almagro",
+      "club-atletico-independiente",
+      "platense",
+      "club-atletico-lanus",
+      "palermo-buenos-aires",
+      "sportivo-buenos-aires",
+      "velez-sarsfield",
+      "club-atletico-defensores-de-belgrano",
+      "racing-club-avellaneda",
+      "club-atletico-tigre",
+      "river-plate-buenos-aires",
+      "estudiantil-porteno",
+      "ferro-carril-oeste",
+      "hispano-argentino",
+      "gimnasia-y-esgrima-la-plata",
+      "club-atletico-san-isidro"
+    ],
+    "reason": "Asociacion Amateurs 1922. (1) River Plate and San Lorenzo: the printed table gives each one game more than the rows (40, not 39): River Plate 25-11-4 GF 58 GA 18, San Lorenzo 24-12-4 GF 65 GA 25. The round 37 note says San Lorenzo 0-1 River Plate, suspended at 42 on 24 December 1922, was \"continued on May 13\" 1923, but no match of that date or result between the two is printed in the round lists (the match of 6 May is the replay of the round 42 match). The continuation is a row on 1923-05-13 with blank goals; its score is not printed and is not taken from the table. (2) Atlanta and Barracas Central: Barracas Central 1-1 Atlanta (11 June, suspended at 74, Barracas Central won points) is a row without goals; the printed table counts its goals in addition to the award (Atlanta GF 43 GA 41 against 42 and 40, Barracas Central GF 36 GA 54 against 35 and 53). Games, W-D-L and points of both equal the rows. The printed score is not taken into the row. Also listed: clubs whose awarded, withdrawn or continued rows (no goals) the computed table lacks.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-independiente",
+      "barracas-central",
+      "ferro-carril-oeste",
+      "platense",
+      "club-atletico-lanus",
+      "club-atletico-tigre",
+      "banfield-athletic-club",
+      "club-atletico-atlanta",
+      "gimnasia-y-esgrima-la-plata",
+      "san-lorenzo-de-almagro",
+      "quilmes-cricket-club",
+      "hispano-argentino",
+      "argentino-del-sud",
+      "sportivo-buenos-aires"
+    ],
+    "reason": "Asociacion Amateurs 1923. The printed table equals the rows for all 21 clubs (games, W-D-L, GF, GA, points), with awards (wp-lp, lp-wp) counted as a win and a loss without goals. Rows without goals: awards for forfeits and abandoned or suspended matches decided on points (Banfield v Platense, Independiente v Defensores de Belgrano, Independiente v River Plate, Barracas Central v Independiente, Ferro Carril Oeste v Platense, Atlanta v Barracas Central, Gimnasia y Esgrima v San Lorenzo, Platense v Quilmes, Tigre v Sportivo Almagro, Argentino del Sud v Platense, Gimnasia y Esgrima v Tigre, Sportivo Buenos Aires v Atlanta, Ferro Carril Oeste v Argentino del Sud) and the first part of two suspended matches that were continued (River Plate v Defensores de Belgrano, printed 2:0 at suspension on 12 August, continued 30 December; Lanus v Tigre, printed 0:2 at suspension on 23 December, continued 13 January 1924; the continuation is the later row). The printed scores of the awarded matches (e.g. 1:1, 2:1, 0:0) stay in the notes and are not taken into the rows. Vélez Sarsfield v Defensores de Belgrano (13 January 1924, 1-0) replaces a 0-0 match played on 18 November that RSSSF says was a friendly; Ferro Carril Oeste v Platense was played as a 1-0 friendly and Platense later forfeited. The clubs listed are those whose rows without goals the computed table cannot show as goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "sportivo-barracas",
+      "club-atletico-huracan",
+      "boca-alumni",
+      "sportivo-dock-sud",
+      "estudiantes-la-plata",
+      "sportivo-villa-urquiza",
+      "boca-juniors",
+      "palermo-buenos-aires",
+      "club-atletico-del-plata"
+    ],
+    "reason": "AAF Copa Campeonato 1923. The printed table equals the rows for 22 of 23 clubs. Boca Alumni: the printed row has 6 W, 6 D, 19 L, GF 32, GA 63, 18 points; the rows give 6 W, 5 D, 20 L, GF 31, GA 62, 17 points, because Palermo wp-lp Boca Alumni (18 November, printed note: the match ended 1-1 and Palermo was awarded the points after a player was seriously injured) is a row without goals (award to Palermo) while the table counts Boca Alumni's side of it as a 1-1 draw (Palermo's printed row agrees with the award). The printed score is not taken into the row. Also listed: clubs whose awarded, forfeited, suspended (decided on points, or continued or replayed) rows without goals the computed table lacks: Boca Alumni forfeit to Dock Sud (3 June), Del Plata awarded to Barracas (16 December), Estudiantes LP forfeit to Villa Urquiza (7 October), the first parts of Sportivo Barracas v Huracan (10 May, printed 1:0, continued 29 June, final 3-1) and Sportivo Barracas v Boca Juniors (14 October, printed 0:0, replayed 1 November). Temperley 3-2 Argentino de Banfield (16 December, \"abandoned at 70'\") keeps its printed score, which the table counts. Play-offs (Boca Juniors v Huracan, 16 March to 27 April 1924) are not staged.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
+  }
+]
