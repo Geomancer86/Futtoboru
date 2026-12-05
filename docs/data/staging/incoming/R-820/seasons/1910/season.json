@@ -1,0 +1,64 @@
+{
+  "id": "1910",
+  "name": "1910 Season",
+  "description": "Staged pack for the 1910 season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1910-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg10.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1910",
+      "competition": "argentine-primera-division",
+      "name": "1910 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "porteno-athletic-club",
+        "belgrano-athletic-club",
+        "estudiantes-buenos-aires",
+        "club-atletico-san-isidro",
+        "gimnasia-y-esgrima-buenos-aires",
+        "river-plate-buenos-aires",
+        "quilmes-cricket-club",
+        "argentino-de-quilmes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg10.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)"
+      ],
+      "notes": "Nine clubs, double round-robin, 72 results plus two suspended matches (RSSSF, page arg10.html; es Wikipedia prints only the table, same figures). Gimnasia y Esgrima de Buenos Aires is new in the Primera. Alumni won; Argentino de Quilmes was relegated. Porteno v Quilmes (7 Aug, 0-0) was continued on 21 August and Argentino de Quilmes v River Plate (7 Aug, 2-0) on 23 October; the continuation is the result. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg10.html",
+          "notes": "First match printed 24 April 1910 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-08",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg10.html",
+          "notes": "Last match printed 8 December 1910 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg10.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1910, every month in the start year (inverted)."
+    }
+  ]
+}

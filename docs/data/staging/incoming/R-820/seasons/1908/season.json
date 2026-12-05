@@ -1,0 +1,66 @@
+{
+  "id": "1908",
+  "name": "1908 Season",
+  "description": "Staged pack for the 1908 season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1908-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1908.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1908",
+      "competition": "argentine-primera-division",
+      "name": "1908 Argentine Primera Division",
+      "participants": [
+        "belgrano-athletic-club",
+        "buenos-aires-english-high-school",
+        "argentino-de-quilmes",
+        "club-atletico-san-isidro",
+        "estudiantes-buenos-aires",
+        "quilmes-cricket-club",
+        "porteno-athletic-club",
+        "reformer-athletic-club",
+        "lomas-athletic",
+        "san-martin-athletic-club",
+        "nacional-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1908.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+      ],
+      "notes": "Eleven clubs started; Nacional (new, promoted from the Segunda) was disaffiliated after two matches and its results are annulled (RSSSF prints no table row; es Wikipedia counts them), leaving ten in a double round-robin of 90 results (RSSSF). Nine results are awarded without a score. San Martin (3-2 Porteno, 10 May) and Estudiantes (2-2 Belgrano, 23 Aug) later lost their matches and had 2 points each deducted: the rows keep the printed scores. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1908.html",
+          "notes": "First match printed 26 April 1908 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-11",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1908.html",
+          "notes": "Last match printed 11 November 1908 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1908.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
+    }
+  ]
+}
