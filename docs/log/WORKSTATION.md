@@ -1563,3 +1563,6 @@
 - 2026-12-05 · DONE · PACE-2 · merged eb0afb47 (holiday freeze fixed, ECS warm-up; steady day unchanged ~one ECS match: <=2 s = producer call vs D53 C-9; MatchDayPaceTest timing advisory, re-measure on Jenkins)
 
 - 2026-12-05 · NOTE · SAVE-DIET2 dropped · producer: performance is not a goal, stop optimization. SAVE-DIET2 stopped unmerged (branch/worktree removed); 2.5 R6 pace target removed from the plan. PACE-2 stays merged (its holiday freeze fix is a bug fix).
+
+- 2026-12-05 · DONE · ROLL-FLOW · merged 10f9096a (headless sitting 4 SeasonEndFlowTest slow ~70 s; 6 bugs fixed: committee holiday from April ran 13 months -> dismissal on carry-on, retained-list buttons off-screen, 2 letters overflow, shortlist overflow, settled AGM greyed buttons, committee reply wording); auto-merge with PACE-2 in CommitteeHoliday: holiday tests + 9 guards green (157/0)
+- 2026-12-05 · CLAIM · FIX-FYEAR · D31 fix lane for the April footballYear boundary
