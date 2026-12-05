@@ -8,5 +8,15 @@
       "https://www.rsssf.org/tablesa/arg23.html"
     ],
     "notes": "R-835: Asociacion Amateurs 1923 (11th, 19 points) per RSSSF \"Argentino del Sud\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "argentino-de-banfield",
+    "name": "Argentino de Banfield",
+    "fullName": "Argentino de Banfield",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ],
+    "notes": "R-835: AAF Copa Campeonato 1923 (20th of 23, 18 points) per RSSSF \"Argentino de Banfield\". Founding and full name not researched; not identified with banfield-athletic-club (a different club in the same town, in the Amateurs league the same year)."
   }
 ]

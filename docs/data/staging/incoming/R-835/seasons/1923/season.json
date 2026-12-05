@@ -41,6 +41,40 @@
         "https://www.rsssf.org/tablesa/arg23.html"
       ],
       "notes": "The Asociacion Amateurs de Football Primera Division 1923 (RSSSF arg23.html): 21 clubs, 20 matches each (one round shown as 'Round 23?'); San Lorenzo champions with 35 points, declared on 30 December. Matches run to 27 January 1924. Forfeits and matches abandoned or suspended and decided on points are awards without a score; matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw. RSSSF labels Independiente (A), Platense (VL) and Estudiantes (C) without explaining the brackets: mapped to club-atletico-independiente, platense and estudiantes-c-buenos-aires (the label of the 1920 Amateurs); identity of estudiantes-c-buenos-aires with estudiantes-buenos-aires (1922) not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1923",
+      "competition": "argentine-primera-division",
+      "name": "1923 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-huracan",
+        "sportivo-barracas",
+        "sportivo-dock-sud",
+        "palermo-buenos-aires",
+        "estudiantes-la-plata",
+        "nueva-chicago",
+        "argentinos-juniors",
+        "club-atletico-del-plata",
+        "all-boys",
+        "club-atletico-temperley",
+        "club-progresista",
+        "club-el-porvenir",
+        "argentino-de-quilmes",
+        "platense-ii-buenos-aires",
+        "sportivo-palermo-buenos-aires",
+        "club-san-fernando",
+        "club-atletico-alvear",
+        "sportivo-del-norte",
+        "argentino-de-banfield",
+        "boca-alumni",
+        "sportivo-villa-urquiza",
+        "porteno-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg23.html"
+      ],
+      "notes": "The AAF Copa Campeonato 1923 (RSSSF arg23.html): 23 clubs, unequal numbers of matches (14 to 33 printed, RSSSF numbers no rounds); Boca Juniors and Huracan level on 51 points, Boca Juniors champions after play-offs in March-April 1924 (not staged). Palermo (joined from the Amateurs; mapped to palermo-buenos-aires) and Sportivo Palermo are two clubs in the table; Platense (BA) is mapped to platense-ii-buenos-aires. Awards and forfeits are rows without goals; matches suspended and continued or replayed are a row without goals plus the later row. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [

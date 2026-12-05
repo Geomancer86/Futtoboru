@@ -56,5 +56,25 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg23.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "sportivo-barracas",
+      "club-atletico-huracan",
+      "boca-alumni",
+      "sportivo-dock-sud",
+      "estudiantes-la-plata",
+      "sportivo-villa-urquiza",
+      "boca-juniors",
+      "palermo-buenos-aires",
+      "club-atletico-del-plata"
+    ],
+    "reason": "AAF Copa Campeonato 1923. The printed table equals the rows for 22 of 23 clubs. Boca Alumni: the printed row has 6 W, 6 D, 19 L, GF 32, GA 63, 18 points; the rows give 6 W, 5 D, 20 L, GF 31, GA 62, 17 points, because Palermo wp-lp Boca Alumni (18 November, printed note: the match ended 1-1 and Palermo was awarded the points after a player was seriously injured) is a row without goals (award to Palermo) while the table counts Boca Alumni's side of it as a 1-1 draw (Palermo's printed row agrees with the award). The printed score is not taken into the row. Also listed: clubs whose awarded, forfeited, suspended (decided on points, or continued or replayed) rows without goals the computed table lacks: Boca Alumni forfeit to Dock Sud (3 June), Del Plata awarded to Barracas (16 December), Estudiantes LP forfeit to Villa Urquiza (7 October), the first parts of Sportivo Barracas v Huracan (10 May, printed 1:0, continued 29 June, final 3-1) and Sportivo Barracas v Boca Juniors (14 October, printed 0:0, replayed 1 November). Temperley 3-2 Argentino de Banfield (16 December, \"abandoned at 70'\") keeps its printed score, which the table counts. Play-offs (Boca Juniors v Huracan, 16 March to 27 April 1924) are not staged.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
   }
 ]
