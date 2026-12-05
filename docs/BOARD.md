@@ -11,8 +11,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
 | SAVE-DIET (2.5 S3): 1892 save ~29 MB vs 30 MB ceiling -> <=20 MB before Season 3 adds two leagues | WORKSTATION | `ws/SAVE-DIET` | 2026-12-05 |
-| CAL-CAREER2 (2.5 R4, option a): AI secretaries learn at the rate of their staff and preset, not a fixed 30 practice | WORKSTATION | `ws/CAL-CAREER2` | 2026-12-05 |
-| SOAK-GUARDS (2.5 S2): soak failures as invariant checks (debt, dismissals <=5, cup winner, start within means) | WORKSTATION | `ws/SOAK-GUARDS` | 2026-12-05 |
+| VIEW-SCALE (2.5 R5): watched match, men at the same depth drawn at different sizes: fix at the root + projection test | WORKSTATION | `ws/VIEW-SCALE` | 2026-12-05 |
+| PACE-2 (2.5 R6): match day ~3.8 s -> <=2 s, results unchanged; loading sign on every slow Continue | WORKSTATION | `ws/PACE-2` | 2026-12-05 |
 | W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
 | GEN-WAR (WS ready 5 Dec, D65): generated squads for wartime 1915-19 history and 1938-39 | BOOK3PRO | `b3/GEN-WAR` | 2026-12-05 |
 
@@ -26,8 +26,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | PASS-WHY (R3) | ECS pass completion ~28%: check against the 1888 dribbling game; tune or explain it with a why line in the stats panel | Sonnet | WS engine lock: WS takes it |
-| VIEW-SCALE (R5) | watched match: players at the same depth drawn at different sizes (E-21n part 2, no fix logged): re-check, fix | Sonnet | WS engine lock: WS takes it |
-| PACE-2 (R6) | ~3.8 s per match day -> <=2 s (profile first); loading sign on every Continue | Sonnet | `ECS_PROFILE_2026-12-02.md` |
 | GOLD-DATA (R8) | 1888-89 + 1889-90 records: zero `placeholder` (sourced or labelled generated, D65) | Sonnet | research PM |
 
 **Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
