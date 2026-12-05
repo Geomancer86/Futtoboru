@@ -9,12 +9,15 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
@@ -249,7 +252,7 @@ public final class ContractTerms {
             String worst = REFUSED_ELSEWHERE;
             double low = -CAUSE_EPS;
             for (Map.Entry<String, Double> e : terms.entrySet()) {
-                if (e.getValue() < low) {
+                if (!TERM_HAND.equals(e.getKey()) && e.getValue() < low) {
                     low = e.getValue();
                     worst = e.getKey();
                 }
@@ -260,6 +263,8 @@ public final class ContractTerms {
 
     /** The term key of the crowd (never a cause: it only ever helps) */
     public static final String TERM_CROWD = "crowd";
+    /** CAREER-04b: the term of the club secretary's negotiating (never a cause: it is no one's complaint) */
+    public static final String TERM_HAND = "hand";
 
     /**
      * The chance he accepts under {@code standing} ({@link Standing#NEUTRAL}: treatment moves nothing): see
@@ -390,8 +395,24 @@ public final class ContractTerms {
      * answer draws on its chance, and the terms panel's likely-answer word reads the same chance.
      */
     public static Odds odds(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
-        return odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
+        Odds base = odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
                 standingOf(g, club, p, day));
+        return withHand(base, StaffRoles.secretaryOf(g, club));
+    }
+
+    /**
+     * CAREER-04b: the club secretary's negotiating added as a term of its own (the player's man and an AI secretary
+     * alike); a man of the start level adds nothing and the odds come back as they were.
+     */
+    static Odds withHand(Odds base, Person secretary) {
+        double hand = CraftEffects.handTerm(secretary);
+        if (hand == 0) {
+            return base;
+        }
+        Map<String, Double> terms = new LinkedHashMap<>(base.terms());
+        terms.put(TERM_HAND, hand);
+        double chance = Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, base.chance() + hand));
+        return new Odds(chance, terms, base.courtedBy());
     }
 
     /**

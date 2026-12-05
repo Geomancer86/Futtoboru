@@ -82,6 +82,18 @@ class PressRelationsTests extends BaseTest {
     }
 
     @Test
+    void aPractisedHandMakesPraiseLandHarderAndSaysWhy() {
+        world.game.getOwner().craft().setPress(20);
+        assertTrue(PressRelations.give(world.game, mine, paper, PressRelations.PRAISE_MEN, MONDAY, rules));
+        double attention = 1 + (com.rndmodgames.futtoboru.engine.club.ClubStature.of(mine) - 1) * 0.25;
+        assertTrue(PressRelations.relation(mine, paper.id()) >= (int) Math.round(4 * attention));
+        assertEquals(1, world.game.getOwner().craft().getWhy().size());
+        assertEquals("craft_effect_press_good", world.game.getOwner().craft().getWhy().get(0));
+        // the same call with no game is the old behaviour
+        assertTrue(PressRelations.give(ai, paper, PressRelations.PRAISE_MEN, MONDAY, rules));
+    }
+
+    @Test
     void onceAWeekAtMost() {
         assertNull(PressRelations.whyNot(mine, MONDAY, rules));
         assertTrue(PressRelations.give(mine, paper, PressRelations.PROMISE_BETTER, MONDAY, rules));
