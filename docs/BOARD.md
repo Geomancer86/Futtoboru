@@ -23,10 +23,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
+| RAT-E2b (D62, B3 next #4): validate_staging.py evidence rules — leagueApps <= club games, caps monotonic, null never 0 (on research) | BOOK3PRO | `b3/RAT-E2b` | 2026-12-05 |
+| FIX-S2SCREEN (D31): SeasonTwoScreensTest.theFirstWeeksOfSeasonTwoAreInOrder red on develop (club info history text read as stale in season 2) | BOOK3PRO | `b3/FIX-S2SCREEN` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 4 | RAT-E2b | validate_staging.py: leagueApps <= club games, caps monotonic, null never 0 + test | Sonnet | §7 RAT-E2 |
 | 5 | GBH-02 | bodies schema v2 at load (kind, country, authority, parents, dated members, powers, offices, dissolved, founding, majority) + validate.py; old bodies.json loads unchanged | Sonnet | GOVERNING_BODIES, D64; no core rows before 15 Dec |
 | 6 | GBH-04 | Bodies.owner(power, country, date); events get optional `power`; meetings pick the owner; identity test 1888-1939 | Opus | after GBH-02 |
 | 7 | GBH-05 | Authorities page tree (parents, members, powers by date, next meeting) + layout test | Sonnet | after GBH-02 |
