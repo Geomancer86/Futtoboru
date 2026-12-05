@@ -124,11 +124,11 @@ class ForeignLeaguesTests {
         assertTrue(ForeignLeagues.weekLines(SEED, LocalDate.of(1893, 4, 24), LocalDate.of(1893, 4, 27), text).isEmpty());
         // the week its first season ended names the champions
         LocalDate end = ForeignLeagues.season(SEED, 1893).closing();
-        List<String> last = ForeignLeagues.weekLines(SEED, end.minusDays(6), end, text);
+        List<String> last = ForeignLeagues.weekLines(SEED, end.minusDays(6), end.plusDays(1), text); // [from, to)
         assertTrue(last.get(last.size() - 1).startsWith("Lomas Athletic champions"), last.toString());
         // a simulated season's lines say so
         Season sim = ForeignLeagues.season(SEED, 1906);
-        List<String> simWeek = ForeignLeagues.weekLines(SEED, sim.opening().minusDays(1), sim.opening(), text);
+        List<String> simWeek = ForeignLeagues.weekLines(SEED, sim.opening(), sim.opening().plusDays(1), text);
         assertFalse(simWeek.isEmpty());
         assertTrue(simWeek.get(0).endsWith("(simulated)"));
         assertNull(ForeignLeagues.endedBetween(SEED, LocalDate.of(1893, 4, 1), LocalDate.of(1893, 4, 30)));
@@ -142,5 +142,15 @@ class ForeignLeaguesTests {
         assertFalse(ForeignLeagues.runs(game), "before 1893");
         game.setGameDate(LocalDate.of(1893, 6, 1).atTime(9, 0));
         assertTrue(ForeignLeagues.runs(game));
+    }
+
+    @Test
+    void thePapersWeekRunsFromLastMondayUpToButNotIncludingThisMonday() {
+        // the same window as WeeklyPaper's other sections: a match on the paper's own Monday goes in next week's paper
+        Season s = ForeignLeagues.season(SEED, 1893);
+        ForeignLeagues.Result first = s.matches().get(0);
+        LocalDate day = first.date();
+        assertTrue(ForeignLeagues.between(SEED, day, day.plusDays(7)).contains(first), "its own Monday opens the week");
+        assertFalse(ForeignLeagues.between(SEED, day.minusDays(7), day).contains(first), "not in the paper of that Monday");
     }
 }

@@ -9,7 +9,8 @@ A record removed for good: leave its entry and add its id to `retired` (by hand,
 Usage:  python tools/data/assign_ids.py [--root DIR] [--check] [--mod FOLDER ...]
   --check  change nothing; exit 1 when some record has no number yet (for CI and the pre-push routine)
   --mod    MOD-01b: number a mod data pack folder (or a folder of them) read after the root's packs; a mod without
-           ids.json gets the first free block of 100 000 numbers. Only the mod folders are written.
+           ids.json gets the lowest free block of 10 000 numbers in the mod band (100 000-199 999). Only the mod
+           folders are written. A shipped pack without ids.json gets a pack-band block (ID-SPACE, DATA_MODEL.md).
 """
 from __future__ import annotations
 
@@ -23,14 +24,11 @@ sys.path.insert(0, str(HERE))
 import validate  # noqa: E402
 
 
-def new_registry(taken_ranges: list[tuple[int, int]]) -> dict:
-    """A registry for a pack that has none: the first free block of numbers (1..99 999, 100 000..199 999, ...)."""
-    for k in range((validate.REGISTRY_MAX + 1) // validate.BLOCK):
-        first, last = max(1, k * validate.BLOCK), (k + 1) * validate.BLOCK - 1
-        if not any(a <= last and first <= b for a, b in taken_ranges):
-            return {"range": [first, last], "next": first, "ids": {kind: {} for kind in validate.KINDS},
-                    "retired": {}}
-    raise SystemExit("no free block of numbers left for a new pack")
+def new_registry(taken_ranges: list[tuple[int, int]], pack: str | None = None, mod: bool = True) -> dict:
+    """A registry for a pack that has none (ID-SPACE): a block of 10 000, the lowest free one of the mod band
+    (100 000-199 999) for a mod, else the pack's reserved block or the next pack-band block (validate.free_block)."""
+    first, last = validate.free_block(taken_ranges, pack, mod)
+    return {"range": [first, last], "next": first, "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}
 
 
 def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list[str]:
@@ -48,7 +46,7 @@ def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list
         if (kind, low) in numbers or (s.mod_packs and pack not in s.mod_packs):
             continue
         if pack not in s.registries:
-            reg = new_registry(taken)
+            reg = new_registry(taken, pack, mod=pack in s.mod_packs)
             taken.append(tuple(reg["range"]))
             s.registries[pack] = (reg, f"{pack}/ids.json")
         reg = s.registries[pack][0]

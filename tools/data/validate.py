@@ -3490,8 +3490,50 @@ def resolve(kind: str, rid: str, aliases, ids, depth: int = 0):
 # its entry (listed in `retired`); a renamed record (old id in aliases.json) keeps the old entry and its new id
 # inherits that number, so runtime ids saved in games never shift. The game reads the same file (GameData).
 REGISTRY_MAX = 899_999       # numbers 900 000+ are for objects the game derives at load; 1 000 000+ for play
-BLOCK = 100_000              # a new pack gets the next free block of numbers
 REGISTRY_FIELDS = {"range", "next", "ids", "retired"}
+
+# ID-SPACE (5 Dec): the number bands (DATA_MODEL.md "Runtime numbers"). Every pack's range lies inside one band; no
+# existing number ever moved: the English start packs kept their first number, their range was cut to 10 000.
+CORE_BAND = (1, 89_999)          # `core` only
+COUNTRY_BAND = (90_000, 99_999)  # season-1893 (PACK-AR93), one pack block
+MOD_BAND = (100_000, 199_999)    # third-party mods: assign_ids --mod gives each the lowest free block of 10 000
+PACK_BAND = (200_000, REGISTRY_MAX)  # season / start packs (shipped in the jar or as mod folders), blocks of 10 000
+BANDS = {"core": CORE_BAND, "country": COUNTRY_BAND, "mod": MOD_BAND, "pack": PACK_BAND}
+BLOCK = 10_000                   # a new pack's block of numbers (pack and mod bands)
+# a block named for a pack before it exists: no other pack may take it (PACK-90 = the 1890-91 season pack)
+RESERVED_BLOCKS = {"season-1890-91": (810_000, 819_999)}
+
+
+def band_of(first: int, last: int) -> str | None:
+    """The band holding all of [first, last], or None when the range crosses a band edge."""
+    return next((name for name, (a, b) in BANDS.items() if a <= first and last <= b), None)
+
+
+def pack_block_order():
+    """The pack band's blocks in hand-out order: the highest slab of 100 000 first (800 000, 700 000, ... 200 000),
+    the lowest block of 10 000 inside it first, so a slab's packs stay together (810 000 right after 800 000)."""
+    for slab in range(PACK_BAND[1] + 1 - 100_000, PACK_BAND[0] - 1, -100_000):
+        for first in range(slab, slab + 100_000, BLOCK):
+            yield first
+
+
+def free_block(taken: list, pack: str | None = None, mod: bool = False) -> tuple[int, int]:
+    """(first, last) of a new pack's ids.json range, clear of every `taken` [a, b]: a reserved block when the pack
+    has one, else the next block of the mod band (`mod`) or of the pack band in pack_block_order()."""
+    def free(first, last):
+        return not any(a <= last and first <= b for a, b in taken)
+    if pack in RESERVED_BLOCKS:
+        first, last = RESERVED_BLOCKS[pack]
+        if not free(first, last):
+            raise SystemExit(f"the block {first}-{last} reserved for `{pack}` is taken")
+        return first, last
+    reserved = [r for p, r in RESERVED_BLOCKS.items() if p != pack]
+    order = range(MOD_BAND[0], MOD_BAND[1] + 1, BLOCK) if mod else pack_block_order()
+    for first in order:
+        last = first + BLOCK - 1
+        if free(first, last) and not any(a <= last and first <= b for a, b in reserved):
+            return first, last
+    raise SystemExit("no free block of numbers left in the " + ("mod" if mod else "pack") + " band")
 
 
 def registry_entries(s: Scan) -> dict:
@@ -3555,6 +3597,18 @@ def check_registry(s: Scan):
             rng = None
         else:
             ranges.append((rng[0], rng[1], pack))
+            band = band_of(rng[0], rng[1])
+            if band is None:
+                rep.error(where, f"`range` {rng} crosses a band edge (bands: " + ", ".join(
+                    f"{n} {a}-{b}" for n, (a, b) in BANDS.items()) + ")")
+            elif (band == "core") != (pack == "core"):
+                rep.error(where, f"`range` {rng}: the core band {CORE_BAND[0]}-{CORE_BAND[1]} is core's alone")
+            elif band == "mod" and pack not in s.mod_packs:
+                rep.error(where, f"`range` {rng}: a shipped pack never takes the mod band "
+                                 f"{MOD_BAND[0]}-{MOD_BAND[1]} (python tools/data/assign_ids.py gives a pack block)")
+            for owner, (a, b) in RESERVED_BLOCKS.items():
+                if owner != pack and a <= rng[1] and rng[0] <= b:
+                    rep.error(where, f"`range` {rng} overlaps the block {a}-{b} reserved for `{owner}`")
         if not is_int(nxt):
             rep.error(where, "`next` must be a whole number (the next free number, never lowered)")
             nxt = None
