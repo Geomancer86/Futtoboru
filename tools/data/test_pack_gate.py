@@ -90,6 +90,7 @@ def test_void_row_rule():
     assert not v({"home_goals": "", "source": "SRC:x;abandoned at 85', awarded to b"})
     assert v({"home_goals": "", "source": "SRC:x;not played (nao realizado)"})
     assert not v({"home_goals": "4", "source": "SRC:x;asked for the result to be annulled; the league upheld it"})
+    assert not v({"home_goals": "", "source": "SRC:x;replay at River Plate of the annulled 26 Oct match; score not printed"})
 
 
 def test_argentine_division_files():

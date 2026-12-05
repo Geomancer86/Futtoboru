@@ -1386,5 +1386,114 @@
       "https://www.rsssf.org/tablesp/parahist.html",
       "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1916",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "san-lorenzo-de-almagro",
+      "club-atletico-tigre",
+      "quilmes-cricket-club"
+    ],
+    "reason": "AFA 1916. Tigre v Quilmes (22 October) and San Lorenzo v Quilmes (29 October) are printed wp-lp (Quilmes withdrew) and are awards without a score, kept as rows without goals, so the computed games and W of Tigre and San Lorenzo and the games and L of Quilmes lack them; with them added every club equals the printed 21 games and W-D-L. GF/GA of the scored rows equal the printed table for all 22 clubs.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg16.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1918",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-defensores-de-belgrano",
+      "argentino-de-quilmes"
+    ],
+    "reason": "AFA 1918. Defensores de Belgrano v Argentino de Quilmes (17 November) is printed wp-lp (Argentino de Quilmes withdrew), an award without a score kept as a row without goals, so the computed games and W of Defensores de Belgrano and the games and L of Argentino de Quilmes lack it; with it added both equal the printed 19 games and W-D-L. Boca Juniors 1-3 Independiente (suspended at 85, not continued) and Boca Juniors 3-0 Argentino de Quilmes (suspended at 73, not continued) keep their printed scores, which the printed table counts.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg18.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantes-la-plata",
+      "porteno-athletic-club"
+    ],
+    "reason": "AFA 1919, restarted championship (table of 20 January 1920). Estudiantes de La Plata v Porteno (30 November) is printed lp:wp (Estudiantes de La Plata lost the points; a friendly 0-0 was played): an award without a score, a row without goals, so the computed games and L of Estudiantes de La Plata and the games and W of Porteno lack it; with it added both equal the printed table. The matches of the annulled first stage are rows without goals (printed score in the note); the interim table of RSSSF equals those scores for all 19 clubs. The 13 clubs expelled or disaffiliated have no row in the final table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "velez-sarsfield",
+      "river-plate-buenos-aires",
+      "club-atletico-defensores-de-belgrano",
+      "platense",
+      "sportivo-barracas",
+      "club-atletico-san-isidro",
+      "atletico-estudiantes-buenos-aires",
+      "club-atletico-tigre"
+    ],
+    "reason": "Asociacion Amateurs 1919. Awards without a score, rows without goals: Velez Sarsfield wp-lp Sportivo Barracas (3 January 1920), Atletico Estudiantes lp-wp Defensores de Belgrano (16 November), San Isidro lp-wp River Plate (awarded 29 December), so the computed games and W-L of those clubs lack them; with them added the games and W-D-L equal the printed table. Two points of disagreement inside the source: (1) River Plate 1:1 Tigre (26 October) is annulled and replayed on 7 December; the replay score is not printed in the match list and the printed table only adds up if the replay ended 1-1 (River Plate and Tigre each one draw, one goal for and against), so the replay is staged as 1-1 with that said in its note; (2) Platense 1:0 San Isidro (abandoned in 20 minutes, San Isidro did not show up for the remaining 70) is printed with its score, but the printed table counts the win without the goal (Platense GF 22, San Isidro GA 27; the rows give 23 and 28); the printed score is kept as the rows and the difference recorded, not decided. Abandoned matches whose resolved score stood keep their goals. PM: the 7 Dec River Plate v Tigre replay has no printed score; staged without goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "banfield-athletic-club",
+      "club-atletico-huracan",
+      "porteno-athletic-club",
+      "club-atletico-del-plata",
+      "sportivo-barracas",
+      "nueva-chicago",
+      "sportivo-del-norte",
+      "estudiantes-la-plata",
+      "sportivo-palermo-buenos-aires",
+      "club-atletico-lanus",
+      "hispano-argentino",
+      "palermo-buenos-aires"
+    ],
+    "reason": "AFA Copa Campeonato 1920. Lanus, Sportivo Almagro and Palermo left the AFA and their unplayed matches were decided by point awarding; forfeits by Nueva Chicago, Estudiantes LP and Porteno were also awards. All awards are rows without goals (wp-lp / lp-wp as printed), so the computed games, W and L of most clubs lack them; with them added the games and W-D-L of every club equal the printed 24 games and W-D-L. Three rows printed lp-lp (both clubs lost the points: Palermo v Lanus, Palermo v Sportivo Almagro, Sportivo Almagro v Lanus) count as a game and a loss for both clubs in the printed table (Lanus, Sportivo Almagro and Palermo each reach their printed 24 games and 14, 17 and 19 losses only with them). GF/GA of the scored rows equal the printed table for all 13 clubs. Single source read: RSSSF; the page was read through a summarising fetch tool and every club was re-added against the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-atlanta",
+      "gimnasia-y-esgrima-la-plata",
+      "velez-sarsfield",
+      "platense",
+      "club-atletico-independiente",
+      "club-atletico-san-isidro",
+      "quilmes-cricket-club",
+      "estudiantil-porteno",
+      "ferro-carril-oeste",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-tigre",
+      "sportivo-buenos-aires",
+      "hispano-argentino",
+      "club-atletico-lanus",
+      "estudiantes-c-buenos-aires"
+    ],
+    "reason": "Asociacion Amateur 1920. Awards without a score, rows without goals: Tigre lp-wp Lanus (11 November), Atlanta wp-lp Sportivo Almagro (8 December), Velez Sarsfield wp-lp Tigre (26 December), San Isidro lp-wp Defensores de Belgrano and Sportivo Buenos Aires lp-wp Independiente (2 January 1921), Gimnasia y Esgrima LP wp-lp Sportivo Buenos Aires and Ferro Carril Oeste wp-lp Platense (19 December), and five more printed after the last round without a date (Estudiantil Porteno lp-wp Defensores de Belgrano, Lanus wp-lp Estudiantes (C), Quilmes wp-lp Sportivo Buenos Aires, Sportivo Almagro wp-lp Platense and Sportivo Buenos Aires), so the computed games, W and L of the clubs involved lack them; with them added the games and W-D-L equal the printed table. Tigre 2-0 Barracas Central (19 July) was abandoned at 60 minutes and keeps its printed score, which the table counts. Joint positions (4th, 11th) are as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ]
   }
 ]

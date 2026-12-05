@@ -16,3 +16,13 @@ Sources: RSSSF arg16.html to arg20.html (Ciullini; Gorgazzi for the 1919 Amateur
 - Undated rows (1920: 5 AAm awards, 42 AFA rows, mostly point awards, plus four scored rows whose date the page does not print: Lanus v Sportivo Barracas round 6, Sportivo Palermo v Sportivo del Norte, Estudiantes LP v Nueva Chicago, Sportivo del Norte v Banfield) have an empty date, as printed.
 - Mapping: Columbian = Sportivo de Almagro = hispano-argentino (RSSSF: "Hispano Argentino was renamed Columbian"; name Sportivo de Almagro from 15 July 1919). Quilmes = quilmes-cricket-club (as R-821, R-826). Riachuelo merged into Sportivo Barracas in 1914 (RSSSF). New clubs with no id: Eureka, Atletico Estudiantes, Estudiantes (C), Sportivo Buenos Aires, Sportivo del Norte, Palermo (identity with estudiantes-buenos-aires and palermo-athletic-club not decided).
 - Page text came through a summarising fetch tool in round chunks; two chunks (1920 AFA rounds 11 onwards) came back as a restated list rather than a quote.
+
+## Fold (R-828, 2026-12-05)
+- `incoming/R-828/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

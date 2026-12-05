@@ -1580,3 +1580,4 @@
 - 2026-12-05 · MERGE (research) · R-820 (Argentina 1906-10); gate void rule (no goals + keyword); CLAIM R-821..R-823 (research only, Jenkins freeze).
 - 2026-12-05 · MERGE (research) · R-822 (Uruguay 1911-15, CURCC-only rows filed _curcc) + R-823 (Sao Paulo 1903-10); gate void keyword cancel; CLAIM R-824, R-825.
 - 2026-12-05 · MERGE (research) · R-825 (Sao Paulo 1911-15 + APEA), R-826 (Argentina 1914-15), R-824 (Rio 1907-15 + AFRJ); gate void-row rule; validate 0; branches deleted (D49). Research only (Jenkins freeze).
+- 2026-12-05 · MERGE (research) · R-827 (Chile 1899-1915) + R-829 (Paraguay 1907-15; inferred walkover credits removed) + R-828 (Argentina 1916-20 incl. AAm; table-implied replay score blanked); gate: AAm mapped, replay rows count; validate 0; research only (freeze).
