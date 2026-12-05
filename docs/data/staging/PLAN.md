@@ -777,3 +777,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-826 | Argentina 1914 (AFA + FAF) and 1915 results + tables | merged (research) | Argentina 1914 AFA (13 in table, exact) + FAF (exact with award) and 1915 (25 clubs, 301 rows, Racing 1-0 San Isidro playoff; es Wikipedia GF/GA differs for 7 clubs, recorded); floresta-buenos-aires; Argentina real results now 1893-1915 |
 | R-827 | Chile 1899-1915 league seasons (Valparaiso / Santiago leagues; tables + results where printed) | running | `ws/R-R-827` 2026-12-05 |
 | R-828 | Argentina 1916-1920 results + tables (incl. the 1919-20 AAm split) | running | `ws/R-R-828` 2026-12-05 |
+| R-829 | Paraguay 1907-1915 results + tables | running | `ws/R-R-829` 2026-12-05 |
