@@ -1575,3 +1575,4 @@
 - 2026-12-05 · MERGE (research) · R-817 (first-season gaps at ceiling) + R-818 (Argentina 1901-05); gate skips abandoned rows; CLAIM ARG-AI-2 (builder for resources/foreign/argentina.csv so researched seasons replace simulated ones).
 - 2026-12-05 · MERGE (research) · R-819 (Uruguay 1901-10) + R-816 (Chile, Venezuela, Colombia, Ecuador firsts) + R-819b (walkover rows, 1910 calendar); validate 0, tests green; branches deleted (D49).
 - 2026-12-05 · RED (develop) · DEV #469/#470 red after my ARG-AI + research merge (c2fcb14d5): TestMatchReportTests (ARG-AI paper_abroad raw keys) + ReferenceResultsTests (1893 sorted last). Owner: research PM; FIX-RED-469 lane started (D57: 30 min, else revert -m 1).
+- 2026-12-05 · GREEN (develop) · #469 red fixed by 0856ddb6c (FIX-RED469, merged by another lane: test bundle loads fragments; ReferenceResults sorts seasons); FIX-RED-469 verified on develop head 12a3aeb23 (4 classes + 9 guards green), nothing to push, no revert.
