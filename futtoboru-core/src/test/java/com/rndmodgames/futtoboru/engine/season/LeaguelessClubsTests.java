@@ -44,6 +44,12 @@ class LeaguelessClubsTests extends BaseTest {
         return PlayerBot.newGame(1888L, s);
     }
 
+    /** the Scottish clubs in the world */
+    private static int scots(SaveGame g) {
+        return (int) g.getAllClubs().stream().filter(c -> c.getCountry() != null
+                && "scotland".equals(c.getCountry().getDataId())).map(Club::getId).distinct().count();
+    }
+
     private static FoundedLeague scottish(DatabaseLoader db) {
         return db.getFoundedLeagues().stream().filter(f -> "scottish-league".equals(f.competitionDataId()))
                 .findFirst().orElseThrow();
@@ -76,11 +82,11 @@ class LeaguelessClubsTests extends BaseTest {
         SaveGame g = bot.game();
         DatabaseLoader db = DatabaseLoader.getInstance();
         LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
-        int before = g.getAllClubs().size();
+        int before = scots(g);
         g.setGameDate(FOUNDED);
         League sl = LeagueFoundingDay.daily(ctx, g.getGameDate()).get(0);
         assertEquals(11, sl.getLeagueClubs().size(), "the League keeps its eleven founders");
-        assertEquals(before + 11 + 19, g.getAllClubs().size(), "founders and league-less clubs enter");
+        assertEquals(before + 11 + 19, scots(g), "founders and league-less clubs enter (PACK-90: the Irish League may found the same day)");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty());
         LocalDate day = LocalDate.of(1890, 9, 6);
         for (String id : scottish(db).leagueless()) {
@@ -95,7 +101,7 @@ class LeaguelessClubsTests extends BaseTest {
             assertTrue(chance > 0, id + " seeks friendlies: " + chance);
         }
         assertTrue(LeagueFoundingDay.daily(ctx, FOUNDED.plusDays(1)).isEmpty(), "entered once");
-        assertEquals(before + 30, g.getAllClubs().size());
+        assertEquals(before + 30, scots(g));
     }
 
     @Test
