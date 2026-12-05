@@ -52,6 +52,20 @@ public final class OfficialsPool {
         return p;
     }
 
+    /** W-10b: this pool without the referees {@code banned} (ids); never empty (all banned: the pool as it is) */
+    public OfficialsPool withoutReferees(java.util.Set<String> banned) {
+        if (banned == null || banned.isEmpty()) {
+            return this;
+        }
+        List<Official> kept = new ArrayList<>();
+        for (Official o : referees) {
+            if (!banned.contains(o.id())) {
+                kept.add(o);
+            }
+        }
+        return kept.isEmpty() ? this : new OfficialsPool(kept, umpires);
+    }
+
     public List<Official> referees() {
         return referees;
     }
