@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
@@ -116,5 +117,39 @@ class LeaguelessClubsTests extends BaseTest {
         assertTrue(defs.stream().anyMatch(d -> d.clubs().contains("hibernian")));
         assertTrue(CharityCupData.defs(db.getGameData(), 1889).stream()
                 .noneMatch(d -> "glasgow-charity-cup".equals(d.id())), "not before the clubs are in the world");
+    }
+
+    /**
+     * A founder already in the world (Linfield, an 1888-89 FA Cup entrant, founds the Irish League in 1890) joins as the
+     * save's own Club, even when the save holds its own copy (a loaded save): no second Club with the same id in the
+     * league (the SaveCodec "two Club objects share id" error of the 1888 bot run).
+     */
+    @Test
+    void aFounderAlreadyInTheWorldJoinsAsTheSavesOwnClub() {
+        SaveGame g = newGame().game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        List<Club> all = g.getAllClubs();
+        int at = -1;
+        for (int i = 0; i < all.size(); i++) {
+            if ("linfield".equals(all.get(i).getDataId())) {
+                at = i;
+            }
+        }
+        assertTrue(at >= 0, "Linfield is in the 1888 world");
+        Club loaded = all.get(at);
+        Club copy = new Club(loaded.getName());
+        copy.setId(loaded.getId());
+        copy.setDataId(loaded.getDataId());
+        copy.setCountry(loaded.getCountry());
+        copy.setStadium(loaded.getStadium());
+        copy.setPlayers(loaded.getPlayers());
+        all.set(at, copy);
+        LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
+        g.setGameDate(FOUNDED);
+        for (League l : LeagueFoundingDay.daily(ctx, g.getGameDate())) {
+            for (Club c : l.getLeagueClubs()) {
+                assertSame(g.getClubById(c.getId()), c, l.getName() + ": " + c.getName());
+            }
+        }
     }
 }

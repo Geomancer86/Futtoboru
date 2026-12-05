@@ -238,6 +238,12 @@ public final class LeagueFoundingDay {
                         + "` has no record in the data, left out");
                 continue;
             }
+            // a founder already in the world (Linfield played the 1888-89 FA Cup) joins as the save's own object:
+            // the loader's copy would put a second Club with the same id in the league (SaveCodec "share id")
+            Club inWorld = save.getClubById(club.getId());
+            if (inWorld != null) {
+                club = inWorld;
+            }
             League now0 = Leagues.of(save, club);
             if (now0 != null && now0 != league && higher(save, now0, league, level)) {
                 Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", f.competitionDataId() + ": " + club.getName()
@@ -394,10 +400,14 @@ public final class LeagueFoundingDay {
         if (ctx.random() == null) {
             return;
         }
+        // a league founded while a season runs (the Irish League, 14 March 1890) signs its men for the running season:
+        // they are squad men from today, and the rollover renews or replaces them as it does every club's
+        int season = Math.min(year,
+                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate()));
         for (Club club : founders) {
             if (club.getPlayers().size() < 11) {
                 int n = com.rndmodgames.futtoboru.engine.contracts.ContractManager.fillFoundingClub(ctx.game(), club,
-                        year, now.toLocalDate(), ctx.random());
+                        season, now.toLocalDate(), ctx.random());
                 Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", club.getName() + " signed " + n
                         + " men to found its League side");
             }
