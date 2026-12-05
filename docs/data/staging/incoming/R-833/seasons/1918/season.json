@@ -1,0 +1,196 @@
+{
+  "id": "1918",
+  "name": "1918 Season",
+  "description": "Staged pack for the 1918 season (calendar-year season): the Uruguayan Primera Division, the Argentine Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1918-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg18.html",
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918"
+  ],
+  "countries": [
+    "argentina",
+    "brazil",
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1918",
+      "competition": "argentine-primera-division",
+      "name": "1918 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "boca-juniors",
+        "club-atletico-san-isidro",
+        "sportivo-barracas",
+        "gimnasia-y-esgrima-la-plata",
+        "estudiantes-la-plata",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "estudiantil-porteno",
+        "porteno-athletic-club",
+        "platense",
+        "san-lorenzo-de-almagro",
+        "club-atletico-tigre",
+        "estudiantes-buenos-aires",
+        "club-atletico-defensores-de-belgrano",
+        "club-atletico-atlanta",
+        "hispano-argentino",
+        "ferro-carril-oeste",
+        "argentino-de-quilmes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg18.html"
+      ],
+      "notes": "Twenty clubs, single round-robin of 19 matches each (RSSSF arg18.html). Racing Club champions (17 wins, 2 draws, no defeat); Ferro Carril Oeste and Argentino de Quilmes relegated. Three matches were suspended and continued later (rows without goals, the continuation rows carry the score); two were suspended and not continued, their printed scores stand in the table (Boca Juniors 1-3 Independiente at 85, Boca Juniors 3-0 Argentino de Quilmes at 73). Argentino de Quilmes withdrew: its last match (17 November) is awarded to Defensores de Belgrano. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1918",
+      "competition": "campeonato-carioca",
+      "name": "1918 Campeonato Carioca",
+      "participants": [
+        "andarahy-rio",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "villa-isabel-rio",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "carioca-rio",
+        "mangueira-rio",
+        "sao-cristovao-rio",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1918.htm"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 matches each (90 rows, the last two played 5 Jan 1919); Fluminense champions. Two walkovers are rows without goals. Botafogo won the tie-break for second place (6 Apr 1919) and Mangueira the relegation qualifying test v Americano (23 Feb 1919): both in the _playoff file. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1918",
+      "competition": "campeonato-paulista-apea",
+      "name": "1918 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "internacional-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "mackenzie-college-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "clube-athletico-paulistano"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1918.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1918"
+      ],
+      "notes": "Ten clubs (Palestra Italia abandoned after six rounds), 67 rows played to 19 Jan 1919; Paulistano champions; games that did not affect the title were cancelled because of the Spanish flu (printed). Table is pt Wikipedia, equal to the rows for every club; RSSSF prints a different table (see exceptions). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "uruguayan-primera-division-1918",
+      "competition": "uruguayan-primera-division",
+      "name": "1918 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "universal-montevideo",
+        "dublin-montevideo",
+        "montevideo-wanderers-uruguay",
+        "reformers-montevideo",
+        "central-football-club-montevideo",
+        "river-plate-fc-montevideo",
+        "charley-montevideo",
+        "misiones-football-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918",
+        "https://1891.uy/campeonatos/1/1918/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). RSSSF and es Wikipedia tables agree. Rows staged: the 19 Penarol rows (1891.uy), one annulled match (9 May Penarol-Wanderers, replayed 7 Jul), the 18 played equal the table (15-2-1, 43-5). Misiones relegated, Belgrano promoted."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg18.html",
+          "notes": "First match printed 1918-04-07 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg18.html",
+          "notes": "Last league match of the calendar year 1918-11-17 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg18.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1918, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1918.htm",
+          "notes": "First match printed 1918-04-07 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1918.htm",
+          "notes": "Last match printed 1918-12-29 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1918.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1918.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1918"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1918, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1918/partidos",
+          "notes": "First printed match 1918-04-28 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1918/partidos",
+          "notes": "Last printed match within the year 1918-12-29. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1918/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1918, every month in the start year (inverted)."
+    }
+  ]
+}
