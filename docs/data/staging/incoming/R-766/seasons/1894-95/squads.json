@@ -1,0 +1,65 @@
+[
+ {
+  "club": "rotherham-town",
+  "players": [
+   "william-longden-1866"
+  ],
+  "notes": "R-766: Wikipedia infobox row Billy Longden (lead William Longden) 1893-1896 Rotherham Town."
+ },
+ {
+  "club": "darwen",
+  "players": [
+   "michael-mcavoy-1865",
+   "james-orr-1871",
+   "alexander-king-darwen-1871"
+  ],
+  "notes": "R-766: Wikipedia infobox rows McAvoy 1891-1896, Orr 1892-1895, King 1894-1895 at Darwen."
+ },
+ {
+  "club": "liverpool",
+  "players": [
+   "andrew-hannah-1864",
+   "john-drummond-1865",
+   "neil-kerr-1871",
+   "david-hannah-liverpool-1867",
+   "john-curran-liverpool-1864",
+   "hugh-henderson-liverpool-1865",
+   "james-cameron-liverpool-1868",
+   "duncan-mclean-liverpool-1868",
+   "john-mclean-liverpool-1872"
+  ],
+  "notes": "R-766: Wikipedia infobox rows at Liverpool: A. Hannah 1892-95, Drummond 1894-95, Kerr 1894-95, D. Hannah 1894-97, Curran 1894-95, Henderson 1894-95, Cameron 1894-95, D. McLean 1892-95, J. McLean 1894-97."
+ },
+ {
+  "club": "bolton-wanderers",
+  "players": [
+   "william-joyce-1865"
+  ],
+  "notes": "R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers."
+ },
+ {
+  "club": "nottingham-forest",
+  "players": [
+   "peter-mccracken-1869",
+   "neil-mccallum-1868"
+  ],
+  "notes": "R-766: Wikipedia infobox rows McCracken 1892-1899 and McCallum 1892-1895 at Nottingham Forest."
+ },
+ {
+  "club": "small-heath",
+  "players": [
+   "alex-leake-1871",
+   "arthur-littleford-1868",
+   "bill-lewis-1865"
+  ],
+  "notes": "R-766: Wikipedia infobox rows Leake 1894-1902, Littleford 1893-1895, W. J. Lewis 1894-1896 at Small Heath."
+ },
+ {
+  "club": "royal-arsenal",
+  "players": [
+   "james-boyle-1865",
+   "robert-stevenson-woolwich-arsenal-1869"
+  ],
+  "notes": "R-766: Wikipedia infobox rows Boyle 1893-1897 and Stevenson 1894-1895 at Woolwich Arsenal."
+ }
+]
