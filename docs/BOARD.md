@@ -30,6 +30,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
 | RAT-E4 (D62): RatingProfile takes a continuous R + confidence (tier kept for hand entries), five tiers shown as words + stars from R; validator accepts the fields; shipped ratings unchanged | BOOK3PRO | `b3/RAT-E4` | 2026-12-04 |
+| S2-READY: season-2 screens/letters (final table, re-election, retained list, annual meeting, 1889-90 fixtures/Home) headless tests + fixes, for the producer's weekend season-2 playtest | BOOK3PRO | `b3/S2-READY` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
@@ -37,7 +38,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-02 (claimed WS) | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
 | W-07 (merged) | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
 | W-13 (merged) | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
-| S2-READY: season-2 screens/letters (final table, re-election, retained list, annual meeting, 1889-90 fixtures/Home) headless tests + fixes, for the producer's weekend season-2 playtest | BOOK3PRO | `b3/S2-READY` | 2026-12-04 |
 
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
