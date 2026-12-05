@@ -32,3 +32,9 @@ Season totals: 1919-20: 1; 1925-26: 18.
 
 ## Check
 `python tools/data/staging.py validate --incoming R-799`
+
+## Fold (R-799, 2026-12-05)
+- `incoming/R-799/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-799.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-799.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

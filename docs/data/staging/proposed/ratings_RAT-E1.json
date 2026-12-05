@@ -22840,18 +22840,18 @@
    "club": "ardwick",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.7143,
+   "P": 0.7333,
    "confidence": 0.8,
-   "R": 0.6414,
+   "R": 0.6567,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.41,
-    "areaControl": 15.41,
-    "handToHand": 15.41,
-    "areaPositioning": 15.41,
-    "concentration": 15.41
+    "shotStopping": 15.57,
+    "areaControl": 15.57,
+    "handToHand": 15.57,
+    "areaPositioning": 15.57,
+    "concentration": 15.57
    },
-   "otherCentre": 11.91,
+   "otherCentre": 12.07,
    "draw": 2,
    "roles": [],
    "age": 27,
@@ -23342,6 +23342,37 @@
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
   {
+   "person": "sam-hardy-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.5,
+    "areaControl": 12.5,
+    "handToHand": 12.5,
+    "areaPositioning": 12.5,
+    "concentration": 13.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 37,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.5
+   },
+   "evidence": [
+    "R-702:sam-hardy-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
    "person": "tommy-smart-1865",
    "season": "1919-20",
    "club": "aston-villa",
@@ -23765,18 +23796,18 @@
    "club": "brentford",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.5714,
+   "P": 0.6,
    "confidence": 0.8,
-   "R": 0.5271,
+   "R": 0.55,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 14.27,
-    "areaControl": 14.27,
-    "handToHand": 14.27,
-    "areaPositioning": 14.27,
-    "concentration": 15.27
+    "shotStopping": 14.5,
+    "areaControl": 14.5,
+    "handToHand": 14.5,
+    "areaPositioning": 14.5,
+    "concentration": 15.5
    },
-   "otherCentre": 10.77,
+   "otherCentre": 11.0,
    "draw": 2,
    "roles": [],
    "age": 36,
@@ -23893,18 +23924,18 @@
    "club": "burslem-port-vale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.8571,
+   "P": 0.8667,
    "confidence": 0.8,
-   "R": 0.7557,
+   "R": 0.7633,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 16.56,
-    "areaControl": 16.56,
-    "handToHand": 16.56,
-    "areaPositioning": 16.56,
-    "concentration": 15.56
+    "shotStopping": 16.63,
+    "areaControl": 16.63,
+    "handToHand": 16.63,
+    "areaPositioning": 16.63,
+    "concentration": 15.63
    },
-   "otherCentre": 13.06,
+   "otherCentre": 13.13,
    "draw": 2,
    "roles": [],
    "age": 21,
@@ -24279,18 +24310,18 @@
    "club": "burslem-port-vale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.1429,
+   "P": 0.1333,
    "confidence": 0.16,
-   "R": 0.3169,
+   "R": 0.3153,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.17,
-    "areaControl": 12.17,
-    "handToHand": 12.17,
-    "areaPositioning": 12.17,
-    "concentration": 12.17
+    "shotStopping": 12.15,
+    "areaControl": 12.15,
+    "handToHand": 12.15,
+    "areaPositioning": 12.15,
+    "concentration": 12.15
    },
-   "otherCentre": 8.67,
+   "otherCentre": 8.65,
    "draw": 2,
    "roles": [],
    "age": 28,
@@ -24815,18 +24846,18 @@
    "club": "huddersfield-town",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.3571,
+   "P": 0.3333,
    "confidence": 0.48,
-   "R": 0.3534,
+   "R": 0.342,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.53,
-    "areaControl": 12.53,
-    "handToHand": 12.53,
-    "areaPositioning": 12.53,
-    "concentration": 12.53
+    "shotStopping": 12.42,
+    "areaControl": 12.42,
+    "handToHand": 12.42,
+    "areaPositioning": 12.42,
+    "concentration": 12.42
    },
-   "otherCentre": 9.03,
+   "otherCentre": 8.92,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -25651,18 +25682,18 @@
    "club": "new-brompton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.2857,
+   "P": 0.2667,
    "confidence": 0.4,
-   "R": 0.3243,
+   "R": 0.3167,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.24,
-    "areaControl": 12.24,
-    "handToHand": 12.24,
-    "areaPositioning": 12.24,
-    "concentration": 12.24
+    "shotStopping": 12.17,
+    "areaControl": 12.17,
+    "handToHand": 12.17,
+    "areaPositioning": 12.17,
+    "concentration": 12.17
    },
-   "otherCentre": 8.74,
+   "otherCentre": 8.67,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -25683,18 +25714,18 @@
    "club": "new-brompton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.4286,
+   "P": 0.4,
    "confidence": 0.8,
-   "R": 0.4129,
-   "tier": 3,
+   "R": 0.39,
+   "tier": 2,
    "keyCentres": {
-    "shotStopping": 13.13,
-    "areaControl": 13.13,
-    "handToHand": 13.13,
-    "areaPositioning": 13.13,
-    "concentration": 14.13
+    "shotStopping": 12.9,
+    "areaControl": 12.9,
+    "handToHand": 12.9,
+    "areaPositioning": 12.9,
+    "concentration": 13.9
    },
-   "otherCentre": 9.63,
+   "otherCentre": 9.4,
    "draw": 2,
    "roles": [],
    "age": 35,
@@ -25907,18 +25938,18 @@
    "club": "new-brompton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.6429,
+   "P": 0.6667,
    "confidence": 0.8,
-   "R": 0.5843,
-   "tier": 3,
+   "R": 0.6033,
+   "tier": 4,
    "keyCentres": {
-    "shotStopping": 14.84,
-    "areaControl": 14.84,
-    "handToHand": 14.84,
-    "areaPositioning": 14.84,
-    "concentration": 14.84
+    "shotStopping": 15.03,
+    "areaControl": 15.03,
+    "handToHand": 15.03,
+    "areaPositioning": 15.03,
+    "concentration": 15.03
    },
-   "otherCentre": 11.34,
+   "otherCentre": 11.53,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -26005,18 +26036,18 @@
    "club": "new-brompton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.0357,
+   "P": 0.0333,
    "confidence": 0.16,
-   "R": 0.2997,
+   "R": 0.2993,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.0,
-    "areaControl": 12.0,
-    "handToHand": 12.0,
-    "areaPositioning": 12.0,
-    "concentration": 13.0
+    "shotStopping": 11.99,
+    "areaControl": 11.99,
+    "handToHand": 11.99,
+    "areaPositioning": 11.99,
+    "concentration": 12.99
    },
-   "otherCentre": 8.5,
+   "otherCentre": 8.49,
    "draw": 2,
    "roles": [],
    "age": 42,
@@ -26229,18 +26260,18 @@
    "club": "new-brompton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.0357,
+   "P": 0.0333,
    "confidence": 0.16,
-   "R": 0.2997,
+   "R": 0.2993,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.0,
-    "areaControl": 12.0,
-    "handToHand": 12.0,
-    "areaPositioning": 12.0,
-    "concentration": 12.0
+    "shotStopping": 11.99,
+    "areaControl": 11.99,
+    "handToHand": 11.99,
+    "areaPositioning": 11.99,
+    "concentration": 11.99
    },
-   "otherCentre": 8.5,
+   "otherCentre": 8.49,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -26451,18 +26482,18 @@
    "club": "queens-park-rangers",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.2143,
+   "P": 0.2,
    "confidence": 0.24,
-   "R": 0.3174,
+   "R": 0.314,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.17,
-    "areaControl": 12.17,
-    "handToHand": 12.17,
-    "areaPositioning": 12.17,
-    "concentration": 12.17
+    "shotStopping": 12.14,
+    "areaControl": 12.14,
+    "handToHand": 12.14,
+    "areaPositioning": 12.14,
+    "concentration": 12.14
    },
-   "otherCentre": 8.67,
+   "otherCentre": 8.64,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -26828,18 +26859,18 @@
    "club": "queens-park-rangers",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.7857,
+   "P": 0.8,
    "confidence": 0.7,
-   "R": 0.655,
+   "R": 0.665,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.55,
-    "areaControl": 15.55,
-    "handToHand": 15.55,
-    "areaPositioning": 15.55,
-    "concentration": 15.55
+    "shotStopping": 15.65,
+    "areaControl": 15.65,
+    "handToHand": 15.65,
+    "areaPositioning": 15.65,
+    "concentration": 15.65
    },
-   "otherCentre": 12.05,
+   "otherCentre": 12.15,
    "draw": 2,
    "roles": [],
    "age": "unknown",
@@ -28331,18 +28362,18 @@
    "club": "stoke",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.9286,
+   "P": 0.9333,
    "confidence": 0.8,
-   "R": 0.8129,
+   "R": 0.8167,
    "tier": 5,
    "keyCentres": {
-    "shotStopping": 17.13,
-    "areaControl": 17.13,
-    "handToHand": 17.13,
-    "areaPositioning": 17.13,
-    "concentration": 17.13
+    "shotStopping": 17.17,
+    "areaControl": 17.17,
+    "handToHand": 17.17,
+    "areaPositioning": 17.17,
+    "concentration": 17.17
    },
-   "otherCentre": 13.63,
+   "otherCentre": 13.67,
    "draw": 2,
    "roles": [],
    "age": 26,
@@ -28463,18 +28494,18 @@
    "club": "ardwick",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8889,
+   "P": 0.8866,
    "confidence": 0.9,
-   "R": 0.8714,
+   "R": 0.8693,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.71,
-    "longShots": 17.71,
-    "heading": 17.71,
-    "acceleration": 17.71,
-    "positioning": 17.71
+    "speed": 17.69,
+    "longShots": 17.69,
+    "heading": 17.69,
+    "acceleration": 17.69,
+    "positioning": 17.69
    },
-   "otherCentre": 14.21,
+   "otherCentre": 14.19,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -28482,9 +28513,9 @@
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9302,
-    "O": 0.6429,
-    "H": 0.9333
+    "A": 0.9348,
+    "O": 0.6556,
+    "H": 0.9278
    },
    "evidence": [
     "R-702:billy-austin-1900:1925-26",
@@ -28499,18 +28530,18 @@
    "club": "ardwick",
    "position": "half-back",
    "pool": "half",
-   "P": 0.9697,
+   "P": 0.9706,
    "confidence": 0.9,
-   "R": 0.9077,
+   "R": 0.9085,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.08,
-    "stamina": 17.08,
-    "tackling": 18.08,
-    "teamwork": 18.58,
-    "endurance": 17.08
+    "passing": 18.09,
+    "stamina": 17.09,
+    "tackling": 18.09,
+    "teamwork": 18.59,
+    "endurance": 17.09
    },
-   "otherCentre": 14.58,
+   "otherCentre": 14.59,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -28518,9 +28549,9 @@
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9091,
-    "O": 0.3182,
-    "H": 0.9848
+    "A": 0.9118,
+    "O": 0.3088,
+    "H": 0.9853
    },
    "evidence": [
     "R-702:charlie-pringle-1894:1925-26",
@@ -28535,18 +28566,18 @@
    "club": "ardwick",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9444,
+   "P": 0.9381,
    "confidence": 0.9,
-   "R": 0.9214,
+   "R": 0.9157,
    "tier": 5,
    "keyCentres": {
-    "speed": 16.21,
-    "longShots": 18.21,
-    "heading": 18.21,
-    "acceleration": 16.21,
-    "positioning": 19.21
+    "speed": 16.16,
+    "longShots": 18.16,
+    "heading": 18.16,
+    "acceleration": 16.16,
+    "positioning": 19.16
    },
-   "otherCentre": 14.71,
+   "otherCentre": 14.66,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -28554,9 +28585,9 @@
    "age": 32,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9942,
-    "O": 0.8333,
-    "H": 0.9333
+    "A": 0.9946,
+    "O": 0.8444,
+    "H": 0.9278
    },
    "evidence": [
     "R-702:frank-roberts-1893:1925-26",
@@ -28571,18 +28602,18 @@
    "club": "ardwick",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6333,
+   "P": 0.6495,
    "confidence": 0.9,
-   "R": 0.6414,
+   "R": 0.6559,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.41,
-    "longShots": 15.41,
-    "heading": 15.41,
-    "acceleration": 15.41,
-    "positioning": 15.41
+    "speed": 15.56,
+    "longShots": 15.56,
+    "heading": 15.56,
+    "acceleration": 15.56,
+    "positioning": 15.56
    },
-   "otherCentre": 11.91,
+   "otherCentre": 12.06,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -28590,9 +28621,9 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8837,
-    "O": 0.2917,
-    "H": 0.9333
+    "A": 0.8913,
+    "O": 0.3056,
+    "H": 0.9278
    },
    "evidence": [
     "R-702:george-hicks-1902:1925-26",
@@ -28607,26 +28638,26 @@
    "club": "ardwick",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.3158,
+   "P": 0.35,
    "confidence": 0.9,
-   "R": 0.3192,
+   "R": 0.35,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.19,
-    "areaControl": 12.19,
-    "handToHand": 12.19,
-    "areaPositioning": 12.19,
-    "concentration": 12.19
+    "shotStopping": 12.5,
+    "areaControl": 12.5,
+    "handToHand": 12.5,
+    "areaPositioning": 12.5,
+    "concentration": 12.5
    },
-   "otherCentre": 8.69,
+   "otherCentre": 9.0,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3889,
+    "A": 0.4211,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:james-mitchell-ardwick-1865:1925-26",
@@ -28640,26 +28671,26 @@
    "club": "ardwick",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.6842,
+   "P": 0.7,
    "confidence": 0.9,
-   "R": 0.6508,
+   "R": 0.665,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.51,
-    "areaControl": 15.51,
-    "handToHand": 15.51,
-    "areaPositioning": 15.51,
-    "concentration": 16.51
+    "shotStopping": 15.65,
+    "areaControl": 15.65,
+    "handToHand": 15.65,
+    "areaPositioning": 15.65,
+    "concentration": 16.65
    },
-   "otherCentre": 12.01,
+   "otherCentre": 12.15,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5,
+    "A": 0.5263,
     "O": 0.5,
-    "H": 0.9474
+    "H": 0.95
    },
    "evidence": [
     "R-702:jim-goodchild-1865:1925-26",
@@ -28674,18 +28705,18 @@
    "club": "ardwick",
    "position": null,
    "pool": "unplaced",
-   "P": 0.8413,
+   "P": 0.8235,
    "confidence": 0.9,
-   "R": 0.7921,
+   "R": 0.7762,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.92,
-    "stamina": 15.92,
-    "tackling": 16.92,
-    "teamwork": 17.42,
-    "endurance": 15.92
+    "passing": 16.76,
+    "stamina": 15.76,
+    "tackling": 16.76,
+    "teamwork": 17.26,
+    "endurance": 15.76
    },
-   "otherCentre": 13.42,
+   "otherCentre": 13.26,
    "draw": 2,
    "roles": [
     "captain-leader"
@@ -28693,9 +28724,9 @@
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4098,
-    "O": 0.3511,
-    "H": 0.9603
+    "A": 0.4308,
+    "O": 0.3627,
+    "H": 0.9485
    },
    "evidence": [
     "R-702:jimmy-mcmullan-1895:1925-26",
@@ -28710,26 +28741,26 @@
    "club": "ardwick",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9683,
+   "P": 0.9559,
    "confidence": 0.9,
-   "R": 0.9064,
+   "R": 0.8953,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.06,
-    "stamina": 17.06,
-    "tackling": 18.06,
-    "teamwork": 18.56,
-    "endurance": 17.06
+    "passing": 17.95,
+    "stamina": 16.95,
+    "tackling": 17.95,
+    "teamwork": 18.45,
+    "endurance": 16.95
    },
-   "otherCentre": 14.56,
+   "otherCentre": 14.45,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.918,
-    "O": 0.3511,
-    "H": 0.9603
+    "A": 0.9231,
+    "O": 0.3627,
+    "H": 0.9485
    },
    "evidence": [
     "R-702:philip-mccloy-1896:1925-26",
@@ -28744,26 +28775,26 @@
    "club": "ardwick",
    "position": "full-back",
    "pool": "back",
-   "P": 0.8667,
+   "P": 0.8889,
    "confidence": 0.9,
-   "R": 0.815,
+   "R": 0.835,
    "tier": 5,
    "keyCentres": {
-    "tackling": 17.15,
-    "marking": 17.15,
-    "positioning": 17.15,
-    "strength": 17.15,
-    "heading": 17.15
+    "tackling": 17.35,
+    "marking": 17.35,
+    "positioning": 17.35,
+    "strength": 17.35,
+    "heading": 17.35
    },
-   "otherCentre": 13.65,
+   "otherCentre": 13.85,
    "draw": 2,
    "roles": [],
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8462,
-    "O": 0.375,
-    "H": 0.8667
+    "A": 0.875,
+    "O": 0.3667,
+    "H": 0.8889
    },
    "evidence": [
     "R-702:sam-cookson-1896:1925-26",
@@ -28798,8 +28829,8 @@
    "starsSpread": 0.65,
    "subscores": {
     "A": 1.0,
-    "O": 0.8182,
-    "H": 0.9848
+    "O": 0.7941,
+    "H": 0.9853
    },
    "evidence": [
     "R-702:sam-cowan-1901:1925-26",
@@ -28814,18 +28845,18 @@
    "club": "ardwick",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9333,
+   "P": 0.9278,
    "confidence": 0.9,
-   "R": 0.9114,
+   "R": 0.9064,
    "tier": 5,
    "keyCentres": {
-    "speed": 16.11,
-    "longShots": 18.11,
-    "heading": 18.11,
-    "acceleration": 16.11,
-    "positioning": 19.11
+    "speed": 16.06,
+    "longShots": 18.06,
+    "heading": 18.06,
+    "acceleration": 16.06,
+    "positioning": 19.06
    },
-   "otherCentre": 14.61,
+   "otherCentre": 14.56,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -28833,9 +28864,9 @@
    "age": 32,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7558,
-    "O": 0.9048,
-    "H": 0.9333
+    "A": 0.7717,
+    "O": 0.9111,
+    "H": 0.9278
    },
    "evidence": [
     "R-702:tommy-browell-1865:1925-26",
@@ -28850,18 +28881,18 @@
    "club": "ardwick",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9222,
+   "P": 0.9175,
    "confidence": 0.9,
-   "R": 0.9014,
+   "R": 0.8972,
    "tier": 5,
    "keyCentres": {
-    "speed": 18.01,
-    "longShots": 18.01,
-    "heading": 18.01,
-    "acceleration": 18.01,
-    "positioning": 18.01
+    "speed": 17.97,
+    "longShots": 17.97,
+    "heading": 17.97,
+    "acceleration": 17.97,
+    "positioning": 17.97
    },
-   "otherCentre": 14.51,
+   "otherCentre": 14.47,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -28869,9 +28900,9 @@
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9942,
-    "O": 0.6905,
-    "H": 0.9333
+    "A": 0.9946,
+    "O": 0.7,
+    "H": 0.9278
    },
    "evidence": [
     "R-702:tommy-johnson-1901:1925-26",
@@ -28886,7 +28917,7 @@
    "club": "bolton-wanderers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9778,
+   "P": 0.9742,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -28903,7 +28934,7 @@
    "age": 25,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9833
+    "H": 0.9794
    },
    "evidence": [
     "R-702:billy-butler-1900:1925-26",
@@ -28917,7 +28948,7 @@
    "club": "bolton-wanderers",
    "position": "full-back",
    "pool": "back",
-   "P": 0.9667,
+   "P": 0.9722,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -28934,7 +28965,7 @@
    "age": 28,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9667
+    "H": 0.9722
    },
    "evidence": [
     "R-702:bob-haworth-1897:1925-26",
@@ -28948,7 +28979,7 @@
    "club": "bolton-wanderers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9778,
+   "P": 0.9742,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -28965,7 +28996,7 @@
    "age": 27,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9833
+    "H": 0.9794
    },
    "evidence": [
     "R-702:david-jack-1898:1925-26",
@@ -29010,7 +29041,7 @@
    "club": "bolton-wanderers",
    "position": "full-back",
    "pool": "back",
-   "P": 0.9667,
+   "P": 0.9722,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -29027,7 +29058,7 @@
    "age": 25,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9667
+    "H": 0.9722
    },
    "evidence": [
     "R-702:harry-greenhalgh-1900:1925-26",
@@ -29041,7 +29072,7 @@
    "club": "bolton-wanderers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9921,
+   "P": 0.9853,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -29058,7 +29089,7 @@
    "age": 27,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9921
+    "H": 0.9853
    },
    "evidence": [
     "R-702:harry-nuttall-1897:1925-26",
@@ -29072,7 +29103,7 @@
    "club": "bolton-wanderers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9778,
+   "P": 0.9742,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -29089,7 +29120,7 @@
    "age": 30,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9833
+    "H": 0.9794
    },
    "evidence": [
     "R-702:jack-smith-1895:1925-26",
@@ -29103,7 +29134,7 @@
    "club": "bolton-wanderers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9921,
+   "P": 0.9853,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -29120,7 +29151,7 @@
    "age": 30,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9921
+    "H": 0.9853
    },
    "evidence": [
     "R-702:jimmy-seddon-1895:1925-26",
@@ -29153,10 +29184,72 @@
    "age": 36,
    "starsSpread": 2.0,
    "subscores": {
-    "H": 0.9833
+    "H": 0.9794
    },
    "evidence": [
     "R-702:joe-smith-1889-2:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-vizard-1889",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9742,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 9.5,
+    "positioning": 13.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9794
+   },
+   "evidence": [
+    "R-702:ted-vizard-1889:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-jennings-1865",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9853,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 10.5,
+    "tackling": 12.5,
+    "teamwork": 13.5,
+    "endurance": 10.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9853
+   },
+   "evidence": [
+    "R-702:william-jennings-1865:1925-26",
     "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -29167,26 +29260,26 @@
    "club": "brentford",
    "position": "half-back",
    "pool": "half",
-   "P": 0.5455,
+   "P": 0.5294,
    "confidence": 0.9,
-   "R": 0.5282,
+   "R": 0.5129,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.28,
-    "stamina": 14.28,
-    "tackling": 14.28,
-    "teamwork": 14.28,
-    "endurance": 14.28
+    "passing": 14.13,
+    "stamina": 14.13,
+    "tackling": 14.13,
+    "teamwork": 14.13,
+    "endurance": 14.13
    },
-   "otherCentre": 10.78,
+   "otherCentre": 10.63,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6667,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.6471,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:alan-noble-1900:1925-26",
@@ -29200,26 +29293,26 @@
    "club": "brentford",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1889,
+   "P": 0.1959,
    "confidence": 0.9,
-   "R": 0.1937,
-   "tier": 1,
+   "R": 0.2013,
+   "tier": 2,
    "keyCentres": {
-    "speed": 10.94,
-    "longShots": 10.94,
-    "heading": 10.94,
-    "acceleration": 10.94,
-    "positioning": 10.94
+    "speed": 11.01,
+    "longShots": 11.01,
+    "heading": 11.01,
+    "acceleration": 11.01,
+    "positioning": 11.01
    },
-   "otherCentre": 7.44,
+   "otherCentre": 7.51,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5233,
-    "O": 0.1845,
-    "H": 0.3889
+    "A": 0.5435,
+    "O": 0.1944,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bert-young-1899:1925-26",
@@ -29233,26 +29326,26 @@
    "club": "brentford",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3889,
+   "P": 0.433,
    "confidence": 0.9,
-   "R": 0.3737,
-   "tier": 2,
+   "R": 0.4147,
+   "tier": 3,
    "keyCentres": {
-    "speed": 12.74,
-    "longShots": 12.74,
-    "heading": 12.74,
-    "acceleration": 12.74,
-    "positioning": 12.74
+    "speed": 13.15,
+    "longShots": 13.15,
+    "heading": 13.15,
+    "acceleration": 13.15,
+    "positioning": 13.15
    },
-   "otherCentre": 9.24,
+   "otherCentre": 9.65,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4884,
-    "O": 0.4702,
-    "H": 0.3889
+    "A": 0.5109,
+    "O": 0.4944,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bill-finlayson-1899:1925-26",
@@ -29266,26 +29359,26 @@
    "club": "brentford",
    "position": "half-back",
    "pool": "half",
-   "P": 0.1212,
+   "P": 0.1176,
    "confidence": 0.72,
-   "R": 0.1916,
+   "R": 0.1868,
    "tier": 1,
    "keyCentres": {
-    "passing": 10.92,
-    "stamina": 10.92,
-    "tackling": 10.92,
-    "teamwork": 10.92,
-    "endurance": 10.92
+    "passing": 10.87,
+    "stamina": 10.87,
+    "tackling": 10.87,
+    "teamwork": 10.87,
+    "endurance": 10.87
    },
-   "otherCentre": 7.42,
+   "otherCentre": 7.37,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.1515,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.1471,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:evan-evans-1903:1925-26",
@@ -29299,26 +29392,26 @@
    "club": "brentford",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1,
+   "P": 0.1134,
    "confidence": 0.63,
-   "R": 0.1506,
+   "R": 0.1641,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.51,
-    "longShots": 10.51,
-    "heading": 10.51,
-    "acceleration": 10.51,
-    "positioning": 10.51
+    "speed": 10.64,
+    "longShots": 10.64,
+    "heading": 10.64,
+    "acceleration": 10.64,
+    "positioning": 10.64
    },
-   "otherCentre": 7.01,
+   "otherCentre": 7.14,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.05,
    "subscores": {
-    "A": 0.2442,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.25,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:frank-watson-1898:1925-26",
@@ -29332,26 +29425,26 @@
    "club": "brentford",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8182,
+   "P": 0.8235,
    "confidence": 0.9,
-   "R": 0.7736,
+   "R": 0.7776,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.74,
-    "stamina": 15.74,
-    "tackling": 16.74,
-    "teamwork": 17.24,
-    "endurance": 15.74
+    "passing": 16.78,
+    "stamina": 15.78,
+    "tackling": 16.78,
+    "teamwork": 17.28,
+    "endurance": 15.78
    },
-   "otherCentre": 13.24,
+   "otherCentre": 13.28,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7879,
-    "O": 0.8788,
-    "H": 0.4394
+    "A": 0.7941,
+    "O": 0.8824,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:harry-rae-1896:1925-26",
@@ -29365,26 +29458,26 @@
    "club": "brentford",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.0526,
+   "P": 0.1,
    "confidence": 0.18,
-   "R": 0.2965,
+   "R": 0.305,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 11.96,
-    "areaControl": 11.96,
-    "handToHand": 11.96,
-    "areaPositioning": 11.96,
-    "concentration": 11.96
+    "shotStopping": 12.05,
+    "areaControl": 12.05,
+    "handToHand": 12.05,
+    "areaPositioning": 12.05,
+    "concentration": 12.05
    },
-   "otherCentre": 8.46,
+   "otherCentre": 8.55,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.0556,
+    "A": 0.1053,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:harry-stanford-1899:1925-26",
@@ -29398,26 +29491,26 @@
    "club": "brentford",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7333,
+   "P": 0.7423,
    "confidence": 0.9,
-   "R": 0.6837,
+   "R": 0.6931,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.84,
-    "longShots": 15.84,
-    "heading": 15.84,
-    "acceleration": 15.84,
-    "positioning": 15.84
+    "speed": 15.93,
+    "longShots": 15.93,
+    "heading": 15.93,
+    "acceleration": 15.93,
+    "positioning": 15.93
    },
-   "otherCentre": 12.34,
+   "otherCentre": 12.43,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3721,
-    "O": 0.881,
-    "H": 0.3889
+    "A": 0.3804,
+    "O": 0.8889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jack-allen-1903:1925-26",
@@ -29431,26 +29524,26 @@
    "club": "brentford",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3939,
+   "P": 0.3824,
    "confidence": 0.36,
-   "R": 0.3804,
+   "R": 0.3711,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.8,
-    "stamina": 12.8,
-    "tackling": 12.8,
-    "teamwork": 12.8,
-    "endurance": 12.8
+    "passing": 12.71,
+    "stamina": 12.71,
+    "tackling": 12.71,
+    "teamwork": 12.71,
+    "endurance": 12.71
    },
-   "otherCentre": 9.3,
+   "otherCentre": 9.21,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.1212,
+    "A": 0.1176,
     "O": 1.0,
-    "H": 0.4394
+    "H": 0.4412
    },
    "evidence": [
     "R-702:jack-beacham-1902:1925-26",
@@ -29464,18 +29557,18 @@
    "club": "brentford",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5222,
+   "P": 0.5361,
    "confidence": 0.9,
-   "R": 0.4937,
+   "R": 0.5075,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.94,
-    "longShots": 13.94,
-    "heading": 13.94,
-    "acceleration": 13.94,
-    "positioning": 13.94
+    "speed": 14.08,
+    "longShots": 14.08,
+    "heading": 14.08,
+    "acceleration": 14.08,
+    "positioning": 14.08
    },
-   "otherCentre": 10.44,
+   "otherCentre": 10.58,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -29483,9 +29576,9 @@
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8605,
-    "O": 0.4167,
-    "H": 0.3889
+    "A": 0.8696,
+    "O": 0.4333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jack-lane-1898:1925-26",
@@ -29499,26 +29592,26 @@
    "club": "brentford",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3175,
+   "P": 0.3382,
    "confidence": 0.9,
-   "R": 0.3207,
+   "R": 0.3394,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.21,
-    "stamina": 12.21,
-    "tackling": 12.21,
-    "teamwork": 12.21,
-    "endurance": 12.21
+    "passing": 12.39,
+    "stamina": 12.39,
+    "tackling": 12.39,
+    "teamwork": 12.39,
+    "endurance": 12.39
    },
-   "otherCentre": 8.71,
+   "otherCentre": 8.89,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4262,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.4462,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jack-price-1900:1925-26",
@@ -29532,26 +29625,26 @@
    "club": "brentford",
    "position": null,
    "pool": "unplaced",
-   "P": 0.6667,
+   "P": 0.6765,
    "confidence": 0.9,
-   "R": 0.635,
+   "R": 0.6438,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.35,
-    "stamina": 15.35,
-    "tackling": 15.35,
-    "teamwork": 15.35,
-    "endurance": 15.35
+    "passing": 15.44,
+    "stamina": 15.44,
+    "tackling": 15.44,
+    "teamwork": 15.44,
+    "endurance": 15.44
    },
-   "otherCentre": 11.85,
+   "otherCentre": 11.94,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.918,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.9231,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:james-donnelly-1899:1925-26",
@@ -29565,26 +29658,26 @@
    "club": "brentford",
    "position": "full-back",
    "pool": "back",
-   "P": 0.4,
+   "P": 0.3889,
    "confidence": 0.9,
-   "R": 0.395,
+   "R": 0.385,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.95,
-    "marking": 12.95,
-    "positioning": 12.95,
-    "strength": 12.95,
-    "heading": 12.95
+    "tackling": 12.85,
+    "marking": 12.85,
+    "positioning": 12.85,
+    "strength": 12.85,
+    "heading": 12.85
    },
-   "otherCentre": 9.45,
+   "otherCentre": 9.35,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5385,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.5,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:james-mcclennon-1900:1925-26",
@@ -29598,26 +29691,26 @@
    "club": "brentford",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6061,
+   "P": 0.5882,
    "confidence": 0.9,
-   "R": 0.5827,
+   "R": 0.5659,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.83,
-    "stamina": 14.33,
-    "tackling": 14.83,
-    "teamwork": 13.83,
-    "endurance": 14.33
+    "passing": 14.66,
+    "stamina": 14.16,
+    "tackling": 14.66,
+    "teamwork": 13.66,
+    "endurance": 14.16
    },
-   "otherCentre": 11.33,
+   "otherCentre": 11.16,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7576,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.7647,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:jimmy-walton-1904:1925-26",
@@ -29631,30 +29724,63 @@
    "club": "brentford",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.8947,
+   "P": 0.9,
    "confidence": 0.9,
-   "R": 0.8403,
+   "R": 0.845,
    "tier": 5,
    "keyCentres": {
-    "shotStopping": 17.4,
-    "areaControl": 17.4,
-    "handToHand": 17.4,
-    "areaPositioning": 17.4,
-    "concentration": 17.9
+    "shotStopping": 17.45,
+    "areaControl": 17.45,
+    "handToHand": 17.45,
+    "areaPositioning": 17.45,
+    "concentration": 17.95
    },
-   "otherCentre": 13.9,
+   "otherCentre": 13.95,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9444,
+    "A": 0.9474,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:john-thomson-1896:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "percival-whitton-1892",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3814,
+   "confidence": 0.9,
+   "R": 0.3683,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.68,
+    "longShots": 12.68,
+    "heading": 12.68,
+    "acceleration": 10.68,
+    "positioning": 13.68
+   },
+   "otherCentre": 9.18,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6087,
+    "O": 0.3889,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:percival-whitton-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad table prints Percival Whitton; appearances table prints Percy Whitton)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -29664,26 +29790,26 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.4545,
+   "P": 0.4118,
    "confidence": 0.9,
-   "R": 0.4264,
-   "tier": 3,
+   "R": 0.3982,
+   "tier": 2,
    "keyCentres": {
-    "passing": 13.26,
-    "stamina": 13.26,
-    "tackling": 13.26,
-    "teamwork": 13.26,
-    "endurance": 13.26
+    "passing": 12.98,
+    "stamina": 12.98,
+    "tackling": 12.98,
+    "teamwork": 12.98,
+    "endurance": 12.98
    },
-   "otherCentre": 9.76,
+   "otherCentre": 9.48,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5758,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.5588,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:arden-maddison-1900:1925-26",
@@ -29697,26 +29823,26 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3444,
+   "P": 0.3608,
    "confidence": 0.9,
-   "R": 0.3367,
+   "R": 0.3522,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.37,
-    "longShots": 12.37,
-    "heading": 12.37,
-    "acceleration": 12.37,
-    "positioning": 12.37
+    "speed": 12.52,
+    "longShots": 12.52,
+    "heading": 12.52,
+    "acceleration": 12.52,
+    "positioning": 12.52
    },
-   "otherCentre": 8.87,
+   "otherCentre": 9.02,
    "draw": 2,
    "roles": [],
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5814,
-    "O": 0.3095,
-    "H": 0.3889
+    "A": 0.5978,
+    "O": 0.3222,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-briscoe-1896:1925-26",
@@ -29730,26 +29856,26 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2111,
+   "P": 0.2165,
    "confidence": 0.9,
-   "R": 0.2167,
+   "R": 0.2223,
    "tier": 2,
    "keyCentres": {
-    "speed": 9.17,
-    "longShots": 11.17,
-    "heading": 11.17,
-    "acceleration": 9.17,
-    "positioning": 12.17
+    "speed": 9.22,
+    "longShots": 11.22,
+    "heading": 11.22,
+    "acceleration": 9.22,
+    "positioning": 12.22
    },
-   "otherCentre": 7.67,
+   "otherCentre": 7.72,
    "draw": 2,
    "roles": [],
    "age": 32,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4244,
-    "O": 0.256,
-    "H": 0.3889
+    "A": 0.4402,
+    "O": 0.2667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-tempest-1893:1925-26",
@@ -29763,26 +29889,26 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.1515,
+   "P": 0.1471,
    "confidence": 0.9,
-   "R": 0.1537,
+   "R": 0.16,
    "tier": 1,
    "keyCentres": {
-    "passing": 10.54,
-    "stamina": 9.54,
-    "tackling": 10.54,
-    "teamwork": 11.04,
-    "endurance": 9.54
+    "passing": 10.6,
+    "stamina": 9.6,
+    "tackling": 10.6,
+    "teamwork": 11.1,
+    "endurance": 9.6
    },
-   "otherCentre": 7.04,
+   "otherCentre": 7.1,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2121,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.2059,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:ernest-collinge-1895:1925-26",
@@ -29796,26 +29922,26 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0778,
+   "P": 0.0928,
    "confidence": 0.54,
-   "R": 0.1647,
+   "R": 0.1763,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.65,
-    "longShots": 10.65,
-    "heading": 10.65,
-    "acceleration": 10.65,
-    "positioning": 10.65
+    "speed": 10.76,
+    "longShots": 10.76,
+    "heading": 10.76,
+    "acceleration": 10.76,
+    "positioning": 10.76
    },
-   "otherCentre": 7.15,
+   "otherCentre": 7.26,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.1977,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.2065,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:harold-salt-burslem-port-vale-1865:1925-26",
@@ -29829,18 +29955,18 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4111,
+   "P": 0.4124,
    "confidence": 0.9,
-   "R": 0.3967,
+   "R": 0.3986,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.97,
-    "longShots": 12.97,
-    "heading": 12.97,
-    "acceleration": 12.97,
-    "positioning": 12.97
+    "speed": 12.99,
+    "longShots": 12.99,
+    "heading": 12.99,
+    "acceleration": 12.99,
+    "positioning": 12.99
    },
-   "otherCentre": 9.47,
+   "otherCentre": 9.49,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -29848,9 +29974,9 @@
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9186,
-    "O": 0.2381,
-    "H": 0.3889
+    "A": 0.9239,
+    "O": 0.2444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jack-lowe-1900:1925-26",
@@ -29864,26 +29990,26 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.7333,
+   "P": 0.7778,
    "confidence": 0.9,
-   "R": 0.695,
+   "R": 0.735,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.95,
-    "marking": 15.95,
-    "positioning": 15.95,
-    "strength": 15.95,
-    "heading": 15.95
+    "tackling": 16.35,
+    "marking": 16.35,
+    "positioning": 16.35,
+    "strength": 16.35,
+    "heading": 16.35
    },
-   "otherCentre": 12.45,
+   "otherCentre": 12.85,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9231,
-    "O": 0.8333,
-    "H": 0.3333
+    "A": 0.9375,
+    "O": 0.8,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:jimmy-oakes-1902:1925-26",
@@ -29897,29 +30023,62 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.05,
+   "P": 0.067,
    "confidence": 0.36,
-   "R": 0.1887,
+   "R": 0.1997,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.39,
-    "longShots": 10.89,
-    "heading": 10.89,
-    "acceleration": 10.39,
-    "positioning": 9.89
+    "speed": 10.5,
+    "longShots": 11.0,
+    "heading": 11.0,
+    "acceleration": 10.5,
+    "positioning": 10.0
    },
-   "otherCentre": 7.39,
+   "otherCentre": 7.5,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.1337,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.1467,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joe-pointon-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-connelly-burslem-port-vale-1865",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7941,
+   "confidence": 0.9,
+   "R": 0.7424,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.42,
+    "stamina": 16.42,
+    "tackling": 16.42,
+    "teamwork": 16.42,
+    "endurance": 16.42
+   },
+   "otherCentre": 12.92,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7353,
+    "O": 0.8382,
+    "H": 0.4412
+   },
+   "evidence": [
+    "R-702:robert-connelly-burslem-port-vale-1865:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -29930,9 +30089,9 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3636,
+   "P": 0.3529,
    "confidence": 0.9,
-   "R": 0.3446,
+   "R": 0.3453,
    "tier": 2,
    "keyCentres": {
     "passing": 12.45,
@@ -29947,9 +30106,9 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4848,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.4706,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:sidney-blunt-1902:1925-26",
@@ -29963,26 +30122,26 @@
    "club": "burslem-port-vale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.5789,
+   "P": 0.6,
    "confidence": 0.9,
-   "R": 0.5561,
+   "R": 0.575,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 14.56,
-    "areaControl": 14.56,
-    "handToHand": 14.56,
-    "areaPositioning": 14.56,
-    "concentration": 15.56
+    "shotStopping": 14.75,
+    "areaControl": 14.75,
+    "handToHand": 14.75,
+    "areaPositioning": 14.75,
+    "concentration": 15.75
    },
-   "otherCentre": 11.06,
+   "otherCentre": 11.25,
    "draw": 2,
    "roles": [],
    "age": 39,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7222,
+    "A": 0.7368,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:tom-fern-1886:1925-26",
@@ -29996,26 +30155,26 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5444,
+   "P": 0.5567,
    "confidence": 0.9,
-   "R": 0.5167,
+   "R": 0.5285,
    "tier": 3,
    "keyCentres": {
-    "speed": 11.17,
-    "longShots": 14.17,
-    "heading": 14.17,
-    "acceleration": 11.17,
-    "positioning": 15.17
+    "speed": 11.28,
+    "longShots": 14.28,
+    "heading": 14.28,
+    "acceleration": 11.28,
+    "positioning": 15.28
    },
-   "otherCentre": 10.67,
+   "otherCentre": 10.78,
    "draw": 2,
    "roles": [],
    "age": 36,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7442,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.7609,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:tom-page-1888:1925-26",
@@ -30029,18 +30188,18 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9111,
+   "P": 0.9072,
    "confidence": 0.9,
-   "R": 0.8467,
+   "R": 0.8439,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.47,
-    "longShots": 17.47,
-    "heading": 17.47,
-    "acceleration": 17.47,
-    "positioning": 17.47
+    "speed": 17.44,
+    "longShots": 17.44,
+    "heading": 17.44,
+    "acceleration": 17.44,
+    "positioning": 17.44
    },
-   "otherCentre": 13.97,
+   "otherCentre": 13.94,
    "draw": 2,
    "roles": [
     "prolific-scorer",
@@ -30049,9 +30208,9 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8372,
-    "O": 0.9524,
-    "H": 0.3889
+    "A": 0.8478,
+    "O": 0.9556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:wilf-kirkham-1901:1925-26",
@@ -30065,26 +30224,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0222,
+   "P": 0.0206,
    "confidence": 0.09,
-   "R": 0.2426,
+   "R": 0.2509,
    "tier": 2,
    "keyCentres": {
-    "speed": 10.43,
-    "longShots": 11.43,
-    "heading": 11.43,
-    "acceleration": 10.43,
-    "positioning": 11.93
+    "speed": 10.51,
+    "longShots": 11.51,
+    "heading": 11.51,
+    "acceleration": 10.51,
+    "positioning": 12.01
    },
-   "otherCentre": 7.93,
+   "otherCentre": 8.01,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0465,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.0435,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:alfie-hagan-1865:1925-26",
@@ -30098,18 +30257,18 @@
    "club": "cardiff-city",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8485,
+   "P": 0.8529,
    "confidence": 0.9,
-   "R": 0.8022,
+   "R": 0.8056,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.02,
-    "stamina": 15.02,
-    "tackling": 17.02,
-    "teamwork": 18.02,
-    "endurance": 15.02
+    "passing": 17.06,
+    "stamina": 15.06,
+    "tackling": 17.06,
+    "teamwork": 18.06,
+    "endurance": 15.06
    },
-   "otherCentre": 13.52,
+   "otherCentre": 13.56,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -30117,9 +30276,9 @@
    "age": 34,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9545,
-    "O": 0.6667,
-    "H": 0.4394
+    "A": 0.9559,
+    "O": 0.6471,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:billy-hardy-1865:1925-26",
@@ -30133,26 +30292,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1778,
+   "P": 0.1856,
    "confidence": 0.9,
-   "R": 0.1864,
+   "R": 0.1944,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.86,
-    "longShots": 10.86,
-    "heading": 10.86,
-    "acceleration": 10.86,
-    "positioning": 10.86
+    "speed": 10.94,
+    "longShots": 10.94,
+    "heading": 10.94,
+    "acceleration": 10.94,
+    "positioning": 10.94
    },
-   "otherCentre": 7.36,
+   "otherCentre": 7.44,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5349,
-    "O": 0.1429,
-    "H": 0.3889
+    "A": 0.5543,
+    "O": 0.1556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:denis-lawson-1897:1925-26",
@@ -30166,26 +30325,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.254,
+   "P": 0.2647,
    "confidence": 0.54,
-   "R": 0.3018,
+   "R": 0.3175,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.02,
-    "stamina": 12.02,
-    "tackling": 12.02,
-    "teamwork": 12.02,
-    "endurance": 12.02
+    "passing": 12.17,
+    "stamina": 12.17,
+    "tackling": 12.17,
+    "teamwork": 12.17,
+    "endurance": 12.17
    },
-   "otherCentre": 8.52,
+   "otherCentre": 8.67,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.3279,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.3385,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:ebor-reed-1865:1925-26",
@@ -30199,26 +30358,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0889,
+   "P": 0.1031,
    "confidence": 0.54,
-   "R": 0.1696,
+   "R": 0.1816,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.7,
-    "longShots": 10.7,
-    "heading": 10.7,
-    "acceleration": 10.7,
-    "positioning": 10.7
+    "speed": 10.82,
+    "longShots": 10.82,
+    "heading": 10.82,
+    "acceleration": 10.82,
+    "positioning": 10.82
    },
-   "otherCentre": 7.2,
+   "otherCentre": 7.32,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.2151,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.2228,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:elvet-collins-1865:1925-26",
@@ -30232,26 +30391,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.6508,
+   "P": 0.6618,
    "confidence": 0.9,
-   "R": 0.6215,
+   "R": 0.6335,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.22,
-    "stamina": 14.22,
-    "tackling": 15.22,
-    "teamwork": 15.72,
-    "endurance": 14.22
+    "passing": 15.34,
+    "stamina": 14.34,
+    "tackling": 15.34,
+    "teamwork": 15.84,
+    "endurance": 14.34
    },
-   "otherCentre": 11.72,
+   "otherCentre": 11.84,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.623,
-    "O": 0.8085,
-    "H": 0.4127
+    "A": 0.6462,
+    "O": 0.8235,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:fred-keenor-1894:1925-26",
@@ -30265,26 +30424,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2,
+   "P": 0.2062,
    "confidence": 0.9,
-   "R": 0.2064,
+   "R": 0.2129,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.06,
-    "longShots": 11.06,
-    "heading": 11.06,
-    "acceleration": 11.06,
-    "positioning": 11.06
+    "speed": 11.13,
+    "longShots": 11.13,
+    "heading": 11.13,
+    "acceleration": 11.13,
+    "positioning": 11.13
    },
-   "otherCentre": 7.56,
+   "otherCentre": 7.63,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5,
-    "O": 0.2024,
-    "H": 0.3889
+    "A": 0.5217,
+    "O": 0.2111,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:george-mclachlan-1902:1925-26",
@@ -30298,9 +30457,9 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6667,
+   "P": 0.6598,
    "confidence": 0.54,
-   "R": 0.4816,
+   "R": 0.4822,
    "tier": 3,
    "keyCentres": {
     "speed": 13.82,
@@ -30315,9 +30474,9 @@
    "age": 28,
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.2151,
-    "O": 0.9167,
-    "H": 0.3889
+    "A": 0.2228,
+    "O": 0.9222,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:harry-beadles-1897:1925-26",
@@ -30331,25 +30490,25 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0667,
+   "P": 0.0825,
    "confidence": 0.0,
-   "R": 0.2644,
+   "R": 0.2737,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.64,
-    "longShots": 11.64,
-    "heading": 11.64,
-    "acceleration": 11.64,
-    "positioning": 11.64
+    "speed": 11.74,
+    "longShots": 11.74,
+    "heading": 11.74,
+    "acceleration": 11.74,
+    "positioning": 11.74
    },
-   "otherCentre": 8.14,
+   "otherCentre": 8.24,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 2.0,
    "subscores": {
     "A": 0.0,
-    "H": 0.3889
+    "H": 0.3918
    },
    "evidence": [
     "R-702:harry-mccracken-1865:1925-26",
@@ -30363,26 +30522,26 @@
    "club": "cardiff-city",
    "position": "half-back",
    "pool": "half",
-   "P": 0.1818,
+   "P": 0.1765,
    "confidence": 0.9,
-   "R": 0.2022,
-   "tier": 2,
+   "R": 0.1968,
+   "tier": 1,
    "keyCentres": {
-    "passing": 11.02,
-    "stamina": 11.02,
-    "tackling": 11.02,
-    "teamwork": 11.02,
-    "endurance": 11.02
+    "passing": 10.97,
+    "stamina": 10.97,
+    "tackling": 10.97,
+    "teamwork": 10.97,
+    "endurance": 10.97
    },
-   "otherCentre": 7.52,
+   "otherCentre": 7.47,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2727,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.2647,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:harry-wake-1901:1925-26",
@@ -30396,26 +30555,26 @@
    "club": "cardiff-city",
    "position": "half-back",
    "pool": "half",
-   "P": 0.0606,
+   "P": 0.0588,
    "confidence": 0.27,
-   "R": 0.2977,
+   "R": 0.2929,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.98,
-    "stamina": 10.98,
-    "tackling": 11.98,
-    "teamwork": 12.48,
-    "endurance": 10.98
+    "passing": 11.93,
+    "stamina": 10.93,
+    "tackling": 11.93,
+    "teamwork": 12.43,
+    "endurance": 10.93
    },
-   "otherCentre": 8.48,
+   "otherCentre": 8.43,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.0606,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.0588,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:herbie-evans-1894:1925-26",
@@ -30429,18 +30588,18 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8556,
+   "P": 0.8557,
    "confidence": 0.9,
-   "R": 0.7964,
+   "R": 0.7975,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.96,
-    "longShots": 16.96,
-    "heading": 16.96,
-    "acceleration": 16.96,
-    "positioning": 16.96
+    "speed": 16.97,
+    "longShots": 16.97,
+    "heading": 16.97,
+    "acceleration": 16.97,
+    "positioning": 16.97
    },
-   "otherCentre": 13.46,
+   "otherCentre": 13.47,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -30448,9 +30607,9 @@
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6744,
-    "O": 0.9286,
-    "H": 0.3889
+    "A": 0.6957,
+    "O": 0.9333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:hughie-ferguson-1898:1925-26",
@@ -30464,26 +30623,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1587,
+   "P": 0.1765,
    "confidence": 0.27,
-   "R": 0.3042,
+   "R": 0.3246,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.04,
-    "stamina": 9.04,
-    "tackling": 12.04,
-    "teamwork": 13.04,
-    "endurance": 9.04
+    "passing": 12.25,
+    "stamina": 9.25,
+    "tackling": 12.25,
+    "teamwork": 13.25,
+    "endurance": 9.25
    },
-   "otherCentre": 8.54,
+   "otherCentre": 8.75,
    "draw": 2,
    "roles": [],
    "age": 39,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.1967,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.2154,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jack-page-1865:1925-26",
@@ -30497,26 +30656,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3651,
+   "P": 0.3971,
    "confidence": 0.9,
-   "R": 0.3644,
+   "R": 0.3953,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.64,
-    "stamina": 9.64,
-    "tackling": 12.64,
-    "teamwork": 13.64,
-    "endurance": 9.64
+    "passing": 12.95,
+    "stamina": 9.95,
+    "tackling": 12.95,
+    "teamwork": 13.95,
+    "endurance": 9.95
    },
-   "otherCentre": 9.14,
+   "otherCentre": 9.45,
    "draw": 2,
    "roles": [],
    "age": 37,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5246,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.5538,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jimmy-blair-1888:1925-26",
@@ -30530,26 +30689,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2778,
+   "P": 0.2887,
    "confidence": 0.9,
-   "R": 0.2764,
+   "R": 0.2872,
    "tier": 2,
    "keyCentres": {
-    "speed": 10.76,
-    "longShots": 11.76,
-    "heading": 11.76,
-    "acceleration": 10.76,
-    "positioning": 12.26
+    "speed": 10.87,
+    "longShots": 11.87,
+    "heading": 11.87,
+    "acceleration": 10.87,
+    "positioning": 12.37
    },
-   "otherCentre": 8.26,
+   "otherCentre": 8.37,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3605,
-    "O": 0.3274,
-    "H": 0.3889
+    "A": 0.3696,
+    "O": 0.3389,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-gill-1894:1925-26",
@@ -30563,26 +30722,26 @@
    "club": "cardiff-city",
    "position": "full-back",
    "pool": "back",
-   "P": 0.6667,
+   "P": 0.7222,
    "confidence": 0.9,
-   "R": 0.635,
+   "R": 0.685,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.35,
-    "marking": 15.35,
-    "positioning": 15.35,
-    "strength": 15.35,
-    "heading": 15.35
+    "tackling": 15.85,
+    "marking": 15.85,
+    "positioning": 15.85,
+    "strength": 15.85,
+    "heading": 15.85
    },
-   "otherCentre": 11.85,
+   "otherCentre": 12.35,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7692,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.8125,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:jimmy-nelson-1901:1925-26",
@@ -30596,26 +30755,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4889,
+   "P": 0.5155,
    "confidence": 0.9,
-   "R": 0.4664,
+   "R": 0.4913,
    "tier": 3,
    "keyCentres": {
-    "speed": 12.66,
-    "longShots": 13.66,
-    "heading": 13.66,
-    "acceleration": 12.66,
-    "positioning": 14.16
+    "speed": 12.91,
+    "longShots": 13.91,
+    "heading": 13.91,
+    "acceleration": 12.91,
+    "positioning": 14.41
    },
-   "otherCentre": 10.16,
+   "otherCentre": 10.41,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6047,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.6304,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joe-cassidy-1894:1925-26",
@@ -30629,26 +30788,26 @@
    "club": "cardiff-city",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.2632,
+   "P": 0.3,
    "confidence": 0.9,
-   "R": 0.2718,
+   "R": 0.305,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 11.72,
-    "areaControl": 11.72,
-    "handToHand": 11.72,
-    "areaPositioning": 11.72,
-    "concentration": 11.72
+    "shotStopping": 12.05,
+    "areaControl": 12.05,
+    "handToHand": 12.05,
+    "areaPositioning": 12.05,
+    "concentration": 12.05
    },
-   "otherCentre": 8.22,
+   "otherCentre": 8.55,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2778,
+    "A": 0.3158,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:joe-hills-1897:1925-26",
@@ -30662,26 +30821,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.6825,
+   "P": 0.7206,
    "confidence": 0.9,
-   "R": 0.6501,
+   "R": 0.6865,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.5,
-    "stamina": 15.5,
-    "tackling": 15.5,
-    "teamwork": 15.5,
-    "endurance": 15.5
+    "passing": 15.86,
+    "stamina": 15.86,
+    "tackling": 15.86,
+    "teamwork": 15.86,
+    "endurance": 15.86
    },
-   "otherCentre": 12.0,
+   "otherCentre": 12.36,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5574,
-    "O": 0.9574,
-    "H": 0.4127
+    "A": 0.5846,
+    "O": 0.9608,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:joe-nicholson-1898:1925-26",
@@ -30695,26 +30854,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.127,
+   "P": 0.1471,
    "confidence": 0.18,
-   "R": 0.3164,
+   "R": 0.3376,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.16,
-    "stamina": 12.16,
-    "tackling": 12.16,
-    "teamwork": 12.16,
-    "endurance": 12.16
+    "passing": 12.38,
+    "stamina": 12.38,
+    "tackling": 12.38,
+    "teamwork": 12.38,
+    "endurance": 12.38
    },
-   "otherCentre": 8.66,
+   "otherCentre": 8.88,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.1475,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.1692,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:john-jennings-1865:1925-26",
@@ -30728,18 +30887,18 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5778,
+   "P": 0.5773,
    "confidence": 0.9,
-   "R": 0.5464,
+   "R": 0.547,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.46,
-    "longShots": 14.46,
-    "heading": 14.46,
-    "acceleration": 14.46,
-    "positioning": 14.46
+    "speed": 14.47,
+    "longShots": 14.47,
+    "heading": 14.47,
+    "acceleration": 14.47,
+    "positioning": 14.47
    },
-   "otherCentre": 10.96,
+   "otherCentre": 10.97,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -30747,9 +30906,9 @@
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9419,
-    "O": 0.4405,
-    "H": 0.3889
+    "A": 0.9457,
+    "O": 0.4556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:len-davies-1899:1925-26",
@@ -30763,26 +30922,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1556,
+   "P": 0.1649,
    "confidence": 0.72,
-   "R": 0.186,
+   "R": 0.1954,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.86,
-    "longShots": 10.86,
-    "heading": 10.86,
-    "acceleration": 10.86,
-    "positioning": 10.86
+    "speed": 10.95,
+    "longShots": 10.95,
+    "heading": 10.95,
+    "acceleration": 10.95,
+    "positioning": 10.95
    },
-   "otherCentre": 7.36,
+   "otherCentre": 7.45,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.2558,
-    "O": 0.256,
-    "H": 0.3889
+    "A": 0.2609,
+    "O": 0.2667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:potter-smith-1865:1925-26",
@@ -30796,26 +30955,26 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4667,
+   "P": 0.4742,
    "confidence": 0.27,
-   "R": 0.319,
+   "R": 0.3279,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.69,
-    "longShots": 12.19,
-    "heading": 12.19,
-    "acceleration": 11.69,
-    "positioning": 11.19
+    "speed": 11.78,
+    "longShots": 12.28,
+    "heading": 12.28,
+    "acceleration": 11.78,
+    "positioning": 11.28
    },
-   "otherCentre": 8.69,
+   "otherCentre": 8.78,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.093,
-    "O": 0.7917,
-    "H": 0.3889
+    "A": 0.0978,
+    "O": 0.8056,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:sam-smith-1904:1925-26",
@@ -30829,26 +30988,26 @@
    "club": "cardiff-city",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.5263,
+   "P": 0.55,
    "confidence": 0.9,
-   "R": 0.5087,
+   "R": 0.53,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 14.09,
-    "areaControl": 14.09,
-    "handToHand": 14.09,
-    "areaPositioning": 14.09,
-    "concentration": 14.09
+    "shotStopping": 14.3,
+    "areaControl": 14.3,
+    "handToHand": 14.3,
+    "areaPositioning": 14.3,
+    "concentration": 14.3
    },
-   "otherCentre": 10.59,
+   "otherCentre": 10.8,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6667,
+    "A": 0.6842,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:tom-farquharson-1899:1925-26",
@@ -30862,26 +31021,26 @@
    "club": "cardiff-city",
    "position": "half-back",
    "pool": "half",
-   "P": 0.5758,
+   "P": 0.5588,
    "confidence": 0.9,
-   "R": 0.5567,
+   "R": 0.5409,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.57,
-    "stamina": 14.57,
-    "tackling": 14.57,
-    "teamwork": 14.57,
-    "endurance": 14.57
+    "passing": 14.41,
+    "stamina": 14.41,
+    "tackling": 14.41,
+    "teamwork": 14.41,
+    "endurance": 14.41
    },
-   "otherCentre": 11.07,
+   "otherCentre": 10.91,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.697,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.6765,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:tom-sloan-1900:1925-26",
@@ -30895,26 +31054,26 @@
    "club": "cardiff-city",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5873,
+   "P": 0.6029,
    "confidence": 0.9,
-   "R": 0.5644,
+   "R": 0.5806,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.64,
-    "stamina": 14.64,
-    "tackling": 14.64,
-    "teamwork": 14.64,
-    "endurance": 14.64
+    "passing": 14.81,
+    "stamina": 14.81,
+    "tackling": 14.81,
+    "teamwork": 14.81,
+    "endurance": 14.81
    },
-   "otherCentre": 11.14,
+   "otherCentre": 11.31,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8197,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.8308,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:tom-watson-1902:1925-26",
@@ -30928,18 +31087,18 @@
    "club": "cardiff-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6556,
+   "P": 0.6804,
    "confidence": 0.9,
-   "R": 0.6164,
+   "R": 0.6397,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.16,
-    "longShots": 15.16,
-    "heading": 15.16,
-    "acceleration": 15.16,
-    "positioning": 15.16
+    "speed": 15.4,
+    "longShots": 15.4,
+    "heading": 15.4,
+    "acceleration": 15.4,
+    "positioning": 15.4
    },
-   "otherCentre": 11.66,
+   "otherCentre": 11.9,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -30947,9 +31106,9 @@
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9012,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.9076,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:willie-davies-1900:1925-26",
@@ -30963,26 +31122,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8,
+   "P": 0.7835,
    "confidence": 0.09,
-   "R": 0.6163,
+   "R": 0.622,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.16,
-    "longShots": 15.16,
-    "heading": 15.16,
-    "acceleration": 15.16,
-    "positioning": 15.16
+    "speed": 15.22,
+    "longShots": 15.22,
+    "heading": 15.22,
+    "acceleration": 15.22,
+    "positioning": 15.22
    },
-   "otherCentre": 11.66,
+   "otherCentre": 11.72,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0349,
-    "O": 0.9821,
-    "H": 0.8444
+    "A": 0.0326,
+    "O": 0.9833,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:albert-smith-1900:1925-26",
@@ -30996,18 +31155,18 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9,
+   "P": 0.8969,
    "confidence": 0.9,
-   "R": 0.8698,
+   "R": 0.8678,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.2,
-    "longShots": 17.7,
-    "heading": 17.7,
-    "acceleration": 17.2,
-    "positioning": 16.7
+    "speed": 17.18,
+    "longShots": 17.68,
+    "heading": 17.68,
+    "acceleration": 17.18,
+    "positioning": 16.68
    },
-   "otherCentre": 14.2,
+   "otherCentre": 14.18,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -31015,9 +31174,9 @@
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8721,
-    "O": 0.7143,
-    "H": 0.8444
+    "A": 0.8804,
+    "O": 0.7222,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:alex-jackson-1905:1925-26",
@@ -31031,26 +31190,26 @@
    "club": "huddersfield-town",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.4211,
+   "P": 0.5,
    "confidence": 0.9,
-   "R": 0.4139,
+   "R": 0.485,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 13.14,
-    "areaControl": 13.14,
-    "handToHand": 13.14,
-    "areaPositioning": 13.14,
-    "concentration": 13.14
+    "shotStopping": 13.85,
+    "areaControl": 13.85,
+    "handToHand": 13.85,
+    "areaPositioning": 13.85,
+    "concentration": 13.85
    },
-   "otherCentre": 9.64,
+   "otherCentre": 10.35,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3333,
+    "A": 0.3684,
     "O": 0.5,
-    "H": 0.8684
+    "H": 0.875
    },
    "evidence": [
     "R-702:billy-mercer-1892:1925-26",
@@ -31064,26 +31223,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5667,
+   "P": 0.5876,
    "confidence": 0.9,
-   "R": 0.5698,
+   "R": 0.5895,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.7,
-    "longShots": 14.7,
-    "heading": 14.7,
-    "acceleration": 13.7,
-    "positioning": 15.2
+    "speed": 13.89,
+    "longShots": 14.89,
+    "heading": 14.89,
+    "acceleration": 13.89,
+    "positioning": 15.39
    },
-   "otherCentre": 11.2,
+   "otherCentre": 11.39,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6163,
-    "O": 0.4286,
-    "H": 0.8444
+    "A": 0.6413,
+    "O": 0.4444,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:billy-smith-1865-2:1925-26",
@@ -31097,18 +31256,18 @@
    "club": "huddersfield-town",
    "position": "half-back",
    "pool": "half",
-   "P": 0.9394,
+   "P": 0.9412,
    "confidence": 0.9,
-   "R": 0.8805,
+   "R": 0.8821,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.8,
-    "stamina": 16.8,
-    "tackling": 17.8,
-    "teamwork": 18.3,
-    "endurance": 16.8
+    "passing": 17.82,
+    "stamina": 16.82,
+    "tackling": 17.82,
+    "teamwork": 18.32,
+    "endurance": 16.82
    },
-   "otherCentre": 14.3,
+   "otherCentre": 14.32,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -31116,9 +31275,9 @@
    "age": 31,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8485,
-    "O": 0.3182,
-    "H": 0.9242
+    "A": 0.8529,
+    "O": 0.3088,
+    "H": 0.9265
    },
    "evidence": [
     "R-702:billy-watson-1865-2:1925-26",
@@ -31132,26 +31291,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4206,
+   "P": 0.4191,
    "confidence": 0.09,
-   "R": 0.7283,
+   "R": 0.7242,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.28,
-    "stamina": 16.28,
-    "tackling": 16.28,
-    "teamwork": 16.28,
-    "endurance": 16.28
+    "passing": 16.24,
+    "stamina": 16.24,
+    "tackling": 16.24,
+    "teamwork": 16.24,
+    "endurance": 16.24
    },
-   "otherCentre": 12.78,
+   "otherCentre": 12.74,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0738,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.0846,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:bon-spence-1899:1925-26",
@@ -31165,26 +31324,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7111,
+   "P": 0.7216,
    "confidence": 0.36,
-   "R": 0.6388,
+   "R": 0.6476,
    "tier": 4,
    "keyCentres": {
-    "speed": 14.39,
-    "longShots": 15.39,
-    "heading": 15.39,
-    "acceleration": 14.39,
-    "positioning": 15.89
+    "speed": 14.48,
+    "longShots": 15.48,
+    "heading": 15.48,
+    "acceleration": 14.48,
+    "positioning": 15.98
    },
-   "otherCentre": 11.89,
+   "otherCentre": 11.98,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.157,
-    "O": 0.7917,
-    "H": 0.8444
+    "A": 0.1685,
+    "O": 0.8056,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:charlie-wilson-1895:1925-26",
@@ -31198,26 +31357,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4778,
+   "P": 0.4948,
    "confidence": 0.9,
-   "R": 0.4898,
+   "R": 0.506,
    "tier": 3,
    "keyCentres": {
-    "speed": 10.9,
-    "longShots": 13.9,
-    "heading": 13.9,
-    "acceleration": 10.9,
-    "positioning": 14.9
+    "speed": 11.06,
+    "longShots": 14.06,
+    "heading": 14.06,
+    "acceleration": 11.06,
+    "positioning": 15.06
    },
-   "otherCentre": 10.4,
+   "otherCentre": 10.56,
    "draw": 2,
    "roles": [],
    "age": 35,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7907,
-    "O": 0.2143,
-    "H": 0.8444
+    "A": 0.8043,
+    "O": 0.2222,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:clem-stephenson-1865:1925-26",
@@ -31231,26 +31390,26 @@
    "club": "huddersfield-town",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6364,
+   "P": 0.6471,
    "confidence": 0.9,
-   "R": 0.6077,
+   "R": 0.6174,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.08,
-    "stamina": 14.08,
-    "tackling": 15.08,
-    "teamwork": 15.58,
-    "endurance": 14.08
+    "passing": 15.17,
+    "stamina": 14.17,
+    "tackling": 15.17,
+    "teamwork": 15.67,
+    "endurance": 14.17
    },
-   "otherCentre": 11.58,
+   "otherCentre": 11.67,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.303,
-    "O": 0.3182,
-    "H": 0.9242
+    "A": 0.2941,
+    "O": 0.3088,
+    "H": 0.9265
    },
    "evidence": [
     "R-702:david-steele-1894:1925-26",
@@ -31264,18 +31423,18 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9556,
+   "P": 0.9485,
    "confidence": 0.9,
-   "R": 0.9198,
+   "R": 0.9142,
    "tier": 5,
    "keyCentres": {
-    "speed": 18.2,
-    "longShots": 18.2,
-    "heading": 18.2,
-    "acceleration": 18.2,
-    "positioning": 18.2
+    "speed": 18.14,
+    "longShots": 18.14,
+    "heading": 18.14,
+    "acceleration": 18.14,
+    "positioning": 18.14
    },
-   "otherCentre": 14.7,
+   "otherCentre": 14.64,
    "draw": 2,
    "roles": [
     "prolific-scorer",
@@ -31284,9 +31443,9 @@
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9651,
-    "O": 0.9405,
-    "H": 0.8444
+    "A": 0.9674,
+    "O": 0.9444,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:george-brown-1903:1925-26",
@@ -31300,26 +31459,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8667,
+   "P": 0.8763,
    "confidence": 0.9,
-   "R": 0.8398,
+   "R": 0.8493,
    "tier": 5,
    "keyCentres": {
-    "speed": 16.4,
-    "longShots": 17.4,
-    "heading": 17.4,
-    "acceleration": 16.4,
-    "positioning": 17.9
+    "speed": 16.49,
+    "longShots": 17.49,
+    "heading": 17.49,
+    "acceleration": 16.49,
+    "positioning": 17.99
    },
-   "otherCentre": 13.9,
+   "otherCentre": 13.99,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6395,
-    "O": 0.7619,
-    "H": 0.8444
+    "A": 0.663,
+    "O": 0.7778,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:george-cook-1895:1925-26",
@@ -31333,26 +31492,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4603,
+   "P": 0.4853,
    "confidence": 0.18,
-   "R": 0.705,
+   "R": 0.706,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.05,
-    "stamina": 16.05,
-    "tackling": 16.05,
-    "teamwork": 16.05,
-    "endurance": 16.05
+    "passing": 16.06,
+    "stamina": 16.06,
+    "tackling": 16.06,
+    "teamwork": 16.06,
+    "endurance": 16.06
    },
-   "otherCentre": 12.55,
+   "otherCentre": 12.56,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.1311,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.1538,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:george-hobson-1865:1925-26",
@@ -31366,26 +31525,26 @@
    "club": "huddersfield-town",
    "position": "full-back",
    "pool": "back",
-   "P": 0.2667,
+   "P": 0.2778,
    "confidence": 0.36,
-   "R": 0.32,
+   "R": 0.324,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.2,
-    "marking": 12.2,
-    "positioning": 12.2,
-    "strength": 12.2,
-    "heading": 12.2
+    "tackling": 12.24,
+    "marking": 12.24,
+    "positioning": 12.24,
+    "strength": 12.24,
+    "heading": 12.24
    },
-   "otherCentre": 8.7,
+   "otherCentre": 8.74,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.0769,
-    "O": 0.375,
-    "H": 0.7667
+    "A": 0.0625,
+    "O": 0.3667,
+    "H": 0.8056
    },
    "evidence": [
     "R-702:george-shaw-1899:1925-26",
@@ -31399,26 +31558,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.8254,
+   "P": 0.8382,
    "confidence": 0.9,
-   "R": 0.8187,
+   "R": 0.8299,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.19,
-    "stamina": 16.69,
-    "tackling": 17.19,
-    "teamwork": 16.19,
-    "endurance": 16.69
+    "passing": 17.3,
+    "stamina": 16.8,
+    "tackling": 17.3,
+    "teamwork": 16.3,
+    "endurance": 16.8
    },
-   "otherCentre": 13.69,
+   "otherCentre": 13.8,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6066,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.6308,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:harry-cawthorne-1905:1925-26",
@@ -31432,26 +31591,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4206,
+   "P": 0.4191,
    "confidence": 0.09,
-   "R": 0.7283,
+   "R": 0.7242,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.28,
-    "stamina": 16.28,
-    "tackling": 16.28,
-    "teamwork": 16.28,
-    "endurance": 16.28
+    "passing": 16.24,
+    "stamina": 16.24,
+    "tackling": 16.24,
+    "teamwork": 16.24,
+    "endurance": 16.24
    },
-   "otherCentre": 12.78,
+   "otherCentre": 12.74,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0738,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.0846,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:harry-dennis-1903:1925-26",
@@ -31465,26 +31624,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1333,
+   "P": 0.1443,
    "confidence": 0.18,
-   "R": 0.5145,
+   "R": 0.5229,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.14,
-    "longShots": 14.14,
-    "heading": 14.14,
-    "acceleration": 14.14,
-    "positioning": 14.14
+    "speed": 14.23,
+    "longShots": 14.23,
+    "heading": 14.23,
+    "acceleration": 14.23,
+    "positioning": 14.23
    },
-   "otherCentre": 10.64,
+   "otherCentre": 10.73,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.064,
-    "O": 0.0595,
-    "H": 0.8444
+    "A": 0.0652,
+    "O": 0.0667,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:harry-raw-1903:1925-26",
@@ -31498,26 +31657,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7222,
+   "P": 0.732,
    "confidence": 0.9,
-   "R": 0.7098,
+   "R": 0.7194,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.1,
-    "longShots": 16.1,
-    "heading": 16.1,
-    "acceleration": 16.1,
-    "positioning": 16.1
+    "speed": 16.19,
+    "longShots": 16.19,
+    "heading": 16.19,
+    "acceleration": 16.19,
+    "positioning": 16.19
    },
-   "otherCentre": 12.6,
+   "otherCentre": 12.69,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5465,
-    "O": 0.5714,
-    "H": 0.8444
+    "A": 0.5652,
+    "O": 0.5889,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:joey-williams-1902:1925-26",
@@ -31531,26 +31690,26 @@
    "club": "huddersfield-town",
    "position": "full-back",
    "pool": "back",
-   "P": 0.4667,
+   "P": 0.5,
    "confidence": 0.9,
-   "R": 0.455,
+   "R": 0.485,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.55,
-    "marking": 13.55,
-    "positioning": 13.55,
-    "strength": 13.55,
-    "heading": 13.55
+    "tackling": 13.85,
+    "marking": 13.85,
+    "positioning": 13.85,
+    "strength": 13.85,
+    "heading": 13.85
    },
-   "otherCentre": 10.05,
+   "otherCentre": 10.35,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2308,
-    "O": 0.375,
-    "H": 0.7667
+    "A": 0.25,
+    "O": 0.3667,
+    "H": 0.8056
    },
    "evidence": [
     "R-702:ned-barkas-1901:1925-26",
@@ -31564,26 +31723,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9365,
+   "P": 0.9265,
    "confidence": 0.9,
-   "R": 0.9187,
+   "R": 0.9093,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.19,
-    "stamina": 18.19,
-    "tackling": 18.19,
-    "teamwork": 18.19,
-    "endurance": 18.19
+    "passing": 18.09,
+    "stamina": 18.09,
+    "tackling": 18.09,
+    "teamwork": 18.09,
+    "endurance": 18.09
    },
-   "otherCentre": 14.69,
+   "otherCentre": 14.59,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6557,
-    "O": 0.766,
-    "H": 0.8889
+    "A": 0.6769,
+    "O": 0.7843,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:roy-goodall-1902:1925-26",
@@ -31597,26 +31756,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9206,
+   "P": 0.9118,
    "confidence": 0.9,
-   "R": 0.9044,
+   "R": 0.896,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.04,
-    "stamina": 17.04,
-    "tackling": 18.04,
-    "teamwork": 18.54,
-    "endurance": 17.04
+    "passing": 17.96,
+    "stamina": 16.96,
+    "tackling": 17.96,
+    "teamwork": 18.46,
+    "endurance": 16.96
    },
-   "otherCentre": 14.54,
+   "otherCentre": 14.46,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8852,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.8923,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:sam-wadsworth-1896:1925-26",
@@ -31630,26 +31789,26 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6222,
+   "P": 0.6289,
    "confidence": 0.18,
-   "R": 0.6025,
+   "R": 0.6101,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.02,
-    "longShots": 15.02,
-    "heading": 15.02,
-    "acceleration": 15.02,
-    "positioning": 15.02
+    "speed": 15.1,
+    "longShots": 15.1,
+    "heading": 15.1,
+    "acceleration": 15.1,
+    "positioning": 15.1
    },
-   "otherCentre": 11.52,
+   "otherCentre": 11.6,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.064,
-    "O": 0.7917,
-    "H": 0.8444
+    "A": 0.0652,
+    "O": 0.8056,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:sid-binks-1899:1925-26",
@@ -31663,26 +31822,26 @@
    "club": "huddersfield-town",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.7368,
+   "P": 0.8,
    "confidence": 0.9,
-   "R": 0.6982,
+   "R": 0.755,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.98,
-    "areaControl": 15.98,
-    "handToHand": 15.98,
-    "areaPositioning": 15.98,
-    "concentration": 16.98
+    "shotStopping": 16.55,
+    "areaControl": 16.55,
+    "handToHand": 16.55,
+    "areaPositioning": 16.55,
+    "concentration": 17.55
    },
-   "otherCentre": 12.48,
+   "otherCentre": 13.05,
    "draw": 2,
    "roles": [],
    "age": 38,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5556,
+    "A": 0.5789,
     "O": 0.5,
-    "H": 0.8684
+    "H": 0.875
    },
    "evidence": [
     "R-702:ted-taylor-1887:1925-26",
@@ -31696,26 +31855,26 @@
    "club": "huddersfield-town",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9524,
+   "P": 0.9412,
    "confidence": 0.9,
-   "R": 0.933,
+   "R": 0.9225,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.33,
-    "stamina": 17.33,
-    "tackling": 18.33,
-    "teamwork": 18.83,
-    "endurance": 17.33
+    "passing": 18.23,
+    "stamina": 17.23,
+    "tackling": 18.23,
+    "teamwork": 18.73,
+    "endurance": 17.23
    },
-   "otherCentre": 14.83,
+   "otherCentre": 14.73,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9508,
-    "O": 0.3511,
-    "H": 0.8889
+    "A": 0.9538,
+    "O": 0.3627,
+    "H": 0.8824
    },
    "evidence": [
     "R-702:tom-wilson-1896:1925-26",
@@ -31729,30 +31888,63 @@
    "club": "huddersfield-town",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8444,
+   "P": 0.8454,
    "confidence": 0.36,
-   "R": 0.6868,
+   "R": 0.6922,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.87,
-    "longShots": 15.87,
-    "heading": 15.87,
-    "acceleration": 15.87,
-    "positioning": 15.87
+    "speed": 15.92,
+    "longShots": 15.92,
+    "heading": 15.92,
+    "acceleration": 15.92,
+    "positioning": 15.92
    },
-   "otherCentre": 12.37,
+   "otherCentre": 12.42,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.157,
-    "O": 0.9821,
-    "H": 0.8444
+    "A": 0.1685,
+    "O": 0.9833,
+    "H": 0.8454
    },
    "evidence": [
     "R-702:william-devlin-1899:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-shears-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0956,
+   "confidence": 0.18,
+   "R": 0.3766,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.77,
+    "stamina": 12.77,
+    "tackling": 12.77,
+    "teamwork": 12.77,
+    "endurance": 12.77
+   },
+   "otherCentre": 9.27,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1308,
+    "O": 0.3627,
+    "H": 0.4118
+   },
+   "evidence": [
+    "R-702:albert-shears-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -31762,26 +31954,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1444,
+   "P": 0.1546,
    "confidence": 0.9,
-   "R": 0.154,
+   "R": 0.1645,
    "tier": 1,
    "keyCentres": {
-    "speed": 8.54,
-    "longShots": 10.54,
-    "heading": 10.54,
-    "acceleration": 8.54,
-    "positioning": 11.54
+    "speed": 8.64,
+    "longShots": 10.64,
+    "heading": 10.64,
+    "acceleration": 8.64,
+    "positioning": 11.64
    },
-   "otherCentre": 7.04,
+   "otherCentre": 7.14,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3372,
-    "O": 0.1667,
-    "H": 0.3889
+    "A": 0.3478,
+    "O": 0.1778,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:archie-rawlings-liverpool-1865:1925-26",
@@ -31795,26 +31987,26 @@
    "club": "liverpool",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.1053,
+   "P": 0.15,
    "confidence": 0.27,
-   "R": 0.2839,
+   "R": 0.296,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 11.84,
-    "areaControl": 11.84,
-    "handToHand": 11.84,
-    "areaPositioning": 11.84,
-    "concentration": 10.84
+    "shotStopping": 11.96,
+    "areaControl": 11.96,
+    "handToHand": 11.96,
+    "areaPositioning": 11.96,
+    "concentration": 10.96
    },
-   "otherCentre": 8.34,
+   "otherCentre": 8.46,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.1111,
+    "A": 0.1579,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:arthur-riley-liverpool-1865:1925-26",
@@ -31828,26 +32020,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.619,
+   "P": 0.6324,
    "confidence": 0.9,
-   "R": 0.6033,
+   "R": 0.6129,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.03,
-    "stamina": 15.03,
-    "tackling": 15.03,
-    "teamwork": 15.03,
-    "endurance": 15.03
+    "passing": 15.13,
+    "stamina": 15.13,
+    "tackling": 15.13,
+    "teamwork": 15.13,
+    "endurance": 15.13
    },
-   "otherCentre": 11.53,
+   "otherCentre": 11.63,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8525,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.8615,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:bill-cockburn-liverpool-1865:1925-26",
@@ -31861,26 +32053,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7937,
+   "P": 0.7941,
    "confidence": 0.9,
-   "R": 0.7604,
+   "R": 0.7585,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.6,
-    "stamina": 16.1,
-    "tackling": 16.6,
-    "teamwork": 15.6,
-    "endurance": 16.1
+    "passing": 16.59,
+    "stamina": 16.09,
+    "tackling": 16.59,
+    "teamwork": 15.59,
+    "endurance": 16.09
    },
-   "otherCentre": 13.1,
+   "otherCentre": 13.09,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7459,
-    "O": 0.8936,
-    "H": 0.4127
+    "A": 0.7615,
+    "O": 0.902,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:cyril-oxley-liverpool-1865:1925-26",
@@ -31894,26 +32086,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0333,
+   "P": 0.0464,
    "confidence": 0.27,
-   "R": 0.1841,
+   "R": 0.1972,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.84,
-    "longShots": 10.84,
-    "heading": 10.84,
-    "acceleration": 10.84,
-    "positioning": 10.84
+    "speed": 10.97,
+    "longShots": 10.97,
+    "heading": 10.97,
+    "acceleration": 10.97,
+    "positioning": 10.97
    },
-   "otherCentre": 7.34,
+   "otherCentre": 7.47,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.1105,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.1196,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:danny-shone-1899:1925-26",
@@ -31927,26 +32119,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5079,
+   "P": 0.5735,
    "confidence": 0.9,
-   "R": 0.5033,
+   "R": 0.56,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.03,
-    "stamina": 13.03,
-    "tackling": 14.03,
-    "teamwork": 14.53,
-    "endurance": 13.03
+    "passing": 14.6,
+    "stamina": 13.6,
+    "tackling": 14.6,
+    "teamwork": 15.1,
+    "endurance": 13.6
    },
-   "otherCentre": 10.53,
+   "otherCentre": 11.1,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4426,
-    "O": 0.7447,
-    "H": 0.4127
+    "A": 0.4769,
+    "O": 0.7647,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:david-pratt-1896:1925-26",
@@ -31960,18 +32152,18 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.8889,
+   "P": 0.8824,
    "confidence": 0.9,
-   "R": 0.8461,
+   "R": 0.8379,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.46,
-    "stamina": 16.46,
-    "tackling": 17.46,
-    "teamwork": 17.96,
-    "endurance": 16.46
+    "passing": 17.38,
+    "stamina": 16.38,
+    "tackling": 17.38,
+    "teamwork": 17.88,
+    "endurance": 16.38
    },
-   "otherCentre": 13.96,
+   "otherCentre": 13.88,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -31979,9 +32171,9 @@
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8033,
+    "A": 0.8154,
     "O": 1.0,
-    "H": 0.4127
+    "H": 0.4118
    },
    "evidence": [
     "R-702:dick-forshaw-1895:1925-26",
@@ -31995,26 +32187,26 @@
    "club": "liverpool",
    "position": "full-back",
    "pool": "back",
-   "P": 0.8,
+   "P": 0.8333,
    "confidence": 0.9,
-   "R": 0.755,
+   "R": 0.785,
    "tier": 4,
    "keyCentres": {
-    "tackling": 16.55,
-    "marking": 16.55,
-    "positioning": 17.55,
-    "strength": 16.55,
-    "heading": 16.55
+    "tackling": 16.85,
+    "marking": 16.85,
+    "positioning": 17.85,
+    "strength": 16.85,
+    "heading": 16.85
    },
-   "otherCentre": 13.05,
+   "otherCentre": 13.35,
    "draw": 2,
    "roles": [],
    "age": 34,
    "starsSpread": 0.65,
    "subscores": {
     "A": 1.0,
-    "O": 0.9167,
-    "H": 0.3333
+    "O": 0.9333,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:donald-mckinlay-1865:1925-26",
@@ -32028,26 +32220,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.2222,
+   "P": 0.2353,
    "confidence": 0.54,
-   "R": 0.3321,
+   "R": 0.3286,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.32,
-    "stamina": 9.32,
-    "tackling": 12.32,
-    "teamwork": 13.32,
-    "endurance": 9.32
+    "passing": 12.29,
+    "stamina": 9.29,
+    "tackling": 12.29,
+    "teamwork": 13.29,
+    "endurance": 9.29
    },
-   "otherCentre": 8.82,
+   "otherCentre": 8.79,
    "draw": 2,
    "roles": [],
    "age": 37,
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.2951,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.3077,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:ephraim-longworth-1865:1925-26",
@@ -32061,26 +32253,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2611,
+   "P": 0.2732,
    "confidence": 0.9,
-   "R": 0.259,
+   "R": 0.2712,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.59,
-    "longShots": 11.59,
-    "heading": 11.59,
-    "acceleration": 11.59,
-    "positioning": 11.59
+    "speed": 11.71,
+    "longShots": 11.71,
+    "heading": 11.71,
+    "acceleration": 11.71,
+    "positioning": 11.71
    },
-   "otherCentre": 8.09,
+   "otherCentre": 8.21,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2733,
-    "O": 0.375,
-    "H": 0.3889
+    "A": 0.2772,
+    "O": 0.3889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:fred-baron-liverpool-1865:1925-26",
@@ -32094,26 +32286,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2889,
+   "P": 0.299,
    "confidence": 0.9,
-   "R": 0.284,
+   "R": 0.2944,
    "tier": 2,
    "keyCentres": {
-    "speed": 10.84,
-    "longShots": 11.84,
-    "heading": 11.84,
-    "acceleration": 10.84,
-    "positioning": 12.34
+    "speed": 10.94,
+    "longShots": 11.94,
+    "heading": 11.94,
+    "acceleration": 10.94,
+    "positioning": 12.44
    },
-   "otherCentre": 8.34,
+   "otherCentre": 8.44,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7209,
-    "O": 0.131,
-    "H": 0.3889
+    "A": 0.7391,
+    "O": 0.1444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:fred-hopkin-1895:1925-26",
@@ -32127,26 +32319,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4444,
+   "P": 0.4639,
    "confidence": 0.9,
-   "R": 0.424,
+   "R": 0.4428,
    "tier": 3,
    "keyCentres": {
-    "speed": 12.74,
-    "longShots": 13.24,
-    "heading": 13.24,
-    "acceleration": 12.74,
-    "positioning": 12.24
+    "speed": 12.93,
+    "longShots": 13.43,
+    "heading": 13.43,
+    "acceleration": 12.93,
+    "positioning": 12.43
    },
-   "otherCentre": 9.74,
+   "otherCentre": 9.93,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3372,
-    "O": 0.6429,
-    "H": 0.3889
+    "A": 0.3478,
+    "O": 0.6556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:gordon-hodgson-1904:1925-26",
@@ -32160,18 +32352,18 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8333,
+   "P": 0.8351,
    "confidence": 0.9,
-   "R": 0.774,
+   "R": 0.7768,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.74,
-    "longShots": 16.74,
-    "heading": 16.74,
-    "acceleration": 16.74,
-    "positioning": 16.74
+    "speed": 16.77,
+    "longShots": 16.77,
+    "heading": 16.77,
+    "acceleration": 16.77,
+    "positioning": 16.77
    },
-   "otherCentre": 13.24,
+   "otherCentre": 13.27,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -32179,12 +32371,78 @@
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9767,
-    "O": 0.7024,
-    "H": 0.3889
+    "A": 0.9783,
+    "O": 0.7111,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:harry-chambers-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-garner-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0588,
+   "confidence": 0.09,
+   "R": 0.4041,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.04,
+    "stamina": 12.04,
+    "tackling": 13.04,
+    "teamwork": 13.54,
+    "endurance": 12.04
+   },
+   "otherCentre": 9.54,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0462,
+    "O": 0.3627,
+    "H": 0.4118
+   },
+   "evidence": [
+    "R-702:james-garner-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-jackson-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3529,
+   "confidence": 0.9,
+   "R": 0.3615,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.61,
+    "stamina": 12.61,
+    "tackling": 12.61,
+    "teamwork": 12.61,
+    "endurance": 12.61
+   },
+   "otherCentre": 9.11,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4615,
+    "O": 0.3627,
+    "H": 0.4118
+   },
+   "evidence": [
+    "R-702:james-jackson-liverpool-1865:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -32195,26 +32453,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3667,
+   "P": 0.3918,
    "confidence": 0.9,
-   "R": 0.354,
+   "R": 0.3779,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.54,
-    "longShots": 12.54,
-    "heading": 12.54,
-    "acceleration": 12.54,
-    "positioning": 12.54
+    "speed": 12.78,
+    "longShots": 12.78,
+    "heading": 12.78,
+    "acceleration": 12.78,
+    "positioning": 12.78
    },
-   "otherCentre": 9.04,
+   "otherCentre": 9.28,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3372,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.3478,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-walsh-liverpool-1865:1925-26",
@@ -32228,26 +32486,26 @@
    "club": "liverpool",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7576,
+   "P": 0.7353,
    "confidence": 0.9,
-   "R": 0.7168,
+   "R": 0.6968,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.17,
-    "stamina": 15.17,
-    "tackling": 16.17,
-    "teamwork": 16.67,
-    "endurance": 15.17
+    "passing": 15.97,
+    "stamina": 14.97,
+    "tackling": 15.97,
+    "teamwork": 16.47,
+    "endurance": 14.97
    },
-   "otherCentre": 12.67,
+   "otherCentre": 12.47,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6061,
-    "O": 0.7273,
-    "H": 0.4394
+    "A": 0.5882,
+    "O": 0.7059,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:tom-bromilow-1894:1925-26",
@@ -32261,26 +32519,26 @@
    "club": "liverpool",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3,
+   "P": 0.3196,
    "confidence": 0.45,
-   "R": 0.2669,
+   "R": 0.2829,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.17,
-    "longShots": 11.67,
-    "heading": 11.67,
-    "acceleration": 11.17,
-    "positioning": 10.67
+    "speed": 11.33,
+    "longShots": 11.83,
+    "heading": 11.83,
+    "acceleration": 11.33,
+    "positioning": 10.83
    },
-   "otherCentre": 8.17,
+   "otherCentre": 8.33,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 1.33,
    "subscores": {
-    "A": 0.1744,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.1848,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:tom-scott-liverpool-1865:1925-26",
@@ -32294,26 +32552,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.6349,
+   "P": 0.6471,
    "confidence": 0.9,
-   "R": 0.6175,
+   "R": 0.6262,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.18,
-    "stamina": 14.18,
-    "tackling": 15.18,
-    "teamwork": 15.68,
-    "endurance": 14.18
+    "passing": 15.26,
+    "stamina": 14.26,
+    "tackling": 15.26,
+    "teamwork": 15.76,
+    "endurance": 14.26
    },
-   "otherCentre": 11.68,
+   "otherCentre": 11.76,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8689,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.8769,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:tommy-lucas-1895:1925-26",
@@ -32327,26 +32585,26 @@
    "club": "liverpool",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1905,
+   "P": 0.2059,
    "confidence": 0.36,
-   "R": 0.3637,
+   "R": 0.3546,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.64,
-    "stamina": 10.64,
-    "tackling": 12.64,
-    "teamwork": 13.64,
-    "endurance": 10.64
+    "passing": 12.55,
+    "stamina": 10.55,
+    "tackling": 12.55,
+    "teamwork": 13.55,
+    "endurance": 10.55
    },
-   "otherCentre": 9.14,
+   "otherCentre": 9.05,
    "draw": 2,
    "roles": [],
    "age": 34,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.2459,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.2615,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:walter-wadsworth-1865:1925-26",
@@ -32360,26 +32618,26 @@
    "club": "nelson",
    "position": "half-back",
    "pool": "half",
-   "P": 0.2424,
+   "P": 0.2353,
    "confidence": 0.9,
-   "R": 0.2668,
+   "R": 0.2595,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.67,
-    "stamina": 11.67,
-    "tackling": 11.67,
-    "teamwork": 11.67,
-    "endurance": 11.67
+    "passing": 11.6,
+    "stamina": 11.6,
+    "tackling": 11.6,
+    "teamwork": 11.6,
+    "endurance": 11.6
    },
-   "otherCentre": 8.17,
+   "otherCentre": 8.1,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3636,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.3529,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:ambrose-harris-1902:1925-26",
@@ -32393,26 +32651,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7889,
+   "P": 0.7938,
    "confidence": 0.9,
-   "R": 0.7539,
+   "R": 0.7592,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.54,
-    "longShots": 16.54,
-    "heading": 16.54,
-    "acceleration": 16.54,
-    "positioning": 16.54
+    "speed": 16.59,
+    "longShots": 16.59,
+    "heading": 16.59,
+    "acceleration": 16.59,
+    "positioning": 16.59
    },
-   "otherCentre": 13.04,
+   "otherCentre": 13.09,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8023,
-    "O": 0.7262,
-    "H": 0.3889
+    "A": 0.8152,
+    "O": 0.7333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-bottrill-1903:1925-26",
@@ -32426,26 +32684,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7,
+   "P": 0.701,
    "confidence": 0.9,
-   "R": 0.6739,
+   "R": 0.6757,
    "tier": 4,
    "keyCentres": {
-    "speed": 13.74,
-    "longShots": 15.74,
-    "heading": 15.74,
-    "acceleration": 13.74,
-    "positioning": 16.74
+    "speed": 13.76,
+    "longShots": 15.76,
+    "heading": 15.76,
+    "acceleration": 13.76,
+    "positioning": 16.76
    },
-   "otherCentre": 12.24,
+   "otherCentre": 12.26,
    "draw": 2,
    "roles": [],
    "age": 34,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3837,
-    "O": 0.8571,
-    "H": 0.3889
+    "A": 0.3913,
+    "O": 0.8667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:edgar-chadwick-1891:1925-26",
@@ -32459,26 +32717,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4333,
+   "P": 0.4433,
    "confidence": 0.9,
-   "R": 0.4339,
+   "R": 0.4438,
    "tier": 3,
    "keyCentres": {
-    "speed": 12.84,
-    "longShots": 13.34,
-    "heading": 13.34,
-    "acceleration": 12.84,
-    "positioning": 12.34
+    "speed": 12.94,
+    "longShots": 13.44,
+    "heading": 13.44,
+    "acceleration": 12.94,
+    "positioning": 12.44
    },
-   "otherCentre": 9.84,
+   "otherCentre": 9.94,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7733,
-    "O": 0.3452,
-    "H": 0.3889
+    "A": 0.788,
+    "O": 0.3556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:edwin-earle-1905:1925-26",
@@ -32492,26 +32750,26 @@
    "club": "nelson",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3492,
+   "P": 0.3824,
    "confidence": 0.9,
-   "R": 0.3493,
+   "R": 0.3806,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.49,
-    "stamina": 11.49,
-    "tackling": 12.49,
-    "teamwork": 12.99,
-    "endurance": 11.49
+    "passing": 12.81,
+    "stamina": 11.81,
+    "tackling": 12.81,
+    "teamwork": 13.31,
+    "endurance": 11.81
    },
-   "otherCentre": 8.99,
+   "otherCentre": 9.31,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5082,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.5385,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:ernie-braidwood-1895:1925-26",
@@ -32527,24 +32785,24 @@
    "pool": "half",
    "P": 0.0,
    "confidence": 0.09,
-   "R": 0.4426,
+   "R": 0.4345,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.43,
-    "stamina": 11.93,
-    "tackling": 13.43,
-    "teamwork": 11.93,
-    "endurance": 11.93
+    "passing": 13.34,
+    "stamina": 11.84,
+    "tackling": 13.34,
+    "teamwork": 11.84,
+    "endurance": 11.84
    },
-   "otherCentre": 9.93,
+   "otherCentre": 9.84,
    "draw": 2,
    "roles": [],
    "age": 18,
    "starsSpread": 1.86,
    "subscores": {
     "A": 0.0,
-    "O": 0.3182,
-    "H": 0.4394
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:frank-bailey-1907:1925-26",
@@ -32558,26 +32816,26 @@
    "club": "nelson",
    "position": null,
    "pool": "unplaced",
-   "P": 0.6032,
+   "P": 0.6176,
    "confidence": 0.9,
-   "R": 0.5779,
+   "R": 0.5924,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.78,
-    "stamina": 11.78,
-    "tackling": 14.78,
-    "teamwork": 15.78,
-    "endurance": 11.78
+    "passing": 14.92,
+    "stamina": 11.92,
+    "tackling": 14.92,
+    "teamwork": 15.92,
+    "endurance": 11.92
    },
-   "otherCentre": 11.28,
+   "otherCentre": 11.42,
    "draw": 2,
    "roles": [],
    "age": 36,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8361,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.8462,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:fred-broadhurst-1888:1925-26",
@@ -32591,26 +32849,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5333,
+   "P": 0.5464,
    "confidence": 0.9,
-   "R": 0.5239,
+   "R": 0.5365,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.24,
-    "longShots": 14.24,
-    "heading": 14.24,
-    "acceleration": 14.24,
-    "positioning": 14.24
+    "speed": 14.37,
+    "longShots": 14.37,
+    "heading": 14.37,
+    "acceleration": 14.37,
+    "positioning": 14.37
    },
-   "otherCentre": 10.74,
+   "otherCentre": 10.87,
    "draw": 2,
    "roles": [],
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3023,
-    "O": 0.75,
-    "H": 0.3889
+    "A": 0.3152,
+    "O": 0.7556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:fred-laycock-1897:1925-26",
@@ -32643,7 +32901,7 @@
    "subscores": {
     "A": 0.0,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:fred-mace-1895:1925-26",
@@ -32657,26 +32915,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0056,
+   "P": 0.0052,
    "confidence": 0.09,
-   "R": 0.3999,
-   "tier": 2,
+   "R": 0.4081,
+   "tier": 3,
    "keyCentres": {
-    "speed": 13.0,
-    "longShots": 13.0,
-    "heading": 13.0,
-    "acceleration": 13.0,
-    "positioning": 13.0
+    "speed": 13.08,
+    "longShots": 13.08,
+    "heading": 13.08,
+    "acceleration": 13.08,
+    "positioning": 13.08
    },
-   "otherCentre": 9.5,
+   "otherCentre": 9.58,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0174,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.0163,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:fred-smith-1901:1925-26",
@@ -32690,18 +32948,18 @@
    "club": "nelson",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8788,
+   "P": 0.8824,
    "confidence": 0.9,
-   "R": 0.8395,
+   "R": 0.8419,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.4,
-    "stamina": 15.4,
-    "tackling": 17.4,
-    "teamwork": 18.4,
-    "endurance": 15.4
+    "passing": 17.42,
+    "stamina": 15.42,
+    "tackling": 17.42,
+    "teamwork": 18.42,
+    "endurance": 15.42
    },
-   "otherCentre": 13.9,
+   "otherCentre": 13.92,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -32709,9 +32967,9 @@
    "age": 33,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8788,
-    "O": 0.9091,
-    "H": 0.4394
+    "A": 0.8824,
+    "O": 0.9118,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:george-wilson-1892:1925-26",
@@ -32725,26 +32983,26 @@
    "club": "nelson",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.7895,
+   "P": 0.75,
    "confidence": 0.9,
-   "R": 0.7455,
+   "R": 0.71,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 16.46,
-    "areaControl": 16.46,
-    "handToHand": 16.46,
-    "areaPositioning": 16.46,
-    "concentration": 16.96
+    "shotStopping": 16.1,
+    "areaControl": 16.1,
+    "handToHand": 16.1,
+    "areaPositioning": 16.1,
+    "concentration": 16.6
    },
-   "otherCentre": 12.96,
+   "otherCentre": 12.6,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8333,
+    "A": 0.8421,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:harry-abbott-1895:1925-26",
@@ -32758,26 +33016,26 @@
    "club": "nelson",
    "position": "half-back",
    "pool": "half",
-   "P": 0.0909,
+   "P": 0.0882,
    "confidence": 0.36,
-   "R": 0.344,
+   "R": 0.3373,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.44,
-    "stamina": 11.94,
-    "tackling": 12.44,
-    "teamwork": 11.44,
-    "endurance": 11.94
+    "passing": 12.37,
+    "stamina": 11.87,
+    "tackling": 12.37,
+    "teamwork": 11.37,
+    "endurance": 11.87
    },
-   "otherCentre": 8.94,
+   "otherCentre": 8.87,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.0909,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.0882,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:harry-clayton-1904:1925-26",
@@ -32791,26 +33049,26 @@
    "club": "nelson",
    "position": "half-back",
    "pool": "half",
-   "P": 0.0303,
+   "P": 0.0294,
    "confidence": 0.18,
-   "R": 0.4043,
-   "tier": 3,
+   "R": 0.3968,
+   "tier": 2,
    "keyCentres": {
-    "passing": 13.04,
-    "stamina": 13.04,
-    "tackling": 13.04,
-    "teamwork": 13.04,
-    "endurance": 13.04
+    "passing": 12.97,
+    "stamina": 12.97,
+    "tackling": 12.97,
+    "teamwork": 12.97,
+    "endurance": 12.97
    },
-   "otherCentre": 9.54,
+   "otherCentre": 9.47,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.0303,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.0294,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:herbert-butterworth-1902:1925-26",
@@ -32824,26 +33082,26 @@
    "club": "nelson",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7879,
+   "P": 0.7647,
    "confidence": 0.9,
-   "R": 0.7577,
+   "R": 0.736,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.58,
-    "stamina": 15.58,
-    "tackling": 16.58,
-    "teamwork": 17.08,
-    "endurance": 15.58
+    "passing": 16.36,
+    "stamina": 15.36,
+    "tackling": 16.36,
+    "teamwork": 16.86,
+    "endurance": 15.36
    },
-   "otherCentre": 13.08,
+   "otherCentre": 12.86,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7273,
-    "O": 0.697,
-    "H": 0.4394
+    "A": 0.7059,
+    "O": 0.6765,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:jack-newnes-1895:1925-26",
@@ -32857,26 +33115,26 @@
    "club": "nelson",
    "position": "full-back",
    "pool": "back",
-   "P": 0.0667,
+   "P": 0.0556,
    "confidence": 0.72,
-   "R": 0.146,
+   "R": 0.138,
    "tier": 1,
    "keyCentres": {
-    "tackling": 10.46,
-    "marking": 10.46,
-    "positioning": 9.46,
-    "strength": 10.46,
-    "heading": 10.46
+    "tackling": 10.38,
+    "marking": 10.38,
+    "positioning": 9.38,
+    "strength": 10.38,
+    "heading": 10.38
    },
-   "otherCentre": 6.96,
+   "otherCentre": 6.88,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.1538,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.125,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:james-pearson-1905:1925-26",
@@ -32890,26 +33148,26 @@
    "club": "nelson",
    "position": null,
    "pool": "unplaced",
-   "P": 0.2381,
+   "P": 0.25,
    "confidence": 0.54,
-   "R": 0.2896,
+   "R": 0.3028,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.9,
-    "stamina": 10.9,
-    "tackling": 11.9,
-    "teamwork": 12.4,
-    "endurance": 10.9
+    "passing": 12.03,
+    "stamina": 11.03,
+    "tackling": 12.03,
+    "teamwork": 12.53,
+    "endurance": 11.03
    },
-   "otherCentre": 8.4,
+   "otherCentre": 8.53,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 1.19,
    "subscores": {
-    "A": 0.3115,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.3231,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jimmy-broadhead-1894:1925-26",
@@ -32923,26 +33181,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6778,
+   "P": 0.6907,
    "confidence": 0.27,
-   "R": 0.5034,
+   "R": 0.5135,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.03,
-    "longShots": 14.03,
-    "heading": 14.03,
-    "acceleration": 14.03,
-    "positioning": 14.03
+    "speed": 14.13,
+    "longShots": 14.13,
+    "heading": 14.13,
+    "acceleration": 14.13,
+    "positioning": 14.13
    },
-   "otherCentre": 10.53,
+   "otherCentre": 10.63,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 1.59,
    "subscores": {
-    "A": 0.1105,
+    "A": 0.1196,
     "O": 1.0,
-    "H": 0.3889
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-cowen-1902:1925-26",
@@ -32956,26 +33214,28 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7556,
+   "P": 0.7629,
    "confidence": 0.9,
-   "R": 0.7239,
+   "R": 0.7314,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.74,
-    "longShots": 16.24,
-    "heading": 16.24,
-    "acceleration": 15.74,
-    "positioning": 15.24
+    "speed": 15.81,
+    "longShots": 16.31,
+    "heading": 16.31,
+    "acceleration": 15.81,
+    "positioning": 15.31
    },
-   "otherCentre": 12.74,
+   "otherCentre": 12.81,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "prolific-scorer"
+   ],
    "age": 19,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4651,
-    "O": 0.8929,
-    "H": 0.3889
+    "A": 0.4891,
+    "O": 0.9,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-hampson-1906:1925-26",
@@ -32989,9 +33249,9 @@
    "club": "nelson",
    "position": null,
    "pool": "unplaced",
-   "P": 0.8095,
+   "P": 0.8088,
    "confidence": 0.9,
-   "R": 0.7636,
+   "R": 0.7644,
    "tier": 4,
    "keyCentres": {
     "passing": 16.64,
@@ -33008,9 +33268,9 @@
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7049,
-    "O": 0.9787,
-    "H": 0.4127
+    "A": 0.7231,
+    "O": 0.9804,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:joe-eddleston-1896:1925-26",
@@ -33024,26 +33284,26 @@
    "club": "nelson",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3222,
+   "P": 0.3402,
    "confidence": 0.9,
-   "R": 0.3339,
+   "R": 0.351,
    "tier": 2,
    "keyCentres": {
-    "speed": 10.34,
-    "longShots": 12.34,
-    "heading": 12.34,
-    "acceleration": 10.34,
-    "positioning": 13.34
+    "speed": 10.51,
+    "longShots": 12.51,
+    "heading": 12.51,
+    "acceleration": 10.51,
+    "positioning": 13.51
    },
-   "otherCentre": 8.84,
+   "otherCentre": 9.01,
    "draw": 2,
    "roles": [],
    "age": 34,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.593,
-    "O": 0.2917,
-    "H": 0.3889
+    "A": 0.6196,
+    "O": 0.3056,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:sid-hoad-1890:1925-26",
@@ -33075,8 +33335,8 @@
    "starsSpread": 1.73,
    "subscores": {
     "A": 0.0,
-    "O": 0.375,
-    "H": 0.3333
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:walter-chadwick-1903:1925-26",
@@ -33090,25 +33350,25 @@
    "club": "queens-park-rangers",
    "position": "full-back",
    "pool": "back",
-   "P": 0.2,
+   "P": 0.2222,
    "confidence": 0.7,
-   "R": 0.245,
+   "R": 0.2606,
    "tier": 2,
    "keyCentres": {
-    "tackling": 11.45,
-    "marking": 11.45,
-    "positioning": 11.45,
-    "strength": 11.45,
-    "heading": 11.45
+    "tackling": 11.61,
+    "marking": 11.61,
+    "positioning": 11.61,
+    "strength": 11.61,
+    "heading": 11.61
    },
-   "otherCentre": 7.95,
+   "otherCentre": 8.11,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.95,
    "subscores": {
-    "A": 0.3846,
-    "H": 0.3333
+    "A": 0.375,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:adam-plunkett-queens-park-rangers-1865:1925-26",
@@ -33122,26 +33382,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3111,
+   "P": 0.3299,
    "confidence": 0.32,
-   "R": 0.2363,
+   "R": 0.2478,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.36,
-    "longShots": 11.36,
-    "heading": 11.36,
-    "acceleration": 11.36,
-    "positioning": 11.36
+    "speed": 11.48,
+    "longShots": 11.48,
+    "heading": 11.48,
+    "acceleration": 11.48,
+    "positioning": 11.48
    },
-   "otherCentre": 7.86,
+   "otherCentre": 7.98,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.52,
    "subscores": {
-    "A": 0.186,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.1957,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:alf-rowe-queens-park-rangers-1865:1925-26",
@@ -33155,25 +33415,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1032,
+   "P": 0.125,
    "confidence": 0.14,
-   "R": 0.393,
-   "tier": 2,
+   "R": 0.4082,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.93,
-    "stamina": 12.93,
-    "tackling": 12.93,
-    "teamwork": 12.93,
-    "endurance": 12.93
+    "passing": 13.08,
+    "stamina": 13.08,
+    "tackling": 13.08,
+    "teamwork": 13.08,
+    "endurance": 13.08
    },
-   "otherCentre": 9.43,
+   "otherCentre": 9.58,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.79,
    "subscores": {
-    "A": 0.1721,
-    "H": 0.4127
+    "A": 0.1923,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:andy-kerr-queens-park-rangers-1865:1925-26",
@@ -33187,25 +33447,25 @@
    "club": "queens-park-rangers",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.2105,
+   "P": 0.25,
    "confidence": 0.28,
-   "R": 0.3109,
+   "R": 0.322,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.11,
-    "areaControl": 12.11,
-    "handToHand": 12.11,
-    "areaPositioning": 12.11,
-    "concentration": 12.11
+    "shotStopping": 12.22,
+    "areaControl": 12.22,
+    "handToHand": 12.22,
+    "areaPositioning": 12.22,
+    "concentration": 12.22
    },
-   "otherCentre": 8.61,
+   "otherCentre": 8.72,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.58,
    "subscores": {
-    "A": 0.2222,
-    "H": 0.3947
+    "A": 0.2632,
+    "H": 0.4
    },
    "evidence": [
     "R-702:bill-field-queens-park-rangers-1865:1925-26",
@@ -33219,25 +33479,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.873,
+   "P": 0.8676,
    "confidence": 0.8,
-   "R": 0.7865,
+   "R": 0.785,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.86,
-    "stamina": 16.86,
-    "tackling": 16.86,
-    "teamwork": 16.86,
-    "endurance": 16.86
+    "passing": 16.85,
+    "stamina": 16.85,
+    "tackling": 16.85,
+    "teamwork": 16.85,
+    "endurance": 16.85
    },
-   "otherCentre": 13.36,
+   "otherCentre": 13.35,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.9672,
-    "H": 0.4127
+    "A": 0.9692,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:bill-pierce-queens-park-rangers-1865:1925-26",
@@ -33251,25 +33511,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5238,
+   "P": 0.5294,
    "confidence": 0.8,
-   "R": 0.5071,
+   "R": 0.5144,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.07,
-    "stamina": 14.07,
-    "tackling": 14.07,
-    "teamwork": 14.07,
-    "endurance": 14.07
+    "passing": 14.14,
+    "stamina": 14.14,
+    "tackling": 14.14,
+    "teamwork": 14.14,
+    "endurance": 14.14
    },
-   "otherCentre": 10.57,
+   "otherCentre": 10.64,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5902,
-    "H": 0.4127
+    "A": 0.6154,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:bill-pigg-queens-park-rangers-1865:1925-26",
@@ -33283,26 +33543,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4222,
+   "P": 0.4536,
    "confidence": 0.9,
-   "R": 0.4001,
+   "R": 0.4292,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.0,
-    "longShots": 13.0,
-    "heading": 13.0,
-    "acceleration": 13.0,
-    "positioning": 13.0
+    "speed": 13.29,
+    "longShots": 13.29,
+    "heading": 13.29,
+    "acceleration": 13.29,
+    "positioning": 13.29
    },
-   "otherCentre": 9.5,
+   "otherCentre": 9.79,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6512,
-    "O": 0.4048,
-    "H": 0.3889
+    "A": 0.6739,
+    "O": 0.4222,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bill-whitehead-queens-park-rangers-1865:1925-26",
@@ -33316,26 +33576,26 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5556,
+   "P": 0.5588,
    "confidence": 0.56,
-   "R": 0.5048,
+   "R": 0.5128,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.05,
-    "stamina": 14.05,
-    "tackling": 14.05,
-    "teamwork": 14.05,
-    "endurance": 14.05
+    "passing": 14.13,
+    "stamina": 14.13,
+    "tackling": 14.13,
+    "teamwork": 14.13,
+    "endurance": 14.13
    },
-   "otherCentre": 10.55,
+   "otherCentre": 10.63,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.16,
    "subscores": {
-    "A": 0.3443,
-    "O": 0.9362,
-    "H": 0.4127
+    "A": 0.3692,
+    "O": 0.9412,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:bill-young-queens-park-rangers-1865:1925-26",
@@ -33349,25 +33609,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1032,
+   "P": 0.125,
    "confidence": 0.14,
-   "R": 0.393,
-   "tier": 2,
+   "R": 0.4082,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.93,
-    "stamina": 12.93,
-    "tackling": 12.93,
-    "teamwork": 12.93,
-    "endurance": 12.93
+    "passing": 13.08,
+    "stamina": 13.08,
+    "tackling": 13.08,
+    "teamwork": 13.08,
+    "endurance": 13.08
    },
-   "otherCentre": 9.43,
+   "otherCentre": 9.58,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.79,
    "subscores": {
-    "A": 0.1721,
-    "H": 0.4127
+    "A": 0.1923,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:billy-barr-queens-park-rangers-1865:1925-26",
@@ -33381,26 +33641,26 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.746,
+   "P": 0.7647,
    "confidence": 0.9,
-   "R": 0.7154,
+   "R": 0.7337,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.15,
-    "stamina": 16.15,
-    "tackling": 16.15,
-    "teamwork": 16.15,
-    "endurance": 16.15
+    "passing": 16.34,
+    "stamina": 16.34,
+    "tackling": 16.34,
+    "teamwork": 16.34,
+    "endurance": 16.34
    },
-   "otherCentre": 12.65,
+   "otherCentre": 12.84,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7213,
-    "O": 0.7872,
-    "H": 0.4127
+    "A": 0.7385,
+    "O": 0.8039,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:charlie-brown-1898:1925-26",
@@ -33414,26 +33674,26 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4762,
+   "P": 0.5,
    "confidence": 0.32,
-   "R": 0.4517,
+   "R": 0.4689,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.52,
-    "stamina": 13.52,
-    "tackling": 13.52,
-    "teamwork": 13.52,
-    "endurance": 13.52
+    "passing": 13.69,
+    "stamina": 13.69,
+    "tackling": 13.69,
+    "teamwork": 13.69,
+    "endurance": 13.69
    },
-   "otherCentre": 10.02,
+   "otherCentre": 10.19,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.52,
    "subscores": {
-    "A": 0.2787,
-    "O": 0.9149,
-    "H": 0.4127
+    "A": 0.2923,
+    "O": 0.9216,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:charlie-campbell-queens-park-rangers-1865:1925-26",
@@ -33447,26 +33707,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5889,
+   "P": 0.6082,
    "confidence": 0.9,
-   "R": 0.5501,
+   "R": 0.5683,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.5,
-    "longShots": 14.5,
-    "heading": 14.5,
-    "acceleration": 14.5,
-    "positioning": 14.5
+    "speed": 14.68,
+    "longShots": 14.68,
+    "heading": 14.68,
+    "acceleration": 14.68,
+    "positioning": 14.68
    },
-   "otherCentre": 11.0,
+   "otherCentre": 11.18,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.814,
-    "O": 0.5238,
-    "H": 0.3889
+    "A": 0.8261,
+    "O": 0.5444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:dick-burgess-queens-park-rangers-1865:1925-26",
@@ -33480,25 +33740,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4921,
+   "P": 0.5147,
    "confidence": 0.8,
-   "R": 0.4817,
+   "R": 0.5026,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.82,
-    "stamina": 11.82,
-    "tackling": 13.82,
-    "teamwork": 14.82,
-    "endurance": 11.82
+    "passing": 14.03,
+    "stamina": 12.03,
+    "tackling": 14.03,
+    "teamwork": 15.03,
+    "endurance": 12.03
    },
-   "otherCentre": 10.32,
+   "otherCentre": 10.53,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5738,
-    "H": 0.4127
+    "A": 0.6,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:ernie-symes-1892:1925-26",
@@ -33512,26 +33772,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1667,
+   "P": 0.1753,
    "confidence": 0.9,
-   "R": 0.1701,
+   "R": 0.1786,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.7,
-    "longShots": 10.7,
-    "heading": 10.7,
-    "acceleration": 10.7,
-    "positioning": 10.7
+    "speed": 10.79,
+    "longShots": 10.79,
+    "heading": 10.79,
+    "acceleration": 10.79,
+    "positioning": 10.79
    },
-   "otherCentre": 7.2,
+   "otherCentre": 7.29,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5116,
-    "O": 0.1548,
-    "H": 0.3889
+    "A": 0.5326,
+    "O": 0.1667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:ewart-ford-queens-park-rangers-1865:1925-26",
@@ -33545,25 +33805,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.381,
+   "P": 0.4412,
    "confidence": 0.7,
-   "R": 0.3987,
-   "tier": 2,
+   "R": 0.4451,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.99,
-    "stamina": 12.99,
-    "tackling": 12.99,
-    "teamwork": 12.99,
-    "endurance": 12.99
+    "passing": 13.45,
+    "stamina": 13.45,
+    "tackling": 13.45,
+    "teamwork": 13.45,
+    "endurance": 13.45
    },
-   "otherCentre": 9.49,
+   "otherCentre": 9.95,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.95,
    "subscores": {
-    "A": 0.4754,
-    "H": 0.4127
+    "A": 0.5077,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:george-harris-queens-park-rangers-1865:1925-26",
@@ -33577,25 +33837,25 @@
    "club": "queens-park-rangers",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.9474,
+   "P": 0.95,
    "confidence": 0.8,
-   "R": 0.8279,
+   "R": 0.83,
    "tier": 5,
    "keyCentres": {
-    "shotStopping": 17.28,
-    "areaControl": 17.28,
-    "handToHand": 17.28,
-    "areaPositioning": 17.28,
-    "concentration": 17.28
+    "shotStopping": 17.3,
+    "areaControl": 17.3,
+    "handToHand": 17.3,
+    "areaPositioning": 17.3,
+    "concentration": 17.3
    },
-   "otherCentre": 13.78,
+   "otherCentre": 13.8,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.8,
    "subscores": {
     "A": 1.0,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:george-hebden-queens-park-rangers-1865:1925-26",
@@ -33609,28 +33869,61 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7063,
+   "P": 0.6985,
    "confidence": 0.8,
-   "R": 0.6531,
+   "R": 0.6497,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.53,
-    "stamina": 15.53,
-    "tackling": 15.53,
-    "teamwork": 15.53,
-    "endurance": 15.53
+    "passing": 15.5,
+    "stamina": 15.5,
+    "tackling": 15.5,
+    "teamwork": 15.5,
+    "endurance": 15.5
    },
-   "otherCentre": 12.03,
+   "otherCentre": 12.0,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7787,
-    "H": 0.4127
+    "A": 0.7923,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:harry-hirst-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "henry-johnson-1897",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3093,
+   "confidence": 0.72,
+   "R": 0.2812,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.81,
+    "longShots": 11.81,
+    "heading": 11.81,
+    "acceleration": 11.81,
+    "positioning": 11.81
+   },
+   "otherCentre": 8.31,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.2935,
+    "O": 0.4722,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:henry-johnson-1897:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -33641,25 +33934,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3016,
+   "P": 0.3235,
    "confidence": 0.7,
-   "R": 0.3432,
+   "R": 0.3628,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.43,
-    "stamina": 12.43,
-    "tackling": 12.43,
-    "teamwork": 12.43,
-    "endurance": 12.43
+    "passing": 12.63,
+    "stamina": 12.63,
+    "tackling": 12.63,
+    "teamwork": 12.63,
+    "endurance": 12.63
    },
-   "otherCentre": 8.93,
+   "otherCentre": 9.13,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.95,
    "subscores": {
-    "A": 0.3934,
-    "H": 0.4127
+    "A": 0.4154,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:hugh-richmond-queens-park-rangers-1865:1925-26",
@@ -33673,26 +33966,26 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7619,
+   "P": 0.7794,
    "confidence": 0.8,
-   "R": 0.6976,
+   "R": 0.7144,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.98,
-    "stamina": 15.98,
-    "tackling": 15.98,
-    "teamwork": 15.98,
-    "endurance": 15.98
+    "passing": 16.14,
+    "stamina": 16.14,
+    "tackling": 16.14,
+    "teamwork": 16.14,
+    "endurance": 16.14
    },
-   "otherCentre": 12.48,
+   "otherCentre": 12.64,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6721,
-    "O": 0.8723,
-    "H": 0.4127
+    "A": 0.6923,
+    "O": 0.8824,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jack-middleton-queens-park-rangers-1865:1925-26",
@@ -33706,26 +33999,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3333,
+   "P": 0.3505,
    "confidence": 0.9,
-   "R": 0.3201,
+   "R": 0.3364,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.2,
-    "longShots": 12.2,
-    "heading": 12.2,
-    "acceleration": 12.2,
-    "positioning": 12.2
+    "speed": 12.36,
+    "longShots": 12.36,
+    "heading": 12.36,
+    "acceleration": 12.36,
+    "positioning": 12.36
    },
-   "otherCentre": 8.7,
+   "otherCentre": 8.86,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4535,
-    "O": 0.375,
-    "H": 0.3889
+    "A": 0.4783,
+    "O": 0.3889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-birch-1865:1925-26",
@@ -33739,25 +34032,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1429,
+   "P": 0.1618,
    "confidence": 0.21,
-   "R": 0.3777,
+   "R": 0.3929,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.78,
-    "stamina": 12.78,
-    "tackling": 12.78,
-    "teamwork": 12.78,
-    "endurance": 12.78
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
    },
-   "otherCentre": 9.28,
+   "otherCentre": 9.43,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.69,
    "subscores": {
-    "A": 0.2131,
-    "H": 0.4127
+    "A": 0.2308,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:joe-edwards-queens-park-rangers-1865:1925-26",
@@ -33771,26 +34064,26 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2444,
+   "P": 0.2577,
    "confidence": 0.8,
-   "R": 0.2358,
+   "R": 0.248,
    "tier": 2,
    "keyCentres": {
-    "speed": 9.36,
-    "longShots": 11.36,
-    "heading": 11.36,
-    "acceleration": 9.36,
-    "positioning": 12.36
+    "speed": 9.48,
+    "longShots": 11.48,
+    "heading": 11.48,
+    "acceleration": 9.48,
+    "positioning": 12.48
    },
-   "otherCentre": 7.86,
+   "otherCentre": 7.98,
    "draw": 2,
    "roles": [],
    "age": 32,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5698,
-    "O": 0.1845,
-    "H": 0.3889
+    "A": 0.587,
+    "O": 0.1944,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joe-spottiswood-1865:1925-26",
@@ -33804,25 +34097,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.4444,
+   "P": 0.4706,
    "confidence": 0.8,
-   "R": 0.4436,
+   "R": 0.4673,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.44,
-    "stamina": 13.44,
-    "tackling": 13.44,
-    "teamwork": 13.44,
-    "endurance": 13.44
+    "passing": 13.67,
+    "stamina": 13.67,
+    "tackling": 13.67,
+    "teamwork": 13.67,
+    "endurance": 13.67
    },
-   "otherCentre": 9.94,
+   "otherCentre": 10.17,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4918,
-    "H": 0.4127
+    "A": 0.5231,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:john-thompson-queens-park-rangers-1865:1925-26",
@@ -33836,25 +34129,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7063,
+   "P": 0.6985,
    "confidence": 0.8,
-   "R": 0.6531,
+   "R": 0.6497,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.53,
-    "stamina": 15.53,
-    "tackling": 15.53,
-    "teamwork": 15.53,
-    "endurance": 15.53
+    "passing": 15.5,
+    "stamina": 15.5,
+    "tackling": 15.5,
+    "teamwork": 15.5,
+    "endurance": 15.5
    },
-   "otherCentre": 12.03,
+   "otherCentre": 12.0,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7787,
-    "H": 0.4127
+    "A": 0.7923,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:reg-john-queens-park-rangers-1865:1925-26",
@@ -33868,25 +34161,25 @@
    "club": "queens-park-rangers",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1111,
+   "P": 0.1237,
    "confidence": 0.14,
-   "R": 0.1885,
+   "R": 0.1972,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.89,
-    "longShots": 10.89,
-    "heading": 10.89,
-    "acceleration": 10.89,
-    "positioning": 10.89
+    "speed": 10.97,
+    "longShots": 10.97,
+    "heading": 10.97,
+    "acceleration": 10.97,
+    "positioning": 10.97
    },
-   "otherCentre": 7.39,
+   "otherCentre": 7.47,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.79,
    "subscores": {
-    "A": 0.0814,
-    "H": 0.3889
+    "A": 0.087,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:sid-smith-queens-park-rangers-1865:1925-26",
@@ -33900,25 +34193,25 @@
    "club": "queens-park-rangers",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0635,
+   "P": 0.0294,
    "confidence": 0.07,
-   "R": 0.4138,
+   "R": 0.4245,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.14,
-    "stamina": 13.14,
-    "tackling": 13.14,
-    "teamwork": 13.14,
-    "endurance": 13.14
+    "passing": 13.25,
+    "stamina": 13.25,
+    "tackling": 13.25,
+    "teamwork": 13.25,
+    "endurance": 13.25
    },
-   "otherCentre": 9.64,
+   "otherCentre": 9.75,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.9,
    "subscores": {
-    "A": 0.0984,
-    "H": 0.4127
+    "A": 0.1077,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:steve-munden-queens-park-rangers-1865:1925-26",
@@ -33932,26 +34225,26 @@
    "club": "queens-park-rangers",
    "position": "half-back",
    "pool": "half",
-   "P": 0.4848,
+   "P": 0.5,
    "confidence": 0.8,
-   "R": 0.4579,
+   "R": 0.47,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.58,
-    "stamina": 13.58,
-    "tackling": 13.58,
-    "teamwork": 13.58,
-    "endurance": 13.58
+    "passing": 13.7,
+    "stamina": 13.7,
+    "tackling": 13.7,
+    "teamwork": 13.7,
+    "endurance": 13.7
    },
-   "otherCentre": 10.08,
+   "otherCentre": 10.2,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.2424,
-    "O": 0.9545,
-    "H": 0.4394
+    "A": 0.2353,
+    "O": 0.9559,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:tommy-cable-1900:1925-26",
@@ -33965,26 +34258,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3778,
+   "P": 0.4021,
    "confidence": 0.63,
-   "R": 0.4207,
+   "R": 0.4417,
    "tier": 3,
    "keyCentres": {
-    "speed": 11.21,
-    "longShots": 13.21,
-    "heading": 13.21,
-    "acceleration": 11.21,
-    "positioning": 14.21
+    "speed": 11.42,
+    "longShots": 13.42,
+    "heading": 13.42,
+    "acceleration": 11.42,
+    "positioning": 14.42
    },
-   "otherCentre": 9.71,
+   "otherCentre": 9.92,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 1.05,
    "subscores": {
-    "A": 0.2326,
-    "O": 0.5952,
-    "H": 0.3889
+    "A": 0.2391,
+    "O": 0.6111,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:albert-pearson-1892:1925-26",
@@ -33998,26 +34291,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8222,
+   "P": 0.8247,
    "confidence": 0.9,
-   "R": 0.7894,
+   "R": 0.7932,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.89,
-    "longShots": 16.89,
-    "heading": 16.89,
-    "acceleration": 16.89,
-    "positioning": 16.89
+    "speed": 16.93,
+    "longShots": 16.93,
+    "heading": 16.93,
+    "acceleration": 16.93,
+    "positioning": 16.93
    },
-   "otherCentre": 13.39,
+   "otherCentre": 13.43,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6628,
-    "O": 0.869,
-    "H": 0.3889
+    "A": 0.6848,
+    "O": 0.8778,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:albert-whitehurst-1898:1925-26",
@@ -34031,26 +34324,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.9048,
+   "P": 0.8971,
    "confidence": 0.9,
-   "R": 0.8603,
+   "R": 0.8545,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.6,
-    "stamina": 16.6,
-    "tackling": 17.6,
-    "teamwork": 18.1,
-    "endurance": 16.6
+    "passing": 17.54,
+    "stamina": 16.54,
+    "tackling": 17.54,
+    "teamwork": 18.04,
+    "endurance": 16.54
    },
-   "otherCentre": 14.1,
+   "otherCentre": 14.04,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9918,
-    "O": 0.8298,
-    "H": 0.4127
+    "A": 0.9923,
+    "O": 0.8431,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:alex-christie-1896:1925-26",
@@ -34064,26 +34357,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6889,
+   "P": 0.7113,
    "confidence": 0.9,
-   "R": 0.6694,
+   "R": 0.6911,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.69,
-    "longShots": 15.69,
-    "heading": 15.69,
-    "acceleration": 15.69,
-    "positioning": 15.69
+    "speed": 15.91,
+    "longShots": 15.91,
+    "heading": 15.91,
+    "acceleration": 15.91,
+    "positioning": 15.91
    },
-   "otherCentre": 12.19,
+   "otherCentre": 12.41,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7093,
-    "O": 0.6667,
-    "H": 0.3889
+    "A": 0.7283,
+    "O": 0.6778,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-bertram-rochdale-1865:1925-26",
@@ -34097,18 +34390,18 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8111,
+   "P": 0.8144,
    "confidence": 0.9,
-   "R": 0.7794,
+   "R": 0.7839,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.79,
-    "longShots": 16.79,
-    "heading": 16.79,
-    "acceleration": 16.79,
-    "positioning": 16.79
+    "speed": 16.84,
+    "longShots": 16.84,
+    "heading": 16.84,
+    "acceleration": 16.84,
+    "positioning": 16.84
    },
-   "otherCentre": 13.29,
+   "otherCentre": 13.34,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -34116,9 +34409,9 @@
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4767,
-    "O": 0.9643,
-    "H": 0.3889
+    "A": 0.5,
+    "O": 0.9667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-fergusson-rochdale-1865:1925-26",
@@ -34132,26 +34425,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2611,
+   "P": 0.2732,
    "confidence": 0.9,
-   "R": 0.2844,
+   "R": 0.2968,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.84,
-    "longShots": 11.84,
-    "heading": 11.84,
-    "acceleration": 11.84,
-    "positioning": 11.84
+    "speed": 11.97,
+    "longShots": 11.97,
+    "heading": 11.97,
+    "acceleration": 11.97,
+    "positioning": 11.97
    },
-   "otherCentre": 8.34,
+   "otherCentre": 8.47,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2733,
-    "O": 0.375,
-    "H": 0.3889
+    "A": 0.2772,
+    "O": 0.3889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-smith-rochdale-1865:1925-26",
@@ -34165,26 +34458,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6444,
+   "P": 0.6701,
    "confidence": 0.9,
-   "R": 0.6294,
+   "R": 0.654,
    "tier": 4,
    "keyCentres": {
-    "speed": 14.29,
-    "longShots": 15.29,
-    "heading": 15.29,
-    "acceleration": 14.29,
-    "positioning": 15.79
+    "speed": 14.54,
+    "longShots": 15.54,
+    "heading": 15.54,
+    "acceleration": 14.54,
+    "positioning": 16.04
    },
-   "otherCentre": 11.79,
+   "otherCentre": 12.04,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4244,
-    "O": 0.7917,
-    "H": 0.3889
+    "A": 0.4402,
+    "O": 0.8056,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:billy-tompkinson-1895:1925-26",
@@ -34198,26 +34491,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7667,
+   "P": 0.7732,
    "confidence": 0.9,
-   "R": 0.7394,
+   "R": 0.7468,
    "tier": 4,
    "keyCentres": {
-    "speed": 14.39,
-    "longShots": 16.39,
-    "heading": 16.39,
-    "acceleration": 14.39,
-    "positioning": 17.39
+    "speed": 14.47,
+    "longShots": 16.47,
+    "heading": 16.47,
+    "acceleration": 14.47,
+    "positioning": 17.47
    },
-   "otherCentre": 12.89,
+   "otherCentre": 12.97,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7733,
-    "O": 0.7381,
-    "H": 0.3889
+    "A": 0.788,
+    "O": 0.7444,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bobby-hughes-1892:1925-26",
@@ -34231,26 +34524,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1905,
+   "P": 0.2059,
    "confidence": 0.36,
-   "R": 0.3628,
+   "R": 0.3758,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.63,
-    "stamina": 12.63,
-    "tackling": 12.63,
-    "teamwork": 12.63,
-    "endurance": 12.63
+    "passing": 12.76,
+    "stamina": 12.76,
+    "tackling": 12.76,
+    "teamwork": 12.76,
+    "endurance": 12.76
    },
-   "otherCentre": 9.13,
+   "otherCentre": 9.26,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.2459,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.2615,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:bobby-willis-rochdale-1865:1925-26",
@@ -34264,26 +34557,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0397,
+   "P": 0.0588,
    "confidence": 0.09,
-   "R": 0.422,
+   "R": 0.4342,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.22,
-    "stamina": 13.22,
-    "tackling": 13.22,
-    "teamwork": 13.22,
-    "endurance": 13.22
+    "passing": 13.34,
+    "stamina": 13.34,
+    "tackling": 13.34,
+    "teamwork": 13.34,
+    "endurance": 13.34
    },
-   "otherCentre": 9.72,
+   "otherCentre": 9.84,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.041,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.0462,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:cecil-halkyard-rochdale-1865:1925-26",
@@ -34297,26 +34590,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.2778,
+   "P": 0.3015,
    "confidence": 0.9,
-   "R": 0.296,
+   "R": 0.3185,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.96,
-    "stamina": 10.96,
-    "tackling": 11.96,
-    "teamwork": 12.46,
-    "endurance": 10.96
+    "passing": 12.18,
+    "stamina": 11.18,
+    "tackling": 12.18,
+    "teamwork": 12.68,
+    "endurance": 11.18
    },
-   "otherCentre": 8.46,
+   "otherCentre": 8.68,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3689,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.3923,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:ernie-braidwood-1895:1925-26",
@@ -34330,26 +34623,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3968,
+   "P": 0.4559,
    "confidence": 0.9,
-   "R": 0.4031,
+   "R": 0.4574,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.03,
-    "stamina": 13.03,
-    "tackling": 13.03,
-    "teamwork": 13.03,
-    "endurance": 13.03
+    "passing": 13.57,
+    "stamina": 13.57,
+    "tackling": 13.57,
+    "teamwork": 13.57,
+    "endurance": 13.57
    },
-   "otherCentre": 9.53,
+   "otherCentre": 10.07,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.541,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.5692,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:fred-mason-rochdale-1865:1925-26",
@@ -34363,25 +34656,25 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0079,
+   "P": 0.0074,
    "confidence": 0.0,
-   "R": 0.4598,
+   "R": 0.4713,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.6,
-    "stamina": 13.6,
-    "tackling": 13.6,
-    "teamwork": 13.6,
-    "endurance": 13.6
+    "passing": 13.71,
+    "stamina": 13.71,
+    "tackling": 13.71,
+    "teamwork": 13.71,
+    "endurance": 13.71
    },
-   "otherCentre": 10.1,
+   "otherCentre": 10.21,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 2.0,
    "subscores": {
-    "A": 0.0082,
-    "H": 0.4127
+    "A": 0.0077,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:george-bishop-1901:1925-26",
@@ -34395,26 +34688,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7778,
+   "P": 0.8041,
    "confidence": 0.9,
-   "R": 0.7494,
+   "R": 0.7746,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.49,
-    "longShots": 16.49,
-    "heading": 16.49,
-    "acceleration": 16.49,
-    "positioning": 16.49
+    "speed": 16.75,
+    "longShots": 16.75,
+    "heading": 16.75,
+    "acceleration": 16.75,
+    "positioning": 16.75
    },
-   "otherCentre": 12.99,
+   "otherCentre": 13.25,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6279,
-    "O": 0.8214,
-    "H": 0.3889
+    "A": 0.6522,
+    "O": 0.8333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:harry-anstiss-1899:1925-26",
@@ -34428,26 +34721,26 @@
    "club": "rochdale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.6316,
+   "P": 0.65,
    "confidence": 0.9,
-   "R": 0.6034,
+   "R": 0.62,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.03,
-    "areaControl": 15.03,
-    "handToHand": 15.03,
-    "areaPositioning": 15.03,
-    "concentration": 15.03
+    "shotStopping": 15.2,
+    "areaControl": 15.2,
+    "handToHand": 15.2,
+    "areaPositioning": 15.2,
+    "concentration": 15.2
    },
-   "otherCentre": 11.53,
+   "otherCentre": 11.7,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7778,
+    "A": 0.7895,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:harry-moody-rochdale-1865:1925-26",
@@ -34461,26 +34754,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7302,
+   "P": 0.7353,
    "confidence": 0.9,
-   "R": 0.7031,
+   "R": 0.7089,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.03,
-    "stamina": 14.03,
-    "tackling": 16.03,
-    "teamwork": 17.03,
-    "endurance": 14.03
+    "passing": 16.09,
+    "stamina": 14.09,
+    "tackling": 16.09,
+    "teamwork": 17.09,
+    "endurance": 14.09
    },
-   "otherCentre": 12.53,
+   "otherCentre": 12.59,
    "draw": 2,
    "roles": [],
    "age": 33,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6393,
-    "O": 0.8511,
-    "H": 0.4127
+    "A": 0.6615,
+    "O": 0.8627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:henry-martin-1891:1925-26",
@@ -34494,26 +34787,26 @@
    "club": "rochdale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.1579,
+   "P": 0.2,
    "confidence": 0.36,
-   "R": 0.2808,
+   "R": 0.296,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 11.81,
-    "areaControl": 11.81,
-    "handToHand": 11.81,
-    "areaPositioning": 11.81,
-    "concentration": 11.81
+    "shotStopping": 11.96,
+    "areaControl": 11.96,
+    "handToHand": 11.96,
+    "areaPositioning": 11.96,
+    "concentration": 11.96
    },
-   "otherCentre": 8.31,
+   "otherCentre": 8.46,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.1667,
+    "A": 0.2105,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:jack-cawthra-rochdale-1865:1925-26",
@@ -34527,26 +34820,26 @@
    "club": "rochdale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0056,
+   "P": 0.0052,
    "confidence": 0.09,
-   "R": 0.4498,
+   "R": 0.4638,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.5,
-    "longShots": 13.5,
-    "heading": 13.5,
-    "acceleration": 13.5,
-    "positioning": 13.5
+    "speed": 13.64,
+    "longShots": 13.64,
+    "heading": 13.64,
+    "acceleration": 13.64,
+    "positioning": 13.64
    },
-   "otherCentre": 10.0,
+   "otherCentre": 10.14,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.0174,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.0163,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joe-campbell-rochdale-1865:1925-26",
@@ -34560,25 +34853,25 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0079,
+   "P": 0.0074,
    "confidence": 0.0,
-   "R": 0.4598,
+   "R": 0.4713,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.6,
-    "stamina": 13.6,
-    "tackling": 13.6,
-    "teamwork": 13.6,
-    "endurance": 13.6
+    "passing": 13.71,
+    "stamina": 13.71,
+    "tackling": 13.71,
+    "teamwork": 13.71,
+    "endurance": 13.71
    },
-   "otherCentre": 10.1,
+   "otherCentre": 10.21,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 2.0,
    "subscores": {
-    "A": 0.0082,
-    "H": 0.4127
+    "A": 0.0077,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:joe-quinn-rochdale-1865:1925-26",
@@ -34592,26 +34885,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.1905,
+   "P": 0.2059,
    "confidence": 0.36,
-   "R": 0.3628,
+   "R": 0.3758,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.63,
-    "stamina": 12.63,
-    "tackling": 12.63,
-    "teamwork": 12.63,
-    "endurance": 12.63
+    "passing": 12.76,
+    "stamina": 12.76,
+    "tackling": 12.76,
+    "teamwork": 12.76,
+    "endurance": 12.76
    },
-   "otherCentre": 9.13,
+   "otherCentre": 9.26,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.2459,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.2615,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:joe-robson-1899:1925-26",
@@ -34625,26 +34918,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5714,
+   "P": 0.5882,
    "confidence": 0.9,
-   "R": 0.5603,
+   "R": 0.5765,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.6,
-    "stamina": 14.6,
-    "tackling": 14.6,
-    "teamwork": 14.6,
-    "endurance": 14.6
+    "passing": 14.77,
+    "stamina": 14.77,
+    "tackling": 14.77,
+    "teamwork": 14.77,
+    "endurance": 14.77
    },
-   "otherCentre": 11.1,
+   "otherCentre": 11.27,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7459,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.7615,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:john-hillhouse-rochdale-1865:1925-26",
@@ -34658,26 +34951,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0397,
+   "P": 0.0588,
    "confidence": 0.09,
-   "R": 0.422,
+   "R": 0.4342,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.22,
-    "stamina": 10.22,
-    "tackling": 13.22,
-    "teamwork": 14.22,
-    "endurance": 10.22
+    "passing": 13.34,
+    "stamina": 10.34,
+    "tackling": 13.34,
+    "teamwork": 14.34,
+    "endurance": 10.34
    },
-   "otherCentre": 9.72,
+   "otherCentre": 9.84,
    "draw": 2,
    "roles": [],
    "age": 35,
    "starsSpread": 1.86,
    "subscores": {
-    "A": 0.041,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.0462,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:levy-thorpe-1889:1925-26",
@@ -34691,26 +34984,26 @@
    "club": "rochdale",
    "position": null,
    "pool": "unplaced",
-   "P": 0.7778,
+   "P": 0.75,
    "confidence": 0.9,
-   "R": 0.746,
+   "R": 0.7221,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.46,
-    "stamina": 16.46,
-    "tackling": 16.46,
-    "teamwork": 16.46,
-    "endurance": 16.46
+    "passing": 16.22,
+    "stamina": 16.22,
+    "tackling": 16.22,
+    "teamwork": 16.22,
+    "endurance": 16.22
    },
-   "otherCentre": 12.96,
+   "otherCentre": 12.72,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9918,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.9923,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:willie-brown-rochdale-1865:1925-26",
@@ -34724,26 +35017,26 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2333,
+   "P": 0.2371,
    "confidence": 0.9,
-   "R": 0.2446,
+   "R": 0.2456,
    "tier": 2,
    "keyCentres": {
-    "speed": 10.95,
-    "longShots": 11.45,
-    "heading": 11.45,
-    "acceleration": 10.95,
-    "positioning": 10.45
+    "speed": 10.96,
+    "longShots": 11.46,
+    "heading": 11.46,
+    "acceleration": 10.96,
+    "positioning": 10.46
    },
-   "otherCentre": 7.95,
+   "otherCentre": 7.96,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.407,
-    "O": 0.2738,
-    "H": 0.3889
+    "A": 0.413,
+    "O": 0.2889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:aubrey-scriven-1904:1925-26",
@@ -34757,26 +35050,26 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.2121,
+   "P": 0.2059,
    "confidence": 0.9,
-   "R": 0.2208,
+   "R": 0.2138,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.21,
-    "stamina": 11.21,
-    "tackling": 11.21,
-    "teamwork": 11.21,
-    "endurance": 11.21
+    "passing": 11.14,
+    "stamina": 11.14,
+    "tackling": 11.14,
+    "teamwork": 11.14,
+    "endurance": 11.14
    },
-   "otherCentre": 7.71,
+   "otherCentre": 7.64,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3333,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.3235,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:bill-hunter-1900:1925-26",
@@ -34790,26 +35083,26 @@
    "club": "small-heath",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.8421,
+   "P": 0.85,
    "confidence": 0.9,
-   "R": 0.7929,
+   "R": 0.8,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 16.93,
-    "areaControl": 16.93,
-    "handToHand": 16.93,
-    "areaPositioning": 16.93,
-    "concentration": 16.93
+    "shotStopping": 17.0,
+    "areaControl": 17.0,
+    "handToHand": 17.0,
+    "areaPositioning": 17.0,
+    "concentration": 17.0
    },
-   "otherCentre": 13.43,
+   "otherCentre": 13.5,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8889,
+    "A": 0.8947,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:dan-tremelling-small-heath-1897:1925-26",
@@ -34823,30 +35116,96 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3333,
+   "P": 0.3235,
    "confidence": 0.9,
-   "R": 0.3298,
+   "R": 0.3197,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.3,
-    "stamina": 11.3,
-    "tackling": 12.3,
-    "teamwork": 12.8,
-    "endurance": 11.3
+    "passing": 12.2,
+    "stamina": 11.2,
+    "tackling": 12.2,
+    "teamwork": 12.7,
+    "endurance": 11.2
    },
-   "otherCentre": 8.8,
+   "otherCentre": 8.7,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4545,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.4412,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:dickie-dale-1896:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edward-a-linley-1894",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2474,
+   "confidence": 0.9,
+   "R": 0.2549,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.55,
+    "longShots": 11.55,
+    "heading": 11.55,
+    "acceleration": 10.55,
+    "positioning": 12.05
+   },
+   "otherCentre": 8.05,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4565,
+    "O": 0.2667,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:edward-a-linley-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernest-islip-1892",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5979,
+   "confidence": 0.9,
+   "R": 0.5704,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.7,
+    "longShots": 14.7,
+    "heading": 14.7,
+    "acceleration": 12.7,
+    "positioning": 15.7
+   },
+   "otherCentre": 11.2,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4239,
+    "O": 0.7667,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:ernest-islip-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -34856,30 +35215,63 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.6,
+   "P": 0.6667,
    "confidence": 0.9,
-   "R": 0.575,
-   "tier": 3,
+   "R": 0.635,
+   "tier": 4,
    "keyCentres": {
-    "tackling": 14.75,
-    "marking": 14.75,
-    "positioning": 15.75,
-    "strength": 14.75,
-    "heading": 14.75
+    "tackling": 15.35,
+    "marking": 15.35,
+    "positioning": 16.35,
+    "strength": 15.35,
+    "heading": 15.35
    },
-   "otherCentre": 11.25,
+   "otherCentre": 11.85,
    "draw": 2,
    "roles": [],
    "age": 37,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6923,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.75,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:frank-womack-1865:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frederick-charles-castle-1898",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0309,
+   "confidence": 0.18,
+   "R": 0.2697,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.7,
+    "longShots": 11.7,
+    "heading": 11.7,
+    "acceleration": 11.7,
+    "positioning": 11.7
+   },
+   "otherCentre": 8.2,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.0652,
+    "O": 0.0667,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:frederick-charles-castle-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -34889,26 +35281,26 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7444,
+   "P": 0.7526,
    "confidence": 0.9,
-   "R": 0.7046,
+   "R": 0.7095,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.05,
-    "longShots": 16.05,
-    "heading": 16.05,
-    "acceleration": 16.05,
-    "positioning": 16.05
+    "speed": 16.1,
+    "longShots": 16.1,
+    "heading": 16.1,
+    "acceleration": 16.1,
+    "positioning": 16.1
    },
-   "otherCentre": 12.55,
+   "otherCentre": 12.6,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7326,
-    "O": 0.6786,
-    "H": 0.3889
+    "A": 0.75,
+    "O": 0.6889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:george-briggs-1903:1925-26",
@@ -34922,18 +35314,18 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7273,
+   "P": 0.7059,
    "confidence": 0.9,
-   "R": 0.6844,
+   "R": 0.6638,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.84,
-    "stamina": 14.84,
-    "tackling": 15.84,
-    "teamwork": 16.34,
-    "endurance": 14.84
+    "passing": 15.64,
+    "stamina": 14.64,
+    "tackling": 15.64,
+    "teamwork": 16.14,
+    "endurance": 14.64
    },
-   "otherCentre": 12.34,
+   "otherCentre": 12.14,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -34941,13 +35333,46 @@
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8182,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.8235,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:george-liddell-1895:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "henry-edward-hibbs-1906",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.05,
+   "confidence": 0.09,
+   "R": 0.323,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.23,
+    "areaControl": 12.23,
+    "handToHand": 12.23,
+    "areaPositioning": 12.23,
+    "concentration": 11.23
+   },
+   "otherCentre": 8.73,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0526,
+    "O": 0.5,
+    "H": 0.4
+   },
+   "evidence": [
+    "R-702:henry-edward-hibbs-1906:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -34957,26 +35382,26 @@
    "club": "small-heath",
    "position": null,
    "pool": "unplaced",
-   "P": 0.8571,
+   "P": 0.8529,
    "confidence": 0.9,
-   "R": 0.8064,
+   "R": 0.8026,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.06,
-    "stamina": 15.06,
-    "tackling": 17.06,
-    "teamwork": 18.06,
-    "endurance": 15.06
+    "passing": 17.03,
+    "stamina": 15.03,
+    "tackling": 17.03,
+    "teamwork": 18.03,
+    "endurance": 15.03
    },
-   "otherCentre": 13.56,
+   "otherCentre": 13.53,
    "draw": 2,
    "roles": [],
    "age": 34,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.918,
-    "O": 0.7234,
-    "H": 0.4127
+    "A": 0.9231,
+    "O": 0.7451,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:jack-jones-1891:1925-26",
@@ -34990,26 +35415,26 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.697,
+   "P": 0.6765,
    "confidence": 0.9,
-   "R": 0.6571,
+   "R": 0.6374,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.57,
-    "stamina": 15.07,
-    "tackling": 15.57,
-    "teamwork": 14.57,
-    "endurance": 15.07
+    "passing": 15.37,
+    "stamina": 14.87,
+    "tackling": 15.37,
+    "teamwork": 14.37,
+    "endurance": 14.87
    },
-   "otherCentre": 12.07,
+   "otherCentre": 11.87,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5455,
-    "O": 0.7576,
-    "H": 0.4394
+    "A": 0.5294,
+    "O": 0.7353,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:jimmy-cringan-1904:1925-26",
@@ -35023,18 +35448,18 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5111,
+   "P": 0.5258,
    "confidence": 0.9,
-   "R": 0.4946,
+   "R": 0.5054,
    "tier": 3,
    "keyCentres": {
-    "speed": 12.95,
-    "longShots": 13.95,
-    "heading": 13.95,
-    "acceleration": 12.95,
-    "positioning": 14.45
+    "speed": 13.05,
+    "longShots": 14.05,
+    "heading": 14.05,
+    "acceleration": 13.05,
+    "positioning": 14.55
    },
-   "otherCentre": 10.45,
+   "otherCentre": 10.55,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -35042,9 +35467,9 @@
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9012,
-    "O": 0.375,
-    "H": 0.3889
+    "A": 0.9076,
+    "O": 0.3889,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:johnny-crosbie-1896:1925-26",
@@ -35058,26 +35483,26 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.2727,
+   "P": 0.2647,
    "confidence": 0.9,
-   "R": 0.2753,
+   "R": 0.2668,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.75,
-    "stamina": 9.75,
-    "tackling": 11.75,
-    "teamwork": 12.75,
-    "endurance": 9.75
+    "passing": 11.67,
+    "stamina": 9.67,
+    "tackling": 11.67,
+    "teamwork": 12.67,
+    "endurance": 9.67
    },
-   "otherCentre": 8.25,
+   "otherCentre": 8.17,
    "draw": 2,
    "roles": [],
    "age": 32,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3939,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.3824,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:percy-barton-1893:1925-26",
@@ -35091,26 +35516,26 @@
    "club": "southampton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6667,
+   "P": 0.6176,
    "confidence": 0.9,
-   "R": 0.6448,
-   "tier": 4,
+   "R": 0.5982,
+   "tier": 3,
    "keyCentres": {
-    "passing": 15.45,
-    "stamina": 15.45,
-    "tackling": 15.45,
-    "teamwork": 15.45,
-    "endurance": 15.45
+    "passing": 14.98,
+    "stamina": 14.98,
+    "tackling": 14.98,
+    "teamwork": 14.98,
+    "endurance": 14.98
    },
-   "otherCentre": 11.95,
+   "otherCentre": 11.48,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5152,
-    "O": 0.7879,
-    "H": 0.4394
+    "A": 0.5,
+    "O": 0.7647,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:arthur-bradford-1902:1925-26",
@@ -35124,26 +35549,26 @@
    "club": "southampton",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4556,
+   "P": 0.4845,
    "confidence": 0.9,
-   "R": 0.4497,
+   "R": 0.4768,
    "tier": 3,
    "keyCentres": {
-    "speed": 11.5,
-    "longShots": 13.5,
-    "heading": 13.5,
-    "acceleration": 11.5,
-    "positioning": 14.5
+    "speed": 11.77,
+    "longShots": 13.77,
+    "heading": 13.77,
+    "acceleration": 11.77,
+    "positioning": 14.77
    },
-   "otherCentre": 10.0,
+   "otherCentre": 10.27,
    "draw": 2,
    "roles": [],
    "age": 32,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.686,
-    "O": 0.4524,
-    "H": 0.3889
+    "A": 0.7065,
+    "O": 0.4722,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:arthur-dominy-1893:1925-26",
@@ -35157,26 +35582,26 @@
    "club": "southampton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.303,
+   "P": 0.2941,
    "confidence": 0.9,
-   "R": 0.3176,
+   "R": 0.3071,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.18,
-    "stamina": 12.18,
-    "tackling": 12.18,
-    "teamwork": 12.18,
-    "endurance": 12.18
+    "passing": 12.07,
+    "stamina": 12.07,
+    "tackling": 12.07,
+    "teamwork": 12.07,
+    "endurance": 12.07
    },
-   "otherCentre": 8.68,
+   "otherCentre": 8.57,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4242,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.4118,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:bert-shelley-1899:1925-26",
@@ -35190,18 +35615,18 @@
    "club": "southampton",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8778,
+   "P": 0.866,
    "confidence": 0.9,
-   "R": 0.8297,
+   "R": 0.8201,
    "tier": 5,
    "keyCentres": {
-    "speed": 16.3,
-    "longShots": 17.3,
-    "heading": 17.3,
-    "acceleration": 16.3,
-    "positioning": 17.8
+    "speed": 16.2,
+    "longShots": 17.2,
+    "heading": 17.2,
+    "acceleration": 16.2,
+    "positioning": 17.7
    },
-   "otherCentre": 13.8,
+   "otherCentre": 13.7,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -35209,9 +35634,9 @@
    "age": 29,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8488,
-    "O": 0.8452,
-    "H": 0.3889
+    "A": 0.8587,
+    "O": 0.8556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bill-rawlings-1896:1925-26",
@@ -35225,29 +35650,62 @@
    "club": "southampton",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5,
+   "P": 0.5052,
    "confidence": 0.9,
-   "R": 0.4897,
+   "R": 0.4953,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.9,
-    "longShots": 13.9,
-    "heading": 13.9,
-    "acceleration": 13.9,
-    "positioning": 13.9
+    "speed": 13.95,
+    "longShots": 13.95,
+    "heading": 13.95,
+    "acceleration": 13.95,
+    "positioning": 13.95
    },
-   "otherCentre": 10.4,
+   "otherCentre": 10.45,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4419,
-    "O": 0.619,
-    "H": 0.3889
+    "A": 0.4674,
+    "O": 0.6333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:frank-matthews-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-titmuss-1898",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1111,
+   "confidence": 0.9,
+   "R": 0.1169,
+   "tier": 1,
+   "keyCentres": {
+    "tackling": 10.17,
+    "marking": 10.17,
+    "positioning": 10.17,
+    "strength": 10.17,
+    "heading": 10.17
+   },
+   "otherCentre": 6.67,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.1875,
+    "O": 0.3667,
+    "H": 0.3611
+   },
+   "evidence": [
+    "R-702:fred-titmuss-1898:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -35258,26 +35716,26 @@
    "club": "southampton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.5152,
+   "P": 0.4706,
    "confidence": 0.9,
-   "R": 0.5085,
+   "R": 0.4659,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.08,
-    "stamina": 14.08,
-    "tackling": 14.08,
-    "teamwork": 14.08,
-    "endurance": 14.08
+    "passing": 13.66,
+    "stamina": 13.66,
+    "tackling": 13.66,
+    "teamwork": 13.66,
+    "endurance": 13.66
    },
-   "otherCentre": 10.58,
+   "otherCentre": 10.16,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6364,
-    "O": 0.3182,
-    "H": 0.4394
+    "A": 0.6176,
+    "O": 0.3088,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:george-harkus-1898:1925-26",
@@ -35291,26 +35749,26 @@
    "club": "southampton",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3556,
+   "P": 0.3711,
    "confidence": 0.9,
-   "R": 0.3597,
+   "R": 0.3747,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.6,
-    "longShots": 12.6,
-    "heading": 12.6,
-    "acceleration": 11.6,
-    "positioning": 13.1
+    "speed": 11.75,
+    "longShots": 12.75,
+    "heading": 12.75,
+    "acceleration": 11.75,
+    "positioning": 13.25
    },
-   "otherCentre": 9.1,
+   "otherCentre": 9.25,
    "draw": 2,
    "roles": [],
    "age": 31,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8256,
-    "O": 0.2262,
-    "H": 0.3889
+    "A": 0.837,
+    "O": 0.2333,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:jimmy-carr-1893:1925-26",
@@ -35324,26 +35782,26 @@
    "club": "southampton",
    "position": "full-back",
    "pool": "back",
-   "P": 0.5333,
+   "P": 0.5556,
    "confidence": 0.9,
-   "R": 0.515,
+   "R": 0.5169,
    "tier": 3,
    "keyCentres": {
-    "tackling": 14.15,
-    "marking": 14.15,
-    "positioning": 14.15,
-    "strength": 14.15,
-    "heading": 14.15
+    "tackling": 14.17,
+    "marking": 14.17,
+    "positioning": 14.17,
+    "strength": 14.17,
+    "heading": 14.17
    },
-   "otherCentre": 10.65,
+   "otherCentre": 10.67,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6154,
+    "A": 0.625,
     "O": 1.0,
-    "H": 0.3333
+    "H": 0.3611
    },
    "evidence": [
     "R-702:michael-keeping-1902:1925-26",
@@ -35357,9 +35815,9 @@
    "club": "southampton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.9091,
+   "P": 0.9118,
    "confidence": 0.9,
-   "R": 0.863,
+   "R": 0.8629,
    "tier": 5,
    "keyCentres": {
     "passing": 17.63,
@@ -35376,9 +35834,9 @@
    "age": 26,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9545,
-    "O": 0.8485,
-    "H": 0.4394
+    "A": 0.9559,
+    "O": 0.8382,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:stan-woodhouse-1899:1925-26",
@@ -35392,29 +35850,62 @@
    "club": "southampton",
    "position": "full-back",
    "pool": "back",
-   "P": 0.1333,
+   "P": 0.1667,
    "confidence": 0.9,
-   "R": 0.155,
+   "R": 0.1669,
    "tier": 1,
    "keyCentres": {
-    "tackling": 10.55,
-    "marking": 10.55,
-    "positioning": 10.55,
-    "strength": 10.55,
-    "heading": 10.55
+    "tackling": 10.67,
+    "marking": 10.67,
+    "positioning": 10.67,
+    "strength": 10.67,
+    "heading": 10.67
    },
-   "otherCentre": 7.05,
+   "otherCentre": 7.17,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3077,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.3125,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:ted-hough-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-parker-1897",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4444,
+   "confidence": 0.9,
+   "R": 0.4169,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.17,
+    "marking": 13.17,
+    "positioning": 13.17,
+    "strength": 13.17,
+    "heading": 13.17
+   },
+   "otherCentre": 9.67,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5625,
+    "O": 0.8667,
+    "H": 0.3611
+   },
+   "evidence": [
+    "R-702:tom-parker-1897:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -35425,26 +35916,26 @@
    "club": "southampton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.3684,
+   "P": 0.4,
    "confidence": 0.9,
-   "R": 0.3666,
+   "R": 0.395,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.67,
-    "areaControl": 12.67,
-    "handToHand": 12.67,
-    "areaPositioning": 12.67,
-    "concentration": 12.67
+    "shotStopping": 12.95,
+    "areaControl": 12.95,
+    "handToHand": 12.95,
+    "areaPositioning": 12.95,
+    "concentration": 12.95
    },
-   "otherCentre": 9.17,
+   "otherCentre": 9.45,
    "draw": 2,
    "roles": [],
    "age": 28,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4444,
+    "A": 0.4737,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:tommy-allen-1897:1925-26",
@@ -35475,9 +35966,9 @@
    "age": 36,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4615,
-    "O": 0.375,
-    "H": 0.3333
+    "A": 0.4375,
+    "O": 0.3667,
+    "H": 0.3611
    },
    "evidence": [
     "R-702:alec-milne-1889:1925-26",
@@ -35491,26 +35982,26 @@
    "club": "stoke",
    "position": null,
    "pool": "unplaced",
-   "P": 0.0794,
+   "P": 0.0956,
    "confidence": 0.18,
-   "R": 0.2058,
+   "R": 0.2002,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.06,
-    "stamina": 10.06,
-    "tackling": 11.06,
-    "teamwork": 11.56,
-    "endurance": 10.06
+    "passing": 11.0,
+    "stamina": 10.0,
+    "tackling": 11.0,
+    "teamwork": 11.5,
+    "endurance": 10.0
    },
-   "otherCentre": 7.56,
+   "otherCentre": 7.5,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 1.73,
    "subscores": {
-    "A": 0.1148,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.1308,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:arthur-watkin-1895:1925-26",
@@ -35524,26 +36015,26 @@
    "club": "stoke",
    "position": null,
    "pool": "unplaced",
-   "P": 0.3333,
+   "P": 0.3676,
    "confidence": 0.9,
-   "R": 0.3234,
+   "R": 0.3532,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.23,
-    "stamina": 12.23,
-    "tackling": 12.23,
-    "teamwork": 12.23,
-    "endurance": 12.23
+    "passing": 12.53,
+    "stamina": 12.53,
+    "tackling": 12.53,
+    "teamwork": 12.53,
+    "endurance": 12.53
    },
-   "otherCentre": 8.73,
+   "otherCentre": 9.03,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.459,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.4923,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:billy-spencer-stoke-1865:1925-26",
@@ -35557,26 +36048,26 @@
    "club": "stoke",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.4737,
+   "P": 0.45,
    "confidence": 0.9,
-   "R": 0.4613,
+   "R": 0.44,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 13.61,
-    "areaControl": 13.61,
-    "handToHand": 13.61,
-    "areaPositioning": 13.61,
-    "concentration": 12.61
+    "shotStopping": 13.4,
+    "areaControl": 13.4,
+    "handToHand": 13.4,
+    "areaPositioning": 13.4,
+    "concentration": 12.4
    },
-   "otherCentre": 10.11,
+   "otherCentre": 9.9,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6111,
+    "A": 0.6316,
     "O": 0.5,
-    "H": 0.3947
+    "H": 0.4
    },
    "evidence": [
     "R-702:bob-dixon-1904:1925-26",
@@ -35590,18 +36081,18 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6111,
+   "P": 0.6392,
    "confidence": 0.9,
-   "R": 0.5769,
-   "tier": 3,
+   "R": 0.6037,
+   "tier": 4,
    "keyCentres": {
-    "speed": 13.77,
-    "longShots": 14.77,
-    "heading": 14.77,
-    "acceleration": 13.77,
-    "positioning": 15.27
+    "speed": 14.04,
+    "longShots": 15.04,
+    "heading": 15.04,
+    "acceleration": 14.04,
+    "positioning": 15.54
    },
-   "otherCentre": 11.27,
+   "otherCentre": 11.54,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -35609,9 +36100,9 @@
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9535,
-    "O": 0.4702,
-    "H": 0.3889
+    "A": 0.9565,
+    "O": 0.4944,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:bobby-archibald-stoke-1865:1925-26",
@@ -35625,26 +36116,26 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4,
+   "P": 0.4227,
    "confidence": 0.9,
-   "R": 0.3869,
-   "tier": 2,
+   "R": 0.4089,
+   "tier": 3,
    "keyCentres": {
-    "speed": 11.87,
-    "longShots": 12.87,
-    "heading": 12.87,
-    "acceleration": 11.87,
-    "positioning": 13.37
+    "speed": 12.09,
+    "longShots": 13.09,
+    "heading": 13.09,
+    "acceleration": 12.09,
+    "positioning": 13.59
    },
-   "otherCentre": 9.37,
+   "otherCentre": 9.59,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3023,
-    "O": 0.5833,
-    "H": 0.3889
+    "A": 0.3152,
+    "O": 0.6,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:charlie-wilson-1895:1925-26",
@@ -35658,26 +36149,26 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6,
+   "P": 0.6186,
    "confidence": 0.9,
-   "R": 0.5669,
+   "R": 0.5852,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.67,
-    "longShots": 14.67,
-    "heading": 14.67,
-    "acceleration": 14.67,
-    "positioning": 14.67
+    "speed": 14.85,
+    "longShots": 14.85,
+    "heading": 14.85,
+    "acceleration": 14.85,
+    "positioning": 14.85
    },
-   "otherCentre": 11.17,
+   "otherCentre": 11.35,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6977,
-    "O": 0.6071,
-    "H": 0.3889
+    "A": 0.7174,
+    "O": 0.6222,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:dick-johnson-stoke-1865:1925-26",
@@ -35691,26 +36182,26 @@
    "club": "stoke",
    "position": "half-back",
    "pool": "half",
-   "P": 0.4242,
+   "P": 0.4412,
    "confidence": 0.9,
-   "R": 0.4168,
+   "R": 0.4321,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.17,
-    "stamina": 13.17,
-    "tackling": 13.17,
-    "teamwork": 13.17,
-    "endurance": 13.17
+    "passing": 13.32,
+    "stamina": 13.32,
+    "tackling": 13.32,
+    "teamwork": 13.32,
+    "endurance": 13.32
    },
-   "otherCentre": 9.67,
+   "otherCentre": 9.82,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.1818,
-    "O": 0.9545,
-    "H": 0.4394
+    "A": 0.1765,
+    "O": 0.9559,
+    "H": 0.4412
    },
    "evidence": [
     "R-702:harry-sellars-1902:1925-26",
@@ -35724,26 +36215,26 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5556,
+   "P": 0.567,
    "confidence": 0.9,
-   "R": 0.5269,
+   "R": 0.5388,
    "tier": 3,
    "keyCentres": {
-    "speed": 11.27,
-    "longShots": 14.27,
-    "heading": 14.27,
-    "acceleration": 11.27,
-    "positioning": 15.27
+    "speed": 11.39,
+    "longShots": 14.39,
+    "heading": 14.39,
+    "acceleration": 11.39,
+    "positioning": 15.39
    },
-   "otherCentre": 10.77,
+   "otherCentre": 10.89,
    "draw": 2,
    "roles": [],
    "age": 36,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5581,
-    "O": 0.6429,
-    "H": 0.3889
+    "A": 0.5761,
+    "O": 0.6556,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joe-clennell-1889:1925-26",
@@ -35757,29 +36248,62 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2222,
+   "P": 0.2268,
    "confidence": 0.9,
-   "R": 0.2269,
+   "R": 0.2326,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.27,
-    "longShots": 11.27,
-    "heading": 11.27,
-    "acceleration": 11.27,
-    "positioning": 11.27
+    "speed": 11.33,
+    "longShots": 11.33,
+    "heading": 11.33,
+    "acceleration": 11.33,
+    "positioning": 11.33
    },
-   "otherCentre": 7.77,
+   "otherCentre": 7.83,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3023,
-    "O": 0.3274,
-    "H": 0.3889
+    "A": 0.3152,
+    "O": 0.3389,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:joey-williams-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-eyres-1899",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0464,
+   "confidence": 0.27,
+   "R": 0.2204,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.2,
+    "longShots": 11.2,
+    "heading": 11.2,
+    "acceleration": 11.2,
+    "positioning": 11.2
+   },
+   "otherCentre": 7.7,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1196,
+    "O": 0.0667,
+    "H": 0.3918
+   },
+   "evidence": [
+    "R-702:john-eyres-1899:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -35790,26 +36314,26 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1222,
+   "P": 0.134,
    "confidence": 0.9,
-   "R": 0.1369,
+   "R": 0.1491,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.37,
-    "longShots": 10.37,
-    "heading": 10.37,
-    "acceleration": 10.37,
-    "positioning": 10.37
+    "speed": 10.49,
+    "longShots": 10.49,
+    "heading": 10.49,
+    "acceleration": 10.49,
+    "positioning": 10.49
    },
-   "otherCentre": 6.87,
+   "otherCentre": 6.99,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3953,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.4022,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:len-armitage-1899:1925-26",
@@ -35823,29 +36347,62 @@
    "club": "stoke",
    "position": null,
    "pool": "unplaced",
-   "P": 0.2778,
+   "P": 0.3015,
    "confidence": 0.9,
-   "R": 0.2734,
+   "R": 0.2936,
    "tier": 2,
    "keyCentres": {
-    "passing": 11.73,
-    "stamina": 11.23,
-    "tackling": 11.73,
-    "teamwork": 10.73,
-    "endurance": 11.23
+    "passing": 11.94,
+    "stamina": 11.44,
+    "tackling": 11.94,
+    "teamwork": 10.94,
+    "endurance": 11.44
    },
-   "otherCentre": 8.23,
+   "otherCentre": 8.44,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.3689,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.3923,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:peter-jackson-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-gerald-mcgrory-1891",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6111,
+   "confidence": 0.9,
+   "R": 0.585,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.85,
+    "marking": 14.85,
+    "positioning": 15.85,
+    "strength": 14.85,
+    "heading": 14.85
+   },
+   "otherCentre": 11.35,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6875,
+    "O": 0.3667,
+    "H": 0.3611
+   },
+   "evidence": [
+    "R-702:robert-gerald-mcgrory-1891:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -35856,29 +36413,62 @@
    "club": "stoke",
    "position": null,
    "pool": "unplaced",
-   "P": 0.5397,
+   "P": 0.5441,
    "confidence": 0.9,
-   "R": 0.5091,
+   "R": 0.512,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.09,
-    "stamina": 14.09,
-    "tackling": 14.09,
-    "teamwork": 14.09,
-    "endurance": 14.09
+    "passing": 14.12,
+    "stamina": 14.12,
+    "tackling": 14.12,
+    "teamwork": 14.12,
+    "endurance": 14.12
    },
-   "otherCentre": 10.59,
+   "otherCentre": 10.62,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6885,
-    "O": 0.3511,
-    "H": 0.4127
+    "A": 0.7077,
+    "O": 0.3627,
+    "H": 0.4118
    },
    "evidence": [
     "R-702:sam-johnson-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "thomas-dawson-1901",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2794,
+   "confidence": 0.72,
+   "R": 0.2637,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.64,
+    "stamina": 11.64,
+    "tackling": 11.64,
+    "teamwork": 11.64,
+    "endurance": 11.64
+   },
+   "otherCentre": 8.14,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3538,
+    "O": 0.3627,
+    "H": 0.4118
+   },
+   "evidence": [
+    "R-702:thomas-dawson-1901:1925-26",
     "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
@@ -35889,26 +36479,26 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.05,
+   "P": 0.067,
    "confidence": 0.36,
-   "R": 0.1899,
-   "tier": 1,
+   "R": 0.2063,
+   "tier": 2,
    "keyCentres": {
-    "speed": 10.4,
-    "longShots": 10.9,
-    "heading": 10.9,
-    "acceleration": 10.4,
-    "positioning": 9.9
+    "speed": 10.56,
+    "longShots": 11.06,
+    "heading": 11.06,
+    "acceleration": 10.56,
+    "positioning": 10.06
    },
-   "otherCentre": 7.4,
+   "otherCentre": 7.56,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 1.46,
    "subscores": {
-    "A": 0.1337,
-    "O": 0.0595,
-    "H": 0.3889
+    "A": 0.1467,
+    "O": 0.0667,
+    "H": 0.3918
    },
    "evidence": [
     "R-702:walter-bussey-1904:1925-26",

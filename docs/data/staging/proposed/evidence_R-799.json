@@ -247,21 +247,6 @@
     ]
   },
   {
-    "person": "jack-evans-1889",
-    "season": "1925-26",
-    "club": "cardiff-city",
-    "leagueApps": 7,
-    "leagueGoals": 0,
-    "cupApps": 0,
-    "caps": null,
-    "honours": [],
-    "captain": false,
-    "notes": "rule-based short-name match (D61 PM): printed 'Jack Evans' = staged 'Jack Evans' (identical form, one candidate at club/season); staged Jack Evans (born 1889) vs Herbie Evans also in squad: different printed name",
-    "source": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
-    ]
-  },
-  {
     "person": "william-jennings-1865",
     "season": "1925-26",
     "club": "bolton-wanderers",
