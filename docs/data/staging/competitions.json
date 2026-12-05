@@ -639,5 +639,15 @@
       "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
     ],
     "notes": "R-849. RSSSF Brasil prints one Paulista table for 1933 and 1934 without naming the organiser (staged here as the professional LPF, assumed) and for 1935 names the LPF (professional) and the APEA (amateur) separately; Palestra Italia champions 1933-34, Santos 1935."
+  },
+  {
+    "id": "argentine-aaaf-primera-division-amateur",
+    "name": "Argentine AAAF Primera Division (amateur)",
+    "longName": "The Asociacion Amateurs Argentina de Football championship, later Asociacion Argentina de Football (Amateurs y Profesionales), the amateur league beside the professional Liga Argentina",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "notes": "R-850. The amateur league of 1931 (RSSSF arg31a.html): the Copa Campeonato of the Asociacion Amateurs Argentina de Football (34 clubs) opened on 10 May 1931 and was abandoned (RSSSF heads it 'Abandoned Championship'; its 17 first-round matches are printed annulled); the Copa Campeonato of the Asociacion Argentina de Football (Amateurs y Profesionales) then ran with 16 clubs from 28 June. Name follows the amateur association; the professional league is argentine-primera-division."
   }
 ]

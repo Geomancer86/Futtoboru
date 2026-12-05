@@ -114,7 +114,7 @@ In the game's words: a guess 2299 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1242 marked lines in 386 files.
+1243 marked lines in 387 files.
 
 | File | Lines |
 |---|---|
@@ -229,6 +229,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/messages/PressRelations.java` | 28, 59, 100 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/messages/PressRules.java` | 13 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/messages/ReplyMarks.java` | 27 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/messages/WeeklyPaper.java` | 79 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/morale/DressingRoomWord.java` | 19, 33, 38, 42, 46 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/morale/Spirits.java` | 39, 69 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/morale/SpiritsWords.java` | 9, 16, 20 |
@@ -248,7 +249,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Poaching.java` | 45, 57 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Registrations.java` | 26, 42 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ReserveScouting.java` | 36, 40, 42, 44 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java` | 39, 57, 59, 61 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java` | 39, 61, 63, 65 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Shortlists.java` | 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Signings.java` | 58, 87, 111, 118, 120, 122, 124, 919, 948 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/StaffRoles.java` | 35, 39, 46, 48, 52, 274 |
