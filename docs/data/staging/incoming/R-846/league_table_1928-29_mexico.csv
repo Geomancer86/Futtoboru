@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1928-29,1,marte-mexico-city,8,7,0,1,32,15,14,champions,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,2,real-club-espana-mexico-city,8,6,1,1,24,11,13,"printed ""RC Espana""",SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,3,club-america-mexico-city,8,5,1,2,28,18,11,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,4,atlante-mexico-city,8,5,0,3,27,14,10,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,5,necaxa-mexico-city,8,5,0,3,24,24,10,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,6,asturias-mexico-city,8,3,1,4,22,25,7,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,7,germania-fv-mexico-city,8,2,0,6,24,30,4,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,8,aurrera-mexico-city,8,0,2,6,16,33,2,,SRC:https://www.rsssf.org/tablesm/mex29.html
+1928-29,9,club-mexico-city-1910,8,0,1,7,14,41,1,,SRC:https://www.rsssf.org/tablesm/mex29.html

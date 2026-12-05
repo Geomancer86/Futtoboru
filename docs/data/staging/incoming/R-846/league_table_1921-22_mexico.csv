@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1921-22,1,germania-fv-mexico-city,6,5,0,1,,,10,champions; columns printed M W T L PTS (no goals),SRC:https://www.rsssf.org/tablesm/mex22.html
+1921-22,2,asturias-mexico-city,6,4,0,2,,,8,,SRC:https://www.rsssf.org/tablesm/mex22.html
+1921-22,3,club-mexico-city-1910,6,1,1,4,,,3,,SRC:https://www.rsssf.org/tablesm/mex22.html
+1921-22,4,tranvias-mexico-city,6,1,1,4,,,3,,SRC:https://www.rsssf.org/tablesm/mex22.html

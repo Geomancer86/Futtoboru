@@ -1,0 +1,317 @@
+{
+  "id": "1928-29",
+  "name": "1928-29 Season",
+  "description": "Staged pack for the 1928-29 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Bury and Cardiff City relegated from the First, Middlesbrough and Grimsby Town promoted from the Second, Port Vale (to the North) and Clapton Orient (to the South) relegated from the Second, the two Third champions promoted, Ashington failed re-election in the North and were replaced by York City (start state stays 1888-89).",
+  "start": "1928-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League",
+    "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1928-29",
+      "competition": "football-league",
+      "name": "1928-29 Football League First Division",
+      "participants": [
+        "sheffield-wednesday",
+        "leicester-fosse",
+        "aston-villa",
+        "sunderland",
+        "liverpool",
+        "derby-county",
+        "blackburn-rovers",
+        "ardwick",
+        "royal-arsenal",
+        "newcastle-united",
+        "sheffield-united",
+        "newton-heath",
+        "leeds-united",
+        "bolton-wanderers",
+        "small-heath",
+        "huddersfield-town",
+        "west-ham-united",
+        "everton",
+        "burnley",
+        "portsmouth",
+        "bury",
+        "cardiff-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1928-29_first.csv; results in docs/data/results_1928-29_first.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1928-29",
+      "competition": "football-league-second",
+      "name": "1928-29 Football League Second Division",
+      "participants": [
+        "middlesbrough",
+        "grimsby-town",
+        "bradford-park-avenue",
+        "southampton",
+        "notts-county",
+        "stoke",
+        "west-bromwich-albion",
+        "blackpool",
+        "chelsea",
+        "tottenham-hotspur",
+        "nottingham-forest",
+        "hull-city",
+        "preston-north-end",
+        "millwall-athletic",
+        "reading",
+        "barnsley",
+        "wolverhampton-wanderers",
+        "oldham-athletic",
+        "swansea-town",
+        "bristol-city",
+        "burslem-port-vale",
+        "clapton-orient"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1928-29_second.csv; results in docs/data/results_1928-29_second.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1928-29",
+      "competition": "football-league-third-north",
+      "name": "1928-29 Football League Third Division North",
+      "participants": [
+        "bradford-city",
+        "stockport-county",
+        "wrexham",
+        "wigan-borough",
+        "doncaster-rovers",
+        "lincoln-city",
+        "tranmere-rovers",
+        "carlisle-united",
+        "crewe-alexandra",
+        "south-shields",
+        "chesterfield-fc",
+        "southport-central",
+        "halifax-town",
+        "new-brighton",
+        "nelson",
+        "rotherham-united",
+        "rochdale",
+        "accrington-stanley",
+        "darlington",
+        "barrow",
+        "hartlepools-united",
+        "ashington"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1928-29_third_north.csv; results in docs/data/results_1928-29_third_north.csv, undated). Carlisle United joined this division for 1928-29 (new team in the League). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1928-29",
+      "competition": "football-league-third-south",
+      "name": "1928-29 Football League Third Division South",
+      "participants": [
+        "charlton-athletic",
+        "crystal-palace",
+        "norwich-city",
+        "plymouth-argyle",
+        "fulham",
+        "queens-park-rangers",
+        "luton-town",
+        "watford",
+        "afc-bournemouth",
+        "swindon-town",
+        "coventry-city",
+        "southend-united",
+        "brentford",
+        "walsall",
+        "brighton-and-hove-albion",
+        "northampton-town",
+        "newport-county",
+        "torquay-united",
+        "bristol-rovers",
+        "merthyr-town",
+        "exeter-city",
+        "new-brompton"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1928-29_third_south.csv; results in docs/data/results_1928-29_third_south.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1928-29",
+      "competition": "fa-cup",
+      "name": "1928-29 FA Cup",
+      "participants": [
+        "accrington-stanley",
+        "afc-bournemouth",
+        "ardwick",
+        "aston-villa",
+        "barnsley",
+        "blackburn-rovers",
+        "blackpool",
+        "bolton-wanderers",
+        "bradford-city",
+        "bradford-park-avenue",
+        "bristol-city",
+        "burnley",
+        "burslem-port-vale",
+        "bury",
+        "cardiff-city",
+        "charlton-athletic",
+        "chelsea",
+        "chesterfield-fc",
+        "clapton-orient",
+        "corinthians",
+        "crystal-palace",
+        "darlington",
+        "derby-county",
+        "everton",
+        "exeter-city",
+        "grimsby-town",
+        "huddersfield-town",
+        "hull-city",
+        "leeds-united",
+        "leicester-fosse",
+        "lincoln-city",
+        "liverpool",
+        "luton-town",
+        "mansfield-town",
+        "middlesbrough",
+        "millwall-athletic",
+        "newcastle-united",
+        "newton-heath",
+        "northampton-town",
+        "norwich-city",
+        "nottingham-forest",
+        "notts-county",
+        "oldham-athletic",
+        "plymouth-argyle",
+        "portsmouth",
+        "preston-north-end",
+        "reading",
+        "royal-arsenal",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "small-heath",
+        "southampton",
+        "stockport-county",
+        "stoke",
+        "sunderland",
+        "swansea-town",
+        "swindon-town",
+        "tottenham-hotspur",
+        "walsall",
+        "watford",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "wigan-borough",
+        "wolverhampton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "placeholder",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there (the First and Second Division clubs and the Third Division clubs that had the exemption as printed). 68 clubs played round 1 proper (34 ties), 34 round 2 (17 ties). The exemption round is a placeholder (D30); the exact list of the 47 is derived from the printed ties, not stated on the page."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 28 November 1925 (76 clubs, 38 ties; a few ties on 1-3 December), R2 12 December, R3 (64 clubs, `properClubs`) 9 January 1926, R4 30 January, R5 20 February, R6 (quarter-finals) 6 March, SF 27 March, F 24 April 1926. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3, 17, 31 Oct and 14 Nov 1925."
+      },
+      "notes": "Round 1 proper Sat 24 November 1928 (68 clubs, 34 ties), R2 8 December, R3 12 January 1929, R4 26 January, R5 16 February, R6 2 March, SF 23 March, F 27 April 1929 (Bolton Wanderers 2-0 Portsmouth, Wembley). Qualifying: extra preliminary 1 Sep, preliminary 15 Sep, qualifying 1-4 on 29 Sep, 13 Oct, 27 Oct, 10 Nov 1928."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1928-29",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1928-29 Campeonato de Primera Fuerza",
+      "participants": [
+        "atlante-mexico-city",
+        "germania-fv-mexico-city",
+        "aurrera-mexico-city",
+        "club-mexico-city-1910",
+        "asturias-mexico-city",
+        "club-america-mexico-city",
+        "marte-mexico-city",
+        "real-club-espana-mexico-city",
+        "necaxa-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex29.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-25",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "notes": "The Wikipedia League page prints no season dates and no club season page was read for this batch (D30): the opening and closing Saturdays are placeholders (last Saturday of August; first Saturday of May)."
+      },
+      "closes": {
+        "onOrBefore": "05-04",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "notes": "The Wikipedia League page prints no season dates and no club season page was read for this batch (D30): the opening and closing Saturdays are placeholders (last Saturday of August; first Saturday of May)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+      ],
+      "notes": "R-579: four divisions on one calendar; midweek stays the 1888-89 Wednesday (placeholder)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+          "notes": "Extra preliminary round Saturday 1 September 1928 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-19",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper (19 November 1928) is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-27",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+          "notes": "Bolton Wanderers 2-0 Portsmouth, Wembley Stadium, London, Sat 27 April 1929, attendance 92,576 as printed, Butler 79' and Blackmore 87', referee A. Josephs. Semi-finals Sat 23 March 1929: Bolton Wanderers 3-1 Huddersfield Town at Anfield, Liverpool; Portsmouth 1-0 Aston Villa at Highbury, London."
+        },
+        "properFrom": "11-24",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+        ],
+        "notes": "R-579: round 1 proper Sat 24 Nov 1928 (68 clubs), R2 8 Dec, R3 12 Jan 1929, R4 26 Jan, R5 16 Feb, R6 2 Mar, SF 23 Mar, F 27 Apr 1929; qualifying rounds from 1 Sep to 10 Nov 1928. R2 to R3 is five weeks, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-579: league dates are placeholders (no season dates printed on the Wikipedia League page); cup dates from the Wikipedia FA Cup page."
+  }
+}

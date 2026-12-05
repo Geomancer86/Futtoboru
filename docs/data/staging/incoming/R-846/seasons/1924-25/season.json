@@ -1,0 +1,316 @@
+{
+  "id": "1924-25",
+  "name": "1924-25 Season",
+  "description": "Staged pack for the 1924-25 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22), two clubs relegated from the First, two promoted from the Second and the Third champions promoted, re-election of the bottom two of each Third Division (start state stays 1888-89).",
+  "start": "1924-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League",
+    "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1924-25",
+      "competition": "football-league",
+      "name": "1924-25 Football League First Division",
+      "participants": [
+        "huddersfield-town",
+        "west-bromwich-albion",
+        "bolton-wanderers",
+        "liverpool",
+        "bury",
+        "newcastle-united",
+        "sunderland",
+        "small-heath",
+        "notts-county",
+        "ardwick",
+        "cardiff-city",
+        "tottenham-hotspur",
+        "west-ham-united",
+        "sheffield-united",
+        "aston-villa",
+        "blackburn-rovers",
+        "everton",
+        "leeds-united",
+        "burnley",
+        "royal-arsenal",
+        "preston-north-end",
+        "nottingham-forest"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1924-25_first.csv; results in docs/data/results_1924-25_first.csv, dated for the games printed on club season pages). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1924-25",
+      "competition": "football-league-second",
+      "name": "1924-25 Football League Second Division",
+      "participants": [
+        "leicester-fosse",
+        "newton-heath",
+        "derby-county",
+        "portsmouth",
+        "chelsea",
+        "wolverhampton-wanderers",
+        "southampton",
+        "burslem-port-vale",
+        "south-shields",
+        "hull-city",
+        "clapton-orient",
+        "fulham",
+        "middlesbrough",
+        "sheffield-wednesday",
+        "barnsley",
+        "bradford-city",
+        "blackpool",
+        "oldham-athletic",
+        "stockport-county",
+        "stoke",
+        "crystal-palace",
+        "coventry-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1924-25_second.csv; results in docs/data/results_1924-25_second.csv, dated for the games printed on club season pages). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1924-25",
+      "competition": "football-league-third-north",
+      "name": "1924-25 Football League Third Division North",
+      "participants": [
+        "darlington",
+        "nelson",
+        "new-brighton",
+        "southport-central",
+        "bradford-park-avenue",
+        "rochdale",
+        "chesterfield-fc",
+        "lincoln-city",
+        "halifax-town",
+        "ashington",
+        "wigan-borough",
+        "grimsby-town",
+        "durham-city",
+        "barrow",
+        "crewe-alexandra",
+        "wrexham",
+        "accrington-stanley",
+        "doncaster-rovers",
+        "walsall",
+        "hartlepools-united",
+        "tranmere-rovers",
+        "rotherham-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1924-25_third_north.csv; results in docs/data/results_1924-25_third_north.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1924-25",
+      "competition": "football-league-third-south",
+      "name": "1924-25 Football League Third Division South",
+      "participants": [
+        "swansea-town",
+        "plymouth-argyle",
+        "bristol-city",
+        "swindon-town",
+        "millwall-athletic",
+        "newport-county",
+        "exeter-city",
+        "brighton-and-hove-albion",
+        "northampton-town",
+        "southend-united",
+        "watford",
+        "norwich-city",
+        "new-brompton",
+        "reading",
+        "charlton-athletic",
+        "luton-town",
+        "bristol-rovers",
+        "aberdare-athletic",
+        "queens-park-rangers",
+        "afc-bournemouth",
+        "brentford",
+        "merthyr-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1924-25_third_south.csv; results in docs/data/results_1924-25_third_south.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1924-25",
+      "competition": "fa-cup",
+      "name": "1924-25 FA Cup",
+      "participants": [
+        "small-heath",
+        "chelsea",
+        "blackpool",
+        "barrow",
+        "bury",
+        "sunderland",
+        "liverpool",
+        "leeds-united",
+        "preston-north-end",
+        "ardwick",
+        "southampton",
+        "exeter-city",
+        "watford",
+        "brighton-and-hove-albion",
+        "leicester-fosse",
+        "stoke",
+        "nottingham-forest",
+        "clapton-orient",
+        "blackburn-rovers",
+        "oldham-athletic",
+        "aston-villa",
+        "burslem-port-vale",
+        "sheffield-wednesday",
+        "newton-heath",
+        "bolton-wanderers",
+        "huddersfield-town",
+        "west-bromwich-albion",
+        "luton-town",
+        "derby-county",
+        "bradford-city",
+        "everton",
+        "burnley",
+        "swindon-town",
+        "fulham",
+        "doncaster-rovers",
+        "norwich-city",
+        "sheffield-united",
+        "corinthians",
+        "newcastle-united",
+        "hartlepools-united",
+        "tottenham-hotspur",
+        "northampton-town",
+        "queens-park-rangers",
+        "stockport-county",
+        "accrington-stanley",
+        "portsmouth",
+        "bristol-rovers",
+        "bristol-city",
+        "coventry-city",
+        "notts-county",
+        "west-ham-united",
+        "royal-arsenal",
+        "millwall-athletic",
+        "barnsley",
+        "hull-city",
+        "wolverhampton-wanderers",
+        "crystal-palace",
+        "south-shields",
+        "bradford-park-avenue",
+        "middlesbrough",
+        "cardiff-city",
+        "darlington",
+        "swansea-town",
+        "plymouth-argyle"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 8,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs; the page prints 12 Second and Third Division clubs came through the qualifying rounds and no non-league side did, so 52 clubs were exempt (First Division, Second Division clubs and Third Division sides entering at round 1). The exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
+        ],
+        "notes": "1924-25: two preliminary rounds (Sat 6 and 20 September 1924) and six qualifying rounds (4 and 18 Oct, 1, 15, 29 Nov and 13 Dec 1924); round 1 proper Sat 10 January 1925 (the page prints the 12 Second and Third Division clubs through the qualifying rounds and that no non-league side qualified), R2 Sat 31 Jan (replays 4 and 9 Feb), R3 Sat 21 Feb (replays 25 Feb), R4 Sat 7 March, SF Sat 28 March, F Sat 25 April 1925. Round 1 West Ham United v Arsenal is printed with the date 14 January 1925 (two replays, 21 and 26 January), and Southampton v Exeter City likewise with 14 January."
+      }
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1924-25",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1924-25 Campeonato de Primera Fuerza",
+      "participants": [
+        "necaxa-mexico-city",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "aurrera-mexico-city",
+        "club-america-mexico-city",
+        "club-mexico-city-1910",
+        "germania-fv-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex25.html"
+      ],
+      "notes": "Campeonato de Primera Fuerza of the Federacion (RSSSF), Mexico City clubs; the Liga Mexicana and Liga Nacional merged on 28 August 1922.  Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-30",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Saturday 30 August 1924 and the last on Saturday 2 May 1925."
+      },
+      "closes": {
+        "onOrBefore": "05-02",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Saturday 30 August 1924 and the last on Saturday 2 May 1925."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+      ],
+      "notes": "R-567: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games printed on club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup",
+          "notes": "Extra preliminary round Saturday 6 September 1924 (Wikipedia calendar); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup",
+          "notes": "Sheffield United 1-0 Cardiff City, Wembley Stadium, London, Sat 25 April 1925 (the page prints the attendance as \"91.763\"); Tunstall 30; referee G. N. Watson. Semi-finals Sat 28 March 1925: Sheffield United 2-0 Southampton at Stamford Bridge, London; Cardiff City 3-1 Blackburn Rovers at Meadow Lane, Nottingham."
+        },
+        "properFrom": "01-10",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
+        ],
+        "notes": "R-567: two preliminary rounds (Sat 6 and 20 September 1924) and six qualifying rounds (4 and 18 Oct, 1, 15, 29 Nov and 13 Dec 1924); round 1 proper Sat 10 January 1925 (the page prints the 12 Second and Third Division clubs through the qualifying rounds and that no non-league side qualified), R2 Sat 31 Jan (replays 4 and 9 Feb), R3 Sat 21 Feb (replays 25 Feb), R4 Sat 7 March, SF Sat 28 March, F Sat 25 April 1925. Round 1 West Ham United v Arsenal is printed with the date 14 January 1925 (two replays, 21 and 26 January), and Southampton v Exeter City likewise with 14 January."
+      }
+    ],
+    "notes": "R-567: league dates from the Wikipedia League page and four club season pages; cup dates from the Wikipedia FA Cup page."
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "liga-nacional-de-football-association-mexico",
+    "name": "Liga Nacional de Football Association (Mexico)",
+    "longName": "Liga Nacional de Aficionados al Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html",
+      "https://www.rsssf.org/tablesm/mex22.html"
+    ],
+    "notes": "R-846. Unofficial league formed by Club Espana beside the official Liga Mexicana for 1920-21 and 1921-22 (RSSSF), Mexico City clubs, mostly at Parque Espana; both seasons were annulled when the leagues merged on 28 August 1922. The name is the RSSSF heading (1921-22: 'Liga Nacional de Aficionados al Football Association')."
+  },
+  {
+    "id": "campeonato-de-primera-fuerza-mexico",
+    "name": "Campeonato de Primera Fuerza (Mexico)",
+    "longName": "Campeonato de Primera Fuerza de la Federacion Mexicana de Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex23.html",
+      "https://www.rsssf.org/tablesm/mex30.html"
+    ],
+    "notes": "R-846. Created on 28 August 1922 by the merger of the Liga Mexicana and the Liga Nacional (RSSSF mex22); from 1923-24 the Federacion Central de Futbol (RSSSF mex23). Mexico City clubs, 1922-23 to 1929-30; the amateur era before the 1943 professional league."
+  }
+]
