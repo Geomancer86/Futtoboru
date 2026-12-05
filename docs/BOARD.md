@@ -28,11 +28,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
-| RAT-E5 (D62, B3 next #1): men with no evidence row get the c=0 prior (club + position reserve) in the loader, replacing the RAT-02 coin; -Dfuttoboru.ratings=off kept | BOOK3PRO | `b3/RAT-E5` | 2026-12-04 |
+| RAT-E8 (D62, B3 next #2): player page 'rated from: 14 League apps, 2 goals, 1 cap' + confidence stars (D46 why line), headless layout test | BOOK3PRO | `b3/RAT-E8` | 2026-12-04 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2 | RAT-E8 | player page "rated from: 14 League apps, 2 goals, 1 cap" + confidence stars (D46 why line), headless layout test | Sonnet | after RAT-E4; §7, D62 |
 | 3 | RAT-E6 | tools/data/rating_review.py: top-30 and the five review flags per season, one md each (club finish a flag only) + pytest | Sonnet | §7, D62 Q6-7 |
 | 4 | RAT-E2b | validate_staging.py: leagueApps <= club games, caps monotonic, null never 0 + test | Sonnet | §7 RAT-E2 |
 | 5 | GBH-02 | bodies schema v2 at load (kind, country, authority, parents, dated members, powers, offices, dissolved, founding, majority) + validate.py; old bodies.json loads unchanged | Sonnet | GOVERNING_BODIES, D64; no core rows before 15 Dec |
