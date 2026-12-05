@@ -1194,7 +1194,8 @@
       "bob-hewitson-1865",
       "ned-lake-1865"
     ],
-    "notes": "R-524: men placed at barnsley in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2028098, https://www.wikidata.org/wiki/Q4662130, https://www.wikidata.org/wiki/Q4932783, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5485966, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q7123638, https://www.wikidata.org/wiki/Q7167237, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php)"
+    "notes": "R-524: men placed at barnsley in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q2028098, https://www.wikidata.org/wiki/Q4662130, https://www.wikidata.org/wiki/Q4932783, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5485966, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q7123638, https://www.wikidata.org/wiki/Q7167237, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php) Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "gainsborough-trinity",
@@ -1204,7 +1205,8 @@
       "billy-langham-1876",
       "jim-bagshaw-1865"
     ],
-    "notes": "R-524: men placed at gainsborough-trinity in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10464852, https://www.wikidata.org/wiki/Q4912880, https://www.wikidata.org/wiki/Q5668286, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php)"
+    "notes": "R-524: men placed at gainsborough-trinity in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10464852, https://www.wikidata.org/wiki/Q4912880, https://www.wikidata.org/wiki/Q5668286, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php) Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "chesterfield-town",
@@ -1212,7 +1214,8 @@
       "frank-newton-1883",
       "willie-wragg-1865"
     ],
-    "notes": "R-524: men placed at chesterfield-town in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10429790, https://www.wikidata.org/wiki/Q8021908)"
+    "notes": "R-524: men placed at chesterfield-town in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10429790, https://www.wikidata.org/wiki/Q8021908) Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "burton-united",
@@ -1225,7 +1228,8 @@
       "tom-metcalf-1878",
       "william-reynolds-1879"
     ],
-    "notes": "R-524: men placed at burton-united in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16030762, https://www.wikidata.org/wiki/Q4786726, https://www.wikidata.org/wiki/Q5495380, https://www.wikidata.org/wiki/Q5667515, https://www.wikidata.org/wiki/Q6244754, https://www.wikidata.org/wiki/Q7816882, https://www.wikidata.org/wiki/Q8017498)"
+    "notes": "R-524: men placed at burton-united in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16030762, https://www.wikidata.org/wiki/Q4786726, https://www.wikidata.org/wiki/Q5495380, https://www.wikidata.org/wiki/Q5667515, https://www.wikidata.org/wiki/Q6244754, https://www.wikidata.org/wiki/Q7816882, https://www.wikidata.org/wiki/Q8017498) Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "blackpool",
@@ -1237,7 +1241,8 @@
       "tom-wolstenholme-1865",
       "ted-killean-1865"
     ],
-    "notes": "R-524: men placed at blackpool in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10511336, https://www.wikidata.org/wiki/Q4931837, https://www.wikidata.org/wiki/Q6114523, https://www.wikidata.org/wiki/Q6115058, https://www.wikidata.org/wiki/Q7693383, https://www.wikidata.org/wiki/Q8004422)"
+    "notes": "R-524: men placed at blackpool in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10511336, https://www.wikidata.org/wiki/Q4931837, https://www.wikidata.org/wiki/Q6114523, https://www.wikidata.org/wiki/Q6115058, https://www.wikidata.org/wiki/Q7693383, https://www.wikidata.org/wiki/Q8004422) Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "stockport-county",
@@ -1249,7 +1254,8 @@
       "bob-suart-1882",
       "jack-price-1865"
     ],
-    "notes": "R-524: men placed at stockport-county in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q22162769, https://www.wikidata.org/wiki/Q4115927, https://www.wikidata.org/wiki/Q6114672, https://www.wikidata.org/wiki/Q7815068)"
+    "notes": "R-524: men placed at stockport-county in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q22162769, https://www.wikidata.org/wiki/Q4115927, https://www.wikidata.org/wiki/Q6114672, https://www.wikidata.org/wiki/Q7815068) Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "glossop-north-end",
@@ -1257,6 +1263,7 @@
       "john-boden-1865",
       "john-bainbridge-1880"
     ],
-    "notes": "R-524: men placed at glossop-north-end in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q6220309, https://www.wikidata.org/wiki/Q6222331)"
+    "notes": "R-524: men placed at glossop-north-end in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q6220309, https://www.wikidata.org/wiki/Q6222331) Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   }
 ]

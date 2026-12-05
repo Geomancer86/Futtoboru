@@ -318,7 +318,7 @@
     "club": "dundee",
     "players": [
       "jack-hillman-1871",
-      "robert-robinson-kelso-1865",
+      "bob-kelso-1865",
       "bernard-battles-1865",
       "robert-f-blyth-1865",
       "william-mcarthur-1865",
@@ -677,11 +677,10 @@
       "archie-goodall-1865",
       "john-goodall-1863",
       "steve-bloomer-1874",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "john-boag-1865",
       "jimmy-stevenson-1865",
       "hugh-mcqueen-1865",
-      "jimmy-turner-1865-2",
       "jonathan-staley-1868",
       "george-spence-1877"
     ],
@@ -1287,7 +1286,8 @@
       "percy-turner-1879",
       "horace-pike-1869"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them)."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/. R-767: Wikipedia infobox years rows covering 1897-98 (start year <= 1897, end year >= 1898); single-year and open-ended rows not used. Reused staged ids only where the exact name and the printed birth tie them (or the same page already sources them). Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C. (reused R-764 range: home ground of Loughborough F.C. between 1886 and 1900).",
+    "ground": "athletic-ground-loughborough"
   },
   {
     "club": "dumbarton",

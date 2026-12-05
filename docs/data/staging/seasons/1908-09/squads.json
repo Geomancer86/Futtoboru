@@ -819,7 +819,8 @@
       "tommy-thorpe-barnsley-1881",
       "william-thomas-barnsley-1885"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "blackburn-rovers",
@@ -843,7 +844,8 @@
       "walter-anthony-1865",
       "william-cameron-blackburn-rovers-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4362, https://www.lfchistory.net/games/4383"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4362, https://www.lfchistory.net/games/4383 Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "blackpool",
@@ -876,7 +878,8 @@
       "william-birch-1865",
       "william-fiske-1885"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Blackpool_F.C._season, https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://en.wikipedia.org/wiki/1908%E2%80%9309_Blackpool_F.C._season, https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "bolton-wanderers",
@@ -896,7 +899,8 @@
       "ernie-whiteside-1865",
       "james-mcclarence-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "bradford-city",
@@ -923,7 +927,8 @@
       "tommy-mcdermott-1865-2",
       "willie-gould-bradford-city-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4364, https://www.lfchistory.net/games/4384"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4364, https://www.lfchistory.net/games/4384 Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "bradford-park-avenue",
@@ -941,7 +946,8 @@
       "tommy-little-1893",
       "tommy-waterall-1884"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "burnley",
@@ -965,7 +971,8 @@
       "tommy-mayson-1886",
       "walter-abbott-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "bury",
@@ -987,7 +994,8 @@
       "tom-kay-1865",
       "tommy-rae-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4377, https://www.lfchistory.net/games/4396"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4377, https://www.lfchistory.net/games/4396 Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "chesterfield-town",
@@ -997,7 +1005,8 @@
       "tommy-broad-1887",
       "tommy-crawshaw-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "clapton-orient",
@@ -1010,7 +1019,8 @@
       "ned-liddell-1878",
       "walter-whittaker-1878"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "derby-county",
@@ -1028,7 +1038,8 @@
       "james-bagshaw-1885",
       "ted-garry-1885"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "everton",
@@ -1048,7 +1059,8 @@
       "val-harris-1865",
       "wattie-white-everton-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4367, https://www.lfchistory.net/games/4393"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4367, https://www.lfchistory.net/games/4393 Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "fulham",
@@ -1069,7 +1081,8 @@
       "robert-dalrymple-1880",
       "walter-freeman-1887"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "gainsborough-trinity",
@@ -1080,7 +1093,8 @@
       "jack-curtis-1865",
       "len-smelt-1885"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "glossop-north-end",
@@ -1091,7 +1105,8 @@
       "joe-butler-glossop-north-end-1879",
       "john-cuffe-1880"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   },
   {
     "club": "grimsby-town",
@@ -1109,7 +1124,8 @@
       "tom-coxon-1865-2",
       "tommy-lonsdale-1892"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "hull-city",
@@ -1128,7 +1144,8 @@
       "william-robinson-1865-2",
       "william-stephenson-1888"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "leeds-city",
@@ -1153,7 +1170,8 @@
       "billy-mcleod-leeds-city-1865",
       "stan-cubberley-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Blackpool%20(h).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Oldham%20Athletic%20(a-fac).php"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Blackpool%20(h).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Oldham%20Athletic%20(a-fac).php Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "leicester-fosse",
@@ -1180,7 +1198,8 @@
       "tot-hedley-1865",
       "william-goldie-1878"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/, https://www.lfchistory.net/games/4368, https://www.lfchistory.net/games/4386"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://query.wikidata.org/, https://www.lfchistory.net/games/4368, https://www.lfchistory.net/games/4386 Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "lincoln-city",
@@ -1219,7 +1238,8 @@
       "steve-bloomer-1874",
       "tim-williamson-1884"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4374, https://www.lfchistory.net/games/4391"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4374, https://www.lfchistory.net/games/4391 Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium",
+    "ground": "ayresome-park"
   },
   {
     "club": "newcastle-united",
@@ -1239,7 +1259,8 @@
       "sandy-higgins-1865",
       "scott-duncan-newcastle-united-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4371, https://www.lfchistory.net/games/4397"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4371, https://www.lfchistory.net/games/4397 Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "nottingham-forest",
@@ -1259,7 +1280,8 @@
       "wallace-birch-1865",
       "walter-dudley-nottingham-forest-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4366, https://www.lfchistory.net/games/4380"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4366, https://www.lfchistory.net/games/4380 Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "notts-county",
@@ -1279,7 +1301,8 @@
       "jimmy-cantrell-1865",
       "teddy-emberton-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4370, https://www.lfchistory.net/games/4388"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4370, https://www.lfchistory.net/games/4388 Ground source: https://en.wikipedia.org/wiki/Trent_Bridge",
+    "ground": "trent-bridge"
   },
   {
     "club": "oldham-athletic",
@@ -1296,7 +1319,8 @@
       "joe-donnachie-1885",
       "william-cope-1884"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "preston-north-end",
@@ -1320,7 +1344,8 @@
       "william-lavery-preston-north-end-1865",
       "william-sanderson-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4373, https://www.lfchistory.net/games/4390"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4373, https://www.lfchistory.net/games/4390 Ground source: https://en.wikipedia.org/wiki/Deepdale_(stadium)",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
@@ -1342,7 +1367,8 @@
       "sam-raybould-1865",
       "tom-fitchie-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4369, https://www.lfchistory.net/games/4387"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4369, https://www.lfchistory.net/games/4387 Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "sheffield-united",
@@ -1365,7 +1391,8 @@
       "robert-evans-1865",
       "wally-hardinge-1886"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4363, https://www.lfchistory.net/games/4378"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4363, https://www.lfchistory.net/games/4378 Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "sheffield-wednesday",
@@ -1388,7 +1415,8 @@
       "william-bartlett-sheffield-wednesday-1865",
       "willie-layton-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4376, https://www.lfchistory.net/games/4394"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4376, https://www.lfchistory.net/games/4394 Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "stockport-county",
@@ -1399,7 +1427,8 @@
       "laurence-abrams-1889",
       "peter-proudfoot-1882"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "sunderland",
@@ -1420,7 +1449,8 @@
       "tommy-tait-1865",
       "william-agnew-sunderland-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4381, https://www.lfchistory.net/games/4395"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4381, https://www.lfchistory.net/games/4395 Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "west-bromwich-albion",
@@ -1438,7 +1468,8 @@
       "sid-bowser-1891",
       "ted-pheasant-1877"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1456,6 +1487,7 @@
       "ted-collins-1865",
       "george-hedley-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   }
 ]

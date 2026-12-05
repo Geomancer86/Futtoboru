@@ -1,0 +1,59 @@
+{
+  "id": "1900",
+  "name": "1900 Season",
+  "description": "Staged pack for the 1900 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1900-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1900.html",
+    "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1900",
+      "competition": "argentine-primera-division",
+      "name": "1900 Argentine Association Football League",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "lomas-athletic",
+        "belgrano-athletic-club",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1900.html",
+        "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Four clubs as printed by RSSSF (English High School AC, Lomas Athletic, Belgrano Athletic, Quilmes) and en Wikipedia (English High School, Lomas, Belgrano A.C., Quilmes); 'Quilmes' is mapped to quilmes-cricket-club per the staged note that it takes the 1900 side (en Wikipedia says Quilmes Rovers returned as Quilmes Atletico Club, a different reading). Format: double round-robin, six matches each; 20 May to 8 September (RSSSF). Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). English High School's title was secured on 15 August (5-0 v Quilmes). English High School and Quilmes join; Lobos and Lanus Athletic are absent (en Wikipedia, reason not given). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1900.html",
+          "notes": "First match printed 20 May 1900. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-08",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1900.html",
+          "notes": "First match printed 20 May 1900 and last 8 September 1900 (RSSSF and en Wikipedia). Weekday is the calendar day of the date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1900.html",
+          "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1900, every month in the start year (inverted)."
+    }
+  ]
+}

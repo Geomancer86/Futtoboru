@@ -210,7 +210,8 @@
       "harry-deacon-accrington-stanley-1865",
       "ted-marcroft-accrington-stanley-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Peel_Park_(Accrington)",
+    "ground": "peel-park-accrington"
   },
   {
     "club": "afc-bournemouth",
@@ -227,7 +228,8 @@
       "fred-pincott-afc-bournemouth-1865",
       "willie-smith-afc-bournemouth-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Vitality_Stadium",
+    "ground": "dean-court-bournemouth"
   },
   {
     "club": "aldershot",
@@ -238,7 +240,8 @@
       "jack-oakes-1905",
       "william-robb-1895"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot",
+    "ground": "recreation-ground-aldershot"
   },
   {
     "club": "ardwick",
@@ -260,7 +263,8 @@
       "leo-dunne-1908",
       "sid-cann-1911"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Maine_Road",
+    "ground": "maine-road"
   },
   {
     "club": "aston-villa",
@@ -284,7 +288,8 @@
       "joseph-beresford-1906",
       "thomas-mort-1897"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Villa_Park",
+    "ground": "villa-park"
   },
   {
     "club": "barnsley",
@@ -295,7 +300,8 @@
       "len-jones-1913",
       "tommy-sampy-1899"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "barrow",
@@ -314,7 +320,8 @@
       "harry-rowbotham-barrow-1865",
       "richard-mcintosh-barrow-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Holker_Street",
+    "ground": "holker-street"
   },
   {
     "club": "blackburn-rovers",
@@ -334,7 +341,8 @@
       "norman-christie-blackburn-rovers-1865",
       "jack-beattie-blackburn-rovers-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "blackpool",
@@ -352,7 +360,8 @@
       "sammy-jones-1911",
       "tommy-jones-1907"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "bolton-wanderers",
@@ -371,7 +380,8 @@
       "raymond-westwood-1912",
       "willie-cook-1906"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "bradford-city",
@@ -396,7 +406,8 @@
       "walter-bruce-1915",
       "wilson-parker-1909"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "bradford-park-avenue",
@@ -411,7 +422,8 @@
       "ralph-ward-1911",
       "bob-danskin-bradford-park-avenue-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "brentford",
@@ -439,7 +451,8 @@
       "walter-metcalf-1910",
       "william-hodge-1904"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Griffin_Park",
+    "ground": "griffin-park"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -458,7 +471,8 @@
       "charlie-thomson-brighton-and-hove-albion-1865",
       "jack-stevens-brighton-and-hove-albion-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground",
+    "ground": "goldstone-ground"
   },
   {
     "club": "bristol-city",
@@ -477,7 +491,8 @@
       "leo-loftus-1906",
       "ted-harston-1907"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "bristol-rovers",
@@ -494,7 +509,8 @@
       "wally-mcarthur-1912",
       "william-wilson-1902"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium",
+    "ground": "eastville-stadium-bristol"
   },
   {
     "club": "burnley",
@@ -521,7 +537,8 @@
       "wilfred-smith-1910",
       "william-graham-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "burslem-port-vale",
@@ -552,7 +569,8 @@
       "tom-nolan-1909",
       "trevor-rhodes-1909"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+    "ground": "old-recreation-ground-hanley"
   },
   {
     "club": "bury",
@@ -574,7 +592,8 @@
       "andy-bell-bury-1865",
       "davy-jones-bury-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "cardiff-city",
@@ -594,7 +613,8 @@
       "tom-farquharson-1899",
       "wally-jennings-1909"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Ninian_Park",
+    "ground": "ninian-park"
   },
   {
     "club": "carlisle-united",
@@ -618,7 +638,8 @@
       "jack-ranson-carlisle-united-1865",
       "david-dougal-carlisle-united-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Brunton_Park",
+    "ground": "brunton-park"
   },
   {
     "club": "charlton-athletic",
@@ -637,7 +658,8 @@
       "sam-bartram-1914",
       "trevor-smith-1910"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/The_Valley_(London)",
+    "ground": "the-valley-charlton"
   },
   {
     "club": "chelsea",
@@ -668,7 +690,8 @@
       "harry-burgess-chelsea-1865",
       "john-o-hare-chelsea-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "chester",
@@ -691,7 +714,8 @@
       "gerry-kelly-chester-1865",
       "johnny-burke-chester-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Sealand_Road",
+    "ground": "sealand-road"
   },
   {
     "club": "chesterfield-fc",
@@ -708,7 +732,8 @@
       "harry-clifton-chesterfield-fc-1865",
       "alex-brown-chesterfield-fc-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "clapton-orient",
@@ -720,7 +745,8 @@
       "edmund-crawford-1906",
       "frank-searle-1906"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Lea_Bridge_Stadium",
+    "ground": "lea-bridge-stadium"
   },
   {
     "club": "coventry-city",
@@ -736,7 +762,8 @@
       "william-lake-coventry-city-1865",
       "george-mason-coventry-city-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "crewe-alexandra",
@@ -755,7 +782,8 @@
       "les-redfern-crewe-alexandra-1865",
       "dicky-boland-crewe-alexandra-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Gresty_Road",
+    "ground": "gresty-road"
   },
   {
     "club": "crystal-palace",
@@ -775,7 +803,8 @@
       "tommy-magee-1899",
       "william-smith-1903"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Selhurst_Park",
+    "ground": "selhurst-park"
   },
   {
     "club": "darlington",
@@ -797,7 +826,8 @@
       "tommy-atkin-darlington-1865",
       "john-towers-darlington-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Feethams",
+    "ground": "feethams"
   },
   {
     "club": "derby-county",
@@ -817,7 +847,8 @@
       "alan-hughes-derby-county-1865",
       "hughie-gallacher-derby-county-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "doncaster-rovers",
@@ -837,7 +868,8 @@
       "george-gladwin-1907",
       "ike-tate-doncaster-rovers-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)",
+    "ground": "belle-vue-doncaster"
   },
   {
     "club": "everton",
@@ -856,7 +888,8 @@
       "albert-geldard-1914",
       "jackie-coulter-everton-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "exeter-city",
@@ -866,7 +899,8 @@
       "joe-mcclure-1907",
       "john-dryden-1908"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)",
+    "ground": "st-james-park-exeter"
   },
   {
     "club": "fulham",
@@ -890,7 +924,8 @@
       "johnny-arnold-fulham-1865",
       "mike-keeping-fulham-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "grimsby-town",
@@ -908,7 +943,8 @@
       "ned-vincent-grimsby-town-1865",
       "jimmy-dyson-grimsby-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "halifax-town",
@@ -926,7 +962,8 @@
       "tom-feeney-halifax-town-1865",
       "tommy-barkas-halifax-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/The_Shay",
+    "ground": "the-shay"
   },
   {
     "club": "hartlepools-united",
@@ -946,7 +983,8 @@
       "jack-howe-1915",
       "lawrence-hardy-1913"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)",
+    "ground": "victoria-ground-hartlepool"
   },
   {
     "club": "huddersfield-town",
@@ -967,7 +1005,8 @@
       "alf-lythgoe-huddersfield-town-1865",
       "tommy-lang-huddersfield-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Leeds_Road_(stadium)",
+    "ground": "leeds-road"
   },
   {
     "club": "hull-city",
@@ -985,7 +1024,8 @@
       "tommy-burdett-1915",
       "stanley-denby-hull-city-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "leeds-united",
@@ -1005,7 +1045,8 @@
       "willis-edwards-leeds-united-1865",
       "jack-kelly-leeds-united-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "leicester-fosse",
@@ -1027,7 +1068,8 @@
       "joe-calvert-1907",
       "percy-grosvenor-1911"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "lincoln-city",
@@ -1046,7 +1088,8 @@
       "harold-walker-lincoln-city-1865",
       "joe-mcaleer-lincoln-city-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "liverpool",
@@ -1067,7 +1110,8 @@
       "fred-howe-liverpool-1865",
       "lance-carr-liverpool-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Anfield",
+    "ground": "anfield"
   },
   {
     "club": "luton-town",
@@ -1092,7 +1136,8 @@
       "fred-kean-1898",
       "george-martin-luton-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road",
+    "ground": "kenilworth-road"
   },
   {
     "club": "mansfield-town",
@@ -1110,7 +1155,8 @@
       "ernie-parker-mansfield-town-1865",
       "george-bytheway-mansfield-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Field_Mill",
+    "ground": "field-mill-mansfield"
   },
   {
     "club": "middlesbrough",
@@ -1135,7 +1181,8 @@
       "ernie-coleman-1908",
       "fred-warren-1907"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Ayresome_Park",
+    "ground": "ayresome-park"
   },
   {
     "club": "millwall-athletic",
@@ -1148,7 +1195,8 @@
       "jimmy-yardley-1903",
       "stan-alexander-1905"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/The_Den",
+    "ground": "the-den-1910"
   },
   {
     "club": "new-brighton",
@@ -1170,7 +1218,8 @@
       "harry-kitching-new-brighton-1865",
       "billy-beckett-new-brighton-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Sandheys_Park",
+    "ground": "sandheys-park"
   },
   {
     "club": "new-brompton",
@@ -1186,7 +1235,8 @@
       "wilf-crompton-1908",
       "tom-holland-new-brompton-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium",
+    "ground": "priestfield-new-brompton"
   },
   {
     "club": "newcastle-united",
@@ -1208,7 +1258,8 @@
       "wilf-bott-1907",
       "willie-imrie-1908"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "newport-county",
@@ -1216,7 +1267,8 @@
       "fred-mckenzie-1903",
       "wally-reynolds-1911"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Somerton_Park",
+    "ground": "somerton-park"
   },
   {
     "club": "newton-heath",
@@ -1240,7 +1292,8 @@
       "henry-topping-newton-heath-1865",
       "jack-mellor-1906"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Old_Trafford",
+    "ground": "old-trafford"
   },
   {
     "club": "northampton-town",
@@ -1257,7 +1310,8 @@
       "len-riches-northampton-town-1865",
       "danny-tolland-northampton-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+    "ground": "county-ground-northampton"
   },
   {
     "club": "norwich-city",
@@ -1275,7 +1329,8 @@
       "ormond-jones-1910",
       "tom-halliday-1909"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+    "ground": "the-nest-norwich"
   },
   {
     "club": "nottingham-forest",
@@ -1289,7 +1344,8 @@
       "billy-mckinlay-nottingham-forest-1865",
       "bob-pugh-nottingham-forest-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "notts-county",
@@ -1302,7 +1358,8 @@
       "percy-mills-1909",
       "willie-fallon-1912"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "oldham-athletic",
@@ -1315,7 +1372,8 @@
       "matt-gray-oldham-athletic-1865",
       "tommy-seymour-oldham-athletic-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "plymouth-argyle",
@@ -1336,7 +1394,8 @@
       "tommy-black-1908",
       "tommy-grozier-1902"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Home_Park",
+    "ground": "home-park-plymouth"
   },
   {
     "club": "portsmouth",
@@ -1356,7 +1415,8 @@
       "john-anderson-1915",
       "septimus-rutherford-1907"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Fratton_Park",
+    "ground": "fratton-park"
   },
   {
     "club": "preston-north-end",
@@ -1381,7 +1441,8 @@
       "george-holdcroft-1909",
       "lew-bradford-1916"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "queens-park-rangers",
@@ -1398,7 +1459,8 @@
       "bill-mason-queens-park-rangers-1865",
       "richard-march-queens-park-rangers-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Loftus_Road",
+    "ground": "loftus-road"
   },
   {
     "club": "reading",
@@ -1417,7 +1479,8 @@
       "fred-chandler-1912",
       "mike-boyle-1908"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Reading_F.C.",
+    "ground": "elm-park-reading"
   },
   {
     "club": "rochdale",
@@ -1443,7 +1506,8 @@
       "bert-welch-rochdale-1865",
       "les-sullivan-rochdale-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Spotland_Stadium",
+    "ground": "spotland"
   },
   {
     "club": "rotherham-united",
@@ -1462,7 +1526,8 @@
       "joseph-hawkins-rotherham-united-1865",
       "joseph-miller-rotherham-united-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "royal-arsenal",
@@ -1485,7 +1550,8 @@
       "bobby-davidson-1913",
       "pat-beasley-1913"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium",
+    "ground": "highbury"
   },
   {
     "club": "sheffield-united",
@@ -1506,7 +1572,8 @@
       "tom-johnson-1911",
       "willis-vaughton-1911"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "small-heath",
@@ -1526,7 +1593,8 @@
       "joe-devine-small-heath-1865",
       "billy-guest-small-heath-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+    "ground": "st-andrews-birmingham"
   },
   {
     "club": "south-shields",
@@ -1548,7 +1616,8 @@
       "joe-inskip-south-shields-1865",
       "joe-burke-south-shields-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Redheugh_Park",
+    "ground": "redheugh-park"
   },
   {
     "club": "southampton",
@@ -1577,7 +1646,8 @@
       "tom-brewis-1907",
       "walter-pollard-1906"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton",
+    "ground": "the-dell-southampton"
   },
   {
     "club": "southend-united",
@@ -1598,7 +1668,8 @@
       "peter-jackson-1905",
       "tom-wilson-1902"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Southend_Stadium",
+    "ground": "southend-stadium"
   },
   {
     "club": "southport-central",
@@ -1615,7 +1686,8 @@
       "reg-gore-1913",
       "billy-jeavons-1912"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Haig_Avenue",
+    "ground": "haig-avenue"
   },
   {
     "club": "stockport-county",
@@ -1635,7 +1707,8 @@
       "bill-mcnaughton-stockport-county-1865",
       "alex-scott-stockport-county-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "stoke",
@@ -1660,7 +1733,8 @@
       "robert-liddle-1908",
       "william-spencer-1904"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "sunderland",
@@ -1681,7 +1755,8 @@
       "les-mcdowall-1912",
       "patrick-gallacher-1909"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "swansea-town",
@@ -1706,7 +1781,8 @@
       "tudor-martin-swansea-town-1865",
       "reuben-simons-swansea-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Vetch_Field",
+    "ground": "vetch-field"
   },
   {
     "club": "swindon-town",
@@ -1722,7 +1798,8 @@
       "tom-duckworth-swindon-town-1865",
       "alan-fowler-swindon-town-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)",
+    "ground": "county-ground-swindon"
   },
   {
     "club": "torquay-united",
@@ -1738,7 +1815,8 @@
       "jack-jones-torquay-united-1865",
       "morton-morgan-torquay-united-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Plainmoor",
+    "ground": "plainmoor"
   },
   {
     "club": "tottenham-hotspur",
@@ -1774,7 +1852,8 @@
       "sam-bell-1909",
       "walter-alsford-1911"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "tranmere-rovers",
@@ -1795,7 +1874,8 @@
       "bert-heywood-tranmere-rovers-1865",
       "meynell-burgin-tranmere-rovers-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Prenton_Park",
+    "ground": "prenton-park"
   },
   {
     "club": "walsall",
@@ -1816,7 +1896,8 @@
       "tommy-grice-walsall-1865",
       "fred-whitehouse-walsall-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall"
   },
   {
     "club": "watford",
@@ -1836,7 +1917,8 @@
       "tom-holland-1902",
       "william-brown-1907"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Vicarage_Road",
+    "ground": "vicarage-road"
   },
   {
     "club": "west-ham-united",
@@ -1854,7 +1936,8 @@
       "tom-tippett-1904",
       "vic-watson-1897"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground",
+    "ground": "boleyn-ground-upton-park"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1871,7 +1954,8 @@
       "billy-wrigglesworth-wolverhampton-wanderers-1865",
       "tom-galley-1915"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "wrexham",
@@ -1900,7 +1984,8 @@
       "percy-manuel-wrexham-1865",
       "pat-mcmahon-wrexham-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Racecourse_Ground",
+    "ground": "racecourse-ground-wrexham"
   },
   {
     "club": "york-city",
@@ -1921,6 +2006,7 @@
       "jimmy-hughes-york-city-1865",
       "arthur-bullock-york-city-1865"
     ],
-    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
+    "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad. Ground source: https://en.wikipedia.org/wiki/Bootham_Crescent",
+    "ground": "bootham-crescent-york"
   }
 ]

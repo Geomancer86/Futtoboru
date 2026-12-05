@@ -1510,7 +1510,8 @@
       "ralph-goodwin-1865",
       "tom-kelly-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   },
   {
     "club": "burton-united",
@@ -1529,7 +1530,8 @@
       "bernard-vann-1865",
       "william-robinson-burton-united-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "leeds-city",
@@ -1548,7 +1550,8 @@
       "billy-mcleod-leeds-city-1865",
       "tommy-wilson-leeds-city-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "barnsley",
@@ -1565,7 +1568,8 @@
       "george-reeves-barnsley-1865",
       "joe-brooks-barnsley-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "chesterfield-town",
@@ -1586,7 +1590,8 @@
       "arthur-taylor-chesterfield-town-1865",
       "tommy-tomlinson-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "clapton-orient",
@@ -1603,7 +1608,8 @@
       "frank-thacker-clapton-orient-1865",
       "frank-oliver-1882"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "gainsborough-trinity",
@@ -1623,7 +1629,8 @@
       "joe-kitchen-gainsborough-trinity-1865",
       "alfred-preston-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "stockport-county",
@@ -1640,6 +1647,7 @@
       "thomas-butterworth-stockport-county-1865",
       "harold-mitchell-1865"
     ],
-    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   }
 ]

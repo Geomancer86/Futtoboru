@@ -1,0 +1,61 @@
+{
+  "id": "1897",
+  "name": "1897 Season",
+  "description": "Staged pack for the 1897 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1897-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1897.html",
+    "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1897",
+      "competition": "argentine-primera-division",
+      "name": "1897 Argentine Association Football League",
+      "participants": [
+        "lomas-athletic",
+        "lanus-athletic-club",
+        "belgrano-athletic-club",
+        "flores-athletic",
+        "palermo-athletic-club",
+        "banfield-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1897.html",
+        "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Seven entries as printed by RSSSF (Lomas Athletic Club, Lanus Athletic Club, Belgrano Athletic Club, Flores Athletic Club, Palermo Athletic Club, Belgrano \"B\", Banfield Athletic Club) and en Wikipedia; the \"B\" side is a second team of Belgrano Athletic with no club record of its own, so six club ids are listed. Format: 12 matches per entry (en Wikipedia: 44 matches in total); RSSSF prints regular matches from 2 May to 30 August. Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). Lomas Athletic and Lanus Athletic tied on 20 points and played a championship playoff on 8, 12 and 19 September (1-1 and 0-0 after extra time, then 1-0 to Lomas). Lanus Athletic, Banfield and Palermo Athletic debut (en Wikipedia). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1897.html",
+          "notes": "First match printed 2 May 1897. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-30",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1897.html",
+          "notes": "Last regular match printed 30 August 1897 (RSSSF); the playoff followed on 8, 12 and 19 September. Weekday is the calendar day of the date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1897.html",
+          "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1897, every month in the start year (inverted)."
+    }
+  ]
+}
