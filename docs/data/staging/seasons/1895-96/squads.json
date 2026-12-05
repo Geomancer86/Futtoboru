@@ -1267,7 +1267,8 @@
       "thomas-cotterill-1865",
       "ben-bull-loughborough-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/. R-441: the Loughborough XI of Loughborough 2-4 Liverpool, 21 Sep 1895 (lfchistory.net game 4522): Monteith, Berry, Swift, Rose, Middleton, Hamilton, Arthur Ward, Clark, Cotterill, Walter Ward, Bull. Sources: https://www.lfchistory.net/games/4522"
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/. R-441: the Loughborough XI of Loughborough 2-4 Liverpool, 21 Sep 1895 (lfchistory.net game 4522): Monteith, Berry, Swift, Rose, Middleton, Hamilton, Arthur Ward, Clark, Cotterill, Walter Ward, Bull. Sources: https://www.lfchistory.net/games/4522 Ground source: https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough) https://en.wikipedia.org/wiki/Loughborough_F.C. (reused R-764 range: home ground of Loughborough F.C. between 1886 and 1900).",
+    "ground": "athletic-ground-loughborough"
   },
   {
     "club": "rotherham-town",

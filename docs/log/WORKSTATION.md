@@ -1476,3 +1476,4 @@
 - 2026-12-05 · CLAIM (research) · R-787 CAREER-R, R-788 CAREER-R2, R-789 officials shape (D61 PM next needs); L3 pilot deficits: free sources already exhausted (R-722..R-763), not relaunched.
 - 2026-12-05 · MERGE (research) · R-789 @ 3fea36dd (officials shape) + R-788 @ 572e9050 (career anchors, club staff) (validate 0 errors); branches deleted (D49).
 - 2026-12-05 · MERGE (research) · R-787 · CAREER-R secretaries 1888-1900 (20 rows, 9 moves, 2 wages, backgrounds clerk/schoolmaster/tradesman sourced) (validate 0 errors); branch deleted (D49).
+- 2026-12-05 · 1898-99 before (pack_gate): births 51%, positions 61%, evidence 0%, capacity 44.4%, men11 86.1%, men14 52.8%, economy inherit, G3 33.3%. CLAIM R-790..R-792. FIX: Loughborough 1895-98 squad ground from the R-764 range (1886-1900) (validate 0 errors).
