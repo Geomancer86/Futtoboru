@@ -62,6 +62,7 @@
       "tieBreak": "GOAL_AVERAGE",
       "divisions": 1,
       "topDivisionClubs": 12,
+      "secondDivisionClubs": 12,
       "promotion": "NONE",
       "testMatchPairs": 3,
       "automaticPlaces": 2,

@@ -107,6 +107,19 @@ public final class LawsParams {
      * foul. Below {@link #violentImpulseNs}.
      */
     public double dangerousImpulseNs = 200;
+    /**
+     * RULE-EFF2 (placeholder D30): from IFAB 1903 ({@link RulesProfile#advantage}) the chance the referee lets play go on
+     * after a foul he has upheld, when the wronged side still has the ball in the other side's half (a free kick would
+     * only stop its attack). Never for an offence that earns a penalty kick.
+     */
+    public double advantageShare = 0.6;
+    /**
+     * RULE-EFF2 (placeholder D30): from IFAB 1898 ({@link RulesProfile#addedTime}) the share of a half's dead-ball time
+     * the referee counts as time lost and adds to the half (most stoppages were the custom of the game, not lost time).
+     */
+    public double addedTimeShare = 0.1;
+    /** RULE-EFF2 (placeholder D30): the most time the referee adds to one half, seconds. */
+    public double addedTimeMaxSeconds = 240;
 
     // ---- sendings-off (D19-4: very rare) ---------------------------------------------------------------------------
 
@@ -163,7 +176,8 @@ public final class LawsParams {
         req(p(appealOffside) && p(appealNearOffside) && p(appealFoul) && p(appealFairChargeDown)
                 && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
                 && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0 && p(refereeOwnCallShare)
-                && p(refereeDangerShare) && p(refereeDiscretionShare) && dangerousImpulseNs >= 0, "appeals");
+                && p(refereeDangerShare) && p(refereeDiscretionShare) && dangerousImpulseNs >= 0
+                && p(advantageShare) && p(addedTimeShare) && addedTimeMaxSeconds >= 0, "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
         req(p(penaltyAwardShare), "penalty award share");
         return this;

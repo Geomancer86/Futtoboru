@@ -105,7 +105,11 @@ public final class PressRelations {
     /** @return the club's relation with a paper, -100 to 100 (0 when it never dealt with it) */
     public static int relation(Club club, String paperId) {
         PressBook.Entry e = entryOf(club, paperId);
-        return e != null ? e.getRelation() : 0;
+        if (e == null) {
+            ClubCommittee c = club != null ? club.getCommittee() : null;
+            return c != null && c.getPress() != null ? c.getPress().getBaseline() : 0; // DIFF-04: a pick's start
+        }
+        return e.getRelation();
     }
 
     /** @return how many statements have soured the paper against the club */

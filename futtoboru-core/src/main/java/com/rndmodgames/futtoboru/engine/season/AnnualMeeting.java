@@ -351,6 +351,9 @@ public final class AnnualMeeting {
             made.add(r);
             if (ours) {
                 com.rndmodgames.futtoboru.engine.records.Career.seasonServed(game, club); // AN-02
+                if (place == 1) {
+                    com.rndmodgames.futtoboru.system.newgame.RpgPicks.milestone(game, "title"); // DIFF-04
+                }
                 callToMeeting(app, club, r, now);
             }
         }

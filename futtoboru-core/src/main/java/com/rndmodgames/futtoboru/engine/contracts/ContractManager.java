@@ -1131,11 +1131,14 @@ public class ContractManager {
         // FIX-DEBT (D31): what the ground and last year's books let the club pay; a club with no room left for even
         // the least wage engages him as an amateur (expenses only)
         LocalDate today = g.getGameDate() != null ? g.getGameDate().toLocalDate() : start.toLocalDate();
-        // MEANS-01 rule 1: a club short of men engages him on his terms (up to the band's maximum) whatever its means
+        // MEANS-01 rule 1: a club short of men engages him as a professional whatever its means, the wage carried on
+        // the overdraft facility. FIX-SOAK4 (soak #136, 18 of 35 clubs in debt in 1890): at what is left of its means,
+        // never below the least wage, not at his asking up to the band's maximum (Stoke's bill went from 59 to 885
+        // pounds a season on an income of 590, Preston's, Derby's and Forest's alike)
         boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
-        BigDecimal means = professional && !shortRelief ? StartingTerms.engagingMeans(g, club, season, today) : null;
+        BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
-        if (room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
+        if (!shortRelief && room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
             professional = false;
         }
         PlayerContract c = new PlayerContract();

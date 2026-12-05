@@ -161,10 +161,15 @@ public final class CommitteeManager {
             }
             // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day);
             // CAREER-11: a man without the club's language starts with a first-season handicap
-            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust()
+                    + com.rndmodgames.futtoboru.system.newgame.RpgPicks.committeeStart(man) : 0) // DIFF-04: Patron's friend
                     - (man != null ? com.rndmodgames.futtoboru.engine.career.CareerLanguages.firstSeasonHandicap(club, man) : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
+            int pressStart = com.rndmodgames.futtoboru.system.newgame.RpgPicks.pressStart(man); // DIFF-04: Silver tongue
+            if (pressStart != 0) {
+                c.press().setBaseline(pressStart);
+            }
         }
 
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
@@ -705,11 +710,13 @@ public final class CommitteeManager {
         // DIFF-02: the player's committee reads the level's patience (bar and days); every AI committee the Normal ones
         int dismissBar = ours ? dismissBelow(game) : DISMISS_BELOW;
         int dismissDays = ours ? dismissAfterDays(game) : DISMISS_AFTER_DAYS;
+        int delay = ours ? com.rndmodgames.futtoboru.system.newgame.RpgPicks.warningDelay(secretary) : 0; // DIFF-04: Thick skin
+        dismissDays += delay;
         if (warnings >= 2 && confidence < dismissBar && sinceWarning >= dismissDays) {
             dismiss(game, club, c, today, ours, staff, secretary, messages);
             return;
         }
-        if (warnings == 1 && confidence < FINAL_WARNING_BELOW && sinceWarning >= FINAL_WARNING_AFTER_DAYS) {
+        if (warnings == 1 && confidence < FINAL_WARNING_BELOW && sinceWarning >= FINAL_WARNING_AFTER_DAYS + delay) {
             c.setWarnings(2);
             c.setLastWarning(today);
             letterIf(ours, messages, game, club, c, MSG_FINAL_WARNING, today, "msg_committee_final_warning_title", "msg_committee_final_warning_text", name);

@@ -23,8 +23,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| RULE-EFF2 (B3 next #11, D61 F6 batch 2): next uncoded real-effect era events (ACT-01) given real readers, after WS RULE-EFF1 | BOOK3PRO | `b3/RULE-EFF2` | 2026-12-05 |
 | CAREER-09: COVERED by WS CAREER-12 (merged 5 Dec: AI retire by age, player's retirement letter from 60, asked at 70, succession). **B3: please drop b3/CAREER-09**; CAREER-10 (legacy: honours list, longest-serving, testimonial letter) is free for B3 | BOOK3PRO | `b3/CAREER-09` (drop) | 2026-12-05 |
+| FIX-CAL91 (D31): MatchEngineSeasonCalibrationContractTest.ecs1891to92LandsInsideItsBands red (home 54.9 / draws 19.7 v bands ~59/17), likely RULE-EFF1's 1891 referee law | BOOK3PRO | `b3/FIX-CAL91` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
@@ -32,9 +32,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-| PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
-| FIX-SOAK4: Windows Soak #136 red on 90228fa7: GameplayLong seed 101 unexplained 2.5 payment (Everton 1889-12-23); Soak seeds 100819/100821 18/35 in debt 1890-04-27 | WORKSTATION | `ws/FIX-SOAK4` | 2026-12-05 |
-| DIFF-04: D67 RPG picks + milestone picks (Custom only), printed in the career record; Normal/Easy/Hard untouched | WORKSTATION | `ws/DIFF-04` | 2026-12-05 |
+| REF-02: real match officials 1888+ as history (R-789: 136 officials, kinds match_official + official_season), shown on season history and Person pages; played matches keep the REF-01 pool | WORKSTATION | `ws/REF-02` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)

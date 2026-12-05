@@ -224,7 +224,7 @@ public final class Travel {
     }
 
     /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */
-    public static void book(Club club, int pence, LocalDateTime now) {
+    static void book(Club club, int pence, LocalDateTime now) {
         BigDecimal cost = Shortlists.pounds(pence);
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);

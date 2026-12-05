@@ -409,7 +409,8 @@ public final class ContractTerms {
      * alike); a man of the start level adds nothing and the odds come back as they were.
      */
     static Odds withHand(Odds base, Person secretary) {
-        double hand = CraftEffects.handTerm(secretary);
+        double hand = CraftEffects.handTerm(secretary)
+                + com.rndmodgames.futtoboru.system.newgame.RpgPicks.acceptTerm(secretary); // DIFF-04: Silver tongue
         if (hand == 0) {
             return base;
         }

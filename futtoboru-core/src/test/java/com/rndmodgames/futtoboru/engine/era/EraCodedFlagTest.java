@@ -43,6 +43,7 @@ class EraCodedFlagTest {
         }
         List<String> wrong = new ArrayList<>();
         int checked = 0;
+        int codedCount = 0;
         for (JsonValue e = events.child; e != null; e = e.next) {
             JsonValue effects = e.get("effects");
             boolean any = effects != null && effects.size > 0;
@@ -60,8 +61,13 @@ class EraCodedFlagTest {
                         + (unread.isEmpty() ? "" : " (no reader: " + unread + ")"));
             }
             checked++;
+            if (coded) {
+                codedCount++;
+            }
         }
         assertTrue(checked > 50, "the core events were read: " + checked);
+        // RULE-EFF2: 36 -> 38 (added time 1898, the advantage 1903); a lane that removes a reader lowers this on purpose
+        assertTrue(codedCount >= 38, "coded events: " + codedCount);
         assertTrue(wrong.isEmpty(), "set `coded` in gamedata/core/era/events.json:\n" + String.join("\n", wrong));
     }
 }

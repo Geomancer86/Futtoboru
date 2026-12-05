@@ -78,6 +78,24 @@ public final class PlayStateComponent implements Component, HashedComponent {
     public int appeals, appealsGiven, offsidesGiven, foulsGiven, sendingsOff, disputedGoals;
 
     /**
+     * RULE-EFF2: time the referee adds (IFAB 1898, {@link RulesProfile#addedTime}): dead-ball ticks of the half so far,
+     * whether this half's added time is decided, and the ticks added to the first and second half. All stay 0 (and out
+     * of the state hash) before 1898-99, so earlier matches are bit for bit the same.
+     */
+    public long deadTicksThisHalf, addedFirst, addedSecond;
+    public boolean addedDecided;
+
+    /** RULE-EFF2: the tick the second half begins (the first half and its added time). */
+    public long secondHalfFrom() {
+        return halfTicks + addedFirst;
+    }
+
+    /** RULE-EFF2: the tick the match ends (two halves and the time added to each). */
+    public long fullTimeAt() {
+        return 2 * halfTicks + addedFirst + addedSecond;
+    }
+
+    /**
      * Puts the laws on a match: kick-off by {@code kickingOff} with {@code ends} for the first half. Call after spawning
      * the ball, before the first tick.
      */
@@ -183,5 +201,11 @@ public final class PlayStateComponent implements Component, HashedComponent {
         h.mix("play.fouls", foulsGiven);
         h.mix("play.sendingsOff", sendingsOff);
         h.mix("play.disputed", disputedGoals);
+        if (deadTicksThisHalf != 0 || addedFirst != 0 || addedSecond != 0 || addedDecided) { // RULE-EFF2: 1898+ only
+            h.mix("play.deadThisHalf", deadTicksThisHalf);
+            h.mix("play.addedFirst", addedFirst);
+            h.mix("play.addedSecond", addedSecond);
+            h.mix("play.addedDecided", addedDecided ? 1 : 0);
+        }
     }
 }

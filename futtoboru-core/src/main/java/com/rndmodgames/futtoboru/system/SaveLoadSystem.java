@@ -373,6 +373,7 @@ public class SaveLoadSystem {
                 s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
                 .withSeed(headerSeed(root, s), headerSeedTyped(root, s))
                 .withDifficulty(headerWorld(root, "difficulty"), headerWorld(root, "difficultyStart") != null)
+                .withRpgPicks("custom".equals(headerWorld(root, "difficulty")) ? headerWorld(root, "rpgPicks") : null)
                 .withSandboxTag(headerSandboxTag(root))
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }

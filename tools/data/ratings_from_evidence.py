@@ -215,7 +215,8 @@ def merged_evidence(prop: Path) -> list[dict]:
 def run(seasons: list[str] | None, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
     prop = staging / "proposed"
     evidence = merged_evidence(prop)
-    pos_rows = _rows(_load(prop / "positions_1892-94.json", [])) + _rows(_load(prop / "positions_1892-94_scot.json", []))
+    # every positions_*.json sidecar (R-701 1892-94, R-790 1898-99, ...); the first file in name order wins per man and season
+    pos_rows = [r for f in sorted(prop.glob("positions_*.json")) for r in _rows(_load(f, []))]
     people = {p.get("id"): p for p in _rows(_load(core_root / "core" / "people.json", [])) + _rows(_load(staging / "people.json", []))}
     by_season: dict = {}
     for r in evidence:

@@ -37,12 +37,16 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              punished (IFAB June 1892, Law 12; H). False before
  * @param penaltyForPushing     RULE-EFF1: pushing in the penalty zone is a penalty offence (IFAB June 1893; H); the 1891
  *                              law named only tripping, holding and handling
+ * @param addedTime             RULE-EFF2: the referee adds to each half the time lost (IFAB June 1898; H): the half
+ *                              runs on past its 45 minutes by a share of its dead-ball time. False before
+ * @param advantage             RULE-EFF2: the referee need not stop play for a foul when stopping it would favour the
+ *                              offender (IFAB June 1903; H). False before
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
         RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
         boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
-        boolean dangerousPlay, boolean penaltyForPushing) {
+        boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage) {
 
     public RulesProfile {
         if (offsideOpponents < 1 || offsideOpponents > 3) {
@@ -62,7 +66,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
                 y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
                 y >= 1913 ? 10 : 6, y >= 1889, y >= 1891,
-                y < 1892, y >= 1892, y >= 1893);
+                y < 1892, y >= 1892, y >= 1893, y >= 1898, y >= 1903);
     }
 
     /**
@@ -72,8 +76,9 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
      * (rules.restartDistanceYd; a pack without it keeps the season's). RULE-EFF1: the referee's free kick without
      * appeal (1889), his acting without appeal (1891), the kicker's second touch (1892), dangerous play (1892) and the
      * penalty for pushing (1893); a pack without one keeps the season's. The ball (ball.*, grams to kg, the 1889 weight
-     * limits) is mapped in {@code PhysicsParams.withEra}, the kit in {@code KitParams.fromEra}. TODO (era names not yet
-     * mapped): keeperHandlingPurpose, keeperSteps, advantage, maxSubstitutes, minutes, addedTime. Not mapped on
+     * limits) is mapped in {@code PhysicsParams.withEra}, the kit in {@code KitParams.fromEra}. RULE-EFF2: added time
+     * (1898) and the advantage (1903). TODO (era names not yet mapped): keeperHandlingPurpose, keeperSteps,
+     * maxSubstitutes, minutes. Not mapped on
      * purpose: refereeDecisionFinal (1893: no protest on points of fact after the match; the game has no result
      * protest, and on the pitch the referee already has the last word from 1891).
      */
@@ -91,7 +96,9 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 flag(era, "rules.refereeActsWithoutAppeal", seasonStartYear >= 1891),
                 flag(era, "rules.penaltyKickerSecondTouch", seasonStartYear < 1892),
                 flag(era, "rules.dangerousPlay", seasonStartYear >= 1892),
-                flag(era, "rules.penaltyForPushing", seasonStartYear >= 1893));
+                flag(era, "rules.penaltyForPushing", seasonStartYear >= 1893),
+                flag(era, "rules.addedTime", seasonStartYear >= 1898),
+                flag(era, "rules.advantage", seasonStartYear >= 1903));
     }
 
     private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,

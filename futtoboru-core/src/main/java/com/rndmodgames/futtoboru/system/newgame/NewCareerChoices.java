@@ -123,6 +123,13 @@ public final class NewCareerChoices {
         return customMods;
     }
 
+    /** DIFF-04: the RPG pick entries chosen (Custom only; {@link RpgPicks#valid} drops them on any other level) */
+    private final java.util.List<String> rpgPicks = new java.util.ArrayList<>();
+
+    public java.util.List<String> rpgPicks() {
+        return rpgPicks;
+    }
+
     public NewCareerChoices difficulty(Difficulty level) {
         this.difficulty = level != null ? level : Difficulty.DEFAULT;
         return this;

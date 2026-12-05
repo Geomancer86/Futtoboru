@@ -609,6 +609,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
         DifficultyOptions.record(currentGame, choices.difficulty(), choices.customMods()); // DIFF-01: Normal leaves no mark
+        RpgPicks.applyAtStart(currentGame, choices.rpgPicks()); // DIFF-04: Custom only, nothing on any other level
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)
         com.rndmodgames.futtoboru.engine.era.Meetings.ensureSeeded(currentGame);
         // W-11: Sandbox writes the player's rule book into the schedule (nothing in the other settings)

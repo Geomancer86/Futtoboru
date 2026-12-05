@@ -52,6 +52,7 @@ import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
+import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -787,6 +788,7 @@ public class NewCareerScreen implements Screen {
     /** DIFF-01: the difficulty picked; its why line and the modifier table follow (the preset dial is not touched) */
     void pickDifficulty(int index) {
         choices.difficulty(Difficulty.values()[index]);
+        choices.rpgPicks().clear(); // DIFF-04: picks belong to Custom only
         if (difficultyChoice != null) {
             difficultyChoice.select(choices.difficulty().ordinal());
         }
@@ -868,6 +870,115 @@ public class NewCareerScreen implements Screen {
         sum.setName("difficulty-summary");
         sum.setWrap(true);
         shareWidth(difficultyTable.add(sum), width * 0.9f).colspan(3).left().padTop(UiTheme.space("xs")).row();
+        fillPicksPanel(width);
+    }
+
+    /**
+     * DIFF-04: the RPG picks (Custom only), each with its benefit and its cost in words, labelled "Game aid"; a pick whose
+     * system is not built is shown unavailable. A second pick needs a flaw; the picks are fixed once the career starts.
+     */
+    private void fillPicksPanel(float width) {
+        Label head = new WrapLabel(text("rpg_heading"), skin.smallAccentStyle);
+        head.setName("rpg-heading");
+        head.setWrap(true);
+        shareWidth(difficultyTable.add(head), width * 0.9f).colspan(3).left().padTop(UiTheme.space("md")).row();
+        Label help = new WrapLabel(text("rpg_help"), skin.smallDimStyle);
+        help.setName("rpg-help");
+        help.setWrap(true);
+        shareWidth(difficultyTable.add(help), width * 0.9f).colspan(3).left().padBottom(UiTheme.space("xs")).row();
+        java.util.List<String> picks = choices.rpgPicks();
+        for (String id : RpgPicks.ALL) {
+            boolean has = picks.stream().anyMatch(e -> RpgPicks.idOf(e).equals(id));
+            boolean can = has || RpgPicks.canTake(choices.difficulty(), picks, id, 0);
+            VisCheckBox box = new VisCheckBox("");
+            box.setName("rpg-pick-" + id);
+            box.setChecked(has);
+            box.setDisabled(!can);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    pickRpg(id, box.isChecked());
+                }
+            });
+            String entry = has ? picks.stream().filter(e -> RpgPicks.idOf(e).equals(id)).findFirst().get() : id;
+            VisTable left = new VisTable();
+            left.defaults().left().growX();
+            Label pickName = new WrapLabel(RpgPicks.name(id), skin.textStyle);
+            pickName.setWrap(true);
+            VisTable nameRow = new VisTable();
+            nameRow.add(box).padRight(UiTheme.space("xs"));
+            nameRow.add(pickName).growX();
+            left.add(nameRow).row();
+            if (!RpgPicks.available(id)) {
+                Label gone = new WrapLabel(text("rpg_unavailable"), skin.smallDangerStyle);
+                gone.setName("rpg-unavailable-" + id);
+                gone.setWrap(true);
+                left.add(gone).row();
+            } else if (!can) {
+                Label why = new WrapLabel(text(RpgPicks.isFlaw(id) ? "rpg_why_flaw_taken" : "rpg_why_full"),
+                        skin.smallDimStyle);
+                why.setWrap(true);
+                left.add(why).row();
+            }
+            VisTable words = new VisTable();
+            words.defaults().left().growX();
+            Label benefit = new WrapLabel(text("rpg_benefit") + " " + RpgPicks.benefit(entry), skin.smallDimStyle);
+            benefit.setWrap(true);
+            words.add(benefit).row();
+            String cost = RpgPicks.cost(entry);
+            if (!cost.isBlank()) {
+                Label costLabel = new WrapLabel(text("rpg_cost") + " " + cost, skin.smallDimStyle);
+                costLabel.setWrap(true);
+                words.add(costLabel).row();
+            }
+            if (RpgPicks.QUICK_STUDY.equals(id) && has) {
+                words.add(skillChoice("rpg-study-up", entry, true)).left().row();
+                words.add(skillChoice("rpg-study-down", entry, false)).left().row();
+            }
+            Label tag = new WrapLabel(text("rpg_game_aid"), skin.smallAccentStyle);
+            tag.setWrap(true);
+            shareWidth(difficultyTable.add(left), width * 0.35f).left().padRight(UiTheme.space("sm"))
+                    .padBottom(UiTheme.space("xs"));
+            shareWidth(difficultyTable.add(words), width * 0.45f).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(tag), width * 0.15f).left().row();
+        }
+    }
+
+    private ShellChoice skillChoice(String name, String entry, boolean up) {
+        String[] labels = new String[RpgPicks.STUDY_SKILLS.size()];
+        for (int i = 0; i < labels.length; i++) {
+            labels[i] = RpgPicks.skillName(RpgPicks.STUDY_SKILLS.get(i));
+        }
+        String now = up ? RpgPicks.studyUp(entry) : RpgPicks.studyDown(entry);
+        ShellChoice choice = skin.segmented(labels, Math.max(0, RpgPicks.STUDY_SKILLS.indexOf(now)), index -> {
+            String other = up ? RpgPicks.studyDown(entry) : RpgPicks.studyUp(entry);
+            String skill = RpgPicks.STUDY_SKILLS.get(index);
+            if (skill.equals(other)) {
+                return; // the boosted and the costly skill differ
+            }
+            String next = up ? RpgPicks.quickStudy(skill, other) : RpgPicks.quickStudy(other, skill);
+            choices.rpgPicks().replaceAll(e -> RpgPicks.QUICK_STUDY.equals(RpgPicks.idOf(e)) ? next : e);
+            fillDifficultyTable();
+        });
+        choice.setName(name);
+        return choice;
+    }
+
+    /** DIFF-04: a pick ticked or unticked at New Career (fixed once the career starts) */
+    void pickRpg(String id, boolean on) {
+        java.util.List<String> picks = new java.util.ArrayList<>(choices.rpgPicks());
+        picks.removeIf(e -> RpgPicks.idOf(e).equals(id));
+        if (on && RpgPicks.canTake(choices.difficulty(), picks, id, 0)) {
+            picks.add(RpgPicks.QUICK_STUDY.equals(id) ? RpgPicks.quickStudy(RpgPicks.STUDY_SKILLS.get(0),
+                    RpgPicks.STUDY_SKILLS.get(2)) : id);
+        }
+        // a flaw taken away leaves the second pick without its payment: the plain picks fit again
+        choices.rpgPicks().clear();
+        choices.rpgPicks().addAll(RpgPicks.valid(choices.difficulty(), picks, 0));
+        fillDifficultyTable();
+        if (summary != null) {
+            refresh();
+        }
     }
 
     /** DIFF-03: one Custom row picked (0 = its Easy value); the table and the summary follow */

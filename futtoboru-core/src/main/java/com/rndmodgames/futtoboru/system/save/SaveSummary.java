@@ -52,6 +52,18 @@ public class SaveSummary {
         return this;
     }
 
+    /** DIFF-04: the game-aid pick entries (comma separated) of a Custom save, null for none */
+    private String rpgPicks;
+
+    public SaveSummary withRpgPicks(String rpgPicks) {
+        this.rpgPicks = rpgPicks == null || rpgPicks.isBlank() ? null : rpgPicks;
+        return this;
+    }
+
+    public String getRpgPicks() {
+        return rpgPicks;
+    }
+
     /** DIFF-03: the difficulty id kept in the save, or null for Normal (and every older save) */
     public String getDifficulty() {
         return difficulty;

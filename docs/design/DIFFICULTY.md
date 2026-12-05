@@ -105,7 +105,7 @@ clubs kept the books with him; a friendly **local pressman** taught him the pape
 | trainer | judging (physical, keeper) |
 | committee men (the best two count) | negotiating, administration |
 | captain / senior professional | judging (technical, mental), style familiarity |
-| assistant secretary or clerk (when the role exists) | administration |
+| assistant secretary or clerk (when the role exists; no 1888-1900 holder named in free sources, R-788) | administration |
 | the club's friendliest paper (relation above +40) | press handling |
 
 `staff_school = 1 + min(cap, sum of mentor bonuses + facility bonuses)`, where a mentor's bonus is
@@ -119,7 +119,7 @@ nothing.
 ### 2.4 Calibration targets (Normal)
 
 Sources to anchor (CAREER-R2): Tom Watson (secretarial work at Newcastle from the late 1880s, Sunderland 1889, champions
-1891-92: an "able" man within about three seasons); George Ramsay (Aston Villa 1884-1926) and Harry Bradshaw for long
+1891-92: an "able" man within about three seasons); George Ramsay (Aston Villa secretary 1886-1926, appointed 26 Jun 1886 at £100 a year; R-788) and Harry Bradshaw for long
 careers; Neil Carter, *The Football Manager: A History* (2006), Tony Mason, *Association Football and English Society
 1863-1915* (1980), Wray Vamplew, *Pay Up and Play the Game* (1988) for what the job was. All to verify.
 

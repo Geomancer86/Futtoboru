@@ -14,7 +14,6 @@
   "files": [
     "clubs.json",
     "competitions.json",
-    "era/events.json",
     "grounds.json",
     "people.json",
     "seasons/1890-91/history.json",
