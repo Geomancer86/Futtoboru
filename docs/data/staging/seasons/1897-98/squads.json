@@ -804,9 +804,12 @@
       "james-docherty-1865",
       "tommy-little-1865",
       "sam-davies-1865",
-      "george-perrins-1873"
+      "george-perrins-1873",
+      "john-mccartney-luton-town-1865",
+      "william-gallacher-1865",
+      "jimmy-coupar-1865"
     ],
-    "notes": "R-408: Luton Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record). R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Luton Town in 1897-98: James Docherty (1897-98, 30 apps), Tommy Little (1897-98, 22 apps), Sam Davies (1897-98, 25 apps), George Perrins (1896-98, 6 apps); ids reused for Little, Davies and Perrins (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/James_Docherty_(1890s_footballer), https://en.wikipedia.org/wiki/Tommy_Little_(footballer,_born_1872), https://en.wikipedia.org/wiki/Sam_Davies_(footballer,_born_1870), https://en.wikipedia.org/wiki/George_Perrins"
+    "notes": "R-408: Luton Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record). R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Luton Town in 1897-98: James Docherty (1897-98, 30 apps), Tommy Little (1897-98, 22 apps), Sam Davies (1897-98, 25 apps), George Perrins (1896-98, 6 apps); ids reused for Little, Davies and Perrins (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/James_Docherty_(1890s_footballer), https://en.wikipedia.org/wiki/Tommy_Little_(footballer,_born_1872), https://en.wikipedia.org/wiki/Sam_Davies_(footballer,_born_1870), https://en.wikipedia.org/wiki/George_Perrins R-769: names printed in match line-ups on https://hattersheritage.co.uk/matches/blackpool-vs-luton-town-fc-30-apr-1898. Reused a staged id only where the exact name is unique and staged at this club."
   },
   {
     "club": "reading",

@@ -1387,3 +1387,4 @@
 - 2026-12-04 · MERGE (research) · R-765 @ f109d4fe + R-766 @ ae7706a9 + R-767 @ cc8e4f28 · England 1890s squads: short clubs 1894-95 11, 1895-96 11, 1896-97 6, 1897-98 7, 1898-99 6; ~80 new men, duplicates merged; Mercer dropped (single year) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-768, R-769.
 - 2026-12-04 · MERGE (research) · R-768 @ d7cee41d · no new men (surname-only sources; Gordon dropped: no end year); branch deleted (D49).
 - 2026-12-04 · CLAIM (research) · R-770 grounds for the 1894-98 follow-on seasons.
+- 2026-12-04 · MERGE (research) · R-769 · 46 new men from opposition line-ups (lfchistory, hattersheritage); 7 club-seasons reach 11 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-771.

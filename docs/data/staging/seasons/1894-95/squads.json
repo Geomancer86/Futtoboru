@@ -540,9 +540,14 @@
       "william-rose-1861",
       "harry-haynes-1865",
       "joe-butcher-1865",
-      "jock-hamilton-1872"
+      "jock-hamilton-1872",
+      "joshua-hassall-1865",
+      "hill-griffiths-1865",
+      "billy-malpass-1865",
+      "charlie-reynolds-1865",
+      "alf-griffin-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton 5-7 Jan, 9 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton 5-7 Jan, 9 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4495. Reused a staged id only where the exact name is unique and staged at this club."
   },
   {
     "club": "nottingham-forest",
@@ -1063,9 +1068,15 @@
       "jimmy-mcgeachan-1871",
       "jim-cassidy-1865",
       "john-somerville-1865",
-      "william-joyce-1877"
+      "william-joyce-1877",
+      "john-sutcliffe-1868",
+      "john-miller-bolton-wanderers-1865",
+      "archie-freebairn-1865",
+      "robert-tannahill-bolton-wanderers-1865",
+      "william-andrews-bolton-wanderers-1865",
+      "charlie-henderson-bolton-wanderers-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-766: Wikipedia infobox row Bill Joyce (lead William Joyce) 1894-1897 Bolton Wanderers. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4504. Reused a staged id only where the exact name is unique and staged at this club."
   },
   {
     "club": "darwen",
