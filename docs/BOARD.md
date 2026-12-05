@@ -23,16 +23,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| RAT-E2b (D62, B3 next #4): validate_staging.py evidence rules — leagueApps <= club games, caps monotonic, null never 0 (on research) | BOOK3PRO | `b3/RAT-E2b` | 2026-12-05 |
-| GBH-05 (B3 next #7, D64, WS asked B3): Authorities page tree — bodies under parents by date, members, powers held today, majority, offices, next meeting; read-only; layout test | BOOK3PRO | `b3/GBH-05` | 2026-12-05 |
+| RULE-EFF2 (B3 next #11, D61 F6 batch 2): next uncoded real-effect era events (ACT-01) given real readers, after WS RULE-EFF1 | BOOK3PRO | `b3/RULE-EFF2` | 2026-12-05 |
+| CAREER-09 (B3 next #10): AI secretaries retire by age; the player's retirement letter at 65+ | BOOK3PRO | `b3/CAREER-09` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 6 | GBH-04 | TAKEN by WORKSTATION (ws/GBH-04 running) | - | - |
 | 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
-| 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
-| 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
 | PACK-92: D68/D61 F1: start packs season-1892-93 and season-1893-94 from staging (START-89 pipeline), gate report; unblocks B3 START-1892 | WORKSTATION | `ws/PACK-92` | 2026-12-05 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | CAREER-12: D66 Q8 succession in 1.0: on retirement (or death/sacking with no post) the player continues as a next secretary, same save, legacy carried | WORKSTATION | `ws/CAREER-12` | 2026-12-05 |

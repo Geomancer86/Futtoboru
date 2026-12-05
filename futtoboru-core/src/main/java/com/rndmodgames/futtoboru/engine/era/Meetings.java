@@ -467,6 +467,12 @@ public final class Meetings {
         return out;
     }
 
+    /** GBH-05: the clubs that sit in {@code body} on {@code date} (its member clubs; empty when it lists seats or has none). */
+    public static List<Club> clubsOf(SaveGame game, Body body, LocalDate date) {
+        return body.memberClubs() == null || !body.members().isEmpty() ? List.of()
+                : memberClubs(game, body.memberClubs(), body.country(), date);
+    }
+
     /** GBH-01: a body with a country only seats the clubs of that country (a club of no country has no seat). */
     private static boolean inCountry(Club c, String country) {
         return country == null || c.getCountry() != null && country.equals(c.getCountry().getDataId());
