@@ -77,8 +77,8 @@ public class CandidatesScreenTable extends VisTable {
         this.currentClub = club;
     }
 
-    /** SCOT-PRO test hook: show this pool region (as the region box would) */
-    void showRegion(String id) {
+    /** Show this pool region (as the region box would); SCOT-PRO2: the Scotch professors' letter opens on Scotland */
+    public void showRegion(String id) {
         this.regionId = id;
     }
 
@@ -198,6 +198,23 @@ public class CandidatesScreenTable extends VisTable {
                     Futtoboru.randomOf(game), this::updateDynamicComponents);
             if (scots != null) {
                 this.add(scots).left().padBottom(UiTheme.space("sm")).row();
+            }
+        } else {
+            // SCOT-PRO2: elsewhere, a one-line pointer north (English club, before 1893) with a button to Scotland
+            String north = null;
+            for (PoolRegion r : regions) {
+                if (north == null && "scotland".equals(r.country())) {
+                    north = r.dataId();
+                }
+            }
+            final String to = north;
+            VisTable hint = to == null ? null
+                    : ScotchProfessorsCard.hint(currentClub, save.getGameDate(), () -> {
+                        regionId = to;
+                        updateDynamicComponents();
+                    });
+            if (hint != null) {
+                this.add(hint).left().padBottom(UiTheme.space("sm")).row();
             }
         }
 

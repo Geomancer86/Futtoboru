@@ -914,6 +914,9 @@ public class InboxScreenTable extends VisTable {
                 buttonText = LanguageModLoader.getValue("inbox_view_league_draw");
             } else if ("MATCH_RESULT".equals(message.getMessageType())) {
                 buttonText = LanguageModLoader.getValue("inbox_read_report"); // G-03
+            } else if (com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors.MSG_POINTER
+                    .equals(message.getMessageType())) {
+                buttonText = LanguageModLoader.getValue("scotpro2_letter_button"); // SCOT-PRO2
             } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType()) != null) {
                 buttonText = LanguageModLoader.getValue(
                         com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType())); // FS-01
@@ -1167,6 +1170,12 @@ public class InboxScreenTable extends VisTable {
                 if (menuManager != null && message.getActionData() instanceof Number) {
                     menuManager.showMatchResult(menuManager.findPlayedMatch(
                             ((Number) message.getActionData()).longValue()));
+                }
+            } else if (com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors.MSG_POINTER
+                    .equals(message.getMessageType())) {
+                if (menuManager != null) { // SCOT-PRO2: Candidates on the Scottish region the letter names
+                    menuManager.openCandidatesOn(message.getActionData() instanceof String
+                            ? (String) message.getActionData() : null);
                 }
             } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason
                     .opensTeamSheet(message.getMessageType())) {
