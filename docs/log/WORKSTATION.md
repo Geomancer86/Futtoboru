@@ -1399,3 +1399,4 @@
 - 2026-12-05 · MERGE (research) · R-775 · Argentina 1897-1900 season and history files; 1899 goals left unchosen (no whole-table agreement) (validate 0 errors); branch deleted (D49).
 - 2026-12-05 · CLAIM (research) · R-776, R-777 grounds for the 1899-1905 follow-on seasons (next pack in chronological order).
 - 2026-12-05 · MERGE (research) · R-776 @ 1cabf3e1 + R-777 @ 19036eec · follow-on grounds L1 passed for every season 1899-1900..1904-05 (97.2-100%) (validate 0 errors); branches deleted (D49).
+- 2026-12-05 · CLAIM (research) · R-778..R-780 grounds for the 1906-15 follow-on seasons.
