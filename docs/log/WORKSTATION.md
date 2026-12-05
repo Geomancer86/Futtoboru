@@ -1546,3 +1546,7 @@
 - 2026-12-05 · DONE · SOAK-GUARDS · merged 8d8b4c6c (SeasonGuards shared by SoakTests/GameplayRun; slow 1888-89 + 1889-90 season test runs first on Jenkins: watch it)
 - 2026-12-05 · DONE · CAL-CAREER2 · merged baed8e0c (AI learns by deed rules x preset x standing; player 15 vs AI avg 12; FullSeasonTests slow golden unchecked: watch Jenkins)
 - 2026-12-05 · CLAIM · VIEW-SCALE, PACE-2 · Season 2.5 R5/R6 lanes
+
+- 2026-12-05 · DONE · VIEW-SCALE · merged e261ca4a (trainers/touchline men snapped to whole pixels: 0.5x-1.33x a player at the same depth; SpriteScale.figureSize for all figures)
+- 2026-12-05 · DONE · SAVE-DIET · merged 6dbabc81 (gzipped saves, ECS 1892 file 30.25 -> 6.48 MB, old JSON saves load)
+- 2026-12-05 · CLAIM · ROLL-FLOW, SAVE-DIET2 · Season 2.5 S4/S3 lanes. Research claimed SEA-LEG-01 (sea leg + tours, producer 5 Dec), renamed from SEA-01 to avoid the SEASON_PACKS id.

@@ -10,9 +10,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
-| SAVE-DIET (2.5 S3): 1892 save ~29 MB vs 30 MB ceiling -> <=20 MB before Season 3 adds two leagues | WORKSTATION | `ws/SAVE-DIET` | 2026-12-05 |
-| VIEW-SCALE (2.5 R5): watched match, men at the same depth drawn at different sizes: fix at the root + projection test | WORKSTATION | `ws/VIEW-SCALE` | 2026-12-05 |
 | PACE-2 (2.5 R6): match day ~3.8 s -> <=2 s, results unchanged; loading sign on every slow Continue | WORKSTATION | `ws/PACE-2` | 2026-12-05 |
+| SAVE-DIET2 (2.5 S3 follow-up): save text in memory ~30 MB at 1892 -> <=20 MB (event logs, snapshots, old books summarised) | WORKSTATION | `ws/SAVE-DIET2` | 2026-12-05 |
+| ROLL-FLOW (2.5 S4): headless sitting 4: season end + rollover 1888-89 -> 1889-90 -> 1890, fix what breaks | WORKSTATION | `ws/ROLL-FLOW` | 2026-12-05 |
 | W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
 | GEN-WAR (WS ready 5 Dec, D65): generated squads for wartime 1915-19 history and 1938-39 | BOOK3PRO | `b3/GEN-WAR` | 2026-12-05 |
 
