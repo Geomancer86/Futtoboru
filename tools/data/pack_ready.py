@@ -183,7 +183,7 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
            # a row with a printed score always counts (an abandoned match whose score stood)
            "void_rows": sum(1 for r in results if not (r.get("home_goals") or "").strip()
                             and any(w in (r.get("source") or "").lower()
-                                    for w in ("annulled", "void", "abandoned", "suspended")))}
+                                    for w in ("annulled", "void", "abandoned", "suspended", "cancel")))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)

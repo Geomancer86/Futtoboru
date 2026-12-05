@@ -20,3 +20,10 @@ Not found: any source for 1904 and for rows of other clubs. 1891.uy page text is
 
 ## Files
 `seasons/1911..1915/season.json`: 1912 and 1914 keep their existing Peruvian/Bolivian edition and calendar, Uruguay added; 1911, 1913, 1915 are new files with the Uruguay edition only (merge of editions on fold if another batch's file appears). Calendars use the first and last printed CURCC date (weekday computed, unverified). Existing season files of 1902-1910 not touched.
+
+## Fold (R-822, 2026-12-05)
+- `incoming/R-822/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1911/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

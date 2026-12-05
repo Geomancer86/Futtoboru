@@ -670,5 +670,178 @@
       "https://www.rsssf.org/tablesa/arg10.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1903",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "sao-paulo-athletic-club",
+      "clube-athletico-paulistano"
+    ],
+    "reason": "The 25 October title play-off (SPAC 2-1 Paulistano) is in results_1903_sao-paulo_playoff.csv but not in the printed championship table (the page prints a second general table that includes it); excluding it the 20 league rows equal the printed table for every club.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1904",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "The rows give Internacional GA 16 and AA das Palmeiras GF 7, the printed table 15 and 6 (the page also prints Internacional-AA das Palmeiras 5-1 on 21 August); one goal separates them in the same match, but no source prints 5-0, so the printed 5-1 is kept and the table stays as printed. W-D-L and points equal the printed table. The printed table includes the 30 October play-off (SPAC 1-0 Paulistano, play-off file) for SPAC and Paulistano.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1905",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "mackenzie-college-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo",
+      "clube-athletico-paulistano"
+    ],
+    "reason": "The rows give Mackenzie 2 W, GF 24, GA 30 and AA das Palmeiras 2 W, GF 13, GA 24; the printed table (pt and en Wikipedia) gives Mackenzie 3 W, 27-27 and Palmeiras 1 W, 10-27. The match list prints 23 September as AA das Palmeiras 5-2 Mackenzie; a Mackenzie 5-2 win would equal the table exactly, but the page prints the Palmeiras win (en Wikipedia lists no 23 September match), so the printed row is kept and the table stays as printed. PM 2026-12-05: also listed: clube-athletico-paulistano.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1906",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "germania-sao-paulo",
+      "internacional-sao-paulo",
+      "clube-athletico-paulistano",
+      "mackenzie-college-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "The printed final table is after the disqualification of AA das Palmeiras and the awards for the seven cancelled matches (no scores printed): it prints Germania 9 games 16 points, Internacional 9 games 12 points, Paulistano 8 games 7 points, Mackenzie 5 games 6 points, Sao Paulo Athletic 7 games 1 point, Palmeiras 0 points (disqualified), while the 23 scored rows give other games, points and Germania GA 9 (printed 6). The awards are not printed per match, so the rows without goals carry no winner and the table figures stay as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1907",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "The rows (the 20 October match is a row without goals, awarded to Germania) give Internacional GF 21 GA 4 and Germania GF 15 GA 14; the printed table gives Internacional 23-7 and Germania 18-16, which equals a Germania 3-2 Internacional score for that match instead of the 3-3 the page footnote prints. No source prints 3-2, so the row stays without goals and the table figures stay as printed; W-D-L and points equal the printed table.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1908",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "internacional-de-santos",
+      "clube-athletico-paulistano",
+      "sport-club-americano-sao-paulo",
+      "sao-paulo-athletic-club"
+    ],
+    "reason": "The 20 September Internacional v Internacional de Santos walkover is printed 0-WO, which reads as a win for Internacional de Santos, but the printed table (Internacional 13 points 5-3-2, Internacional de Santos 0 points) counts it for Internacional. The row stays without a named winner; with the table's reading the other figures equal the printed table. PM 2026-12-05: also listed: clube-athletico-paulistano, sport-club-americano-sao-paulo, sao-paulo-athletic-club.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1909",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "athletica-das-palmeiras-sao-paulo",
+      "clube-athletico-paulistano",
+      "germania-sao-paulo",
+      "internacional-sao-paulo"
+    ],
+    "reason": "The rows plus the 5 December play-off give AA das Palmeiras GF 19 GA 10 (printed 20-9), Germania GF 12 GA 21 (printed 11-22) and Paulistano 2 losses (printed 3, which also makes its W-D-L add to 12 games for 11 played). Two walkovers (10 and 17 October) are rows without goals; the page lists 30 matches while its infobox says 29. The printed figures cannot be matched to one row, so the rows stay as printed and the table stays as printed. PM 2026-12-05: also listed: internacional-sao-paulo.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1910",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "sport-club-americano-sao-paulo",
+      "clube-athletico-paulistano",
+      "germania-sao-paulo"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts awarded/walkover results that have no score in the rows. PM 2026-12-05: also listed: sport-club-americano-sao-paulo, clube-athletico-paulistano, germania-sao-paulo.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1910"
+    ]
+  },
+  {
+    "season": "1906",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "nacional-uruguay",
+      "nacional-b-montevideo"
+    ],
+    "reason": "The 11 CURCC entries (1891.uy; only CURCC matches are printed) give 7 scored matches, 3 walkovers (CURCC v Nacional B 29 Jul and v Nacional 7 Oct without a score, CURCC did not appear v Wanderers 30 Sep) and one annulled 2-2 (8 Jul). Counting the two walkovers as CURCC wins and the 30 Sep one as a loss, W-D-L equals the printed 7-0-3 and GA 8 equals; GF is 16 against the printed 18. The two missing goals may be the walkovers, but no score is printed, so none is entered. Printed table kept as is. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1906/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1910",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 16 CURCC matches (1891.uy; only CURCC matches are printed) give W-D-L 10-4-2 and GA 12 as printed, but GF 33 against the printed 32 (RSSSF and es Wikipedia). The other clubs' rows are not printed, so the other side of the discrepancy cannot be checked. Printed table kept as is. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1910/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1912",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 14 CURCC matches (1891.uy; only CURCC matches are printed) give 8-3-3 as printed once the Dublin walkover (Dublin left after its 10th match) counts as a win, and GA 13 as printed, but GF 24 from 13 scored rows; RSSSF prints 21, es Wikipedia 22. The rows include 0-3 v Nacional (suspended at 84 min) and 4-0 v Universal (suspended at 46 min), whose treatment in the tables is not stated. RSSSF table kept as printed, neither chosen. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1912/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1912"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1913",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "central-football-club-montevideo"
+    ],
+    "reason": "RSSSF prints CURCC/Penarol 3rd with 5-4-5, 20-16, 14 points and Central 4th with 6-2-6, 12-14, 14 points; es Wikipedia prints Central 3rd and CURCC 4th with 5-3-6, 17-15, 13 points (champion River Plate, same on both). The 13 scored CURCC rows (1891.uy; two annulled matches excluded) give 5-3-5 and GF 17, GA 15; with the 7 Dec walkover (Penarol did not appear) as a loss they give 5-3-6, 17-15, 13 points, exactly the es Wikipedia row. No printed result yields RSSSF's extra draw and goals. Both kept, RSSSF in the table CSV, neither chosen. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1913/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+    ],
+    "kind": "conflict"
   }
 ]

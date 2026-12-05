@@ -94,6 +94,23 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
       ],
       "notes": "Eleven clubs in two groups (RSSSF, es Wikipedia): Group A of six (Lomas, San Martin, Estudiantes, San Isidro, Reformer, Barracas), Group B of five (Alumni, Quilmes, Belgrano, Argentino de Quilmes, Belgrano Extra), each a double round-robin; the group winners met in a final on 7 October (Alumni 4-0 Lomas, results_1906_argentina_playoff.csv). 50 group rows: 30 in Group A, 20 in Group B, one of them (Alumni v Argentino de Quilmes, 30 Sep) awarded without a score. RSSSF prints Belgrano AC Extra, the second Belgrano side, kept as belgrano-athletic-club-b (as in 1897). Barracas had 2 points deducted for fielding an ineligible player (printed 1 point). The Estudiantes v San Martin match of 1 July was first reported 2-2; the signed report showed 2-1, confirmed on 3 October. The final venue differs: RSSSF says CA Porteno, the es Wikipedia match box says the Hipodromo de Palermo. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1906",
+      "competition": "campeonato-paulista",
+      "name": "1906 Campeonato Paulista",
+      "participants": [
+        "germania-sao-paulo",
+        "internacional-sao-paulo",
+        "clube-athletico-paulistano",
+        "mackenzie-college-sao-paulo",
+        "sao-paulo-athletic-club",
+        "athletica-das-palmeiras-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+      ],
+      "notes": "Six clubs, 30 listed fixtures from 3 May to 15 November 1906 (pt Wikipedia); 23 have a score, 7 are cancelled with no score printed (Sao Paulo Athletic and Mackenzie withdrew). AA das Palmeiras was disqualified and is last in the final table with 0 points; Germania champions as recognised by the Federacao Paulista (the Liga considered the tournament to have no winner). The final table does not reconcile with the rows (see table_exceptions_R-823.json). The page lists the Paulistano v AA das Palmeiras row (2-5) under 2 July, out of sequence: kept as printed. The Brazil country calendar of this season file is the existing Rio de Janeiro one (3 May to 28 October); no separate Sao Paulo entry is added. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [

@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "editions": [
     {
@@ -56,6 +57,23 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
       ],
       "notes": "Eleven clubs started; Nacional (new, promoted from the Segunda) was disaffiliated after two matches and its results are annulled (RSSSF prints no table row; es Wikipedia counts them), leaving ten in a double round-robin of 90 results (RSSSF). Nine results are awarded without a score. San Martin (3-2 Porteno, 10 May) and Estudiantes (2-2 Belgrano, 23 Aug) later lost their matches and had 2 points each deducted: the rows keep the printed scores. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1908",
+      "competition": "campeonato-paulista",
+      "name": "1908 Campeonato Paulista",
+      "participants": [
+        "clube-athletico-paulistano",
+        "germania-sao-paulo",
+        "sport-club-americano-sao-paulo",
+        "internacional-sao-paulo",
+        "sao-paulo-athletic-club",
+        "internacional-de-santos"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908"
+      ],
+      "notes": "Six clubs, double round-robin, 30 matches from 13 May to 22 November 1908 (pt Wikipedia). Paulistano champions; Germania and Americano tied for second on 14 points. Five matches are walkovers (rows without goals; the page prints them as WO with an asterisk). Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -106,6 +124,31 @@
         "sources": [
           "https://www.rsssf.org/tablesa/arg1908.html",
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-13",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908",
+          "notes": "First match printed 13 May 1908. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908",
+          "notes": "Last league match printed 22 November 1908. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908"
         ],
         "notes": "No midweek day or no-match day is printed."
       },

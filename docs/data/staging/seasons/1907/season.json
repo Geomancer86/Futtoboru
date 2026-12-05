@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "editions": [
     {
@@ -52,6 +53,23 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1907_(Argentina)"
       ],
       "notes": "Eleven clubs, double round-robin, 110 results plus one annulled match (RSSSF; es Wikipedia prints only the table, same figures). Barracas played 7 matches, withdrew from 3 and forfeited the championship; its ten remaining games are printed as undated results computed in its opponents' favour. Quilmes forfeited the championship and did not play two matches, printed as undated results for Belgrano and Estudiantes (es Wikipedia names only Estudiantes in a footnote). Lomas v Belgrano of 9 June (0-2) was annulled and replaced by the 11 November walkover. Two matches were abandoned at 70 minutes with their scores kept. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1907",
+      "competition": "campeonato-paulista",
+      "name": "1907 Campeonato Paulista",
+      "participants": [
+        "internacional-sao-paulo",
+        "clube-athletico-paulistano",
+        "sport-club-americano-sao-paulo",
+        "germania-sao-paulo",
+        "sao-paulo-athletic-club",
+        "internacional-de-santos"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
+      ],
+      "notes": "Six clubs (Internacional de Santos new), double round-robin of 30 fixtures, 29 played (Sao Paulo Athletic v Internacional de Santos was cancelled at the clubs' request, no row), 3 May to 15 November 1907 (pt Wikipedia). Internacional won the title; Paulistano and Americano tied for second on 11 points with no tie-break. The 20 October Germania v Internacional match ended 3-3 on the field and was awarded to Germania after an LPF judgment: a row without goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -81,6 +99,31 @@
         "sources": [
           "https://www.rsssf.org/tablesa/arg1907.html",
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1907_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1907, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+          "notes": "First match printed 3 May 1907. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-15",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+          "notes": "Last league match printed 15 November 1907. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
         ],
         "notes": "No midweek day or no-match day is printed."
       },

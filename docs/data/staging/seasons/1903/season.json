@@ -9,7 +9,8 @@
   ],
   "countries": [
     "argentina",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "editions": [
     {
@@ -49,6 +50,22 @@
         "https://en.wikipedia.org/wiki/1903_Uruguayan_Primera_Divisi%C3%B3n"
       ],
       "notes": "Seven clubs (Montevideo Wanderers and Triunfo new, so Wanderers is the club of the 1905 table), double round-robin; Triunfo v Wanderers was not played. CURCC and Nacional level on 22 points: playoff Nacional 3-2 CURCC (results_1903_uruguay_playoff.csv); Nacional champions. Playoff date: es Wikipedia 28 Aug 1904, en Wikipedia 29 Aug 1904 - disagree, date left blank. The pages print the final table only."
+    },
+    {
+      "id": "campeonato-paulista-1903",
+      "competition": "campeonato-paulista",
+      "name": "1903 Campeonato Paulista",
+      "participants": [
+        "sao-paulo-athletic-club",
+        "clube-athletico-paulistano",
+        "mackenzie-college-sao-paulo",
+        "internacional-sao-paulo",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+      ],
+      "notes": "Five clubs, double round-robin, 20 matches from 21 May to 12 October 1903 (pt Wikipedia). SPAC and Paulistano finished level on 13 points; SPAC won the title play-off 2-1 on 25 October (results_1903_sao-paulo_playoff.csv). The page prints one table without the play-off (kept as the league table) and a general table with it. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -82,6 +99,31 @@
       "country": "uruguay",
       "inverted": true,
       "notes": "Calendar-year season: label 1903, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-21",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+          "notes": "First match printed 21 May 1903. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-12",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+          "notes": "Last league match printed 12 October 1903; the title play-off was 25 October. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted)."
     }
   ]
 }

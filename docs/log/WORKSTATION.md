@@ -1578,3 +1578,4 @@
 - 2026-12-05 · GREEN (develop) · #469 red fixed by 0856ddb6c (FIX-RED469, merged by another lane: test bundle loads fragments; ReferenceResults sorts seasons); FIX-RED-469 verified on develop head 12a3aeb23 (4 classes + 9 guards green), nothing to push, no revert.
 - 2026-12-05 · FREEZE · producer: no new Jenkins builds until further notice; no ci runs, no develop pushes (they build); research pushes only.
 - 2026-12-05 · MERGE (research) · R-820 (Argentina 1906-10); gate void rule (no goals + keyword); CLAIM R-821..R-823 (research only, Jenkins freeze).
+- 2026-12-05 · MERGE (research) · R-822 (Uruguay 1911-15, CURCC-only rows filed _curcc) + R-823 (Sao Paulo 1903-10); gate void keyword cancel; CLAIM R-824, R-825.
