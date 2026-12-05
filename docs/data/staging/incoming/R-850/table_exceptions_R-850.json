@@ -1,0 +1,67 @@
+[
+  {
+    "season": "1931",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "ferro-carril-oeste",
+      "club-atletico-lanus"
+    ],
+    "reason": "The rows give Ferro Carril Oeste GF 57 GA 72 and Lanus GF 41 GA 79 against the printed 60-74 and 43-82: the printed table computes the goals 2-3 of Lanus v Ferro (abandoned at 2-3 in 88, then awarded at the printed score), which is a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "platense",
+      "club-atletico-lanus"
+    ],
+    "reason": "The rows give Platense 33 played, 13-3-17 and Lanus 33 played, 9-2-22; the printed table has 34 and 13-3-18 and 10-2-22. The printed table counts Lanus v Platense (abandoned at 1-1 in 49, then Platense withdrew; no award is printed) as a Lanus win without goals; the row has no result, so it is not credited to a side here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "social-y-sportivo-buenos-aires",
+      "barracas-central"
+    ],
+    "reason": "The rows give Social y Sportivo Buenos Aires GF 22 GA 15 and Barracas Central GF 21 GA 22 against the printed 26-16 and 22-26: the table computes the goals 1-4 of Barracas Central v Social y Sportivo (abandoned at 1-4, awarded 23 Dec at the printed score), a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "club-el-porvenir",
+      "excursionistas-buenos-aires"
+    ],
+    "reason": "The rows give El Porvenir GF 33 GA 17 and Excursionistas GF 33 GA 26 against the printed 34-20 and 36-27: the table computes the goals 3-1 of Excursionistas v El Porvenir (abandoned at 3-1 in 75, awarded 4 Nov at the printed score), a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "argentino-de-quilmes",
+      "atletico-estudiantes-buenos-aires"
+    ],
+    "reason": "The rows give Argentino de Quilmes GF 20 GA 22 and Atletico Estudiantes GF 18 GA 19 against the printed 24-24 and 20-23: the table computes the goals 4-2 of Argentino de Quilmes v Atletico Estudiantes (abandoned at 4-2 in 30, awarded 4 Nov at the printed score), a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "id": "1931",
+  "name": "1931 Season",
+  "description": "Staged pack for the 1931 season (calendar-year season): the Uruguayan Primera Division and the Argentine professional and amateur leagues (rules and reference; start state stays 1888-89).",
+  "start": "1931-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1931",
+    "https://1891.uy/campeonatos/1/1931/partidos",
+    "https://www.rsssf.org/tablesa/arg31.html",
+    "https://www.rsssf.org/tablesa/arg31a.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1931/partidos",
+          "notes": "Penarol's first and last dates printed within the year (1891.uy), not the league's; the edition ran to 3 Jan 1932. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1931/partidos",
+          "notes": "Penarol's first and last dates printed within the year (1891.uy), not the league's; the edition ran to 3 Jan 1932. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1931",
+          "https://1891.uy/campeonatos/1/1931/partidos"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1931, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg31.html",
+          "notes": "First match printed 1931-05-31 (professional league; the amateur league opened 10 May and was abandoned). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg31.html",
+          "notes": "Last Sunday of the calendar year 1931 with matches; postponed matches, awards and the last rounds fall in January 1932. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg31.html"
+        ],
+        "notes": "Matches mostly on Sundays, a few on other weekdays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1931, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1931",
+      "competition": "uruguayan-primera-division",
+      "name": "1931 Uruguayan Primera Division",
+      "participants": [
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "curcc",
+        "central-football-club-montevideo",
+        "misiones-football-club-montevideo",
+        "defensor-montevideo",
+        "sud-america-montevideo",
+        "bella-vista-montevideo",
+        "racing-club-montevideo",
+        "olimpia-montevideo",
+        "capurro-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1931",
+        "https://1891.uy/campeonatos/1/1931/partidos"
+      ],
+      "notes": "Twelve clubs, 22 rounds (132 matches, 358 goals), Wanderers champions, Misiones relegated (RSSSF). Printed: Olimpia v Sud America suspended, both teams lost the points; es Wikipedia: Penarol did not show up against Wanderers two rounds from the end ('hacia mucho calor'). The edition ran to 3 Jan 1932 (last Penarol row). Rows staged: the 22 Penarol rows (1891.uy), reproducing the printed 9-8-5, 29-15 with the two walkovers counted as losses."
+    },
+    {
+      "id": "argentine-primera-division-1931",
+      "competition": "argentine-primera-division",
+      "name": "1931 Argentine Primera Division (Liga Argentina de Football, professional)",
+      "participants": [
+        "boca-juniors",
+        "san-lorenzo-de-almagro",
+        "estudiantes-la-plata",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "club-atletico-independiente",
+        "chacarita-juniors",
+        "club-atletico-huracan",
+        "velez-sarsfield",
+        "ferro-carril-oeste",
+        "argentinos-juniors",
+        "gimnasia-y-esgrima-la-plata",
+        "platense",
+        "quilmes-cricket-club",
+        "talleres-remedios-de-escalada",
+        "club-atletico-tigre",
+        "club-atletico-lanus",
+        "club-atletico-atlanta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg31.html"
+      ],
+      "notes": "R-850: the first professional Argentine league (RSSSF arg31.html): 18 clubs, 34 matches each, Boca Juniors champions with 50 points, 31 May 1931 to 13 Jan 1932. Two abandoned matches awarded (Racing-Estudiantes, Boca-River), Lanus-Ferro awarded at the printed 2-3, Lanus-Platense abandoned and Tigre-Platense awarded after Platense withdrew: all rows without goals; abandoned parts and awards are rows of their own with their printed dates."
+    },
+    {
+      "id": "argentine-aaaf-primera-division-amateur-1931",
+      "competition": "argentine-aaaf-primera-division-amateur",
+      "name": "1931 Argentine AAAF Primera Division (amateur, Asociacion Argentina de Football Amateurs y Profesionales)",
+      "participants": [
+        "club-almagro",
+        "estudiantil-porteno",
+        "social-y-sportivo-buenos-aires",
+        "club-el-porvenir",
+        "excursionistas-buenos-aires",
+        "nueva-chicago",
+        "argentino-de-quilmes",
+        "sportivo-palermo-buenos-aires",
+        "sportivo-barracas",
+        "barracas-central",
+        "atletico-estudiantes-buenos-aires",
+        "club-atletico-colegiales-argentina",
+        "club-atletico-defensores-de-belgrano",
+        "banfield-athletic-club",
+        "argentino-de-banfield",
+        "club-san-fernando"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg31a.html"
+      ],
+      "notes": "R-850: 16 clubs, 15 matches each, Estudiantil Porteno champions after a playoff (3-1 over Almagro, 27 Dec 1931, at Sportivo Barracas); San Fernando relegated. The May 1931 championship of 34 clubs was abandoned: its 12 printed matches are annulled rows without goals (printed score in the note). Argentino de Banfield was renamed Argentino de Lomas (printed): one id."
+    }
+  ]
+}
