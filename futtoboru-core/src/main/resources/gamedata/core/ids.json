@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1764,
+  "next": 1767,
   "ids": {
     "continent": {
       "africa": 38,
@@ -313,7 +313,10 @@
     "competition": {
       "fa-cup": 36,
       "football-league": 37,
-      "scottish-league": 1245
+      "scottish-league": 1245,
+      "football-league-third": 1764,
+      "football-league-third-north": 1765,
+      "football-league-third-south": 1766
     },
     "club": {
       "preston-north-end": 1,

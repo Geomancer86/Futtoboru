@@ -146,6 +146,33 @@ def test_the_1919_pack_starts_with_two_divisions_of_twentytwo_and_1906_19_as_his
     assert sum("burslem-port-vale" in (r["home"], r["away"]) for r in second) == 42
 
 
+def test_the_1925_pack_starts_with_four_divisions_of_twentytwo_and_1920_25_as_history():
+    """PACK-25: season-1925-26 holds First, Second, Third North and Third South of 22 clubs each, every one fielding
+    eleven; 1920-21..1924-25 ride along with every League division's real results (dated), and the cup's results
+    start at round 3 proper, the round its 64 participants enter (modern numbering from 1925-26)."""
+    pack = validate.DEFAULT_ROOT / "season-1925-26"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1925-26"]
+    assert manifest["seasons"] == [f"{y}-{(y + 1) % 100:02d}" for y in range(1920, 1926)]
+    rec = json.loads((pack / "seasons/1925-26/season.json").read_text(encoding="utf-8"))
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"] if e["competition"] != "fa-cup"}
+    assert sizes == {"football-league": 22, "football-league-second": 22, "football-league-third-north": 22,
+                     "football-league-third-south": 22}
+    squads = json.loads((pack / "seasons/1925-26/squads.json").read_text(encoding="utf-8"))
+    on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
+    assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
+    for s in manifest["seasons"]:
+        results = json.loads((pack / f"seasons/{s}/results.json").read_text(encoding="utf-8"))
+        third = {f"football-league-third-{s}"} if s == "1920-21" else {
+            f"football-league-third-north-{s}", f"football-league-third-south-{s}"}
+        assert {r["edition"] for r in results} >= {f"football-league-{s}", f"football-league-second-{s}"} | third, s
+        assert all(r.get("date") for r in results), s
+    cup = [r for r in json.loads((pack / "seasons/1925-26/results.json").read_text(encoding="utf-8"))
+           if r["edition"] == "fa-cup-1925-26"]
+    entrants = set(next(e for e in rec["editions"] if e["competition"] == "fa-cup")["participants"])
+    assert cup and all(r["home"] in entrants and r["away"] in entrants for r in cup)
+
+
 def test_date_placeholders_take_the_earliest_saturday_neither_club_plays():
     """PACK-05: PACK-92b's rule, in file order; a match dated here counts for the next one."""
     import date_placeholders as dp

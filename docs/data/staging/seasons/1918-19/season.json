@@ -290,5 +290,6 @@
       ],
       "notes": "R-566: Belfast and District League 1918-19, six clubs, 30 matches; table in docs/data/wartime_tables_1918-19.csv and grid in docs/data/irish_results_1918-19.csv (unofficial league, the Irish League being suspended)."
     }
-  ]
+  ],
+  "historyOnly": true
 }

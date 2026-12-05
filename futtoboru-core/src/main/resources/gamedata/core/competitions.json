@@ -56,5 +56,60 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
     ],
     "notes": "SCO-1890 (D58, D60 P2): founded 30 April 1890 after Renton's secretary wrote to 13 clubs in March (all but Queen's Park and Clyde accepted; St Bernard's not elected). The eleven founders enter the world that day and play their own seasons on Scotland's calendar (season.json countryCalendars), AI only. Format: one division, double round robin, 2 points a win and 1 a draw, ranked on points only (1890-91 ended in a shared title after a 2-2 play-off); the game ranks equal points by goal average for now (placeholder). Renton were expelled on 30 September 1890 for professionalism and their record expunged: not modelled. Re-election at the June meeting (1891: Leith Athletic for Cowlairs) is not modelled yet."
+  },
+  {
+    "id": "football-league-third",
+    "name": "Football League Third Division",
+    "longName": "The Football League, Third Division",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "reElectionPlaces": 2,
+    "reElectionFrom": 1920,
+    "reElectionUntil": 1920,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "R-564: the Third Division of 1920-21, 22 clubs formed mainly from the Southern League Division One of 1919-20 (Wikipedia 1920-21 League page: \"in effect the Third Division South of the following season\"; from 1921-22 the division was split into North and South with 22 more clubs, per the City Ground). Staged so the 1920-21 season.json edition resolves. PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day."
+  },
+  {
+    "id": "football-league-third-north",
+    "name": "Football League Third Division North",
+    "longName": "The Football League, Third Division North",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division_North"
+    ],
+    "reElectionPlaces": 2,
+    "reElectionFrom": 1921,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "R-565: formed for 1921-22 from northern clubs (20 clubs, 38 matches each); the champions were promoted to the Second Division and the bottom two went to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day."
+  },
+  {
+    "id": "football-league-third-south",
+    "name": "Football League Third Division South",
+    "longName": "The Football League, Third Division South",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
+    ],
+    "reElectionPlaces": 2,
+    "reElectionFrom": 1921,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day."
   }
 ]

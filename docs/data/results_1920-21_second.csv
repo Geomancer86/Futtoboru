@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,barnsley,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,bury,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,cardiff-city,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,coventry-city,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,fulham,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,notts-county,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,rotherham-county,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,barnsley,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,cardiff-city,2,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,coventry-city,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,rotherham-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,south-shields,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,blackpool,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,rotherham-county,2,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,south-shields,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,stockport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-city,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,bristol-city,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,clapton-orient,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,coventry-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,hull-city,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,rotherham-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,south-shields,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,stockport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,burslem-port-vale,wolverhampton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bury,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,burslem-port-vale,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,cardiff-city,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,burslem-port-vale,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,coventry-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,rotherham-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,clapton-orient,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,burslem-port-vale,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,cardiff-city,2,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,hull-city,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,rotherham-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,small-heath,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,coventry-city,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,cardiff-city,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,small-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,fulham,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,rotherham-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,south-shields,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,hull-city,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,coventry-city,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,south-shields,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leeds-united,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,burslem-port-vale,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,rotherham-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,south-shields,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,leicester-fosse,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,burslem-port-vale,1,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,bury,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,coventry-city,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,fulham,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,rotherham-county,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,south-shields,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,nottingham-forest,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,south-shields,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,notts-county,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,bury,0,5,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,coventry-city,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,leeds-united,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,south-shields,5,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,rotherham-county,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,cardiff-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,coventry-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,rotherham-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,sheffield-wednesday,wolverhampton-wanderers,6,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,barnsley,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,coventry-city,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,hull-city,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,rotherham-county,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,small-heath,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,burslem-port-vale,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,cardiff-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,leicester-fosse,4,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,south-shields,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,bristol-city,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,burslem-port-vale,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,cardiff-city,2,5,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,clapton-orient,6,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,coventry-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,rotherham-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stockport-county,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,hull-city,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,leeds-united,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,rotherham-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,stoke,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,coventry-city,7,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,rotherham-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,south-shields,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,west-ham-united,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,cardiff-city,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,hull-city,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,rotherham-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,south-shields,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,stoke,3,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,wolverhampton-wanderers,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-09-04,barnsley,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,bristol-city,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,bury,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,clapton-orient,coventry-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,fulham,hull-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,leeds-united,leicester-fosse,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,nottingham-forest,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,rotherham-county,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,small-heath,south-shields,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,stockport-county,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,west-ham-united,wolverhampton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,leeds-united,stoke,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,leicester-fosse,stockport-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,nottingham-forest,cardiff-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,notts-county,bury,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,rotherham-county,blackpool,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,sheffield-wednesday,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,small-heath,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,south-shields,burslem-port-vale,6,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,west-ham-united,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,wolverhampton-wanderers,coventry-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,leeds-united,west-ham-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,leicester-fosse,wolverhampton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,nottingham-forest,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,notts-county,coventry-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,rotherham-county,burslem-port-vale,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,sheffield-wednesday,bristol-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,small-heath,barnsley,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,south-shields,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,stockport-county,bury,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,stoke,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,leeds-united,wolverhampton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,leicester-fosse,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,nottingham-forest,coventry-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,notts-county,clapton-orient,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,rotherham-county,bury,0,5,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,sheffield-wednesday,cardiff-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,small-heath,blackpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,south-shields,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,stockport-county,bristol-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,stoke,burslem-port-vale,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,nottingham-forest,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,notts-county,fulham,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,rotherham-county,cardiff-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,sheffield-wednesday,bury,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,small-heath,burslem-port-vale,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,south-shields,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,stockport-county,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,stoke,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,west-ham-united,coventry-city,7,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,wolverhampton-wanderers,clapton-orient,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,rotherham-county,fulham,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,sheffield-wednesday,hull-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,small-heath,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,south-shields,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,stockport-county,blackpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,stoke,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,west-ham-united,bristol-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,wolverhampton-wanderers,burslem-port-vale,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,barnsley,bristol-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,blackpool,burslem-port-vale,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,bury,clapton-orient,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,cardiff-city,coventry-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,fulham,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,hull-city,leicester-fosse,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,nottingham-forest,rotherham-county,6,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,notts-county,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,small-heath,stockport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,south-shields,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,wolverhampton-wanderers,west-ham-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,rotherham-county,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,sheffield-wednesday,fulham,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,small-heath,coventry-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,south-shields,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,stockport-county,burslem-port-vale,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,stoke,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,west-ham-united,barnsley,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,wolverhampton-wanderers,blackpool,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,rotherham-county,west-ham-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,sheffield-wednesday,wolverhampton-wanderers,6,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,small-heath,fulham,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,south-shields,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,stockport-county,cardiff-city,2,5,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,stoke,bury,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,rotherham-county,wolverhampton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,sheffield-wednesday,west-ham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,small-heath,hull-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,south-shields,fulham,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,stockport-county,coventry-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,stoke,clapton-orient,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,small-heath,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,south-shields,leicester-fosse,4,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,stockport-county,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,stoke,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,west-ham-united,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,wolverhampton-wanderers,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,small-heath,leicester-fosse,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,south-shields,leeds-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,stockport-county,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,stoke,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,west-ham-united,burslem-port-vale,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,wolverhampton-wanderers,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,barnsley,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,blackpool,bristol-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,bury,coventry-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,cardiff-city,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,fulham,leicester-fosse,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,hull-city,leeds-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,nottingham-forest,sheffield-wednesday,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,notts-county,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,small-heath,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,south-shields,stockport-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,small-heath,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,south-shields,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,stockport-county,leeds-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,stoke,leicester-fosse,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,west-ham-united,bury,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,wolverhampton-wanderers,cardiff-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,small-heath,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,south-shields,nottingham-forest,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,stockport-county,leicester-fosse,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,stoke,leeds-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,west-ham-united,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,wolverhampton-wanderers,bury,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,small-heath,rotherham-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,south-shields,sheffield-wednesday,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,west-ham-united,fulham,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,wolverhampton-wanderers,hull-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,small-heath,sheffield-wednesday,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,south-shields,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,west-ham-united,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,wolverhampton-wanderers,fulham,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,stockport-county,rotherham-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,stoke,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,west-ham-united,leeds-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,wolverhampton-wanderers,leicester-fosse,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,barnsley,bury,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,blackpool,cardiff-city,2,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,bristol-city,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,burslem-port-vale,coventry-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,fulham,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,hull-city,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,leeds-united,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,leicester-fosse,sheffield-wednesday,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,small-heath,west-ham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,south-shields,wolverhampton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,stoke,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,stockport-county,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,stoke,rotherham-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,west-ham-united,leicester-fosse,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,wolverhampton-wanderers,leeds-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-28,west-ham-united,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-28,wolverhampton-wanderers,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-29,west-ham-united,notts-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-29,wolverhampton-wanderers,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-30,west-ham-united,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-30,wolverhampton-wanderers,sheffield-wednesday,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-01,west-ham-united,sheffield-wednesday,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-01,wolverhampton-wanderers,rotherham-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,barnsley,cardiff-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,blackpool,bury,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,bristol-city,coventry-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,burslem-port-vale,clapton-orient,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,fulham,notts-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,hull-city,nottingham-forest,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,leeds-united,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,leicester-fosse,rotherham-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,small-heath,wolverhampton-wanderers,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,south-shields,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,barnsley,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,blackpool,coventry-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,bristol-city,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,burslem-port-vale,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,fulham,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,hull-city,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,leeds-united,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,leicester-fosse,notts-county,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,south-shields,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,stockport-county,west-ham-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,stoke,wolverhampton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,barnsley,coventry-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,blackpool,clapton-orient,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,bristol-city,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,burslem-port-vale,bury,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,fulham,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,hull-city,rotherham-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,leeds-united,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,leicester-fosse,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,stockport-county,small-heath,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,stoke,south-shields,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,barnsley,fulham,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,blackpool,hull-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,bristol-city,leeds-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,burslem-port-vale,leicester-fosse,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,bury,nottingham-forest,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,cardiff-city,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,clapton-orient,rotherham-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,coventry-city,sheffield-wednesday,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,stockport-county,south-shields,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,stoke,small-heath,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,barnsley,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,blackpool,fulham,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,bristol-city,leicester-fosse,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,burslem-port-vale,leeds-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,bury,notts-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,cardiff-city,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,clapton-orient,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,coventry-city,rotherham-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,stockport-county,wolverhampton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,stoke,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,barnsley,leeds-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,blackpool,leicester-fosse,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,bristol-city,fulham,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,burslem-port-vale,hull-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,bury,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,cardiff-city,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,clapton-orient,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,coventry-city,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,west-ham-united,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,wolverhampton-wanderers,south-shields,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,barnsley,leicester-fosse,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,blackpool,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,bristol-city,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,burslem-port-vale,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,bury,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,cardiff-city,rotherham-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,clapton-orient,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,coventry-city,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,west-ham-united,south-shields,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,wolverhampton-wanderers,small-heath,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,barnsley,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,blackpool,notts-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,bristol-city,rotherham-county,2,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,burslem-port-vale,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,bury,fulham,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,cardiff-city,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,clapton-orient,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,coventry-city,leicester-fosse,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,west-ham-united,stockport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,wolverhampton-wanderers,stoke,3,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,barnsley,notts-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,blackpool,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,bristol-city,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,burslem-port-vale,rotherham-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,bury,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,cardiff-city,fulham,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,clapton-orient,leicester-fosse,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,coventry-city,leeds-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,west-ham-united,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,wolverhampton-wanderers,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,barnsley,rotherham-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,blackpool,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,bristol-city,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,burslem-port-vale,notts-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,bury,leeds-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,cardiff-city,leicester-fosse,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,clapton-orient,fulham,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,coventry-city,hull-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,barnsley,sheffield-wednesday,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,blackpool,rotherham-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,bristol-city,notts-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,burslem-port-vale,nottingham-forest,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,bury,leicester-fosse,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,cardiff-city,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,clapton-orient,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,coventry-city,fulham,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,barnsley,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,blackpool,south-shields,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,bristol-city,stockport-county,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,burslem-port-vale,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,bury,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,cardiff-city,wolverhampton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,coventry-city,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,hull-city,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,leicester-fosse,leeds-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,notts-county,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,sheffield-wednesday,rotherham-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,barnsley,south-shields,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,blackpool,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,bristol-city,stoke,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,burslem-port-vale,stockport-county,6,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,bury,wolverhampton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,cardiff-city,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,fulham,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,hull-city,coventry-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,nottingham-forest,leeds-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,notts-county,leicester-fosse,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,barnsley,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,blackpool,stoke,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,bristol-city,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,burslem-port-vale,south-shields,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,cardiff-city,bury,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,clapton-orient,west-ham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,coventry-city,wolverhampton-wanderers,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,leeds-united,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,leicester-fosse,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,rotherham-county,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,sheffield-wednesday,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,barnsley,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,blackpool,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,bristol-city,south-shields,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,burslem-port-vale,small-heath,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,clapton-orient,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,coventry-city,cardiff-city,2,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,fulham,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,hull-city,wolverhampton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,nottingham-forest,leicester-fosse,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,notts-county,leeds-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,barnsley,west-ham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,blackpool,wolverhampton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,burslem-port-vale,bristol-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,bury,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,cardiff-city,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,clapton-orient,stockport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,coventry-city,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,leeds-united,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,leicester-fosse,fulham,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,rotherham-county,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,sheffield-wednesday,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,barnsley,wolverhampton-wanderers,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,blackpool,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,bury,bristol-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,cardiff-city,burslem-port-vale,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,clapton-orient,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,coventry-city,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,fulham,stockport-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,hull-city,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,rotherham-county,leeds-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,sheffield-wednesday,leicester-fosse,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,blackpool,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,bristol-city,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,burslem-port-vale,wolverhampton-wanderers,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,bury,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,cardiff-city,small-heath,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,clapton-orient,stoke,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,coventry-city,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,nottingham-forest,fulham,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,notts-county,hull-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,rotherham-county,leicester-fosse,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,sheffield-wednesday,leeds-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,bristol-city,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,burslem-port-vale,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,bury,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,cardiff-city,stoke,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,clapton-orient,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,coventry-city,small-heath,0,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,fulham,wolverhampton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,hull-city,west-ham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,bristol-city,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,burslem-port-vale,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,bury,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,cardiff-city,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,clapton-orient,wolverhampton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,coventry-city,west-ham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,fulham,small-heath,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,hull-city,south-shields,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,bristol-city,wolverhampton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,burslem-port-vale,west-ham-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,bury,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,cardiff-city,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,fulham,coventry-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,hull-city,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,leeds-united,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,leicester-fosse,south-shields,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,nottingham-forest,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,notts-county,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,bury,blackpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,cardiff-city,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,clapton-orient,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,coventry-city,burslem-port-vale,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,fulham,south-shields,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,hull-city,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,leeds-united,stockport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,leicester-fosse,stoke,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,nottingham-forest,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,notts-county,wolverhampton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,bury,burslem-port-vale,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,cardiff-city,bristol-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,clapton-orient,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,coventry-city,blackpool,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,fulham,stoke,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,hull-city,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,leeds-united,south-shields,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,leicester-fosse,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,nottingham-forest,wolverhampton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,notts-county,west-ham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,clapton-orient,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,coventry-city,barnsley,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,fulham,bristol-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,hull-city,burslem-port-vale,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,leeds-united,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,leicester-fosse,cardiff-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,nottingham-forest,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,notts-county,south-shields,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,rotherham-county,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,sheffield-wednesday,stoke,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,clapton-orient,burslem-port-vale,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,coventry-city,bristol-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,fulham,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,hull-city,blackpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,leeds-united,cardiff-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,leicester-fosse,bury,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,nottingham-forest,south-shields,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,notts-county,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,rotherham-county,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,sheffield-wednesday,stockport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,clapton-orient,cardiff-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,coventry-city,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,fulham,blackpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,hull-city,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,leeds-united,bristol-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,leicester-fosse,burslem-port-vale,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,nottingham-forest,stoke,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,notts-county,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,rotherham-county,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,sheffield-wednesday,south-shields,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,fulham,burslem-port-vale,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,hull-city,bristol-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,leeds-united,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,leicester-fosse,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,nottingham-forest,bury,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,notts-county,cardiff-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,rotherham-county,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,sheffield-wednesday,coventry-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,fulham,bury,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,hull-city,cardiff-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,leeds-united,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,leicester-fosse,barnsley,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,nottingham-forest,bristol-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,notts-county,burslem-port-vale,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,rotherham-county,coventry-city,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,sheffield-wednesday,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,fulham,cardiff-city,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,hull-city,bury,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,leeds-united,burslem-port-vale,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,leicester-fosse,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,nottingham-forest,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,notts-county,blackpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,rotherham-county,south-shields,5,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,sheffield-wednesday,small-heath,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,stockport-county,clapton-orient,6,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,stoke,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,leeds-united,clapton-orient,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,leicester-fosse,coventry-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,nottingham-forest,blackpool,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,notts-county,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,rotherham-county,bristol-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,sheffield-wednesday,burslem-port-vale,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,small-heath,bury,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,south-shields,cardiff-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,stockport-county,fulham,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,stoke,hull-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,leeds-united,coventry-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,leicester-fosse,clapton-orient,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,nottingham-forest,burslem-port-vale,1,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,notts-county,bristol-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,rotherham-county,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,sheffield-wednesday,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,small-heath,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,south-shields,bury,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,stockport-county,hull-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,stoke,fulham,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"

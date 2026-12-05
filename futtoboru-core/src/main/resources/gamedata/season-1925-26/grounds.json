@@ -1,0 +1,577 @@
+[
+  {
+    "id": "as-valentigney-ground",
+    "name": "AS Valentigney ground",
+    "capacity": 3000,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1925-1926"
+    ],
+    "notes": "START-89: generated ground for as-valentigney 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "athletic-ground-aberdare",
+    "name": "Athletic Ground (Ynys), Aberdare",
+    "description": "Aberdare Athletic's ground in Aberdare, linked on the page to the Ynys area.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+    ],
+    "notes": "R-104: the page names it the Athletic Ground and does not call it Ynys Field; opening date and capacity not given. Aberdare Athletic (staged as `aberdare`) were Southern League Welsh section runners-up in 1920-21 and joined the Third Division South in 1921. R-105: only the page's statement that the club played at the Athletic Ground; no capacity or date for the ground itself. The 1911-12 Welsh Cup replay was at Ynys Field, Aberdare (a different ground). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1893,
+    "capacity": 10000
+  },
+  {
+    "id": "belle-vue-doncaster",
+    "name": "Belle Vue",
+    "description": "Belle Vue, home of doncaster-rovers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "notes": "R-760 (unverified): Doncaster Rovers (1922-2006) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1922,
+    "capacity": 10000
+  },
+  {
+    "id": "bologna-fc-1909-ground",
+    "name": "Bologna ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
+    ],
+    "notes": "START-89: generated ground for bologna-fc-1909 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "boston-town-ground",
+    "name": "Boston Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_Town_F.C."
+    ],
+    "notes": "START-89: generated ground for boston-town 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "chilton-colliery-recreation-ground",
+    "name": "Chilton Colliery Recreation ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for chilton-colliery-recreation 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "county-ground-northampton",
+    "name": "County Ground, Northampton",
+    "capacity": 6500,
+    "description": "Northampton Town's ground on Abington Avenue, shared with Northamptonshire County Cricket Club (the cricket ground dates from 1885; the county played first-class cricket there from 5 June 1905). The football side had only three stands because the cricket outfield took the fourth.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
+    ],
+    "notes": "R-76: football from 1897 to 1994 (last match 12 Oct 1994); capacity 6,500 on the page (a later figure); stands and record crowd not given. Coordinates 52.2481, -0.8711.",
+    "opened": 1897
+  },
+  {
+    "id": "county-ground-swindon",
+    "name": "County Ground",
+    "description": "County Ground, home of swindon-town (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "notes": "R-760 (unverified): \"home to Swindon Town Football Club since 1896\" Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1892,
+    "capacity": 10000
+  },
+  {
+    "id": "dean-court-bournemouth",
+    "name": "Dean Court",
+    "description": "Home of AFC Bournemouth since 1910, when the club was granted a long lease on the land.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+    ],
+    "notes": "R-329: capacity 12,357 (infobox); no opening year printed. Dorchester Town's ground used early in 2001-02 during redevelopment; no coordinates read.",
+    "capacity": 12357
+  },
+  {
+    "id": "eastville-stadium-bristol",
+    "name": "Eastville Stadium",
+    "description": "Bristol Rovers' ground from 1897, near a gas holder, nicknamed The Ville.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium",
+      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C."
+    ],
+    "notes": "R-63: the page lists the 1897 first appearance as its only date before 1901; the later record is 39,462 (1960). Coordinates 51.4725, -2.5635. Earlier grounds: Purdown, Three Acres, Schoolmasters Cricket Ground, Durdham Down, Ridgeway. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1897,
+    "capacity": 10000
+  },
+  {
+    "id": "elm-park-reading",
+    "name": "Elm Park",
+    "description": "Reading's purpose-built ground, opened 5 September 1896 with a game v A Roston Bourke's XI; home for 102 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "notes": "R-63: built after the club went professional in 1895; earlier grounds Reading Recreation Ground (to 1878), Reading Cricket Ground (1878-82), Coley Park (1882-89), Caversham Cricket Ground (1889-96). No capacity given; the Elm Park page was not reachable (404). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1896,
+    "capacity": 10000
+  },
+  {
+    "id": "fc-bern-ground",
+    "name": "FC Bern ground",
+    "capacity": 3000,
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1925/26"
+    ],
+    "notes": "START-89: generated ground for fc-bern 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "feethams",
+    "name": "Feethams",
+    "description": "Darlington's ground from 1883, earlier used by Darlington Cricket Club and for football from the 1860s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darlington_F.C.",
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "notes": "Capacity not given. R-23: football from 1883; Darlington Cricket Club owned the ground and the football club was its tenant (1883-2003); cricket began 1886. Infobox capacity 8,500 is modern; rent not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1883,
+    "ownedByClub": false,
+    "capacity": 10000
+  },
+  {
+    "id": "ferencvarosi-tc-ground",
+    "name": "FTC ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+    ],
+    "notes": "START-89: generated ground for ferencvarosi-tc 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "fk-austria-wien-ground",
+    "name": "Wiener Amateur-SV ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+    ],
+    "notes": "START-89: generated ground for fk-austria-wien 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "fratton-park",
+    "name": "Fratton Park",
+    "description": "Portsmouth's ground in Milton, built on about four and a half acres of market garden bought from the Goldsmith family in 1898; opened to the public 15 August 1899.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park",
+      "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+    ],
+    "notes": "R-63: December 1898 tenders for a 100-foot south stand (seven rows of seats) and a 240-foot north terrace; first match a friendly v Southampton 6 Sep 1899 (2-0, 4,141, gate 141 pounds 14s 9d); finished early 1900; a 1901 gale blew the roof off the south stand. Named after Fratton station, a mile west. No 1899 capacity given. Coordinates 50.7964, -1.0639. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1899,
+    "ownedByClub": true,
+    "capacity": 10000
+  },
+  {
+    "id": "goldstone-ground",
+    "name": "Goldstone Ground",
+    "description": "Hove ground on part of Goldstone Farm, Old Shoreham Road, opposite Hove Park (named for a rock in the park). Hove FC played the first recorded match there on 7 Sep 1901; Brighton & Hove Albion first played there 22 Feb 1902 and made it their permanent home the next season, sharing with Hove FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground",
+      "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C."
+    ],
+    "notes": "R-76: club used the Hove County Ground first (history page). No capacity or stands before 1910 on the page (18,203 at closure in 1997; record 36,747 on 27 Dec 1958). Lease or rent not stated. Coordinates 50.8381, -0.1741 (50 50 17 N, 0 10 27 W). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1902,
+    "capacity": 10000
+  },
+  {
+    "id": "grasshopper-club-zurich-ground",
+    "name": "Grasshoppers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+    ],
+    "notes": "START-89: generated ground for grasshopper-club-zurich 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gresty-road",
+    "name": "Gresty Road",
+    "description": "Gresty Road, home of crewe-alexandra (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "notes": "R-760 (unverified): Crewe Alexandra F.C. (1906-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1906,
+    "capacity": 10000
+  },
+  {
+    "id": "griffin-park",
+    "name": "Griffin Park",
+    "opened": 1904,
+    "capacity": 12300,
+    "ownedByClub": true,
+    "description": "Brentford's ground on Braemar Road, Brentford, used by the club 1904-2020.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+    ],
+    "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000)."
+  },
+  {
+    "id": "haig-avenue",
+    "name": "Haig Avenue",
+    "opened": 1905,
+    "description": "Southport's ground from the start of 1905-06, then known as Ash Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-104: the page gives no opening date or historical capacity (current 6,008). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "hertha-bsc-ground",
+    "name": "Hertha ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hertha_BSC"
+    ],
+    "notes": "START-89: generated ground for hertha-bsc 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "holiday-park-durham",
+    "name": "Holiday Park",
+    "description": "Holiday Park, home of durham-city (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-760 (unverified): \"relocated here [Holiday Park] in 1923\"; end year not printed before the next ground after the club was reformed Opened year not printed on the page read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "holker-street",
+    "name": "Holker Street",
+    "opened": 1909,
+    "description": "Barrow's ground in Barrow-in-Furness from 1909, on a former rubbish dump that had been home to Hindpool Athletic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "R-104: opening match a 5-2 win over Eccles Borough; no capacity on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "home-park-plymouth",
+    "name": "Home Park, Plymouth",
+    "description": "An oval bowl and cinder track in Plymouth used by Devonport Albion RFC (1893-94) and Plymouth rugby (1894-99) before the Argyle Athletic Club took the lease in 1901 (first event an athletics meeting, Whit Monday 1901); Clarence Spooner pushed for football. At the first competitive match (5 Sep 1903) it had one wooden grandstand for 2,000 and banking on the other three sides.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park",
+      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
+    ],
+    "notes": "R-76: first competitive football v Northampton Town 5 Sep 1903 (2-0, 4,438). Total capacity for the period not given; freehold bought only in Dec 2006. Coordinates 50.3881, -4.1508. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1901,
+    "ownedByClub": false,
+    "capacity": 10000
+  },
+  {
+    "id": "juventus-ground",
+    "name": "Juventus ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juventus_FC"
+    ],
+    "notes": "START-89: generated ground for juventus 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "kenilworth-road",
+    "name": "Kenilworth Road",
+    "opened": 1905,
+    "capacity": 12056,
+    "ownedByClub": false,
+    "description": "Luton Town's ground in Bury Park, Luton, Bedfordshire (1 Maple Road East), where the club has played since 1905.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear."
+  },
+  {
+    "id": "loftus-road",
+    "name": "Loftus Road",
+    "description": "Loftus Road, home of queens-park-rangers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "notes": "R-760 (unverified): Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1904,
+    "capacity": 10000
+  },
+  {
+    "id": "longa-ground",
+    "name": "LONGA ground",
+    "capacity": 3000,
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1925/26"
+    ],
+    "notes": "START-89: generated ground for longa 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "maine-road",
+    "name": "Maine Road",
+    "opened": 1923,
+    "description": "Manchester City's ground in Moss Side from 25 August 1923 (City 2-1 Sheffield United, 58,159), built for about 100,000 pounds in about 300 days to designs by Charles Swain with Sir Robert McAlpine as engineer-builder.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "notes": "R-106: replaced Hyde Road (no room to expand, main stand badly damaged by fire in 1920). Record 84,569 (FA Cup v Stoke City, 3 March 1934, the highest for an English club at its own ground); all-seated capacity 35,150 at closure in 2003. The 1923 capacity, rent and ownership are not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "olympique-de-marseille-ground",
+    "name": "OM ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+    ],
+    "notes": "START-89: generated ground for olympique-de-marseille 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "peel-park-accrington",
+    "name": "Peel Park",
+    "description": "Accrington Stanley's ground in the Football League years from 1921.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_Stanley_F.C."
+    ],
+    "notes": "R-104: named in the infobox as the ground; opening year, capacity and landlord not given on the page (Thorneyholme Road and the Crown Ground are listed as other club grounds, undated). Left for a new ground in 1970. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "penydarren-park",
+    "name": "Penydarren Park",
+    "opened": 1890,
+    "description": "Merthyr Town's ground throughout the club's life (1908-34): the former Penydarren House estate and Roman fort site, redeveloped in the 1890s with a cinder running track and a cycling track. A capacity of 20,000 is given for a 1947 betting licence (greyhound racing).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penydarren_Park",
+      "https://en.wikipedia.org/wiki/Merthyr_Town_F.C."
+    ],
+    "notes": "R-105: 'opened' is the 1890s redevelopment (no exact year on the page; 1890 is a lower-bound placeholder: the track was built 'in the 1890s'). Current Merthyr Town (re-formed) play here since 2011. Coordinates 51.7511 N 3.3778 W from the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "portland-park-ashington",
+    "name": "Portland Park",
+    "opened": 1909,
+    "description": "Ashington's ground, opened in 1909 as Station Road and renamed Portland Park in 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C."
+    ],
+    "notes": "R-104: record attendance 13,199 (1950); the page gives no 1920s capacity. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "prenton-park",
+    "name": "Prenton Park",
+    "opened": 1912,
+    "description": "Tranmere Rovers' ground in Birkenhead; the present stadium opened on 9 March 1912 with an 800-seat stand.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+    ],
+    "notes": "R-104: the club's earlier fields were Steeles Field and Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the 1912 opening is the present ground. Surrounded by open terraces and a paddock. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "priestfield-new-brompton",
+    "name": "Priestfield (Athletic Ground)",
+    "description": "New Brompton's ground, built in 1893 on land the founders bought with 1,500 one-pound shares; first matches 2 September 1893 (3d admission); later Gillingham's Priestfield Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "R-63: first called the Athletic Ground, Priestfield Road until 1947; a 500-seat stand contract and in 1899 a second stand on the Gordon Road side. Coordinates 51.3842, 0.5608. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1893,
+    "ownedByClub": true,
+    "capacity": 10000
+  },
+  {
+    "id": "sandheys-park",
+    "name": "Sandheys Park",
+    "opened": 1921,
+    "capacity": 20000,
+    "ownedByClub": true,
+    "description": "New Brighton A.F.C.'s ground on Rake Lane (between Osborne Avenue and Penkett Road), a 3.5-acre former school playing field bought by the club in 1921; used until the Second World War.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park",
+      "https://en.wikipedia.org/wiki/New_Brighton_A.F.C._(1921)"
+    ],
+    "notes": "R-106: capacity 20,000; record league attendance 15,173 (derby v Tranmere Rovers, the season after the first League match); last League match there 2 September 1939 (4-2 v Doncaster Rovers, 3,441); bomb damage in 1942 and post-war requisitioning by Wallasey Corporation for temporary housing ended its football use."
+  },
+  {
+    "id": "seedhill",
+    "name": "Seedhill",
+    "opened": 1889,
+    "description": "Nelson's football ground; the enclosure opened on 16 March 1889.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "R-104: the club played at the Seedhill Cricket Ground in 1882-84; a 2,000-capacity wooden stand was added in 1922; record 14,979 v Bradford City on 27 April 1929. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "selhurst-park",
+    "name": "Selhurst Park",
+    "opened": 1924,
+    "capacity": 25194,
+    "ownedByClub": true,
+    "description": "Crystal Palace's ground in Selhurst, London Borough of Croydon, designed by Archibald Leitch and built by Humphreys of Kensington.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+    ],
+    "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110)."
+  },
+  {
+    "id": "somerton-park",
+    "name": "Somerton Park",
+    "opened": 1912,
+    "description": "Newport County's ground from the club's start in 1912.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated. R-105: the page's opening date is only '1912' and the first match is not stated. Coordinates 51.5836 N 2.9651 W from the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "sparta-prague-ground",
+    "name": "Sparta Prague ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Sparta_Prague"
+    ],
+    "notes": "START-89: generated ground for sparta-prague 1925-26 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "spotland",
+    "name": "Spotland",
+    "opened": 1920,
+    "description": "Rochdale's ground, officially opened in 1920.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
+    ],
+    "notes": "R-104: the page says Spotland Stadium officially opened in 1920 and has been the home ground since; no capacity. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "springfield-park-wigan",
+    "name": "Springfield Park",
+    "description": "Wigan Borough's ground (later Wigan Athletic's).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "R-104: the page gives an approximate capacity of 30,000 and no opening date (the 1920s capacity is not stated; record 30,443 in the 1928-29 FA Cup, Sheffield Wednesday). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "st-james-park-exeter",
+    "name": "St James Park, Exeter",
+    "description": "Exeter United's former ground, taken over by Exeter City on the 1904 merger; first competitive match there 10 Sep 1904 (2-1 v 110th Battery RA, 600).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Exeter_City_F.C."
+    ],
+    "notes": "R-76: opening year, capacity and ownership not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "the-dell-southampton",
+    "name": "The Dell",
+    "description": "Southampton's ground on Milton Road, opened 3 September 1898 (4-1 v Brighton United); home until 2001. Fish merchant George Thomas bought the cleared site from the Didcot, Newbury and Southampton Railway and leased it to the club for three years at 250 pounds a year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "notes": "R-63: Thomas spent 7,500 to 9,000 pounds on the site and stands. Original layout (Southampton Observer): standing area on the north side for about 5,500, covered east and west stands seating about 4,000, bank on the south side for about 15,000, total about 24,500 (capacity field uses that). Hosted England 3-0 Ireland in 1900-01. Coordinates 50.9147, -1.4131.",
+    "opened": 1898,
+    "capacity": 24500,
+    "ownedByClub": false
+  },
+  {
+    "id": "the-den-1910",
+    "name": "The Den (Cold Blow Lane)",
+    "opened": 1910,
+    "description": "Millwall's ground from 1910 to 1993, replacing North Greenwich (1901-10).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den",
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "R-80: opened 1910 (day, first match, builder, landlord and capacity not on the page); last game 8 May 1993. Earlier Millwall grounds per the page: Glengall Road 1885-86, Lord Nelson Ground 1886-90, Athletic Grounds 1890-1901, North Greenwich 1901-10. Coordinates not read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "the-kursaal-southend",
+    "name": "The Kursaal",
+    "description": "The Kursaal, home of southend-united (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C."
+    ],
+    "notes": "R-760 (unverified): after the war Roots Hall was unusable so Southend moved to \"The Kursaal\"; moved from the Kursaal to the Southend Stadium in May 1934; no exact start year printed Opened year not printed on the page read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "the-nest-norwich",
+    "name": "The Nest, Rosary Road",
+    "description": "Norwich City's ground 1908-35, built in a disused quarry (often called a chalk pit) off Rosary Road. First match a friendly on 1 Sep 1908 (2-1 v Fulham, about 3,000); first competitive match 12 Sep 1908 (0-0 v Portsmouth). Gradually improved; 12,000-14,000 crowds were usual after 1920.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+    ],
+    "notes": "R-76: no capacity, rent or lease given. Record 25,037 v Sheffield Wednesday (FA Cup, 16 Feb 1935, lost 1-0); last match 4 May 1935 (2-2 v Swansea Town); then Carrow Road. Coordinates 52.6297, 1.3103. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1908,
+    "capacity": 10000
+  },
+  {
+    "id": "the-shay",
+    "name": "The Shay",
+    "description": "Halifax Town's ground from 1921, source of the 'Shaymen' nickname.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "R-104: the page says the club moved to The Shay in 1921; it does not give the opening date or earlier use. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "the-valley-charlton",
+    "name": "The Valley",
+    "opened": 1919,
+    "description": "Charlton Athletic's ground in a former chalk quarry, the Swamps; first match September 1919.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    ],
+    "notes": "R-104: work began after the First World War; the first match there was played in September 1919 and it has been home since, except the 1923-24 season at The Mount, Catford. No capacity on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "vetch-field",
+    "name": "Vetch Field",
+    "opened": 1912,
+    "ownedByClub": false,
+    "description": "Swansea Town's ground from the club's formation in 1912, home of the club until 2005.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated. R-105: capacity at opening not on the page (about 12,000 at closure, upwards of 30,000 at its peak; record 32,796, v Arsenal 17 Feb 1968). Coordinates 51.6164 N 3.9500 W from the page: not staged as a field. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "vicarage-road",
+    "name": "Vicarage Road",
+    "description": "Vicarage Road, home of watford (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "notes": "R-760 (unverified): Watford (1922-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1921,
+    "capacity": 10000
+  },
+  {
+    "id": "victoria-ground-hartlepool",
+    "name": "Victoria Ground (Victoria Park)",
+    "opened": 1886,
+    "description": "Hartlepools United's ground, bought in 1886 by West Hartlepool Rugby Club and named for Victoria's Jubilee; first football fixture 2 September 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-104: land bought by the rugby club in 1886 (the page says named for the Diamond Jubilee, which is 1897: not resolved); first Hartlepools United fixture 2 Sep 1908, a 6-0 win over a Newcastle United side. Capacity not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  }
+]

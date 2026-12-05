@@ -114,8 +114,8 @@ class Era25LawsTest {
 
     @Test
     void offsideNeedsTwoOpponentsFrom1925() {
-        RulesProfile three = on(1925, 8, 31);
-        RulesProfile two = on(1925, 9, 1);
+        RulesProfile three = on(1925, 8, 28); // PACK-25: in force from the 1925-26 opening day, Sat 29 August
+        RulesProfile two = on(1925, 8, 29);
         assertEquals(3, three.offsideOpponents());
         assertEquals(2, two.offsideOpponents());
         // home attacks east; the forward 20 m from goal, the ball behind him; the keeper and one back nearer the goal

@@ -483908,11 +483908,12 @@
     "id": "elliot-pilkington-1865",
     "firstName": "Elliot",
     "lastName": "Pilkington",
-    "born": "1865",
+    "born": "1890-04-02",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm"
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://en.wikipedia.org/wiki/Elliot_Pilkington"
     ],
     "notes": "R-554: placed at oldham-athletic in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -508257,11 +508258,12 @@
     "id": "reg-freeman-middlesbrough-1865",
     "firstName": "Reg",
     "lastName": "Freeman",
-    "born": "1865",
+    "born": "1893-12-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://en.wikipedia.org/wiki/Reg_Freeman"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at middlesbrough in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -508871,11 +508873,12 @@
     "id": "bob-turnbull-chelsea-1865",
     "firstName": "Bob",
     "lastName": "Turnbull",
-    "born": "1865",
+    "born": "1894-06-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Bob_Turnbull"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at chelsea in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -509192,11 +509195,12 @@
     "id": "teddy-ivill-oldham-athletic-1865",
     "firstName": "Teddy",
     "lastName": "Ivill",
-    "born": "1865",
+    "born": "1898-12-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Teddy_Ivill"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at oldham-athletic in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -509532,11 +509536,12 @@
     "id": "jack-townrow-clapton-orient-1865",
     "firstName": "Jack",
     "lastName": "Townrow",
-    "born": "1865",
+    "born": "1901-03-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/John_Townrow"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at clapton-orient in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510394,11 +510399,12 @@
     "id": "angus-meikle-portsmouth-1865",
     "firstName": "Angus",
     "lastName": "Meikle",
-    "born": "1865",
+    "born": "1900-02-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Angus_Meikle"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at portsmouth in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510709,11 +510715,12 @@
     "id": "ben-olney-derby-county-1865",
     "firstName": "Ben",
     "lastName": "Olney",
-    "born": "1865",
+    "born": "1899-03-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Ben_Olney"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at derby-county in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510757,11 +510764,12 @@
     "id": "harry-thoms-derby-county-1865",
     "firstName": "Harry",
     "lastName": "Thoms",
-    "born": "1865",
+    "born": "1896-11-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Harry_Thoms"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at derby-county in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510841,11 +510849,12 @@
     "id": "syd-plackett-derby-county-1865",
     "firstName": "Syd",
     "lastName": "Plackett",
-    "born": "1865",
+    "born": "1896-09-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Syd_Plackett"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at derby-county in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -511191,11 +511200,12 @@
     "id": "alf-strange-burslem-port-vale-1865",
     "firstName": "Alf",
     "lastName": "Strange",
-    "born": "1865",
+    "born": "1900-04-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Alfred_Strange"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at burslem-port-vale in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -511396,11 +511406,12 @@
     "id": "charlie-baines-barnsley-1865",
     "firstName": "Charlie",
     "lastName": "Baines",
-    "born": "1865",
+    "born": "1896-02-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Charlie_Baines"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at barnsley in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -511541,11 +511552,12 @@
     "id": "albert-legge-wolverhampton-wanderers-1865",
     "firstName": "Albert",
     "lastName": "Legge",
-    "born": "1865",
+    "born": "1903-02-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Albert_Legge"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at wolverhampton-wanderers in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -515188,11 +515200,12 @@
     "id": "arthur-bacon-1905",
     "firstName": "Arthur",
     "lastName": "Bacon",
-    "born": "1905-01-01",
+    "born": "1905-03-31",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://en.wikipedia.org/wiki/Arthur_Bacon"
     ],
     "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1905-01-01 from Wikidata; nationality unsourced: England used as the staged default."
   },
@@ -516209,11 +516222,12 @@
     "id": "billy-pease-northampton-town-1865",
     "firstName": "Billy",
     "lastName": "Pease",
-    "born": "1865",
+    "born": "1899-09-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Billy_Pease"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-576: full name as printed on a fetched page placing him at northampton-town in 1921-22; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Years at the club from the Wikipedia list page."
   },
@@ -516284,11 +516298,12 @@
     "id": "ernie-cockle-northampton-town-1865",
     "firstName": "Ernie",
     "lastName": "Cockle",
-    "born": "1865",
+    "born": "1896-09-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Ernie_Cockle"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -517910,11 +517925,12 @@
     "id": "steve-spargo-burnley-1865",
     "firstName": "Steve",
     "lastName": "Spargo",
-    "born": "1865",
+    "born": "1903-12-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://en.wikipedia.org/wiki/Stephen_Spargo"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at burnley in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518720,11 +518736,12 @@
     "id": "billy-probert-fulham-1865",
     "firstName": "Billy",
     "lastName": "Probert",
-    "born": "1865",
+    "born": "1893-01-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Billy_Probert"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at fulham in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518782,11 +518799,12 @@
     "id": "arthur-childs-darlington-1865",
     "firstName": "Arthur",
     "lastName": "Childs",
-    "born": "1865",
+    "born": "1904-04-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Arthur_Childs"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at darlington in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519114,11 +519132,12 @@
     "id": "albert-langford-swansea-town-1865",
     "firstName": "Albert",
     "lastName": "Langford",
-    "born": "1865",
+    "born": "1899-10-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Albert_Langford"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at swansea-town in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519126,11 +519145,12 @@
     "id": "wilf-milne-swansea-town-1865",
     "firstName": "Wilf",
     "lastName": "Milne",
-    "born": "1865",
+    "born": "1899-03-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Wilfred_Milne"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at swansea-town in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519226,11 +519246,12 @@
     "id": "billy-spencer-stoke-1865",
     "firstName": "Billy",
     "lastName": "Spencer",
-    "born": "1865",
+    "born": "1902-05-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Billy_Spencer"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at stoke in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -520344,11 +520365,12 @@
     "id": "johnnie-rankin-charlton-athletic-1865",
     "firstName": "Johnnie",
     "lastName": "Rankin",
-    "born": "1865",
+    "born": "1901-05-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players",
+      "https://en.wikipedia.org/wiki/Johnnie_Rankin"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at charlton-athletic in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -521338,12 +521360,13 @@
     "id": "frank-chipperfield-ashington-1865",
     "firstName": "Frank",
     "lastName": "Chipperfield",
-    "born": "1865",
+    "born": "1895-12-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5472",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5493"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5493",
+      "https://en.wikipedia.org/wiki/Frank_Chipperfield"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at ashington in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -523866,11 +523889,12 @@
     "id": "dick-burgess-queens-park-rangers-1865",
     "firstName": "Dick",
     "lastName": "Burgess",
-    "born": "1865",
+    "born": "1896-10-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Dick_Burgess"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },

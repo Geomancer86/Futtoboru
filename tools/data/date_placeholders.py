@@ -5,7 +5,7 @@
 The rule (PACK-92b, applied by hand in PACK-98): the earliest Saturday from 1 September to 30 April on which neither
 club has another dated League match, in file order (a match dated here counts for the next). A club with no free
 Saturday left takes the earliest free weekday (Monday-Friday) after the first Saturday instead. The row's source gains `date:PLACEHOLDER (...)` so the data says
-so (D30); rows are then sorted by day (stable). Reads and rewrites `docs/data/results_<season>[_first|_second].csv`; results are reference only (D17).
+so (D30); rows are then sorted by day (stable). Reads and rewrites `docs/data/results_<season>[_first|_second|_third|_third_north|_third_south].csv`; results are reference only (D17).
 """
 from __future__ import annotations
 
@@ -55,7 +55,7 @@ def place(rows: list, season: str, lane: str = "PACK-05") -> int:
 
 def run(season: str, lane: str = "PACK-05") -> int:
     total = 0
-    for suffix in ("", "_first", "_second"):
+    for suffix in ("", "_first", "_second", "_third", "_third_north", "_third_south"):  # PACK-25: Third Division
         path = DOCS / f"results_{season}{suffix}.csv"
         if not path.exists():
             continue

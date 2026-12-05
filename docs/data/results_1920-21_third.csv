@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,brentford,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,bristol-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,crystal-palace,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,new-brompton,3,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,norwich-city,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,queens-park-rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,reading,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,southend-united,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,swansea-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brentford,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,brentford,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,crystal-palace,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,northampton-town,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,portsmouth,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,reading,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,swindon-town,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,brighton-and-hove-albion,watford,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,crystal-palace,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,exeter-city,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,luton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,merthyr-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,newport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,northampton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,norwich-city,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,queens-park-rangers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,reading,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,southend-united,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,swansea-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,swindon-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,bristol-rovers,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,brentford,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,merthyr-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,millwall-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,new-brompton,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,newport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,northampton-town,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,portsmouth,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,southend-united,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,swansea-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,crystal-palace,watford,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,merthyr-town,3,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,millwall-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,new-brompton,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,northampton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,reading,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,swansea-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,exeter-city,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,bristol-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,merthyr-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,portsmouth,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,southampton,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,swansea-town,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,swindon-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,grimsby-town,watford,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,bristol-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,crystal-palace,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,merthyr-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,new-brompton,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,northampton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,norwich-city,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,reading,6,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,swindon-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,luton-town,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,brentford,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,brighton-and-hove-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,bristol-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,crystal-palace,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,exeter-city,7,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,new-brompton,6,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,newport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,northampton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,queens-park-rangers,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,swansea-town,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,swindon-town,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,merthyr-town,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,luton-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,new-brompton,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,northampton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,southend-united,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,swansea-town,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,swindon-town,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,millwall-athletic,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,brentford,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,luton-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,newport-county,1,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,northampton-town,2,5,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,queens-park-rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,new-brompton,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,brentford,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,brighton-and-hove-albion,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,bristol-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,merthyr-town,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,millwall-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,queens-park-rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,reading,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,newport-county,watford,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,brentford,6,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,bristol-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,crystal-palace,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,exeter-city,3,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,merthyr-town,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,newport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,queens-park-rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,swindon-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,northampton-town,watford,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,brighton-and-hove-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,bristol-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,millwall-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,new-brompton,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,newport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,northampton-town,3,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,queens-park-rangers,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,southend-united,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,swindon-town,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,norwich-city,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,brighton-and-hove-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,bristol-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,merthyr-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,newport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,northampton-town,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,swindon-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,plymouth-argyle,watford,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,brentford,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,brighton-and-hove-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,crystal-palace,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,new-brompton,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,newport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,reading,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,portsmouth,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,brighton-and-hove-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,bristol-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,crystal-palace,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,merthyr-town,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,newport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,northampton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,plymouth-argyle,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,queens-park-rangers,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,bristol-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,exeter-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,merthyr-town,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,new-brompton,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,newport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,northampton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,norwich-city,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,southampton,0,4,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,swansea-town,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,swindon-town,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,reading,watford,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,bristol-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,merthyr-town,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,new-brompton,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,newport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,northampton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,queens-park-rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,reading,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,swindon-town,4,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southampton,watford,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,brentford,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,crystal-palace,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,merthyr-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,northampton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,norwich-city,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,plymouth-argyle,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,swansea-town,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,swindon-town,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,southend-united,watford,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,bristol-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,crystal-palace,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,merthyr-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,newport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,norwich-city,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,plymouth-argyle,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,queens-park-rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,reading,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swansea-town,watford,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,bristol-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,crystal-palace,1,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,luton-town,9,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,merthyr-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,millwall-athletic,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,new-brompton,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,newport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,northampton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,norwich-city,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,portsmouth,5,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,southampton,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,swindon-town,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,bristol-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,merthyr-town,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,newport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,northampton-town,7,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,queens-park-rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,reading,1,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
-,watford,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-09-04,brentford,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,bristol-rovers,crystal-palace,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,exeter-city,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,luton-town,merthyr-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,millwall-athletic,new-brompton,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,newport-county,northampton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,norwich-city,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,portsmouth,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,reading,southampton,0,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,southend-united,swansea-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-04,swindon-town,watford,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,newport-county,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,northampton-town,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,norwich-city,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,plymouth-argyle,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,portsmouth,brighton-and-hove-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,queens-park-rangers,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,reading,bristol-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,southampton,crystal-palace,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,swindon-town,luton-town,9,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-06,watford,merthyr-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,newport-county,swindon-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,northampton-town,watford,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,norwich-city,luton-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,plymouth-argyle,merthyr-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,portsmouth,crystal-palace,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,queens-park-rangers,bristol-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,reading,brentford,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,southampton,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,southend-united,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-07,swansea-town,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,newport-county,watford,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,northampton-town,swindon-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,norwich-city,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,plymouth-argyle,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,portsmouth,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,queens-park-rangers,grimsby-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,reading,brighton-and-hove-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,southampton,brentford,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,southend-united,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-08,swansea-town,crystal-palace,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,norwich-city,new-brompton,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,plymouth-argyle,millwall-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,portsmouth,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,queens-park-rangers,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,reading,crystal-palace,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,southampton,bristol-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,southend-united,brentford,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,swansea-town,brighton-and-hove-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,swindon-town,merthyr-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-09,watford,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,portsmouth,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,queens-park-rangers,new-brompton,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,reading,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,southampton,merthyr-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,southend-united,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,swansea-town,brentford,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,swindon-town,bristol-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-10,watford,crystal-palace,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,brentford,bristol-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,brighton-and-hove-albion,crystal-palace,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,exeter-city,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,grimsby-town,merthyr-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,millwall-athletic,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,new-brompton,northampton-town,2,5,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,norwich-city,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,plymouth-argyle,queens-park-rangers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,reading,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,southampton,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-11,watford,swindon-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,portsmouth,new-brompton,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,queens-park-rangers,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,reading,merthyr-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,southampton,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,southend-united,crystal-palace,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,swansea-town,bristol-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,swindon-town,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-13,watford,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,portsmouth,swindon-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,queens-park-rangers,watford,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,reading,millwall-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,southampton,new-brompton,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,southend-united,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-14,swansea-town,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,portsmouth,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,queens-park-rangers,swindon-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,reading,new-brompton,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,southampton,millwall-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,southend-united,merthyr-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-15,swansea-town,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,reading,newport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,southampton,northampton-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,southend-united,norwich-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,swansea-town,plymouth-argyle,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,swindon-town,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-16,watford,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,reading,northampton-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,southampton,newport-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,southend-united,plymouth-argyle,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,swansea-town,norwich-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,swindon-town,crystal-palace,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-17,watford,bristol-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,brentford,crystal-palace,0,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,brighton-and-hove-albion,bristol-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,exeter-city,merthyr-town,3,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,grimsby-town,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,millwall-athletic,northampton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,new-brompton,newport-county,1,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,norwich-city,queens-park-rangers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,plymouth-argyle,portsmouth,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,reading,swansea-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-18,southampton,southend-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,reading,norwich-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,southampton,plymouth-argyle,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,southend-united,newport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,swansea-town,northampton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,swindon-town,exeter-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-20,watford,grimsby-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,reading,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,southampton,norwich-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,southend-united,northampton-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,swansea-town,newport-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,swindon-town,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-21,watford,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,reading,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,southampton,queens-park-rangers,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,swindon-town,millwall-athletic,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-22,watford,new-brompton,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,reading,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,southampton,portsmouth,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,swindon-town,new-brompton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-23,watford,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,southend-united,portsmouth,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,swansea-town,queens-park-rangers,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,swindon-town,newport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-24,watford,northampton-town,7,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,brentford,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,brighton-and-hove-albion,grimsby-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,bristol-rovers,luton-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,crystal-palace,merthyr-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,millwall-athletic,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,new-brompton,plymouth-argyle,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,newport-county,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,northampton-town,queens-park-rangers,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,reading,swindon-town,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,southampton,watford,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-25,swansea-town,southend-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,southend-united,queens-park-rangers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,swansea-town,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,swindon-town,northampton-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-27,watford,newport-county,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-28,swindon-town,norwich-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-28,watford,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-29,swindon-town,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-29,watford,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-30,swindon-town,portsmouth,5,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-09-30,watford,queens-park-rangers,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-01,swindon-town,queens-park-rangers,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-01,watford,portsmouth,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,brentford,grimsby-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,brighton-and-hove-albion,exeter-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,bristol-rovers,merthyr-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,crystal-palace,luton-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,millwall-athletic,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,new-brompton,norwich-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,newport-county,queens-park-rangers,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,northampton-town,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,reading,watford,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-02,southampton,swindon-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,brentford,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,brighton-and-hove-albion,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,bristol-rovers,exeter-city,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,crystal-palace,grimsby-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,millwall-athletic,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,new-brompton,queens-park-rangers,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,newport-county,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,northampton-town,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,southampton,reading,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,southend-united,swindon-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-09,swansea-town,watford,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,brentford,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,brighton-and-hove-albion,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,bristol-rovers,grimsby-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,crystal-palace,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,millwall-athletic,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,new-brompton,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,newport-county,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,northampton-town,norwich-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,southend-united,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-16,swansea-town,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,brentford,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,brighton-and-hove-albion,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,bristol-rovers,newport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,crystal-palace,northampton-town,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,exeter-city,norwich-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,grimsby-town,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,luton-town,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,merthyr-town,queens-park-rangers,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,southend-united,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-23,swansea-town,reading,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,brentford,new-brompton,3,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,brighton-and-hove-albion,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,bristol-rovers,northampton-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,crystal-palace,newport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,exeter-city,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,grimsby-town,norwich-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,luton-town,queens-park-rangers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,merthyr-town,portsmouth,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,southend-united,watford,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-10-30,swansea-town,swindon-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,brentford,newport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,brighton-and-hove-albion,northampton-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,bristol-rovers,millwall-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,crystal-palace,new-brompton,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,exeter-city,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,grimsby-town,queens-park-rangers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,luton-town,norwich-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,merthyr-town,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,swindon-town,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-06,watford,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,brentford,northampton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,brighton-and-hove-albion,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,bristol-rovers,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,crystal-palace,millwall-athletic,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,exeter-city,queens-park-rangers,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,grimsby-town,portsmouth,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,luton-town,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,merthyr-town,norwich-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,swindon-town,southampton,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-13,watford,reading,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,brentford,norwich-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,brighton-and-hove-albion,plymouth-argyle,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,bristol-rovers,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,crystal-palace,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,exeter-city,millwall-athletic,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,grimsby-town,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,luton-town,newport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,merthyr-town,northampton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,swindon-town,southend-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-20,watford,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,brentford,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,brighton-and-hove-albion,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,bristol-rovers,queens-park-rangers,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,crystal-palace,portsmouth,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,exeter-city,new-brompton,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,grimsby-town,millwall-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,luton-town,northampton-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,merthyr-town,newport-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,swindon-town,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-11-27,watford,southend-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,brentford,portsmouth,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,brighton-and-hove-albion,queens-park-rangers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,bristol-rovers,norwich-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,crystal-palace,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,exeter-city,newport-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,grimsby-town,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,luton-town,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-04,merthyr-town,new-brompton,6,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,brentford,queens-park-rangers,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,brighton-and-hove-albion,portsmouth,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,bristol-rovers,plymouth-argyle,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,crystal-palace,norwich-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,exeter-city,northampton-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,grimsby-town,newport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,luton-town,new-brompton,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-11,merthyr-town,millwall-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,brentford,reading,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,brighton-and-hove-albion,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,bristol-rovers,southend-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,crystal-palace,swansea-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,exeter-city,swindon-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,grimsby-town,watford,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,merthyr-town,luton-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,new-brompton,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,northampton-town,newport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,plymouth-argyle,norwich-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-18,queens-park-rangers,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,brentford,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,brighton-and-hove-albion,reading,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,bristol-rovers,swansea-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,crystal-palace,southend-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,exeter-city,watford,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,grimsby-town,swindon-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,millwall-athletic,luton-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,new-brompton,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,norwich-city,newport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1920-12-25,plymouth-argyle,northampton-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,brentford,southend-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,brighton-and-hove-albion,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,bristol-rovers,reading,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,crystal-palace,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,grimsby-town,exeter-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,luton-town,swindon-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,merthyr-town,watford,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,newport-county,millwall-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,northampton-town,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,portsmouth,norwich-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-01,queens-park-rangers,plymouth-argyle,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,brentford,swansea-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,brighton-and-hove-albion,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,bristol-rovers,southampton,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,crystal-palace,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,luton-town,exeter-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,merthyr-town,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,millwall-athletic,swindon-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,new-brompton,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,norwich-city,northampton-town,3,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-08,plymouth-argyle,newport-county,5,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,brentford,swindon-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,brighton-and-hove-albion,watford,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,crystal-palace,bristol-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,exeter-city,reading,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,grimsby-town,southampton,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,luton-town,southend-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,merthyr-town,swansea-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,newport-county,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,northampton-town,millwall-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,portsmouth,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-15,queens-park-rangers,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,brentford,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,brighton-and-hove-albion,swindon-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,exeter-city,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,grimsby-town,crystal-palace,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,luton-town,reading,6,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,merthyr-town,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,millwall-athletic,southend-united,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,new-brompton,swansea-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,portsmouth,newport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-22,queens-park-rangers,northampton-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,brighton-and-hove-albion,brentford,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,bristol-rovers,swindon-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,crystal-palace,watford,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,exeter-city,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,grimsby-town,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,luton-town,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,merthyr-town,southend-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,norwich-city,millwall-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,plymouth-argyle,new-brompton,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,portsmouth,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-01-29,queens-park-rangers,newport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,bristol-rovers,brentford,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,crystal-palace,brighton-and-hove-albion,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,exeter-city,southend-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,grimsby-town,swansea-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,luton-town,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,merthyr-town,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,millwall-athletic,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-05,new-brompton,swindon-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,bristol-rovers,brighton-and-hove-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,crystal-palace,brentford,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,exeter-city,swansea-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,grimsby-town,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,luton-town,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,merthyr-town,swindon-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,millwall-athletic,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-12,new-brompton,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,bristol-rovers,watford,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,crystal-palace,swindon-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,exeter-city,brentford,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,grimsby-town,brighton-and-hove-albion,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,millwall-athletic,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,new-brompton,luton-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,newport-county,reading,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,northampton-town,southampton,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,norwich-city,southend-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-19,plymouth-argyle,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,exeter-city,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,grimsby-town,brentford,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,luton-town,bristol-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,merthyr-town,crystal-palace,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,millwall-athletic,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,new-brompton,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,newport-county,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,northampton-town,swansea-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,norwich-city,swindon-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-02-26,plymouth-argyle,watford,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,exeter-city,crystal-palace,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,grimsby-town,bristol-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,luton-town,brentford,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,merthyr-town,brighton-and-hove-albion,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,millwall-athletic,swansea-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,new-brompton,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,newport-county,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,northampton-town,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,norwich-city,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-05,plymouth-argyle,swindon-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,luton-town,brighton-and-hove-albion,3,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,merthyr-town,brentford,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,millwall-athletic,bristol-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,new-brompton,crystal-palace,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,newport-county,exeter-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,northampton-town,grimsby-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,norwich-city,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,plymouth-argyle,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,portsmouth,southend-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-12,queens-park-rangers,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,luton-town,crystal-palace,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,merthyr-town,bristol-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,millwall-athletic,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,new-brompton,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,newport-county,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,northampton-town,exeter-city,3,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,norwich-city,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,plymouth-argyle,reading,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,portsmouth,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-19,queens-park-rangers,southend-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,luton-town,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,merthyr-town,exeter-city,7,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,millwall-athletic,brighton-and-hove-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,new-brompton,brentford,1,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,newport-county,bristol-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,northampton-town,crystal-palace,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,norwich-city,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,plymouth-argyle,southend-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,portsmouth,reading,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-03-26,queens-park-rangers,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,millwall-athletic,crystal-palace,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,new-brompton,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,newport-county,brentford,3,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,northampton-town,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,norwich-city,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,plymouth-argyle,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,portsmouth,luton-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-02,queens-park-rangers,merthyr-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,millwall-athletic,exeter-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,new-brompton,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,newport-county,brighton-and-hove-albion,0,4,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,northampton-town,brentford,6,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,norwich-city,bristol-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,plymouth-argyle,crystal-palace,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,portsmouth,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-09,queens-park-rangers,luton-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,millwall-athletic,grimsby-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,new-brompton,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,newport-county,crystal-palace,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,northampton-town,bristol-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,norwich-city,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,plymouth-argyle,brighton-and-hove-albion,5,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,portsmouth,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,queens-park-rangers,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,southend-united,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-16,swansea-town,merthyr-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,newport-county,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,northampton-town,merthyr-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,norwich-city,brighton-and-hove-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,plymouth-argyle,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,portsmouth,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,queens-park-rangers,crystal-palace,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,reading,exeter-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,southampton,grimsby-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,southend-united,millwall-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-23,swansea-town,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,newport-county,merthyr-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,northampton-town,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,norwich-city,crystal-palace,0,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,plymouth-argyle,bristol-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,portsmouth,brentford,0,2,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,queens-park-rangers,brighton-and-hove-albion,4,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,reading,grimsby-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,southampton,exeter-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,southend-united,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-04-30,swansea-town,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"

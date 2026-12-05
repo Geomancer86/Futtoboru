@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,barnsley,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,darlington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,oldham-athletic,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,south-shields,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barnsley,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,darlington,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,middlesbrough,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,southampton,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackpool,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,barnsley,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,chelsea,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,clapton-orient,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,darlington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,sheffield-wednesday,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,southampton,0,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,swansea-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-city,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,chelsea,0,6,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,clapton-orient,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,darlington,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,sheffield-wednesday,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,south-shields,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burslem-port-vale,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,blackpool,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,clapton-orient,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,darlington,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,hull-city,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,preston-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,stockport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,swansea-town,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chelsea,wolverhampton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,bradford-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,burslem-port-vale,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,darlington,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,oldham-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,south-shields,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,southampton,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,clapton-orient,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,bradford-city,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,clapton-orient,6,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,portsmouth,7,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,south-shields,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,southampton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,stockport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,swansea-town,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,darlington,wolverhampton-wanderers,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,blackpool,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,chelsea,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,darlington,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,fulham,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,portsmouth,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,south-shields,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,southampton,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,stoke,7,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,swansea-town,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,derby-county,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,chelsea,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,darlington,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,portsmouth,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,south-shields,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,swansea-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,fulham,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,bradford-city,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,darlington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,oldham-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,south-shields,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,southampton,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,swansea-town,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hull-city,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,barnsley,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,bradford-city,2,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,clapton-orient,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,darlington,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,hull-city,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,south-shields,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,southampton,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,swansea-town,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,middlesbrough,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,barnsley,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,chelsea,1,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,darlington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,hull-city,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,south-shields,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,swansea-town,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nottingham-forest,wolverhampton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,darlington,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,nottingham-forest,8,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,preston-north-end,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,south-shields,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,stoke,7,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,oldham-athletic,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,bradford-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,darlington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,middlesbrough,1,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,oldham-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,preston-north-end,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,south-shields,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,portsmouth,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,barnsley,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,blackpool,6,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,bradford-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,clapton-orient,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,darlington,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,hull-city,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,sheffield-wednesday,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,south-shields,0,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,southampton,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,stockport-county,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,swansea-town,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,preston-north-end,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,burslem-port-vale,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,darlington,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,derby-county,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,oldham-athletic,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,portsmouth,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,southampton,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,stockport-county,6,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,swansea-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-wednesday,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,blackpool,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,bradford-city,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,burslem-port-vale,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,darlington,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,fulham,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,hull-city,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,portsmouth,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,stockport-county,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,stoke,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,swansea-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,south-shields,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,bradford-city,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,burslem-port-vale,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,darlington,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,south-shields,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,swansea-town,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southampton,wolverhampton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,blackpool,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,darlington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,portsmouth,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,south-shields,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,swansea-town,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stockport-county,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,burslem-port-vale,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,darlington,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,fulham,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,preston-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,south-shields,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,stoke,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,blackpool,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,darlington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,fulham,6,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,oldham-athletic,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,south-shields,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,southampton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,swansea-town,wolverhampton-wanderers,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,barnsley,7,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,darlington,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,south-shields,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,southampton,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,stockport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,stoke,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wolverhampton-wanderers,swansea-town,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-05,barnsley,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,bradford-city,burslem-port-vale,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,chelsea,clapton-orient,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,darlington,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,fulham,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,middlesbrough,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,oldham-athletic,portsmouth,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,preston-north-end,sheffield-wednesday,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,south-shields,southampton,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,stockport-county,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,swansea-town,wolverhampton-wanderers,2,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,middlesbrough,derby-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,nottingham-forest,darlington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,oldham-athletic,burslem-port-vale,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,portsmouth,bradford-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,preston-north-end,barnsley,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,sheffield-wednesday,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,south-shields,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,southampton,chelsea,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,stockport-county,hull-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,stoke,fulham,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,middlesbrough,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,nottingham-forest,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,oldham-athletic,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,portsmouth,chelsea,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,preston-north-end,blackpool,6,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,sheffield-wednesday,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,south-shields,bradford-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,southampton,burslem-port-vale,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,swansea-town,darlington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,wolverhampton-wanderers,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,middlesbrough,swansea-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,nottingham-forest,wolverhampton-wanderers,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,oldham-athletic,darlington,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,portsmouth,derby-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,preston-north-end,burslem-port-vale,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,sheffield-wednesday,bradford-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,south-shields,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,southampton,blackpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,stockport-county,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,stoke,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,middlesbrough,wolverhampton-wanderers,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,nottingham-forest,swansea-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,oldham-athletic,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,portsmouth,darlington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,preston-north-end,chelsea,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,sheffield-wednesday,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,south-shields,blackpool,3,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,southampton,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,stockport-county,bradford-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,stoke,burslem-port-vale,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,oldham-athletic,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,portsmouth,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,preston-north-end,clapton-orient,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,sheffield-wednesday,chelsea,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,south-shields,burslem-port-vale,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,southampton,bradford-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,stockport-county,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,stoke,blackpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,swansea-town,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,wolverhampton-wanderers,darlington,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,barnsley,bradford-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,blackpool,burslem-port-vale,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,chelsea,darlington,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,clapton-orient,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,fulham,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,hull-city,nottingham-forest,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,oldham-athletic,preston-north-end,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,portsmouth,sheffield-wednesday,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,south-shields,stockport-county,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,southampton,stoke,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,wolverhampton-wanderers,swansea-town,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,preston-north-end,fulham,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,sheffield-wednesday,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,south-shields,darlington,2,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,southampton,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,stockport-county,blackpool,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,stoke,barnsley,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,swansea-town,bradford-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,wolverhampton-wanderers,burslem-port-vale,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,preston-north-end,hull-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,sheffield-wednesday,fulham,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,south-shields,derby-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,southampton,darlington,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,stockport-county,burslem-port-vale,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,stoke,bradford-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,swansea-town,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,wolverhampton-wanderers,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,preston-north-end,swansea-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,sheffield-wednesday,wolverhampton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,south-shields,fulham,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,southampton,hull-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,stockport-county,clapton-orient,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,stoke,chelsea,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,preston-north-end,wolverhampton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,sheffield-wednesday,swansea-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,south-shields,hull-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,southampton,fulham,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,stockport-county,derby-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,stoke,darlington,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,south-shields,middlesbrough,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,southampton,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,stockport-county,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,stoke,portsmouth,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,swansea-town,blackpool,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,wolverhampton-wanderers,barnsley,7,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,barnsley,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,blackpool,bradford-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,chelsea,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,clapton-orient,darlington,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,fulham,nottingham-forest,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,hull-city,middlesbrough,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,oldham-athletic,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,portsmouth,preston-north-end,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,south-shields,stoke,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,southampton,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,south-shields,nottingham-forest,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,southampton,middlesbrough,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,stockport-county,portsmouth,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,stoke,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,swansea-town,burslem-port-vale,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,wolverhampton-wanderers,bradford-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,south-shields,oldham-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,southampton,portsmouth,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,stockport-county,middlesbrough,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,stoke,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,swansea-town,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,wolverhampton-wanderers,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,south-shields,portsmouth,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,southampton,oldham-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,stockport-county,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,stoke,middlesbrough,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,swansea-town,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,wolverhampton-wanderers,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,south-shields,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,southampton,sheffield-wednesday,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,swansea-town,fulham,6,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,wolverhampton-wanderers,hull-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,south-shields,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,southampton,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,swansea-town,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,wolverhampton-wanderers,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,barnsley,chelsea,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,blackpool,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,bradford-city,darlington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,burslem-port-vale,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,fulham,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,hull-city,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,middlesbrough,preston-north-end,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,nottingham-forest,sheffield-wednesday,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,south-shields,swansea-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,southampton,wolverhampton-wanderers,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,stoke,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,stockport-county,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,stoke,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,swansea-town,middlesbrough,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,wolverhampton-wanderers,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,stockport-county,sheffield-wednesday,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,stoke,preston-north-end,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,swansea-town,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,wolverhampton-wanderers,middlesbrough,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-30,swansea-town,oldham-athletic,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-30,wolverhampton-wanderers,portsmouth,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-01,swansea-town,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-01,wolverhampton-wanderers,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-02,swansea-town,preston-north-end,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-02,wolverhampton-wanderers,sheffield-wednesday,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,barnsley,clapton-orient,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,blackpool,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,bradford-city,derby-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,burslem-port-vale,darlington,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,fulham,portsmouth,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,hull-city,oldham-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,middlesbrough,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,nottingham-forest,preston-north-end,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,south-shields,wolverhampton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,southampton,swansea-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-05,swansea-town,sheffield-wednesday,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-05,wolverhampton-wanderers,preston-north-end,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,barnsley,darlington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,blackpool,derby-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,bradford-city,chelsea,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,burslem-port-vale,clapton-orient,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,fulham,preston-north-end,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,hull-city,sheffield-wednesday,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,middlesbrough,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,nottingham-forest,portsmouth,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,southampton,south-shields,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,stockport-county,swansea-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,stoke,wolverhampton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,barnsley,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,blackpool,darlington,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,bradford-city,clapton-orient,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,burslem-port-vale,chelsea,0,6,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,fulham,sheffield-wednesday,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,hull-city,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,middlesbrough,portsmouth,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,nottingham-forest,oldham-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,stockport-county,south-shields,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,stoke,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,barnsley,fulham,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,blackpool,hull-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,bradford-city,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,burslem-port-vale,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,chelsea,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,clapton-orient,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,darlington,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,derby-county,sheffield-wednesday,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,stockport-county,southampton,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,stoke,south-shields,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,barnsley,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,blackpool,fulham,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,bradford-city,nottingham-forest,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,burslem-port-vale,middlesbrough,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,chelsea,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,clapton-orient,oldham-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,darlington,sheffield-wednesday,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,derby-county,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,stockport-county,wolverhampton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,stoke,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,barnsley,middlesbrough,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,blackpool,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,bradford-city,fulham,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,burslem-port-vale,hull-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,chelsea,preston-north-end,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,clapton-orient,sheffield-wednesday,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,darlington,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,derby-county,portsmouth,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,swansea-town,south-shields,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,wolverhampton-wanderers,southampton,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,barnsley,nottingham-forest,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,blackpool,middlesbrough,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,bradford-city,hull-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,burslem-port-vale,fulham,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,chelsea,sheffield-wednesday,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,clapton-orient,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,darlington,portsmouth,7,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,derby-county,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,swansea-town,southampton,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,wolverhampton-wanderers,south-shields,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,barnsley,oldham-athletic,3,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,blackpool,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,bradford-city,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,burslem-port-vale,sheffield-wednesday,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,chelsea,fulham,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,clapton-orient,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,darlington,middlesbrough,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,derby-county,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,swansea-town,stockport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,wolverhampton-wanderers,stoke,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,barnsley,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,blackpool,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,bradford-city,sheffield-wednesday,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,burslem-port-vale,preston-north-end,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,chelsea,hull-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,clapton-orient,fulham,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,darlington,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,derby-county,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,swansea-town,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,wolverhampton-wanderers,stockport-county,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,barnsley,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,blackpool,sheffield-wednesday,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,bradford-city,oldham-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,burslem-port-vale,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,chelsea,middlesbrough,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,clapton-orient,nottingham-forest,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,darlington,fulham,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,derby-county,hull-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,barnsley,sheffield-wednesday,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,blackpool,preston-north-end,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,bradford-city,portsmouth,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,burslem-port-vale,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,chelsea,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,clapton-orient,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,darlington,hull-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,derby-county,fulham,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,barnsley,south-shields,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,blackpool,southampton,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,bradford-city,stockport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,burslem-port-vale,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,chelsea,swansea-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,clapton-orient,wolverhampton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,derby-county,darlington,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,hull-city,fulham,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,nottingham-forest,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,portsmouth,oldham-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,sheffield-wednesday,preston-north-end,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,barnsley,southampton,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,blackpool,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,bradford-city,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,burslem-port-vale,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,chelsea,wolverhampton-wanderers,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,clapton-orient,swansea-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,fulham,darlington,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,hull-city,derby-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,oldham-athletic,middlesbrough,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,portsmouth,nottingham-forest,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,barnsley,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,blackpool,stoke,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,bradford-city,south-shields,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,burslem-port-vale,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,clapton-orient,chelsea,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,darlington,swansea-town,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,derby-county,wolverhampton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,middlesbrough,fulham,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,nottingham-forest,hull-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,preston-north-end,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,sheffield-wednesday,portsmouth,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,barnsley,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,blackpool,stockport-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,bradford-city,southampton,0,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,burslem-port-vale,south-shields,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,darlington,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,derby-county,clapton-orient,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,fulham,swansea-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,hull-city,wolverhampton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,oldham-athletic,nottingham-forest,8,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,portsmouth,middlesbrough,1,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,barnsley,swansea-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,blackpool,wolverhampton-wanderers,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,burslem-port-vale,bradford-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,chelsea,south-shields,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,clapton-orient,southampton,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,darlington,stockport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,derby-county,stoke,7,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,middlesbrough,hull-city,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,nottingham-forest,fulham,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,preston-north-end,portsmouth,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,sheffield-wednesday,oldham-athletic,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,barnsley,wolverhampton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,blackpool,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,chelsea,bradford-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,clapton-orient,burslem-port-vale,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,darlington,south-shields,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,derby-county,southampton,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,fulham,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,hull-city,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,preston-north-end,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,sheffield-wednesday,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,blackpool,barnsley,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,bradford-city,swansea-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,burslem-port-vale,wolverhampton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,chelsea,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,clapton-orient,south-shields,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,darlington,stoke,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,derby-county,stockport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,oldham-athletic,fulham,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,portsmouth,hull-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,preston-north-end,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,sheffield-wednesday,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,bradford-city,barnsley,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,burslem-port-vale,blackpool,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,chelsea,stockport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,clapton-orient,stoke,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,darlington,southampton,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,derby-county,south-shields,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,fulham,wolverhampton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,hull-city,swansea-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,bradford-city,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,burslem-port-vale,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,chelsea,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,clapton-orient,stockport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,darlington,wolverhampton-wanderers,3,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,derby-county,swansea-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,fulham,south-shields,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,hull-city,southampton,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,bradford-city,wolverhampton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,burslem-port-vale,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,chelsea,barnsley,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,clapton-orient,blackpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,fulham,derby-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,hull-city,darlington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,middlesbrough,south-shields,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,nottingham-forest,southampton,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,oldham-athletic,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,portsmouth,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,chelsea,blackpool,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,clapton-orient,barnsley,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,darlington,bradford-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,derby-county,burslem-port-vale,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,fulham,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,hull-city,south-shields,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,middlesbrough,stockport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,nottingham-forest,stoke,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,oldham-athletic,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,portsmouth,wolverhampton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,chelsea,burslem-port-vale,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,clapton-orient,bradford-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,darlington,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,derby-county,blackpool,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,fulham,stoke,2,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,hull-city,stockport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,middlesbrough,southampton,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,nottingham-forest,south-shields,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,oldham-athletic,wolverhampton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,portsmouth,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,darlington,blackpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,derby-county,barnsley,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,fulham,bradford-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,hull-city,burslem-port-vale,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,middlesbrough,chelsea,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,nottingham-forest,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,oldham-athletic,south-shields,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,portsmouth,southampton,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,preston-north-end,stockport-county,5,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,sheffield-wednesday,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,darlington,burslem-port-vale,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,derby-county,bradford-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,fulham,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,hull-city,blackpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,middlesbrough,clapton-orient,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,nottingham-forest,chelsea,1,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,oldham-athletic,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,portsmouth,south-shields,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,preston-north-end,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,sheffield-wednesday,stockport-county,6,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,darlington,clapton-orient,6,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,derby-county,chelsea,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,fulham,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,hull-city,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,middlesbrough,bradford-city,2,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,nottingham-forest,burslem-port-vale,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,oldham-athletic,stoke,7,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,portsmouth,stockport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,preston-north-end,south-shields,0,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,sheffield-wednesday,southampton,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,fulham,burslem-port-vale,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,hull-city,bradford-city,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,middlesbrough,barnsley,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,nottingham-forest,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,oldham-athletic,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,portsmouth,clapton-orient,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,preston-north-end,darlington,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,sheffield-wednesday,derby-county,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,fulham,chelsea,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,hull-city,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,middlesbrough,blackpool,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,nottingham-forest,barnsley,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,oldham-athletic,bradford-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,portsmouth,burslem-port-vale,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,preston-north-end,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,sheffield-wednesday,darlington,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,fulham,clapton-orient,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,hull-city,chelsea,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,middlesbrough,burslem-port-vale,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,nottingham-forest,bradford-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,oldham-athletic,barnsley,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,portsmouth,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,preston-north-end,southampton,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,sheffield-wednesday,south-shields,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,stockport-county,darlington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,stoke,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,middlesbrough,darlington,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,nottingham-forest,derby-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,oldham-athletic,blackpool,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,portsmouth,barnsley,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,preston-north-end,bradford-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,sheffield-wednesday,burslem-port-vale,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,south-shields,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,southampton,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,stockport-county,fulham,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,stoke,hull-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"

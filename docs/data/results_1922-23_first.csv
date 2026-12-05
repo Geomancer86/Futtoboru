@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,royal-arsenal,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,tottenham-hotspur,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,royal-arsenal,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,cardiff-city,1,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,stoke,6,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,aston-villa,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,oldham-athletic,2,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,small-heath,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,royal-arsenal,0,5,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,everton,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,stoke,1,5,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,blackburn-rovers,west-bromwich-albion,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,tottenham-hotspur,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,bolton-wanderers,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,cardiff-city,1,5,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,nottingham-forest,8,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,sheffield-united,1,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,burnley,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,blackburn-rovers,5,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,chelsea,6,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,newcastle-united,5,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,tottenham-hotspur,2,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,cardiff-city,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,oldham-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,chelsea,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,everton,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,aston-villa,3,5,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,cardiff-city,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,huddersfield-town,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,royal-arsenal,5,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,everton,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,preston-north-end,5,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,sunderland,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,liverpool,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,cardiff-city,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,oldham-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,ardwick,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,burnley,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,cardiff-city,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,everton,2,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,middlesbrough,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,newcastle-united,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,chelsea,0,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,nottingham-forest,west-bromwich-albion,0,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,tottenham-hotspur,0,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,oldham-athletic,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,cardiff-city,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,oldham-athletic,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,preston-north-end,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,small-heath,7,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sheffield-united,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,preston-north-end,4,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,stoke,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,royal-arsenal,3,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,small-heath,5,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,blackburn-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,bolton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,sheffield-united,3,5,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,sunderland,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,liverpool,2,4,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,tottenham-hotspur,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,royal-arsenal,7,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,cardiff-city,3,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
-,west-bromwich-albion,tottenham-hotspur,5,1,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-09-02,royal-arsenal,aston-villa,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,small-heath,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,bolton-wanderers,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,cardiff-city,chelsea,6,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,everton,huddersfield-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,liverpool,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,middlesbrough,newcastle-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,nottingham-forest,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,preston-north-end,sheffield-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,stoke,sunderland,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-02,tottenham-hotspur,west-bromwich-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,liverpool,sunderland,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,ardwick,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,middlesbrough,burnley,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,newcastle-united,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,nottingham-forest,aston-villa,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,oldham-athletic,royal-arsenal,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,preston-north-end,small-heath,2,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,sheffield-united,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,tottenham-hotspur,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-04,west-bromwich-albion,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,liverpool,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,ardwick,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,middlesbrough,cardiff-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,newcastle-united,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,nottingham-forest,blackburn-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,oldham-athletic,small-heath,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,preston-north-end,royal-arsenal,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,sheffield-united,aston-villa,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,stoke,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-05,sunderland,burnley,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,liverpool,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,ardwick,tottenham-hotspur,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,middlesbrough,chelsea,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,newcastle-united,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,nottingham-forest,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,oldham-athletic,burnley,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,preston-north-end,aston-villa,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,sheffield-united,royal-arsenal,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,stoke,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-06,sunderland,blackburn-rovers,4,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,middlesbrough,huddersfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,newcastle-united,everton,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,nottingham-forest,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,oldham-athletic,bolton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,preston-north-end,blackburn-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,sheffield-united,small-heath,7,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,stoke,royal-arsenal,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,sunderland,aston-villa,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,tottenham-hotspur,chelsea,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-07,west-bromwich-albion,cardiff-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,nottingham-forest,everton,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,oldham-athletic,huddersfield-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,preston-north-end,cardiff-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,sheffield-united,chelsea,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,stoke,aston-villa,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,sunderland,royal-arsenal,3,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,tottenham-hotspur,small-heath,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-08,west-bromwich-albion,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,royal-arsenal,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,aston-villa,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,bolton-wanderers,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,burnley,chelsea,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,everton,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,huddersfield-town,ardwick,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,middlesbrough,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,newcastle-united,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,preston-north-end,stoke,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,sheffield-united,sunderland,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-09,west-bromwich-albion,tottenham-hotspur,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,nottingham-forest,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,oldham-athletic,everton,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,preston-north-end,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,sheffield-united,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,stoke,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,sunderland,small-heath,5,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,tottenham-hotspur,royal-arsenal,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-11,west-bromwich-albion,aston-villa,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,nottingham-forest,tottenham-hotspur,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,oldham-athletic,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,preston-north-end,everton,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,sheffield-united,huddersfield-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,stoke,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-12,sunderland,bolton-wanderers,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,nottingham-forest,west-bromwich-albion,0,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,oldham-athletic,tottenham-hotspur,0,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,preston-north-end,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,sheffield-united,everton,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,stoke,chelsea,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-13,sunderland,cardiff-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,preston-north-end,liverpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,sheffield-united,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,stoke,middlesbrough,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,sunderland,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,tottenham-hotspur,aston-villa,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-14,west-bromwich-albion,royal-arsenal,7,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,preston-north-end,ardwick,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,sheffield-united,liverpool,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,stoke,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,sunderland,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,tottenham-hotspur,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-15,west-bromwich-albion,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,royal-arsenal,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,aston-villa,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,bolton-wanderers,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,burnley,cardiff-city,1,5,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,everton,ardwick,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,huddersfield-town,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,middlesbrough,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,newcastle-united,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,preston-north-end,sunderland,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-16,sheffield-united,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,preston-north-end,middlesbrough,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,sheffield-united,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,stoke,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,sunderland,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,tottenham-hotspur,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-18,west-bromwich-albion,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,preston-north-end,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,sheffield-united,middlesbrough,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,stoke,ardwick,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,sunderland,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,tottenham-hotspur,burnley,1,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-19,west-bromwich-albion,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-20,preston-north-end,nottingham-forest,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-20,sheffield-united,oldham-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-20,tottenham-hotspur,everton,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-20,west-bromwich-albion,huddersfield-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-21,preston-north-end,oldham-athletic,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-21,sheffield-united,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-21,tottenham-hotspur,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-21,west-bromwich-albion,everton,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-22,stoke,nottingham-forest,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-22,sunderland,oldham-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-22,tottenham-hotspur,liverpool,2,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-22,west-bromwich-albion,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,royal-arsenal,bolton-wanderers,5,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,aston-villa,burnley,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,small-heath,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,blackburn-rovers,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,everton,middlesbrough,5,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,huddersfield-town,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,liverpool,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,ardwick,oldham-athletic,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,preston-north-end,tottenham-hotspur,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,sheffield-united,west-bromwich-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-23,sunderland,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-25,stoke,oldham-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-25,sunderland,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-25,tottenham-hotspur,ardwick,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-25,west-bromwich-albion,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-26,tottenham-hotspur,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-26,west-bromwich-albion,newcastle-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-27,tottenham-hotspur,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-27,west-bromwich-albion,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-28,tottenham-hotspur,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-28,west-bromwich-albion,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-29,tottenham-hotspur,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-29,west-bromwich-albion,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,royal-arsenal,burnley,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,aston-villa,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,small-heath,chelsea,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,blackburn-rovers,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,everton,newcastle-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,huddersfield-town,middlesbrough,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,liverpool,oldham-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,ardwick,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,preston-north-end,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-09-30,sheffield-united,tottenham-hotspur,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,royal-arsenal,cardiff-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,aston-villa,chelsea,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,small-heath,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,blackburn-rovers,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,everton,nottingham-forest,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,huddersfield-town,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,liverpool,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,ardwick,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,sheffield-united,preston-north-end,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,stoke,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-07,sunderland,west-bromwich-albion,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,royal-arsenal,chelsea,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,aston-villa,cardiff-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,small-heath,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,blackburn-rovers,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,everton,oldham-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,huddersfield-town,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,liverpool,newcastle-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,ardwick,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,stoke,preston-north-end,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-14,sunderland,sheffield-united,3,5,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,royal-arsenal,everton,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,aston-villa,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,small-heath,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,blackburn-rovers,ardwick,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,bolton-wanderers,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,burnley,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,cardiff-city,nottingham-forest,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,chelsea,oldham-athletic,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,stoke,sheffield-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-21,sunderland,preston-north-end,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,royal-arsenal,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,aston-villa,everton,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,small-heath,ardwick,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,blackburn-rovers,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,bolton-wanderers,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,burnley,middlesbrough,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,cardiff-city,oldham-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,chelsea,nottingham-forest,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,stoke,west-bromwich-albion,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-10-28,sunderland,tottenham-hotspur,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,royal-arsenal,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,aston-villa,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,small-heath,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,blackburn-rovers,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,bolton-wanderers,nottingham-forest,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,burnley,oldham-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,cardiff-city,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,chelsea,newcastle-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,tottenham-hotspur,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-04,west-bromwich-albion,sheffield-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,royal-arsenal,ardwick,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,aston-villa,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,small-heath,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,blackburn-rovers,everton,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,bolton-wanderers,oldham-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,burnley,nottingham-forest,8,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,cardiff-city,newcastle-united,5,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,chelsea,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,tottenham-hotspur,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-11,west-bromwich-albion,preston-north-end,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,royal-arsenal,middlesbrough,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,aston-villa,newcastle-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,small-heath,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,blackburn-rovers,oldham-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,bolton-wanderers,everton,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,burnley,huddersfield-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,cardiff-city,liverpool,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,chelsea,ardwick,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,tottenham-hotspur,stoke,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-18,west-bromwich-albion,sunderland,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,royal-arsenal,newcastle-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,aston-villa,middlesbrough,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,small-heath,oldham-athletic,2,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,blackburn-rovers,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,bolton-wanderers,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,burnley,everton,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,cardiff-city,ardwick,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,chelsea,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,tottenham-hotspur,sunderland,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-11-25,west-bromwich-albion,stoke,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,royal-arsenal,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,aston-villa,oldham-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,small-heath,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,blackburn-rovers,newcastle-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,bolton-wanderers,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,burnley,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,cardiff-city,everton,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-02,chelsea,huddersfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,royal-arsenal,oldham-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,aston-villa,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,small-heath,newcastle-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,blackburn-rovers,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,bolton-wanderers,ardwick,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,burnley,liverpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,cardiff-city,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-09,chelsea,everton,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,royal-arsenal,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,aston-villa,sheffield-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,small-heath,stoke,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,blackburn-rovers,sunderland,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,bolton-wanderers,tottenham-hotspur,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,burnley,west-bromwich-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,chelsea,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,huddersfield-town,everton,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,ardwick,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,newcastle-united,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-16,oldham-athletic,nottingham-forest,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,royal-arsenal,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,aston-villa,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,small-heath,sunderland,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,blackburn-rovers,stoke,1,5,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,bolton-wanderers,west-bromwich-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,burnley,tottenham-hotspur,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,everton,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,huddersfield-town,chelsea,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,middlesbrough,liverpool,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-23,newcastle-united,ardwick,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,royal-arsenal,stoke,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,aston-villa,sunderland,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,small-heath,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,blackburn-rovers,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,burnley,bolton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,cardiff-city,tottenham-hotspur,2,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,chelsea,west-bromwich-albion,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,liverpool,everton,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,ardwick,huddersfield-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,nottingham-forest,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-12-30,oldham-athletic,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,royal-arsenal,sunderland,2,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,aston-villa,stoke,6,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,small-heath,sheffield-united,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,blackburn-rovers,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,cardiff-city,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,chelsea,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,everton,tottenham-hotspur,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,huddersfield-town,west-bromwich-albion,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,middlesbrough,ardwick,5,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-06,newcastle-united,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,royal-arsenal,tottenham-hotspur,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,aston-villa,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,blackburn-rovers,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,bolton-wanderers,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,burnley,sheffield-united,1,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,cardiff-city,stoke,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,chelsea,sunderland,1,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,liverpool,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,ardwick,everton,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,nottingham-forest,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-13,oldham-athletic,middlesbrough,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,royal-arsenal,west-bromwich-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,aston-villa,tottenham-hotspur,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,bolton-wanderers,small-heath,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,burnley,blackburn-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,cardiff-city,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,chelsea,sheffield-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,everton,stoke,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,huddersfield-town,sunderland,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,nottingham-forest,liverpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-20,oldham-athletic,ardwick,0,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,aston-villa,royal-arsenal,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,small-heath,tottenham-hotspur,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,blackburn-rovers,west-bromwich-albion,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,bolton-wanderers,sheffield-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,burnley,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,cardiff-city,sunderland,2,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,chelsea,stoke,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,middlesbrough,everton,2,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,newcastle-united,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,nottingham-forest,ardwick,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-01-27,oldham-athletic,liverpool,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,small-heath,royal-arsenal,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,blackburn-rovers,aston-villa,4,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,bolton-wanderers,stoke,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,burnley,sunderland,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,cardiff-city,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,chelsea,preston-north-end,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,everton,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-03,huddersfield-town,tottenham-hotspur,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,small-heath,aston-villa,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,blackburn-rovers,royal-arsenal,0,5,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,bolton-wanderers,sunderland,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,burnley,stoke,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,cardiff-city,west-bromwich-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,chelsea,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,everton,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-10,huddersfield-town,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,small-heath,west-bromwich-albion,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,blackburn-rovers,tottenham-hotspur,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,bolton-wanderers,royal-arsenal,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,burnley,aston-villa,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,everton,chelsea,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,huddersfield-town,cardiff-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,liverpool,preston-north-end,5,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,ardwick,sheffield-united,3,3,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,middlesbrough,stoke,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-17,newcastle-united,sunderland,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,bolton-wanderers,aston-villa,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,burnley,royal-arsenal,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,cardiff-city,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,chelsea,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,everton,sheffield-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,huddersfield-town,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,liverpool,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,ardwick,sunderland,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,middlesbrough,tottenham-hotspur,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-02-24,newcastle-united,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,bolton-wanderers,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,burnley,small-heath,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,cardiff-city,royal-arsenal,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,chelsea,aston-villa,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,everton,sunderland,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,huddersfield-town,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,liverpool,sheffield-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,ardwick,preston-north-end,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,middlesbrough,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-03,newcastle-united,tottenham-hotspur,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,cardiff-city,aston-villa,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,chelsea,royal-arsenal,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,everton,small-heath,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,huddersfield-town,blackburn-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,liverpool,bolton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,ardwick,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,middlesbrough,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,newcastle-united,sheffield-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,nottingham-forest,stoke,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-10,oldham-athletic,sunderland,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,cardiff-city,blackburn-rovers,5,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,chelsea,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,everton,royal-arsenal,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,huddersfield-town,aston-villa,3,5,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,liverpool,burnley,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,ardwick,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,middlesbrough,sheffield-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,newcastle-united,preston-north-end,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,nottingham-forest,sunderland,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-17,oldham-athletic,stoke,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,cardiff-city,burnley,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,chelsea,bolton-wanderers,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,everton,aston-villa,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,huddersfield-town,royal-arsenal,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,liverpool,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,ardwick,blackburn-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,middlesbrough,sunderland,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,newcastle-united,stoke,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,nottingham-forest,preston-north-end,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-24,oldham-athletic,sheffield-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,everton,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,huddersfield-town,small-heath,4,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,liverpool,royal-arsenal,5,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,ardwick,aston-villa,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,middlesbrough,bolton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,newcastle-united,burnley,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,nottingham-forest,cardiff-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-03-31,oldham-athletic,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,everton,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,huddersfield-town,burnley,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,liverpool,aston-villa,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,ardwick,royal-arsenal,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,middlesbrough,small-heath,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,newcastle-united,blackburn-rovers,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,nottingham-forest,chelsea,0,4,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-07,oldham-athletic,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,everton,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,huddersfield-town,bolton-wanderers,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,liverpool,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,ardwick,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,middlesbrough,royal-arsenal,2,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,newcastle-united,aston-villa,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,nottingham-forest,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,oldham-athletic,preston-north-end,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,stoke,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-14,sunderland,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,liverpool,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,ardwick,chelsea,3,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,middlesbrough,aston-villa,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,newcastle-united,royal-arsenal,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,nottingham-forest,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,oldham-athletic,blackburn-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,preston-north-end,bolton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,sheffield-united,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,stoke,everton,4,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-21,sunderland,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,liverpool,chelsea,1,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,ardwick,cardiff-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,middlesbrough,blackburn-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,newcastle-united,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,nottingham-forest,royal-arsenal,2,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,oldham-athletic,aston-villa,0,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,preston-north-end,burnley,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,sheffield-united,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,stoke,huddersfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-04-28,sunderland,everton,3,1,,"SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"

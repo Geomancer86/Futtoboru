@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,accrington-stanley,ashington,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,barrow,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,bradford-park-avenue,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,coventry-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,doncaster-rovers,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,durham-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,hartlepools-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,nelson,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,new-brighton,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,rochdale,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,rotherham-united,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,southport-central,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,tranmere-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,walsall,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,wigan-borough,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,accrington-stanley,wrexham,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,accrington-stanley,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,barrow,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,chesterfield-fc,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,doncaster-rovers,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,durham-city,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,nelson,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,new-brighton,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,rochdale,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,rotherham-united,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,southport-central,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,tranmere-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,wigan-borough,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ashington,wrexham,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,accrington-stanley,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,ashington,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,chesterfield-fc,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,coventry-city,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,crewe-alexandra,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,doncaster-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,durham-city,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,halifax-town,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,hartlepools-united,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,new-brighton,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,rochdale,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,rotherham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,southport-central,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,tranmere-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,walsall,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,wigan-borough,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,barrow,wrexham,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,accrington-stanley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,ashington,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,barrow,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,coventry-city,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,crewe-alexandra,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,doncaster-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,durham-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,halifax-town,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,hartlepools-united,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,nelson,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,new-brighton,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,rotherham-united,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,southport-central,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,tranmere-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,walsall,8,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,wigan-borough,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bradford-park-avenue,wrexham,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,accrington-stanley,7,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,ashington,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,barrow,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,coventry-city,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,crewe-alexandra,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,durham-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,halifax-town,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,hartlepools-united,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,nelson,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,new-brighton,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,rotherham-united,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,tranmere-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,wigan-borough,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,chesterfield-fc,wrexham,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,accrington-stanley,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,ashington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,barrow,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,bradford-park-avenue,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,chesterfield-fc,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,doncaster-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,durham-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,halifax-town,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,hartlepools-united,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,new-brighton,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,rochdale,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,rotherham-united,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,southport-central,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,tranmere-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,wigan-borough,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,coventry-city,wrexham,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,accrington-stanley,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,ashington,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,barrow,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,coventry-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,durham-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,nelson,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,new-brighton,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,rochdale,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,rotherham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,southport-central,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,tranmere-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,wigan-borough,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,crewe-alexandra,wrexham,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,accrington-stanley,6,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,ashington,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,barrow,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,chesterfield-fc,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,coventry-city,8,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,crewe-alexandra,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,durham-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,halifax-town,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,nelson,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,new-brighton,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,rochdale,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,rotherham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,southport-central,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,tranmere-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,wigan-borough,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,doncaster-rovers,wrexham,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,accrington-stanley,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,ashington,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,chesterfield-fc,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,halifax-town,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,hartlepools-united,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,nelson,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,new-brighton,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,rochdale,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,rotherham-united,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,southport-central,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,tranmere-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,walsall,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,wigan-borough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,durham-city,wrexham,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,accrington-stanley,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,ashington,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,barrow,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,durham-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,halifax-town,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,nelson,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,new-brighton,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,rochdale,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,rotherham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,southport-central,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,tranmere-rovers,8,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,walsall,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,wigan-borough,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,grimsby-town,wrexham,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,accrington-stanley,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,ashington,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,barrow,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,doncaster-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,durham-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,lincoln-city,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,nelson,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,new-brighton,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,rochdale,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,rotherham-united,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,tranmere-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,walsall,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,wigan-borough,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,halifax-town,wrexham,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,accrington-stanley,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,ashington,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,barrow,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,chesterfield-fc,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,coventry-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,crewe-alexandra,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,doncaster-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,durham-city,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,halifax-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,nelson,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,new-brighton,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,rochdale,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,rotherham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,southport-central,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,tranmere-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,walsall,9,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,wigan-borough,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,hartlepools-united,wrexham,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,accrington-stanley,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,ashington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,barrow,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,chesterfield-fc,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,coventry-city,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,crewe-alexandra,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,doncaster-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,durham-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,new-brighton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,rochdale,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,rotherham-united,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,tranmere-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,walsall,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,wigan-borough,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,lincoln-city,wrexham,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,accrington-stanley,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,ashington,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,barrow,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,bradford-park-avenue,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,chesterfield-fc,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,doncaster-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,durham-city,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,halifax-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,hartlepools-united,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,new-brighton,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,rochdale,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,rotherham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,southport-central,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,tranmere-rovers,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,wigan-borough,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,nelson,wrexham,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,accrington-stanley,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,ashington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,chesterfield-fc,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,coventry-city,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,crewe-alexandra,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,doncaster-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,durham-city,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,halifax-town,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,hartlepools-united,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,nelson,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,rochdale,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,rotherham-united,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,southport-central,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,tranmere-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,wigan-borough,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,new-brighton,wrexham,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,accrington-stanley,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,ashington,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,chesterfield-fc,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,doncaster-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,durham-city,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,halifax-town,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,hartlepools-united,6,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,nelson,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,new-brighton,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,rotherham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,southport-central,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,tranmere-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,wigan-borough,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rochdale,wrexham,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,accrington-stanley,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,ashington,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,chesterfield-fc,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,coventry-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,crewe-alexandra,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,doncaster-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,durham-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,halifax-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,hartlepools-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,nelson,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,new-brighton,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,rochdale,0,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,southport-central,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,tranmere-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,walsall,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,wigan-borough,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,rotherham-united,wrexham,6,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,accrington-stanley,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,ashington,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,barrow,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,chesterfield-fc,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,crewe-alexandra,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,doncaster-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,durham-city,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,halifax-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,hartlepools-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,nelson,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,new-brighton,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,rochdale,1,7,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,rotherham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,tranmere-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,wigan-borough,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,southport-central,wrexham,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,accrington-stanley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,ashington,1,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,barrow,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,bradford-park-avenue,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,chesterfield-fc,0,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,coventry-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,doncaster-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,durham-city,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,halifax-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,nelson,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,new-brighton,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,rochdale,3,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,rotherham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,southport-central,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,wigan-borough,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tranmere-rovers,wrexham,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,accrington-stanley,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,ashington,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,barrow,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,chesterfield-fc,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,coventry-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,crewe-alexandra,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,doncaster-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,durham-city,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,halifax-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,hartlepools-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,nelson,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,new-brighton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,rochdale,1,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,rotherham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,southport-central,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,tranmere-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,wigan-borough,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,walsall,wrexham,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,accrington-stanley,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,ashington,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,barrow,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,bradford-park-avenue,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,coventry-city,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,crewe-alexandra,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,doncaster-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,durham-city,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,halifax-town,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,hartlepools-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,lincoln-city,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,nelson,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,new-brighton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,rochdale,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,rotherham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,southport-central,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,tranmere-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wigan-borough,wrexham,6,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,accrington-stanley,5,6,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,ashington,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,barrow,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,bradford-park-avenue,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,coventry-city,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,doncaster-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,durham-city,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,halifax-town,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,hartlepools-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,nelson,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,new-brighton,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,rochdale,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,rotherham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,southport-central,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,tranmere-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,walsall,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,wrexham,wigan-borough,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-05,accrington-stanley,ashington,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,barrow,bradford-park-avenue,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,chesterfield-fc,coventry-city,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,crewe-alexandra,doncaster-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,durham-city,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,halifax-town,hartlepools-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,lincoln-city,nelson,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,new-brighton,rochdale,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,rotherham-united,southport-central,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,tranmere-rovers,walsall,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-05,wigan-borough,wrexham,6,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,halifax-town,doncaster-rovers,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,hartlepools-united,crewe-alexandra,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,lincoln-city,bradford-park-avenue,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,nelson,barrow,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,new-brighton,accrington-stanley,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,rochdale,ashington,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,rotherham-united,coventry-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,southport-central,chesterfield-fc,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,tranmere-rovers,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-07,walsall,durham-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,halifax-town,walsall,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,hartlepools-united,tranmere-rovers,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,lincoln-city,coventry-city,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,nelson,chesterfield-fc,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,new-brighton,ashington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,rochdale,accrington-stanley,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,rotherham-united,barrow,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,southport-central,bradford-park-avenue,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,wigan-borough,crewe-alexandra,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-08,wrexham,doncaster-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,halifax-town,wigan-borough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,hartlepools-united,wrexham,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,lincoln-city,crewe-alexandra,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,nelson,doncaster-rovers,5,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,new-brighton,bradford-park-avenue,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,rochdale,barrow,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,rotherham-united,accrington-stanley,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,southport-central,ashington,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,tranmere-rovers,chesterfield-fc,0,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-09,walsall,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,halifax-town,wrexham,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,hartlepools-united,wigan-borough,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,lincoln-city,doncaster-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,nelson,crewe-alexandra,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,new-brighton,chesterfield-fc,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,rochdale,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,rotherham-united,ashington,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,southport-central,accrington-stanley,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,tranmere-rovers,barrow,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-10,walsall,bradford-park-avenue,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,lincoln-city,grimsby-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,nelson,durham-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,new-brighton,coventry-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,rochdale,chesterfield-fc,2,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,rotherham-united,bradford-park-avenue,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,southport-central,barrow,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,tranmere-rovers,accrington-stanley,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,walsall,ashington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,wigan-borough,doncaster-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-11,wrexham,crewe-alexandra,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,accrington-stanley,barrow,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,ashington,bradford-park-avenue,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,chesterfield-fc,crewe-alexandra,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,coventry-city,doncaster-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,durham-city,halifax-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,grimsby-town,hartlepools-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,lincoln-city,new-brighton,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,nelson,rochdale,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,rotherham-united,tranmere-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,southport-central,walsall,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-12,wrexham,wigan-borough,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,new-brighton,durham-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,rochdale,grimsby-town,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,rotherham-united,crewe-alexandra,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,southport-central,doncaster-rovers,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,tranmere-rovers,ashington,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,walsall,accrington-stanley,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,wigan-borough,barrow,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-14,wrexham,bradford-park-avenue,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,new-brighton,grimsby-town,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,rochdale,durham-city,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,rotherham-united,doncaster-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,southport-central,crewe-alexandra,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,tranmere-rovers,bradford-park-avenue,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,walsall,barrow,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,wigan-borough,accrington-stanley,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-15,wrexham,ashington,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,new-brighton,wigan-borough,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,rochdale,wrexham,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,rotherham-united,durham-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,southport-central,grimsby-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,tranmere-rovers,coventry-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-16,walsall,chesterfield-fc,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,new-brighton,wrexham,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,rochdale,wigan-borough,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,rotherham-united,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,southport-central,durham-city,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,tranmere-rovers,doncaster-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-17,walsall,crewe-alexandra,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,rotherham-united,halifax-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,southport-central,hartlepools-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,tranmere-rovers,lincoln-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,walsall,nelson,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,wigan-borough,ashington,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-18,wrexham,accrington-stanley,5,6,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,accrington-stanley,bradford-park-avenue,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,ashington,barrow,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,chesterfield-fc,doncaster-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,coventry-city,crewe-alexandra,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,durham-city,hartlepools-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,grimsby-town,halifax-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,lincoln-city,rochdale,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,nelson,new-brighton,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,rotherham-united,walsall,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-19,southport-central,tranmere-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,rotherham-united,hartlepools-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,southport-central,halifax-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,tranmere-rovers,nelson,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,walsall,lincoln-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,wigan-borough,bradford-park-avenue,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-21,wrexham,barrow,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,rotherham-united,lincoln-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,southport-central,nelson,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,tranmere-rovers,halifax-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,walsall,hartlepools-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,wigan-borough,chesterfield-fc,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-22,wrexham,coventry-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,rotherham-united,nelson,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,southport-central,lincoln-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,tranmere-rovers,hartlepools-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,walsall,halifax-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,wigan-borough,coventry-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-23,wrexham,chesterfield-fc,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,rotherham-united,new-brighton,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,southport-central,rochdale,1,7,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,wigan-borough,durham-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-24,wrexham,grimsby-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,rotherham-united,rochdale,0,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,southport-central,new-brighton,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,wigan-borough,grimsby-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-25,wrexham,durham-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,accrington-stanley,chesterfield-fc,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,ashington,coventry-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,barrow,crewe-alexandra,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,bradford-park-avenue,doncaster-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,durham-city,lincoln-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,grimsby-town,nelson,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,halifax-town,new-brighton,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,hartlepools-united,rochdale,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,rotherham-united,wigan-borough,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,southport-central,wrexham,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-26,walsall,tranmere-rovers,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,tranmere-rovers,new-brighton,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,walsall,rochdale,1,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,wigan-borough,halifax-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-28,wrexham,hartlepools-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,tranmere-rovers,rochdale,3,5,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,walsall,new-brighton,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,wigan-borough,hartlepools-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-29,wrexham,halifax-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-30,wigan-borough,lincoln-city,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-09-30,wrexham,nelson,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-01,wigan-borough,nelson,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-01,wrexham,lincoln-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-02,wigan-borough,new-brighton,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-02,wrexham,rochdale,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,accrington-stanley,coventry-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,ashington,chesterfield-fc,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,barrow,doncaster-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,bradford-park-avenue,crewe-alexandra,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,durham-city,nelson,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,grimsby-town,lincoln-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,halifax-town,rochdale,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,hartlepools-united,new-brighton,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,rotherham-united,wrexham,6,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-03,southport-central,wigan-borough,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-05,wigan-borough,rochdale,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-05,wrexham,new-brighton,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,accrington-stanley,crewe-alexandra,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,ashington,doncaster-rovers,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,barrow,chesterfield-fc,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,bradford-park-avenue,coventry-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,durham-city,new-brighton,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,grimsby-town,rochdale,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,halifax-town,lincoln-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,hartlepools-united,nelson,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,southport-central,rotherham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,tranmere-rovers,wigan-borough,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-10,walsall,wrexham,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,accrington-stanley,doncaster-rovers,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,ashington,crewe-alexandra,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,barrow,coventry-city,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,bradford-park-avenue,chesterfield-fc,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,durham-city,rochdale,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,grimsby-town,new-brighton,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,halifax-town,nelson,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,hartlepools-united,lincoln-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,tranmere-rovers,rotherham-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-17,walsall,southport-central,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,accrington-stanley,durham-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,ashington,grimsby-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,barrow,halifax-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,bradford-park-avenue,hartlepools-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,chesterfield-fc,lincoln-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,coventry-city,nelson,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,crewe-alexandra,new-brighton,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,doncaster-rovers,rochdale,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,tranmere-rovers,southport-central,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-24,walsall,rotherham-united,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,accrington-stanley,grimsby-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,ashington,durham-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,barrow,hartlepools-united,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,bradford-park-avenue,halifax-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,chesterfield-fc,nelson,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,coventry-city,lincoln-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,crewe-alexandra,rochdale,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,doncaster-rovers,new-brighton,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,tranmere-rovers,wrexham,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-10-31,walsall,wigan-borough,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,accrington-stanley,halifax-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,ashington,hartlepools-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,barrow,durham-city,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,bradford-park-avenue,grimsby-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,chesterfield-fc,new-brighton,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,coventry-city,rochdale,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,crewe-alexandra,lincoln-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,doncaster-rovers,nelson,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,wigan-borough,rotherham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-07,wrexham,southport-central,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,accrington-stanley,hartlepools-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,ashington,halifax-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,barrow,grimsby-town,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,bradford-park-avenue,durham-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,chesterfield-fc,rochdale,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,coventry-city,new-brighton,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,crewe-alexandra,nelson,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,doncaster-rovers,lincoln-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,wigan-borough,southport-central,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-14,wrexham,rotherham-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,accrington-stanley,lincoln-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,ashington,nelson,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,barrow,new-brighton,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,bradford-park-avenue,rochdale,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,chesterfield-fc,durham-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,coventry-city,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,crewe-alexandra,halifax-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,doncaster-rovers,hartlepools-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,wigan-borough,tranmere-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-21,wrexham,walsall,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,accrington-stanley,nelson,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,ashington,lincoln-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,barrow,rochdale,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,bradford-park-avenue,new-brighton,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,chesterfield-fc,grimsby-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,coventry-city,durham-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,crewe-alexandra,hartlepools-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,doncaster-rovers,halifax-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,wigan-borough,walsall,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-11-28,wrexham,tranmere-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,accrington-stanley,new-brighton,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,ashington,rochdale,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,barrow,lincoln-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,bradford-park-avenue,nelson,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,chesterfield-fc,halifax-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,coventry-city,hartlepools-united,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,crewe-alexandra,durham-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-05,doncaster-rovers,grimsby-town,1,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,accrington-stanley,rochdale,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,ashington,new-brighton,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,barrow,nelson,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,bradford-park-avenue,lincoln-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,chesterfield-fc,hartlepools-united,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,coventry-city,halifax-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,crewe-alexandra,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-12,doncaster-rovers,durham-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,accrington-stanley,rotherham-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,ashington,southport-central,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,barrow,tranmere-rovers,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,bradford-park-avenue,walsall,8,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,chesterfield-fc,wigan-borough,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,coventry-city,wrexham,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,doncaster-rovers,crewe-alexandra,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,grimsby-town,durham-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,hartlepools-united,halifax-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,nelson,lincoln-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-19,rochdale,new-brighton,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,accrington-stanley,southport-central,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,ashington,rotherham-united,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,barrow,walsall,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,bradford-park-avenue,tranmere-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,chesterfield-fc,wrexham,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,coventry-city,wigan-borough,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,durham-city,crewe-alexandra,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,grimsby-town,doncaster-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,lincoln-city,halifax-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1925-12-26,nelson,hartlepools-united,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,accrington-stanley,tranmere-rovers,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,ashington,walsall,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,barrow,rotherham-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,bradford-park-avenue,southport-central,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,coventry-city,chesterfield-fc,2,4,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,crewe-alexandra,wigan-borough,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,doncaster-rovers,wrexham,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,halifax-town,durham-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,hartlepools-united,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,new-brighton,lincoln-city,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-02,rochdale,nelson,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,accrington-stanley,walsall,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,ashington,tranmere-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,barrow,southport-central,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,bradford-park-avenue,rotherham-united,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,crewe-alexandra,chesterfield-fc,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,doncaster-rovers,coventry-city,8,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,durham-city,wigan-borough,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,grimsby-town,wrexham,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,lincoln-city,hartlepools-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-09,nelson,halifax-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,accrington-stanley,wigan-borough,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,ashington,wrexham,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,bradford-park-avenue,barrow,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,chesterfield-fc,rotherham-united,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,coventry-city,southport-central,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,crewe-alexandra,tranmere-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,doncaster-rovers,walsall,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,halifax-town,grimsby-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,hartlepools-united,durham-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,new-brighton,nelson,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-16,rochdale,lincoln-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,accrington-stanley,wrexham,4,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,ashington,wigan-borough,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,chesterfield-fc,barrow,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,coventry-city,bradford-park-avenue,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,crewe-alexandra,rotherham-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,doncaster-rovers,southport-central,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,durham-city,tranmere-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,grimsby-town,walsall,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,new-brighton,halifax-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-23,rochdale,hartlepools-united,6,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,ashington,accrington-stanley,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,barrow,wigan-borough,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,bradford-park-avenue,wrexham,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,chesterfield-fc,southport-central,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,coventry-city,rotherham-united,7,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,crewe-alexandra,walsall,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,doncaster-rovers,tranmere-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,lincoln-city,durham-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,nelson,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,new-brighton,hartlepools-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-01-30,rochdale,halifax-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,barrow,accrington-stanley,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,bradford-park-avenue,ashington,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,chesterfield-fc,tranmere-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,coventry-city,walsall,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,crewe-alexandra,southport-central,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,doncaster-rovers,rotherham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,durham-city,wrexham,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-06,grimsby-town,wigan-borough,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,barrow,ashington,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,bradford-park-avenue,accrington-stanley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,chesterfield-fc,walsall,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,coventry-city,tranmere-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,crewe-alexandra,wrexham,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,doncaster-rovers,wigan-borough,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,durham-city,rotherham-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-13,grimsby-town,southport-central,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,barrow,wrexham,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,bradford-park-avenue,wigan-borough,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,chesterfield-fc,accrington-stanley,7,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,coventry-city,ashington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,durham-city,doncaster-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,grimsby-town,crewe-alexandra,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,halifax-town,rotherham-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,hartlepools-united,southport-central,5,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,lincoln-city,tranmere-rovers,1,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-20,nelson,walsall,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,chesterfield-fc,ashington,6,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,coventry-city,accrington-stanley,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,crewe-alexandra,barrow,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,doncaster-rovers,bradford-park-avenue,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,durham-city,southport-central,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,grimsby-town,rotherham-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,halifax-town,tranmere-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,hartlepools-united,walsall,9,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,lincoln-city,wigan-borough,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-02-27,nelson,wrexham,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,chesterfield-fc,bradford-park-avenue,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,coventry-city,barrow,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,crewe-alexandra,accrington-stanley,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,doncaster-rovers,ashington,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,durham-city,walsall,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,grimsby-town,tranmere-rovers,8,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,halifax-town,southport-central,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,hartlepools-united,rotherham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,lincoln-city,wrexham,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-06,nelson,wigan-borough,7,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,crewe-alexandra,ashington,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,doncaster-rovers,accrington-stanley,6,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,durham-city,barrow,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,grimsby-town,bradford-park-avenue,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,halifax-town,chesterfield-fc,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,hartlepools-united,coventry-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,lincoln-city,rotherham-united,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,nelson,southport-central,3,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,new-brighton,tranmere-rovers,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-13,rochdale,walsall,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,crewe-alexandra,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,doncaster-rovers,barrow,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,durham-city,accrington-stanley,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,grimsby-town,ashington,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,halifax-town,coventry-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,hartlepools-united,chesterfield-fc,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,lincoln-city,southport-central,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,nelson,rotherham-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,new-brighton,walsall,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-20,rochdale,tranmere-rovers,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,crewe-alexandra,coventry-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,doncaster-rovers,chesterfield-fc,3,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,durham-city,ashington,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,grimsby-town,accrington-stanley,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,halifax-town,barrow,3,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,hartlepools-united,bradford-park-avenue,0,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,lincoln-city,walsall,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,nelson,tranmere-rovers,7,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,new-brighton,rotherham-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-03-27,rochdale,southport-central,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,durham-city,bradford-park-avenue,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,grimsby-town,barrow,4,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,halifax-town,accrington-stanley,1,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,hartlepools-united,ashington,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,lincoln-city,chesterfield-fc,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,nelson,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,new-brighton,crewe-alexandra,2,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-03,rochdale,doncaster-rovers,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,durham-city,chesterfield-fc,5,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,grimsby-town,coventry-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,halifax-town,ashington,0,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,hartlepools-united,accrington-stanley,5,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,lincoln-city,barrow,4,3,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,nelson,bradford-park-avenue,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,new-brighton,doncaster-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-10,rochdale,crewe-alexandra,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,durham-city,coventry-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,grimsby-town,chesterfield-fc,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,halifax-town,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,hartlepools-united,barrow,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,lincoln-city,accrington-stanley,3,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,nelson,ashington,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,new-brighton,southport-central,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,rochdale,rotherham-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,tranmere-rovers,crewe-alexandra,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-17,walsall,doncaster-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,halifax-town,crewe-alexandra,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,hartlepools-united,doncaster-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,lincoln-city,ashington,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,nelson,accrington-stanley,1,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,new-brighton,barrow,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,rochdale,bradford-park-avenue,2,0,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,rotherham-united,chesterfield-fc,0,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,southport-central,coventry-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,tranmere-rovers,durham-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1926-04-24,walsall,grimsby-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
