@@ -385,6 +385,9 @@ public final class SigningForm {
         StringBuilder line = new StringBuilder(LanguageModLoader.format("signing_likely_asks",
                 money(f.aboutShillings() * 12)));
         line.append(' ').append(text(f.voteKey()));
+        if (f.shortOfMenLine() != null) {
+            line.append(' ').append(f.shortOfMenLine()); // MEANS-01
+        }
         if (GameOptions.showFigures() && (f.yes() + f.no()) > 0) {
             line.append(' ').append(LanguageModLoader.format("signing_band_votes", GameFormat.integer(f.yes()),
                     GameFormat.integer(f.no())));

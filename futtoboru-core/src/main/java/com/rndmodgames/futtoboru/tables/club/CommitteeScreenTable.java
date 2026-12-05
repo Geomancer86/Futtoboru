@@ -309,6 +309,13 @@ public class CommitteeScreenTable extends VisTable {
         for (String kind : Motions.KINDS) {
             motionRow(card, currentGame, club, kind, now);
         }
+        // MEANS-01: ask the committee for more for wages (once a month, on the overdraft facility), with the means now
+        motionRow(card, currentGame, club, CommitteeMotion.WAGE_MEANS, now);
+        String meansLine = meansLine(currentGame, club, now);
+        if (meansLine != null) {
+            card.add(Cards.prose(meansLine, "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
+                    .padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm")).row();
+        }
         // GRD-01a: close-season ground works, each a motion of its own (the same vote, the same minute book)
         Cards.section(card, LanguageModLoader.getValue("ground_works_heading"), 2);
         GroundWork building = GroundWorks.underWay(club);
@@ -557,6 +564,26 @@ public class CommitteeScreenTable extends VisTable {
         leaseRow(card, labelKey, whyNot, wide, indent, act, null, info);
     }
 
+
+    /**
+     * MEANS-01: "Wages: 21 pounds a week of means, 19 paid." and, once granted, the share the committee added this
+     * season; null for a club whose wages have no limit.
+     */
+    static String meansLine(SaveGame game, Club club, java.time.LocalDateTime now) {
+        if (game == null || club == null || now == null) {
+            return null;
+        }
+        int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate());
+        java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, club,
+                season, now.toLocalDate());
+        if (means == null) {
+            return null;
+        }
+        String line = LanguageModLoader.format("means_wages_line", Money.format(means), Money.format(
+                com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
+        int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
+        return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
+    }
 
     /** One motion: what it asks (and costs), the button, then how the committee leans or why it cannot be put. */
     private void motionRow(VisTable card, SaveGame currentGame, Club club, String kind, java.time.LocalDateTime now) {

@@ -37,7 +37,7 @@ public final class SigningForecast {
     static final int ABOUT_STEP = 5;
 
     /** What the form says: the vote ({@code signing_band_*} key and the counts) and his likely answer. */
-    public record Forecast(String voteKey, int yes, int no, int aboutShillings, String likelyKey) {
+    public record Forecast(String voteKey, int yes, int no, int aboutShillings, String likelyKey, String shortOfMenLine) {
     }
 
     private SigningForecast() {
@@ -55,7 +55,10 @@ public final class SigningForecast {
         int ask = estimatedAsk(game, club, man, day);
         int about = about(semi ? (int) Math.ceil(ask * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE)
                 : ask);
-        return new Forecast(voteKey(vote), vote.yes(), vote.no(), about, likelyKey(weeklyPence, about));
+        // MEANS-01: a club short of men may sign up to its band's minimum whatever its means: the form says so
+        String shortLine = vote.letShort()
+                ? ContractManager.shortOfMenLine(game, club, CandidatePools.poolSeason(game, day)) : null;
+        return new Forecast(voteKey(vote), vote.yes(), vote.no(), about, likelyKey(weeklyPence, about), shortLine);
     }
 
     /** @return the bundle key of the vote: none inside the band, else carried or refused as the members stand today */
