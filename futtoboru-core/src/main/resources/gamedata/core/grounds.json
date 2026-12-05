@@ -858,5 +858,104 @@
       "https://en.wikipedia.org/wiki/Dykebar_F.C."
     ],
     "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given."
+  },
+  {
+    "id": "alloa-athletic-ground",
+    "name": "Alloa Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+    ],
+    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bank-park",
+    "name": "Bank Park",
+    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+    ],
+    "capacity": 3000,
+    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
+  },
+  {
+    "id": "hampden-park-1884",
+    "name": "Hampden Park (second)",
+    "opened": 1884,
+    "ownedByClub": false,
+    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "hibernian-ground",
+    "name": "Hibernian ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernian_F.C."
+    ],
+    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "kilbirnie-ground",
+    "name": "Kilbirnie ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "merchiston-park",
+    "name": "Merchiston Park",
+    "opened": 1881,
+    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+    ],
+    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "motherwell-ground",
+    "name": "Motherwell ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motherwell_F.C."
+    ],
+    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "partick-thistle-ground",
+    "name": "Partick Thistle ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+    ],
+    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "greenock-morton-ground",
+    "name": "Greenock Morton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+    ],
+    "notes": "START-89: generated ground for greenock-morton 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rugby-park-1877",
+    "name": "Rugby Park (old)",
+    "opened": 1872,
+    "description": "Kilmarnock's ground off Dundonald Road: named Rugby Park in November 1872, left in April 1874 for The Grange, back at about the same field in December 1877 and used until 1899, when the club moved to the present site; the old field is now under Charles Street. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
   }
 ]

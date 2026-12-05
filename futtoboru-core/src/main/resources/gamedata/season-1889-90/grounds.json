@@ -1,14 +1,5 @@
 [
   {
-    "id": "alloa-athletic-ground",
-    "name": "Alloa Athletic ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
-    ],
-    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
     "id": "amblers-field-shrewsbury",
     "name": "Ambler's Field",
     "description": "Shrewsbury Town's ground at Copthorne 1889-93, before the move to Gay Meadow in 1910.",
@@ -36,16 +27,6 @@
       "https://en.wikipedia.org/wiki/Bangor_City_F.C."
     ],
     "notes": "START-89: generated ground for bangor 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "bank-park",
-    "name": "Bank Park",
-    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
-    ],
-    "capacity": 3000,
-    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
   },
   {
     "id": "barley-bank",
@@ -185,28 +166,6 @@
     "capacity": 3000
   },
   {
-    "id": "hampden-park-1884",
-    "name": "Hampden Park (second)",
-    "opened": 1884,
-    "ownedByClub": false,
-    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cathkin_Park",
-      "https://en.wikipedia.org/wiki/Hampden_Park"
-    ],
-    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
-  },
-  {
-    "id": "hibernian-ground",
-    "name": "Hibernian ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hibernian_F.C."
-    ],
-    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
     "id": "john-o-gaunts",
     "name": "John O'Gaunt's",
     "opened": 1884,
@@ -217,15 +176,6 @@
     ],
     "notes": "R-07: Wikipedia's Sincil Bank page says only that Lincoln City played at John O'Gaunt's from the club's founding in 1884 until the move to Sincil Bank (opened 1895). Landlord, capacity and record not found (the dedicated page URL returned 404). R-23: Sincil Bank was built in 1894 and opened in 1895 (no figures for John O'Gaunt's). Sincil Bank itself is staged as sincil-bank. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 3000
-  },
-  {
-    "id": "kilbirnie-ground",
-    "name": "Kilbirnie ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kilbirnie"
-    ],
-    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "leicester-fosse-ground",
@@ -269,17 +219,6 @@
     "capacity": 3000
   },
   {
-    "id": "merchiston-park",
-    "name": "Merchiston Park",
-    "opened": 1881,
-    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
-    ],
-    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
-  },
-  {
     "id": "molineux",
     "name": "Molineux",
     "opened": 1889,
@@ -295,15 +234,6 @@
     ],
     "notes": "R-07: first League match 7 September 1889, 2-0 v Notts County before 4,000. Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves; Wolves bought the freehold in 1923. Capacity and early stands not given by Wikipedia. Coordinates 52.5903, -2.1303. | R-80: Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves (rent not given); freehold bought 1923, so ownedByClub false for 1895-1914. No stands, capacity or record for 1889-1914 on the page. | R-418: Wolves' average League home gate 1888-89 3,727 (at Dudley Road), 1889-90 5,530, 1890-91 5,845, 1891-92 4,850, 1892-93 5,520 (Wikipedia League season pages, the last four at Molineux). Admission prices and capacity not found. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000
-  },
-  {
-    "id": "motherwell-ground",
-    "name": "Motherwell ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Motherwell_F.C."
-    ],
-    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "newcastle-road",
@@ -384,15 +314,6 @@
       "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
     ],
     "notes": "START-89: generated ground for oxford-university 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "partick-thistle-ground",
-    "name": "Partick Thistle ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
-    ],
-    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "rangers-ground",

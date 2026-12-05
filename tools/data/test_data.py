@@ -24,7 +24,11 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
     squads = json.loads((ROOT / "core" / "seasons" / "1888-89" / "squads.json").read_text(encoding="utf-8"))
     ids = [p["id"] for p in people]
     assert len(ids) == len(set(ids))
-    in_squads = {pid for s in squads for pid in s["players"]}
+    # PACK-89: a league-less Scottish squad may name a man whose record a season pack holds (Hibernian's men of the
+    # 1889-90 pack); he is that pack's record, not core's
+    in_packs = {p["id"] for f in ROOT.glob("*/people.json") if f.parent.name != "core"
+                for p in json.loads(f.read_text(encoding="utf-8"))}
+    in_squads = {pid for s in squads for pid in s["players"]} - (in_packs - set(ids))
     # R-03: a real man outside every squad is in a candidate pool (pools.json `people`), and only then
     pools = json.loads((ROOT / "core" / "recruitment" / "pools.json").read_text(encoding="utf-8"))
     in_pools = {p["person"] for r in pools for p in r.get("people", [])}

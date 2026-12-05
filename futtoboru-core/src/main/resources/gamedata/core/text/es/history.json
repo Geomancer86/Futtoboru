@@ -647,6 +647,88 @@
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
       ]
+    },
+    "east-stirlingshire": {
+      "hook": "La Shire: cricketistas de Bainsford que ganaron cuatro veces seguidas la Stirlingshire Cup.",
+      "history": [
+        "El East Stirlingshire nació como Bainsford Britannia, equipo de fútbol del club de cricket Bainsford Bluebonnets de Falkirk, y adoptó su nombre en 1881. Ganó las cuatro primeras Stirlingshire Cup, con un 9-0 al Falkirk en 1888, y llegó a cuartos de la Copa de Escocia en 1888-89 y 1890-91. Excluido de la Liga escocesa, jugó en ligas regionales hasta 1900. Dio a Gales al medio Humphrey Jones y a Escocia a Archibald Ritchie en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+      ]
+    },
+    "kilbirnie": {
+      "hook": "Kilbirnie: el club ayrshire de Frank Watt.",
+      "history": [
+        "Kilbirnie, en el norte de Ayrshire, era el club de Frank Watt, que fue internacional con Escocia en 1889, 1890 y 1891 y más tarde jugó en el Queen's Park y el Rangers. Poco más se sabe del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kilbirnie"
+      ]
+    },
+    "leith-athletic": {
+      "hook": "Un club del puerto de Leith que ocupó el lugar del Cowlairs.",
+      "history": [
+        "El Leith Athletic se fundó en 1887 y fue elegido para la Liga en 1891 en lugar del Cowlairs.",
+        "Acabó cuarto de doce en 1891-92 con 25 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leith_Athletic_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "motherwell": {
+      "hook": "Los Steelmen: Glencairn y Alpha se fusionaron en un pub de Merry Street en 1886.",
+      "history": [
+        "El Motherwell se formó el 17 de mayo de 1886 cuando Glencairn y Alpha acordaron fusionarse en el pub de Baillie, en Merry Street; debutó con un 3-2 al Hamilton Academical. A veces los partidos empezaban con menos jugadores porque llegaban tarde de las acerías.",
+        "El club se hizo profesional el 5 de agosto de 1893 y fue elegido para la Liga. Jugo en Roman Road y Dalziel Park antes de instalarse en Fir Park, en terrenos de Lord Hamilton de Dalzell, en 1895 o 1896, y en 1913 cambió el azul por el granate y ambar, los colores de carreras de ese lord. John 'Sailor' Hunter fue entrenador desde 1911."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Motherwell_F.C.",
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ]
+    },
+    "partick-thistle": {
+      "hook": "Los Jags de Maryhill: un equipo en el borde de Glasgow, fuera de la Liga.",
+      "history": [
+        "El Partick Thistle se formó en 1876 en Partick, entonces un burgo independiente junto a Glasgow, y jugó su primer partido conocido en Overnewton Park. En sus primeros años el club cambió de campo una y otra vez y quedó fuera de la nueva Liga escocesa de 1890; en 1891 ingresó en la Scottish Football Alliance. Sus jugadores siguieron siendo internacionales: William Paul jugó con Escocia contra Gales en 1889 y 1890, y John McCorkindale en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+      ]
+    },
+    "queens-park": {
+      "hook": "El club más antiguo de Escocia, estrictamente amateur, la casa de Hampden.",
+      "history": [
+        "El Queen's Park se fundó el 9 de julio de 1867 en el 3 de Eglinton Terrace, Glasgow, y tomó su nombre, por un solo voto, del parque recreativo Queen's Park de Crosshill. Viste camiseta a aros blancos y negros desde 1873 y ganó diez veces la Copa de Escocia (1874-76, 1880-82, 1884, 1886, 1890, 1893), además de las finales de la Copa FA de 1884 y 1885.",
+        "El club fue y siguió siendo estrictamente amateur (lema 'Ludere causa ludendi'), así que rechazó la Liga Escocesa de 1890 y jugó solo copas y amistosos. Sus hombres formaban el núcleo de Escocia: trece lograron internacionalidades en el Home Championship 1888-92. Su segundo Hampden Park se abrió en octubre de 1884."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
+      ]
+    },
+    "kilmarnock": {
+      "hook": "El club de Ayrshire que jugó el primer partido de la Copa de Escocia y envió tres hombres a Escocia en 1891-92.",
+      "history": [
+        "El Kilmarnock se fundó en enero de 1869, quizá antes, por aficionados al cricket; el balón rodó primero entre alumnos de la Academy en Barbadoes Green. Adoptó las reglas del rugby en 1872, jugó el primer partido de la Copa de Escocia en 1873 y desde 1877 usó Rugby Park, junto a Dundonald Road.",
+        "No pudo entrar cuando la Liga Escocesa empezó en 1890 y fue elegido solo en 1895. Aun así, James Campbell, David McPherson y James Orr jugaron con Escocia en 1891-92 como jugadores del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kilmarnock_F.C.",
+        "https://en.wikipedia.org/wiki/Rugby_Park"
+      ]
+    },
+    "raith-rovers": {
+      "hook": "Los Rovers de Kirkcaldy, primer club de Fife en la Liga, finalistas de la Copa en 1913.",
+      "history": [
+        "El Raith Rovers se fundó en 1883, jugó primero en Sands Brae y luego en Robbie's Park, y está en Stark's Park desde 1891. Se hizo profesional hacia 1892 y sociedad limitada en 1907.",
+        "Elegido para la Liga escocesa en 1902-03, el primer equipo de Fife en lograrlo, ganó la Segunda División en 1907-08 y compartió el título en 1909-10, con lo que subió a Primera. En 1913 jugó su única final de la Copa de Escocia y perdió 2-0 contra el Falkirk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raith_Rovers_F.C.",
+        "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
+      ]
     }
   },
   "person": {

@@ -48,7 +48,7 @@ In the game's words: a guess 4955 (`placeholder`, no source yet), an estimate 86
 | `core/internationals/home_championship.json` | 24 | 0 | 0 | 24 |
 | `core/language_rates.json` | 0 | 9 | 8 | 17 |
 | `core/morale/rules.json` | 19 | 0 | 0 | 19 |
-| `core/people.json` | 381 | 0 | 0 | 381 |
+| `core/people.json` | 395 | 0 | 0 | 395 |
 | `core/press/papers.json` | 5 | 0 | 0 | 5 |
 | `core/recruitment/agents.json` | 4 | 0 | 0 | 4 |
 | `core/recruitment/newspapers.json` | 0 | 14 | 0 | 14 |
@@ -69,11 +69,11 @@ In the game's words: a guess 4955 (`placeholder`, no source yet), an estimate 86
 | `core/training/tuning.json` | 330 | 0 | 0 | 330 |
 | `core/training/weeks.json` | 0 | 2 | 0 | 2 |
 | `core/travel/tuning.json` | 71 | 0 | 0 | 71 |
-| `season-1889-90/people.json` | 631 | 0 | 0 | 631 |
+| `season-1889-90/people.json` | 619 | 0 | 0 | 619 |
 | `season-1889-90/seasons/1889-90/contracts.json` | 3 | 0 | 0 | 3 |
 | `season-1889-90/seasons/1889-90/economy.json` | 3 | 0 | 0 | 3 |
 | `season-1889-90/seasons/1889-90/season.json` | 2 | 0 | 0 | 2 |
-| `season-1892-93/people.json` | 466 | 0 | 0 | 466 |
+| `season-1892-93/people.json` | 464 | 0 | 0 | 464 |
 | `season-1892-93/seasons/1890-91/season.json` | 1 | 0 | 0 | 1 |
 | `season-1892-93/seasons/1891-92/season.json` | 1 | 0 | 0 | 1 |
 | `season-1892-93/seasons/1892-93/contracts.json` | 3 | 0 | 0 | 3 |
@@ -489,7 +489,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/match/watch/ClipPlaybackTest.java` | 136, 137 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/match/watch/OfficialsFeedTest.java` | 96 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/screens/DelegateLetterLayoutTest.java` | 46 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 53 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 59 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackBadFieldTests.java` | 66 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackTests.java` | 50 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/generators/RatingFromEvidenceTests.java` | 92 |
