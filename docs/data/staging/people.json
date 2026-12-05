@@ -70265,11 +70265,12 @@
     "id": "rowland-codling-1865",
     "firstName": "Rowland",
     "lastName": "Codling",
-    "born": "1865",
+    "born": "1880-02-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Rowland_Codling"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (aston-villa); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong)."
   },

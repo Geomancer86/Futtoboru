@@ -215808,5 +215808,29 @@
     ],
     "notes": "R-794: own article prints the full birth date; career Leeds City 1905-1908 covers 1905-06; staged name ties",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rowland-codling-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-02-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rowland_Codling"
+    ],
+    "notes": "PM 2026-12-05: born 22 Feb 1880 as printed in his article (R-794 read it; held only because of the wrong Villa 1905-06 entry).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rowland-codling-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rowland_Codling"
+    ],
+    "notes": "PM 2026-12-05.",
+    "applied": true
   }
 ]
