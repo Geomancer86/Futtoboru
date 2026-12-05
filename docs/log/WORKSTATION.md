@@ -1583,3 +1583,6 @@
 
 - 2026-12-05 · DONE · CAL-25 · merged (ecs-0.50: 5+ wins 7.8 -> 11.3% (real 11.5), penalties 40 -> 71-73%, bands held by probe; refereeDiscretionShare 0.105; slow CAL-E gate to confirm on Jenkins); STATUS docs conflict merged by hand
 - 2026-12-05 · CLAIM · PASS-WHY · last Season 2.5 card
+
+- 2026-12-05 · BLOCKED->DONE · FIX-RED469 · DEV #469 red (2): ReferenceResults seasons unsorted after the 1893 Argentina pack (History listed 1893 last; now sorted), TestMatchReportTests read the base bundle only (ARG-AI paper_abroad keys raw in the test; now BundleFragments.builtIn); fixed by WS PM inline, tests + 9 guards green
+- 2026-12-05 · DONE · PASS-WHY · merged (long balls counted apart, team + player pass columns ground-only with Long column, era why line; no engine change). Season 2.5 R1-R8 + S2-S4 all merged; S1 green streak next.
