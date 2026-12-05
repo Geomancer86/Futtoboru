@@ -1,0 +1,59 @@
+{
+  "id": "1901",
+  "name": "1901 Season",
+  "description": "Staged pack for the 1901 season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1901-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1901.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1901",
+      "competition": "argentine-primera-division",
+      "name": "1901 Argentine Association Football League",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "belgrano-athletic-club",
+        "quilmes-cricket-club",
+        "lomas-athletic"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1901.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)"
+      ],
+      "notes": "Four clubs as printed by RSSSF (Alumni, Belgrano Athletic, Quilmes, Lomas Athletic) and es Wikipedia; double round-robin, six matches each, 19 May to 30 August (RSSSF, es Wikipedia, same 12 rows and table). English High School Athletic Club is Alumni from 1901 (staged nameHistory: buenos-aires-english-high-school). \"Quilmes\" is mapped to quilmes-cricket-club (renamed Quilmes Athletic Club on 14 Oct 1901 per the staged record; the 1900 mapping is kept). Alumni clinched the title on 4 August (es Wikipedia: the round of 4 August; RSSSF: the 4 August match). Alumni played its home matches at Flores (printed on both pages). Points 2 a win, 1 a draw (implied by the printed table, rule not stated). Lobos is absent (barred by the league in 1900, staged note). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1901.html",
+          "notes": "First match printed 19 May 1901 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-30",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1901.html",
+          "notes": "Last match printed 30 August 1901 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1901.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1901, every month in the start year (inverted)."
+    }
+  ]
+}
