@@ -28,7 +28,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CARRY-89b: wire "Carry on my 1888-89 career" into New Game > 1889-90 | WORKSTATION | `ws/CARRY-89b` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
-| RAT-E8 (D62, B3 next #2): player page 'rated from: 14 League apps, 2 goals, 1 cap' + confidence stars (D46 why line), headless layout test | BOOK3PRO | `b3/RAT-E8` | 2026-12-04 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
