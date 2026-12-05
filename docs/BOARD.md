@@ -23,7 +23,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RAT-E6 (D62, B3 next #3): tools/data/rating_review.py — top-30/15 per season + the five review flags, one md per season (club finish a flag only) | BOOK3PRO | `b3/RAT-E6` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
