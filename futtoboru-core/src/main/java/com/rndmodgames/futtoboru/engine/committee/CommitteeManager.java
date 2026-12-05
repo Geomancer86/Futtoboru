@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
@@ -138,7 +139,23 @@ public final class CommitteeManager {
             // a new secretary starts afresh
             c.setSecretaryId(holder);
             c.setSecretarySince(holder != null ? today : null);
-            c.setConfidence(START_CONFIDENCE);
+            // CAREER-07: the player's background is the committee's first impression of him
+            // (CAREER-07, D31: the same for an AI club's secretary)
+            Person man = null;
+            if (holder != null) {
+                Person owner = game.getOwner();
+                if (owner != null && holder.equals(owner.getId())) {
+                    man = owner;
+                } else {
+                    for (Person p : game.getAllPersons()) {
+                        if (holder.equals(p.getId())) {
+                            man = p;
+                            break;
+                        }
+                    }
+                }
+            }
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }
@@ -823,6 +840,10 @@ public final class CommitteeManager {
             int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
             int fame = SecretaryFame.applySeason(judged, year, SecretaryFame.season(fplace, c.getTargetPosition(), cup,
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
+            if (!ours) {
+                // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, today.toLocalDate());
+            }
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
                         .append('\n');

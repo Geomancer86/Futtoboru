@@ -16,6 +16,8 @@ public final class NewManagerForm {
     public String birthDate;
     public Country country;
     public State state;
+    /** CAREER-07: the background's data id ({@link Backgrounds}); null or unknown is the clerk */
+    public String background = Backgrounds.DEFAULT;
 
     public NewManagerForm() {
     }
@@ -26,5 +28,11 @@ public final class NewManagerForm {
         this.birthDate = birthDate;
         this.country = country;
         this.state = state;
+    }
+
+    public NewManagerForm(String firstName, String lastName, String birthDate, Country country, State state,
+            String background) {
+        this(firstName, lastName, birthDate, country, state);
+        this.background = background;
     }
 }

@@ -60,7 +60,29 @@ class TopBarOverflowLayoutTest extends SaveScreenHarness {
             assertWhole(bar.fixtureLine(), "continue " + size[0] + " fixture");
             assertNoOverlap(bar, "continue " + size[0]);
             assertNotNull(button("continue_game"), "Continue shows");
+            // QOL2 after-tour: the tour showed "PREST..." at 1280; the date shortens below 1600 so the name reads whole
+            Label name = labelWithText(bar, game.getCurrentClub().getName());
+            assertNotNull(name, "the club name is on the bar");
+            // below 1600 stage units (1280, and 2560 at 2x) most of it ("Preston Nort..."), wider all of it
+            float share = bar.getStage().getWidth() < 1600 ? 0.75f : 1f;
+            assertTrue(name.getWidth() >= name.getPrefWidth() * share - 0.5f, "continue " + size[0] + " club name: "
+                    + name.getWidth() + " of " + name.getPrefWidth());
         }
+    }
+
+    private static Label labelWithText(Group group, String text) {
+        for (Actor child : group.getChildren()) {
+            if (child instanceof Label && text.contentEquals(((Label) child).getText())) {
+                return (Label) child;
+            }
+            if (child instanceof Group) {
+                Label found = labelWithText((Group) child, text);
+                if (found != null) {
+                    return found;
+                }
+            }
+        }
+        return null;
     }
 
     /** a label drawn at (at least) the width of its whole text: no "..." */

@@ -52,7 +52,56 @@ public final class HistoryProvider {
             }
             return null;
         };
-        return build(data, game.getGameStartDate(), leagues, game.getAllCups(), clubName);
+        List<HistoryEntry> out = build(data, game.getGameStartDate(), leagues, game.getAllCups(), clubName);
+        // CARRY-89b: a season carried from a save sits in the league competition (the new season's League is founded
+        // later or holds only its own edition): its final table is history too, once
+        java.util.Set<Object> shown = new java.util.HashSet<>();
+        for (League league : safe(leagues)) {
+            for (CompetitionEdition ed : safe(league.getEditions())) {
+                if (ed != null) {
+                    shown.add(editionKey(ed));
+                }
+            }
+        }
+        for (Competition competition : safe(game.getAllLeagues())) {
+            for (CompetitionEdition ed : safe(competition.getEditions())) {
+                if (ed != null && !ed.getFinalStandings().isEmpty() && shown.add(editionKey(ed))) {
+                    out.add(playedLeague(competition.getName(), ed, clubName));
+                }
+            }
+        }
+        out = withoutReplayed(out);
+        out.sort(Comparator.<HistoryEntry>comparingInt(e -> -e.startYear).thenComparing(e -> e.cup));
+        return out;
+    }
+
+    /** an edition's id (the same after a save and load), else the object itself */
+    private static Object editionKey(CompetitionEdition ed) {
+        return ed.getId() != null ? (Object) ed.getId() : ed;
+    }
+
+    /**
+     * CARRY-89b: a season this career played before its world's start (carried on from a save) is shown as played,
+     * not from the real results: a reference entry with a played one of the same season, kind and name goes.
+     */
+    public static List<HistoryEntry> withoutReplayed(List<HistoryEntry> all) {
+        List<HistoryEntry> out = new ArrayList<>();
+        for (HistoryEntry e : all) {
+            boolean replayed = false;
+            if (e.source == HistoryEntry.Source.REFERENCE) {
+                for (HistoryEntry p : all) {
+                    if (p.source == HistoryEntry.Source.PLAYED && p.cup == e.cup && p.season.equals(e.season)
+                            && p.competition != null && p.competition.equalsIgnoreCase(e.competition)) {
+                        replayed = true;
+                        break;
+                    }
+                }
+            }
+            if (!replayed) {
+                out.add(e);
+            }
+        }
+        return out;
     }
 
     /**

@@ -66,7 +66,10 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.BallSegment;
  * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles; from 1891 the referee
  * rules, a linesman's flag weighed by his view: ENG-LINESMEN). Upheld: indirect free kick
  * where it happened (direct from 1903; a penalty from 1891 in the penalty zone), very rarely a sending-off after a
- * violent foul. Refused: play goes on.</li>
+ * violent foul. Refused: play goes on. RULE-EFF1: the referee also takes up a dangerous foul nobody appealed (1889),
+ * any foul or handball (1891, on the field) and everything (1895, full control), each on the appeal draw itself; a
+ * dangerous fair charge is a foul from 1892 (a free kick), a push in the zone a penalty offence from 1893, and the
+ * penalty taker's second touch an indirect free kick from 1892.</li>
  * <li><b>Clock:</b> half-time at the end of the tick that reaches {@link PlayStateComponent#halfTicks}: ends change,
  * players and officials change ends (mirrored through the centre), {@link AthleteComponent#halfTime}, kick-off by the
  * other side. Full time after two halves: the ball stays dead.</li>
@@ -360,6 +363,9 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     // ---- the ball played: offside -----------------------------------------------------------------------------------
 
     private void played(ActionRecord r, long now) {
+        if (secondTouch(r, now)) {
+            return;
+        }
         if (state.directTaker != r.actor) {
             state.directFrom = -1;
             state.directTaker = -1;
@@ -372,6 +378,27 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             }
         }
         snapshot(r.team, r.actor, r.beforeX, now);
+    }
+
+    /**
+     * RULE-EFF1 (IFAB 1892, Law 14): the penalty taker plays the ball again before any other player has (off the post,
+     * the bar or the keeper's body without a play of his): an indirect free kick to the defenders where he played it.
+     * Plain to every official at the spot, so no appeal and no draw. Before 1892 he may follow up. True if play stopped.
+     */
+    private boolean secondTouch(ActionRecord r, long now) {
+        if (rules.penaltyKickerSecondTouch() || state.directFrom != RestartType.PENALTY_KICK.ordinal()
+                || state.directTaker != r.actor) {
+            return false;
+        }
+        Team defenders = TEAMS[r.team].other();
+        LawRecord rec = recordOrSpare(LawRecord.SECOND_TOUCH, now);
+        rec.offender = r.actor;
+        rec.x = r.beforeX;
+        rec.y = r.beforeY;
+        rec.given = true;
+        secondTouches++;
+        award(rec, freeKick(defenders, r.beforeX, r.beforeY, false), now);
+        return true;
     }
 
     /** {@code q} plays the ball after a team-mate: appeal if he was (nearly) offside. True if play stopped. */
@@ -472,7 +499,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             if (dx * dx + dy * dy > (b.radius + reach) * (b.radius + reach) || ball.z > pp.action.handMaxZ) {
                 continue;
             }
-            if (!takenUp(lp.appealHandball, 1)) {
+            if (!takenUpFoul(lp.appealHandball, 1, false)) {
                 continue;
             }
             Team wronged = b.team.other();
@@ -481,8 +508,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             rec.x = ball.x;
             rec.y = ball.y;
             state.appeals++;
-            if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), 1,
-                    foulNoise, ball.x, ball.y, Double.NaN)) {
+            if (judgeTaken(rec, wronged.ordinal(), 1, foulNoise, ball.x, ball.y)) {
                 state.appealsGiven++;
                 award(rec, freeKick(wronged, ball.x, ball.y, true), now);
             }
@@ -494,7 +520,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * umpires decide; upheld, a free kick where he handled it (a penalty from 1891 in the zone). True if play stopped.
      */
     private boolean outfieldHandball(ActionRecord r, long now) {
-        if (!takenUp(lp.appealHandball, 1)) {
+        if (!takenUpFoul(lp.appealHandball, 1, false)) {
             return false;
         }
         Team wronged = TEAMS[r.team].other();
@@ -503,8 +529,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = r.beforeX;
         rec.y = r.beforeY;
         state.appeals++;
-        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), 1,
-                foulNoise, r.beforeX, r.beforeY, Double.NaN)) {
+        if (!judgeTaken(rec, wronged.ordinal(), 1, foulNoise, r.beforeX, r.beforeY)) {
             return false;
         }
         state.appealsGiven++;
@@ -581,7 +606,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * upheld, a free kick where it happened (a penalty from 1891 in the zone), very rarely a sending-off.
      */
     private void foul(ContactRecord c, int victim, int offender, int kind, double evidence, double chance, long now) {
-        if (!takenUp(chance, evidence)) {
+        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs)) {
             return;
         }
         int vs = slotOf(victim);
@@ -596,8 +621,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = c.x;
         rec.y = c.y;
         state.appeals++;
-        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
-                foulNoise, c.x, c.y, Double.NaN)) {
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, c.x, c.y)) {
             return;
         }
         state.appealsGiven++;
@@ -607,7 +631,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         } else {
             pushesGiven++;
         }
-        award(rec, freeKick(wronged, c.x, c.y, true), now);
+        // RULE-EFF1: a push is a penalty offence only from IFAB 1893 (the 1891 law: tripping, holding, handling)
+        award(rec, freeKick(wronged, c.x, c.y, true, kind != LawRecord.FOUL_PUSH || rules.penaltyForPushing()), now);
         if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
             sendOff(offender, c.x, c.y, now);
         }
@@ -626,12 +651,14 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             evidence = 1;
         } else if (fall == ContactRecord.DOWN) {
             kind = LawRecord.FOUL_ROUGH;
-            evidence = -1;
+            // RULE-EFF1: from IFAB 1892 play likely to cause injury is a foul: a fair charge this hard is punished
+            evidence = rules.dangerousPlay() && c.impulseNs >= lp.dangerousImpulseNs ? 1 : -1;
         } else {
             return;
         }
+        boolean dangerousRough = kind == LawRecord.FOUL_ROUGH && evidence > 0;
         double chance = evidence > 0 ? lp.appealFoul : lp.appealFairChargeDown;
-        if (!takenUp(chance, evidence)) {
+        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs)) {
             return;
         }
         int vs = slotOf(victim);
@@ -646,13 +673,16 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = c.x;
         rec.y = c.y;
         state.appeals++;
-        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
-                foulNoise, c.x, c.y, Double.NaN)) {
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, c.x, c.y)) {
             return;
         }
         state.appealsGiven++;
         state.foulsGiven++;
-        award(rec, freeKick(wronged, c.x, c.y, true), now);
+        if (dangerousRough) {
+            dangerousGiven++;
+        }
+        // RULE-EFF1: dangerous play (1892) is a free kick, never a penalty offence
+        award(rec, freeKick(wronged, c.x, c.y, true, !dangerousRough), now);
         if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
             sendOff(offender, c.x, c.y, now);
         }
@@ -683,13 +713,22 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * the referee judges intentional (CAL-E: {@link LawsParams#penaltyAwardShare} of them).
      */
     private Restart freeKick(Team team, double x, double y, boolean penaltyPossible) {
+        return freeKick(team, x, y, penaltyPossible, true);
+    }
+
+    /**
+     * As {@link #freeKick(Team, double, double, boolean)}; RULE-EFF1: {@code penaltyOffence} false for a foul the laws
+     * of the day do not punish with a penalty (a push before 1893, dangerous play). The award draw is made all the same,
+     * so the penalty fork reads the same numbers whatever the offence.
+     */
+    private Restart freeKick(Team team, double x, double y, boolean penaltyPossible, boolean penaltyOffence) {
         double hl = pitch.halfLength();
         double hw = pitch.halfWidth();
         x = Math.max(-hl, Math.min(hl, x));
         y = Math.max(-hw, Math.min(hw, y));
         if (penaltyPossible && rules.penalties()) {
             PitchEnd end = ends.endDefendedBy(team.other());
-            if (pitch.inPenaltyZone(end, x, y) && penaltyAward.nextDouble() < lp.penaltyAwardShare) {
+            if (pitch.inPenaltyZone(end, x, y) && penaltyAward.nextDouble() < lp.penaltyAwardShare && penaltyOffence) {
                 double px = end.sign() * (hl - 12 * PitchParams.YARD);
                 return new Restart(RestartType.PENALTY_KICK, team, new Vec3(px, 0, 0),
                         rules.offsideFrom(RestartType.PENALTY_KICK), true, false);
@@ -707,6 +746,48 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private boolean takenUp(double chance, double evidence) {
         double u = appealRandom.nextDouble();
         return u < chance || rules.refereeFullControl() && evidence > 0 && u < lp.refereeOwnCallShare;
+    }
+
+    /**
+     * RULE-EFF1: as {@link #takenUp} for a foul or handball, on the same single draw: below the appeal chance the
+     * wronged side appealed; else, for a real one, the referee takes it up himself with the largest share the laws of the
+     * day give him: {@link LawsParams#refereeOwnCallShare} under full control (1895),
+     * {@link LawsParams#refereeDiscretionShare} acting without appeal (1891), {@link LawsParams#refereeDangerShare} for
+     * a dangerous foul (1889). Sets {@link #ownCall} when nobody appealed. Before 1889-90 it is {@link #takenUp}.
+     */
+    private boolean takenUpFoul(double chance, double evidence, boolean dangerous) {
+        double u = appealRandom.nextDouble();
+        ownCall = false;
+        if (u < chance) {
+            return true;
+        }
+        if (!(evidence > 0)) {
+            return false;
+        }
+        double share = rules.refereeFullControl() ? lp.refereeOwnCallShare : 0;
+        if (rules.refereeActsWithoutAppeal()) {
+            share = Math.max(share, lp.refereeDiscretionShare);
+        }
+        if (dangerous && rules.refereeFreeKickWithoutAppeal()) {
+            share = Math.max(share, lp.refereeDangerShare);
+        }
+        ownCall = u < share;
+        return ownCall;
+    }
+
+    /**
+     * The officials decide a foul or handball just taken up: an appeal must be heard (unless under full control); one
+     * the referee took up himself ({@link #ownCall}, RULE-EFF1) need not be. The same draws either way.
+     */
+    private boolean judgeTaken(LawRecord rec, int wronged, double evidence, Adjudicator.Noise noise, double x,
+            double y) {
+        if (ownCall) {
+            ownCalls++;
+            return adjudicator.judgeOwnCall(officials, cachedOfficials, rules.refereeOnField(), rec, wronged, evidence,
+                    noise, x, y, Double.NaN);
+        }
+        return adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged, evidence, noise, x, y,
+                Double.NaN);
     }
 
     /** An upheld appeal: the ball is dead for {@code restart}. */
@@ -942,6 +1023,26 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private long tripsGiven;
     private long pushesGiven;
     private long handballsGiven;
+    /** RULE-EFF1: the infringement being judged was taken up by the referee himself (no appeal). */
+    private boolean ownCall;
+    private long ownCalls;
+    private long dangerousGiven;
+    private long secondTouches;
+
+    /** RULE-EFF1: fouls and handballs the referee took up himself, unappealed (1889 dangerous play, 1891+). */
+    public long ownCalls() {
+        return ownCalls;
+    }
+
+    /** RULE-EFF1: dangerous fair charges given as fouls (1892+). */
+    public long dangerousGiven() {
+        return dangerousGiven;
+    }
+
+    /** RULE-EFF1: penalty takers who played the ball a second time before anyone else (1892+). */
+    public long secondTouches() {
+        return secondTouches;
+    }
 
     /** B-16: trips, pushes and outfield handballs given so far this match (statistics, not state). */
     public long tripsGiven() {

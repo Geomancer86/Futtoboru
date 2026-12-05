@@ -167,8 +167,10 @@ public final class InstantMatchEngine implements MatchEngine {
         // before the laws have it, so a match of 1888-89 is the same draw for draw)
         RandomSource penalties = PenaltyKicks.inForce(fixture) ? random.fork("penalties") : null;
         List<PenaltyKicks.Kick> kicks = new ArrayList<>();
+        // RULE-EFF1: the chance of a kick in a half by the laws of the day (pushing a penalty offence from 1893)
+        double award = penalties != null ? PenaltyKicks.awardPerHalf(fixture) : 0;
         if (penalties != null) {
-            first = penalties(first, home, away, 0, HALF, 0, 0, 0, 0, kicks, penalties);
+            first = penalties(first, home, away, 0, HALF, 0, 0, 0, 0, kicks, penalties, award);
         }
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
@@ -204,7 +206,7 @@ public final class InstantMatchEngine implements MatchEngine {
                 random.fork("half:2"));
         if (penalties != null) {
             second = penalties(second, home2, away2, HALF, FULL_TIME, first.homeGoals, first.awayGoals,
-                    first.homeScorers.size(), first.awayScorers.size(), kicks, penalties);
+                    first.homeScorers.size(), first.awayScorers.size(), kicks, penalties, award);
         }
 
         List<Long> homeScorers = new ArrayList<>(first.homeScorers);
@@ -380,21 +382,21 @@ public final class InstantMatchEngine implements MatchEngine {
      * @param homeBase the home side's goals before this half's scorers (the index of its first goal in the match)
      */
     private static Half penalties(Half half, Side home, Side away, int from, int to, int homeBefore, int awayBefore,
-            int homeBase, int awayBase, List<PenaltyKicks.Kick> kicks, RandomSource stream) {
+            int homeBase, int awayBase, List<PenaltyKicks.Kick> kicks, RandomSource stream, double award) {
         List<Long> homeScorers = new ArrayList<>(half.homeScorers);
         List<Long> awayScorers = new ArrayList<>(half.awayScorers);
         int homeGoals = half.homeGoals + kick(true, home, away, to, from, homeBefore + half.homeGoals,
-                half.homeGoals, homeScorers, homeBase, kicks, stream);
+                half.homeGoals, homeScorers, homeBase, kicks, stream, award);
         int awayGoals = half.awayGoals + kick(false, away, home, to, from, awayBefore + half.awayGoals,
-                half.awayGoals, awayScorers, awayBase, kicks, stream);
+                half.awayGoals, awayScorers, awayBase, kicks, stream, award);
         return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
     }
 
     /** One side's chance of a penalty kick in a half; the goals it adds (0 or 1). */
     private static int kick(boolean home, Side side, Side other, int to, int from, int goalsSoFar, int halfGoals,
-            List<Long> scorers, int base, List<PenaltyKicks.Kick> kicks, RandomSource stream) {
+            List<Long> scorers, int base, List<PenaltyKicks.Kick> kicks, RandomSource stream, double award) {
         PenaltyKicks.Kick k = PenaltyKicks.draw(home, side.sheet, canScore(side.club, side.injuries, to),
-                other.sheet, TeamSheets.squadById(other.club), from, to, stream);
+                other.sheet, TeamSheets.squadById(other.club), from, to, stream, award);
         if (k == null || goalsSoFar >= MAX_GOALS || scorers.size() != halfGoals) {
             return 0;
         }

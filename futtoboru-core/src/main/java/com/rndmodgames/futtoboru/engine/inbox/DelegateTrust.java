@@ -308,6 +308,22 @@ public final class DelegateTrust {
         return judged;
     }
 
+    /**
+     * CAREER-04a: the outcome of an answered letter (delegated, or answered by the secretary himself with its
+     * {@code handledOn} and {@code handledMen} kept by {@code CraftLearning}), or null while it is not plain yet.
+     */
+    public static String judgeAnswer(SaveGame game, Club club, Message letter, LocalDate today) {
+        if (game == null || club == null || letter == null || letter.getHandledOn() == null || today == null) {
+            return null;
+        }
+        return judge(game, club, letter, today);
+    }
+
+    /** @return true for an outcome to learn from (good or poor), false for none or not yet */
+    public static boolean telling(String outcome) {
+        return outcome != null && (GOOD.contains(outcome) || POOR.contains(outcome));
+    }
+
     /** @return the outcome of a delegated letter's answer, or null while it is not plain yet */
     static String judge(SaveGame game, Club club, Message letter, LocalDate today) {
         LocalDateTime since = letter.getHandledOn();

@@ -113,6 +113,15 @@ public final class Adjudicator {
         return judge(officials, count, refereeOnField, record, appealingTeam, evidence, n, x, y, lineX, true);
     }
 
+    /**
+     * RULE-EFF1: as {@link #judge} for an infringement the referee took up himself (1889 dangerous play, 1891 his
+     * acting without appeal): nobody shouted, so nothing need be heard. The same three draws.
+     */
+    public boolean judgeOwnCall(OfficialComponent[] officials, int count, boolean refereeOnField, LawRecord record,
+            int appealingTeam, double evidence, Noise n, double x, double y, double lineX) {
+        return judge(officials, count, refereeOnField, record, appealingTeam, evidence, n, x, y, lineX, false);
+    }
+
     /** As {@link #judge} for a disputed goal: every official goes to the goal, so the appeal is always heard. */
     public boolean judgeAtGoal(OfficialComponent[] officials, int count, boolean refereeOnField, LawRecord record,
             int appealingTeam, double evidence, Noise n, double x, double y, double lineX) {

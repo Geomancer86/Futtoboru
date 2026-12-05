@@ -1,0 +1,92 @@
+[
+ {
+  "id": "clerk",
+  "name": "Clerk",
+  "fame": 0,
+  "physical": 0,
+  "technical": 0,
+  "mental": 1,
+  "keeper": 0,
+  "committee": 3,
+  "press": 0,
+  "players": 0,
+  "network": [],
+  "weight": 4,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CAREER-07: the default background (placeholder, D30; CAREER-R researches the real honorary secretaries): a clerk keeps the books, knows few footballers."
+ },
+ {
+  "id": "schoolmaster",
+  "name": "Schoolmaster",
+  "fame": 2,
+  "physical": -1,
+  "technical": -1,
+  "mental": 2,
+  "keeper": 0,
+  "committee": 5,
+  "press": 3,
+  "players": -3,
+  "network": [],
+  "weight": 2,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CAREER-07 placeholder (CAREER-R): known in the town, a letter-writer, an outsider to the dressing room."
+ },
+ {
+  "id": "old-player",
+  "name": "Old player",
+  "fame": 4,
+  "physical": 2,
+  "technical": 2,
+  "mental": -2,
+  "keeper": 0,
+  "committee": -3,
+  "press": 0,
+  "players": 6,
+  "network": [
+   "lancashire",
+   "scotland-west"
+  ],
+  "weight": 3,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CAREER-07 placeholder (CAREER-R): knows the men and the trade routes of professional players, not the books."
+ },
+ {
+  "id": "tradesman",
+  "name": "Tradesman",
+  "fame": -2,
+  "physical": 1,
+  "technical": 0,
+  "mental": 1,
+  "keeper": 0,
+  "committee": 2,
+  "press": -2,
+  "players": 2,
+  "network": [],
+  "weight": 3,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CAREER-07 placeholder (CAREER-R): a local shopkeeper or works foreman; the committee's own sort of man, little name in the papers."
+ },
+ {
+  "id": "gentleman-amateur",
+  "name": "Gentleman amateur",
+  "fame": 5,
+  "physical": -1,
+  "technical": 1,
+  "mental": 1,
+  "keeper": 0,
+  "committee": 6,
+  "press": 5,
+  "players": -4,
+  "network": [
+   "london"
+  ],
+  "weight": 1,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CAREER-07 placeholder (CAREER-R): a name in the papers and at the Association, a stranger to the professionals."
+ }
+]

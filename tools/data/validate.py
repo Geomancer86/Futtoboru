@@ -538,9 +538,17 @@ SPECS = {
                        "sources": ("strs", True), "notes": ("str", False)},
     # DIFF-01: one difficulty modifier row (placeholder values for Easy / Normal / Hard)
     "difficulty_mod": {"id": ("str", True), "group": ("str", True), "name": ("str", True), "easy": ("num", True),
-                       "normal": ("num", True), "hard": ("num", True), "unit": ("str", True), "label": ("str", True),
+                       "normal": ("num", True), "hard": ("num", True), "policyEasy": ("num", False),
+                       "policyNormal": ("num", False), "policyHard": ("num", False), "unit": ("str", True), "label": ("str", True),
                        "description": ("str", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
+    # CAREER-07: a secretary's background (starting differences, placeholder values)
+    "career_background": {"id": ("str", True), "name": ("str", True), "fame": ("int", True), "physical": ("int", True),
+                          "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
+                          "committee": ("int", True), "press": ("int", True), "players": ("int", True),
+                          "network": ("strs", True), "weight": ("int", True),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
     # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
     "charity_cup": {"id": ("str", True), "name": ("str", True), "region": ("str", True), "charity": ("str", True),
                     "founded": ("int", False), "clubs": ("refs:club", True), "startMonth": ("int", True),
@@ -595,6 +603,7 @@ PACK_FILES = {
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
     "career/difficulty.json": ("difficulty_mod", None),
+    "career/backgrounds.json": ("career_background", None),
     "club/stature.json": ("stature_tuning", None),
     "cups/charity_cups.json": ("charity_cup", None),
     "cups/charity_tuning.json": ("charity_tuning", None),

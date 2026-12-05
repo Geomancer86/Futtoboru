@@ -92,7 +92,12 @@ class DeskAndUndoTest extends BaseTest {
     @Test
     void theDeskHasARowPerDelegableKindAndFollowsThePolicies() {
         List<DeskRows.Row> rows = DeskRows.of(g, mine, root);
-        assertEquals(DelegationCatalog.rules().size(), rows.size(), "one row per delegable kind of letter");
+        // TRAIN-AUTO / PRICE-AI: standing-only rules (training, admission: no letters) are not desk rows
+        long letterRules = DelegationCatalog.rules().stream()
+                .filter(r -> com.rndmodgames.futtoboru.data.DelegationPolicy.SCOPE_CATEGORY.equals(r.str("scope"))
+                        || com.rndmodgames.futtoboru.data.DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(r.str("scope")))
+                .count();
+        assertEquals(letterRules, rows.size(), "one row per delegable kind of letter");
         DeskRows.Row recruitment = row(rows, "recruitment");
         assertNull(recruitment.delegate(), "no policy: the secretary answers them himself");
         assertNull(recruitment.policy());

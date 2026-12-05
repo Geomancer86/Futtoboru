@@ -75,8 +75,28 @@ public class CurrentDateAndTimeWidget extends VisTable {
         if (saveGame.getGameDate() != null) {
             
             // DatabaseLoader.formatter.format(availableSeasonsSelectBox.getSelected().getStartDate())
-            dateValueLabel.setText(dateFormatter.format(saveGame.getGameDate()));
+            dateValueLabel.setText(formatter().format(saveGame.getGameDate()));
             timeValueLabel.setText(timeFormatter.format(saveGame.getGameDate()));
+        }
+    }
+
+    /** QOL2 after-tour: below this stage width the top bar shows "Thu, Feb 28, 1889", so the club name keeps its room */
+    static final float SHORT_DATE_BELOW = 1600f;
+    private final DateTimeFormatter weekdayFormatter = GameFormat.formatter(GameFormat.WEEKDAY);
+
+    DateTimeFormatter formatter() {
+        return getStage() != null && getStage().getWidth() < SHORT_DATE_BELOW ? weekdayFormatter : dateFormatter;
+    }
+
+    /** a resize changes the stage width: pick the date form again */
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+        if (saveGame != null && saveGame.getGameDate() != null) {
+            String text = formatter().format(saveGame.getGameDate());
+            if (!dateValueLabel.textEquals(text)) {
+                dateValueLabel.setText(text);
+            }
         }
     }
 }

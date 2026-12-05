@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.CountryOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
@@ -55,6 +56,7 @@ import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -106,6 +108,10 @@ public class NewCareerScreen implements Screen {
     private List<CountryOption> countries = new ArrayList<>();
     private SavedManager selectedManager;
     private boolean creatingManager;
+    /** CAREER-07: the background pick of the manager form (its ids in order) and the words under it */
+    private final com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+    private final List<String> backgroundIds = new ArrayList<>();
+    private Label backgroundInfo;
     private boolean unattached;
     /** the furthest step shown: the summary's background and club appear once "Your start" was reached */
     private int reached = SEASON;
@@ -451,7 +457,8 @@ public class NewCareerScreen implements Screen {
                         .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
             }
             card.add().expandY().row();
-            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
+            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm")).row();
+            carryOnChoice(card, option);
             grid.addActor(card);
         }
         content.add(grid).growX().left();
@@ -526,6 +533,7 @@ public class NewCareerScreen implements Screen {
         form.add(new WrapLabel(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
         placeOfBirth.setBoxWidth(fieldWidth);
         form.add(placeOfBirth).colspan(2).minWidth(UiTheme.space("none")).padBottom(UiTheme.space("md")).row();
+        addBackgroundPick(form, fieldWidth);
 
         TextButton create = new VisTextButton(text("create_manager"));
         create.addListener(changed(this::createManager));
@@ -541,6 +549,57 @@ public class NewCareerScreen implements Screen {
         form.add(formErrors).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
                 .padTop(UiTheme.space("sm")).row();
         return form;
+    }
+
+    /** CAREER-07: the five backgrounds as a pick (default clerk) with the era line and the effects in words and stars */
+    private void addBackgroundPick(VisTable form, float fieldWidth) {
+        form.add(new WrapLabel(text("career_background"), skin.smallDimStyle)).colspan(2).row();
+        String keep = selectedBackgroundId();
+        backgroundIds.clear();
+        com.badlogic.gdx.utils.Array<String> names = new com.badlogic.gdx.utils.Array<>();
+        for (Backgrounds.Background b : Backgrounds.all()) {
+            backgroundIds.add(b.id());
+            names.add(Backgrounds.name(b));
+        }
+        for (com.badlogic.gdx.scenes.scene2d.EventListener l : backgroundBox.getListeners()) {
+            if (l instanceof com.badlogic.gdx.scenes.scene2d.utils.ChangeListener) {
+                backgroundBox.removeListener(l);
+            }
+        }
+        backgroundBox.setItems(names);
+        int index = backgroundIds.indexOf(keep);
+        backgroundBox.setSelectedIndex(Math.max(0, index));
+        backgroundBox.setName("background-box");
+        backgroundInfo = new WrapLabel("", skin.smallDimStyle);
+        backgroundInfo.setWrap(true);
+        backgroundBox.addListener(changed(this::showBackground));
+        showBackground();
+        form.add(backgroundBox).colspan(2).left().width(fieldWidth).padBottom(UiTheme.space("xs")).row();
+        form.add(backgroundInfo).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
+                .padBottom(UiTheme.space("md")).row();
+    }
+
+    private String selectedBackgroundId() {
+        int i = backgroundBox.getSelectedIndex();
+        return i >= 0 && i < backgroundIds.size() ? backgroundIds.get(i) : Backgrounds.DEFAULT;
+    }
+
+    private void showBackground() {
+        Backgrounds.Background b = Backgrounds.get(selectedBackgroundId());
+        if (b == null || backgroundInfo == null) {
+            return;
+        }
+        backgroundInfo.setText(Backgrounds.description(b) + "\n" + String.join("\n", Backgrounds.effectLines(b)));
+    }
+
+    /** the background box (the layout test picks each one) */
+    com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox() {
+        return backgroundBox;
+    }
+
+    /** the words under the background pick */
+    Label backgroundInfo() {
+        return backgroundInfo;
     }
 
     /** a cell at most {@code width} wide that shrinks with its table (PT1-02: nothing widens the step) */
@@ -787,6 +846,73 @@ public class NewCareerScreen implements Screen {
         if (option.season() != choices.season()) {
             pickSeason(option.season());
         }
+    }
+
+    // ------------------------------------------------------------------ CARRY-89b: carry on a career
+
+    /**
+     * CARRY-89b: a season that follows another start season offers two starts on its card, "Fresh start" (the season
+     * as New Game builds it) and "Carry on my 1888-89 career" (the save picker), and says what a carry-on keeps.
+     */
+    private void carryOnChoice(Button card, SeasonOption option) {
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        if (from == null) {
+            return;
+        }
+        final int index = seasons.indexOf(option);
+        String fromLabel = Season.label(SeasonCalendar.startYearOf(from.startDate().toLocalDate()));
+        String toLabel = Season.label(SeasonCalendar.startYearOf(option.startDate().toLocalDate()));
+        Label why = new WrapLabel(LanguageModLoader.format("newcareer_carry_why", fromLabel, toLabel),
+                skin.smallDimStyle);
+        why.setName("carry-why");
+        why.setWrap(true);
+        card.add(why).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+        TextButton fresh = new VisTextButton(text("newcareer_carry_fresh"));
+        fresh.setName("carry-fresh");
+        fresh.addListener(changed(() -> freshStartAt(index)));
+        TextButton carry = skin.primary(new VisTextButton(LanguageModLoader.format("newcareer_carry_on", fromLabel)));
+        carry.setName("carry-on");
+        carry.addListener(changed(() -> openCarryOn(index)));
+        ownClick(fresh);
+        ownClick(carry);
+        card.add(fresh).growX().padTop(UiTheme.space("xs")).row();
+        card.add(carry).growX().padTop(UiTheme.space("xxs"));
+    }
+
+    /** a button on a card: its press stays its own (the card under it is not picked as well) */
+    private static void ownClick(Actor button) {
+        button.addListener(new InputListener() {
+            @Override
+            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
+                event.stop();
+                return false;
+            }
+        });
+    }
+
+    /** CARRY-89b: "Fresh start" on a season card: the season picked (its world built), then the next step */
+    void freshStartAt(int index) {
+        pickSeasonAt(index);
+        refresh();
+        next();
+    }
+
+    /** CARRY-89b: "Carry on my career" on a season card: the save picker for the season before opens */
+    void openCarryOn(int index) {
+        if (leaving) {
+            return;
+        }
+        leaving = true;
+        Gdx.app.postRunnable(() -> game.setScreen(carryOnPicker(index, null)));
+    }
+
+    /** CARRY-89b: the save picker for the card at {@code index} (on {@code stage}; null = its own stage) */
+    CarryOverSavePicker carryOnPicker(int index, Stage on) {
+        SeasonOption option = seasons.get(index);
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        int fromYear = SeasonCalendar.startYearOf(from.startDate().toLocalDate());
+        return on == null ? new CarryOverSavePicker(game, option.season(), fromYear)
+                : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }
 
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
@@ -1310,7 +1436,8 @@ public class NewCareerScreen implements Screen {
     /** Create manager: checked, saved as a profile (as before) and selected; false with the mistakes shown */
     private boolean createManager() {
         NewManagerForm form = new NewManagerForm(firstNameField.getText(), lastNameField.getText(),
-                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
+                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState(),
+                selectedBackgroundId());
         Season season = choices.season();
         List<String> errors = NewCareerBuilder.validateManager(form, season != null ? season.getStartDate() : null);
         if (!errors.isEmpty()) {
@@ -1336,6 +1463,7 @@ public class NewCareerScreen implements Screen {
         firstNameField.setText("");
         lastNameField.setText("");
         birthDate.reset();
+        backgroundBox.setSelectedIndex(Math.max(0, backgroundIds.indexOf(Backgrounds.DEFAULT)));
         choices.manager(selectedManager.person());
         rebuildLater();
         return true;
