@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "barracas-central",
+      "club-atletico-atlanta",
+      "estudiantes-buenos-aires",
+      "quilmes-cricket-club",
+      "san-lorenzo-de-almagro",
+      "club-atletico-independiente",
+      "platense",
+      "club-atletico-lanus",
+      "palermo-buenos-aires",
+      "sportivo-buenos-aires",
+      "velez-sarsfield",
+      "club-atletico-defensores-de-belgrano",
+      "racing-club-avellaneda",
+      "club-atletico-tigre",
+      "river-plate-buenos-aires",
+      "estudiantil-porteno",
+      "ferro-carril-oeste",
+      "hispano-argentino",
+      "gimnasia-y-esgrima-la-plata",
+      "club-atletico-san-isidro"
+    ],
+    "reason": "Asociacion Amateurs 1922. (1) River Plate and San Lorenzo: the printed table gives each one game more than the rows (40, not 39): River Plate 25-11-4 GF 58 GA 18, San Lorenzo 24-12-4 GF 65 GA 25. The round 37 note says San Lorenzo 0-1 River Plate, suspended at 42 on 24 December 1922, was \"continued on May 13\" 1923, but no match of that date or result between the two is printed in the round lists (the match of 6 May is the replay of the round 42 match). The continuation is a row on 1923-05-13 with blank goals; its score is not printed and is not taken from the table. (2) Atlanta and Barracas Central: Barracas Central 1-1 Atlanta (11 June, suspended at 74, Barracas Central won points) is a row without goals; the printed table counts its goals in addition to the award (Atlanta GF 43 GA 41 against 42 and 40, Barracas Central GF 36 GA 54 against 35 and 53). Games, W-D-L and points of both equal the rows. The printed score is not taken into the row. Also listed: clubs whose awarded, withdrawn or continued rows (no goals) the computed table lacks.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ]
+  }
+]
