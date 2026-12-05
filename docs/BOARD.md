@@ -7,37 +7,36 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
-| CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
-| ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
-| DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
-| FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
-| W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
-| W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
-| RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
-| GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
-| CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
-| CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
-| CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
-| GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
+| SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
+| Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
+| CAL-25 (2.5 R1+R2): ECS big wins 6-10% -> 10-12% (real 11.5%), penalty conversion ~35% -> ~70% | WORKSTATION | `ws/CAL-25` | 2026-12-05 |
+| SAVE-DIET (2.5 S3): 1892 save ~29 MB vs 30 MB ceiling -> <=20 MB before Season 3 adds two leagues | WORKSTATION | `ws/SAVE-DIET` | 2026-12-05 |
+| CAL-CAREER2 (2.5 R4, option a): AI secretaries learn at the rate of their staff and preset, not a fixed 30 practice | WORKSTATION | `ws/CAL-CAREER2` | 2026-12-05 |
+| SOAK-GUARDS (2.5 S2): soak failures as invariant checks (debt, dismissals <=5, cup winner, start within means) | WORKSTATION | `ws/SOAK-GUARDS` | 2026-12-05 |
 | W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
 | GEN-WAR (WS ready 5 Dec, D65): generated squads for wartime 1915-19 history and 1938-39 | BOOK3PRO | `b3/GEN-WAR` | 2026-12-05 |
-## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
-| SEASON-DEC gameplay + QoL season: plan to 15 Dec (WS) / 23 Dec (B3), PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| Research track (D42/D61): research PM folds R-lanes into `research`; holding (free sources exhausted for the shipped packs) | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 1 | PT4-FIX (2.5 R7) | leftovers of the 4 Dec playtest triage + re-verify the recruit/counter-offer fix | Sonnet | BOOK3PRO.md:522 |
 
 ## Ready to take (2026-12-05, WS PM; either machine, claim above first)
-Plan of record stays [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (open cards there come first). Leftovers from 5 Dec:
+**Season 2.5 (fixes only, tag `v0.6.2` on 15 Dec):** green streak before the tag = 5 green DEV builds in a row + 3 green Windows soaks (S1, PMs watch).
+| Card | What | Model | Needs / source |
+|---|---|---|---|
+| PASS-WHY (R3) | ECS pass completion ~28%: check against the 1888 dribbling game; tune or explain it with a why line in the stats panel | Sonnet | WS engine lock: WS takes it |
+| VIEW-SCALE (R5) | watched match: players at the same depth drawn at different sizes (E-21n part 2, no fix logged): re-check, fix | Sonnet | WS engine lock: WS takes it |
+| PACE-2 (R6) | ~3.8 s per match day -> <=2 s (profile first); loading sign on every Continue | Sonnet | `ECS_PROFILE_2026-12-02.md` |
+| GOLD-DATA (R8) | 1888-89 + 1889-90 records: zero `placeholder` (sourced or labelled generated, D65) | Sonnet | research PM |
+
+**Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
+
+Older leftovers:
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | RAT-E9 | Division level in ratings from evidence: input or pool split (1898-99 hand review, finding B) | Sonnet | after the 1892-93 pilot review (D62 Q3); `design/RATINGS_FROM_EVIDENCE.md` §9 |
-| PACK-89 | Scotland 1890-91 pack: the ~19 staged non-founder Scottish clubs (Queen's Park, Hibernian...) without a league | Opus | design choice: league-less clubs in the start world (shifts goldens) |
+| PACK-89 | Scotland 1890-91 non-founder clubs (~19, Queen's Park, Hibernian...) without a league: fold into PACK-90 | Opus | design choice (shifts goldens) |
 | Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
