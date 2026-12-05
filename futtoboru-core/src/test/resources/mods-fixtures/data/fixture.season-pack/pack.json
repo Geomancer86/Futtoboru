@@ -4,10 +4,10 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1910-11"
+    "1930-31"
   ],
   "startSeasons": [
-    "1910-11"
+    "1930-31"
   ],
   "files": [
     "clubs.json",
@@ -16,6 +16,6 @@
     "ids.json",
     "people.json",
     "seasons/1888-89/squads.json",
-    "seasons/1910-11/season.json"
+    "seasons/1930-31/season.json"
   ]
 }

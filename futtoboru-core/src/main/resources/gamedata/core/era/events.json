@@ -1330,6 +1330,34 @@
     ]
   },
   {
+    "id": "league-1919-second-division-twentytwo",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-06-01",
+    "effective": "1919-08-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 22
+      }
+    ],
+    "message": {
+      "key": "era.league-1919-second-division-twentytwo"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "PACK-92b. Both divisions grew to 22 clubs for 1919-20 (the season page final table); the day is a month placeholder. Needed by the staged-season size check."
+  },
+  {
     "id": "league-1919-resumption",
     "kind": "authority",
     "authority": "football-league",

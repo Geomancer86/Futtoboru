@@ -7,21 +7,55 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1913-09-06,leeds-city,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-09-06,nottingham-forest,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-09-06,royal-arsenal,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
+1913-09-06,barnsley,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-06,blackpool,bradford-park-avenue,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-06,bristol-city,bury,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-06,grimsby-town,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-06,hull-city,lincoln-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-06,notts-county,stockport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-08,huddersfield-town,bury,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-08,hull-city,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-08,lincoln-city,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-08,notts-county,bradford-park-avenue,2,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-08,stockport-county,clapton-orient,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-09,huddersfield-town,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1913-09-09,hull-city,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-09,lincoln-city,grimsby-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-09,notts-county,bristol-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-09,stockport-county,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-10,huddersfield-town,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-10,hull-city,bury,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-10,notts-county,grimsby-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-10,stockport-county,small-heath,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-11,leicester-fosse,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
+1913-09-11,hull-city,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-11,notts-county,huddersfield-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-11,stockport-county,bury,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-12,notts-county,hull-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-12,stockport-county,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-13,fulham,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-09-13,glossop-north-end,clapton-orient,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-09-13,hull-city,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-09-13,leicester-fosse,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-09-13,stockport-county,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-09-13,wolverhampton-wanderers,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-09-13,barnsley,blackpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-13,small-heath,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-13,bristol-city,lincoln-city,4,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-13,bury,notts-county,3,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-15,royal-arsenal,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-09-15,stockport-county,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-16,stockport-county,lincoln-city,2,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-20,small-heath,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-09-20,glossop-north-end,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-09-20,grimsby-town,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-09-20,leeds-city,bradford-park-avenue,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-09-20,nottingham-forest,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-09-20,royal-arsenal,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-09-20,blackpool,bristol-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-20,bury,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-20,huddersfield-town,lincoln-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-20,stockport-county,notts-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-09-27,barnsley,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-09-27,bury,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-09-27,fulham,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
@@ -29,68 +63,116 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1913-09-27,notts-county,leeds-city,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-09-27,stockport-county,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-09-27,wolverhampton-wanderers,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1913-09-27,blackpool,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-27,bradford-park-avenue,grimsby-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-09-27,huddersfield-town,hull-city,0,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-10-04,bristol-city,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-10-04,glossop-north-end,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-10-04,leeds-city,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-10-04,nottingham-forest,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-10-04,stockport-county,fulham,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-10-04,royal-arsenal,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-10-04,barnsley,clapton-orient,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-04,small-heath,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-04,grimsby-town,hull-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-04,lincoln-city,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-10-11,fulham,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-10-11,huddersfield-town,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-10-11,leicester-fosse,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-10-11,lincoln-city,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-10-11,notts-county,glossop-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-10-11,wolverhampton-wanderers,leeds-city,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
+1913-10-11,barnsley,bradford-park-avenue,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-11,small-heath,bristol-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-11,bury,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-11,hull-city,stockport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-10-18,bradford-park-avenue,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-10-18,clapton-orient,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-10-18,glossop-north-end,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-10-18,leeds-city,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-10-18,nottingham-forest,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-10-18,royal-arsenal,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-10-18,barnsley,bristol-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-18,small-heath,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-18,grimsby-town,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-18,huddersfield-town,stockport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-10-25,barnsley,leeds-city,1,4,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-10-25,blackpool,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-10-25,fulham,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-10-25,leicester-fosse,stockport-county,2,5,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-10-25,wolverhampton-wanderers,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
+1913-10-25,small-heath,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-25,bradford-park-avenue,bristol-city,4,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-25,bury,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-25,grimsby-town,lincoln-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-10-25,hull-city,notts-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-11-01,bradford-park-avenue,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-11-01,glossop-north-end,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-11-01,leeds-city,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-11-01,notts-county,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-11-01,stockport-county,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-11-01,royal-arsenal,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
+1913-11-01,barnsley,grimsby-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-01,small-heath,huddersfield-town,1,4,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-01,blackpool,lincoln-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-01,bristol-city,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-11-08,barnsley,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-11-08,fulham,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-11-08,huddersfield-town,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-11-08,leicester-fosse,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-11-08,nottingham-forest,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-11-08,wolverhampton-wanderers,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1913-11-08,small-heath,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-08,blackpool,bury,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-08,bristol-city,stockport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-08,clapton-orient,lincoln-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-11-15,small-heath,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-11-15,glossop-north-end,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-11-15,grimsby-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-11-15,leeds-city,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-11-15,leicester-fosse,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-11-15,notts-county,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1913-11-15,barnsley,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-15,blackpool,hull-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-15,bradford-park-avenue,clapton-orient,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-15,stockport-county,bristol-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-11-22,blackpool,leeds-city,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-11-22,fulham,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-11-22,huddersfield-town,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-11-22,nottingham-forest,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-11-22,wolverhampton-wanderers,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-11-22,royal-arsenal,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1913-11-22,barnsley,bury,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-22,bradford-park-avenue,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-22,clapton-orient,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-22,lincoln-city,stockport-county,0,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-11-29,bristol-city,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-11-29,leeds-city,nottingham-forest,8,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-11-29,leicester-fosse,hull-city,0,4,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-11-29,wolverhampton-wanderers,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
+1913-11-29,barnsley,lincoln-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-29,small-heath,grimsby-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-29,blackpool,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-29,bradford-park-avenue,bury,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-11-29,clapton-orient,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-12-06,barnsley,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-12-06,fulham,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-12-06,glossop-north-end,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-12-06,hull-city,wolverhampton-wanderers,7,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1913-12-06,nottingham-forest,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-12-06,royal-arsenal,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
+1913-12-06,bradford-park-avenue,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-06,bristol-city,grimsby-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-06,bury,lincoln-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-12-13,clapton-orient,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-12-13,hull-city,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1913-12-13,leeds-city,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-12-13,leicester-fosse,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-12-13,wolverhampton-wanderers,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1913-12-13,small-heath,lincoln-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-13,blackpool,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-13,bradford-park-avenue,stockport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-13,bristol-city,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-12-16,glossop-north-end,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-12-20,small-heath,leeds-city,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-12-20,bury,wolverhampton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
@@ -98,6 +180,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1913-12-20,huddersfield-town,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1913-12-20,nottingham-forest,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1913-12-20,royal-arsenal,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
+1913-12-20,barnsley,hull-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-20,blackpool,grimsby-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-20,bradford-park-avenue,lincoln-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-20,notts-county,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1913-12-25,small-heath,glossop-north-end,6,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1913-12-25,bradford-park-avenue,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-12-25,leeds-city,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
@@ -113,6 +199,12 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1913-12-27,glossop-north-end,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1913-12-27,leicester-fosse,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1913-12-27,wolverhampton-wanderers,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
+1913-12-27,barnsley,notts-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-27,small-heath,stockport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-27,bradford-park-avenue,blackpool,4,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-27,bristol-city,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-27,grimsby-town,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1913-12-27,lincoln-city,huddersfield-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-01-01,blackpool,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-01-01,bury,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-01-01,notts-county,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
@@ -122,12 +214,25 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-01-03,leeds-city,stockport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-01-03,nottingham-forest,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-01-03,royal-arsenal,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-01-03,small-heath,barnsley,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-03,bradford-park-avenue,notts-county,0,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-03,bristol-city,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-03,lincoln-city,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,barnsley,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,small-heath,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,bristol-city,bradford-park-avenue,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,bury,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,clapton-orient,grimsby-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-10,hull-city,huddersfield-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-01-17,barnsley,nottingham-forest,5,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-01-17,bradford-park-avenue,leeds-city,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-01-17,fulham,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-01-17,hull-city,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-01-17,leicester-fosse,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-01-17,wolverhampton-wanderers,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-01-17,blackpool,stockport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-17,bristol-city,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-17,clapton-orient,bury,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-01-24,small-heath,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-01-24,bristol-city,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-01-24,glossop-north-end,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
@@ -135,12 +240,24 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-01-24,lincoln-city,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-01-24,nottingham-forest,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-01-24,royal-arsenal,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1914-01-24,clapton-orient,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-24,grimsby-town,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,blackpool,barnsley,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,bradford-park-avenue,small-heath,5,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,bury,bristol-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,clapton-orient,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,grimsby-town,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-01-31,lincoln-city,hull-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-02-07,bradford-park-avenue,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-02-07,bury,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-02-07,fulham,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-02-07,huddersfield-town,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-02-07,leicester-fosse,leeds-city,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-02-07,wolverhampton-wanderers,bristol-city,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-02-07,blackpool,small-heath,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-07,clapton-orient,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-07,hull-city,grimsby-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-07,notts-county,lincoln-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-02-10,glossop-north-end,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-02-14,blackpool,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-02-14,clapton-orient,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
@@ -148,17 +265,28 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-02-14,leeds-city,wolverhampton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-02-14,nottingham-forest,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-02-14,royal-arsenal,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1914-02-14,bradford-park-avenue,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-14,bristol-city,small-heath,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-14,bury,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-14,stockport-county,grimsby-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-02-21,blackpool,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-02-21,fulham,bradford-park-avenue,1,6,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-02-21,hull-city,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-02-21,leicester-fosse,glossop-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-02-21,lincoln-city,royal-arsenal,5,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-02-21,wolverhampton-wanderers,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-02-21,bristol-city,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-21,bury,small-heath,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-21,huddersfield-town,grimsby-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-02-28,glossop-north-end,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-02-28,leeds-city,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-02-28,nottingham-forest,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-02-28,stockport-county,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-02-28,royal-arsenal,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1914-02-28,bury,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-28,clapton-orient,small-heath,2,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-28,grimsby-town,bristol-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-02-28,huddersfield-town,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-03-02,clapton-orient,leeds-city,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-03-07,bury,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-03-07,fulham,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
@@ -166,6 +294,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-03-07,leicester-fosse,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-03-07,nottingham-forest,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-03-07,wolverhampton-wanderers,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-03-07,clapton-orient,bristol-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-07,grimsby-town,barnsley,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-07,huddersfield-town,small-heath,7,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-07,lincoln-city,blackpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-03-10,glossop-north-end,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-03-14,bradford-park-avenue,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-03-14,glossop-north-end,barnsley,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
@@ -173,22 +305,36 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-03-14,leeds-city,huddersfield-town,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-03-14,notts-county,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-03-14,royal-arsenal,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
+1914-03-14,bury,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-14,clapton-orient,hull-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-14,lincoln-city,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-03-21,bury,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-03-21,fulham,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-03-21,lincoln-city,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-03-21,nottingham-forest,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-03-21,wolverhampton-wanderers,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-03-21,clapton-orient,bradford-park-avenue,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-21,grimsby-town,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-21,huddersfield-town,barnsley,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-21,hull-city,bristol-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-03-28,small-heath,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-03-28,bristol-city,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-03-28,glossop-north-end,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-03-28,grimsby-town,fulham,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-03-28,leeds-city,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-03-28,leicester-fosse,wolverhampton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-03-28,bury,barnsley,4,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-28,hull-city,bradford-park-avenue,1,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-03-28,lincoln-city,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-04-04,fulham,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
 1914-04-04,hull-city,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-04-04,lincoln-city,glossop-north-end,1,5,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-04-04,nottingham-forest,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-04-04,royal-arsenal,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1914-04-04,grimsby-town,small-heath,0,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-04,huddersfield-town,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-04,notts-county,barnsley,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-04,stockport-county,bradford-park-avenue,3,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-04-10,blackpool,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-04-10,bradford-park-avenue,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-04-10,bristol-city,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
@@ -202,6 +348,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-04-11,leeds-city,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-04-11,leicester-fosse,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-04-11,wolverhampton-wanderers,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
+1914-04-11,huddersfield-town,bradford-park-avenue,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-11,lincoln-city,bristol-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-11,notts-county,bury,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-04-13,barnsley,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-04-13,grimsby-town,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-04-13,leeds-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
@@ -216,6 +365,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-04-18,grimsby-town,leeds-city,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeedsCity.html
 1914-04-18,nottingham-forest,glossop-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html
 1914-04-18,royal-arsenal,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
+1914-04-18,huddersfield-town,bristol-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-18,lincoln-city,bradford-park-avenue,0,3,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-18,notts-county,small-heath,5,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-18,stockport-county,blackpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1914-04-23,royal-arsenal,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
 1914-04-25,bristol-city,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Fulham.html
 1914-04-25,glossop-north-end,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Arsenal.html
@@ -223,159 +376,6 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1914-04-25,leicester-fosse,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.LeicesterFosse.html
 1914-04-25,stockport-county,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.NottinghamForest.html
 1914-04-25,wolverhampton-wanderers,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1913-14/ClubResults/1913-14.Wolves.html
-,barnsley,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,barnsley,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,huddersfield-town,1,4,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,small-heath,stockport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,blackpool,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,bristol-city,4,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bradford-park-avenue,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bristol-city,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,notts-county,3,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,bury,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,bristol-city,5,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,clapton-orient,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,hull-city,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,grimsby-town,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,small-heath,7,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,hull-city,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,huddersfield-town,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,bradford-park-avenue,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,hull-city,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,lincoln-city,stockport-county,0,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,bristol-city,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,notts-county,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,bristol-city,5,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,lincoln-city,2,3,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
-,stockport-county,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1914-04-25,grimsby-town,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-25,hull-city,barnsley,0,1,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1914-04-25,notts-county,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"

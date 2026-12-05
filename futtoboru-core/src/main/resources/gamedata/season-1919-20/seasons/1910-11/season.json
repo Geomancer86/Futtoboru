@@ -1,0 +1,169 @@
+{
+  "id": "1910-11",
+  "name": "1910-11 Season",
+  "description": "The 1910-11 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1910-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+    "https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1910-11",
+      "competition": "football-league",
+      "name": "1910-11 Football League First Division",
+      "participants": [
+        "newton-heath",
+        "aston-villa",
+        "sunderland",
+        "everton",
+        "bradford-city",
+        "sheffield-wednesday",
+        "oldham-athletic",
+        "newcastle-united",
+        "sheffield-united",
+        "royal-arsenal",
+        "notts-county",
+        "blackburn-rovers",
+        "liverpool",
+        "preston-north-end",
+        "tottenham-hotspur",
+        "middlesbrough",
+        "ardwick",
+        "bury",
+        "bristol-city",
+        "nottingham-forest"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1910-11_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1910-11",
+      "competition": "football-league-second",
+      "name": "1910-11 Football League Second Division",
+      "participants": [
+        "west-bromwich-albion",
+        "bolton-wanderers",
+        "chelsea",
+        "clapton-orient",
+        "hull-city",
+        "derby-county",
+        "blackpool",
+        "burnley",
+        "wolverhampton-wanderers",
+        "fulham",
+        "leeds-city",
+        "bradford-park-avenue",
+        "huddersfield-town",
+        "glossop-north-end",
+        "leicester-fosse",
+        "small-heath",
+        "stockport-county",
+        "gainsborough-trinity",
+        "barnsley",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1910-11_second.csv, checked against the 380 results). Birmingham is `small-heath`, Glossop `glossop-north-end`, Bradford Park Avenue `bradford-park-avenue`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1910-11",
+      "competition": "fa-cup",
+      "name": "1910-11 FA Cup",
+      "participants": [
+        "small-heath",
+        "oldham-athletic",
+        "bristol-city",
+        "crewe-alexandra",
+        "burnley",
+        "exeter-city",
+        "liverpool",
+        "gainsborough-trinity",
+        "stoke",
+        "ardwick",
+        "watford",
+        "barnsley",
+        "blackburn-rovers",
+        "southend-united",
+        "sheffield-wednesday",
+        "coventry-city",
+        "bolton-wanderers",
+        "chesterfield-town",
+        "grimsby-town",
+        "croydon-common",
+        "wolverhampton-wanderers",
+        "accrington-stanley",
+        "middlesbrough",
+        "glossop-north-end",
+        "west-bromwich-albion",
+        "fulham",
+        "derby-county",
+        "plymouth-argyle",
+        "swindon-town",
+        "notts-county",
+        "sheffield-united",
+        "darlington",
+        "leicester-fosse",
+        "southampton",
+        "newcastle-united",
+        "bury",
+        "new-brompton",
+        "bradford-city",
+        "tottenham-hotspur",
+        "millwall-athletic",
+        "brentford",
+        "preston-north-end",
+        "bristol-rovers",
+        "hull-city",
+        "northampton-town",
+        "luton-town",
+        "portsmouth",
+        "aston-villa",
+        "west-ham-united",
+        "nottingham-forest",
+        "newton-heath",
+        "blackpool",
+        "norwich-city",
+        "sunderland",
+        "leeds-city",
+        "brighton-and-hove-albion",
+        "clapton-orient",
+        "royal-arsenal",
+        "crystal-palace",
+        "everton",
+        "chelsea",
+        "leyton",
+        "bradford-park-avenue",
+        "queens-park-rangers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 7,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia 1910-11 FA Cup: \"36 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Luton Town, Stoke, Crewe Alexandra, Watford, Accrington Stanley, Southend United, Croydon Common, Chesterfield, Exeter City, Darlington and New Brompton) and sixteen non-League sides given byes (Grimsby Town of the Midland League, the rest Southern League First Division)\"). Exempt count 52 = 36 + 16 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup"
+        ],
+        "notes": "1910-11: two preliminary rounds (Sat 10 and 17 September 1910) and five qualifying rounds (1 Oct, 15 Oct, 5 Nov, 19 Nov and 3 Dec 1910). Round 1 proper Sat 14 January 1911: 36 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Luton Town, Stoke, Crewe Alexandra, Watford, Accrington Stanley, Southend United, Croydon Common, Chesterfield, Exeter City, Darlington and New Brompton) and sixteen non-League sides given byes (Grimsby Town of the Midland League, the rest Southern League First Division) to make 64. Replays 16-18 January (Clapton Orient v Woolwich Arsenal was played Mon 16 January); R2 Sat 4 Feb (replays 8 Feb), R3 Sat 25 Feb, R4 Sat 11 Mar, SF Sat 25 Mar, F Sat 22 Apr 1911 (replay Wed 26 Apr, Old Trafford)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1910-11.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ]
+}

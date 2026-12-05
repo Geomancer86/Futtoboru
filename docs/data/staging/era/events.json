@@ -640480,33 +640480,5 @@
       "https://en.wikipedia.org/wiki/1938%E2%80%9339_Scottish_Division_Two"
     ],
     "notes": "R-593: Scottish League 1938-39, two divisions as printed (Wikipedia season pages through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in Division One). Division One (champions rangers): 1 rangers P38 W25 D9 L4 112-55 59; 2 celtic P38 W20 D8 L10 99-53 48; 3 aberdeen P38 W20 D6 L12 91-61 46; 4 heart-of-midlothian P38 W20 D5 L13 98-70 45; 5 falkirk P38 W19 D7 L12 73-63 45; 6 queen-of-the-south P38 W17 D9 L12 70-64 43; 7 hamilton-academical P38 W18 D5 L15 67-71 41; 8 st-johnstone P38 W17 D6 L15 85-83 40; 9 clyde P38 W17 D5 L16 78-70 39; 10 kilmarnock P38 W15 D9 L14 73-86 39; 11 partick-thistle P38 W17 D4 L17 74-87 38; 12 motherwell P38 W16 D5 L17 82-86 37; 13 hibernian P38 W14 D7 L17 68-69 35; 14 ayr-united P38 W13 D9 L16 76-83 35; 15 third-lanark P38 W12 D8 L18 80-96 32; 16 albion-rovers P38 W12 D6 L20 65-90 30; 17 arbroath P38 W11 D8 L19 54-75 30; 18 st-mirren P38 W11 D7 L20 57-80 29; 19 queens-park P38 W11 D5 L22 57-83 27; 20 raith-rovers P38 W10 D2 L26 65-99 22. Division Two (champions cowdenbeath): 1 cowdenbeath P34 W28 D4 L2 120-45 60; 2 alloa-athletic P34 W22 D4 L8 91-46 48; 3 east-fife P34 W21 D6 L7 99-61 48; 4 airdrieonians P34 W21 D5 L8 85-57 47; 5 dunfermline-athletic P34 W18 D5 L11 99-78 41; 6 dundee P34 W15 D7 L12 99-63 37; 7 st-bernards P34 W15 D6 L13 39-39 36; 8 stenhousemuir P34 W15 D5 L14 74-69 35; 9 dundee-united P34 W15 D3 L16 78-69 33; 10 brechin-city P34 W11 D9 L14 82-106 31; 11 dumbarton P34 W9 D12 L13 68-76 30; 12 greenock-morton P34 W11 D6 L17 74-88 28; 13 kings-park P34 W12 D2 L20 87-92 26; 14 montrose P34 W10 D5 L19 82-96 25; 15 forfar-athletic P34 W11 D3 L20 74-138 25; 16 leith-athletic P34 W10 D4 L20 57-83 24; 17 east-stirlingshire P34 W9 D4 L21 89-130 22; 18 edinburgh-city-1928 P34 W6 D4 L24 58-119 16. Division One: the page's results grid (380 results) rebuilds the W-D-L of all 20 rows but is 1 goal short of the printed totals (printed GF = GA = 1,524; grid 1,523): Queen of the South GF 70 v 69 and St Johnstone GA 83 v 82 (their rows and columns were read twice and agree); printed rows kept here, grid kept in the CSV. Division Two: Cowdenbeath and Alloa Athletic carry the note that they were promoted for the abandoned 1939-40 season but were not in Division A when official competitions resumed in 1946-47; St Bernard's and King's Park carry 'left the League'; St Bernard's is printed W15 D6 L13 with 39 goals for and 39 against (a balanced pair, kept as printed). Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
-  },
-  {
-    "id": "league-1919-second-division-twentytwo",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1919-06-01",
-    "effective": "1919-08-01",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.secondDivisionClubs",
-        "op": "set",
-        "value": 22
-      }
-    ],
-    "message": {
-      "key": "era.league-1919-second-division-twentytwo"
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
-    ],
-    "notes": "PACK-92b. Both divisions grew to 22 clubs for 1919-20 (the season page final table); the day is a month placeholder. Needed by the staged-season size check."
   }
 ]

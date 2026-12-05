@@ -1,0 +1,102 @@
+[
+  {
+    "id": "history-league-table-1910-11-first",
+    "kind": "other",
+    "date": "1911",
+    "clubs": [
+      "newton-heath",
+      "aston-villa",
+      "sunderland",
+      "everton",
+      "bradford-city",
+      "sheffield-wednesday",
+      "oldham-athletic",
+      "newcastle-united",
+      "sheffield-united",
+      "royal-arsenal",
+      "notts-county",
+      "blackburn-rovers",
+      "liverpool",
+      "preston-north-end",
+      "tottenham-hotspur",
+      "middlesbrough",
+      "ardwick",
+      "bury",
+      "bristol-city",
+      "nottingham-forest"
+    ],
+    "summary": "Final 1910-11 First Division table (position, club, points): 1 newton-heath 52; 2 aston-villa 51; 3 sunderland 45; 4 everton 45; 5 bradford-city 45; 6 sheffield-wednesday 42; 7 oldham-athletic 41; 8 newcastle-united 40; 9 sheffield-united 38; 10 royal-arsenal 38; 11 notts-county 38; 12 blackburn-rovers 37; 13 liverpool 37; 14 preston-north-end 35; 15 tottenham-hotspur 32; 16 middlesbrough 32; 17 ardwick 31; 18 bury 29; 19 bristol-city 27; 20 nottingham-forest 25. Champions Manchester United (52); relegated Bristol City (19th) and Nottingham Forest (20th). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1910-11_first.csv. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`."
+  },
+  {
+    "id": "history-league-table-1910-11-second",
+    "kind": "other",
+    "date": "1911",
+    "clubs": [
+      "west-bromwich-albion",
+      "bolton-wanderers",
+      "chelsea",
+      "clapton-orient",
+      "hull-city",
+      "derby-county",
+      "blackpool",
+      "burnley",
+      "wolverhampton-wanderers",
+      "fulham",
+      "leeds-city",
+      "bradford-park-avenue",
+      "huddersfield-town",
+      "glossop-north-end",
+      "leicester-fosse",
+      "small-heath",
+      "stockport-county",
+      "gainsborough-trinity",
+      "barnsley",
+      "lincoln-city"
+    ],
+    "summary": "Final 1910-11 Second Division table (position, club, points): 1 west-bromwich-albion 53; 2 bolton-wanderers 51; 3 chelsea 49; 4 clapton-orient 45; 5 hull-city 44; 6 derby-county 42; 7 blackpool 42; 8 burnley 41; 9 wolverhampton-wanderers 38; 10 fulham 37; 11 leeds-city 37; 12 bradford-park-avenue 37; 13 huddersfield-town 34; 14 glossop-north-end 34; 15 leicester-fosse 33; 16 small-heath 32; 17 stockport-county 30; 18 gainsborough-trinity 29; 19 barnsley 28; 20 lincoln-city 24. Champions West Bromwich Albion (53), promoted with Bolton Wanderers (51). Bottom three: Gainsborough Trinity (18th), Barnsley (19th, re-elected) and Lincoln City (20th, failed re-election). Huddersfield Town entered the League for the first time (13th in the Second Division).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1910-11_second.csv. Birmingham is `small-heath`, Glossop `glossop-north-end`, Bradford Park Avenue `bradford-park-avenue`."
+  },
+  {
+    "id": "history-fa-cup-final-1910-11",
+    "date": "1911-04-26",
+    "clubs": [
+      "bradford-city",
+      "newcastle-united"
+    ],
+    "summary": "1910-11 FA Cup final: Bradford City 0-0 Newcastle United, Crystal Palace, Sat 22 April 1911 (69,068); replay Wed 26 April 1911 at Old Trafford, Manchester, Bradford City 1-0 (66,646; Jimmy Speirs 15 minutes; referee John Pearson). Semi-finals Sat 25 March 1911: Newcastle United 3-0 Chelsea at St Andrew's, Birmingham; Bradford City 3-0 Blackburn Rovers at Bramall Lane, Sheffield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17). Replay date shown; the first match is in docs/data/facup_1910-11.csv."
+  },
+  {
+    "id": "history-agm-1911",
+    "kind": "agm",
+    "date": "1911",
+    "clubs": [
+      "barnsley",
+      "lincoln-city",
+      "grimsby-town",
+      "gainsborough-trinity"
+    ],
+    "summary": "1911 annual meeting (year only; no day, vote count, venue or proposer printed). Second Division bottom three of 1910-11 (City Ground list): Gainsborough Trinity 18th (third election), Barnsley 19th (second election), Lincoln City 20th (seventh election, Fail, replaced by Grimsby Town; note \"Lincoln City were again voted out after one season\"); the City Ground page prints no Pass/Fail for Gainsborough or Barnsley. The Wikipedia 1910-11 League page marks Barnsley \"Re-elected\" and Lincoln City \"Failed re-election\"; it cites a Daily Mirror report headed \"Barnsley and Grimsby Re-elected to the Division II\" dated 30 May 1911, and its text also says Huddersfield Town entered with Grimsby Town making way (that is the 1910 election, see era event press-1910-huddersfield-town-elected-to-football-league, 13 June 1910); the page contradicts itself on Grimsby and Grimsby sits in neither 1910-11 table.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts (except the Gainsborough page figure cited in the era event), venue or proposer (marked placeholder by the year-only date)."
+  }
+]
