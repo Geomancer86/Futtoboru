@@ -517,6 +517,32 @@ public class MainMenuManager {
         return history.canGoBack();
     }
 
+    /**
+     * FIX-CUPDRAW: the open edition of the game's first cup (charity cups aside) on the game date, not yet won; null
+     * when there is none.
+     */
+    static com.rndmodgames.futtoboru.data.CompetitionEdition currentCupEdition(
+            com.rndmodgames.futtoboru.system.SaveGame game) {
+        if (game == null || game.getAllCups() == null || game.getGameDate() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition cup : game.getAllCups()) {
+            if (cup == null || cup.getEditions() == null
+                    || !com.rndmodgames.futtoboru.data.Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                    || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup.getEditions()) {
+                if (e != null && e.getChampionsId() == null && e.getStartDate() != null && e.getEndDate() != null
+                        && !game.getGameDate().isBefore(e.getStartDate())
+                        && !game.getGameDate().isAfter(e.getEndDate())) {
+                    return e;
+                }
+            }
+        }
+        return null;
+    }
+
     /** The screen asked for cannot be shown (no club, nothing selected): show {@code screen} in its place. */
     private void redirectTo(GameScreenId screen) {
         history.dropCurrent();
@@ -761,6 +787,10 @@ public class MainMenuManager {
                 }
             }
             
+            if (edition == null) {
+                // FIX-CUPDRAW: no draw pending: the season's FA Cup, whose screen says when its next draw is
+                edition = currentCupEdition(currentGame);
+            }
             if (edition != null) {
                 cupDrawScreenTable.setCompetitionEdition(edition);
                 parentTable.add(cupDrawScreenTable).grow().fill();
