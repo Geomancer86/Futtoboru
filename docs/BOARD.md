@@ -31,6 +31,22 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
 | RAT-E4 (D62): RatingProfile takes a continuous R + confidence (tier kept for hand entries), five tiers shown as words + stars from R; validator accepts the fields; shipped ratings unchanged | BOOK3PRO | `b3/RAT-E4` | 2026-12-04 |
 | S2-READY: season-2 screens/letters (final table, re-election, retained list, annual meeting, 1889-90 fixtures/Home) headless tests + fixes, for the producer's weekend season-2 playtest | BOOK3PRO | `b3/S2-READY` | 2026-12-04 |
+## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
+| # | Card | Goal | Model | Needs / source |
+|---|---|---|---|---|
+| 1 | RAT-E5 | men with no evidence row get the c=0 prior (club+position reserve) in the loader, replaces the RAT-02 coin; `-Dfuttoboru.ratings=off` kept | Sonnet | after RAT-E4; RATINGS_FROM_EVIDENCE §7 |
+| 2 | RAT-E8 | player page "rated from: 14 League apps, 2 goals, 1 cap" + confidence stars (D46 why line), headless layout test | Sonnet | after RAT-E4; §7, D62 |
+| 3 | RAT-E6 | tools/data/rating_review.py: top-30 and the five review flags per season, one md each (club finish a flag only) + pytest | Sonnet | §7, D62 Q6-7 |
+| 4 | RAT-E2b | validate_staging.py: leagueApps <= club games, caps monotonic, null never 0 + test | Sonnet | §7 RAT-E2 |
+| 5 | GBH-02 | bodies schema v2 at load (kind, country, authority, parents, dated members, powers, offices, dissolved, founding, majority) + validate.py; old bodies.json loads unchanged | Sonnet | GOVERNING_BODIES, D64; no core rows before 15 Dec |
+| 6 | GBH-04 | Bodies.owner(power, country, date); events get optional `power`; meetings pick the owner; identity test 1888-1939 | Opus | after GBH-02 |
+| 7 | GBH-05 | Authorities page tree (parents, members, powers by date, next meeting) + layout test | Sonnet | after GBH-02 |
+| 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
+| 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
+| 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
+| 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
+Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
+
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
