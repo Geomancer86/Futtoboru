@@ -31,3 +31,10 @@ Dead: cihf.com.ar boletin64.pdf (404).
 - Quilmes line-ups of 7 May and 20 Aug 1893 (The Standard) are quoted as "(...)" in the bulletin: the full text would add men.
 - 1891 B&AR line-ups are staged (R-20) but are not an 1893 tie.
 - Needs a paid or archive source (The Standard / Buenos Aires Herald April-August 1893) to reach 14 men for EHS and Railway; previous lanes (R-20, R-24, R-27) found none either.
+
+## Fold (R-802, 2026-12-05)
+- `incoming/R-802/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1893/squads.json`: 1 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893/squads.json: `lomas-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893/squads.json: `quilmes-club` differs from the top-level record (top-level kept, sources/notes merged)
