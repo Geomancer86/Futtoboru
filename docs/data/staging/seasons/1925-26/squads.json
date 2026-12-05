@@ -429,7 +429,9 @@
       "gordon-hodgson-1904",
       "albert-shears-liverpool-1865",
       "tom-reid-liverpool-1865"
-    ]
+    ],
+    "ground": "anfield",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Anfield"
   },
   {
     "club": "leicester-fosse",
@@ -452,7 +454,9 @@
       "john-thomas-brown-1901",
       "patrick-carrigan-1898",
       "william-findlay-1900"
-    ]
+    ],
+    "ground": "filbert-street",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Filbert_Street"
   },
   {
     "club": "notts-county",
@@ -472,7 +476,9 @@
       "fred-hilton-notts-county-1865",
       "george-taylor-notts-county-1865",
       "reginald-cropper-1902"
-    ]
+    ],
+    "ground": "meadow-lane-1910",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Meadow_Lane"
   },
   {
     "club": "west-ham-united",
@@ -493,7 +499,9 @@
       "george-kay-1891",
       "tommy-yews-west-ham-united-1865",
       "billy-williams-1905"
-    ]
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground"
   },
   {
     "club": "royal-arsenal",
@@ -513,7 +521,9 @@
       "harry-woods-1890",
       "herbert-lawson-1905",
       "walter-buckley-1906"
-    ]
+    ],
+    "ground": "highbury",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium"
   },
   {
     "club": "newton-heath",
@@ -543,7 +553,8 @@
       "lancelot-richardson-newton-heath-1865",
       "jack-silcock-1898"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Old_Trafford",
+    "ground": "old-trafford"
   },
   {
     "club": "everton",
@@ -572,7 +583,9 @@
       "walter-weaver-1898",
       "william-brown-1897",
       "william-ralph-dean-1907"
-    ]
+    ],
+    "ground": "goodison-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Goodison_Park"
   },
   {
     "club": "burnley",
@@ -593,7 +606,9 @@
       "len-hughes-burnley-1865",
       "jack-bruton-burnley-1865",
       "jimmy-tonner-1896"
-    ]
+    ],
+    "ground": "turf-moor",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Turf_Moor"
   },
   {
     "club": "leeds-united",
@@ -616,7 +631,9 @@
       "john-martin-1904",
       "joshua-whitehead-atkinson-1902",
       "wilfred-chadwick-1900"
-    ]
+    ],
+    "ground": "elland-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Elland_Road"
   },
   {
     "club": "tottenham-hotspur",
@@ -634,7 +651,9 @@
       "jimmy-dimmock-1900",
       "jimmy-smith-tottenham-hotspur-1865",
       "sid-white-1899"
-    ]
+    ],
+    "ground": "white-hart-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane"
   },
   {
     "club": "sunderland",
@@ -664,7 +683,9 @@
       "stephen-coglin-1899",
       "thomas-lloyd-1903",
       "william-thomas-ellis-1895"
-    ]
+    ],
+    "ground": "roker-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Roker_Park"
   },
   {
     "club": "west-bromwich-albion",
@@ -688,7 +709,9 @@
       "joseph-thomas-evans-1906",
       "thomas-sproson-1903",
       "william-adams-1897"
-    ]
+    ],
+    "ground": "the-hawthorns",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Hawthorns"
   },
   {
     "club": "small-heath",
@@ -715,7 +738,9 @@
       "frederick-charles-castle-1898",
       "henry-edward-hibbs-1906",
       "percy-barton-1893"
-    ]
+    ],
+    "ground": "st-andrews-birmingham",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
   },
   {
     "club": "bury",
@@ -737,7 +762,9 @@
       "arthur-stanley-mercer-1902",
       "harold-vautin-fare-1896",
       "jack-davies-1902"
-    ]
+    ],
+    "ground": "gigg-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Gigg_Lane"
   },
   {
     "club": "blackburn-rovers",
@@ -762,7 +789,9 @@
       "matthew-smailes-1899",
       "peter-byrom-holland-1898",
       "robert-roxburgh-1896"
-    ]
+    ],
+    "ground": "ewood-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ewood_Park"
   },
   {
     "club": "sheffield-united",
@@ -781,7 +810,9 @@
       "seth-king-1897",
       "walter-hoyland-sheffield-united-1865",
       "billy-gillespie-1891"
-    ]
+    ],
+    "ground": "bramall-lane",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Bramall_Lane"
   },
   {
     "club": "newcastle-united",
@@ -811,7 +842,9 @@
       "thomas-mordue-1905",
       "tom-curry-1894",
       "william-bradley-1893"
-    ]
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/St_James%27_Park"
   },
   {
     "club": "aston-villa",
@@ -830,7 +863,9 @@
       "vic-milne-1897",
       "fred-norris-aston-villa-1865",
       "reg-chester-aston-villa-1865"
-    ]
+    ],
+    "ground": "villa-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Villa_Park"
   },
   {
     "club": "chelsea",
@@ -859,7 +894,9 @@
       "frederick-arthur-barrett-1893",
       "thomas-law-1908",
       "william-brown-1900"
-    ]
+    ],
+    "ground": "stamford-bridge",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
   },
   {
     "club": "bradford-city",
@@ -889,7 +926,9 @@
       "peter-logan-1889",
       "stanley-hillier-1899",
       "william-hamilton-1904"
-    ]
+    ],
+    "ground": "valley-parade-bradford",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Valley_Parade"
   },
   {
     "club": "nottingham-forest",
@@ -911,7 +950,9 @@
       "arthur-dexter-1905",
       "arthur-tilford-1903",
       "john-belton-1895"
-    ]
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/City_Ground"
   },
   {
     "club": "burslem-port-vale",
@@ -931,7 +972,9 @@
       "arden-maddison-1900",
       "joe-pointon-1905",
       "harold-salt-burslem-port-vale-1865"
-    ]
+    ],
+    "ground": "old-recreation-ground-hanley",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C."
   },
   {
     "club": "barnsley",
@@ -957,7 +1000,9 @@
       "joseph-richmond-1897",
       "michael-victor-shaw-1901",
       "percy-beaumont-1897"
-    ]
+    ],
+    "ground": "oakwell",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Oakwell"
   },
   {
     "club": "clapton-orient",
@@ -980,7 +1025,9 @@
       "john-mcdonald-galbraith-1898",
       "william-henry-broadbent-1901",
       "danny-shea-1887"
-    ]
+    ],
+    "ground": "millfields-road-clapton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Millfields_Road"
   },
   {
     "club": "fulham",
@@ -1009,7 +1056,9 @@
       "sam-kennedy-1896",
       "thomas-frederick-garnish-1900",
       "thomas-henry-wolfe-1900"
-    ]
+    ],
+    "ground": "craven-cottage",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Craven_Cottage"
   },
   {
     "club": "hull-city",
@@ -1036,7 +1085,9 @@
       "joseph-murray-1908",
       "sidney-jarvis-1905",
       "william-barraclough-1909"
-    ]
+    ],
+    "ground": "anlaby-road-hull",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C."
   },
   {
     "club": "darlington",
@@ -1055,7 +1106,9 @@
       "billy-race-1896",
       "joe-scott-1901",
       "mark-hooper-1901"
-    ]
+    ],
+    "ground": "feethams",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Feethams"
   },
   {
     "club": "south-shields",
@@ -1074,7 +1127,9 @@
       "dick-parker-1894",
       "alan-grenyer-1892",
       "reginald-parker-1902"
-    ]
+    ],
+    "ground": "horsley-hill",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Horsley_Hill"
   },
   {
     "club": "preston-north-end",
@@ -1098,7 +1153,9 @@
       "roland-thomas-woodhouse-1897",
       "thomas-george-woodward-1900",
       "william-john-aitken-1894"
-    ]
+    ],
+    "ground": "deepdale",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Deepdale"
   },
   {
     "club": "oldham-athletic",
@@ -1123,7 +1180,9 @@
       "harry-wilkinson-1903",
       "isaac-bradley-bassindale-1896",
       "reginald-herbert-watson-1900"
-    ]
+    ],
+    "ground": "boundary-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Boundary_Park"
   },
   {
     "club": "stockport-county",
@@ -1149,7 +1208,9 @@
       "george-stentiford-1900",
       "roland-william-james-1897",
       "thomas-francis-pritchard-1904"
-    ]
+    ],
+    "ground": "edgeley-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Edgeley_Park"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1175,7 +1236,9 @@
       "john-william-harrington-1896",
       "walter-john-williams-1906",
       "william-burns-1902"
-    ]
+    ],
+    "ground": "molineux",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium"
   },
   {
     "club": "swansea-town",
@@ -1202,7 +1265,9 @@
       "john-denoon-1890",
       "leonard-thompson-1901",
       "william-joseph-corkindale-1901"
-    ]
+    ],
+    "ground": "vetch-field",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Vetch_Field"
   },
   {
     "club": "sheffield-wednesday",
@@ -1219,7 +1284,9 @@
       "arthur-prince-1902",
       "tommy-walker-sheffield-wednesday-1865",
       "jack-wilkinson-1902"
-    ]
+    ],
+    "ground": "owlerton-hillsborough",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium"
   },
   {
     "club": "stoke",
@@ -1242,7 +1309,9 @@
       "robert-gerald-mcgrory-1891",
       "thomas-dawson-1901",
       "walter-bussey-1904"
-    ]
+    ],
+    "ground": "victoria-ground",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Victoria_Ground"
   },
   {
     "club": "middlesbrough",
@@ -1289,7 +1358,9 @@
       "david-watson-1896",
       "george-henry-russell-1902",
       "stephen-dearn-1901"
-    ]
+    ],
+    "ground": "fratton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Fratton_Park"
   },
   {
     "club": "blackpool",
@@ -1307,7 +1378,9 @@
       "george-mee-blackpool-1865",
       "bert-fishwick-blackpool-1865",
       "percy-downes-1905"
-    ]
+    ],
+    "ground": "bloomfield-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road"
   },
   {
     "club": "derby-county",
@@ -1331,7 +1404,9 @@
       "harold-wightman-1894",
       "james-moore-1889",
       "william-henry-barrett-1893"
-    ]
+    ],
+    "ground": "baseball-ground-derby",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Baseball_Ground"
   },
   {
     "club": "plymouth-argyle",
@@ -1349,7 +1424,9 @@
       "sammy-black-1905",
       "francis-john-sloan-1904",
       "frank-cosgrove-1894"
-    ]
+    ],
+    "ground": "home-park-plymouth",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Home_Park"
   },
   {
     "club": "crystal-palace",
@@ -1369,7 +1446,9 @@
       "richard-cracknell-1893",
       "joseph-frazer-nixon-1896",
       "ernest-osborne-1899"
-    ]
+    ],
+    "ground": "selhurst-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Selhurst_Park"
   },
   {
     "club": "southampton",
@@ -1387,7 +1466,9 @@
       "bill-rawlings-1896",
       "bert-shelley-1899",
       "michael-keeping-1902"
-    ]
+    ],
+    "ground": "the-dell-southampton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Dell,_Southampton"
   },
   {
     "club": "coventry-city",
@@ -1411,7 +1492,8 @@
       "tommy-breslin-coventry-city-1865",
       "norman-findlay-1890"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "luton-town",
@@ -1433,7 +1515,9 @@
       "william-agnew-1898",
       "sidney-george-bedford-1897",
       "arthur-purdy-1904"
-    ]
+    ],
+    "ground": "kenilworth-road",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Kenilworth_Road"
   },
   {
     "club": "norwich-city",
@@ -1452,7 +1536,8 @@
       "len-featherby-1905",
       "harry-wingham-1895"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+    "ground": "the-nest-norwich"
   },
   {
     "club": "reading",
@@ -1471,7 +1556,8 @@
       "bert-eggo-1895",
       "jack-robson-1906"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Reading_F.C.",
+    "ground": "elm-park-reading"
   },
   {
     "club": "swindon-town",
@@ -1492,7 +1578,9 @@
       "james-clark-1895",
       "charles-petrie-1895",
       "cyril-henry-daniel-1899"
-    ]
+    ],
+    "ground": "county-ground-swindon",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
   },
   {
     "club": "watford",
@@ -1511,7 +1599,8 @@
       "jack-papworth-1894",
       "fred-pagnam-1891"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Vicarage_Road",
+    "ground": "vicarage-road"
   },
   {
     "club": "brentford",
@@ -1533,7 +1622,9 @@
       "john-thomson-1896",
       "percival-whitton-1892",
       "william-relph-1900"
-    ]
+    ],
+    "ground": "griffin-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Griffin_Park"
   },
   {
     "club": "brighton-and-hove-albion",
@@ -1554,7 +1645,9 @@
       "jack-nightingale-brighton-and-hove-albion-1865",
       "jack-curran-brighton-and-hove-albion-1865",
       "reg-smith-brighton-and-hove-albion-1865"
-    ]
+    ],
+    "ground": "goldstone-ground",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Goldstone_Ground"
   },
   {
     "club": "bristol-city",
@@ -1575,7 +1668,9 @@
       "johnny-paul-1904",
       "stephen-sims-1895",
       "tommy-bell-1906"
-    ]
+    ],
+    "ground": "ashton-gate",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
   },
   {
     "club": "bristol-rovers",
@@ -1591,7 +1686,9 @@
       "thomas-roberts-1903",
       "william-wilson-1902",
       "james-lofthouse-1894"
-    ]
+    ],
+    "ground": "eastville-stadium-bristol",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Eastville_Stadium"
   },
   {
     "club": "charlton-athletic",
@@ -1611,7 +1708,9 @@
       "johnnie-rankin-charlton-athletic-1865",
       "norman-smith-charlton-athletic-1865",
       "alex-steele-charlton-athletic-1865"
-    ]
+    ],
+    "ground": "the-valley-charlton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/The_Valley_(London)"
   },
   {
     "club": "millwall-athletic",
@@ -1634,7 +1733,8 @@
       "archie-gomm-1897",
       "jack-conner-1891"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/The_Den",
+    "ground": "the-den-1910"
   },
   {
     "club": "exeter-city",
@@ -1653,7 +1753,8 @@
       "bob-pollard-1899",
       "albert-potter-1897"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/St_James_Park_(Exeter)",
+    "ground": "st-james-park-exeter"
   },
   {
     "club": "new-brompton",
@@ -1670,7 +1771,9 @@
       "joe-craddock-1902",
       "tommy-hall-1891",
       "wally-barnard-1898"
-    ]
+    ],
+    "ground": "priestfield-new-brompton",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Priestfield_Stadium"
   },
   {
     "club": "newport-county",
@@ -1687,7 +1790,8 @@
       "ted-smith-1902",
       "francis-edward-taylor-1901"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Somerton_Park",
+    "ground": "somerton-park"
   },
   {
     "club": "northampton-town",
@@ -1708,7 +1812,8 @@
       "leslie-robinson-1898",
       "harry-smith-1894"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+    "ground": "county-ground-northampton"
   },
   {
     "club": "queens-park-rangers",
@@ -1756,7 +1861,8 @@
       "bill-whitehead-queens-park-rangers-1865",
       "john-paterson-1897"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Loftus_Road",
+    "ground": "loftus-road"
   },
   {
     "club": "southend-united",
@@ -1807,7 +1913,9 @@
       "tom-keetley-1898",
       "bob-mclean-doncaster-rovers-1865",
       "joe-bowman-doncaster-rovers-1865"
-    ]
+    ],
+    "ground": "belle-vue-doncaster",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
   },
   {
     "club": "grimsby-town",
@@ -1823,7 +1931,9 @@
       "hughie-jacobson-grimsby-town-1865",
       "frank-mckenna-grimsby-town-1865",
       "billy-marshall-grimsby-town-1865"
-    ]
+    ],
+    "ground": "blundell-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Blundell_Park"
   },
   {
     "club": "lincoln-city",
@@ -1842,7 +1952,9 @@
       "joe-barratt-1895",
       "joe-robson-1899",
       "lester-marshall-1902"
-    ]
+    ],
+    "ground": "sincil-bank",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
   },
   {
     "club": "rochdale",
@@ -1871,7 +1983,8 @@
       "ernie-braidwood-1895",
       "joe-quinn-rochdale-1865"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Spotland_Stadium",
+    "ground": "spotland"
   },
   {
     "club": "rotherham-united",
@@ -1897,7 +2010,8 @@
       "francis-cecil-hemingway-1903",
       "lawrence-millsom-1901"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "bradford-park-avenue",
@@ -1918,7 +2032,8 @@
       "hugh-hubbert-bradford-park-avenue-1865",
       "martin-johnson-bradford-park-avenue-1865"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "halifax-town",
@@ -1940,7 +2055,8 @@
       "ernest-dixon-1901",
       "lewis-frederick-barber-1906"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/The_Shay",
+    "ground": "the-shay"
   },
   {
     "club": "nelson",
@@ -1970,7 +2086,9 @@
       "joseph-o-beirne-1900",
       "sid-hoad-1890",
       "walter-chadwick-1903"
-    ]
+    ],
+    "ground": "seedhill",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Seedhill_Football_Ground"
   },
   {
     "club": "tranmere-rovers",
@@ -1991,7 +2109,9 @@
       "teddy-barton-1904",
       "tom-stuart-1893",
       "vincent-matthews-1896"
-    ]
+    ],
+    "ground": "prenton-park",
+    "notes": "Ground source: https://en.wikipedia.org/wiki/Prenton_Park"
   },
   {
     "club": "walsall",
@@ -2017,7 +2137,8 @@
       "george-lawley-1903",
       "thomas-hill-1901"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Fellows_Park",
+    "ground": "fellows-park-walsall"
   },
   {
     "club": "wrexham",
@@ -2054,7 +2175,8 @@
       "william-brown-wrexham-1865",
       "thomas-percival-griffiths-1906"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Racecourse_Ground",
+    "ground": "racecourse-ground-wrexham"
   },
   {
     "club": "ashington",
@@ -2077,7 +2199,8 @@
       "john-carlton-ashington-1865",
       "william-laverick-1897"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Ashington_A.F.C.",
+    "ground": "portland-park-ashington"
   },
   {
     "club": "barrow",
@@ -2101,7 +2224,8 @@
       "lawrence-hullock-barrow-1865",
       "thomas-rawlinson-barrow-1865"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Holker_Street",
+    "ground": "holker-street"
   },
   {
     "club": "crewe-alexandra",
@@ -2126,7 +2250,8 @@
       "jack-holland-crewe-alexandra-1865",
       "william-hardy-crewe-alexandra-1865"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Gresty_Road",
+    "ground": "gresty-road"
   },
   {
     "club": "durham-city",
@@ -2173,7 +2298,8 @@
       "frederick-robson-1892",
       "george-boland-1902"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)",
+    "ground": "victoria-ground-hartlepool"
   },
   {
     "club": "wigan-borough",
@@ -2201,7 +2327,8 @@
       "william-thomas-brandon-1893",
       "george-johnson-1907"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Springfield_Park_(Wigan)",
+    "ground": "springfield-park-wigan"
   },
   {
     "club": "aberdare-athletic",
@@ -2240,7 +2367,8 @@
       "jim-tomlinson-accrington-stanley-1865",
       "george-shaw-accrington-stanley-1865"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Peel_Park_(Accrington)",
+    "ground": "peel-park-accrington"
   },
   {
     "club": "merthyr-town",
@@ -2257,7 +2385,8 @@
       "jack-rumney-1898",
       "thomas-potter-smith-1901"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Penydarren_Park",
+    "ground": "penydarren-park"
   },
   {
     "club": "new-brighton",
@@ -2279,7 +2408,8 @@
       "henry-hird-1896",
       "robert-morrison-1896"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Sandheys_Park",
+    "ground": "sandheys-park"
   },
   {
     "club": "southport-central",
@@ -2306,7 +2436,8 @@
       "john-barber-1901",
       "frank-jefferis-southport-central-1884"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Haig_Avenue",
+    "ground": "haig-avenue"
   },
   {
     "club": "afc-bournemouth",
@@ -2323,6 +2454,7 @@
       "billy-leitch-1895",
       "edmund-lowson-1895"
     ],
-    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad. Ground source: https://en.wikipedia.org/wiki/Vitality_Stadium",
+    "ground": "dean-court-bournemouth"
   }
 ]

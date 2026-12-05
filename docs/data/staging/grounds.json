@@ -27691,5 +27691,101 @@
       "https://en.wikipedia.org/wiki/Reading_F.C."
     ],
     "notes": "R-706: Wikipedia: Reading played at Caversham Cricket Ground between 1889 and 1896; the first match at Elm Park was 5 September 1896. Capacity not read."
+  },
+  {
+    "id": "park-avenue-bradford",
+    "name": "Park Avenue",
+    "description": "Park Avenue, home of bradford-park-avenue (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "notes": "R-760 (unverified): club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973 Opened year as printed on the ground page infobox.",
+    "opened": 1872
+  },
+  {
+    "id": "belle-vue-doncaster",
+    "name": "Belle Vue",
+    "description": "Belle Vue, home of doncaster-rovers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "notes": "R-760 (unverified): Doncaster Rovers (1922-2006) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1922
+  },
+  {
+    "id": "gresty-road",
+    "name": "Gresty Road",
+    "description": "Gresty Road, home of crewe-alexandra (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "notes": "R-760 (unverified): Crewe Alexandra F.C. (1906-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1906
+  },
+  {
+    "id": "holiday-park-durham",
+    "name": "Holiday Park",
+    "description": "Holiday Park, home of durham-city (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-760 (unverified): \"relocated here [Holiday Park] in 1923\"; end year not printed before the next ground after the club was reformed Opened year not printed on the page read."
+  },
+  {
+    "id": "county-ground-swindon",
+    "name": "County Ground",
+    "description": "County Ground, home of swindon-town (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "notes": "R-760 (unverified): \"home to Swindon Town Football Club since 1896\" Opened year as printed on the ground page infobox.",
+    "opened": 1892
+  },
+  {
+    "id": "vicarage-road",
+    "name": "Vicarage Road",
+    "description": "Vicarage Road, home of watford (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "notes": "R-760 (unverified): Watford (1922-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1921
+  },
+  {
+    "id": "loftus-road",
+    "name": "Loftus Road",
+    "description": "Loftus Road, home of queens-park-rangers (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "notes": "R-760 (unverified): Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox Opened year as printed on the ground page infobox.",
+    "opened": 1904
+  },
+  {
+    "id": "the-kursaal-southend",
+    "name": "The Kursaal",
+    "description": "The Kursaal, home of southend-united (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C."
+    ],
+    "notes": "R-760 (unverified): after the war Roots Hall was unusable so Southend moved to \"The Kursaal\"; moved from the Kursaal to the Southend Stadium in May 1934; no exact start year printed Opened year not printed on the page read."
+  },
+  {
+    "id": "athletic-ground-loughborough",
+    "name": "Athletic Ground (Loughborough)",
+    "description": "Athletic Ground (Loughborough), home of loughborough (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "R-760 (unverified): infobox names the Athletic Ground (Loughborough); page prints no years Opened year not printed on the page read."
+  },
+  {
+    "id": "old-recreation-ground-hanley",
+    "name": "Old Recreation Ground",
+    "description": "Old Recreation Ground, home of burslem-port-vale (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read."
   }
 ]

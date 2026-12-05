@@ -243,7 +243,8 @@
       "tommy-johnson-1901",
       "jack-allen-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+    "ground": "hyde-road"
   },
   {
     "club": "barnsley",
@@ -263,7 +264,8 @@
       "jack-tindall-1865",
       "gerry-fell-1898"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Oakwell",
+    "ground": "oakwell"
   },
   {
     "club": "blackburn-rovers",
@@ -293,7 +295,8 @@
       "alfred-robinson-1888",
       "percy-smith-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "blackpool",
@@ -315,7 +318,8 @@
       "len-baker-1897",
       "jack-hacking-blackpool-1897"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "bolton-wanderers",
@@ -336,7 +340,8 @@
       "sammy-sharp-1896",
       "billy-jennings-1893"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "bradford-city",
@@ -365,7 +370,8 @@
       "harold-walden-1865",
       "donald-duckett-1894"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "bradford-park-avenue",
@@ -385,7 +391,8 @@
       "george-waite-1894",
       "george-lisle-crowther-1892"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "burnley",
@@ -408,7 +415,8 @@
       "billy-clarkson-1891",
       "james-twiss-1897"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "bury",
@@ -430,7 +438,8 @@
       "harry-hird-1896",
       "fred-heap-bury-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "chelsea",
@@ -456,7 +465,8 @@
       "john-lee-1865",
       "stuart-mcmillan-1896"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "derby-county",
@@ -479,7 +489,8 @@
       "blakey-martin-1891",
       "james-moore-1889"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "everton",
@@ -504,7 +515,8 @@
       "john-maconnachie-1885",
       "joe-donnachie-1882"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "fulham",
@@ -530,7 +542,8 @@
       "ted-worrall-1891",
       "walter-coates-1895"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "hull-city",
@@ -549,7 +562,8 @@
       "matt-bell-hull-city-1865",
       "tommy-bleakley-hull-city-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "liverpool",
@@ -574,7 +588,8 @@
       "tom-bromilow-1894",
       "john-miller-liverpool-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Anfield",
+    "ground": "anfield"
   },
   {
     "club": "middlesbrough",
@@ -629,7 +644,8 @@
       "albert-spilsbury-1894",
       "chris-swan-1900"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "newton-heath",
@@ -652,7 +668,8 @@
       "walter-spratt-1892",
       "cyril-barlow-1889"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Old_Trafford",
+    "ground": "old-trafford"
   },
   {
     "club": "notts-county",
@@ -679,7 +696,8 @@
       "ralph-vincent-hoten-1896",
       "horace-cope-1899"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "oldham-athletic",
@@ -707,7 +725,8 @@
       "elliot-pilkington-1865",
       "peter-bell-oldham-athletic-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "preston-north-end",
@@ -733,7 +752,8 @@
       "george-daniels-1898",
       "william-clifton-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Deepdale",
+    "ground": "deepdale"
   },
   {
     "club": "royal-arsenal",
@@ -757,7 +777,8 @@
       "arthur-hutchins-1890",
       "tom-whittaker-1898"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Arsenal_Stadium",
+    "ground": "highbury"
   },
   {
     "club": "sheffield-united",
@@ -777,7 +798,8 @@
       "wally-masterman-1865",
       "walter-brayshaw-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "sheffield-wednesday",
@@ -809,7 +831,8 @@
       "percy-reed-1890",
       "arnold-birch-1891"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "small-heath",
@@ -839,7 +862,8 @@
       "tom-white-1896",
       "william-ball-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) Ground source: https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+    "ground": "st-andrews-birmingham"
   },
   {
     "club": "sunderland",
@@ -867,7 +891,8 @@
       "henry-martin-1891",
       "ernie-england-1901"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) Ground source: https://en.wikipedia.org/wiki/Roker_Park",
+    "ground": "roker-park"
   },
   {
     "club": "west-bromwich-albion",
@@ -890,7 +915,8 @@
       "harry-arch-1894",
       "arthur-swift-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "burslem-port-vale",
@@ -915,7 +941,8 @@
       "tom-holford-1878",
       "tom-lyons-1885"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+    "ground": "old-recreation-ground-hanley"
   },
   {
     "club": "west-ham-united",
@@ -932,7 +959,8 @@
       "dick-leafe-1891",
       "william-cope-1884"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground",
+    "ground": "boleyn-ground-upton-park"
   },
   {
     "club": "bristol-city",
@@ -950,7 +978,8 @@
       "frank-vallis-1896",
       "tommy-howarth-1890"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "south-shields",
@@ -971,7 +1000,8 @@
       "james-soulsby-1897",
       "alf-maitland-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Horsley_Hill",
+    "ground": "horsley-hill"
   },
   {
     "club": "clapton-orient",
@@ -993,7 +1023,8 @@
       "jack-tonner-clapton-orient-1865",
       "harry-smith-clapton-orient-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "stockport-county",
@@ -1011,7 +1042,8 @@
       "joseph-graham-stockport-county-1865",
       "albert-waterall-stockport-county-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "tottenham-hotspur",
@@ -1033,7 +1065,8 @@
       "charlie-rance-1889",
       "charlie-walters-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "coventry-city",
@@ -1057,7 +1090,8 @@
       "benny-robinson-coventry-city-1865",
       "reg-dalton-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Highfield_Road",
+    "ground": "highfield-road-coventry"
   },
   {
     "club": "stoke",
@@ -1086,7 +1120,8 @@
       "louis-page-stoke-1899",
       "george-clarke-1894"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Victoria_Ground",
+    "ground": "victoria-ground"
   },
   {
     "club": "leicester-fosse",
@@ -1114,7 +1149,8 @@
       "hugh-richmond-1895",
       "walter-currie-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "nottingham-forest",
@@ -1135,7 +1171,8 @@
       "jack-spaven-nottingham-forest-1865",
       "percy-barratt-nottingham-forest-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "lincoln-city",
@@ -1154,7 +1191,8 @@
       "ike-bird-1895",
       "arthur-atkin-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Sincil_Bank_Stadium",
+    "ground": "sincil-bank"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1173,7 +1211,8 @@
       "maurice-woodward-1891",
       "alf-bishop-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "grimsby-town",
@@ -1205,7 +1244,8 @@
       "ernie-whitchurch-1865",
       "george-gray-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "rotherham-county",
@@ -1224,7 +1264,8 @@
       "william-chambers-1900",
       "frank-mckenzie-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Millmoor",
+    "ground": "millmoor"
   },
   {
     "club": "millwall-athletic",
