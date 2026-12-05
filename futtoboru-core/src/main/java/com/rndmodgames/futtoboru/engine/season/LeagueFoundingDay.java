@@ -68,10 +68,12 @@ public final class LeagueFoundingDay {
         }
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
-                    || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null) {
+                    || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || replacedBy(ctx.database(), f.competitionDataId(), now)) { // FOUND-DIV3: taken over
                 continue;
             }
-            League league = found(ctx, f, now);
+            League replaced = f.replaces() != null ? Leagues.byDataId(ctx.game(), f.replaces()) : null;
+            League league = replaced != null ? takeOver(ctx, f, replaced, now) : found(ctx, f, now);
             if (league != null) {
                 out.add(league);
             }
@@ -94,7 +96,9 @@ public final class LeagueFoundingDay {
         LocalDateTime start = ctx.game().getGameStartDate();
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
-                    || opensByEdition(ctx.database(), f.competitionDataId())) {
+                    || opensByEdition(ctx.database(), f.competitionDataId())
+                    || replacedBy(ctx.database(), f.competitionDataId(), start)
+                    || f.replaces() != null) { // FOUND-DIV3: a take-over is a day of play, never a start
                 continue;
             }
             League league = found(new Context(ctx.game(), ctx.database(), ctx.random(), null), f, start);
@@ -103,6 +107,19 @@ public final class LeagueFoundingDay {
             }
         }
         return out;
+    }
+
+    /**
+     * FOUND-DIV3: true when another founded league took the competition over on or before {@code day} (the Third
+     * Division of 1920 became the Third Division South in 1921): a 1925-26 start never founds the old one again.
+     */
+    static boolean replacedBy(DatabaseLoader db, String competitionDataId, LocalDateTime day) {
+        for (FoundedLeague other : db.getFoundedLeagues()) {
+            if (competitionDataId.equals(other.replaces()) && !other.founded().isAfter(day)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** true when the start season has a data edition of the competition (its creation script makes the league) */
@@ -140,7 +157,8 @@ public final class LeagueFoundingDay {
         league.setId(save.getIdAllocator().nextId());
         league.setName(data.getName());
         league.setDataId(f.competitionDataId());
-        league.setLevel(1);
+        Integer dataLevel = Leagues.dataLevel(f.competitionDataId()); // FOUND-DIV3: the Third Division is level 3
+        league.setLevel(dataLevel != null ? dataLevel : 1);
         league.setRules(CompetitionRules.createHistoricalRules()); // 2-1-0; equal points by goal average (placeholder)
         league.setLeagueClubs(new ArrayList<>());
         league.setCountryDataId(f.countryDataId());
@@ -149,30 +167,10 @@ public final class LeagueFoundingDay {
             save.getAllLeagues().add(data.copyForGame());
         }
 
-        ClubIdentities identities = ClubIdentities.loadDefault();
-        List<Club> founders = new ArrayList<>();
-        for (String id : f.founders()) {
-            Club club = ctx.database().getClubByDataId(id);
-            if (club == null) {
-                Log.error(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", f.competitionDataId() + ": founder `" + id
-                        + "` has no squad in the data, left out");
-                continue;
-            }
-            if (save.addClub(club)) {
-                // what every club of a new game gets on its first day (NewCareerBuilder step 12b)
-                CommitteeManager.ensure(save, club, ctx.random());
-                AiTactics.ensure(club, now, identities);
-            }
-            founders.add(club);
-        }
-        for (Club club : founders) {
-            Leagues.join(save, league, club);
-        }
-        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
-
         // START-1892: a league older than the career plays the start season, not its first one
         LocalDateTime from = now.isAfter(f.founded()) ? now : f.founded();
         int year = firstSeason(from.toLocalDate(), f.countryDataId());
+        List<Club> founders = enter(ctx, f, league, year, now);
         SeasonCalendar calendar = SeasonCalendar.forSeason(year, f.countryDataId());
         CompetitionEdition first = new CompetitionEdition();
         first.setId(save.getIdAllocator().nextId());
@@ -185,6 +183,7 @@ public final class LeagueFoundingDay {
         first.setParticipantClubs(first.getParticipantClubsIds().size());
         league.getEditions().add(first);
         save.getMainAuthority().getLeagues().add(league);
+        fillShort(ctx, founders, year, now);
         new LeagueFixtureGenerator(save).generateLeagueFixtures(league, first.getStartDate(), first.getEndDate());
         Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", league.getName() + " founded on " + now.toLocalDate()
                 + " with " + founders.size() + " clubs; " + first.getName() + " opens " + first.getStartDate().toLocalDate());
@@ -207,5 +206,244 @@ public final class LeagueFoundingDay {
             ctx.messages().deliverMessage(m);
         }
         return league;
+    }
+
+    // ------------------------------------------------------------------------------------------------ FOUND-DIV3
+
+    /** Days before its founding a league's founding holds back the next season of a league it takes clubs from. */
+    static final int HOLD_DAYS = 120;
+
+    /**
+     * FOUND-DIV3: the founders who enter the league, in data order, and what every club of a new game gets on its
+     * first day. A founder not in the world is made from its club record ({@link DatabaseLoader#foundingClubFromRecord},
+     * its men signed by {@link #fillShort} once the league is in the game). A founder playing in a higher league of
+     * the same country stays there (in-game it was not voted out or relegated as it was in history); its place goes
+     * to a club that came down this summer or lost the vote ({@link #cameDown}). The player's club is treated
+     * like any other.
+     */
+    static List<Club> enter(Context ctx, FoundedLeague f, League league, int year, LocalDateTime now) {
+        SaveGame save = ctx.game();
+        int level = league.getLevel() != null ? league.getLevel() : 1;
+        List<Club> founders = new ArrayList<>();
+        int stayed = 0;
+        for (String id : f.founders()) {
+            Club club = ctx.database().getClubByDataId(id);
+            if (club == null) {
+                club = ctx.database().foundingClubFromRecord(id, year, save.getIdAllocator());
+            }
+            if (club == null) {
+                Log.error(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", f.competitionDataId() + ": founder `" + id
+                        + "` has no record in the data, left out");
+                continue;
+            }
+            League now0 = Leagues.of(save, club);
+            if (now0 != null && now0 != league && higher(save, now0, league, level)) {
+                Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", f.competitionDataId() + ": " + club.getName()
+                        + " stays in the " + now0.getName());
+                stayed++;
+                continue;
+            }
+            if (!founders.contains(club)) {
+                founders.add(club);
+            }
+        }
+        for (Club club : cameDown(save, league, level)) {
+            if (stayed <= 0) {
+                break;
+            }
+            if (!founders.contains(club)) {
+                founders.add(club);
+                stayed--;
+            }
+        }
+        ClubIdentities identities = ClubIdentities.loadDefault();
+        for (Club club : founders) {
+            if (save.addClub(club)) {
+                // what every club of a new game gets on its first day (NewCareerBuilder step 12b)
+                CommitteeManager.ensure(save, club, ctx.random());
+                AiTactics.ensure(club, now, identities);
+            }
+        }
+        for (Club club : founders) {
+            Leagues.join(save, league, club);
+        }
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
+        return founders;
+    }
+
+    /** true when {@code other} is a league of the same country above {@code level} (a smaller number). */
+    private static boolean higher(SaveGame save, League other, League league, int level) {
+        String a = other.getCountryDataId();
+        String b = league.getCountryDataId();
+        boolean sameCountry = a == null || b == null || a.equals(b);
+        return sameCountry && Leagues.levelOf(save, other) < level;
+    }
+
+    /**
+     * FOUND-DIV3: the clubs that came down from a higher league of the country after its season just finished, bottom
+     * first: those its re-election voted out (now in no league), those relegated to a league of this level (now in
+     * another league of the level: in-game the club relegated into the Third in 1921 takes Stockport County's place in
+     * the North), then the clubs that applied at its meeting and lost (in no league), in the vote's order.
+     */
+    static List<Club> cameDown(SaveGame save, League league, int level) {
+        List<Long> ids = new ArrayList<>();
+        List<Integer> places = new ArrayList<>();
+        for (League higher : Leagues.all(save)) {
+            if (higher == league || !higher(save, higher, league, level)) {
+                continue;
+            }
+            CompetitionEdition last = null;
+            for (CompetitionEdition e : higher.getEditions()) {
+                if (e != null && e.getStartDate() != null && !e.getFinalStandings().isEmpty()
+                        && (last == null || e.getStartDate().isAfter(last.getStartDate()))) {
+                    last = e;
+                }
+            }
+            if (last == null) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.data.ReElection vote = last.getReElection();
+            if (vote != null && vote.isHeld()) {
+                for (Long id : vote.getRetiringIds()) {
+                    Club c = save.getClubById(id);
+                    if (!vote.getElectedIds().contains(id) && c != null && Leagues.of(save, c) == null) {
+                        ids.add(id);
+                        places.add(placeOf(last, id));
+                    }
+                }
+                // then the clubs that applied and lost (in no league, wanting League football), in the vote's order
+                for (Long id : vote.getApplicantIds()) {
+                    Club c = save.getClubById(id);
+                    if (!vote.getElectedIds().contains(id) && c != null && Leagues.of(save, c) == null
+                            && !ids.contains(id)) {
+                        ids.add(id);
+                        places.add(0);
+                    }
+                }
+            }
+            com.rndmodgames.futtoboru.data.TestMatchSeries moves = last.getTestMatches();
+            if (moves != null && moves.isApplied()) {
+                for (com.rndmodgames.futtoboru.data.TestMatchTie t : moves.getTies()) {
+                    Long id = t.getFirstClubId();
+                    Club c = id != null && !id.equals(t.getWinnerId()) ? save.getClubById(id) : null;
+                    League in = c != null ? Leagues.of(save, c) : null;
+                    if (in != null && in != league && Leagues.levelOf(save, in) == level && !ids.contains(id)) {
+                        ids.add(id);
+                        places.add(placeOf(last, id));
+                    }
+                }
+            }
+        }
+        List<Integer> order = new ArrayList<>();
+        for (int i = 0; i < ids.size(); i++) {
+            order.add(i);
+        }
+        order.sort((x, y) -> Integer.compare(places.get(y), places.get(x))); // the bottom club first
+        List<Club> out = new ArrayList<>();
+        for (int i : order) {
+            out.add(save.getClubById(ids.get(i)));
+        }
+        return out;
+    }
+
+    private static int placeOf(CompetitionEdition e, Long clubId) {
+        for (com.rndmodgames.futtoboru.data.LeagueStandingRow row : e.getFinalStandings()) {
+            if (clubId.equals(row.getClubId())) {
+                return row.getPosition() != null ? row.getPosition() : 0;
+            }
+        }
+        return 0;
+    }
+
+    /** FOUND-DIV3: a founder with fewer than eleven men (one made from its record has none) signs them by the rule. */
+    static void fillShort(Context ctx, List<Club> founders, int year, LocalDateTime now) {
+        if (ctx.random() == null) {
+            return;
+        }
+        for (Club club : founders) {
+            if (club.getPlayers().size() < 11) {
+                int n = com.rndmodgames.futtoboru.engine.contracts.ContractManager.fillFoundingClub(ctx.game(), club,
+                        year, now.toLocalDate(), ctx.random());
+                Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", club.getName() + " signed " + n
+                        + " men to found its League side");
+            }
+        }
+    }
+
+    /**
+     * FOUND-DIV3: a league founded by taking another over on its day (the Third Division South of 1921 takes over the
+     * Third Division of 1920): the league keeps its clubs, editions and history, takes the new competition's name,
+     * id and level, and its founders join it (Aberdare Athletic and Charlton Athletic). Its next season is made by the
+     * authority as any league's, now with them ({@link #holdsNextSeason} kept it back until today).
+     */
+    static League takeOver(Context ctx, FoundedLeague f, League league, LocalDateTime now) {
+        SaveGame save = ctx.game();
+        Competition data = ctx.database().getCompetitionByDataId(f.competitionDataId());
+        if (data == null) {
+            Log.error(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", "no competition `" + f.competitionDataId() + "`");
+            return null;
+        }
+        String was = league.getName();
+        league.setName(data.getName());
+        league.setDataId(f.competitionDataId());
+        Integer dataLevel = Leagues.dataLevel(f.competitionDataId());
+        if (dataLevel != null) {
+            league.setLevel(dataLevel);
+        }
+        if (Leagues.competitionOf(save, league) == null) {
+            save.getAllLeagues().add(data.copyForGame());
+        }
+        int year = firstSeason(now.toLocalDate(), f.countryDataId());
+        List<Club> joined = enter(ctx, f, league, year, now);
+        fillShort(ctx, joined, year, now);
+        Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", was + " becomes the " + league.getName() + " on "
+                + now.toLocalDate() + "; " + joined.size() + " clubs join, " + league.getLeagueClubs().size() + " in all");
+        if (ctx.messages() != null) {
+            List<String> names = new ArrayList<>();
+            for (Club club : joined) {
+                names.add(club.getName());
+            }
+            Message m = new Message();
+            m.setCategory(MessageCategory.AUTHORITY);
+            m.setMessageType(MSG_FOUNDED);
+            m.setPriority(MessagePriority.NORMAL);
+            m.setTitle(LanguageModLoader.format("league_renamed_title", was, league.getName()));
+            m.setPlainTextMessage(LanguageModLoader.format("league_renamed_text", was, league.getName(),
+                    String.join(", ", names)));
+            m.setIsRead(false);
+            m.setIsDeleted(false);
+            ctx.messages().deliverMessage(m);
+        }
+        return league;
+    }
+
+    /**
+     * FOUND-DIV3: true while a league founded during the game is due within {@link #HOLD_DAYS} days (up to and
+     * including its day: the authority's step runs before the founding's) and will take clubs from {@code league}
+     * (a founder plays in it, or it takes it over): the league's next season waits for it, so its fixtures are made
+     * with the clubs it keeps (the Third Division's 1921-22, after Grimsby Town left for the North).
+     */
+    public static boolean holdsNextSeason(SaveGame game, DatabaseLoader db, League league, LocalDateTime now) {
+        if (game == null || db == null || league == null || now == null || game.getGameStartDate() == null) {
+            return false;
+        }
+        String id = Leagues.dataIdOf(game, league);
+        for (FoundedLeague f : db.getFoundedLeagues()) {
+            if (!f.founded().isAfter(game.getGameStartDate()) || now.toLocalDate().isAfter(f.founded().toLocalDate())
+                    || now.isBefore(f.founded().minusDays(HOLD_DAYS))
+                    || Leagues.byDataId(game, f.competitionDataId()) != null) {
+                continue;
+            }
+            if (id != null && id.equals(f.replaces())) {
+                return true;
+            }
+            for (String founder : f.founders()) {
+                Club c = db.getClubByDataId(founder);
+                if (c != null && Leagues.lists(league, c)) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }

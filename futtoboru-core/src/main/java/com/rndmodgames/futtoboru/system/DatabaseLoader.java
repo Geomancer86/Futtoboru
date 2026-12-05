@@ -707,7 +707,8 @@ public class DatabaseLoader {
             competitionsByDataId.put(competition.getDataId(), competition);
             if (r.has("founded")) { // SCO-1890: a league founded during the game
                 foundedLeagues.add(new com.rndmodgames.futtoboru.system.data.FoundedLeague(r.id(), r.ref("country"),
-                        LocalDateTime.parse(r.str("founded")), r.refs("founders")));
+                        LocalDateTime.parse(r.str("founded")), r.refs("founders"),
+                        r.ref("replaces"))); // FOUND-DIV3: the league it takes over, or null
             }
         }
         Log.info(Log.DATA_LOADING, "Finished loading " + competitions.size() + " Competitions.");
@@ -817,7 +818,8 @@ public class DatabaseLoader {
      * {@code Stadium.getCapacity()} meets a null.
      */
     private static Integer capacityOf(GameData data, DataRecord ground, int startYear) {
-        Integer capacity = com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
+        Integer capacity = ground == null ? null // FOUND-DIV3: a club with no ground in the data
+                : com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
         if (capacity != null) {
             return capacity;
         }
@@ -910,7 +912,9 @@ public class DatabaseLoader {
                 participants.addAll(e.refs("participants"));
             }
             for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
-                if (f.founded().isAfter(season.getStartDate())) {
+                // FOUND-DIV3: a league of a country the start season already plays (the Third Division of 1920)
+                // keeps its founders in the start world: they are that country's clubs outside the League
+                if (f.founded().isAfter(season.getStartDate()) && !data.playsCountry(r, f.countryDataId())) {
                     for (String club : f.founders()) {
                         if (!participants.contains(club)) {
                             laterClubs.add(club);
@@ -1073,7 +1077,10 @@ public class DatabaseLoader {
         int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(start.getStartDate())
                 .getStartYear();
         for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
-            if (f.founded().isAfter(start.getStartDate())) {
+            // FOUND-DIV3: a league of a country the start season plays (England's Third Division sections in a
+            // 1925-26 start) has its clubs in the start world already, or never had them: nothing to borrow
+            if (f.founded().isAfter(start.getStartDate())
+                    || data.playsCountry(data.get(GameData.SEASON, start.getDataId()), f.countryDataId())) {
                 continue;
             }
             Set<String> missing = new java.util.LinkedHashSet<>();
@@ -1113,6 +1120,102 @@ public class DatabaseLoader {
     /** SCO-1890: the leagues founded during the game, in data order. */
     public List<com.rndmodgames.futtoboru.system.data.FoundedLeague> getFoundedLeagues() {
         return java.util.Collections.unmodifiableList(foundedLeagues);
+    }
+
+    /**
+     * FOUND-DIV3: a founder of a league founded during the game that is not in the world (no squad in the start
+     * season: a club of a later pack, such as Aberdare Athletic in a 1919-20 career) is made from its club record on
+     * the founding day: name, place, country, the starting balance of a League club, and its ground from the data
+     * (the ground of its latest squad on or before the season, else of its earliest later one; none when no season
+     * lists one). It has no men: the founding signs them by the rule every club short of men follows. Registered so
+     * later lookups by data id find it. No draw.
+     *
+     * @param dataId the club's data id
+     * @param season the start year of the season it enters
+     * @param ids    the game's id allocator (a ground another club already plays at gets a new number)
+     * @return the club, or null when the data has no record of it
+     */
+    public Club foundingClubFromRecord(String dataId, int season, IdAllocator ids) {
+        GameData data = gameData;
+        DataRecord record = data != null ? data.get(GameData.CLUB, dataId) : null;
+        if (record == null) {
+            return null;
+        }
+        Club club = new Club();
+        club.setId(record.runtimeId());
+        club.setDataId(record.id());
+        club.setName(record.str("name"));
+        club.setFullName(record.str("fullName", record.str("name")));
+        club.setUrlSource(record.first("sources"));
+        club.setYear(record.integer("founded"));
+        club.setCountry(countriesByDataId.get(record.ref("country")));
+        club.setPlace(placesByDataId.get(record.ref("place")));
+        club.setClubBalance(startingBalance(season, club.getDataId(), true));
+        DataRecord ground = groundOf(data, record.id(), season);
+        if (ground != null) {
+            Stadium stadium = new Stadium();
+            stadium.setId(squadGrounds.add(ground.id()) ? ground.runtimeId() : ids.nextId());
+            stadium.setDataId(ground.id());
+            stadium.setName(ground.str("name"));
+            stadium.setBuiltYear(ground.integer("opened"));
+            stadium.setCapacity(capacityOf(data, ground, season));
+            stadium.setValue(ground.decimal("value"));
+            stadium.setDescription(ground.str("description"));
+            stadium.setUrlSource(ground.first("sources"));
+            stadium.setLandValue(ground.decimal("landValue"));
+            stadium.setOwned(ground.bool("ownedByClub", false));
+            stadium.setAnnualRent(ground.decimal("annualRent"));
+            stadium.setClubOwnerId(club.getId());
+            club.setStadium(stadium);
+        } else {
+            // no season lists its ground (Stalybridge Celtic): a ground of its own, named for the club, holding the
+            // default capacity (finances/rules.json default-ground-capacity, placeholder D30) until research adds one
+            Stadium stadium = new Stadium();
+            stadium.setId(ids.nextId());
+            stadium.setName(club.getName() + " Ground");
+            stadium.setCapacity(capacityOf(data, null, season));
+            stadium.setClubOwnerId(club.getId());
+            club.setStadium(stadium);
+        }
+        clubs.add(club);
+        clubsById.put(club.getId(), club);
+        clubsByDataId.put(club.getDataId(), club);
+        if (club.getCountry() != null) {
+            clubsByCountry.computeIfAbsent(club.getCountry().getId(), k -> new ArrayList<>()).add(club);
+        }
+        return club;
+    }
+
+    /** FOUND-DIV3: the club's ground in the data for a season (see {@link #foundingClubFromRecord}), or null. */
+    private static DataRecord groundOf(GameData data, String clubDataId, int season) {
+        DataRecord before = null;
+        int beforeYear = Integer.MIN_VALUE;
+        DataRecord after = null;
+        int afterYear = Integer.MAX_VALUE;
+        for (DataRecord s : data.all(GameData.SEASON)) {
+            if (!s.has("start")) {
+                continue;
+            }
+            int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(
+                    LocalDateTime.parse(s.str("start")).toLocalDate());
+            for (DataRecord sq : data.records("squad", s.id())) {
+                if (!clubDataId.equals(sq.ref("club")) || sq.ref("ground") == null) {
+                    continue;
+                }
+                DataRecord g = data.get(GameData.GROUND, sq.ref("ground"));
+                if (g == null) {
+                    continue;
+                }
+                if (year <= season && year > beforeYear) {
+                    before = g;
+                    beforeYear = year;
+                } else if (year > season && year < afterYear) {
+                    after = g;
+                    afterYear = year;
+                }
+            }
+        }
+        return before != null ? before : after;
     }
 
     /** SCO-1890: true when the club (data id) enters the world on a later founding day, not at the start. */

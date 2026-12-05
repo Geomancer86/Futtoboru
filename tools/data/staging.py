@@ -730,8 +730,12 @@ def founding_clubs(core: Path, season: str) -> set:
     start = s.get("start", "") if isinstance(s, dict) else ""
     inside = {c for e in (s.get("editions", []) if isinstance(s, dict) else []) for c in e.get("participants", [])}
     out = set()
-    for comp in read(cj):
-        if isinstance(comp, dict) and comp.get("founded", "") > start:
+    comps = [c for c in read(cj) if isinstance(c, dict)]
+    country = {c.get("id"): c.get("country") for c in comps}
+    # FOUND-DIV3: a league of a country the season already plays keeps its founders in the start world
+    played = {country.get(e.get("competition")) for e in (s.get("editions", []) if isinstance(s, dict) else [])}
+    for comp in comps:
+        if comp.get("founded", "") > start and comp.get("country") not in played:
             out.update(c for c in comp.get("founders", []) if c not in inside)
     return out
 
