@@ -1611,3 +1611,5 @@
 - 2026-12-05 · DONE · S3-TAIL · merged (border leagues paper test slow, SCO-1890 es keys, Season 3 release notes draft; nets item already core) · CLAIM · RULE-91
 
 - 2026-12-05 · DONE · VOTE-91 · merged (penalty vote scene, player + AI, Living History pass-early/pass/fail through era schedule; placeholders D30: 2 Mar letter, 1 Apr meeting, 0.55/0.85 lines)
+
+- 2026-12-05 · DONE · RULE-91 · merged (G3 1891-92 50->100%: League levy Sep 1891 era.levy player+AI, majority ruling text Feb 1892, cup finals re-kinded; CODE_GUIDE day-loop conflict with VOTE-91 resolved, DayOrder/Rule91/PenaltyVote/EraCodedFlag green on merged tree)
