@@ -106,6 +106,17 @@ public final class SpriteScale {
     }
 
     /**
+     * VIEW-SCALE: the continuous texel size of any standing figure (player, official, trainer, touchline person) at a
+     * depth: the sheet {@link #choose} picks, drawn at {@link #size}. Every man on the pitch or its edge goes through
+     * this one size so men at one depth are drawn alike; trainers and touchline people used the whole-pixel
+     * {@link #texel(int)} and were drawn at up to half or 4/3 of the player beside them (28 Nov playtest, E-21n part 2).
+     */
+    public static float figureSize(double artPixelsPerMetre, int magnification, int maxSheet, double viewPixelsPerMetre) {
+        return size(artPixelsPerMetre, magnification,
+                sheet(choose(artPixelsPerMetre, magnification, maxSheet, viewPixelsPerMetre)));
+    }
+
+    /**
      * The ball's continuous texel size, matching {@link #chooseBall}: in the default view the small 1x frame at the 2x
      * players' texel size (so it keeps its proportion to them), in the wide view {@link #size} of its sheet.
      */

@@ -18,11 +18,12 @@ final class TrainerFigures {
         ViewCamera cam = view.viewCamera();
         int mag = cam.magnification();
         int choice = SpriteScale.choose(cam.scale(y), mag, 2, cam.pixelsPerMetre());
+        float texel = SpriteScale.figureSize(cam.scale(y), mag, 2, cam.pixelsPerMetre()); // VIEW-SCALE: as the players
         double sx = cam.screenX(x, y);
         double sy = cam.screenY(y, 0);
         ActorSprites.Sprite[] f = frames == null ? null : frames[anim][SpriteScale.sheet(choice)][dir];
         if (f == null || f.length == 0) {
-            float k = SpriteScale.texel(choice) * SpriteScale.sheet(choice) / (float) mag;
+            float k = texel * SpriteScale.sheet(choice) / (float) mag;
             ViewColors.set(batch, ArtMath.SOOT, 1f);
             batch.draw(art.white(), SpriteScale.snap(sx, mag) - 2 * k, SpriteScale.snap(sy, mag), 4 * k, 8 * k);
             ViewColors.white(batch);
@@ -30,7 +31,7 @@ final class TrainerFigures {
         }
         ViewColors.white(batch);
         SpriteScale.draw(batch, f[Math.floorMod((int) Math.floor(view.viewSeconds() * FPS[anim]), f.length)], sx, sy,
-                SpriteScale.texel(choice), mag);
+                texel, mag);
     }
 
     private void table(ActorSprites sprites) {

@@ -533,7 +533,8 @@ public final class IndexActorSprites implements ActorSprites {
             }
         }
         frame.sprite = anim.frames[anim.frames.length == 1 ? 0 : dir][Math.max(0, f)];
-        frame.texel = SpriteScale.size(p.pixelsPerMetre, p.magnification, SpriteScale.sheet(choice));
+        frame.texel = SpriteScale.figureSize(p.pixelsPerMetre, p.magnification, set[2] != null ? 2 : 1,
+                p.viewPixelsPerMetre); // VIEW-SCALE: one size for every figure at a depth
         frame.animation = name;
         frame.direction = dir;
         frame.frame = f;
