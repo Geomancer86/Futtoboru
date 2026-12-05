@@ -106,6 +106,27 @@ class ScottishLeagueFoundingTests extends BaseTest {
         }
     }
 
+    /** SCO-SQ: every founder fields real men from the data (not generated fillers), before and after the founding day. */
+    @Test
+    void theFoundersFieldRealMenFromTheData() {
+        PlayerBot bot = newGame();
+        SaveGame g = bot.game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (String id : founded(db).founders()) {
+            assertTrue(realMen(db.getClubByDataId(id)) >= 14, id + " real men in the database");
+        }
+        LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
+        g.setGameDate(FOUNDED);
+        League sl = LeagueFoundingDay.daily(ctx, g.getGameDate()).get(0);
+        for (Club c : sl.getLeagueClubs()) {
+            assertTrue(realMen(c) >= 14, c.getName() + " real men in the career");
+        }
+    }
+
+    private static long realMen(Club club) {
+        return club.getPlayers().stream().filter(p -> p.getPerson() != null && p.getPerson().getDataId() != null).count();
+    }
+
     @Test
     void theLeagueIsFoundedOnItsDayWithItsFirstSeasonAndFixtures() {
         PlayerBot bot = newGame();
