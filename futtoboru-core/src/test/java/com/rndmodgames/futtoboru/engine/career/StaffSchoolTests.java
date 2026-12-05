@@ -154,12 +154,7 @@ class StaffSchoolTests {
                 // what aiSeason does with the school of his club (Normal cap, every mentor settled)
                 Map<String, StaffSchool.Effect> school = StaffSchool.effects(null, men, s -> CraftLearning.level(p, s),
                         m -> true, StaffSchool.cap(Difficulty.NORMAL, null));
-                for (String s : CraftLearning.SKILLS) {
-                    if (CraftLearning.level(p, s) >= 0) {
-                        p.craft().getPractice().merge(s, CraftLearning.AI_SEASON.get(s), Double::sum);
-                    }
-                }
-                CraftLearning.grow(p, CraftRates.normal(), d, school);
+                CraftLearning.aiSeason(p, "middling", school, d);
             }
         }
         assertEquals(ai.craft().getProgress(), twin.craft().getProgress(), "deterministic");

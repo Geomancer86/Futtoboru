@@ -32,8 +32,17 @@ final class CareerBots {
 
     enum Kind { HONEST, DESK_PRESET, FARM, FLOOD, AI }
 
-    /** one pattern: how it answers, with which mentors */
-    record Pattern(String name, Kind kind, List<StaffSchool.Mentor> mentors) {
+    /** one pattern: how it answers, with which mentors; {@code standing} is the AI club's (CAL-CAREER2) */
+    record Pattern(String name, Kind kind, List<StaffSchool.Mentor> mentors, String standing) {
+        Pattern(String name, Kind kind, List<StaffSchool.Mentor> mentors) {
+            this(name, kind, mentors, "middling");
+        }
+    }
+
+    /** a village club: a trainer and captain no better than a clerk, so nobody teaches him */
+    static List<StaffSchool.Mentor> villageStaff() {
+        return List.of(new StaffSchool.Mentor("trainer", "Mr Pratt", StaffSchool.TRAINER, j(6, 6, 6, 6), null, 0),
+                new StaffSchool.Mentor("c1", "Mr Ash", StaffSchool.COMMITTEE, j(6, 6, 7, 6), CommitteeMember.MEMBER, 0));
     }
 
     /** the result: season-end levels per skill, plus counters the rule checks read */
@@ -106,7 +115,10 @@ final class CareerBots {
             LocalDate monday = START.plusWeeks(week);
             if (pattern.kind() == Kind.AI) {
                 if (monday.getMonthValue() == 5 && monday.getDayOfMonth() <= 7) { // the season review
-                    CraftLearning.aiSeason(null, man, monday);
+                    Person ai = man; // his club's school, every mentor settled (StaffSchool.forAi)
+                    Map<String, StaffSchool.Effect> school = StaffSchool.effects(null, pattern.mentors(),
+                            s -> CraftLearning.level(ai, s), m -> true, cap);
+                    CraftLearning.aiSeason(man, pattern.standing(), school, monday);
                 }
             } else {
                 if (pattern.kind() == Kind.FARM || pattern.kind() == Kind.FLOOD) {

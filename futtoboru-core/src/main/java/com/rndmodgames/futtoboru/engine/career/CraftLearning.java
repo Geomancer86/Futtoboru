@@ -67,7 +67,8 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
  * only after its undo window closes, so an undo teaches nothing; nothing is drawn, so a reload changes nothing.
  *
  * <p><b>AI secretaries</b> (D31) grow by the same formula and caps in an aggregate form at their club's season review
- * ({@link #aiSeason}): an honest season's practice per skill, not tracked letter by letter. Nothing reads the skills
+ * ({@link #aiSeason}): the hands-on desk's season under the default preset, scaled by how busy his club is (CAL-CAREER2),
+ * not tracked letter by letter. Nothing reads the skills
  * yet (CAREER-04b). All numbers are {@code placeholder} (D30) until CAL-CAREER.
  */
 public final class CraftLearning {
@@ -106,9 +107,25 @@ public final class CraftLearning {
     static final int WHY_KEPT = 6;
     /** an outcome not plain after this many days teaches nothing more */
     static final int OUTCOME_DAYS = 300;
-    /** an AI secretary's season of honest work, practice per skill (the aggregate form, D31) */
-    static final Map<String, Double> AI_SEASON = Map.of(PHYSICAL, 30.0, TECHNICAL, 30.0, MENTAL, 30.0, KEEPER, 15.0,
-            NEGOTIATING, 40.0, ADMINISTRATION, 60.0, PRESS, 30.0, TACTICS, 45.0);
+    /**
+     * CAL-CAREER2: a hands-on secretary's honest season at a middling club, practice per skill: what the game's desk
+     * supply yields by the deed rules above (the CAL-CAREER bot (a): 42 working weeks of council, invitation, ground,
+     * signing, unrest, candidates, trainer, discipline, rumour, injury and petition letters, statements, talks and
+     * matches, the 1/k week rule applied). An AI secretary works this desk in the aggregate form (D31).
+     */
+    static final Map<String, Double> HANDS_ON_SEASON = Map.of(PHYSICAL, 17.7, TECHNICAL, 4.2, MENTAL, 14.7, KEEPER, 0.0,
+            NEGOTIATING, 52.0, ADMINISTRATION, 52.5, PRESS, 10.5, TACTICS, 11.25);
+    /**
+     * CAL-CAREER2: the part of {@link #HANDS_ON_SEASON} from the desks the default {@code DeskPreset} hands to a
+     * committee man (trial letters, friendly invitations, petitions). An AI secretary runs the default preset, so he
+     * learns only the policy share of these (D67), as the player under that preset does.
+     */
+    static final Map<String, Double> PRESET_DESKS = Map.of(PHYSICAL, 4.2, TECHNICAL, 4.2, MENTAL, 4.2,
+            ADMINISTRATION, 12.6, PRESS, 5.5);
+    /** CAL-CAREER2 (placeholder, D30): how busy a club's desk is by its standing (letters, men, fixtures) */
+    static final double DESK_LEADING = 1.2;
+    static final double DESK_MIDDLING = 1.0;
+    static final double DESK_SMALL = 0.7;
 
     static final String DONE = "done";
     static final String AWAIT = "await:";
@@ -601,26 +618,73 @@ public final class CraftLearning {
     }
 
     /**
-     * D31, the aggregate form: an AI secretary's season of honest work (the practice of {@link #AI_SEASON}) grows him
-     * by the same formula, Normal numbers and caps, at his club's season review. Not the player's man.
+     * D31, the aggregate form: an AI secretary's season of work grows him by the same formula, Normal numbers and caps,
+     * at his club's season review. Not the player's man.
      */
     public static void aiSeason(SaveGame game, Person secretary, LocalDate day) {
         aiSeason(game, secretary, null, day);
     }
 
-    /** As above, with the club's staff school (CAREER-04c, D31): his mentors teach him at Normal numbers, all settled. */
+    /**
+     * As above, at his club (CAL-CAREER2): his season's practice is {@link #aiPractice} for the club's standing, and
+     * the club's staff school (CAREER-04c, D31) teaches him at Normal numbers, all mentors settled.
+     */
     public static void aiSeason(SaveGame game, Person secretary, Club club, LocalDate day) {
         if (secretary == null || day == null || (game != null && secretary == game.getOwner())) {
             return;
         }
+        String standing = club != null ? com.rndmodgames.futtoboru.engine.committee.CommitteeManager.standingOf(game, club)
+                : "middling";
+        aiSeason(secretary, standing, StaffSchool.forAi(game, club, secretary), day);
+    }
+
+    /** the aggregate step itself: a standing's season of practice, then growth under the given school */
+    static void aiSeason(Person secretary, String standing, Map<String, StaffSchool.Effect> school, LocalDate day) {
+        if (secretary == null || day == null) {
+            return;
+        }
+        CraftRates normal = CraftRates.normal();
         SecretaryCraft c = secretary.craft();
-        for (String skill : SKILLS) {
-            if (level(secretary, skill) >= 0) {
-                c.getPractice().merge(skill, AI_SEASON.get(skill), Double::sum);
-                c.getLastKind().put(skill, "season");
+        String kind = "season_" + standingWord(standing);
+        for (Map.Entry<String, Double> e : aiPractice(standing, normal).entrySet()) {
+            if (level(secretary, e.getKey()) >= 0 && e.getValue() > 0) {
+                c.getPractice().merge(e.getKey(), e.getValue(), Double::sum);
+                c.getLastKind().put(e.getKey(), kind);
             }
         }
-        grow(secretary, CraftRates.normal(), day, StaffSchool.forAi(game, club, secretary));
+        grow(secretary, normal, day, school);
+    }
+
+    /**
+     * CAL-CAREER2: an AI secretary's season of practice per skill, on the player's rules: the hands-on desk of
+     * {@link #HANDS_ON_SEASON}, less what the default desk preset hands over (he keeps the policy share of it), times how
+     * busy his club's desk is ({@link #DESK_LEADING}, {@link #DESK_MIDDLING}, {@link #DESK_SMALL}). A leading club's man
+     * sees more letters, men and matches than a village club's; none sees more than a hands-on player at his club.
+     *
+     * @param standing the club's standing ({@code leading}, {@code middling}, {@code small}; anything else is small)
+     */
+    static Map<String, Double> aiPractice(String standing, CraftRates rates) {
+        double busy = deskFactor(standing);
+        double kept = rates != null ? rates.policyShare() : CraftRates.FALLBACK.policyShare();
+        Map<String, Double> out = new LinkedHashMap<>();
+        for (String skill : SKILLS) {
+            double handed = PRESET_DESKS.getOrDefault(skill, 0.0);
+            out.put(skill, busy * (HANDS_ON_SEASON.getOrDefault(skill, 0.0) - handed * (1 - kept)));
+        }
+        return out;
+    }
+
+    /** @return how busy a club's desk is by its standing (placeholder, D30) */
+    static double deskFactor(String standing) {
+        return switch (standingWord(standing)) {
+        case "leading" -> DESK_LEADING;
+        case "middling" -> DESK_MIDDLING;
+        default -> DESK_SMALL;
+        };
+    }
+
+    private static String standingWord(String standing) {
+        return "leading".equals(standing) || "middling".equals(standing) ? standing : "small";
     }
 
     // ------------------------------------------------------------------------------------------------ words
