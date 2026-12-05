@@ -219,7 +219,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/AnnualMeeting.java` | 65, 67, 72, 436 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/FoundingRule.java` | 29, 30, 32 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/GroundPlaces.java` | 7 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 104 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 144 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionCanvass.java` | 21, 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionManager.java` | 78, 80, 82, 84, 97, 99, 296, 906, 916 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10 |
@@ -353,7 +353,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 123, 153, 168, 197, 321, 369, 467, 912, 2047, 2051, 2052, 2066, 2071, 2107, 2350, 2756, 2903, 2905, 2906, 2938, 2939 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 142, 149 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 24 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 418, 811, 1139, 1178, 1192, 1195, 1283 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 418, 811, 1188, 1227, 1241, 1244, 1332 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/GameOptions.java` | 291 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/PositionAssigner.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/RatingProfile.java` | 72, 157, 213, 215 |

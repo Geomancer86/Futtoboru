@@ -259,7 +259,7 @@ public final class Delegate {
         if (ceremonial) {
             LocalDate start = game.getGameStartDate().toLocalDate();
             for (EraProfile.Event e : era.events()) {
-                if ("V".equals(e.activation()) && body.id().equals(e.authority()) && e.effective().isAfter(meeting)
+                if ("V".equals(e.activation()) && Meetings.isOwner(data, body, e, meeting) && e.effective().isAfter(meeting)
                         && !e.effective().isAfter(meeting.plusYears(1)) && e.effective().isAfter(start)) {
                     motions.add(item(game, body, year, e, Meetings.levelOf(game, e), false, me, states, meanInjury, c,
                             data));

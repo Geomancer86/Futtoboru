@@ -51,7 +51,7 @@ public final class EraProfile {
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
             List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
             String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
-            boolean coded, String affordability) {
+            boolean coded, String affordability, String power) {
     }
 
     /** The activation classes (WORLD_SETTINGS section 2): Q quality of life, V votable, T technology floor, E event, S sandbox. */
@@ -229,7 +229,8 @@ public final class EraProfile {
                 e.get("message").getBoolean("newsOnly", false),
                 e.getString("confidence", null), strings(e.get("sources")), // FILLER-MARK: the source line
                 activation, earliest, pressure, e.getBoolean("coded", false),
-                e.has("affordability") && !e.get("affordability").isNull() ? e.getString("affordability") : null);
+                e.has("affordability") && !e.get("affordability").isNull() ? e.getString("affordability") : null,
+                e.has("power") && !e.get("power").isNull() ? e.getString("power") : null);
     }
 
     private static List<String> strings(JsonValue list) {
@@ -370,7 +371,7 @@ public final class EraProfile {
         return new Event(e.id(), e.kind(), e.authority(), e.announced().plusDays(shift), effective, e.countries(),
                 e.competitions(), e.effects(), e.messageKey(), e.requires(), e.messageArgs(), e.priority(),
                 e.mandatory(), e.newsOnly(), e.confidence(), e.sources(), e.activation(), e.earliest(), e.pressure(),
-                e.coded(), e.affordability());
+                e.coded(), e.affordability(), e.power());
     }
 
     /** Events announced after {@code after} (exclusive) and up to {@code upTo} (inclusive), in announcement order. */
