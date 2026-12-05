@@ -1451,3 +1451,4 @@
 - 2026-12-05 · MERGE · DIFF-02 @ a1b4e574 · Easy/Hard rows live for the player's club (committee patience + bar, target band, new-man grace, fame threshold; learning rows via 04a), why lines, guard: AI identical at every level; rows without a system: learn.school (04c), desk.slips, eye.margin, save.single; Approaches conflict with CAREER-11 kept both; tests + guards green. Branch deleted.
 - 2026-12-05 · CLAIM · DIFF-03
 - 2026-12-05 · MERGE · CAREER-04c @ f10227cd · staff school: trainer (physical/keeper), best two committee men (negotiating/admin), captain (technical/mental), friendly paper >+40 (press); full/half/quarter, cap from learn.school (+50% Normal), 8-week rule, why lines, AI season step; clerk role + facilities wait (no data); StaffSchoolGameTests on a seeded game; tests + guards green on the merge with DIFF-02. Branch deleted.
+- 2026-12-05 · CLAIM · CAL-CAREER
