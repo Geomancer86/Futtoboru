@@ -1,0 +1,46 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1897-05-02,flores-athletic,belgrano-athletic-club,3,4,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-09,banfield-athletic-club,lomas-athletic,0,6,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-09,belgrano-b-UNMAPPED,flores-athletic,0,8,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-16,belgrano-athletic-club,lanus-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-16,flores-athletic,palermo-athletic-club,11,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-16,lomas-athletic,belgrano-b-UNMAPPED,10,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-25,banfield-athletic-club,lanus-athletic-club,1,8,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-25,belgrano-athletic-club,lomas-athletic,1,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-27,belgrano-athletic-club,belgrano-b-UNMAPPED,5,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-27,lomas-athletic,flores-athletic,2,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-30,flores-athletic,lanus-athletic-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-05-30,palermo-athletic-club,lomas-athletic,0,6,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-06-06,banfield-athletic-club,flores-athletic,1,9,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-06,belgrano-athletic-club,palermo-athletic-club,14,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-13,belgrano-b-UNMAPPED,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-17,banfield-athletic-club,belgrano-athletic-club,0,6,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-17,lanus-athletic-club,lomas-athletic,1,3,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-06-24,lomas-athletic,belgrano-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-24,palermo-athletic-club,belgrano-b-UNMAPPED,2,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-27,banfield-athletic-club,palermo-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-27,lanus-athletic-club,belgrano-b-UNMAPPED,8,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-29,belgrano-athletic-club,flores-athletic,5,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-06-29,lomas-athletic,palermo-athletic-club,7,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-04,flores-athletic,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-04,palermo-athletic-club,lanus-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-07-09,flores-athletic,lomas-athletic,1,3,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-09,lanus-athletic-club,belgrano-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-07-11,banfield-athletic-club,belgrano-b-UNMAPPED,1,3,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-18,lomas-athletic,banfield-athletic-club,5,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-18,belgrano-b-UNMAPPED,lanus-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-07-25,lanus-athletic-club,flores-athletic,2,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-07-25,palermo-athletic-club,belgrano-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-01,lanus-athletic-club,palermo-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-08-08,belgrano-athletic-club,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-08,palermo-athletic-club,flores-athletic,1,3,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Lomas Athletic Club
+1897-08-15,lanus-athletic-club,banfield-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Banfield Athletic Club
+1897-08-15,belgrano-b-UNMAPPED,palermo-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-22,palermo-athletic-club,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html;at Banfield Athletic Club
+1897-08-22,flores-athletic,belgrano-b-UNMAPPED,3,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-29,belgrano-b-UNMAPPED,lomas-athletic,1,9,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-30,lomas-athletic,lanus-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-08-30,belgrano-b-UNMAPPED,belgrano-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897-09-08,lomas-athletic,lanus-athletic-club,1,1,,"SRC:https://www.rsssf.org/tablesa/arg1897.html;championship playoff, after extra time (90+30)"
+1897-09-12,lomas-athletic,lanus-athletic-club,0,0,,"SRC:https://www.rsssf.org/tablesa/arg1897.html;second championship playoff, after extra time (60+30)"
+1897-09-19,lomas-athletic,lanus-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1897.html;third championship playoff; Lomas won the championship
