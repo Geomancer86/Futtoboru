@@ -28456,6 +28456,7465 @@
     "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League (champions)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-austin-1900",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8889,
+   "confidence": 0.9,
+   "R": 0.8714,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.71,
+    "longShots": 17.71,
+    "heading": 17.71,
+    "acceleration": 17.71,
+    "positioning": 17.71
+   },
+   "otherCentre": 14.21,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9302,
+    "O": 0.6429,
+    "H": 0.9333
+   },
+   "evidence": [
+    "R-702:billy-austin-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-pringle-1894",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9697,
+   "confidence": 0.9,
+   "R": 0.9077,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.08,
+    "stamina": 17.08,
+    "tackling": 18.08,
+    "teamwork": 18.58,
+    "endurance": 17.08
+   },
+   "otherCentre": 14.58,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9091,
+    "O": 0.3182,
+    "H": 0.9848
+   },
+   "evidence": [
+    "R-702:charlie-pringle-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-roberts-1893",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9444,
+   "confidence": 0.9,
+   "R": 0.9214,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.21,
+    "longShots": 18.21,
+    "heading": 18.21,
+    "acceleration": 16.21,
+    "positioning": 19.21
+   },
+   "otherCentre": 14.71,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9942,
+    "O": 0.8333,
+    "H": 0.9333
+   },
+   "evidence": [
+    "R-702:frank-roberts-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hicks-1902",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6333,
+   "confidence": 0.9,
+   "R": 0.6414,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.41,
+    "longShots": 15.41,
+    "heading": 15.41,
+    "acceleration": 15.41,
+    "positioning": 15.41
+   },
+   "otherCentre": 11.91,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8837,
+    "O": 0.2917,
+    "H": 0.9333
+   },
+   "evidence": [
+    "R-702:george-hicks-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-mitchell-ardwick-1865",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3158,
+   "confidence": 0.9,
+   "R": 0.3192,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.19,
+    "areaControl": 12.19,
+    "handToHand": 12.19,
+    "areaPositioning": 12.19,
+    "concentration": 12.19
+   },
+   "otherCentre": 8.69,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3889,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:james-mitchell-ardwick-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-goodchild-1865",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.6842,
+   "confidence": 0.9,
+   "R": 0.6508,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.51,
+    "areaControl": 15.51,
+    "handToHand": 15.51,
+    "areaPositioning": 15.51,
+    "concentration": 16.51
+   },
+   "otherCentre": 12.01,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.5,
+    "H": 0.9474
+   },
+   "evidence": [
+    "R-702:jim-goodchild-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-mcmullan-1895",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8413,
+   "confidence": 0.9,
+   "R": 0.7921,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.92,
+    "stamina": 15.92,
+    "tackling": 16.92,
+    "teamwork": 17.42,
+    "endurance": 15.92
+   },
+   "otherCentre": 13.42,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4098,
+    "O": 0.3511,
+    "H": 0.9603
+   },
+   "evidence": [
+    "R-702:jimmy-mcmullan-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "philip-mccloy-1896",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9683,
+   "confidence": 0.9,
+   "R": 0.9064,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.06,
+    "stamina": 17.06,
+    "tackling": 18.06,
+    "teamwork": 18.56,
+    "endurance": 17.06
+   },
+   "otherCentre": 14.56,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.3511,
+    "H": 0.9603
+   },
+   "evidence": [
+    "R-702:philip-mccloy-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-cookson-1896",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8667,
+   "confidence": 0.9,
+   "R": 0.815,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.15,
+    "marking": 17.15,
+    "positioning": 17.15,
+    "strength": 17.15,
+    "heading": 17.15
+   },
+   "otherCentre": 13.65,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8462,
+    "O": 0.375,
+    "H": 0.8667
+   },
+   "evidence": [
+    "R-702:sam-cookson-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-cowan-1901",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "half-back",
+   "pool": "half",
+   "P": 1.0,
+   "confidence": 0.9,
+   "R": 0.935,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.35,
+    "stamina": 18.35,
+    "tackling": 18.35,
+    "teamwork": 18.35,
+    "endurance": 18.35
+   },
+   "otherCentre": 14.85,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.8182,
+    "H": 0.9848
+   },
+   "evidence": [
+    "R-702:sam-cowan-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-browell-1865",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9333,
+   "confidence": 0.9,
+   "R": 0.9114,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.11,
+    "longShots": 18.11,
+    "heading": 18.11,
+    "acceleration": 16.11,
+    "positioning": 19.11
+   },
+   "otherCentre": 14.61,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7558,
+    "O": 0.9048,
+    "H": 0.9333
+   },
+   "evidence": [
+    "R-702:tommy-browell-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-johnson-1901",
+   "season": "1925-26",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9222,
+   "confidence": 0.9,
+   "R": 0.9014,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 18.01,
+    "longShots": 18.01,
+    "heading": 18.01,
+    "acceleration": 18.01,
+    "positioning": 18.01
+   },
+   "otherCentre": 14.51,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9942,
+    "O": 0.6905,
+    "H": 0.9333
+   },
+   "evidence": [
+    "R-702:tommy-johnson-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-butler-1900",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9778,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9833
+   },
+   "evidence": [
+    "R-702:billy-butler-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-haworth-1897",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.9667,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 12.5,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9667
+   },
+   "evidence": [
+    "R-702:bob-haworth-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-jack-1898",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9778,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9833
+   },
+   "evidence": [
+    "R-702:david-jack-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-pym-1893",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 1.0,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.5,
+    "areaControl": 12.5,
+    "handToHand": 12.5,
+    "areaPositioning": 12.5,
+    "concentration": 13.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 1.0
+   },
+   "evidence": [
+    "R-702:dick-pym-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-greenhalgh-1900",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.9667,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 12.5,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9667
+   },
+   "evidence": [
+    "R-702:harry-greenhalgh-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-nuttall-1897",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9921,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9921
+   },
+   "evidence": [
+    "R-702:harry-nuttall-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-smith-1895",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9778,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 11.5,
+    "positioning": 13.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9833
+   },
+   "evidence": [
+    "R-702:jack-smith-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-seddon-1895",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9921,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 11.5,
+    "tackling": 12.5,
+    "teamwork": 13.0,
+    "endurance": 11.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9921
+   },
+   "evidence": [
+    "R-702:jimmy-seddon-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-smith-1889-2",
+   "season": "1925-26",
+   "club": "bolton-wanderers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 1.0,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 9.5,
+    "positioning": 13.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 36,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.9833
+   },
+   "evidence": [
+    "R-702:joe-smith-1889-2:1925-26",
+    "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alan-noble-1900",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5455,
+   "confidence": 0.9,
+   "R": 0.5282,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.28,
+    "stamina": 14.28,
+    "tackling": 14.28,
+    "teamwork": 14.28,
+    "endurance": 14.28
+   },
+   "otherCentre": 10.78,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:alan-noble-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-young-1899",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1889,
+   "confidence": 0.9,
+   "R": 0.1937,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.94,
+    "longShots": 10.94,
+    "heading": 10.94,
+    "acceleration": 10.94,
+    "positioning": 10.94
+   },
+   "otherCentre": 7.44,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5233,
+    "O": 0.1845,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bert-young-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-finlayson-1899",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3889,
+   "confidence": 0.9,
+   "R": 0.3737,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.74,
+    "longShots": 12.74,
+    "heading": 12.74,
+    "acceleration": 12.74,
+    "positioning": 12.74
+   },
+   "otherCentre": 9.24,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4884,
+    "O": 0.4702,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bill-finlayson-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "evan-evans-1903",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1212,
+   "confidence": 0.72,
+   "R": 0.1916,
+   "tier": 1,
+   "keyCentres": {
+    "passing": 10.92,
+    "stamina": 10.92,
+    "tackling": 10.92,
+    "teamwork": 10.92,
+    "endurance": 10.92
+   },
+   "otherCentre": 7.42,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.1515,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:evan-evans-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-watson-1898",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1,
+   "confidence": 0.63,
+   "R": 0.1506,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.51,
+    "longShots": 10.51,
+    "heading": 10.51,
+    "acceleration": 10.51,
+    "positioning": 10.51
+   },
+   "otherCentre": 7.01,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.05,
+   "subscores": {
+    "A": 0.2442,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:frank-watson-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-rae-1896",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8182,
+   "confidence": 0.9,
+   "R": 0.7736,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.74,
+    "stamina": 15.74,
+    "tackling": 16.74,
+    "teamwork": 17.24,
+    "endurance": 15.74
+   },
+   "otherCentre": 13.24,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7879,
+    "O": 0.8788,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:harry-rae-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-stanford-1899",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0526,
+   "confidence": 0.18,
+   "R": 0.2965,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 11.96,
+    "areaControl": 11.96,
+    "handToHand": 11.96,
+    "areaPositioning": 11.96,
+    "concentration": 11.96
+   },
+   "otherCentre": 8.46,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.0556,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:harry-stanford-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-allen-1903",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7333,
+   "confidence": 0.9,
+   "R": 0.6837,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.84,
+    "longShots": 15.84,
+    "heading": 15.84,
+    "acceleration": 15.84,
+    "positioning": 15.84
+   },
+   "otherCentre": 12.34,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3721,
+    "O": 0.881,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jack-allen-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-beacham-1902",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3939,
+   "confidence": 0.36,
+   "R": 0.3804,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.8,
+    "stamina": 12.8,
+    "tackling": 12.8,
+    "teamwork": 12.8,
+    "endurance": 12.8
+   },
+   "otherCentre": 9.3,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1212,
+    "O": 1.0,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:jack-beacham-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-lane-1898",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5222,
+   "confidence": 0.9,
+   "R": 0.4937,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.94,
+    "longShots": 13.94,
+    "heading": 13.94,
+    "acceleration": 13.94,
+    "positioning": 13.94
+   },
+   "otherCentre": 10.44,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8605,
+    "O": 0.4167,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jack-lane-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-price-1900",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3175,
+   "confidence": 0.9,
+   "R": 0.3207,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.21,
+    "stamina": 12.21,
+    "tackling": 12.21,
+    "teamwork": 12.21,
+    "endurance": 12.21
+   },
+   "otherCentre": 8.71,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4262,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jack-price-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-donnelly-1899",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6667,
+   "confidence": 0.9,
+   "R": 0.635,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.35,
+    "stamina": 15.35,
+    "tackling": 15.35,
+    "teamwork": 15.35,
+    "endurance": 15.35
+   },
+   "otherCentre": 11.85,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:james-donnelly-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-mcclennon-1900",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4,
+   "confidence": 0.9,
+   "R": 0.395,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.95,
+    "marking": 12.95,
+    "positioning": 12.95,
+    "strength": 12.95,
+    "heading": 12.95
+   },
+   "otherCentre": 9.45,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5385,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:james-mcclennon-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-walton-1904",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6061,
+   "confidence": 0.9,
+   "R": 0.5827,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.83,
+    "stamina": 14.33,
+    "tackling": 14.83,
+    "teamwork": 13.83,
+    "endurance": 14.33
+   },
+   "otherCentre": 11.33,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7576,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:jimmy-walton-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-thomson-1896",
+   "season": "1925-26",
+   "club": "brentford",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.8947,
+   "confidence": 0.9,
+   "R": 0.8403,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.4,
+    "areaControl": 17.4,
+    "handToHand": 17.4,
+    "areaPositioning": 17.4,
+    "concentration": 17.9
+   },
+   "otherCentre": 13.9,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9444,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:john-thomson-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arden-maddison-1900",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4545,
+   "confidence": 0.9,
+   "R": 0.4264,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.26,
+    "stamina": 13.26,
+    "tackling": 13.26,
+    "teamwork": 13.26,
+    "endurance": 13.26
+   },
+   "otherCentre": 9.76,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5758,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:arden-maddison-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-briscoe-1896",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3444,
+   "confidence": 0.9,
+   "R": 0.3367,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.37,
+    "longShots": 12.37,
+    "heading": 12.37,
+    "acceleration": 12.37,
+    "positioning": 12.37
+   },
+   "otherCentre": 8.87,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5814,
+    "O": 0.3095,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-briscoe-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-tempest-1893",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2111,
+   "confidence": 0.9,
+   "R": 0.2167,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.17,
+    "longShots": 11.17,
+    "heading": 11.17,
+    "acceleration": 9.17,
+    "positioning": 12.17
+   },
+   "otherCentre": 7.67,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4244,
+    "O": 0.256,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-tempest-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernest-collinge-1895",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1515,
+   "confidence": 0.9,
+   "R": 0.1537,
+   "tier": 1,
+   "keyCentres": {
+    "passing": 10.54,
+    "stamina": 9.54,
+    "tackling": 10.54,
+    "teamwork": 11.04,
+    "endurance": 9.54
+   },
+   "otherCentre": 7.04,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2121,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:ernest-collinge-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harold-salt-burslem-port-vale-1865",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0778,
+   "confidence": 0.54,
+   "R": 0.1647,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.65,
+    "longShots": 10.65,
+    "heading": 10.65,
+    "acceleration": 10.65,
+    "positioning": 10.65
+   },
+   "otherCentre": 7.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.1977,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:harold-salt-burslem-port-vale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-lowe-1900",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4111,
+   "confidence": 0.9,
+   "R": 0.3967,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.97,
+    "longShots": 12.97,
+    "heading": 12.97,
+    "acceleration": 12.97,
+    "positioning": 12.97
+   },
+   "otherCentre": 9.47,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9186,
+    "O": 0.2381,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jack-lowe-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-oakes-1902",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7333,
+   "confidence": 0.9,
+   "R": 0.695,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.95,
+    "marking": 15.95,
+    "positioning": 15.95,
+    "strength": 15.95,
+    "heading": 15.95
+   },
+   "otherCentre": 12.45,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9231,
+    "O": 0.8333,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:jimmy-oakes-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-pointon-1905",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.05,
+   "confidence": 0.36,
+   "R": 0.1887,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.39,
+    "longShots": 10.89,
+    "heading": 10.89,
+    "acceleration": 10.39,
+    "positioning": 9.89
+   },
+   "otherCentre": 7.39,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1337,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joe-pointon-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sidney-blunt-1902",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3636,
+   "confidence": 0.9,
+   "R": 0.3446,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.45,
+    "stamina": 12.45,
+    "tackling": 12.45,
+    "teamwork": 12.45,
+    "endurance": 12.45
+   },
+   "otherCentre": 8.95,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4848,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:sidney-blunt-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-fern-1886",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5789,
+   "confidence": 0.9,
+   "R": 0.5561,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.56,
+    "areaControl": 14.56,
+    "handToHand": 14.56,
+    "areaPositioning": 14.56,
+    "concentration": 15.56
+   },
+   "otherCentre": 11.06,
+   "draw": 2,
+   "roles": [],
+   "age": 39,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7222,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:tom-fern-1886:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-page-1888",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5444,
+   "confidence": 0.9,
+   "R": 0.5167,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 11.17,
+    "longShots": 14.17,
+    "heading": 14.17,
+    "acceleration": 11.17,
+    "positioning": 15.17
+   },
+   "otherCentre": 10.67,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7442,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:tom-page-1888:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "wilf-kirkham-1901",
+   "season": "1925-26",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9111,
+   "confidence": 0.9,
+   "R": 0.8467,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.47,
+    "longShots": 17.47,
+    "heading": 17.47,
+    "acceleration": 17.47,
+    "positioning": 17.47
+   },
+   "otherCentre": 13.97,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8372,
+    "O": 0.9524,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:wilf-kirkham-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alfie-hagan-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0222,
+   "confidence": 0.09,
+   "R": 0.2426,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.43,
+    "longShots": 11.43,
+    "heading": 11.43,
+    "acceleration": 10.43,
+    "positioning": 11.93
+   },
+   "otherCentre": 7.93,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0465,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:alfie-hagan-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-hardy-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8485,
+   "confidence": 0.9,
+   "R": 0.8022,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.02,
+    "stamina": 15.02,
+    "tackling": 17.02,
+    "teamwork": 18.02,
+    "endurance": 15.02
+   },
+   "otherCentre": 13.52,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 34,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9545,
+    "O": 0.6667,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:billy-hardy-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "denis-lawson-1897",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1778,
+   "confidence": 0.9,
+   "R": 0.1864,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.86,
+    "longShots": 10.86,
+    "heading": 10.86,
+    "acceleration": 10.86,
+    "positioning": 10.86
+   },
+   "otherCentre": 7.36,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5349,
+    "O": 0.1429,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:denis-lawson-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ebor-reed-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.254,
+   "confidence": 0.54,
+   "R": 0.3018,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.02,
+    "stamina": 12.02,
+    "tackling": 12.02,
+    "teamwork": 12.02,
+    "endurance": 12.02
+   },
+   "otherCentre": 8.52,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.3279,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:ebor-reed-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "elvet-collins-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0889,
+   "confidence": 0.54,
+   "R": 0.1696,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.7,
+    "longShots": 10.7,
+    "heading": 10.7,
+    "acceleration": 10.7,
+    "positioning": 10.7
+   },
+   "otherCentre": 7.2,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.2151,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:elvet-collins-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-keenor-1894",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6508,
+   "confidence": 0.9,
+   "R": 0.6215,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.22,
+    "stamina": 14.22,
+    "tackling": 15.22,
+    "teamwork": 15.72,
+    "endurance": 14.22
+   },
+   "otherCentre": 11.72,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.623,
+    "O": 0.8085,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:fred-keenor-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-mclachlan-1902",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2,
+   "confidence": 0.9,
+   "R": 0.2064,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.06,
+    "longShots": 11.06,
+    "heading": 11.06,
+    "acceleration": 11.06,
+    "positioning": 11.06
+   },
+   "otherCentre": 7.56,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.2024,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:george-mclachlan-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-beadles-1897",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6667,
+   "confidence": 0.54,
+   "R": 0.4816,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.82,
+    "longShots": 13.82,
+    "heading": 13.82,
+    "acceleration": 13.82,
+    "positioning": 13.82
+   },
+   "otherCentre": 10.32,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.2151,
+    "O": 0.9167,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:harry-beadles-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-mccracken-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0667,
+   "confidence": 0.0,
+   "R": 0.2644,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.64,
+    "longShots": 11.64,
+    "heading": 11.64,
+    "acceleration": 11.64,
+    "positioning": 11.64
+   },
+   "otherCentre": 8.14,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "A": 0.0,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:harry-mccracken-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-wake-1901",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1818,
+   "confidence": 0.9,
+   "R": 0.2022,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.02,
+    "stamina": 11.02,
+    "tackling": 11.02,
+    "teamwork": 11.02,
+    "endurance": 11.02
+   },
+   "otherCentre": 7.52,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2727,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:harry-wake-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "herbie-evans-1894",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0606,
+   "confidence": 0.27,
+   "R": 0.2977,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.98,
+    "stamina": 10.98,
+    "tackling": 11.98,
+    "teamwork": 12.48,
+    "endurance": 10.98
+   },
+   "otherCentre": 8.48,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.0606,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:herbie-evans-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hughie-ferguson-1898",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8556,
+   "confidence": 0.9,
+   "R": 0.7964,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.96,
+    "longShots": 16.96,
+    "heading": 16.96,
+    "acceleration": 16.96,
+    "positioning": 16.96
+   },
+   "otherCentre": 13.46,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6744,
+    "O": 0.9286,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:hughie-ferguson-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-page-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1587,
+   "confidence": 0.27,
+   "R": 0.3042,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.04,
+    "stamina": 9.04,
+    "tackling": 12.04,
+    "teamwork": 13.04,
+    "endurance": 9.04
+   },
+   "otherCentre": 8.54,
+   "draw": 2,
+   "roles": [],
+   "age": 39,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1967,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jack-page-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-blair-1888",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3651,
+   "confidence": 0.9,
+   "R": 0.3644,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.64,
+    "stamina": 9.64,
+    "tackling": 12.64,
+    "teamwork": 13.64,
+    "endurance": 9.64
+   },
+   "otherCentre": 9.14,
+   "draw": 2,
+   "roles": [],
+   "age": 37,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5246,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jimmy-blair-1888:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-gill-1894",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2778,
+   "confidence": 0.9,
+   "R": 0.2764,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.76,
+    "longShots": 11.76,
+    "heading": 11.76,
+    "acceleration": 10.76,
+    "positioning": 12.26
+   },
+   "otherCentre": 8.26,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3605,
+    "O": 0.3274,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-gill-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-nelson-1901",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6667,
+   "confidence": 0.9,
+   "R": 0.635,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.35,
+    "marking": 15.35,
+    "positioning": 15.35,
+    "strength": 15.35,
+    "heading": 15.35
+   },
+   "otherCentre": 11.85,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7692,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:jimmy-nelson-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-cassidy-1894",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4889,
+   "confidence": 0.9,
+   "R": 0.4664,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.66,
+    "longShots": 13.66,
+    "heading": 13.66,
+    "acceleration": 12.66,
+    "positioning": 14.16
+   },
+   "otherCentre": 10.16,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6047,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joe-cassidy-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-hills-1897",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2632,
+   "confidence": 0.9,
+   "R": 0.2718,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 11.72,
+    "areaControl": 11.72,
+    "handToHand": 11.72,
+    "areaPositioning": 11.72,
+    "concentration": 11.72
+   },
+   "otherCentre": 8.22,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2778,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:joe-hills-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-nicholson-1898",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6825,
+   "confidence": 0.9,
+   "R": 0.6501,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.5,
+    "stamina": 15.5,
+    "tackling": 15.5,
+    "teamwork": 15.5,
+    "endurance": 15.5
+   },
+   "otherCentre": 12.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5574,
+    "O": 0.9574,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:joe-nicholson-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-jennings-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.127,
+   "confidence": 0.18,
+   "R": 0.3164,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.16,
+    "stamina": 12.16,
+    "tackling": 12.16,
+    "teamwork": 12.16,
+    "endurance": 12.16
+   },
+   "otherCentre": 8.66,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1475,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:john-jennings-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "len-davies-1899",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5778,
+   "confidence": 0.9,
+   "R": 0.5464,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.46,
+    "longShots": 14.46,
+    "heading": 14.46,
+    "acceleration": 14.46,
+    "positioning": 14.46
+   },
+   "otherCentre": 10.96,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9419,
+    "O": 0.4405,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:len-davies-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "potter-smith-1865",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1556,
+   "confidence": 0.72,
+   "R": 0.186,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.86,
+    "longShots": 10.86,
+    "heading": 10.86,
+    "acceleration": 10.86,
+    "positioning": 10.86
+   },
+   "otherCentre": 7.36,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.2558,
+    "O": 0.256,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:potter-smith-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-smith-1904",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4667,
+   "confidence": 0.27,
+   "R": 0.319,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.69,
+    "longShots": 12.19,
+    "heading": 12.19,
+    "acceleration": 11.69,
+    "positioning": 11.19
+   },
+   "otherCentre": 8.69,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.093,
+    "O": 0.7917,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:sam-smith-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-farquharson-1899",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5263,
+   "confidence": 0.9,
+   "R": 0.5087,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.09,
+    "areaControl": 14.09,
+    "handToHand": 14.09,
+    "areaPositioning": 14.09,
+    "concentration": 14.09
+   },
+   "otherCentre": 10.59,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:tom-farquharson-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-sloan-1900",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5758,
+   "confidence": 0.9,
+   "R": 0.5567,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.57,
+    "stamina": 14.57,
+    "tackling": 14.57,
+    "teamwork": 14.57,
+    "endurance": 14.57
+   },
+   "otherCentre": 11.07,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.697,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:tom-sloan-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-watson-1902",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5873,
+   "confidence": 0.9,
+   "R": 0.5644,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.64,
+    "stamina": 14.64,
+    "tackling": 14.64,
+    "teamwork": 14.64,
+    "endurance": 14.64
+   },
+   "otherCentre": 11.14,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8197,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:tom-watson-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-davies-1900",
+   "season": "1925-26",
+   "club": "cardiff-city",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6556,
+   "confidence": 0.9,
+   "R": 0.6164,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.16,
+    "longShots": 15.16,
+    "heading": 15.16,
+    "acceleration": 15.16,
+    "positioning": 15.16
+   },
+   "otherCentre": 11.66,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9012,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:willie-davies-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-smith-1900",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8,
+   "confidence": 0.09,
+   "R": 0.6163,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.16,
+    "longShots": 15.16,
+    "heading": 15.16,
+    "acceleration": 15.16,
+    "positioning": 15.16
+   },
+   "otherCentre": 11.66,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0349,
+    "O": 0.9821,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:albert-smith-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-jackson-1905",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9,
+   "confidence": 0.9,
+   "R": 0.8698,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.2,
+    "longShots": 17.7,
+    "heading": 17.7,
+    "acceleration": 17.2,
+    "positioning": 16.7
+   },
+   "otherCentre": 14.2,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8721,
+    "O": 0.7143,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:alex-jackson-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-mercer-1892",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.4211,
+   "confidence": 0.9,
+   "R": 0.4139,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.14,
+    "areaControl": 13.14,
+    "handToHand": 13.14,
+    "areaPositioning": 13.14,
+    "concentration": 13.14
+   },
+   "otherCentre": 9.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.5,
+    "H": 0.8684
+   },
+   "evidence": [
+    "R-702:billy-mercer-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-smith-1865-2",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5667,
+   "confidence": 0.9,
+   "R": 0.5698,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.7,
+    "longShots": 14.7,
+    "heading": 14.7,
+    "acceleration": 13.7,
+    "positioning": 15.2
+   },
+   "otherCentre": 11.2,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6163,
+    "O": 0.4286,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:billy-smith-1865-2:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-watson-1865-2",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9394,
+   "confidence": 0.9,
+   "R": 0.8805,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.8,
+    "stamina": 16.8,
+    "tackling": 17.8,
+    "teamwork": 18.3,
+    "endurance": 16.8
+   },
+   "otherCentre": 14.3,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8485,
+    "O": 0.3182,
+    "H": 0.9242
+   },
+   "evidence": [
+    "R-702:billy-watson-1865-2:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bon-spence-1899",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4206,
+   "confidence": 0.09,
+   "R": 0.7283,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.28,
+    "stamina": 16.28,
+    "tackling": 16.28,
+    "teamwork": 16.28,
+    "endurance": 16.28
+   },
+   "otherCentre": 12.78,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0738,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:bon-spence-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-wilson-1895",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7111,
+   "confidence": 0.36,
+   "R": 0.6388,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.39,
+    "longShots": 15.39,
+    "heading": 15.39,
+    "acceleration": 14.39,
+    "positioning": 15.89
+   },
+   "otherCentre": 11.89,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.157,
+    "O": 0.7917,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:charlie-wilson-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "clem-stephenson-1865",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4778,
+   "confidence": 0.9,
+   "R": 0.4898,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 10.9,
+    "longShots": 13.9,
+    "heading": 13.9,
+    "acceleration": 10.9,
+    "positioning": 14.9
+   },
+   "otherCentre": 10.4,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7907,
+    "O": 0.2143,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:clem-stephenson-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-steele-1894",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6364,
+   "confidence": 0.9,
+   "R": 0.6077,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.08,
+    "stamina": 14.08,
+    "tackling": 15.08,
+    "teamwork": 15.58,
+    "endurance": 14.08
+   },
+   "otherCentre": 11.58,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.303,
+    "O": 0.3182,
+    "H": 0.9242
+   },
+   "evidence": [
+    "R-702:david-steele-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-brown-1903",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9556,
+   "confidence": 0.9,
+   "R": 0.9198,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 18.2,
+    "longShots": 18.2,
+    "heading": 18.2,
+    "acceleration": 18.2,
+    "positioning": 18.2
+   },
+   "otherCentre": 14.7,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9651,
+    "O": 0.9405,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:george-brown-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-cook-1895",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8667,
+   "confidence": 0.9,
+   "R": 0.8398,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.4,
+    "longShots": 17.4,
+    "heading": 17.4,
+    "acceleration": 16.4,
+    "positioning": 17.9
+   },
+   "otherCentre": 13.9,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6395,
+    "O": 0.7619,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:george-cook-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hobson-1865",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4603,
+   "confidence": 0.18,
+   "R": 0.705,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.05,
+    "stamina": 16.05,
+    "tackling": 16.05,
+    "teamwork": 16.05,
+    "endurance": 16.05
+   },
+   "otherCentre": 12.55,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1311,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:george-hobson-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-shaw-1899",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2667,
+   "confidence": 0.36,
+   "R": 0.32,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.2,
+    "marking": 12.2,
+    "positioning": 12.2,
+    "strength": 12.2,
+    "heading": 12.2
+   },
+   "otherCentre": 8.7,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.0769,
+    "O": 0.375,
+    "H": 0.7667
+   },
+   "evidence": [
+    "R-702:george-shaw-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-cawthorne-1905",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8254,
+   "confidence": 0.9,
+   "R": 0.8187,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.19,
+    "stamina": 16.69,
+    "tackling": 17.19,
+    "teamwork": 16.19,
+    "endurance": 16.69
+   },
+   "otherCentre": 13.69,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6066,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:harry-cawthorne-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-dennis-1903",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4206,
+   "confidence": 0.09,
+   "R": 0.7283,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.28,
+    "stamina": 16.28,
+    "tackling": 16.28,
+    "teamwork": 16.28,
+    "endurance": 16.28
+   },
+   "otherCentre": 12.78,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0738,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:harry-dennis-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-raw-1903",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1333,
+   "confidence": 0.18,
+   "R": 0.5145,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.14,
+    "longShots": 14.14,
+    "heading": 14.14,
+    "acceleration": 14.14,
+    "positioning": 14.14
+   },
+   "otherCentre": 10.64,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.064,
+    "O": 0.0595,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:harry-raw-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joey-williams-1902",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7222,
+   "confidence": 0.9,
+   "R": 0.7098,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.1,
+    "longShots": 16.1,
+    "heading": 16.1,
+    "acceleration": 16.1,
+    "positioning": 16.1
+   },
+   "otherCentre": 12.6,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5465,
+    "O": 0.5714,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:joey-williams-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ned-barkas-1901",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4667,
+   "confidence": 0.9,
+   "R": 0.455,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.55,
+    "marking": 13.55,
+    "positioning": 13.55,
+    "strength": 13.55,
+    "heading": 13.55
+   },
+   "otherCentre": 10.05,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2308,
+    "O": 0.375,
+    "H": 0.7667
+   },
+   "evidence": [
+    "R-702:ned-barkas-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "roy-goodall-1902",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9365,
+   "confidence": 0.9,
+   "R": 0.9187,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.19,
+    "stamina": 18.19,
+    "tackling": 18.19,
+    "teamwork": 18.19,
+    "endurance": 18.19
+   },
+   "otherCentre": 14.69,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6557,
+    "O": 0.766,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:roy-goodall-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-wadsworth-1896",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9206,
+   "confidence": 0.9,
+   "R": 0.9044,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.04,
+    "stamina": 17.04,
+    "tackling": 18.04,
+    "teamwork": 18.54,
+    "endurance": 17.04
+   },
+   "otherCentre": 14.54,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8852,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:sam-wadsworth-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sid-binks-1899",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6222,
+   "confidence": 0.18,
+   "R": 0.6025,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.02,
+    "longShots": 15.02,
+    "heading": 15.02,
+    "acceleration": 15.02,
+    "positioning": 15.02
+   },
+   "otherCentre": 11.52,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.064,
+    "O": 0.7917,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:sid-binks-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-taylor-1887",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7368,
+   "confidence": 0.9,
+   "R": 0.6982,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.98,
+    "areaControl": 15.98,
+    "handToHand": 15.98,
+    "areaPositioning": 15.98,
+    "concentration": 16.98
+   },
+   "otherCentre": 12.48,
+   "draw": 2,
+   "roles": [],
+   "age": 38,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5556,
+    "O": 0.5,
+    "H": 0.8684
+   },
+   "evidence": [
+    "R-702:ted-taylor-1887:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-wilson-1896",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9524,
+   "confidence": 0.9,
+   "R": 0.933,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.33,
+    "stamina": 17.33,
+    "tackling": 18.33,
+    "teamwork": 18.83,
+    "endurance": 17.33
+   },
+   "otherCentre": 14.83,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9508,
+    "O": 0.3511,
+    "H": 0.8889
+   },
+   "evidence": [
+    "R-702:tom-wilson-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-devlin-1899",
+   "season": "1925-26",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8444,
+   "confidence": 0.36,
+   "R": 0.6868,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.87,
+    "longShots": 15.87,
+    "heading": 15.87,
+    "acceleration": 15.87,
+    "positioning": 15.87
+   },
+   "otherCentre": 12.37,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.157,
+    "O": 0.9821,
+    "H": 0.8444
+   },
+   "evidence": [
+    "R-702:william-devlin-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-rawlings-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1444,
+   "confidence": 0.9,
+   "R": 0.154,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 8.54,
+    "longShots": 10.54,
+    "heading": 10.54,
+    "acceleration": 8.54,
+    "positioning": 11.54
+   },
+   "otherCentre": 7.04,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3372,
+    "O": 0.1667,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:archie-rawlings-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-riley-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.1053,
+   "confidence": 0.27,
+   "R": 0.2839,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 11.84,
+    "areaControl": 11.84,
+    "handToHand": 11.84,
+    "areaPositioning": 11.84,
+    "concentration": 10.84
+   },
+   "otherCentre": 8.34,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:arthur-riley-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-cockburn-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.619,
+   "confidence": 0.9,
+   "R": 0.6033,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.03,
+    "stamina": 15.03,
+    "tackling": 15.03,
+    "teamwork": 15.03,
+    "endurance": 15.03
+   },
+   "otherCentre": 11.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8525,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:bill-cockburn-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "cyril-oxley-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7937,
+   "confidence": 0.9,
+   "R": 0.7604,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.6,
+    "stamina": 16.1,
+    "tackling": 16.6,
+    "teamwork": 15.6,
+    "endurance": 16.1
+   },
+   "otherCentre": 13.1,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7459,
+    "O": 0.8936,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:cyril-oxley-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "danny-shone-1899",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0333,
+   "confidence": 0.27,
+   "R": 0.1841,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.84,
+    "longShots": 10.84,
+    "heading": 10.84,
+    "acceleration": 10.84,
+    "positioning": 10.84
+   },
+   "otherCentre": 7.34,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1105,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:danny-shone-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-pratt-1896",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5079,
+   "confidence": 0.9,
+   "R": 0.5033,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.03,
+    "stamina": 13.03,
+    "tackling": 14.03,
+    "teamwork": 14.53,
+    "endurance": 13.03
+   },
+   "otherCentre": 10.53,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4426,
+    "O": 0.7447,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:david-pratt-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-forshaw-1895",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8889,
+   "confidence": 0.9,
+   "R": 0.8461,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.46,
+    "stamina": 16.46,
+    "tackling": 17.46,
+    "teamwork": 17.96,
+    "endurance": 16.46
+   },
+   "otherCentre": 13.96,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8033,
+    "O": 1.0,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:dick-forshaw-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "donald-mckinlay-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8,
+   "confidence": 0.9,
+   "R": 0.755,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.55,
+    "marking": 16.55,
+    "positioning": 17.55,
+    "strength": 16.55,
+    "heading": 16.55
+   },
+   "otherCentre": 13.05,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.9167,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:donald-mckinlay-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ephraim-longworth-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2222,
+   "confidence": 0.54,
+   "R": 0.3321,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.32,
+    "stamina": 9.32,
+    "tackling": 12.32,
+    "teamwork": 13.32,
+    "endurance": 9.32
+   },
+   "otherCentre": 8.82,
+   "draw": 2,
+   "roles": [],
+   "age": 37,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.2951,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:ephraim-longworth-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-baron-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2611,
+   "confidence": 0.9,
+   "R": 0.259,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.59,
+    "longShots": 11.59,
+    "heading": 11.59,
+    "acceleration": 11.59,
+    "positioning": 11.59
+   },
+   "otherCentre": 8.09,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2733,
+    "O": 0.375,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:fred-baron-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-hopkin-1895",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2889,
+   "confidence": 0.9,
+   "R": 0.284,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.84,
+    "longShots": 11.84,
+    "heading": 11.84,
+    "acceleration": 10.84,
+    "positioning": 12.34
+   },
+   "otherCentre": 8.34,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7209,
+    "O": 0.131,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:fred-hopkin-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "gordon-hodgson-1904",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4444,
+   "confidence": 0.9,
+   "R": 0.424,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.74,
+    "longShots": 13.24,
+    "heading": 13.24,
+    "acceleration": 12.74,
+    "positioning": 12.24
+   },
+   "otherCentre": 9.74,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3372,
+    "O": 0.6429,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:gordon-hodgson-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-chambers-1896",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8333,
+   "confidence": 0.9,
+   "R": 0.774,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.74,
+    "longShots": 16.74,
+    "heading": 16.74,
+    "acceleration": 16.74,
+    "positioning": 16.74
+   },
+   "otherCentre": 13.24,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9767,
+    "O": 0.7024,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:harry-chambers-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-walsh-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3667,
+   "confidence": 0.9,
+   "R": 0.354,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.54,
+    "longShots": 12.54,
+    "heading": 12.54,
+    "acceleration": 12.54,
+    "positioning": 12.54
+   },
+   "otherCentre": 9.04,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3372,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-walsh-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-bromilow-1894",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7576,
+   "confidence": 0.9,
+   "R": 0.7168,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.17,
+    "stamina": 15.17,
+    "tackling": 16.17,
+    "teamwork": 16.67,
+    "endurance": 15.17
+   },
+   "otherCentre": 12.67,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6061,
+    "O": 0.7273,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:tom-bromilow-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-scott-liverpool-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3,
+   "confidence": 0.45,
+   "R": 0.2669,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.17,
+    "longShots": 11.67,
+    "heading": 11.67,
+    "acceleration": 11.17,
+    "positioning": 10.67
+   },
+   "otherCentre": 8.17,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 1.33,
+   "subscores": {
+    "A": 0.1744,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:tom-scott-liverpool-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-lucas-1895",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6349,
+   "confidence": 0.9,
+   "R": 0.6175,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.18,
+    "stamina": 14.18,
+    "tackling": 15.18,
+    "teamwork": 15.68,
+    "endurance": 14.18
+   },
+   "otherCentre": 11.68,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8689,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:tommy-lucas-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-wadsworth-1865",
+   "season": "1925-26",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1905,
+   "confidence": 0.36,
+   "R": 0.3637,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.64,
+    "stamina": 10.64,
+    "tackling": 12.64,
+    "teamwork": 13.64,
+    "endurance": 10.64
+   },
+   "otherCentre": 9.14,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.2459,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:walter-wadsworth-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ambrose-harris-1902",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2424,
+   "confidence": 0.9,
+   "R": 0.2668,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.67,
+    "stamina": 11.67,
+    "tackling": 11.67,
+    "teamwork": 11.67,
+    "endurance": 11.67
+   },
+   "otherCentre": 8.17,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3636,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:ambrose-harris-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-bottrill-1903",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7889,
+   "confidence": 0.9,
+   "R": 0.7539,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.54,
+    "longShots": 16.54,
+    "heading": 16.54,
+    "acceleration": 16.54,
+    "positioning": 16.54
+   },
+   "otherCentre": 13.04,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8023,
+    "O": 0.7262,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-bottrill-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edgar-chadwick-1891",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7,
+   "confidence": 0.9,
+   "R": 0.6739,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 13.74,
+    "longShots": 15.74,
+    "heading": 15.74,
+    "acceleration": 13.74,
+    "positioning": 16.74
+   },
+   "otherCentre": 12.24,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3837,
+    "O": 0.8571,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:edgar-chadwick-1891:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edwin-earle-1905",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4333,
+   "confidence": 0.9,
+   "R": 0.4339,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.84,
+    "longShots": 13.34,
+    "heading": 13.34,
+    "acceleration": 12.84,
+    "positioning": 12.34
+   },
+   "otherCentre": 9.84,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7733,
+    "O": 0.3452,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:edwin-earle-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernie-braidwood-1895",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3492,
+   "confidence": 0.9,
+   "R": 0.3493,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.49,
+    "stamina": 11.49,
+    "tackling": 12.49,
+    "teamwork": 12.99,
+    "endurance": 11.49
+   },
+   "otherCentre": 8.99,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5082,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:ernie-braidwood-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-bailey-1907",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0,
+   "confidence": 0.09,
+   "R": 0.4426,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.43,
+    "stamina": 11.93,
+    "tackling": 13.43,
+    "teamwork": 11.93,
+    "endurance": 11.93
+   },
+   "otherCentre": 9.93,
+   "draw": 2,
+   "roles": [],
+   "age": 18,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:frank-bailey-1907:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-broadhurst-1888",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6032,
+   "confidence": 0.9,
+   "R": 0.5779,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.78,
+    "stamina": 11.78,
+    "tackling": 14.78,
+    "teamwork": 15.78,
+    "endurance": 11.78
+   },
+   "otherCentre": 11.28,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8361,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:fred-broadhurst-1888:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-laycock-1897",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5333,
+   "confidence": 0.9,
+   "R": 0.5239,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.24,
+    "longShots": 14.24,
+    "heading": 14.24,
+    "acceleration": 14.24,
+    "positioning": 14.24
+   },
+   "otherCentre": 10.74,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3023,
+    "O": 0.75,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:fred-laycock-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-mace-1895",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0,
+   "confidence": 0.09,
+   "R": 0.3185,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.19,
+    "areaControl": 12.19,
+    "handToHand": 12.19,
+    "areaPositioning": 12.19,
+    "concentration": 12.69
+   },
+   "otherCentre": 8.69,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:fred-mace-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-smith-1901",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0056,
+   "confidence": 0.09,
+   "R": 0.3999,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 13.0,
+    "longShots": 13.0,
+    "heading": 13.0,
+    "acceleration": 13.0,
+    "positioning": 13.0
+   },
+   "otherCentre": 9.5,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0174,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:fred-smith-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-wilson-1892",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8788,
+   "confidence": 0.9,
+   "R": 0.8395,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.4,
+    "stamina": 15.4,
+    "tackling": 17.4,
+    "teamwork": 18.4,
+    "endurance": 15.4
+   },
+   "otherCentre": 13.9,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8788,
+    "O": 0.9091,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:george-wilson-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-abbott-1895",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7895,
+   "confidence": 0.9,
+   "R": 0.7455,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 16.46,
+    "areaControl": 16.46,
+    "handToHand": 16.46,
+    "areaPositioning": 16.46,
+    "concentration": 16.96
+   },
+   "otherCentre": 12.96,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8333,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:harry-abbott-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-clayton-1904",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0909,
+   "confidence": 0.36,
+   "R": 0.344,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.44,
+    "stamina": 11.94,
+    "tackling": 12.44,
+    "teamwork": 11.44,
+    "endurance": 11.94
+   },
+   "otherCentre": 8.94,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.0909,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:harry-clayton-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "herbert-butterworth-1902",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0303,
+   "confidence": 0.18,
+   "R": 0.4043,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.04,
+    "stamina": 13.04,
+    "tackling": 13.04,
+    "teamwork": 13.04,
+    "endurance": 13.04
+   },
+   "otherCentre": 9.54,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.0303,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:herbert-butterworth-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-newnes-1895",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7879,
+   "confidence": 0.9,
+   "R": 0.7577,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.58,
+    "stamina": 15.58,
+    "tackling": 16.58,
+    "teamwork": 17.08,
+    "endurance": 15.58
+   },
+   "otherCentre": 13.08,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7273,
+    "O": 0.697,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:jack-newnes-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-pearson-1905",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0667,
+   "confidence": 0.72,
+   "R": 0.146,
+   "tier": 1,
+   "keyCentres": {
+    "tackling": 10.46,
+    "marking": 10.46,
+    "positioning": 9.46,
+    "strength": 10.46,
+    "heading": 10.46
+   },
+   "otherCentre": 6.96,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.1538,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:james-pearson-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-broadhead-1894",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2381,
+   "confidence": 0.54,
+   "R": 0.2896,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.9,
+    "stamina": 10.9,
+    "tackling": 11.9,
+    "teamwork": 12.4,
+    "endurance": 10.9
+   },
+   "otherCentre": 8.4,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.3115,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jimmy-broadhead-1894:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-cowen-1902",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6778,
+   "confidence": 0.27,
+   "R": 0.5034,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.03,
+    "longShots": 14.03,
+    "heading": 14.03,
+    "acceleration": 14.03,
+    "positioning": 14.03
+   },
+   "otherCentre": 10.53,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.59,
+   "subscores": {
+    "A": 0.1105,
+    "O": 1.0,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-cowen-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-hampson-1906",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7556,
+   "confidence": 0.9,
+   "R": 0.7239,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.74,
+    "longShots": 16.24,
+    "heading": 16.24,
+    "acceleration": 15.74,
+    "positioning": 15.24
+   },
+   "otherCentre": 12.74,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4651,
+    "O": 0.8929,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-hampson-1906:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-eddleston-1896",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8095,
+   "confidence": 0.9,
+   "R": 0.7636,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.64,
+    "stamina": 16.64,
+    "tackling": 16.64,
+    "teamwork": 16.64,
+    "endurance": 16.64
+   },
+   "otherCentre": 13.14,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7049,
+    "O": 0.9787,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:joe-eddleston-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sid-hoad-1890",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3222,
+   "confidence": 0.9,
+   "R": 0.3339,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.34,
+    "longShots": 12.34,
+    "heading": 12.34,
+    "acceleration": 10.34,
+    "positioning": 13.34
+   },
+   "otherCentre": 8.84,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.593,
+    "O": 0.2917,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:sid-hoad-1890:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-chadwick-1903",
+   "season": "1925-26",
+   "club": "nelson",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0,
+   "confidence": 0.18,
+   "R": 0.287,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.87,
+    "marking": 11.87,
+    "positioning": 10.87,
+    "strength": 11.87,
+    "heading": 11.87
+   },
+   "otherCentre": 8.37,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:walter-chadwick-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "adam-plunkett-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2,
+   "confidence": 0.7,
+   "R": 0.245,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.45,
+    "marking": 11.45,
+    "positioning": 11.45,
+    "strength": 11.45,
+    "heading": 11.45
+   },
+   "otherCentre": 7.95,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.3846,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:adam-plunkett-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-rowe-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3111,
+   "confidence": 0.32,
+   "R": 0.2363,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.36,
+    "longShots": 11.36,
+    "heading": 11.36,
+    "acceleration": 11.36,
+    "positioning": 11.36
+   },
+   "otherCentre": 7.86,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.186,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:alf-rowe-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andy-kerr-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1032,
+   "confidence": 0.14,
+   "R": 0.393,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
+   },
+   "otherCentre": 9.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.79,
+   "subscores": {
+    "A": 0.1721,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:andy-kerr-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-field-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2105,
+   "confidence": 0.28,
+   "R": 0.3109,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.11,
+    "areaControl": 12.11,
+    "handToHand": 12.11,
+    "areaPositioning": 12.11,
+    "concentration": 12.11
+   },
+   "otherCentre": 8.61,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.58,
+   "subscores": {
+    "A": 0.2222,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:bill-field-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-pierce-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.873,
+   "confidence": 0.8,
+   "R": 0.7865,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.86,
+    "stamina": 16.86,
+    "tackling": 16.86,
+    "teamwork": 16.86,
+    "endurance": 16.86
+   },
+   "otherCentre": 13.36,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9672,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:bill-pierce-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-pigg-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5238,
+   "confidence": 0.8,
+   "R": 0.5071,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.07,
+    "stamina": 14.07,
+    "tackling": 14.07,
+    "teamwork": 14.07,
+    "endurance": 14.07
+   },
+   "otherCentre": 10.57,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5902,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:bill-pigg-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-whitehead-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4222,
+   "confidence": 0.9,
+   "R": 0.4001,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.0,
+    "longShots": 13.0,
+    "heading": 13.0,
+    "acceleration": 13.0,
+    "positioning": 13.0
+   },
+   "otherCentre": 9.5,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6512,
+    "O": 0.4048,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bill-whitehead-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-young-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5556,
+   "confidence": 0.56,
+   "R": 0.5048,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.05,
+    "stamina": 14.05,
+    "tackling": 14.05,
+    "teamwork": 14.05,
+    "endurance": 14.05
+   },
+   "otherCentre": 10.55,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.3443,
+    "O": 0.9362,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:bill-young-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-barr-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1032,
+   "confidence": 0.14,
+   "R": 0.393,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
+   },
+   "otherCentre": 9.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.79,
+   "subscores": {
+    "A": 0.1721,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:billy-barr-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-brown-1898",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.746,
+   "confidence": 0.9,
+   "R": 0.7154,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.15,
+    "stamina": 16.15,
+    "tackling": 16.15,
+    "teamwork": 16.15,
+    "endurance": 16.15
+   },
+   "otherCentre": 12.65,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7213,
+    "O": 0.7872,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:charlie-brown-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-campbell-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4762,
+   "confidence": 0.32,
+   "R": 0.4517,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.52,
+    "stamina": 13.52,
+    "tackling": 13.52,
+    "teamwork": 13.52,
+    "endurance": 13.52
+   },
+   "otherCentre": 10.02,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.2787,
+    "O": 0.9149,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:charlie-campbell-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-burgess-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5889,
+   "confidence": 0.9,
+   "R": 0.5501,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.5,
+    "longShots": 14.5,
+    "heading": 14.5,
+    "acceleration": 14.5,
+    "positioning": 14.5
+   },
+   "otherCentre": 11.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.814,
+    "O": 0.5238,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:dick-burgess-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernie-symes-1892",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4921,
+   "confidence": 0.8,
+   "R": 0.4817,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.82,
+    "stamina": 11.82,
+    "tackling": 13.82,
+    "teamwork": 14.82,
+    "endurance": 11.82
+   },
+   "otherCentre": 10.32,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5738,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:ernie-symes-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ewart-ford-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1667,
+   "confidence": 0.9,
+   "R": 0.1701,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.7,
+    "longShots": 10.7,
+    "heading": 10.7,
+    "acceleration": 10.7,
+    "positioning": 10.7
+   },
+   "otherCentre": 7.2,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5116,
+    "O": 0.1548,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:ewart-ford-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-harris-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.381,
+   "confidence": 0.7,
+   "R": 0.3987,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.99,
+    "stamina": 12.99,
+    "tackling": 12.99,
+    "teamwork": 12.99,
+    "endurance": 12.99
+   },
+   "otherCentre": 9.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.4754,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:george-harris-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hebden-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.9474,
+   "confidence": 0.8,
+   "R": 0.8279,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.28,
+    "areaControl": 17.28,
+    "handToHand": 17.28,
+    "areaPositioning": 17.28,
+    "concentration": 17.28
+   },
+   "otherCentre": 13.78,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:george-hebden-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-hirst-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7063,
+   "confidence": 0.8,
+   "R": 0.6531,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.53,
+    "stamina": 15.53,
+    "tackling": 15.53,
+    "teamwork": 15.53,
+    "endurance": 15.53
+   },
+   "otherCentre": 12.03,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7787,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:harry-hirst-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-richmond-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3016,
+   "confidence": 0.7,
+   "R": 0.3432,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.43,
+    "stamina": 12.43,
+    "tackling": 12.43,
+    "teamwork": 12.43,
+    "endurance": 12.43
+   },
+   "otherCentre": 8.93,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.3934,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:hugh-richmond-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-middleton-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7619,
+   "confidence": 0.8,
+   "R": 0.6976,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.98,
+    "stamina": 15.98,
+    "tackling": 15.98,
+    "teamwork": 15.98,
+    "endurance": 15.98
+   },
+   "otherCentre": 12.48,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6721,
+    "O": 0.8723,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jack-middleton-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-birch-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3333,
+   "confidence": 0.9,
+   "R": 0.3201,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.2,
+    "longShots": 12.2,
+    "heading": 12.2,
+    "acceleration": 12.2,
+    "positioning": 12.2
+   },
+   "otherCentre": 8.7,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4535,
+    "O": 0.375,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-birch-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-edwards-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1429,
+   "confidence": 0.21,
+   "R": 0.3777,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.78,
+    "stamina": 12.78,
+    "tackling": 12.78,
+    "teamwork": 12.78,
+    "endurance": 12.78
+   },
+   "otherCentre": 9.28,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.69,
+   "subscores": {
+    "A": 0.2131,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:joe-edwards-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-spottiswood-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2444,
+   "confidence": 0.8,
+   "R": 0.2358,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.36,
+    "longShots": 11.36,
+    "heading": 11.36,
+    "acceleration": 9.36,
+    "positioning": 12.36
+   },
+   "otherCentre": 7.86,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5698,
+    "O": 0.1845,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joe-spottiswood-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-thompson-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4444,
+   "confidence": 0.8,
+   "R": 0.4436,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.44,
+    "stamina": 13.44,
+    "tackling": 13.44,
+    "teamwork": 13.44,
+    "endurance": 13.44
+   },
+   "otherCentre": 9.94,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4918,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:john-thompson-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "reg-john-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7063,
+   "confidence": 0.8,
+   "R": 0.6531,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.53,
+    "stamina": 15.53,
+    "tackling": 15.53,
+    "teamwork": 15.53,
+    "endurance": 15.53
+   },
+   "otherCentre": 12.03,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7787,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:reg-john-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sid-smith-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1111,
+   "confidence": 0.14,
+   "R": 0.1885,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.89,
+    "longShots": 10.89,
+    "heading": 10.89,
+    "acceleration": 10.89,
+    "positioning": 10.89
+   },
+   "otherCentre": 7.39,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.79,
+   "subscores": {
+    "A": 0.0814,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:sid-smith-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "steve-munden-queens-park-rangers-1865",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0635,
+   "confidence": 0.07,
+   "R": 0.4138,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.14,
+    "stamina": 13.14,
+    "tackling": 13.14,
+    "teamwork": 13.14,
+    "endurance": 13.14
+   },
+   "otherCentre": 9.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.9,
+   "subscores": {
+    "A": 0.0984,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:steve-munden-queens-park-rangers-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-cable-1900",
+   "season": "1925-26",
+   "club": "queens-park-rangers",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4848,
+   "confidence": 0.8,
+   "R": 0.4579,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.58,
+    "stamina": 13.58,
+    "tackling": 13.58,
+    "teamwork": 13.58,
+    "endurance": 13.58
+   },
+   "otherCentre": 10.08,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2424,
+    "O": 0.9545,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:tommy-cable-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-pearson-1892",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3778,
+   "confidence": 0.63,
+   "R": 0.4207,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 11.21,
+    "longShots": 13.21,
+    "heading": 13.21,
+    "acceleration": 11.21,
+    "positioning": 14.21
+   },
+   "otherCentre": 9.71,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 1.05,
+   "subscores": {
+    "A": 0.2326,
+    "O": 0.5952,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:albert-pearson-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-whitehurst-1898",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8222,
+   "confidence": 0.9,
+   "R": 0.7894,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.89,
+    "longShots": 16.89,
+    "heading": 16.89,
+    "acceleration": 16.89,
+    "positioning": 16.89
+   },
+   "otherCentre": 13.39,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6628,
+    "O": 0.869,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:albert-whitehurst-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-christie-1896",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9048,
+   "confidence": 0.9,
+   "R": 0.8603,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.6,
+    "stamina": 16.6,
+    "tackling": 17.6,
+    "teamwork": 18.1,
+    "endurance": 16.6
+   },
+   "otherCentre": 14.1,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9918,
+    "O": 0.8298,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:alex-christie-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-bertram-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6889,
+   "confidence": 0.9,
+   "R": 0.6694,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.69,
+    "longShots": 15.69,
+    "heading": 15.69,
+    "acceleration": 15.69,
+    "positioning": 15.69
+   },
+   "otherCentre": 12.19,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7093,
+    "O": 0.6667,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-bertram-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-fergusson-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8111,
+   "confidence": 0.9,
+   "R": 0.7794,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.79,
+    "longShots": 16.79,
+    "heading": 16.79,
+    "acceleration": 16.79,
+    "positioning": 16.79
+   },
+   "otherCentre": 13.29,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4767,
+    "O": 0.9643,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-fergusson-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-smith-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2611,
+   "confidence": 0.9,
+   "R": 0.2844,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.84,
+    "longShots": 11.84,
+    "heading": 11.84,
+    "acceleration": 11.84,
+    "positioning": 11.84
+   },
+   "otherCentre": 8.34,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2733,
+    "O": 0.375,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-smith-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-tompkinson-1895",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6444,
+   "confidence": 0.9,
+   "R": 0.6294,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.29,
+    "longShots": 15.29,
+    "heading": 15.29,
+    "acceleration": 14.29,
+    "positioning": 15.79
+   },
+   "otherCentre": 11.79,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4244,
+    "O": 0.7917,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:billy-tompkinson-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-hughes-1892",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7667,
+   "confidence": 0.9,
+   "R": 0.7394,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.39,
+    "longShots": 16.39,
+    "heading": 16.39,
+    "acceleration": 14.39,
+    "positioning": 17.39
+   },
+   "otherCentre": 12.89,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7733,
+    "O": 0.7381,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bobby-hughes-1892:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-willis-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1905,
+   "confidence": 0.36,
+   "R": 0.3628,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.63,
+    "stamina": 12.63,
+    "tackling": 12.63,
+    "teamwork": 12.63,
+    "endurance": 12.63
+   },
+   "otherCentre": 9.13,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.2459,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:bobby-willis-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "cecil-halkyard-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0397,
+   "confidence": 0.09,
+   "R": 0.422,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.22,
+    "stamina": 13.22,
+    "tackling": 13.22,
+    "teamwork": 13.22,
+    "endurance": 13.22
+   },
+   "otherCentre": 9.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:cecil-halkyard-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernie-braidwood-1895",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2778,
+   "confidence": 0.9,
+   "R": 0.296,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.96,
+    "stamina": 10.96,
+    "tackling": 11.96,
+    "teamwork": 12.46,
+    "endurance": 10.96
+   },
+   "otherCentre": 8.46,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3689,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:ernie-braidwood-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-mason-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3968,
+   "confidence": 0.9,
+   "R": 0.4031,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.03,
+    "stamina": 13.03,
+    "tackling": 13.03,
+    "teamwork": 13.03,
+    "endurance": 13.03
+   },
+   "otherCentre": 9.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.541,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:fred-mason-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-bishop-1901",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0079,
+   "confidence": 0.0,
+   "R": 0.4598,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.6,
+    "stamina": 13.6,
+    "tackling": 13.6,
+    "teamwork": 13.6,
+    "endurance": 13.6
+   },
+   "otherCentre": 10.1,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "A": 0.0082,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:george-bishop-1901:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-anstiss-1899",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7778,
+   "confidence": 0.9,
+   "R": 0.7494,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.49,
+    "longShots": 16.49,
+    "heading": 16.49,
+    "acceleration": 16.49,
+    "positioning": 16.49
+   },
+   "otherCentre": 12.99,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6279,
+    "O": 0.8214,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:harry-anstiss-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-moody-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.6316,
+   "confidence": 0.9,
+   "R": 0.6034,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.03,
+    "areaControl": 15.03,
+    "handToHand": 15.03,
+    "areaPositioning": 15.03,
+    "concentration": 15.03
+   },
+   "otherCentre": 11.53,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7778,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:harry-moody-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "henry-martin-1891",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7302,
+   "confidence": 0.9,
+   "R": 0.7031,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.03,
+    "stamina": 14.03,
+    "tackling": 16.03,
+    "teamwork": 17.03,
+    "endurance": 14.03
+   },
+   "otherCentre": 12.53,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6393,
+    "O": 0.8511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:henry-martin-1891:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-cawthra-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.1579,
+   "confidence": 0.36,
+   "R": 0.2808,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 11.81,
+    "areaControl": 11.81,
+    "handToHand": 11.81,
+    "areaPositioning": 11.81,
+    "concentration": 11.81
+   },
+   "otherCentre": 8.31,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1667,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:jack-cawthra-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-campbell-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0056,
+   "confidence": 0.09,
+   "R": 0.4498,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.5,
+    "longShots": 13.5,
+    "heading": 13.5,
+    "acceleration": 13.5,
+    "positioning": 13.5
+   },
+   "otherCentre": 10.0,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.0174,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joe-campbell-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-quinn-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0079,
+   "confidence": 0.0,
+   "R": 0.4598,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.6,
+    "stamina": 13.6,
+    "tackling": 13.6,
+    "teamwork": 13.6,
+    "endurance": 13.6
+   },
+   "otherCentre": 10.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 2.0,
+   "subscores": {
+    "A": 0.0082,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:joe-quinn-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-robson-1899",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1905,
+   "confidence": 0.36,
+   "R": 0.3628,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.63,
+    "stamina": 12.63,
+    "tackling": 12.63,
+    "teamwork": 12.63,
+    "endurance": 12.63
+   },
+   "otherCentre": 9.13,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.2459,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:joe-robson-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-hillhouse-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5714,
+   "confidence": 0.9,
+   "R": 0.5603,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.6,
+    "stamina": 14.6,
+    "tackling": 14.6,
+    "teamwork": 14.6,
+    "endurance": 14.6
+   },
+   "otherCentre": 11.1,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7459,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:john-hillhouse-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "levy-thorpe-1889",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0397,
+   "confidence": 0.09,
+   "R": 0.422,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.22,
+    "stamina": 10.22,
+    "tackling": 13.22,
+    "teamwork": 14.22,
+    "endurance": 10.22
+   },
+   "otherCentre": 9.72,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 1.86,
+   "subscores": {
+    "A": 0.041,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:levy-thorpe-1889:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-brown-rochdale-1865",
+   "season": "1925-26",
+   "club": "rochdale",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7778,
+   "confidence": 0.9,
+   "R": 0.746,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.46,
+    "stamina": 16.46,
+    "tackling": 16.46,
+    "teamwork": 16.46,
+    "endurance": 16.46
+   },
+   "otherCentre": 12.96,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9918,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:willie-brown-rochdale-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "aubrey-scriven-1904",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2333,
+   "confidence": 0.9,
+   "R": 0.2446,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.95,
+    "longShots": 11.45,
+    "heading": 11.45,
+    "acceleration": 10.95,
+    "positioning": 10.45
+   },
+   "otherCentre": 7.95,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.407,
+    "O": 0.2738,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:aubrey-scriven-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-hunter-1900",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2121,
+   "confidence": 0.9,
+   "R": 0.2208,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.21,
+    "stamina": 11.21,
+    "tackling": 11.21,
+    "teamwork": 11.21,
+    "endurance": 11.21
+   },
+   "otherCentre": 7.71,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:bill-hunter-1900:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dan-tremelling-small-heath-1897",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.8421,
+   "confidence": 0.9,
+   "R": 0.7929,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 16.93,
+    "areaControl": 16.93,
+    "handToHand": 16.93,
+    "areaPositioning": 16.93,
+    "concentration": 16.93
+   },
+   "otherCentre": 13.43,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8889,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:dan-tremelling-small-heath-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dickie-dale-1896",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3333,
+   "confidence": 0.9,
+   "R": 0.3298,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.3,
+    "stamina": 11.3,
+    "tackling": 12.3,
+    "teamwork": 12.8,
+    "endurance": 11.3
+   },
+   "otherCentre": 8.8,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4545,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:dickie-dale-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-womack-1865",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6,
+   "confidence": 0.9,
+   "R": 0.575,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.75,
+    "marking": 14.75,
+    "positioning": 15.75,
+    "strength": 14.75,
+    "heading": 14.75
+   },
+   "otherCentre": 11.25,
+   "draw": 2,
+   "roles": [],
+   "age": 37,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6923,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:frank-womack-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-briggs-1903",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7444,
+   "confidence": 0.9,
+   "R": 0.7046,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.05,
+    "longShots": 16.05,
+    "heading": 16.05,
+    "acceleration": 16.05,
+    "positioning": 16.05
+   },
+   "otherCentre": 12.55,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.7326,
+    "O": 0.6786,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:george-briggs-1903:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-liddell-1895",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7273,
+   "confidence": 0.9,
+   "R": 0.6844,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.84,
+    "stamina": 14.84,
+    "tackling": 15.84,
+    "teamwork": 16.34,
+    "endurance": 14.84
+   },
+   "otherCentre": 12.34,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8182,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:george-liddell-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-jones-1891",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8571,
+   "confidence": 0.9,
+   "R": 0.8064,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.06,
+    "stamina": 15.06,
+    "tackling": 17.06,
+    "teamwork": 18.06,
+    "endurance": 15.06
+   },
+   "otherCentre": 13.56,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.918,
+    "O": 0.7234,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:jack-jones-1891:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-cringan-1904",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.697,
+   "confidence": 0.9,
+   "R": 0.6571,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.57,
+    "stamina": 15.07,
+    "tackling": 15.57,
+    "teamwork": 14.57,
+    "endurance": 15.07
+   },
+   "otherCentre": 12.07,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5455,
+    "O": 0.7576,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:jimmy-cringan-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "johnny-crosbie-1896",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5111,
+   "confidence": 0.9,
+   "R": 0.4946,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.95,
+    "longShots": 13.95,
+    "heading": 13.95,
+    "acceleration": 12.95,
+    "positioning": 14.45
+   },
+   "otherCentre": 10.45,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9012,
+    "O": 0.375,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:johnny-crosbie-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "percy-barton-1893",
+   "season": "1925-26",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2727,
+   "confidence": 0.9,
+   "R": 0.2753,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.75,
+    "stamina": 9.75,
+    "tackling": 11.75,
+    "teamwork": 12.75,
+    "endurance": 9.75
+   },
+   "otherCentre": 8.25,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3939,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:percy-barton-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-bradford-1902",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6667,
+   "confidence": 0.9,
+   "R": 0.6448,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.45,
+    "stamina": 15.45,
+    "tackling": 15.45,
+    "teamwork": 15.45,
+    "endurance": 15.45
+   },
+   "otherCentre": 11.95,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5152,
+    "O": 0.7879,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:arthur-bradford-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-dominy-1893",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4556,
+   "confidence": 0.9,
+   "R": 0.4497,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 11.5,
+    "longShots": 13.5,
+    "heading": 13.5,
+    "acceleration": 11.5,
+    "positioning": 14.5
+   },
+   "otherCentre": 10.0,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.686,
+    "O": 0.4524,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:arthur-dominy-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-shelley-1899",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.303,
+   "confidence": 0.9,
+   "R": 0.3176,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.18,
+    "stamina": 12.18,
+    "tackling": 12.18,
+    "teamwork": 12.18,
+    "endurance": 12.18
+   },
+   "otherCentre": 8.68,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4242,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:bert-shelley-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-rawlings-1896",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8778,
+   "confidence": 0.9,
+   "R": 0.8297,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.3,
+    "longShots": 17.3,
+    "heading": 17.3,
+    "acceleration": 16.3,
+    "positioning": 17.8
+   },
+   "otherCentre": 13.8,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 29,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8488,
+    "O": 0.8452,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bill-rawlings-1896:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-matthews-1902",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5,
+   "confidence": 0.9,
+   "R": 0.4897,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.9,
+    "longShots": 13.9,
+    "heading": 13.9,
+    "acceleration": 13.9,
+    "positioning": 13.9
+   },
+   "otherCentre": 10.4,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4419,
+    "O": 0.619,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:frank-matthews-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-harkus-1898",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5152,
+   "confidence": 0.9,
+   "R": 0.5085,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.08,
+    "stamina": 14.08,
+    "tackling": 14.08,
+    "teamwork": 14.08,
+    "endurance": 14.08
+   },
+   "otherCentre": 10.58,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6364,
+    "O": 0.3182,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:george-harkus-1898:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-carr-1893",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3556,
+   "confidence": 0.9,
+   "R": 0.3597,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.6,
+    "longShots": 12.6,
+    "heading": 12.6,
+    "acceleration": 11.6,
+    "positioning": 13.1
+   },
+   "otherCentre": 9.1,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8256,
+    "O": 0.2262,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:jimmy-carr-1893:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "michael-keeping-1902",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.5333,
+   "confidence": 0.9,
+   "R": 0.515,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.15,
+    "marking": 14.15,
+    "positioning": 14.15,
+    "strength": 14.15,
+    "heading": 14.15
+   },
+   "otherCentre": 10.65,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6154,
+    "O": 1.0,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:michael-keeping-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "stan-woodhouse-1899",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9091,
+   "confidence": 0.9,
+   "R": 0.863,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.63,
+    "stamina": 17.63,
+    "tackling": 17.63,
+    "teamwork": 17.63,
+    "endurance": 17.63
+   },
+   "otherCentre": 14.13,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9545,
+    "O": 0.8485,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:stan-woodhouse-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-hough-1899",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1333,
+   "confidence": 0.9,
+   "R": 0.155,
+   "tier": 1,
+   "keyCentres": {
+    "tackling": 10.55,
+    "marking": 10.55,
+    "positioning": 10.55,
+    "strength": 10.55,
+    "heading": 10.55
+   },
+   "otherCentre": 7.05,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3077,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:ted-hough-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-allen-1897",
+   "season": "1925-26",
+   "club": "southampton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3684,
+   "confidence": 0.9,
+   "R": 0.3666,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.67,
+    "areaControl": 12.67,
+    "handToHand": 12.67,
+    "areaPositioning": 12.67,
+    "concentration": 12.67
+   },
+   "otherCentre": 9.17,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:tommy-allen-1897:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alec-milne-1889",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.3333,
+   "confidence": 0.9,
+   "R": 0.335,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.35,
+    "marking": 12.35,
+    "positioning": 13.35,
+    "strength": 12.35,
+    "heading": 12.35
+   },
+   "otherCentre": 8.85,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4615,
+    "O": 0.375,
+    "H": 0.3333
+   },
+   "evidence": [
+    "R-702:alec-milne-1889:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-watkin-1895",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0794,
+   "confidence": 0.18,
+   "R": 0.2058,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.06,
+    "stamina": 10.06,
+    "tackling": 11.06,
+    "teamwork": 11.56,
+    "endurance": 10.06
+   },
+   "otherCentre": 7.56,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1148,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:arthur-watkin-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-spencer-stoke-1865",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3333,
+   "confidence": 0.9,
+   "R": 0.3234,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.23,
+    "stamina": 12.23,
+    "tackling": 12.23,
+    "teamwork": 12.23,
+    "endurance": 12.23
+   },
+   "otherCentre": 8.73,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.459,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:billy-spencer-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-dixon-1904",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.4737,
+   "confidence": 0.9,
+   "R": 0.4613,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.61,
+    "areaControl": 13.61,
+    "handToHand": 13.61,
+    "areaPositioning": 13.61,
+    "concentration": 12.61
+   },
+   "otherCentre": 10.11,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.5,
+    "H": 0.3947
+   },
+   "evidence": [
+    "R-702:bob-dixon-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-archibald-stoke-1865",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6111,
+   "confidence": 0.9,
+   "R": 0.5769,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.77,
+    "longShots": 14.77,
+    "heading": 14.77,
+    "acceleration": 13.77,
+    "positioning": 15.27
+   },
+   "otherCentre": 11.27,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9535,
+    "O": 0.4702,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:bobby-archibald-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-wilson-1895",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4,
+   "confidence": 0.9,
+   "R": 0.3869,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.87,
+    "longShots": 12.87,
+    "heading": 12.87,
+    "acceleration": 11.87,
+    "positioning": 13.37
+   },
+   "otherCentre": 9.37,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3023,
+    "O": 0.5833,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:charlie-wilson-1895:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-johnson-stoke-1865",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6,
+   "confidence": 0.9,
+   "R": 0.5669,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.67,
+    "longShots": 14.67,
+    "heading": 14.67,
+    "acceleration": 14.67,
+    "positioning": 14.67
+   },
+   "otherCentre": 11.17,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6977,
+    "O": 0.6071,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:dick-johnson-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-sellars-1902",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4242,
+   "confidence": 0.9,
+   "R": 0.4168,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.17,
+    "stamina": 13.17,
+    "tackling": 13.17,
+    "teamwork": 13.17,
+    "endurance": 13.17
+   },
+   "otherCentre": 9.67,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.1818,
+    "O": 0.9545,
+    "H": 0.4394
+   },
+   "evidence": [
+    "R-702:harry-sellars-1902:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-clennell-1889",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5556,
+   "confidence": 0.9,
+   "R": 0.5269,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 11.27,
+    "longShots": 14.27,
+    "heading": 14.27,
+    "acceleration": 11.27,
+    "positioning": 15.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.5581,
+    "O": 0.6429,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joe-clennell-1889:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joey-williams-stoke-1865",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2222,
+   "confidence": 0.9,
+   "R": 0.2269,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.27,
+    "longShots": 11.27,
+    "heading": 11.27,
+    "acceleration": 11.27,
+    "positioning": 11.27
+   },
+   "otherCentre": 7.77,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3023,
+    "O": 0.3274,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:joey-williams-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "len-armitage-1899",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1222,
+   "confidence": 0.9,
+   "R": 0.1369,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.37,
+    "longShots": 10.37,
+    "heading": 10.37,
+    "acceleration": 10.37,
+    "positioning": 10.37
+   },
+   "otherCentre": 6.87,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3953,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:len-armitage-1899:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "peter-jackson-1905",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2778,
+   "confidence": 0.9,
+   "R": 0.2734,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.73,
+    "stamina": 11.23,
+    "tackling": 11.73,
+    "teamwork": 10.73,
+    "endurance": 11.23
+   },
+   "otherCentre": 8.23,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.3689,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:peter-jackson-1905:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-johnson-stoke-1865",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5397,
+   "confidence": 0.9,
+   "R": 0.5091,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.09,
+    "stamina": 14.09,
+    "tackling": 14.09,
+    "teamwork": 14.09,
+    "endurance": 14.09
+   },
+   "otherCentre": 10.59,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6885,
+    "O": 0.3511,
+    "H": 0.4127
+   },
+   "evidence": [
+    "R-702:sam-johnson-stoke-1865:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-bussey-1904",
+   "season": "1925-26",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.05,
+   "confidence": 0.36,
+   "R": 0.1899,
+   "tier": 1,
+   "keyCentres": {
+    "speed": 10.4,
+    "longShots": 10.9,
+    "heading": 10.9,
+    "acceleration": 10.4,
+    "positioning": 9.9
+   },
+   "otherCentre": 7.4,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1337,
+    "O": 0.0595,
+    "H": 0.3889
+   },
+   "evidence": [
+    "R-702:walter-bussey-1904:1925-26",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   }
  ]
 }

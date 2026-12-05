@@ -22,3 +22,9 @@ Liverpool: Jimmy Garner, Jimmy Jackson, Dave McMullan, Tommy Reid, Bert Shears (
 
 ## Not done
 Caps (no page printing 1925-26 international line-ups read). Huddersfield captain not printed. lfchistory not read (Liverpool already covered by the Wikipedia table). Other clubs have no Wikipedia season page.
+
+## Fold (R-798, 2026-12-05)
+- `incoming/R-798/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-798.json`: 225 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-798.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

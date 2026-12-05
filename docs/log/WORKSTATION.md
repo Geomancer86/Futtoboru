@@ -1500,3 +1500,4 @@
 - 2026-12-05 · CLAIM (research) · R-798 1925-26 evidence + positions. 1925-26 before: evidence 0%, positions 35.6%, births 70.2%, sourced men 76.1%, placeholders 24.2%, capacity 28.4%, men14 37.5%, G3 50%, core participants 40.9%. Career-table method closed (D61 PM: 18/101 yield).
 - 2026-12-05 · FIX (research) · ifab-1925-offside-two-staged-notes relabelled rule -> authority (news-only companion of core ifab-1925-offside-two); 1925-26 G3 50% -> 100% (validate 0 errors).
 - 2026-12-05 · MERGE (research) · R-797 @ 43512c9a · 1919-20 evidence 0 -> 14.9%, positions 41.4 -> 44.7%; validate 0 errors; branch deleted (D49).
+- 2026-12-05 · MERGE (research) · R-798 @ 74ee21db · 1925-26 evidence 0 -> 14.4%, positions 35.6 -> 40.4%, G3 100%; validate 0 errors; branch deleted (D49).
