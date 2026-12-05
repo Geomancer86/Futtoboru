@@ -1,0 +1,26 @@
+[
+ {
+  "id": "thomas-cherry-1873",
+  "firstName": "Thomas",
+  "lastName": "Cherry",
+  "born": "1873",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Cherry"
+  ],
+  "notes": "R-765: Wikipedia infobox prints birth year 1873 only (birth-date template) and the row 1898-1899 Grimsby Town. No other staged man of this name. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "willie-mercer-1874",
+  "firstName": "Willie",
+  "lastName": "Mercer",
+  "born": "1874-11-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Mercer"
+  ],
+  "notes": "R-765: Wikipedia Willie Mercer (infobox name William Mercer), b. 8 November 1874 Cowdenbeath, outside left; row 1898 Glossop, 2 apps 1 goal in the Football League. Glossop's first League season was 1898-99, so the 1898 row can only be that season (as R-731 read Bootle's single year). Staged william-mercer-1865 has the same birth (Hearts match pages) but is not merged on name (R-716); two staged William Mercer men exist."
+ }
+]
