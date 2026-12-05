@@ -8,7 +8,10 @@
     "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
   ],
   "countries": [
-    "argentina"
+    "argentina",
+    "uruguay",
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -28,6 +31,71 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
       ],
       "notes": "Six clubs (RSSSF, es Wikipedia); Flores Athletic is added (promoted, es Wikipedia) and was disaffiliated at the end of the tournament. Double round-robin, ten matches each, 30 rows, 26 April to 9 August (RSSSF); four results are awarded without a score (printed wp:lp / lp:wp). Alumni clinched the title on 5 July (10-0 Flores). RSSSF and es Wikipedia differ by one goal in the table (Alumni GF 39 v 40, Lomas GA 16 v 17): the 30 rows add up to the RSSSF figures (see table_exceptions_R-818.json). Points 2 a win, 1 a draw (implied). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "uruguayan-primera-division-1903",
+      "competition": "uruguayan-primera-division",
+      "name": "1903 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "deutscher-fussball-klub-montevideo",
+        "montevideo-wanderers-uruguay",
+        "albion-uruguay",
+        "triunfo-uruguay",
+        "uruguay-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1903",
+        "https://en.wikipedia.org/wiki/1903_Uruguayan_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Seven clubs (Montevideo Wanderers and Triunfo new, so Wanderers is the club of the 1905 table), double round-robin; Triunfo v Wanderers was not played. CURCC and Nacional level on 22 points: playoff Nacional 3-2 CURCC (results_1903_uruguay_playoff.csv); Nacional champions. Playoff date: es Wikipedia 28 Aug 1904, en Wikipedia 29 Aug 1904 - disagree, date left blank. The pages print the final table only."
+    },
+    {
+      "id": "campeonato-paulista-1903",
+      "competition": "campeonato-paulista",
+      "name": "1903 Campeonato Paulista",
+      "participants": [
+        "sao-paulo-athletic-club",
+        "clube-athletico-paulistano",
+        "mackenzie-college-sao-paulo",
+        "internacional-sao-paulo",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+      ],
+      "notes": "Five clubs, double round-robin, 20 matches from 21 May to 12 October 1903 (pt Wikipedia). SPAC and Paulistano finished level on 13 points; SPAC won the title play-off 2-1 on 25 October (results_1903_sao-paulo_playoff.csv). The page prints one table without the play-off (kept as the league table) and a general table with it. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1903",
+      "competition": "football-association-of-chile-championship",
+      "name": "1903 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1903",
+      "competition": "santiago-football-association-league",
+      "name": "1903 Copa Subercaseaux (Santiago)",
+      "participants": [
+        "club-atletico-union-santiago",
+        "deutscher-turnverein-santiago",
+        "tucapel-santiago",
+        "thunder-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Subercaseaux_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1903"
+      ],
+      "notes": "Champion only, no CSV. First edition, knockout with rematches, 31 May to 23 August 1903, nine clubs (Atlético Unión, Britannia, Deutscher Turnverein, Instituto Pedagógico, Santiago National, Scotland, Thunder, Tucapel, Victoria); participants lists only the clubs with records. Printed: Victoria 7-1 Britannia (31 May, opening match) and the definition match Atlético Unión 1-0 Thunder (no date); not staged as rows (no complete bracket, undated). Atlético Unión champion."
     }
   ],
   "countryCalendars": [
@@ -54,6 +122,64 @@
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-21",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+          "notes": "First match printed 21 May 1903. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-12",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+          "notes": "Last league match printed 12 October 1903; the title play-off was 25 October. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Santiago knockout printed 31 May to 23 August 1903; weekday is the calendar day, not a printed rule. The Valparaíso league has no printed dates."
+        },
+        "closes": {
+          "onOrBefore": "08-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Santiago knockout printed 31 May to 23 August 1903; weekday is the calendar day, not a printed rule. The Valparaíso league has no printed dates."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Subercaseaux_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1903",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1903, every month in the start year (inverted)."
     }

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,21 @@
         "notes": "1910-11: two preliminary rounds (Sat 10 and 17 September 1910) and five qualifying rounds (1 Oct, 15 Oct, 5 Nov, 19 Nov and 3 Dec 1910). Round 1 proper Sat 14 January 1911: 36 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Luton Town, Stoke, Crewe Alexandra, Watford, Accrington Stanley, Southend United, Croydon Common, Chesterfield, Exeter City, Darlington and New Brompton) and sixteen non-League sides given byes (Grimsby Town of the Midland League, the rest Southern League First Division) to make 64. Replays 16-18 January (Clapton Orient v Woolwich Arsenal was played Mon 16 January); R2 Sat 4 Feb (replays 8 Feb), R3 Sat 25 Feb, R4 Sat 11 Mar, SF Sat 25 Mar, F Sat 22 Apr 1911 (replay Wed 26 Apr, Old Trafford)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1910-11.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1910-11",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1910-11 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "cf-pachuca",
+        "british-popo-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1911.html"
+      ],
+      "notes": "Four clubs: Reforma, Pachuca, British Popo (merger of Popo FC and British Club), Club Mexico (San Pedro de los Pinos). Round 12 Pachuca v Reforma was postponed twice and never played. Ranking by points then goal average. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +243,6 @@
       }
     ],
     "notes": "R-538: calendar rules of 1910-11 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

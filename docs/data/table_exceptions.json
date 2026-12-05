@@ -481,5 +481,1978 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg1905.html"
     ]
+  },
+  {
+    "season": "1901",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "albion-uruguay",
+      "deutscher-fussball-klub-montevideo"
+    ],
+    "reason": "The 19 scored fixture rows (es Wikipedia; C.U.R.C.C. v Albion 11 Aug is a walkover with no score, the footnote gives 1-0) give Albion GF 5 (RSSSF prints 3; the es Wikipedia table also prints 5 with GA 17) and Deutscher GA 21 (both tables print 19). With the 1-0 walkover counted W/D/L and the other columns equal the printed table. RSSSF GF and GA both total 64; es Wikipedia GF totals 66, GA 64. Both kept as printed (RSSSF), neither chosen. The C.U.R.C.C. v Albion walkover (11 Aug) is a result row without goals (the footnote gives the victory to C.U.R.C.C. 1-0, the row prints w/o), so the computed C.U.R.C.C. line lacks one played, one win, one goal and two points against the printed 8-7-1-0, 30-4, 15.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1901"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1905",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "nacional-uruguay",
+      "montevideo-wanderers-uruguay",
+      "teutonia-montevideo",
+      "albion-uruguay"
+    ],
+    "reason": "RSSSF prints goals CURCC 21-0, Nacional 14-7, Wanderers 7-9, Teutonia 6-18, Albion 0-14 (48 each side). The 13 scored es Wikipedia rows give CURCC 8-0, Nacional 14-7, Wanderers 7-9, Teutonia 6-12, Albion 0-7, and the es Wikipedia table prints the same as its rows. The 7 walkovers have no score on es Wikipedia; RSSSF GF/GA differ on CURCC GF (21 v 8), Teutonia GA (18 v 12) and Albion GA (14 v 7). W/D/L equal the printed table when each walkover is a win for the club that appeared. Both kept, neither chosen; the table CSV keeps RSSSF as printed. Row 18 is dated 22/10/1905 between 17/09 and 01/10 on es Wikipedia (printed as is).",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1908",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "river-plate-fc-montevideo",
+      "montevideo-wanderers-uruguay",
+      "dublin-montevideo",
+      "curcc",
+      "teutonia-montevideo",
+      "french-montevideo",
+      "nacional-uruguay",
+      "bristol-montevideo",
+      "albion-uruguay",
+      "intrepido-montevideo"
+    ],
+    "reason": "The 69 scored es Wikipedia rows equal the es Wikipedia table on GF and GA and differ from RSSSF on four clubs: Nacional GF 33 GA 14 (RSSSF 34-16), Bristol GF 34 (RSSSF 33), Albion GF 16 GA 35 (RSSSF 18-36), Intrepido GA 43 (RSSSF 42). All other clubs equal on GF/GA. W/D/L from rows differ from the printed table only by the 20 walkovers and the unplayed CURCC v Nacional (es Wikipedia also warns that circulating tables contain errors). RSSSF totals 259 for and against; both kept, neither chosen; the table CSV keeps RSSSF as printed. The 20 walkovers (printed w/o, no winner named in the row) and the unplayed CURCC v Nacional are result rows without goals, so the computed played, W/L and points of the clubs in those rows (River Plate, Wanderers, Dublin, CURCC, Montevideo, French and others) lack them; the scored rows equal the printed GF/GA for those six clubs.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1908"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1898",
+    "competition": "football-association-of-chile-championship",
+    "kind": "conflict",
+    "clubs": [
+      "valparaiso-fc",
+      "valparaiso-wanderers",
+      "badminton-valparaiso",
+      "victoria-rangers-valparaiso",
+      "escuela-naval-valparaiso",
+      "britannia-valparaiso"
+    ],
+    "reason": "es Wikipedia prints only the final standings of the 1898 Challenge Cup (no matches, dates or scores), so the table cannot be reproduced from rows (results_1898_chile.csv is header only). The printed rows are internally consistent for P = W+D+L and points (2 a win, 1 a draw), but the printed goals do not balance (GF 35, GA 24, which the page itself notes); they are kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ]
+  },
+  {
+    "season": "1921",
+    "competition": "venezuelan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "americas-fc-caracas",
+      "centro-atletico-sport-club-caracas"
+    ],
+    "reason": "es Wikipedia prints no matches and no table for the 1921 Venezuelan tournament, only the champion (Las Americas) and the runner-up (Centro Atletico); the table CSV holds the two placings with no numbers and the results CSV is header only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ]
+  },
+  {
+    "season": "1922",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "racing-club-guayaquil",
+      "oriente-guayaquil"
+    ],
+    "reason": "es Wikipedia prints no matches and no table for the 1922 Campeonato Amateur de Guayaquil, only the champion (Racing Club) and the runner-up (Oriente), third and fourth 'Sin datos'; the table CSV holds the two placings with no numbers and the results CSV is header only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1906",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "argentino-de-quilmes",
+      "barracas-athletic-club"
+    ],
+    "reason": "RSSSF prints Alumni wp:lp Argentino de Quilmes (30 Sep, awarded by walkover, no score). results_1906_argentina.csv keeps it without goals, so the computed games, W and L of Alumni and Argentino de Quilmes lack it; with it added both equal the printed 8 games and W-D-L, and GF/GA of the scored rows equal the printed tables. Barracas has 2 points deducted for fielding an ineligible player (RSSSF and es Wikipedia: printed 1 point; the rows give 3). The two groups are one table here (group A pos 1-6, group B pos 7-11); the final is in results_1906_argentina_playoff.csv.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1907",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "estudiantes-buenos-aires",
+      "club-atletico-san-isidro",
+      "quilmes-cricket-club",
+      "belgrano-athletic-club",
+      "porteno-athletic-club",
+      "reformer-athletic-club",
+      "argentino-de-quilmes",
+      "lomas-athletic",
+      "san-martin-athletic-club",
+      "barracas-athletic-club"
+    ],
+    "reason": "RSSSF prints 22 1907 results as awarded without a score (withdrawals, one n/p awarded to Argentino de Quilmes on 6 Oct, and the ten undated results computed after Barracas forfeited and two after Quilmes forfeited the championship). The rows keep them without goals, so the computed games, W and L lack them; with them added every club equals the printed games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). The 9 June Lomas v Belgrano (printed 0:2) is annulled, a row without goals; the 11 November walkover replaces it. es Wikipedia names only Estudiantes in a footnote for the second Quilmes forfeit; RSSSF prints two (Belgrano and Estudiantes) and the table needs both.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1907.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1907_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1908",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "belgrano-athletic-club",
+      "estudiantes-buenos-aires",
+      "porteno-athletic-club",
+      "san-martin-athletic-club",
+      "argentino-de-quilmes",
+      "club-atletico-san-isidro",
+      "quilmes-cricket-club",
+      "reformer-athletic-club",
+      "lomas-athletic"
+    ],
+    "reason": "RSSSF prints nine 1908 results as awarded without a score (San Martin, Reformer, Estudiantes, Quilmes, Lomas withdrew) and two as played but later lost: San Martin 3-2 Porteno (10 May) and Estudiantes 2-2 Belgrano (23 Aug), each followed by 2 points deducted. The rows keep the printed scores, so the computed W/D/L of the four clubs differ from the printed table by exactly those two matches counted as losses for San Martin and Estudiantes (and wins for Porteno and Belgrano); with that, W-D-L and points equal RSSSF, and RSSSF's GF/GA equal the rows. es Wikipedia prints the same W-D-L and points but GF/GA without those two matches (Belgrano 49-20, Estudiantes 37-20, San Martin 16-42, Porteno 23-41); RSSSF's goals are kept because the rows add up to them. Nacional's two matches (v Reformer 1-3 on 10 May, v Lomas 0-3 on 17 May) are annulled in RSSSF, which has no Nacional row, and are rows without goals; es Wikipedia counts them (2 games, 6-1). PM 2026-12-05: clubs whose awarded results (rows without goals) the computed table lacks are listed too: argentino-de-quilmes, club-atletico-san-isidro, quilmes-cricket-club, reformer-athletic-club, lomas-athletic.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1908.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1909",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "argentino-de-quilmes",
+      "lomas-athletic",
+      "buenos-aires-english-high-school",
+      "river-plate-buenos-aires",
+      "club-atletico-san-isidro",
+      "porteno-athletic-club",
+      "reformer-athletic-club"
+    ],
+    "reason": "RSSSF prints five 1909 results as awarded without a score (River Plate wp Reformer; Argentino de Quilmes wp San Isidro; Reformer wp Argentino de Quilmes; Alumni wp Reformer; San Isidro wp Porteno); the rows keep them without goals, so the computed W/L lack them; with them added every club equals the printed W-D-L. The rows give Argentino de Quilmes GF 20 and Lomas GA 49, while RSSSF and es Wikipedia both print 19 and 48: no single match explains it (a missing goal in two different matches), no source gives the difference, and the match lines are kept as printed. PM 2026-12-05: clubs whose awarded results (rows without goals) the computed table lacks are listed too: buenos-aires-english-high-school, river-plate-buenos-aires, club-atletico-san-isidro, porteno-athletic-club, reformer-athletic-club.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1909.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1909_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1910",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantes-buenos-aires",
+      "quilmes-cricket-club"
+    ],
+    "reason": "The rows give Estudiantes GF 32 GA 28 and Quilmes GF 23 GA 51, while RSSSF and es Wikipedia both print 33-29 and 24-52. The only match between the two with a disputed total is Quilmes 3-3 Estudiantes (9 Oct), printed 3-3; a 4-4 would equal both tables, but no source prints it, so the printed 3-3 is kept and the table figures stay as printed. W-D-L and points equal the printed table. Two matches suspended on 7 Aug (Argentino de Quilmes v River Plate at 2-0, Porteno v Quilmes at 0-0) are rows without goals; the continuations of 23 Oct (4-0) and 21 Aug (2-1) are the results.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg10.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1903",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "sao-paulo-athletic-club",
+      "clube-athletico-paulistano"
+    ],
+    "reason": "The 25 October title play-off (SPAC 2-1 Paulistano) is in results_1903_sao-paulo_playoff.csv but not in the printed championship table (the page prints a second general table that includes it); excluding it the 20 league rows equal the printed table for every club.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1904",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "The rows give Internacional GA 16 and AA das Palmeiras GF 7, the printed table 15 and 6 (the page also prints Internacional-AA das Palmeiras 5-1 on 21 August); one goal separates them in the same match, but no source prints 5-0, so the printed 5-1 is kept and the table stays as printed. W-D-L and points equal the printed table. The printed table includes the 30 October play-off (SPAC 1-0 Paulistano, play-off file) for SPAC and Paulistano.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1905",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "mackenzie-college-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo",
+      "clube-athletico-paulistano"
+    ],
+    "reason": "The rows give Mackenzie 2 W, GF 24, GA 30 and AA das Palmeiras 2 W, GF 13, GA 24; the printed table (pt and en Wikipedia) gives Mackenzie 3 W, 27-27 and Palmeiras 1 W, 10-27. The match list prints 23 September as AA das Palmeiras 5-2 Mackenzie; a Mackenzie 5-2 win would equal the table exactly, but the page prints the Palmeiras win (en Wikipedia lists no 23 September match), so the printed row is kept and the table stays as printed. PM 2026-12-05: also listed: clube-athletico-paulistano.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1906",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "germania-sao-paulo",
+      "internacional-sao-paulo",
+      "clube-athletico-paulistano",
+      "mackenzie-college-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "The printed final table is after the disqualification of AA das Palmeiras and the awards for the seven cancelled matches (no scores printed): it prints Germania 9 games 16 points, Internacional 9 games 12 points, Paulistano 8 games 7 points, Mackenzie 5 games 6 points, Sao Paulo Athletic 7 games 1 point, Palmeiras 0 points (disqualified), while the 23 scored rows give other games, points and Germania GA 9 (printed 6). The awards are not printed per match, so the rows without goals carry no winner and the table figures stay as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1907",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "The rows (the 20 October match is a row without goals, awarded to Germania) give Internacional GF 21 GA 4 and Germania GF 15 GA 14; the printed table gives Internacional 23-7 and Germania 18-16, which equals a Germania 3-2 Internacional score for that match instead of the 3-3 the page footnote prints. No source prints 3-2, so the row stays without goals and the table figures stay as printed; W-D-L and points equal the printed table.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1908",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "internacional-sao-paulo",
+      "internacional-de-santos",
+      "clube-athletico-paulistano",
+      "sport-club-americano-sao-paulo",
+      "sao-paulo-athletic-club"
+    ],
+    "reason": "The 20 September Internacional v Internacional de Santos walkover is printed 0-WO, which reads as a win for Internacional de Santos, but the printed table (Internacional 13 points 5-3-2, Internacional de Santos 0 points) counts it for Internacional. The row stays without a named winner; with the table's reading the other figures equal the printed table. PM 2026-12-05: also listed: clube-athletico-paulistano, sport-club-americano-sao-paulo, sao-paulo-athletic-club.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1909",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "athletica-das-palmeiras-sao-paulo",
+      "clube-athletico-paulistano",
+      "germania-sao-paulo",
+      "internacional-sao-paulo"
+    ],
+    "reason": "The rows plus the 5 December play-off give AA das Palmeiras GF 19 GA 10 (printed 20-9), Germania GF 12 GA 21 (printed 11-22) and Paulistano 2 losses (printed 3, which also makes its W-D-L add to 12 games for 11 played). Two walkovers (10 and 17 October) are rows without goals; the page lists 30 matches while its infobox says 29. The printed figures cannot be matched to one row, so the rows stay as printed and the table stays as printed. PM 2026-12-05: also listed: internacional-sao-paulo.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1910",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "sport-club-americano-sao-paulo",
+      "clube-athletico-paulistano",
+      "germania-sao-paulo"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts awarded/walkover results that have no score in the rows. PM 2026-12-05: also listed: sport-club-americano-sao-paulo, clube-athletico-paulistano, germania-sao-paulo.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1910"
+    ]
+  },
+  {
+    "season": "1906",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "nacional-uruguay",
+      "nacional-b-montevideo"
+    ],
+    "reason": "The 11 CURCC entries (1891.uy; only CURCC matches are printed) give 7 scored matches, 3 walkovers (CURCC v Nacional B 29 Jul and v Nacional 7 Oct without a score, CURCC did not appear v Wanderers 30 Sep) and one annulled 2-2 (8 Jul). Counting the two walkovers as CURCC wins and the 30 Sep one as a loss, W-D-L equals the printed 7-0-3 and GA 8 equals; GF is 16 against the printed 18. The two missing goals may be the walkovers, but no score is printed, so none is entered. Printed table kept as is. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1906/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1910",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 16 CURCC matches (1891.uy; only CURCC matches are printed) give W-D-L 10-4-2 and GA 12 as printed, but GF 33 against the printed 32 (RSSSF and es Wikipedia). The other clubs' rows are not printed, so the other side of the discrepancy cannot be checked. Printed table kept as is. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1910/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1912",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 14 CURCC matches (1891.uy; only CURCC matches are printed) give 8-3-3 as printed once the Dublin walkover (Dublin left after its 10th match) counts as a win, and GA 13 as printed, but GF 24 from 13 scored rows; RSSSF prints 21, es Wikipedia 22. The rows include 0-3 v Nacional (suspended at 84 min) and 4-0 v Universal (suspended at 46 min), whose treatment in the tables is not stated. RSSSF table kept as printed, neither chosen. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1912/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1912"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1913",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "central-football-club-montevideo"
+    ],
+    "reason": "RSSSF prints CURCC/Penarol 3rd with 5-4-5, 20-16, 14 points and Central 4th with 6-2-6, 12-14, 14 points; es Wikipedia prints Central 3rd and CURCC 4th with 5-3-6, 17-15, 13 points (champion River Plate, same on both). The 13 scored CURCC rows (1891.uy; two annulled matches excluded) give 5-3-5 and GF 17, GA 15; with the 7 Dec walkover (Penarol did not appear) as a loss they give 5-3-6, 17-15, 13 points, exactly the es Wikipedia row. No printed result yields RSSSF's extra draw and goals. Both kept, RSSSF in the table CSV, neither chosen. PM 2026-12-05: the CURCC/Peñarol rows are in results_<YYYY>_uruguay_curcc.csv (one club only, not a full season).",
+    "sources": [
+      "https://1891.uy/campeonatos/1/1913/partidos",
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1911",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "porteno-athletic-club",
+      "belgrano-athletic-club"
+    ],
+    "reason": "RSSSF prints the 19 November Porteno v Belgrano Athletic as wp:lp (Belgrano withdrew), no score. results_1911_argentina.csv keeps it without goals, so the computed games, W and L of the two clubs lack it; with it added both equal the printed 16 games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Alumni and Porteno are level on 23 points and the printed positions are 1 and 1; the playoff in results_1911_argentina_playoff.csv decides.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg11.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1912",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "quilmes-cricket-club",
+      "racing-club-avellaneda",
+      "estudiantes-buenos-aires",
+      "belgrano-athletic-club",
+      "river-plate-buenos-aires",
+      "club-atletico-san-isidro"
+    ],
+    "reason": "AFA 1912. RSSSF prints the walkovers (Belgrano on 26 September and 6 October, Quilmes on 3 November) as wp:lp with no score, and the n/p of Estudiantes (BA) v San Isidro; the rows keep them without goals, so the computed games, W and L lack them. With the walkovers added every club equals the printed games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Alumni's three matches (two awarded wp:lp, one annulled, round 3) and the matches of Estudiantes de La Plata, Gimnasia y Esgrima BA and Porteno (annulled 17 July) are rows without goals (printed score in the note) and are in no table; the printed table has six clubs.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1912",
+    "competition": "argentine-faf-primera-division",
+    "clubs": [
+      "sociedad-sportiva-argentina",
+      "porteno-athletic-club",
+      "argentino-de-quilmes",
+      "kimberley-athletic-club",
+      "club-atletico-independiente",
+      "gimnasia-y-esgrima-buenos-aires",
+      "club-atletico-atlanta"
+    ],
+    "reason": "FAF 1912. Seven results are awards without a score (Sportiva Argentina's withdrawals: 30 August, 13 October, 1 November and three undated; Atlanta v Gimnasia on 3 November). The rows keep them without goals, so the computed games, W and L lack them; with them added every club equals the printed 14 games and W-D-L, and GF/GA of the scored rows equal the printed table (es Wikipedia prints the same table). Independiente and Porteno are level on 20 points (printed positions 1 and 1); the playoff in results_1912_argentina-faf_playoff.csv is the 22 December abandoned 1-1 and the 23 December award to Porteno.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "belgrano-athletic-club",
+      "quilmes-cricket-club",
+      "river-plate-buenos-aires",
+      "boca-juniors",
+      "club-atletico-san-isidro",
+      "estudiantil-porteno",
+      "estudiantes-buenos-aires",
+      "comercio-football-club-buenos-aires",
+      "banfield-athletic-club",
+      "platense",
+      "racing-club-avellaneda",
+      "ferrocarril-sud-buenos-aires",
+      "olivos-buenos-aires",
+      "ferro-carril-oeste"
+    ],
+    "reason": "AFA 1913. RSSSF prints 15 results as awards without a score (lp:wp / wp:lp: the withdrawals of Belgrano and Quilmes, Olivos v Boca, Ferrocarril Sud v Racing and v Olivos/Ferro, Estudiantil Porteno v Comercio, Estudiantes v Boca) and the annulled 5 October Comercio v Banfield (printed 1:1). The rows keep them without goals, so the computed games, W and L lack them; with them added every club equals the printed games and W-D-L (the printed table is headed 'Non official table'), and GF/GA of the scored rows equal the printed table. The table is the printed combined one of three groups (A: Racing, River, Platense, Belgrano, Banfield; B: San Isidro, Boca, Quilmes, Estudiantes, Estudiantil Porteno, Comercio; C: Ferro, Ferrocarril Sud, Olivos, Riachuelo) after the council resolution of 8 October; positions are as printed (Group A odd places, Group B even places plus Comercio 11th). San Isidro (32 points) is printed 2nd and Racing (31) 1st: the final decides, results_1913_argentina_playoff.csv. Single source: RSSSF read; es Wikipedia not read in time.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "argentine-faf-primera-division",
+    "clubs": [
+      "sociedad-sportiva-argentina",
+      "kimberley-athletic-club",
+      "argentino-de-quilmes",
+      "hispano-argentino",
+      "club-atletico-atlanta"
+    ],
+    "reason": "FAF 1913. Four results are awards without a score (Sportiva Argentina's forfeits on 21 September, 9 November and 21 December, and Hispano wp:lp Atlanta on 7 December), kept as rows without goals, so the computed games, W and L lack them; with them added every club equals the printed 18 games and W-D-L, and GF/GA of the scored rows equal the printed table. Kimberley v Porteno (27 July, 3:1) carries a note that an abandoned 0:0 was annulled and replayed on 15 August; the printed 3:1 is kept and the table adds up with it. Matches printed as friendlies (RSSSF list 'originally official matches played as friendlies') are not in the results. Single source: RSSSF read; es Wikipedia not read in time.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1913",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "santos-futebol-clube",
+      "sport-club-americano-sao-paulo",
+      "germania-sao-paulo",
+      "internacional-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo",
+      "sport-club-corinthians-paulista"
+    ],
+    "reason": "Santos abandoned the LPF after 7 September; its four matches (Germania 8-2, Corinthians 3-6, Internacional 5-1, Americano 6-1) are rows with the printed score and the note annulled for classification. The league table is RSSSF's (Santos excluded; the 20 other rows equal it for every club except Germania: the rows give 4 points, RSSSF prints 5). pt Wikipedia prints a different table that counts some of the Santos games (Americano 9 games 13 points 30-6, Internacional 10 points, Corinthians 6 games 11-22, Germania 7 points, Santos 4 games 10-22 2 points), which is internally inconsistent; the two sources are not reconciled.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1914",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "mackenzie-college-sao-paulo",
+      "scottish-wanderers-sao-paulo"
+    ],
+    "reason": "The printed table (pt Wikipedia and RSSSF equal) gives Paulistano GF 22, Mackenzie GA 14 and Scottish Wanderers GA 23; the 30 printed rows give Paulistano GF 23, Mackenzie GA 16 and Scottish Wanderers GA 22 (no club's W-D-L or points differ). No source prints a different score for any match, so the rows stay as printed and the table stays as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1914",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "germania-sao-paulo",
+      "hydecroft-jundiai",
+      "minas-gerais-sao-paulo",
+      "internacional-sao-paulo",
+      "associacao-atletica-campos-eliseos-sao-paulo",
+      "sport-club-corinthians-paulista",
+      "luzitano-sao-paulo"
+    ],
+    "reason": "Germania (after 19 July) and Hydecroft (after 10 October) abandoned; pt Wikipedia says their matches were annulled for classification, RSSSF says they were cancelled. The 14 matches involving them are rows with the printed score and the note annulled for classification. The league table is RSSSF's (the 5 other clubs, equal to the rows without those matches); pt Wikipedia prints totals that include the annulled matches (Corinthians 10 games 37-9, Germania 6 games 10 points, Hydecroft 8 games 5 points). RSSSF notes a second Campos Eliseos-Minas Gerais match not played (no row).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1915",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "associacao-atletica-sao-bento-sao-paulo",
+      "scottish-wanderers-sao-paulo"
+    ],
+    "reason": "The 6 June match Sao Bento 1-1 Scottish Wanderers was played but points were awarded to Sao Bento (RSSSF and pt Wikipedia). The rows keep the played 1-1; pt Wikipedia's table (used) counts it as a Sao Bento win (Sao Bento 1-0-8, 2 points; Scottish Wanderers 2-1-7, 5 points), the rows give 0-1-8, 1 point and 2-2-6, 6 points. RSSSF's table prints Paulistano 10 games (4-0-5 = 9) and Sao Bento 1 point. Paulistano-Sao Bento (28 October) is a row without score (not played).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1915",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "maranhao-sao-paulo",
+      "vicentino-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "RSSSF and pt Wikipedia print Maranhao GF 10 GA 22 and Vicentino GF 11 GA 30; the 42 printed rows give Maranhao 11-30 and Vicentino 10-22 (W-D-L and points equal), as if the goals were swapped between the two; no source prints a different score. Germania: RSSSF prints 32-14 (equal to the rows), pt Wikipedia 30-13. The table is RSSSF's; the rows stay as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1914",
+    "competition": "argentine-faf-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "floresta-buenos-aires"
+    ],
+    "reason": "FAF 1914. Floresta v Independiente (1 November, printed lp-wp: Floresta withdrew) is an award without a score, kept as a row without goals, so Independiente's computed games and W (13, 6 W) and Floresta's games and L (13, 10 L) lack it; with it added both equal the printed 14 games and W-D-L. GF/GA of the scored rows equal the printed table for all eight clubs. Floresta v Kimberley (4 October, 2:3, suspended in 66 minutes, Kimberley awarded the points) is kept with its printed score, which the printed table needs. Results of Tigre and Argentino de Quilmes (ejected / lost affiliation) are annulled rows without goals and do not enter the table. Single source: RSSSF read; es Wikipedia not read in time.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg14.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1915",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantil-porteno",
+      "comercio-football-club-buenos-aires",
+      "argentino-de-quilmes",
+      "club-atletico-huracan",
+      "quilmes-cricket-club",
+      "club-atletico-tigre",
+      "floresta-buenos-aires",
+      "banfield-athletic-club",
+      "porteno-athletic-club",
+      "club-atletico-san-isidro",
+      "racing-club-avellaneda",
+      "club-atletico-independiente"
+    ],
+    "reason": "AFA 1915. Five results are awards without a score and are rows without goals (Estudiantil Porteno wp-lp Comercio 17 Oct, Argentino de Quilmes wp-lp Comercio 31 Oct, Huracan wp-lp Quilmes 11 Nov, Tigre wp-lp Quilmes 14 Nov, Comercio wp-lp Floresta 28 Nov), so the computed games, W and L of Estudiantil Porteno, Comercio, Argentino de Quilmes, Huracan, Quilmes, Tigre and Floresta lack them; with them added every club equals the printed 24 games and W-D-L. Three more rows carry a printed score and a note that a club lost the points (Banfield v Porteno 2:1, Banfield v San Isidro 1:1, Racing v Independiente 1:2, where Independiente lost the points): the goals are kept as printed and the printed GF/GA equal them, but the printed W-D-L turn the results (Banfield loses both, Porteno and San Isidro gain a win, Racing is given the win that the printed 1:2 would give Independiente, and Independiente the loss), so the computed W/D/L of Banfield, Porteno, San Isidro, Racing and Independiente differ from the printed until the awards are applied. Racing and San Isidro are level on 46: the playoff is results_1915_argentina_playoff.csv. Cross-check, es Wikipedia (Campeonato de Primera Division 1915): P and W-D-L equal RSSSF for all 25 clubs, the playoff (6 January 1916, Racing 1-0 San Isidro) agrees; GF/GA differ for seven clubs and are recorded, not decided: Racing 95/5 (RSSSF 96/7), San Isidro 72/12 (73/13), Porteno 57/26 (58/28), Independiente 40/22 (42/23), Banfield 33/44 (36/46), Estudiantil Porteno 38/57 (34/54), Comercio 23/77 (20/73); the rows and the CSV table follow RSSSF, the first four and Banfield match es Wikipedia once the goals of the lost-points matches are dropped. es Wikipedia names the Racing v Independiente case as a misplaced player (Victorio Cappelletti), which it prints as Independiente's 2-1 over Racing.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg15.html"
+    ]
+  },
+  {
+    "season": "1907",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "botafogo-football-club",
+      "fluminense-football-club",
+      "internacional-rio-de-janeiro",
+      "paysandu-cricket-club"
+    ],
+    "reason": "RSSSF prints two walkovers (29 Sep Botafogo v Internacional, 6 Oct Fluminense v Internacional, Internacional did not appear) without a score. results_1907_rio.csv keeps them without goals, so the computed wins of Botafogo and Fluminense (4 each) and losses of Internacional (4) are one short of the printed 5 and 5; with the awards added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. Fluminense v Paysandu is dated 27 Oct in the RSSSF match list and 22/10/1907 in its detailed entry (unexplained; 27 Oct kept as the list prints it, Paysandu listed as the other side). Botafogo and Fluminense are both printed champions (position 1).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1907.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1908",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "fluminense-football-club",
+      "botafogo-football-club",
+      "america-football-club-rio",
+      "rio-cricket-and-athletic-association",
+      "paysandu-cricket-club",
+      "riachuelo-rio"
+    ],
+    "reason": "RSSSF prints ten walkovers without a score (Riachuelo abandoned the championship after 5 Jul and did not attend the rest; Paysandu 9 Aug and 18 Oct; Rio Cricket 13 Sep and 27 Sep). results_1908_rio.csv keeps them without goals, so computed wins and losses are short; with the awards added (opposite the printed WO marker) every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. The 9 Aug Paysandu-Botafogo note 'Score awarded: 0-2' is not in the printed GF/GA (Botafogo 20 and Paysandu 38 equal the scored rows only). The 27 Sep Rio Cricket-America row is read from the position of the printed WO marker (beside Rio Cricket); RSSSF also notes a training match (America 4-1) often mistaken for it; the table fits only if America was awarded the match.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1908.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1909",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "fluminense-football-club",
+      "botafogo-football-club",
+      "america-football-club-rio",
+      "riachuelo-rio",
+      "haddock-lobo-rio",
+      "mangueira-rio"
+    ],
+    "reason": "RSSSF prints five walkovers without a score (Mangueira four times, Haddock Lobo 10 Oct) and one match 'abandoned' by Mangueira (15 Aug, printed 2-2). results_1909_rio.csv keeps them without goals, so computed wins/losses are short and Haddock Lobo and Mangueira lack the 2-2 draw (the printed table counts it: 13-53 and 4-45 equal the rows only with the 2-2). Three Bangu matches (9 May, 23 May, 6 Jun) are printed 'anulled' and are not in the printed table; they are rows without goals. With the awards added and the 2-2 counted every club equals the printed W-D-L and GF/GA. RSSSF's note treats the 12 Sep Botafogo-Mangueira walkover as a symbolic 2-0, which the printed GF/GA do not include.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1909.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1910",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "rio-cricket-and-athletic-association",
+      "riachuelo-rio",
+      "haddock-lobo-rio"
+    ],
+    "reason": "RSSSF prints five walkovers without a score (Rio Cricket 24 Jul, Riachuelo 18 Sep, 9 Oct and 30 Oct, Haddock Lobo 20 Oct). results_1910_rio.csv keeps them without goals, so computed wins and losses are one or two short for Fluminense, America, Rio Cricket, Riachuelo and Haddock Lobo; with the awards added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1910.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1911",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "botafogo-football-club",
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "rio-cricket-and-athletic-association",
+      "paysandu-cricket-club"
+    ],
+    "reason": "Botafogo played three matches and one interrupted match (25 Jun, 1-1 v America) and then withdrew; RSSSF says its results are disregarded in the final table. Those four rows are kept in results_1911_rio.csv (the interrupted one without goals), so the rows of America, Rio Cricket and Paysandu include a match the printed table does not; without the Botafogo rows every club equals the printed J-V-E-D and GP-GC. RSSSF prints the final table with the points LOST (column Pps, 0, 5, 9, 10); the staged points are 12 less those, from the printed W/D. The title match (1 Oct) is printed twice with opposite home sides (America 0 x 2 Fluminense in the match list, Fluminense 2 x 0 America in its own entry); the match-list order is kept.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1912",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "clube-de-regatas-do-flamengo",
+      "rio-cricket-and-athletic-association",
+      "mangueira-rio",
+      "bangu-athletic-club",
+      "sao-cristovao-rio"
+    ],
+    "reason": "RSSSF prints three walkovers without a score (Mangueira did not attend Rio Cricket 19 May; Bangu did not attend Flamengo 22 Sep; Sao Cristovao did not attend Rio Cricket 29 Sep); results_1912_rio.csv keeps them without goals, so the computed wins/losses of those clubs are short; with the awards added every club equals the printed W-D-L. Bangu's GA is 52 from the rows (including the 26 May match Sao Cristovao 1-0 Bangu, where Bangu withdrew at 30 minutes and the points were awarded) against 51 printed; Sao Cristovao's GF 10 equals the rows with that goal. The one-goal difference is unexplained and left as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1912",
+    "competition": "campeonato-carioca-afrj",
+    "clubs": [
+      "botafogo-football-club",
+      "sport-club-americano-rio",
+      "paulistano-football-club-rio",
+      "germania-football-club-rio",
+      "cattete-rio",
+      "internacional-football-club-rio-afrj",
+      "petropolitano-petropolis"
+    ],
+    "reason": "RSSSF prints four walkovers without a score (Cattete three times, Internacional once) and two annulled matches (9 Jun Paulistano 1-1 Americano, replayed 11 Aug; 20 Oct Americano 2-2 Paulistano); results_1912_rio-afrj.csv keeps them without goals. With the awards added and the annulled matches left out, every club of the printed final table equals the printed W-D-L and GF/GA. Petropolitano's three matches (v Internacional, Germania, Cattete) are in the first-turn table but not in the final table, so they are excluded from the check; the club withdrew from the Association. The 27 Oct Americano 0-0 Paulistano is a played draw.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1913",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "america-football-club-rio",
+      "clube-de-regatas-do-flamengo",
+      "paysandu-cricket-club",
+      "rio-cricket-and-athletic-association",
+      "sao-cristovao-rio",
+      "mangueira-rio",
+      "sport-club-americano-rio"
+    ],
+    "reason": "RSSSF prints five walkovers: Americano did not attend four matches (29 Jun, 17 Aug, 7 Sep, 13 Sep), Paysandu did not attend America on 1 Nov, Rio Cricket did not attend Sao Cristovao on 7 Dec; they are rows without goals. For three of them the page also shows a 1-0 which the printed GF/GA do not count (Flamengo, Paysandu, Mangueira would be one goal higher and Americano three goals more against), so the 1-0 is not entered. With the awards added every club equals the printed W-D-L and GF/GA. The 23 Nov Sao Cristovao-America match was annulled and replayed on 30 Nov (title match America 1-0 Sao Cristovao); the annulled row has no goals. Mangueira, Bangu and Americano were eliminated after the first turn (9 played).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1913.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1914",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "america-football-club-rio",
+      "botafogo-football-club"
+    ],
+    "reason": "RSSSF prints one walkover without a score (31 May, America v Botafogo, Botafogo did not attend); results_1914_rio.csv keeps it without goals, so America's wins and Botafogo's losses are one short; with the award added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. The Paysandu v Bangu relegation match was not played (Paysandu withdrew), so no row.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1914.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1915",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "clube-de-regatas-do-flamengo",
+      "rio-cricket-and-athletic-association",
+      "sao-cristovao-rio",
+      "america-football-club-rio",
+      "fluminense-football-club"
+    ],
+    "reason": "The 2 May Flamengo 2-2 Rio Cricket is printed as a draw but 'Flamengo awarded the points' (Rio Cricket fielded E. Calvert); the printed table counts it a Flamengo win (8-4-0, Rio Cricket 2-0-10) with the 2-2 goals in GF/GA, so the rows give Flamengo 7-5-0 and Rio Cricket 2-1-9. The 11 Jul walkover (Sao Cristovao did not attend Rio Cricket) is a row without goals, one short of the printed wins/losses. The 18 Jul America-Fluminense match was annulled (pitch invasion) and replayed on 1 Nov (America 5-3; the notes do not say which side was home); the annulled row has no goals. With the award and the walkover added every club equals the printed W-D-L and GF/GA. The staged table is the one RSSSF headed '2nd Turno', which runs over all 12 matches; the first-turn table (6 matches) is not staged. The relegation play-off against Andarahy (three rows, results_1915_rio_playoff.csv) is not in the printed table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1899",
+    "competition": "football-association-of-chile-championship",
+    "kind": "conflict",
+    "clubs": [
+      "victoria-rangers-valparaiso",
+      "valparaiso-fc",
+      "national-valparaiso",
+      "badminton-valparaiso",
+      "valparaiso-wanderers",
+      "escuela-naval-valparaiso"
+    ],
+    "reason": "es Wikipedia prints the 22 played matches and a final table whose played/won/drawn/lost/goals do not equal the rows (8 awarded fixtures are not listed with dates, home sides or scores, and the table still shows draws and goals the rows lack: e.g. Victoria Rangers rows 9P 6W 1D 2L GF11 GA4, printed 10P 8W 0D 2L GF13 GA5; Valparaiso rows 9P 5W 0D 4L GF23 GA11, printed 10P 6W 1D 3L GF22 GA9). The printed table is kept as printed; every club is affected by the awards (Escuela Naval withdrew after three matches, 7 fixtures awarded to its opponents; Badminton v National forfeited, awarded to National).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1899"
+    ]
+  },
+  {
+    "season": "1905",
+    "competition": "santiago-football-association-league",
+    "kind": "conflict",
+    "clubs": [
+      "club-atletico-union-santiago",
+      "thunder-santiago",
+      "magallanes",
+      "coquimbo-santiago",
+      "deutscher-turnverein-santiago",
+      "tucapel-santiago"
+    ],
+    "reason": "es Wikipedia prints standings only (no matches, results CSV header only); printed goals do not balance (GF 46, GA 48); kept as printed. P=W+D+L and points (2 a win, 1 a draw) hold for every row.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ]
+  },
+  {
+    "season": "1907",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "guarani-asuncion",
+      "olimpia-asuncion",
+      "libertad-asuncion",
+      "nacional-asuncion",
+      "atlantida-sport-club-asuncion"
+    ],
+    "reason": "No results, points or table numbers are printed by RSSSF or es Wikipedia, only an order (Guarani unbeaten, Olimpia, Libertad; es Wikipedia adds Nacional 4, Atlantida 5), so the table cannot be reproduced from rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907"
+    ]
+  },
+  {
+    "season": "1909",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "libertad-asuncion",
+      "olimpia-asuncion",
+      "atlantida-sport-club-asuncion",
+      "mbigua-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints only the ten Nacional matches and a P-W-D-L-Pts table without goals. Nacional 6-3-1 equals its rows (with the awarded 0-2 win and the unscored draw v Mbigua); the other five rows cannot be reproduced from the rows, and no GF-GA is printed for any club.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1909"
+    ]
+  },
+  {
+    "season": "1910",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "libertad-asuncion",
+      "atlantida-sport-club-asuncion",
+      "nacional-asuncion",
+      "olimpia-asuncion",
+      "mbigua-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "No results (except the playoff), points or table numbers printed; positions 3-6 are only the listing order.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1910"
+    ]
+  },
+  {
+    "season": "1911",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "atlantida-sport-club-asuncion",
+      "sol-de-america-asuncion",
+      "guarani-asuncion",
+      "olimpia-asuncion",
+      "libertad-asuncion"
+    ],
+    "reason": "RSSSF prints only the Nacional rows; Nacional 9-6-3-0 28-16 15 equals them exactly. The other five rows give played and points (Libertad also 0-1-8) and cannot be reproduced from rows. Libertad: es Wikipedia says it withdrew/disaffiliated during the season, RSSSF prints it relegated with 1 point.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1911"
+    ]
+  },
+  {
+    "season": "1912",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "olimpia-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "RSSSF prints no match results; the table has played and points, W-D-L for Olimpia only (4-1-1, 9). Nacional did not appear for the final match v Olimpia; Presidente Hayes lost several matches by walkover.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1912"
+    ]
+  },
+  {
+    "season": "1913",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "cerro-porteno",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "olimpia-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints six main-tournament rows only (two walkovers without score); the table gives played and points, W-D-L for Cerro Porteno only (7-1-0). Conflicts kept, none decided: Cerro Porteno 15 points (RSSSF) v 13 (es Wikipedia); Guarani 3 (RSSSF, total noted as missing and computed) v 4; Cerro Porteno v Olimpia 2-2 v 3-1 reported elsewhere.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913"
+    ]
+  },
+  {
+    "season": "1914",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "olimpia-asuncion",
+      "cerro-porteno",
+      "river-plate-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints position and points only, plus 33 league rows many without a score (walkovers, \"drw\", abandoned, not played, awarded, annulled), so no table column can be reproduced. The tie playoff is not confirmed by contemporary newspapers (RSSSF).",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1914"
+    ]
+  },
+  {
+    "season": "1915",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "cerro-porteno",
+      "olimpia-asuncion",
+      "guarani-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "river-plate-asuncion"
+    ],
+    "reason": "RSSSF prints played and points only; 14 league rows are known (one \"lt\", one abandoned), so no W-D-L or goals can be reproduced. Conflict kept: playoff replay 7-3 after extra time, 3-3 after 90 (RSSSF) v 7-4 with 3-0 in extra time (es Wikipedia).",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1916",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "san-lorenzo-de-almagro",
+      "club-atletico-tigre",
+      "quilmes-cricket-club"
+    ],
+    "reason": "AFA 1916. Tigre v Quilmes (22 October) and San Lorenzo v Quilmes (29 October) are printed wp-lp (Quilmes withdrew) and are awards without a score, kept as rows without goals, so the computed games and W of Tigre and San Lorenzo and the games and L of Quilmes lack them; with them added every club equals the printed 21 games and W-D-L. GF/GA of the scored rows equal the printed table for all 22 clubs.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg16.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1918",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-defensores-de-belgrano",
+      "argentino-de-quilmes"
+    ],
+    "reason": "AFA 1918. Defensores de Belgrano v Argentino de Quilmes (17 November) is printed wp-lp (Argentino de Quilmes withdrew), an award without a score kept as a row without goals, so the computed games and W of Defensores de Belgrano and the games and L of Argentino de Quilmes lack it; with it added both equal the printed 19 games and W-D-L. Boca Juniors 1-3 Independiente (suspended at 85, not continued) and Boca Juniors 3-0 Argentino de Quilmes (suspended at 73, not continued) keep their printed scores, which the printed table counts.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg18.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantes-la-plata",
+      "porteno-athletic-club"
+    ],
+    "reason": "AFA 1919, restarted championship (table of 20 January 1920). Estudiantes de La Plata v Porteno (30 November) is printed lp:wp (Estudiantes de La Plata lost the points; a friendly 0-0 was played): an award without a score, a row without goals, so the computed games and L of Estudiantes de La Plata and the games and W of Porteno lack it; with it added both equal the printed table. The matches of the annulled first stage are rows without goals (printed score in the note); the interim table of RSSSF equals those scores for all 19 clubs. The 13 clubs expelled or disaffiliated have no row in the final table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "velez-sarsfield",
+      "river-plate-buenos-aires",
+      "club-atletico-defensores-de-belgrano",
+      "platense",
+      "sportivo-barracas",
+      "club-atletico-san-isidro",
+      "atletico-estudiantes-buenos-aires",
+      "club-atletico-tigre"
+    ],
+    "reason": "Asociacion Amateurs 1919. Awards without a score, rows without goals: Velez Sarsfield wp-lp Sportivo Barracas (3 January 1920), Atletico Estudiantes lp-wp Defensores de Belgrano (16 November), San Isidro lp-wp River Plate (awarded 29 December), so the computed games and W-L of those clubs lack them; with them added the games and W-D-L equal the printed table. Two points of disagreement inside the source: (1) River Plate 1:1 Tigre (26 October) is annulled and replayed on 7 December; the replay score is not printed in the match list and the printed table only adds up if the replay ended 1-1 (River Plate and Tigre each one draw, one goal for and against), so the replay is staged as 1-1 with that said in its note; (2) Platense 1:0 San Isidro (abandoned in 20 minutes, San Isidro did not show up for the remaining 70) is printed with its score, but the printed table counts the win without the goal (Platense GF 22, San Isidro GA 27; the rows give 23 and 28); the printed score is kept as the rows and the difference recorded, not decided. Abandoned matches whose resolved score stood keep their goals. PM: the 7 Dec River Plate v Tigre replay has no printed score; staged without goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "banfield-athletic-club",
+      "club-atletico-huracan",
+      "porteno-athletic-club",
+      "club-atletico-del-plata",
+      "sportivo-barracas",
+      "nueva-chicago",
+      "sportivo-del-norte",
+      "estudiantes-la-plata",
+      "sportivo-palermo-buenos-aires",
+      "club-atletico-lanus",
+      "hispano-argentino",
+      "palermo-buenos-aires"
+    ],
+    "reason": "AFA Copa Campeonato 1920. Lanus, Sportivo Almagro and Palermo left the AFA and their unplayed matches were decided by point awarding; forfeits by Nueva Chicago, Estudiantes LP and Porteno were also awards. All awards are rows without goals (wp-lp / lp-wp as printed), so the computed games, W and L of most clubs lack them; with them added the games and W-D-L of every club equal the printed 24 games and W-D-L. Three rows printed lp-lp (both clubs lost the points: Palermo v Lanus, Palermo v Sportivo Almagro, Sportivo Almagro v Lanus) count as a game and a loss for both clubs in the printed table (Lanus, Sportivo Almagro and Palermo each reach their printed 24 games and 14, 17 and 19 losses only with them). GF/GA of the scored rows equal the printed table for all 13 clubs. Single source read: RSSSF; the page was read through a summarising fetch tool and every club was re-added against the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-atlanta",
+      "gimnasia-y-esgrima-la-plata",
+      "velez-sarsfield",
+      "platense",
+      "club-atletico-independiente",
+      "club-atletico-san-isidro",
+      "quilmes-cricket-club",
+      "estudiantil-porteno",
+      "ferro-carril-oeste",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-tigre",
+      "sportivo-buenos-aires",
+      "hispano-argentino",
+      "club-atletico-lanus",
+      "estudiantes-c-buenos-aires"
+    ],
+    "reason": "Asociacion Amateur 1920. Awards without a score, rows without goals: Tigre lp-wp Lanus (11 November), Atlanta wp-lp Sportivo Almagro (8 December), Velez Sarsfield wp-lp Tigre (26 December), San Isidro lp-wp Defensores de Belgrano and Sportivo Buenos Aires lp-wp Independiente (2 January 1921), Gimnasia y Esgrima LP wp-lp Sportivo Buenos Aires and Ferro Carril Oeste wp-lp Platense (19 December), and five more printed after the last round without a date (Estudiantil Porteno lp-wp Defensores de Belgrano, Lanus wp-lp Estudiantes (C), Quilmes wp-lp Sportivo Buenos Aires, Sportivo Almagro wp-lp Platense and Sportivo Buenos Aires), so the computed games, W and L of the clubs involved lack them; with them added the games and W-D-L equal the printed table. Tigre 2-0 Barracas Central (19 July) was abandoned at 60 minutes and keeps its printed score, which the table counts. Joint positions (4th, 11th) are as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1916",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "club-athletico-ypiranga-sao-paulo",
+      "mackenzie-college-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo",
+      "palestra-italia-sao-paulo"
+    ],
+    "reason": "RSSSF and pt Wikipedia print the same 43 rows. pt Wikipedia table equals the rows except Paulistano GF 39 (rows and RSSSF 40). RSSSF table gives Ypiranga, Mackenzie, Palmeiras and Palestra Italia 12 games (Ypiranga 6-1-5 GF 19 GA 19, Mackenzie 6-1-5 27-23, Palmeiras 4-0-8 20-28, Palestra 2-2-8 16-26) while the rows give 13 each (the 29 Oct Ypiranga 5-3 Mackenzie and 3 Dec Palmeiras 1-4 Palestra are in both match lists, unmarked); the table staged is pt Wikipedia. RSSSF also prints the note that a Santos-Sao Bento match was cancelled; only one is listed and both tables count it.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1917",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "santos-futebol-clube",
+      "mackenzie-college-sao-paulo",
+      "associacao-atletica-sao-bento-sao-paulo"
+    ],
+    "reason": "The 25 Nov Sao Bento-Santos match is printed \"O x W\" with no score. pt Wikipedia table (staged) gives Santos 19 points 8-3-5 and Mackenzie 6 points 1-4-11, equal to the rows with the match as a Santos win; RSSSF prints Santos 18 points 8-2-6 and Mackenzie 5 points 1-3-12 (neither equals the rows). Sao Bento 3-3-10 in both. No page explains the walkover.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1917",
+      "http://www.rsssfbrasil.com/tablessz/sp1917.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1918",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "sport-club-corinthians-paulista",
+      "athletica-das-palmeiras-sao-paulo",
+      "santos-futebol-clube",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "minas-gerais-sao-paulo",
+      "internacional-sao-paulo",
+      "palestra-italia-sao-paulo"
+    ],
+    "reason": "RSSSF and pt Wikipedia print the same 67 rows. pt Wikipedia table (staged) counts all 67 rows incl. Palestra Italia (abandoned in the 6th round) and equals the rows for every club. RSSSF table leaves Palestra Italia out and differs: Paulistano 15 games GA 11, Corinthians 15 games 57-15, Palmeiras 9-2-4 33-24, Santos G printed 16 (W-D-L sum 13), Sao Bento 12 games 39-34, Minas Gerais GA 48, Internacional 16-64.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1918",
+      "http://www.rsssfbrasil.com/tablessz/sp1918.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "minas-gerais-sao-paulo",
+      "santos-futebol-clube",
+      "mackenzie-college-sao-paulo"
+    ],
+    "reason": "The 30 Nov Minas Gerais-Santos match is printed \"0 x WO\" with the marker on the Santos side and no explanation (pt Wikipedia as read says a walkover for Santos). Both tables (RSSSF and pt Wikipedia, identical) equal the rows only when the match is counted as a Minas Gerais win (Minas 4-2-9, Santos 6-1-11); the row has no goals and the note says so. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: mackenzie-college-sao-paulo.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919",
+      "http://www.rsssfbrasil.com/tablessz/sp1919.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "clube-athletico-paulistano"
+    ],
+    "reason": "The printed table has Palestra Italia GF 55 GA 9 and Paulistano GF 63 GA 21; the 16 league rows give 53-8 and 62-19, the difference is exactly the 19 Dec play-off (Palestra 2-1 Paulistano). The table counts the play-off goals but not its result in W-D-L (both 12-2-2, 26 points). The play-off stays in the _playoff file.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1920",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "villa-isabel-rio",
+      "sao-cristovao-rio",
+      "bangu-athletic-club"
+    ],
+    "reason": "RSSSF notes that the 23 May Villa Isabel 2-3 Sao Cristovao match (concluded 9 Jan 1921) was later awarded to Villa Isabel because Sao Cristovao fielded an ineligible player (Jose Higino Barreiros); the printed table (Villa Isabel 4-1-13, Sao Cristovao 8-1-9) counts the played 3-2 win for Sao Cristovao, equal to the rows. The row keeps the printed score. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: bangu-athletic-club.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1920.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1916",
+    "competition": "campeonato-paulista",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "minas-gerais-sao-paulo",
+      "paysandu-sao-paulo",
+      "vicentino-sao-paulo",
+      "ruggerone-sao-paulo"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: sport-club-corinthians-paulista, minas-gerais-sao-paulo, paysandu-sao-paulo, vicentino-sao-paulo, ruggerone-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1917",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "clube-de-regatas-do-flamengo",
+      "andarahy-rio",
+      "bangu-athletic-club"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: clube-de-regatas-do-flamengo, andarahy-rio, bangu-athletic-club.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1918",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "fluminense-football-club",
+      "botafogo-football-club",
+      "carioca-rio",
+      "mangueira-rio"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: fluminense-football-club, botafogo-football-club, carioca-rio, mangueira-rio.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1919",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "clube-de-regatas-do-flamengo",
+      "bangu-athletic-club",
+      "andarahy-rio"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: clube-de-regatas-do-flamengo, bangu-athletic-club, andarahy-rio.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "season": "1913",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "jorge-chavez-lima",
+      "lima-cricket-and-football-club",
+      "alianza-lima",
+      "association-fbc-lima",
+      "atletico-grau-no-1-lima",
+      "sport-jose-galvez-lima",
+      "sport-inca-lima",
+      "union-miraflores-lima"
+    ],
+    "reason": "RSSSF prints eight clubs in order (Jorge Chavez 1, Lima Cricket, Sport Alianza, Association FBC, Atletico Grau, Jose Galvez, Sport Inca, Union Miraflores); es Wikipedia prints seven clubs, each with 12 played, without Jose Galvez (Sport Inca 6th, Union Miraflores 7th). Positions 1-5 agree; Jose Galvez, Sport Inca and Union Miraflores differ. Neither page prints points, W-D-L or goals, so the table cannot be checked; the RSSSF order is staged, es Wikipedia's 12 played is not (seven clubs against eight staged).",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1913.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913"
+    ]
+  },
+  {
+    "season": "1914",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "lima-cricket-and-football-club",
+      "jorge-chavez-lima",
+      "alianza-lima",
+      "sport-inca-lima",
+      "atletico-peruano-lima",
+      "sport-jose-galvez-lima",
+      "atletico-grau-no-1-lima",
+      "sporting-fry-lima"
+    ],
+    "reason": "RSSSF prints eight clubs in order (Lima Cricket, Jorge Chavez 1, Sport Alianza, Sport Inca, Atletico Peruano, Jose Galvez, Atletico Grau, Sporting Fry). es Wikipedia prints seven clubs with points only (Lima Cricket 12, Sport Alianza 11, Jorge Chavez 1 10, Sport Inca 10, Atletico Peruano 7, Atletico Grau 3, Sporting Fry 3): Alianza 2nd and Chavez 3rd, no Jose Galvez. The points are not staged (they belong to the es Wikipedia order); no played/W-D-L/goals are printed anywhere.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1914.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914"
+    ]
+  },
+  {
+    "season": "1916",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "montevideo-wanderers-uruguay",
+      "river-plate-fc-montevideo",
+      "universal-montevideo",
+      "reformers-montevideo"
+    ],
+    "reason": "The 72 scores of the es Wikipedia results grid give exactly the es Wikipedia table; the printed RSSSF table (the staged one) differs for four clubs: Wanderers GF 13 (rows and es 14), River Plate GA 17 (rows and es 18), Universal 3-7-6 (rows and es 4-5-7), Reformers 5-2-9 (rows and es 4-4-8). Points are equal (17, 13, 13, 12). RSSSF sums to 153 goals, the rows to 154. Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1916"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1917",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 18 Penarol rows (1891.uy, 15-2-1, 33-10) equal the es Wikipedia table (15-2-1, 33-10, 32 pts); the RSSSF table (the staged one, also en Wikipedia) prints 14-2-2, 31-12, 30 pts. Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917",
+      "https://1891.uy/campeonatos/1/1917/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1917",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "montevideo-wanderers-uruguay"
+    ],
+    "reason": "Printed 19 points for 6 wins and 5 draws (2 per win and 1 per draw give 17); es Wikipedia and en Wikipedia footnote it \"2 bonus points?\". Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1919",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "universal-montevideo"
+    ],
+    "reason": "The 6 Jul Universal-Penarol match was awarded to Penarol (Universal left the field at 0-0, printed on 1891.uy and es Wikipedia). RSSSF (the staged table) prints Penarol 11-4-3, 26 pts and Universal 13-3-2, 29 pts, the es Wikipedia table 12-3-3, 27 pts and 13-2-3, 28 pts; the Penarol rows (17 scored, 11-3-3, 27-6, plus the awarded match) equal es Wikipedia. Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919",
+      "https://1891.uy/campeonatos/1/1919/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1920",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 21 scored Penarol rows (1891.uy) give GF 47, GA 6 and 16-4-1 plus the walkover match (winner not named in the note); es Wikipedia prints 17-4-1, 47-6, 38 pts, the RSSSF table (the staged one) GF 45. Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920",
+      "https://1891.uy/campeonatos/1/1920/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-del-plata",
+      "nueva-chicago",
+      "club-el-porvenir",
+      "sportivo-del-norte",
+      "estudiantes-la-plata",
+      "porteno-athletic-club"
+    ],
+    "reason": "AAF Copa Campeonato 1921. The printed match list gives Del Plata 0-0 Nueva Chicago (round 1, 3 April) and Nueva Chicago 1-1 Del Plata (round 11); with both rows the computed row of each club has one game and one draw more (19 games, 4 and 8 draws, 20 points) than the printed table (18 games, 3 and 7 draws, 19 points); goals agree. Which row the table leaves out is not printed; both stay as rows with their printed score. Platense (7 annulled rows without goals, the association did not count them) is not in the table. Sportivo del Norte v Del Plata (9 June, suspended at 65) is a row without goals, continued on 25 December (that match is the 25 December row 1-2); the table adds up. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-el-porvenir, sportivo-del-norte, estudiantes-la-plata, porteno-athletic-club.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "quilmes-cricket-club",
+      "club-atletico-defensores-de-belgrano",
+      "san-lorenzo-de-almagro",
+      "banfield-athletic-club",
+      "barracas-central",
+      "estudiantil-porteno"
+    ],
+    "reason": "Asociacion Amateurs 1921. Round 44 prints both Independiente 3-0 Quilmes (11 December) and Independiente wp-lp Quilmes [Quilmes withdrew] (award, no score). Both are rows; with both, Independiente has 39 games, 23 wins, 65 GF, 55 points and Quilmes 39 games, 22 losses, 68 GA against the printed 38 games, 22 wins, 62 GF, 53 points and 21 losses, 65 GA: the printed table does not count the 3-0 row. Not decided which of the two rows is the played match. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-atletico-defensores-de-belgrano, san-lorenzo-de-almagro, banfield-athletic-club, barracas-central, estudiantil-porteno.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-atlanta",
+      "ferro-carril-oeste"
+    ],
+    "reason": "Asociacion Amateurs 1921. The printed table has Ferro Carril Oeste GF 22 and Atlanta GA 44; the match list rows sum to GF 21 and GA 43 (Atlanta 2-0 Ferro Carril Oeste on 24 July is the only match of the pair with a goal for Ferro in the table). Either the printed score or the table has a goal wrong; the row keeps the printed score, not taken from the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-huracan",
+      "club-atletico-alvear",
+      "club-atletico-del-plata",
+      "club-progresista",
+      "nueva-chicago",
+      "sportivo-del-norte",
+      "sportivo-barracas"
+    ],
+    "reason": "AAF Copa Campeonato 1922. Two suspended matches decided on points are rows without goals: Huracan 1-1 Alvear (8 December, suspended at 74, Huracan won points) and Del Plata 1-0 Progresista (8 October, suspended at 79, continued on 14 January 1923 and then Del Plata wp-lp Progresista, Progresista withdrew). The printed table counts their goals in addition to the awards (Huracan GF 37 GA 8 against 36 and 7 computed, Alvear GF 30 GA 17 against 29 and 16, Del Plata GF 27 against 26, Progresista GA 32 against 31); games, W-D-L and points all equal the rows. The printed scores are not taken into the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: nueva-chicago, sportivo-del-norte, sportivo-barracas.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ]
+  },
+  {
+    "season": "1904-05",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "cf-pachuca",
+      "british-club-mexico-city",
+      "reforma-athletic-club-mexico-city",
+      "san-pedro-golf-club",
+      "puebla-athletic-club"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. cf-pachuca: computed P7 5-1-1 9-3 vs printed P8 5-2-1 9-3; british-club-mexico-city: computed P7 5-0-2 14-9 vs printed P8 6-0-2 14-9; reforma-athletic-club-mexico-city: computed P7 3-2-2 14-9 vs printed P8 4-2-2 14-9; san-pedro-golf-club: computed P6 1-1-4 8-13 vs printed P8 2-2-4 8-13; puebla-athletic-club: computed P5 0-0-5 0-11 vs printed P8 0-0-8 0-11.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1905.html"
+    ]
+  },
+  {
+    "season": "1905-06",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "mexico-country-club",
+      "cf-pachuca",
+      "puebla-athletic-club"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. mexico-country-club: computed P7 4-1-2 8-3 vs printed P8 4-2-2 7-3; cf-pachuca: computed P7 2-3-2 6-5 vs printed P8 3-4-1 6-4; puebla-athletic-club: computed P6 0-1-5 1-20 vs printed P8 0-1-7 1-20.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1906.html"
+    ]
+  },
+  {
+    "season": "1906-07",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "british-club-mexico-city",
+      "mexico-country-club",
+      "cf-pachuca"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. british-club-mexico-city: computed P7 4-1-2 8-10 vs printed P8 5-1-2 8-10; mexico-country-club: computed P7 2-2-3 8-11 vs printed P8 3-2-3 8-11; cf-pachuca: computed P6 0-1-5 0-9 vs printed P8 0-1-7 0-9.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1907.html"
+    ]
+  },
+  {
+    "season": "1908-09",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "cf-pachuca"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. cf-pachuca: computed P4 2-1-1 8-5 vs printed P4 2-2-1 8-5.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1909.html"
+    ]
+  },
+  {
+    "season": "1909-10",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "popo-fc-mexico-city",
+      "british-club-mexico-city"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. popo-fc-mexico-city: computed P5 2-1-2 11-15 vs printed P6 3-1-2 11-15; british-club-mexico-city: computed P5 1-2-2 8-10 vs printed P6 1-2-3 8-10.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1910.html"
+    ]
+  },
+  {
+    "season": "1911-12",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "reforma-athletic-club-mexico-city",
+      "cf-pachuca",
+      "club-mexico-city-1910"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. reforma-athletic-club-mexico-city: computed P2 2-0-0 7-1 vs printed P4 3-0-1 7-1; cf-pachuca: computed P2 1-0-1 2-6 vs printed P4 3-0-1 2-6; club-mexico-city-1910: computed P2 0-0-2 0-2 vs printed P4 0-0-4 0-2.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1912.html"
+    ]
+  },
+  {
+    "season": "1913-14",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "real-club-espana-mexico-city",
+      "rovers-fc-mexico-city",
+      "club-mexico-city-1910",
+      "cf-pachuca",
+      "lamicale-francaise-mexico-city"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. real-club-espana-mexico-city: computed P9 6-2-1 13-6 vs printed P10 7-2-1 13-6; rovers-fc-mexico-city: computed P9 6-1-2 18-9 vs printed P10 6-1-3 18-9; club-mexico-city-1910: computed P8 3-1-4 11-11 vs printed P10 4-1-5 12-12; cf-pachuca: computed P6 1-2-3 5-9 vs printed P10 3-2-5 6-10; lamicale-francaise-mexico-city: computed P8 0-4-4 9-16 vs printed P10 1-4-5 9-16.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1914.html"
+    ]
+  },
+  {
+    "season": "1917-18",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "cf-pachuca",
+      "deportivo-espanol-mexico-city",
+      "junior-club-mexico-city"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. cf-pachuca: computed P7 5-1-1 13-6 vs printed P8 6-1-1 14-6; deportivo-espanol-mexico-city: computed P7 2-3-2 7-6 vs printed P8 3-3-2 7-6; junior-club-mexico-city: computed P6 3-1-2 6-8 vs printed P8 3-1-4 6-9.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1918.html"
+    ]
+  },
+  {
+    "season": "1918-19",
+    "competition": "liga-mexicana-de-football-amateur-association",
+    "kind": "conflict",
+    "clubs": [
+      "tigres-fc-mexico-city",
+      "germania-fv-mexico-city",
+      "cf-pachuca",
+      "deportivo-espanol-mexico-city"
+    ],
+    "reason": "The scored rows do not reproduce the printed table for these clubs, because matches are staged without goals (awards, walkovers, annulled, unknown or unplayed results) or the printed table disagrees with the printed results. tigres-fc-mexico-city: computed P8 3-3-2 5-6 vs printed P12 5-5-2 9-7; germania-fv-mexico-city: computed P9 2-2-5 7-18 vs printed P12 3-3-6 9-19; cf-pachuca: computed P8 2-1-5 4-12 vs printed P12 4-1-7 5-14; deportivo-espanol-mexico-city: computed P7 1-1-5 4-21 vs printed P10 1-2-7 4-24.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1919.html"
+    ]
+  },
+  {
+    "season": "1921",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 22 counted Penarol rows (1891.uy) equal the printed table W-D-L (18-3-1, 39 pts) but give GF 55 and GA 11 against the printed 56 and 12 (RSSSF and es Wikipedia agree). Two void rows without goals (15 May and 14 Aug v Universal, printed 1-1 and 1-2) are not in the 22; the 15 May row is ambiguous on the page (its note speaks of an annulled preliminary match). Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1921",
+      "https://1891.uy/campeonatos/1/1921/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1922",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "Penarol and Central were expelled after the 16th round (RSSSF note) yet the table prints 22 matches for both. The 16 Penarol rows (1891.uy, 12-3-1, GF 36, GA 7) equal the printed W, D, GF and GA; the printed L 7 and 22 played include the six matches after the expulsion, which no page read prints a score for (no rows). Central has no rows at all.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1922",
+      "https://1891.uy/campeonatos/1/1922/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1923",
+    "competition": "uruguayan-fuf-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 31 Penarol rows (1891.uy) give 27-2-2, GF 99, GA 10 (57 pts would need 28-1-2); the printed RSSSF table has 28-1-2, 100-10, 57 pts. The 23 Dec 1923 match v Charley was suspended at 83 min at 0-0 after a protested goal (1891.uy prints 0-0, then a final 7 minutes without goals played later, note cut off); the printed table counts it as a Penarol win with one more goal. The row is kept at the printed 0-0, the credited side not decided here.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1924",
+    "competition": "uruguayan-fuf-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 32 counted Penarol rows (1891.uy) give 26-5-1, GF 82, GA 13 (57 pts); the printed RSSSF table has 25-6-1, 80-14, 56 pts (RSSSF prints 648 goals, the GF column; its GA column sums to 638). The annulled 4 May 1924 match v Uruguayo (printed 0-0 in the note) was replayed on 7 Jun 1925 (2-0). Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "barracas-central",
+      "club-atletico-atlanta",
+      "estudiantes-buenos-aires",
+      "quilmes-cricket-club",
+      "san-lorenzo-de-almagro",
+      "club-atletico-independiente",
+      "platense",
+      "club-atletico-lanus",
+      "palermo-buenos-aires",
+      "sportivo-buenos-aires",
+      "velez-sarsfield",
+      "club-atletico-defensores-de-belgrano",
+      "racing-club-avellaneda",
+      "club-atletico-tigre",
+      "river-plate-buenos-aires",
+      "estudiantil-porteno",
+      "ferro-carril-oeste",
+      "hispano-argentino",
+      "gimnasia-y-esgrima-la-plata",
+      "club-atletico-san-isidro"
+    ],
+    "reason": "Asociacion Amateurs 1922. (1) River Plate and San Lorenzo: the printed table gives each one game more than the rows (40, not 39): River Plate 25-11-4 GF 58 GA 18, San Lorenzo 24-12-4 GF 65 GA 25. The round 37 note says San Lorenzo 0-1 River Plate, suspended at 42 on 24 December 1922, was \"continued on May 13\" 1923, but no match of that date or result between the two is printed in the round lists (the match of 6 May is the replay of the round 42 match). The continuation is a row on 1923-05-13 with blank goals; its score is not printed and is not taken from the table. (2) Atlanta and Barracas Central: Barracas Central 1-1 Atlanta (11 June, suspended at 74, Barracas Central won points) is a row without goals; the printed table counts its goals in addition to the award (Atlanta GF 43 GA 41 against 42 and 40, Barracas Central GF 36 GA 54 against 35 and 53). Games, W-D-L and points of both equal the rows. The printed score is not taken into the row. Also listed: clubs whose awarded, withdrawn or continued rows (no goals) the computed table lacks.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-independiente",
+      "barracas-central",
+      "ferro-carril-oeste",
+      "platense",
+      "club-atletico-lanus",
+      "club-atletico-tigre",
+      "banfield-athletic-club",
+      "club-atletico-atlanta",
+      "gimnasia-y-esgrima-la-plata",
+      "san-lorenzo-de-almagro",
+      "quilmes-cricket-club",
+      "hispano-argentino",
+      "argentino-del-sud",
+      "sportivo-buenos-aires"
+    ],
+    "reason": "Asociacion Amateurs 1923. The printed table equals the rows for all 21 clubs (games, W-D-L, GF, GA, points), with awards (wp-lp, lp-wp) counted as a win and a loss without goals. Rows without goals: awards for forfeits and abandoned or suspended matches decided on points (Banfield v Platense, Independiente v Defensores de Belgrano, Independiente v River Plate, Barracas Central v Independiente, Ferro Carril Oeste v Platense, Atlanta v Barracas Central, Gimnasia y Esgrima v San Lorenzo, Platense v Quilmes, Tigre v Sportivo Almagro, Argentino del Sud v Platense, Gimnasia y Esgrima v Tigre, Sportivo Buenos Aires v Atlanta, Ferro Carril Oeste v Argentino del Sud) and the first part of two suspended matches that were continued (River Plate v Defensores de Belgrano, printed 2:0 at suspension on 12 August, continued 30 December; Lanus v Tigre, printed 0:2 at suspension on 23 December, continued 13 January 1924; the continuation is the later row). The printed scores of the awarded matches (e.g. 1:1, 2:1, 0:0) stay in the notes and are not taken into the rows. Vélez Sarsfield v Defensores de Belgrano (13 January 1924, 1-0) replaces a 0-0 match played on 18 November that RSSSF says was a friendly; Ferro Carril Oeste v Platense was played as a 1-0 friendly and Platense later forfeited. The clubs listed are those whose rows without goals the computed table cannot show as goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "sportivo-barracas",
+      "club-atletico-huracan",
+      "boca-alumni",
+      "sportivo-dock-sud",
+      "estudiantes-la-plata",
+      "sportivo-villa-urquiza",
+      "boca-juniors",
+      "palermo-buenos-aires",
+      "club-atletico-del-plata"
+    ],
+    "reason": "AAF Copa Campeonato 1923. The printed table equals the rows for 22 of 23 clubs. Boca Alumni: the printed row has 6 W, 6 D, 19 L, GF 32, GA 63, 18 points; the rows give 6 W, 5 D, 20 L, GF 31, GA 62, 17 points, because Palermo wp-lp Boca Alumni (18 November, printed note: the match ended 1-1 and Palermo was awarded the points after a player was seriously injured) is a row without goals (award to Palermo) while the table counts Boca Alumni's side of it as a 1-1 draw (Palermo's printed row agrees with the award). The printed score is not taken into the row. Also listed: clubs whose awarded, forfeited, suspended (decided on points, or continued or replayed) rows without goals the computed table lacks: Boca Alumni forfeit to Dock Sud (3 June), Del Plata awarded to Barracas (16 December), Estudiantes LP forfeit to Villa Urquiza (7 October), the first parts of Sportivo Barracas v Huracan (10 May, printed 1:0, continued 29 June, final 3-1) and Sportivo Barracas v Boca Juniors (14 October, printed 0:0, replayed 1 November). Temperley 3-2 Argentino de Banfield (16 December, \"abandoned at 70'\") keeps its printed score, which the table counts. Play-offs (Boca Juniors v Huracan, 16 March to 27 April 1924) are not staged.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "america-football-club-rio",
+      "fluminense-football-club"
+    ],
+    "reason": "The 1 Sep replay of the match annulled on 12 Aug (Fluminense-America, first played 4 Jun, printed 0-0) is printed \"0-WO\" with the marker on America (America would not play the match it thought unjustly annulled); the row has no goals and the page does not state the credited side. The printed table counts it as a Fluminense win and an America loss (America 12-9-0-3, Fluminense 12-7-2-3); the computed table without it has 11 played for both.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1922.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "vasco-da-gama",
+      "andarahy-rio",
+      "sao-cristovao-rio",
+      "botafogo-football-club"
+    ],
+    "reason": "Two matches were awarded by the League because Andarahy fielded an irregular player (15 Apr Vasco-Andarahy printed 1-1, awarded to Vasco; 22 Apr Andarahy-Sao Cristovao printed 0-0, awarded to Sao Cristovao); the rows have no goals and the printed table counts the awards as wins and the printed goals (Vasco GF 32 GA 19 include the 1-1). The 26 Aug Andarahy 0-WO Botafogo (Botafogo did not appear) has no goals and the table counts a win for Andarahy and a loss for Botafogo. The 29 Apr Andarahy-America 0-0 (award reversed on appeal) and the 22 Jul Andarahy-Fluminense 2-2 (award not confirmed) keep their scores and equal the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1923.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "campeonato-carioca",
+    "clubs": [
+      "carioca-rio",
+      "villa-isabel-rio"
+    ],
+    "reason": "The 2 Nov Carioca 0-WO Villa Isabel (marker on Villa Isabel) has no goals and no explanation; the printed LMDT Serie A table counts it as a Carioca win (4-4-6) and a Villa Isabel loss (7-2-5), which the computed table (without the row) lacks.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "botafogo-football-club",
+      "bangu-athletic-club"
+    ],
+    "reason": "Two walkovers are printed with the marker on the side that did not play: 1 Nov Fluminense 0-WO America (America did not play because of the death of its president) and 20 Dec Botafogo 0-WO Bangu (no note). The rows have no goals; the printed table counts wins for Fluminense and Botafogo and losses for America and Bangu.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "club-athletico-ypiranga-sao-paulo",
+      "internacional-sao-paulo"
+    ],
+    "reason": "The printed table (RSSSF and pt Wikipedia print the same figures) has Paulistano 19-1-2 and Ypiranga 9-4-9; the 132 rows (both sources give the same match scores) give Paulistano 20-1-1 and Ypiranga 8-4-10 with goals equal to the table; the points printed (39 and 22) follow the table. One win and loss are swapped between the two clubs in the table; not decided. RSSSF also prints SC Internacional 8 points (10 by pt Wikipedia and by W-D-L). PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: internacional-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1921.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1923",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "palestra-italia-sao-paulo",
+      "esporte-clube-sirio",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "germania-sao-paulo",
+      "portuguesa-sao-paulo"
+    ],
+    "reason": "Paulistano abandoned after 8 matches and the printed table drops it; the rows keep those matches void. The RSSSF table differs from the rows in goals: Palestra Italia GF 44 GA 22 (rows 41-19; the difference equals the goals of the void 3-3 with Paulistano), Sao Bento GA 33 (30), Portuguesa GF 25 GA 25 (24-21), Sirio GA 20 (18), Germania GF 27 (28); pt Wikipedia prints the rows figures. The 16 Sep Palestra Italia 0 x WO Corinthians (printed note \"awarded 0-1\") has no goals; RSSSF counts a Corinthians win (14-1-2, GF 53), pt Wikipedia 13-2-2.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "associacao-atletica-sao-bento-sao-paulo",
+      "santos-futebol-clube",
+      "portuguesa-sao-paulo",
+      "germania-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo"
+    ],
+    "reason": "Two walkovers (4 Jan 1925 Sao Bento 0 x WO Portuguesa, 11 Jan Santos 0 x WO Portuguesa, marker on Portuguesa, no explanation) have no goals; the printed table counts a win for Sao Bento and for Santos and two losses for Portuguesa. The printed table also differs from the 25 May list row Germania 2-1 AA das Palmeiras: Germania 2-1-7 GF 16 GA 21 and Palmeiras 5-0-5 GF 22 GA 27 as if the match had gone to Palmeiras; the row keeps the printed list score. Palestra Italia abandoned on 3 May (two void rows), not in the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "germania-sao-paulo",
+      "palestra-italia-sao-paulo"
+    ],
+    "reason": "The 7 Jun Palestra Italia 1-1 Germania row is a draw; the printed table counts it as a Germania win and a Palestra Italia loss (Germania 3-0-7, Palestra 5-1-4; rows 2-1-7 and 5-2-3), goals equal. AA das Palmeiras abandoned and the table cancels its matches (7 void rows).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "sportivo-barracas",
+      "club-progresista",
+      "club-atletico-huracan",
+      "nueva-chicago",
+      "argentinos-juniors",
+      "club-el-porvenir",
+      "platense-ii-buenos-aires"
+    ],
+    "reason": "AAF Copa Campeonato 1924. The printed table equals the rows for 20 of 22 clubs. Sportivo Barracas: the table has GA 27, the rows 26; Progresista: the table has GF 23, the rows 21 (W-D-L and points agree); the printed pages give no match or score that explains these goals, and no score is taken from a table. Also listed: clubs with rows without goals (awards and matches decided on points, which count as a win and a loss): Platense II lp-wp Huracan (round 5), Argentinos Juniors lp-wp Sportivo Barracas (round 22, Argentinos Juniors withdrew), El Porvenir wp-lp Platense II (round 27, Platense II withdrew) and Nueva Chicago v Huracan (21 December, suspended at 30 minutes, Nueva Chicago won the points; printed 0-0 not taken). Three matches suspended and not continued keep their printed scores (Argentino de Banfield 2-0 Nueva Chicago at 60, Sportivo Dock Sud 1-1 Sportivo del Norte at 82, Sportivo del Norte 0-2 San Fernando at 78). Five matches were never disputed (All Boys-Boca Juniors, Alvear-Huracan, Huracan-Porteno, Progresista-Boca Juniors, Huracan-Sportsman): no rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "argentino-del-sud",
+      "estudiantil-porteno",
+      "club-atletico-atlanta",
+      "ferro-carril-oeste",
+      "banfield-athletic-club",
+      "sportivo-buenos-aires",
+      "platense",
+      "barracas-central",
+      "velez-sarsfield"
+    ],
+    "reason": "Asociacion Amateurs 1924. The printed table equals the rows for 19 of 24 clubs. Independiente, Argentino del Sud and Estudiantil Porteno: the table counts the goals of the two matches suspended and decided on points (Independiente v Argentino del Sud, printed 1-1 at 74 minutes, Independiente won the points; Argentino del Sud v Estudiantil Porteno, printed 1-1 at 70 minutes, Estudiantil Porteno won the points), the rows hold them as awards without goals (Independiente GF 48 GA 10 against 47 and 9; Estudiantil Porteno 17 and 38 against 16 and 37; Argentino del Sud 25 and 37 against 23 and 35); Argentino del Sud's 12 points are 14 minus the printed 2-point deduction. Atlanta: the table has GF 24, the rows 23, and Ferro Carril Oeste: the table has GA 43, the rows 42 (W-D-L and points agree); no printed match explains the goal and no score is taken from a table. Also listed: Banfield wp-lp Argentino del Sud (19 October, Argentino del Sud withdrew), a row without goals; matches suspended and continued are a row without goals plus the later row (Sportivo Buenos Aires v Velez Sarsfield, printed 0-0 at 1 minute on 13 July, continued 9 November; Platense v Barracas Central, printed 0-0 at 20 minutes on 14 September, continued 26 October). Matches suspended and not continued keep the printed score (Tigre 2-1 Racing Club at 84, Quilmes 1-1 Atlanta at 75, Banfield 2-2 Quilmes at 87, Estudiantes LP 0-1 Sportivo Buenos Aires at 55, River Plate 3-0 Sportivo Buenos Aires at 82).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "velez-sarsfield",
+      "club-atletico-lanus",
+      "gimnasia-y-esgrima-la-plata",
+      "estudiantil-porteno",
+      "sportivo-buenos-aires",
+      "club-atletico-san-isidro",
+      "hispano-argentino",
+      "argentino-del-sud",
+      "banfield-athletic-club",
+      "club-atletico-atlanta",
+      "barracas-central",
+      "club-atletico-tigre",
+      "ferro-carril-oeste",
+      "quilmes-cricket-club"
+    ],
+    "reason": "Asociacion Amateurs 1925. The printed table equals the rows for 21 of 25 clubs. Independiente and Velez Sarsfield: the table counts the goals of Independiente v Velez Sarsfield (25 October, printed 1-1, suspended at 78 minutes, Velez Sarsfield won the points), the rows hold it as an award without goals (Independiente GF 30 GA 18 against 29 and 17; Velez Sarsfield GF 19 GA 30 against 18 and 29). Lanus and Gimnasia y Esgrima LP: the table counts the printed 1-2 of Lanus v Gimnasia y Esgrima LP (21 June, 'Later Lanus won points'; award to Lanus, row without goals; Lanus GF 22 GA 21 against 21 and 19, Gimnasia y Esgrima GF 21 GA 25 against 19 and 24). Also listed: awards (withdrawals) as rows without goals: Sportivo Buenos Aires lp-wp San Isidro, Argentino del Sud lp-wp Sportivo Almagro, Banfield wp-lp Atlanta (Atlanta withdrew), Barracas Central wp-lp San Isidro, Gimnasia y Esgrima LP wp-lp Tigre, San Isidro lp-wp Independiente, Sportivo Buenos Aires lp-wp Barracas Central; matches suspended and continued or played again are a row without goals plus the later row (Velez Sarsfield v Sportivo Almagro, printed 0-1 at 45 minutes on 14 June, continued 6 December; Ferro Carril Oeste v Quilmes, printed 0-1 at 30 minutes on 5 July, continued 29 November; Estudiantil Porteno v Sportivo Buenos Aires, printed 0-0 at 65 minutes on 16 August, played again 22 November). Matches suspended and not continued keep the printed score. Sportivo Almagro is mapped to hispano-argentino (as R-832).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html"
+    ]
+  },
+  {
+    "season": "1926",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 15 scored Peñarol rows (1891.uy) give 10-5-0, GF 27, GA 5 (GF and GA equal the printed 27-5); the printed 13-5-0, 18 played, 31 points need the three walkover rows (25 Apr v Uruguay Onward, 12 Dec v Universal, 26 Dec v Nacional, printed WO without a score) counted as wins, which the sources do not state side by side and are not decided here; the annulled 22 Aug v Nacional row (printed 2-1) is not counted. es Wikipedia prints 13-4-1 and 30 points for Peñarol. Both kept as printed (RSSSF), neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Torneo_del_Consejo_Provisorio_1926",
+      "https://1891.uy/campeonatos/1/1926/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1927",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The 36 scored Peñarol rows (1891.uy) give 20-10-6, GF 61, GA 33 against the printed 22-10-6, GF 63, GA 33 (RSSSF). Two counted matches have no goals entered: the 25 Feb 1928 walkover v Universal and the 6 Nov 1927 match v Rosarino Central (printed 3-3, suspended at 80 minutes, then 'Rosarino Central no se presentó por lo cual Peñarol ganó los puntos'); the annulled 12 Feb 1928 and 2 Nov 1927 rows are not counted. 1891.uy's own summary (21-11-6, GF 64, GA 36) and es Wikipedia (GF 64, GA 36) count the 3-3. Both kept as printed (RSSSF), neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927",
+      "https://1891.uy/campeonatos/1/1927/partidos"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1926",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "santos-futebol-clube",
+      "associacao-atletica-sao-bento-sao-paulo"
+    ],
+    "reason": "The 17 Sep Santos-AA Sao Bento row is printed \"0 x WO\" with the marker on AA Sao Bento; it has no goals and the page does not explain it. The printed table counts it as a Santos win and an AA Sao Bento loss (9 played each, Santos 5-1-3, AA Sao Bento 2-0-7); the computed table without it has 8 played for both.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1927",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "guarani-campinas",
+      "portuguesa-sao-paulo",
+      "comercial-futebol-clube-ribeirao-preto",
+      "silex-sao-paulo",
+      "comercial-sp-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo"
+    ],
+    "reason": "The page is internally inconsistent (it says \"some matches were apparently not realized\" and its first-round and final tables differ). The 21 Aug Silex-Portuguesa row is printed 1x1 \"(awarded 0x1)\": row without goals, the credited side is not decided here; the printed final table has 13 games for Portuguesa and 11 for Silex, the rows 12 and 10. Guarani printed 14-7-1-6 47-38, rows 14-8-1-5 49-38. Comercial (RP) printed 9 games 3-0-6 13-22, rows 8 games 2-0-6 12-21; the 18 Dec row is printed \"Comercial (SP) 1-3 Corinthians\" and is kept under its own id comercial-sp-sao-paulo (not decided whether it is the Ribeirao Preto club). Silex is printed Selex in this year. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-athletico-ypiranga-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1927",
+    "competition": "campeonato-paulista-laf",
+    "clubs": [
+      "paulista-jundiai",
+      "internacional-sao-paulo",
+      "atletico-santista-santos",
+      "sant-anna-sao-paulo"
+    ],
+    "reason": "Corinthians, Independencia, Taubate, Silex and Sirio abandoned the league (joined the APEA) and the printed table cancels their matches; those rows are void with the printed score in the note. 30 Oct SC Internacional 0-WO Paulista: row without goals (page does not explain); the printed table gives both 9 games (rows 8). Atletico Santista (printed 9-3-1-5 17-18, rows 9-4-1-4 18-16) and Sant'Anna (printed 9-1-1-7 8-21, rows 9-0-1-8 7-23) differ from the rows by results the page does not explain; not decided.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "america-football-club-rio",
+      "botafogo-football-club",
+      "fluminense-football-club",
+      "bangu-athletic-club",
+      "sport-club-brasil-rio"
+    ],
+    "reason": "Awards and a walkover are rows without goals: 15 Apr Bangu 2-2 Botafogo (points awarded to Botafogo, Bangu fielded an ineligible player), 30 Sep America 2-2 Botafogo (awarded to America, Botafogo fielded an ineligible player), 12 Aug Fluminense 0-WO SC Brasil (page: in Fluminense's favour). The printed table counts them (19 games each for the clubs involved); the computed table without them has 17-18. Syrio e Libanez did not play the first round (suspended); not a table difference.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1928.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "guarani-campinas",
+      "portuguesa-sao-paulo",
+      "esporte-clube-sirio"
+    ],
+    "reason": "Comercial (RP) abandoned the championship; the printed table drops it and its 5 rows are void. The rows list three Palestra Italia-Portuguesa matches (10 Jun 4-0, 29 Jul 6-3, 14 Oct 6-1) where a double round has two: the printed table gives 12 games to each club (rows 13 for both); which row is extra is not known. Guarani GF printed 28, rows 27; Sirio GA printed 44, rows 43.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928",
+    "competition": "campeonato-paulista-laf",
+    "clubs": [
+      "internacional-sao-paulo",
+      "atletico-santista-santos",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "independencia-sao-paulo",
+      "sant-anna-sao-paulo"
+    ],
+    "reason": "29 Jul SC Internacional 0-WO Independencia/Sant'Anna: row without goals, the page says it was awarded to Independencia/Sant'Anna; the printed table counts it (22 games, rows 21). On 24 Jun Independencia and Sant'Anna merged and the page prints one row Independencia (22 games); rows before the merger are kept under independencia-sao-paulo (Independencia) and sant-anna-sao-paulo (Sant'Anna), the merged side under independencia-sao-paulo. Atletico Santista (printed 10-6-6 57-31, rows 10-5-7 56-31) and AA Sao Bento (printed 9-5-8 41-40, rows 10-4-8 41-39) differ by one result the page does not explain. The 30 Dec Paulistano-SC Internacional title playoff is in the playoff file (table level on 33).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "bonsucesso-rio",
+      "sport-club-brasil-rio"
+    ],
+    "reason": "28 Jul Bonsucesso 5-1 SC Brasil was annulled (void row, printed score in the note) and the rematch on 3 Nov is printed as a Bonsucesso walkover win (row without goals, the page states Bonsucesso won it). The printed table counts it (20 games each); the computed table has 19.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1929.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929",
+    "competition": "campeonato-paulista-laf",
+    "clubs": [
+      "clube-athletico-paulistano",
+      "ponte-preta-campinas",
+      "internacional-sao-paulo",
+      "independencia-sao-paulo",
+      "atletico-santista-santos",
+      "portuguesa-santista-santos",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "athletica-das-palmeiras-sao-paulo",
+      "paulista-jundiai"
+    ],
+    "reason": "The page says the championship was interrupted before the end and the two leagues merged; clubs have 17-21 games. Three results are printed \"0 x WO\" (15 Sep AA das Palmeiras-Ponte Preta, 22 Sep Independencia-Paulista, 15 Nov AA Sao Bento-Portuguesa Santista), rows without goals, the page does not say which side is credited; the printed table appears to count them. Other differences the page does not explain: Paulistano GF 53 (rows 52), SC Internacional 18 games (rows 19), Atletico Santista 19 games GF 34 GA 28 (rows 18, 32, 25), AA das Palmeiras 17 games (rows 15), Paulista 5 wins 14 losses (rows 6, 13). One date is printed 09/06/1959 (typo for 1929, taken as 1929).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1930",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "andarahy-rio"
+    ],
+    "reason": "Andarahy GA printed 53, rows 51 (all other columns equal); no cause on the page. 9 Nov Andarahy 3-2 Flamengo and 16 Nov Vasco 0-1 America were stopped before the end and concluded on 21 Dec (continuation rows with the printed score); 30 Nov America 3-3 Fluminense was annulled (void row) and replayed on 28 Dec.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1930.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1930",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "sao-paulo-futebol-clube",
+      "palestra-italia-sao-paulo",
+      "santos-futebol-clube",
+      "internacional-sao-paulo",
+      "esporte-clube-sirio",
+      "club-athletico-ypiranga-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "Rows and printed table differ for 8 clubs with no note on the page (Corinthians W/L 20-2 printed v 19-3 rows; Sao Paulo 15-10-1 74-27 v 16-9-1 77-27; Palestra Italia GA 27 v 29; Santos GA 38 v 39; SC Internacional GF 45 GA 43 v 42, 42; Sirio 9-14 65-60 v 10-13 66-60; Ypiranga 4-19 29-100 v 3-20 28-101; Germania 5-20 GA 79 v 6-19 GA 76). The match list came through a summarising tool and may carry small misreadings; kept as printed by it, neither side chosen. The page names no organiser (assumed APEA).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+    ]
   }
 ]

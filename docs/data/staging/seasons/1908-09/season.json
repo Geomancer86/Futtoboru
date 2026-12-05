@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,20 @@
         "notes": "1908-09: Round 1 proper Sat 1909-01-16 (Bradford City v Workington 19 January after a blizzard abandonment); replays 20, 21 and 25 January; R2 02-06 (replays 9, 10 and 11 Feb), R3 02-20 (replay 02-24), R4 03-06 (Burnley v Manchester United 03-10 after abandonment, Derby v Forest 03-13; replays 03-10), SF 03-27 (replay 03-31), F 04-24. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1908-09.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1908-09",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1908-09 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "cf-pachuca",
+        "british-club-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1909.html"
+      ],
+      "notes": "Three clubs, 6 matches. Round 2 British Club v Reforma is printed with a note 'uncertain score; Reforma won' and staged with the printed 0-2. The printed Pachuca row has W-D-L 2-2-1 (5 matches) although M=4. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +242,6 @@
       }
     ],
     "notes": "R-537: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

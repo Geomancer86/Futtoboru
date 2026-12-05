@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1903%E2%80%9304_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -128,6 +129,22 @@
         "notes": "Calendar printed on the Wikipedia page: extra preliminary round Sat 1903-09-12, preliminary round 09-19, qualifying rounds 4 Oct, 17 Oct, 31 Oct, 14 Nov, 28 Nov (five), intermediate round Sat 1903-12-12 (replays 16 and 21 Dec, 11 Jan 1904), R1 proper Sat 1904-02-06 (replays 10 and 13 Feb), R2 02-20 (replays 24 and 29 Feb; Tottenham v Aston Villa abandoned and ordered replayed at Villa Park, 25 Feb), R3 03-05 (replay 03-09), SF 03-19 (no replays), F 04-23."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1903-04",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1903-04 Mexico Association Foot-ball League",
+      "participants": [
+        "mexico-cricket-club",
+        "reforma-athletic-club-mexico-city",
+        "british-club-mexico-city",
+        "orizaba-athletic-club",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1904.html"
+      ],
+      "notes": "Five clubs, double round robin planned (16 matches played; four matches unplayed after Mexico CC won the title). Rounds 1 and 3 of Orizaba were first awarded to Reforma and Mexico CC, then Orizaba wrote to the league and both were rescheduled (played 27 Dec and 10 Jan); no row for the first awards or the postponed rounds. 2 points a win, 1 a draw (implied). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -191,5 +208,6 @@
       }
     ],
     "notes": "R-504: calendar rules of 1903-04 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

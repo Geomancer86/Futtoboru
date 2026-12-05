@@ -97,10 +97,16 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
     return out
 
 
-LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "uruguayan-primera-division": "_uruguay",
+LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
+                 "argentine-aam-primera-division": "_argentina-aam", "uruguayan-fuf-primera-division": "_uruguay-fuf",
+"uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
-                 "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
-                 "la-paz-football-association-championship": "_bolivia"}
+                 "campeonato-paulista-apea": "_sao-paulo-apea", "campeonato-paulista-laf": "_sao-paulo-laf", "campeonato-carioca-afrj": "_rio-afrj",
+                 "campeonato-carioca-amea": "_rio-amea", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "la-paz-football-association-championship": "_bolivia",
+                 "football-association-of-chile-championship": "_chile",
+                 "santiago-football-association-league": "_chile-santiago", "venezuelan-primera-division": "_venezuela",
+                 "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
 
 
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
@@ -162,6 +168,22 @@ def apply_exceptions(calc: dict[str, list[int]], exceptions: list[dict]) -> None
                 dst[i] += src[i]
 
 
+def _void_row(r: dict) -> bool:
+    """A results row that is not a match of the printed table: no goals, and the source marks it annulled / void /
+    abandoned / suspended / cancelled / not played -- unless it also names an award or walkover (those count)."""
+    if (r.get("home_goals") or "").strip():
+        return False
+    s = (r.get("source") or "").lower()
+    lead = s.split(";", 2)[1].strip() if s.count(";") >= 1 else ""
+    if lead.startswith(("replay", "continuation")):
+        return False  # a replay / continuation is a match even when its score is not printed (its note cites the original)
+    if "annulled" in s or "void" in s:  # an annulment (even of an award) removes the match from the table
+        return True
+    if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp")):
+        return False  # abandoned / not played but awarded: counts
+    return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized"))
+
+
 def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[str, int] | None = None) -> dict:
     """Reference CSVs of one division: results present, count, table present, table reproduced."""
     res_name = f"results_{season}{suffix}.csv"
@@ -177,7 +199,9 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
     out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
            "table_rows": len(table_rows), "mismatches": [], "exception_notes": [],
            "table_rows_data": table_rows,
-           "void_rows": sum(1 for r in results if any(w in (r.get("source") or "").lower() for w in ("annulled", "void", "abandoned")))}
+           # a row without goals that the source marks annulled / void / abandoned / suspended is not a match;
+           # a row with a printed score always counts (an abandoned match whose score stood)
+           "void_rows": sum(1 for r in results if _void_row(r))}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)

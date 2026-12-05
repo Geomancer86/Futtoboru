@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1921,1,club-atletico-huracan,18,14,3,1,54,15,31,"champions (clinched in round 28, 8 Jan 1922)",SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,2,club-atletico-del-plata,18,13,3,2,29,11,29,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,3,boca-juniors,18,10,5,3,30,17,25,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,4,nueva-chicago,18,6,7,5,14,13,19,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,5,club-el-porvenir,18,6,7,5,17,22,19,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,6,sportivo-del-norte,18,4,7,7,17,23,15,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,7,sportivo-barracas,18,5,4,9,22,31,14,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,8,estudiantes-la-plata,18,5,3,10,18,35,13,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,9,sportivo-palermo-buenos-aires,18,3,4,11,14,29,10,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921,10,porteno-athletic-club,18,0,5,13,10,29,5,,SRC:https://www.rsssf.org/tablesa/arg21.html

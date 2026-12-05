@@ -1,0 +1,290 @@
+{
+  "id": "1917",
+  "name": "1917 Season",
+  "description": "Staged pack for the 1917 season (calendar-year season): the Argentine Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1917-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg17.html"
+  ],
+  "countries": [
+    "argentina",
+    "brazil",
+    "bolivia",
+    "peru",
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1917",
+      "competition": "argentine-primera-division",
+      "name": "1917 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "boca-juniors",
+        "sportivo-barracas",
+        "estudiantes-la-plata",
+        "estudiantil-porteno",
+        "club-atletico-independiente",
+        "club-atletico-san-isidro",
+        "gimnasia-y-esgrima-la-plata",
+        "ferro-carril-oeste",
+        "san-lorenzo-de-almagro",
+        "porteno-athletic-club",
+        "hispano-argentino",
+        "platense",
+        "club-atletico-atlanta",
+        "club-atletico-tigre",
+        "argentino-de-quilmes",
+        "estudiantes-buenos-aires",
+        "banfield-athletic-club",
+        "gimnasia-y-esgrima-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg17.html"
+      ],
+      "notes": "Twenty-one clubs, single round-robin of 20 matches each (RSSSF arg17.html). Racing Club champions; Banfield and Gimnasia y Esgrima BA relegated. Two matches were suspended and played again (Ferro Carril Oeste v Platense, 29 April, suspended at 40, played again 30 December; Estudiantes BA v Independiente, 1 July, suspended at 70 at 1-0, continued 9 December); the suspended rows have no goals. Riachuelo merged into Sportivo Barracas in 1914. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1917",
+      "competition": "campeonato-carioca",
+      "name": "1917 Campeonato Carioca",
+      "participants": [
+        "sao-cristovao-rio",
+        "carioca-rio",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo",
+        "mangueira-rio",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "villa-isabel-rio",
+        "andarahy-rio",
+        "fluminense-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1917.htm"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 matches each (90 rows, the last two played 1 Jan and 24 Feb 1918); Fluminense champions. Two walkovers (Bangu absent twice) are rows without goals. Relegation qualifying test Villa Isabel 5-0 Cattete in the _playoff file. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1917",
+      "competition": "campeonato-paulista-apea",
+      "name": "1917 Campeonato Paulista (APEA)",
+      "participants": [
+        "associacao-atletica-sao-bento-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "club-athletico-ypiranga-sao-paulo",
+        "clube-athletico-paulistano",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "internacional-sao-paulo",
+        "mackenzie-college-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1917.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1917"
+      ],
+      "notes": "Nine clubs, double round-robin of 16 matches each (72 rows), organised by the APEA (pt Wikipedia); Paulistano champions. The 25 Nov Sao Bento-Santos match is printed without a score (O x W) and is a row without goals awarded to Santos as both tables count it. Table is pt Wikipedia; RSSSF differs for Santos and Mackenzie. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1917",
+      "competition": "la-paz-football-association-championship",
+      "name": "1917 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "new-fighters-la-paz",
+        "workmen-la-paz",
+        "primero-de-mayo-la-paz",
+        "old-boys-la-paz",
+        "ballivian-la-paz",
+        "wedding-sport-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol1917.html",
+        "https://www.rsssf.org/tablesb/bolchamp.html"
+      ],
+      "notes": "Seven clubs as printed in a numbered list (Trofeo Buque Quinteros); no points, results or dates, and the page does not say the numbers are final positions; the RSSSF list of champions agrees on the top two. Position order only. RSSSF: no competition 1918-21. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1917",
+      "competition": "peruvian-primera-division",
+      "name": "1917 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-juan-bielovucic-lima",
+        "alianza-lima",
+        "union-miraflores-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "jorge-chavez-lima",
+        "union-peru-lima",
+        "sport-jose-galvez-lima",
+        "sport-inca-lima",
+        "alianza-chorrillos-lima",
+        "fraternal-barranco-lima",
+        "atletico-peruano-lima",
+        "jorge-chavez-no-2-lima",
+        "escuela-de-artes-y-oficios-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1917.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+      ],
+      "notes": "Thirteen clubs, two rounds, 27 May to November 1917 (es Wikipedia; no closing date). Order from RSSSF (no figures) and es Wikipedia (points only, same order). The points total 37, far short of a double round robin of 13 clubs: points as printed, nothing inferred; no played/W-D-L, no results. RSSSF: Unión Miraflores, Sport José Gálvez and Escuela de Artes y Oficios did not enter 1918; promoted Sport Vitarte, Sportivo Lima, Sport Progreso, Association Alianza (es Wikipedia is inconsistent on the promotions). RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "uruguayan-primera-division-1917",
+      "competition": "uruguayan-primera-division",
+      "name": "1917 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "universal-montevideo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "dublin-montevideo",
+        "central-football-club-montevideo",
+        "charley-montevideo",
+        "reformers-montevideo",
+        "defensor-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917",
+        "https://1891.uy/campeonatos/1/1917/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Table as printed by RSSSF; es Wikipedia prints Penarol 15-2-1, 33-10, 32 pts (RSSSF 14-2-2, 31-12, 30 pts), the 18 Penarol rows equal es Wikipedia. Rows staged: the 18 Penarol matches only (1891.uy). Wanderers print 19 points for 6-5-7 (es Wikipedia footnote \"2 bonus points?\"). Defensor relegated, Misiones promoted."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg17.html",
+          "notes": "First match printed 1917-04-01 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg17.html",
+          "notes": "Last league match of the calendar year 1917-12-30 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg17.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1917.htm",
+          "notes": "First match printed 1917-04-08 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1917.htm",
+          "notes": "Last match printed 1917-12-30 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1917.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1917.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1917"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1917.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1917.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol1917.html"
+        ],
+        "notes": "No match date is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-30",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia. Closing date: es Wikipedia prints only \"November\"; 30 Nov is a placeholder bound (D30)."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1917/partidos",
+          "notes": "First printed match 1917-04-19 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1917/partidos",
+          "notes": "Last printed match within the year 1917-11-11. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1917/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1917, every month in the start year (inverted)."
+    }
+  ]
+}

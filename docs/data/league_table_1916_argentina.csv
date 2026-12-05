@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916,1,racing-club-avellaneda,21,15,4,2,39,10,34,champions,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,2,platense,21,12,6,3,25,13,30,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,3,river-plate-buenos-aires,21,10,9,2,27,10,29,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,4,gimnasia-y-esgrima-la-plata,21,9,9,3,21,12,27,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,5,club-atletico-huracan,21,11,4,6,31,16,26,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,6,estudiantil-porteno,21,10,6,5,37,22,26,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,7,san-lorenzo-de-almagro,21,9,5,7,16,25,23,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,8,porteno-athletic-club,21,7,8,6,32,26,22,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,9,gimnasia-y-esgrima-buenos-aires,21,8,5,8,31,29,21,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,10,club-atletico-tigre,21,8,5,8,22,28,21,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,11,argentino-de-quilmes,21,7,6,8,25,23,20,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,12,estudiantes-la-plata,21,6,8,7,26,26,20,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,13,club-atletico-san-isidro,21,7,6,8,29,32,20,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,14,boca-juniors,21,7,6,8,25,29,20,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,15,club-atletico-independiente,21,6,8,7,13,17,20,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,16,hispano-argentino,21,6,7,8,24,26,19,"printed as Columbian (Hispano Argentino renamed Columbian, RSSSF)",SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,17,club-atletico-atlanta,21,5,7,9,17,24,17,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,18,banfield-athletic-club,21,4,8,9,20,31,16,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,19,estudiantes-buenos-aires,21,5,5,11,27,33,15,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,20,ferro-carril-oeste,21,6,3,12,28,39,15,,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,21,belgrano-athletic-club,21,5,3,13,20,40,13,relegated,SRC:https://www.rsssf.org/tablesa/arg16.html
+1916,22,quilmes-cricket-club,21,2,4,15,12,36,8,relegated; withdrew in October (two matches awarded to Tigre and San Lorenzo),SRC:https://www.rsssf.org/tablesa/arg16.html

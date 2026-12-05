@@ -1,0 +1,91 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1908-04-19,river-plate-fc-montevideo,nacional-uruguay,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-19,montevideo-wanderers-uruguay,french-montevideo,13,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-19,bristol-montevideo,dublin-montevideo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-08-30,teutonia-montevideo,albion-uruguay,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-26,bristol-montevideo,nacional-uruguay,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-26,teutonia-montevideo,river-plate-fc-montevideo,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-26,dublin-montevideo,albion-uruguay,8,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-26,curcc,french-montevideo,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-26,intrepido-montevideo,montevideo-wanderers-uruguay,0,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-03,montevideo-wanderers-uruguay,albion-uruguay,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-03,teutonia-montevideo,dublin-montevideo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-03,bristol-montevideo,curcc,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-03,river-plate-fc-montevideo,intrepido-montevideo,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-03,nacional-uruguay,french-montevideo,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-10,river-plate-fc-montevideo,dublin-montevideo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-10,montevideo-wanderers-uruguay,curcc,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-10,albion-uruguay,french-montevideo,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-10,nacional-uruguay,teutonia-montevideo,7,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-10,bristol-montevideo,intrepido-montevideo,7,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-17,nacional-uruguay,curcc,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-17,montevideo-wanderers-uruguay,dublin-montevideo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-17,river-plate-fc-montevideo,bristol-montevideo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-17,teutonia-montevideo,french-montevideo,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-17,albion-uruguay,intrepido-montevideo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-24,curcc,dublin-montevideo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-24,river-plate-fc-montevideo,french-montevideo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-24,nacional-uruguay,intrepido-montevideo,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-24,teutonia-montevideo,montevideo-wanderers-uruguay,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-24,albion-uruguay,bristol-montevideo,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-05-31,dublin-montevideo,intrepido-montevideo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-18,bristol-montevideo,french-montevideo,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-07,albion-uruguay,curcc,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-07,bristol-montevideo,teutonia-montevideo,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-14,dublin-montevideo,nacional-uruguay,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-18,french-montevideo,intrepido-montevideo,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-26,montevideo-wanderers-uruguay,river-plate-fc-montevideo,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-18,river-plate-fc-montevideo,curcc,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-14,bristol-montevideo,montevideo-wanderers-uruguay,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-07,dublin-montevideo,french-montevideo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-14,teutonia-montevideo,intrepido-montevideo,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-21,intrepido-montevideo,curcc,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-21,nacional-uruguay,river-plate-fc-montevideo,1,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-21,french-montevideo,montevideo-wanderers-uruguay,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-21,dublin-montevideo,bristol-montevideo,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-21,albion-uruguay,teutonia-montevideo,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-09-06,nacional-uruguay,bristol-montevideo,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-05,river-plate-fc-montevideo,teutonia-montevideo,7,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-09-27,albion-uruguay,dublin-montevideo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-14,french-montevideo,curcc,1,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-25,albion-uruguay,montevideo-wanderers-uruguay,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-08-02,dublin-montevideo,teutonia-montevideo,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-07,intrepido-montevideo,river-plate-fc-montevideo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-19,french-montevideo,nacional-uruguay,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-08-25,dublin-montevideo,river-plate-fc-montevideo,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-08-23,french-montevideo,albion-uruguay,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-18,dublin-montevideo,montevideo-wanderers-uruguay,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-25,bristol-montevideo,river-plate-fc-montevideo,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-09-27,french-montevideo,teutonia-montevideo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-11,french-montevideo,river-plate-fc-montevideo,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-08-02,bristol-montevideo,albion-uruguay,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-19,intrepido-montevideo,dublin-montevideo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-07,nacional-uruguay,montevideo-wanderers-uruguay,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-14,albion-uruguay,river-plate-fc-montevideo,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-26,french-montevideo,bristol-montevideo,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-06-17,teutonia-montevideo,bristol-montevideo,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-07-26,nacional-uruguay,dublin-montevideo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-11-01,river-plate-fc-montevideo,montevideo-wanderers-uruguay,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-09-20,montevideo-wanderers-uruguay,bristol-montevideo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-10-25,french-montevideo,dublin-montevideo,2,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908
+1908-04-19,curcc,intrepido-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-11-15,montevideo-wanderers-uruguay,nacional-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-18,teutonia-montevideo,curcc,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-09-20,river-plate-fc-montevideo,albion-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-07-05,montevideo-wanderers-uruguay,intrepido-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-07-26,curcc,bristol-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-09-06,curcc,montevideo-wanderers-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-25,teutonia-montevideo,nacional-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-08-24,intrepido-montevideo,bristol-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+,intrepido-montevideo,albion-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered; no date printed"
+1908-10-04,dublin-montevideo,curcc,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-04,intrepido-montevideo,nacional-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-04,montevideo-wanderers-uruguay,teutonia-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-07-19,curcc,teutonia-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-25,curcc,albion-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+,intrepido-montevideo,french-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered; no date printed"
+1908-11-15,curcc,river-plate-fc-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-06-18,nacional-uruguay,albion-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-08-09,intrepido-montevideo,teutonia-montevideo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+1908-10-18,albion-uruguay,nacional-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;walkover (printed w/o, awarded without a score); the row does not name the winner; no goals entered"
+,curcc,nacional-uruguay,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908;void: es Wikipedia lists the match (round 14) with no date and no result and says it was never played; no goals entered"

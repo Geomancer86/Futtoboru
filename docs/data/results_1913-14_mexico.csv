@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1913-10-05,reforma-athletic-club-mexico-city,club-mexico-city-1910,0,3,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-05,real-club-espana-mexico-city,lamicale-francaise-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-12,rovers-fc-mexico-city,real-club-espana-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-12,lamicale-francaise-mexico-city,cf-pachuca,2,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-19,rovers-fc-mexico-city,club-mexico-city-1910,4,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-19,cf-pachuca,reforma-athletic-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-10-26,club-mexico-city-1910,lamicale-francaise-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-02,reforma-athletic-club-mexico-city,lamicale-francaise-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-02,club-mexico-city-1910,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-09,real-club-espana-mexico-city,rovers-fc-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-16,lamicale-francaise-mexico-city,reforma-athletic-club-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-16,cf-pachuca,real-club-espana-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-23,reforma-athletic-club-mexico-city,cf-pachuca,3,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-23,lamicale-francaise-mexico-city,rovers-fc-mexico-city,1,3,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-11-30,real-club-espana-mexico-city,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-07,reforma-athletic-club-mexico-city,rovers-fc-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-07,lamicale-francaise-mexico-city,real-club-espana-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-07,cf-pachuca,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex1914.html;award: printed ""awd""; ""Match abandoned in the second period (1-1) due to disagreements between both teams, the players of Pachuca walked over""; the Mexican Herald table of 22 Jan 1914 awarded it to Club Mexico; no final score"
+1913-12-14,reforma-athletic-club-mexico-city,real-club-espana-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-14,club-mexico-city-1910,rovers-fc-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-21,real-club-espana-mexico-city,reforma-athletic-club-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-21,cf-pachuca,rovers-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1914.html;award: printed ""awd""; Rovers did not start (could not field a full team for the trip to Pachuca; both clubs agreed to cancel; Pachuca awarded the match); no score printed"
+1913-12-28,rovers-fc-mexico-city,lamicale-francaise-mexico-city,4,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-12-28,real-club-espana-mexico-city,cf-pachuca,,,,"SRC:https://www.rsssf.org/tablesm/mex1914.html;award: printed ""awd""; Pachuca did not start; no score printed"
+1914-01-01,club-mexico-city-1910,reforma-athletic-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1914-01-04,rovers-fc-mexico-city,cf-pachuca,3,1,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1914-01-11,real-club-espana-mexico-city,club-mexico-city-1910,3,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1914-01-11,cf-pachuca,lamicale-francaise-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1914.html;award: printed ""awd""; L'Amicale did not start; no score printed"
+1914-01-18,reforma-athletic-club-mexico-city,rovers-fc-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1914-01-18,lamicale-francaise-mexico-city,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex1914.html;award: printed ""awd"" (disputed); the Mexican Herald of 19 Jan 1914 says Club Mexico did not show up and the match went to L'Amicale; the printed final table only matches if the result is reversed and the page ignores that data; no score printed"

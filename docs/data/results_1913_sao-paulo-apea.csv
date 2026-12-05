@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1913-05-13,clube-athletico-paulistano,mackenzie-college-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-06-01,clube-athletico-paulistano,athletica-das-palmeiras-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-06-07,athletica-das-palmeiras-sao-paulo,mackenzie-college-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-07-06,athletica-das-palmeiras-sao-paulo,clube-athletico-paulistano,1,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-07-14,athletica-das-palmeiras-sao-paulo,mackenzie-college-sao-paulo,5,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-08-15,mackenzie-college-sao-paulo,clube-athletico-paulistano,5,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-09-06,mackenzie-college-sao-paulo,clube-athletico-paulistano,4,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-09-14,clube-athletico-paulistano,athletica-das-palmeiras-sao-paulo,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)
+1913-10-11,mackenzie-college-sao-paulo,athletica-das-palmeiras-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)

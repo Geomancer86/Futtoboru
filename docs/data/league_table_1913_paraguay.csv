@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1913,1,cerro-porteno,8,7,1,0,,,15,"champions; es Wikipedia prints 13 points (conflict kept, RSSSF 15)",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913
+1913,2,sol-de-america-asuncion,8,,,,,,10,only played and points printed; es Wikipedia 10,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913
+1913,3,nacional-asuncion,8,,,,,,7,es Wikipedia 7,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913
+1913,4,olimpia-asuncion,8,,,,,,5,es Wikipedia 5,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913
+1913,5,guarani-asuncion,8,,,,,,3,"RSSSF prints ""8 3"" and notes the total was missing in its source and computed on 8 matches each; es Wikipedia prints 4",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913

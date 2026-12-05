@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1908,1,clube-athletico-paulistano,10,6,3,1,24,17,15,champions,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908,2,germania-sao-paulo,10,6,2,2,22,8,14,tied on 14 points with Americano; no tie-break at the time (page),SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908,2,sport-club-americano-sao-paulo,10,6,2,2,15,10,14,tied on 14 points with Germania; no tie-break at the time (page),SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908,4,internacional-sao-paulo,10,5,3,2,20,12,13,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908,5,sao-paulo-athletic-club,10,2,0,8,7,27,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908,6,internacional-de-santos,10,0,0,10,0,14,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
