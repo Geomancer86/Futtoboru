@@ -57,6 +57,24 @@ public class ScriptsManager {
         
     }
     
+    /** Before 1981 the League gave two points for a win (three from 1981-82, goal difference from 1976-77). */
+    static final int MODERN_POINTS_YEAR = 1981;
+
+    /**
+     * G-11 / START-89: a League's points and tie-break: the era profile's for a historical start (2-1-0 and goal
+     * average in 1888-89 and 1889-90 alike; it was only read for an 1888 start, so a 1889-90 career got 3-1-0), the
+     * modern defaults otherwise.
+     */
+    static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate) {
+        if (startDate != null && startDate.getYear() < MODERN_POINTS_YEAR) {
+            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + startDate.getYear() + ")");
+            return com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
+                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), "football-league"));
+        }
+        Log.info(Log.ENGINE_SCRIPTS, "Assigned DEFAULT competition rules to league");
+        return com.rndmodgames.futtoboru.data.CompetitionRules.createDefaultRules();
+    }
+
     /**
      * TODO: do not check scripts that executed before
      */
@@ -258,17 +276,8 @@ public class ScriptsManager {
         // Assign default competition rules to the league
         // For historical leagues (1888), use historical rules (2-1-0, goal average)
         // For modern leagues, use modern rules (3-1-0, goal difference)
-        com.rndmodgames.futtoboru.data.CompetitionRules rules;
         java.time.LocalDateTime startDate = currentGame.getGameStartDate();
-        if (startDate != null && startDate.getYear() == 1888) {
-            // G-11: points and tie-break from the era profile (2-1-0, goal average in 1888-89)
-            rules = com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
-                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), "football-league"));
-            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (1888-89)");
-        } else {
-            rules = com.rndmodgames.futtoboru.data.CompetitionRules.createDefaultRules();
-            Log.info(Log.ENGINE_SCRIPTS, "Assigned DEFAULT competition rules to league");
-        }
+        com.rndmodgames.futtoboru.data.CompetitionRules rules = rulesFor(startDate);
         league.setRules(rules);
         Log.info(Log.ENGINE_SCRIPTS, "Assigned competition rules to league (points: " + rules.getPointsForWin() + 
                           "-" + rules.getPointsForDraw() + "-" + rules.getPointsForLoss() + ")");
