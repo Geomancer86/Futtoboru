@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
+import com.rndmodgames.futtoboru.engine.career.Honours;
 import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -867,6 +868,7 @@ public final class CommitteeManager {
             int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
             int fame = SecretaryFame.applySeason(judged, year, SecretaryFame.season(fplace, c.getTargetPosition(), cup,
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
+            Honours.testimonial(game, club, c, judged, year, ours, today, messages); // CAREER-10
             if (!ours) {
                 // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
                 com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, club, today.toLocalDate());

@@ -216,7 +216,12 @@ public final class Leagues {
         if (league == null || club == null || club.getId() == null) {
             return;
         }
+        League before = club.getCurrentLeague();
+        boolean up = before != null && before != league && levelOf(game, league) < levelOf(game, before);
         leaveOthers(game, league, club);
+        if (up) {
+            com.rndmodgames.futtoboru.engine.career.Honours.promoted(game, club); // CAREER-10: its secretary's honour
+        }
         if (league.getLeagueClubs() == null) {
             league.setLeagueClubs(new ArrayList<>());
         }

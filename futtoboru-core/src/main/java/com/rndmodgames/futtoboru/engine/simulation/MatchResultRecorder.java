@@ -163,6 +163,7 @@ public class MatchResultRecorder {
         com.rndmodgames.futtoboru.engine.records.RecordBook.afterMatch(game, match, messageManager);
         if (cupEdition != null && championBefore == null && cupEdition.getChampionsId() != null) {
             com.rndmodgames.futtoboru.engine.records.Career.cupWon(game, game.getClubById(cupEdition.getChampionsId()));
+            com.rndmodgames.futtoboru.engine.career.Honours.cupWon(game, game.getClubById(cupEdition.getChampionsId())); // CAREER-10, every club's man
         }
         // A-01: a later cup round is listed by every entrant until its clubs are known (AuthorityManager
         // generateCupDraw); once played it leaves every list, not only its two clubs'
