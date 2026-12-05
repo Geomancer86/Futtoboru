@@ -97,6 +97,8 @@ public class Person implements Serializable {
 
     /** CAREER-07: his background data id ({@code system.newgame.Backgrounds}); null (old saves) is the clerk */
     private String backgroundId;
+    /** CAREER-04a: the skills he learns by doing (negotiating, administration, press, tactics) and their ledger; optional */
+    private SecretaryCraft craft;
 
     //
     public Person() {
@@ -399,5 +401,22 @@ public class Person implements Serializable {
 
     public void setBackgroundId(String backgroundId) {
         this.backgroundId = backgroundId;
+    }
+
+    /** CAREER-04a: his craft, made on first use (old saves: none until he does something) */
+    public SecretaryCraft getCraft() {
+        return craft;
+    }
+
+    public void setCraft(SecretaryCraft craft) {
+        this.craft = craft;
+    }
+
+    /** CAREER-04a: his craft, made now when he had none */
+    public SecretaryCraft craft() {
+        if (craft == null) {
+            craft = new SecretaryCraft();
+        }
+        return craft;
     }
 }

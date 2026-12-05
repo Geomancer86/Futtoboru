@@ -13,7 +13,9 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.career.CraftLearning;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -22,6 +24,8 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -41,6 +45,9 @@ public class PersonDetailsScreenTable extends VisTable {
 
     /** CAREER-02: lines of why his name moved shown on the page */
     private static final int FAME_LINES = 3;
+    /** CAREER-04a: why lines of his skills shown, and the cuts of the five skill words (the attribute scale) */
+    private static final int CRAFT_LINES = 3;
+    private static final double[] CRAFT_CUTS = { 7, 11, 15, 19 };
     private static final Set<GameScreenId> NO_LINK = Set.of(GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY);
 
     private final Game game;
@@ -96,6 +103,9 @@ public class PersonDetailsScreenTable extends VisTable {
         row();
         add(recordCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(careerCard(data, save)).top().left().growX().uniformX().padBottom(gap);
+        row();
+        // CAREER-04a: the skills he learns by doing, as words and stars (D46), with the last why lines
+        add(craftCard(person)).colspan(2).left().top().growX().padBottom(gap);
         row();
         add(linksCard(data)).colspan(2).left().top().growX();
         row();
@@ -241,6 +251,36 @@ public class PersonDetailsScreenTable extends VisTable {
             }
             card.add(Cards.dim(s.name())).left().width(UiTheme.size("col.label"));
             card.add(value).left();
+            card.row();
+        }
+        return card;
+    }
+
+    /**
+     * CAREER-04a: his five skills (judging in its four groups, negotiating, administration, press, coaching and
+     * tactics) as words and stars, with the doubt of a man judging himself, and the last lines of why they moved.
+     */
+    VisTable craftCard(Person p) {
+        VisTable card = Cards.card("craft_title");
+        Cards.paragraph(card, LanguageModLoader.getValue("craft_intro"), paragraph()).colspan(2);
+        card.row();
+        for (String skill : CraftLearning.SKILLS) {
+            int level = CraftLearning.level(p, skill);
+            if (level < 0) {
+                continue;
+            }
+            Cards.pair(card, LanguageModLoader.getValue(CraftLearning.skillKey(skill)), PerceptionCard.verdict(
+                    LanguageModLoader.getValue(CraftLearning.wordKey(level)),
+                    PerceptionStars.around(level, CRAFT_CUTS, ManagerDetailsData.SELF_SPREAD),
+                    GameFormat.integer(level), false));
+        }
+        java.util.List<String> why = CraftLearning.whyLines(p, CRAFT_LINES);
+        if (why.isEmpty()) {
+            Cards.paragraph(card, LanguageModLoader.getValue("craft_why_none"), paragraph()).colspan(2);
+            card.row();
+        }
+        for (String spec : why) {
+            Cards.paragraph(card, WhyLine.text(spec), paragraph()).colspan(2);
             card.row();
         }
         return card;

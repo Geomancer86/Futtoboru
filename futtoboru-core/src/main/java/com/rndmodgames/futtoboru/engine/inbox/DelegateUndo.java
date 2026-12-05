@@ -139,6 +139,7 @@ public final class DelegateUndo {
         letter.setHandledMark(null);
         letter.setHandledVerdict(null);
         letter.setDelegationTakenBack(Boolean.TRUE);
+        com.rndmodgames.futtoboru.engine.career.CraftLearning.forget(letter); // CAREER-04a: undo teaches nothing
         Log.info(Log.ENGINE_GAME, "DelegateUndo", "the secretary took \"" + letter.getTitle() + "\" back from the "
                 + who);
         return true;

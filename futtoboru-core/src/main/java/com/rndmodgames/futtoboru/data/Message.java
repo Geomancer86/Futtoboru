@@ -54,6 +54,8 @@ public class Message implements Serializable {
     private List<Long> handledMen;   // DEL-01d: the men his answer settled (recruitment) or engaged (trainer), null when none
     private Integer handledMark;     // DEL-01d: the fact his answer is later judged against (supporters' mood), null when none
     private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
+    private Boolean handledByPolicy; // CAREER-04a: answered under a standing desk policy (not handed over by hand), null otherwise
+    private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -335,5 +337,26 @@ public class Message implements Serializable {
 
     public void setFoldedInto(Long foldedInto) {
         this.foldedInto = foldedInto;
+    }
+
+    /** CAREER-04a: true when a standing desk policy answered it (the secretary learns less than by handing it over) */
+    public boolean wasByPolicy() {
+        return Boolean.TRUE.equals(handledByPolicy);
+    }
+
+    public Boolean getHandledByPolicy() {
+        return handledByPolicy;
+    }
+
+    public void setHandledByPolicy(Boolean handledByPolicy) {
+        this.handledByPolicy = handledByPolicy;
+    }
+
+    public String getCraftNote() {
+        return craftNote;
+    }
+
+    public void setCraftNote(String craftNote) {
+        this.craftNote = craftNote;
     }
 }

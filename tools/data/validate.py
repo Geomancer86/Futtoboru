@@ -538,7 +538,8 @@ SPECS = {
                        "sources": ("strs", True), "notes": ("str", False)},
     # DIFF-01: one difficulty modifier row (placeholder values for Easy / Normal / Hard)
     "difficulty_mod": {"id": ("str", True), "group": ("str", True), "name": ("str", True), "easy": ("num", True),
-                       "normal": ("num", True), "hard": ("num", True), "unit": ("str", True), "label": ("str", True),
+                       "normal": ("num", True), "hard": ("num", True), "policyEasy": ("num", False),
+                       "policyNormal": ("num", False), "policyHard": ("num", False), "unit": ("str", True), "label": ("str", True),
                        "description": ("str", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
