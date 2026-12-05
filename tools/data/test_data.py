@@ -29,7 +29,10 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
     pools = json.loads((ROOT / "core" / "recruitment" / "pools.json").read_text(encoding="utf-8"))
     in_pools = {p["person"] for r in pools for p in r.get("people", [])}
     assert not in_squads & in_pools
-    assert set(ids) == in_squads | in_pools
+    # REF-02: a real man who only officiated (Marindin, Clegg, C. J. Hughes) is a match official, not a player
+    officials = {o["person"] for o in json.loads((ROOT / "core" / "officials.json").read_text(encoding="utf-8"))
+                 if o.get("person")}
+    assert set(ids) == in_squads | in_pools | officials
 
 
 @pytest.fixture
