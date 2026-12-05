@@ -1566,3 +1566,5 @@
 
 - 2026-12-05 · DONE · ROLL-FLOW · merged 10f9096a (headless sitting 4 SeasonEndFlowTest slow ~70 s; 6 bugs fixed: committee holiday from April ran 13 months -> dismissal on carry-on, retained-list buttons off-screen, 2 letters overflow, shortlist overflow, settled AGM greyed buttons, committee reply wording); auto-merge with PACE-2 in CommitteeHoliday: holiday tests + 9 guards green (157/0)
 - 2026-12-05 · CLAIM · FIX-FYEAR · D31 fix lane for the April footballYear boundary
+
+- 2026-12-05 · DONE · FIX-FYEAR · merged bf4533aa (April events count in the closing season; rollover-day rule from CalendarRules; auto-merge in Hazards: fix + hazard tests + 9 guards green 188/0)
