@@ -234,3 +234,26 @@ def test_generated_ground_capacity_from_record_never_overwrites_sourced(tmp_path
     assert gs["sure-park"]["capacity"] == 7000 and "capacityHistory" not in gs["sure-park"]  # sourced kept
     pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "out2")  # deterministic
     assert (tmp_path / "out2" / "core" / "grounds.json").read_bytes() == (out / "core" / "grounds.json").read_bytes()
+
+
+def _promoted_squad_size(tmp_path, people, name):
+    stg = season_staging(tmp_path)
+    put(stg, "people.json", people)
+    put(stg, "seasons/1889-90/squads.json", [{"club": "tiny-town", "players": [p["id"] for p in people]}])
+    out = tmp_path / name
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    sq = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))[0]
+    return res, sq
+
+
+def test_staged_generated_men_count_toward_the_11_no_double_fill(tmp_path):
+    men = [dict(PERSON, id=f"gen-man-{i}-1865", firstName="Gen", lastName=f"Man{i}", generated=True, confidence="placeholder")
+           for i in range(11)]
+    res, sq = _promoted_squad_size(tmp_path, men, "o1")
+    assert len(sq["players"]) == 11 and res.generated["men"] == 0
+
+
+def test_six_real_men_get_five_generated(tmp_path):
+    men = [dict(PERSON, id=f"real-man-{i}-1865", firstName="Real", lastName=f"Man{i}") for i in range(6)]
+    res, sq = _promoted_squad_size(tmp_path, men, "o2")
+    assert len(sq["players"]) == 11 and res.generated["men"] == 5
