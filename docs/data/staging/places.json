@@ -5419,5 +5419,16 @@
     "notes": "Anciently in Middlesex; joined the County of London in 1889. Coordinates 51.5042, -0.2307 as printed. No 1891 figure on the page. Queens Park Rangers, Loftus Road (R-720).",
     "lat": 51.5042,
     "lon": -0.2307
+  },
+  {
+    "id": "retiro-buenos-aires",
+    "name": "Retiro",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "R-807: Buenos Aires barrio; the CIHF study (Mase) prints that Retiro Athletic's field was in the barrio that gave the club its name, near the Dársena Norte works. Coordinates and population not read."
   }
 ]

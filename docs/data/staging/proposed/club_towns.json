@@ -191,5 +191,37 @@
       "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
     ],
     "notes": "Lead prints the club was \"based in Burton upon Trent, Staffordshire, England\"; infobox ground Derby Turn, Burton upon Trent."
+  },
+  {
+    "club": "lomas-athletic",
+    "place": "lomas-de-zamora",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "R-807: page prints 'based in the Lomas de Zamora district of Greater Buenos Aires'"
+  },
+  {
+    "club": "lomas-academy",
+    "place": "lomas-de-zamora",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "R-807: subsidiary team of Lomas Athletic registered 1895, named for the Lomas Academy school (same page)"
+  },
+  {
+    "club": "st-andrews-athletic-ar",
+    "place": "barracas-buenos-aires",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club"
+    ],
+    "notes": "R-807: page prints 'Barracas neighborhood of Buenos Aires'; infobox ground Montes de Oca Ave. 1336, Barracas (no years printed)"
+  },
+  {
+    "club": "retiro-athletic-club",
+    "place": "retiro-buenos-aires",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "R-807: CIHF study prints the club's field in the Retiro barrio; place record in incoming/R-807/places.json"
   }
 ]
