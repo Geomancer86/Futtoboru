@@ -1,0 +1,100 @@
+{
+  "id": "1933",
+  "name": "1933 Season",
+  "description": "Staged pack for the 1933 season (calendar-year season): the Rio de Janeiro and Sao Paulo championships (rules and reference; start state stays 1888-89).",
+  "start": "1933-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-amea-1933",
+      "competition": "campeonato-carioca-amea",
+      "name": "1933 Campeonato Carioca (AMEA)",
+      "participants": [
+        "botafogo-football-club",
+        "olaria-rio",
+        "andarahy-rio",
+        "engenho-de-dentro-rio",
+        "confianca-rio",
+        "cocota-rio",
+        "mavilis-rio",
+        "portuguesa-rio",
+        "sport-club-brasil-rio",
+        "river-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+      ],
+      "notes": "R-849: 10 clubs in the printed table, 99 rows (13 without goals: walkovers, awards, void or annulled, see the row notes); first in the table botafogo-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-carioca-lcf-1933",
+      "competition": "campeonato-carioca-lcf",
+      "name": "1933 Campeonato Carioca (LCF)",
+      "participants": [
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "vasco-da-gama",
+        "bonsucesso-rio",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+      ],
+      "notes": "R-849: 6 clubs in the printed table, 30 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table bangu-athletic-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1933",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1933 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "esporte-clube-sirio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
+      ],
+      "notes": "R-849: 8 clubs in the printed table, 56 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+          "notes": "First match printed 1933-04-30 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1933.htm",
+          "notes": "Last match printed 1933-12-03 within the year (latest of the editions; some matches fall in the next January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1933, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ]
+}

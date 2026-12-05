@@ -1,0 +1,100 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1933-04-30,sport-club-brasil-rio,confianca-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 4-0; award: the page prints that SC Brasil fielded an ineligible player and the points went to Confiança
+1933-04-30,engenho-de-dentro-rio,andarahy-rio,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-04-30,cocota-rio,sao-cristovao-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 2-3; void: a club of the match abandoned the league and the printed table drops it
+1933-04-30,clube-de-regatas-do-flamengo,olaria-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 2-2; void: a club of the match abandoned the league and the printed table drops it
+1933-04-30,river-rio,carioca-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 4-5; void: a club of the match abandoned the league and the printed table drops it
+1933-05-07,confianca-rio,portuguesa-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-07,olaria-rio,andarahy-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-07,botafogo-football-club,engenho-de-dentro-rio,5,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-07,sao-cristovao-rio,sport-club-brasil-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 6-3; void: a club of the match abandoned the league and the printed table drops it
+1933-05-07,carioca-rio,clube-de-regatas-do-flamengo,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 2-3; void: a club of the match abandoned the league and the printed table drops it
+1933-05-14,cocota-rio,olaria-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-14,portuguesa-rio,botafogo-football-club,2,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-14,clube-de-regatas-do-flamengo,river-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 16-2; void: a club of the match abandoned the league and the printed table drops it
+1933-05-14,engenho-de-dentro-rio,carioca-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 2-1; void: a club of the match abandoned the league and the printed table drops it
+1933-05-14,andarahy-rio,sao-cristovao-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 3-2; void: a club of the match abandoned the league and the printed table drops it
+1933-05-21,confianca-rio,botafogo-football-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-21,mavilis-rio,engenho-de-dentro-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-21,olaria-rio,portuguesa-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-21,sport-club-brasil-rio,andarahy-rio,8,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-21,river-rio,sao-cristovao-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed score 1-5; void: a club of the match abandoned the league and the printed table drops it
+1933-05-28,botafogo-football-club,river-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-28,portuguesa-rio,engenho-de-dentro-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-28,olaria-rio,mavilis-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-05-28,cocota-rio,confianca-rio,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-04,olaria-rio,sport-club-brasil-rio,4,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-04,engenho-de-dentro-rio,cocota-rio,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-04,confianca-rio,river-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-04,andarahy-rio,botafogo-football-club,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; continuation: the page prints the match as interrupted on 4 Jun and concluded on 26 Nov (score 0-1 only)
+1933-06-11,mavilis-rio,cocota-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-11,river-rio,andarahy-rio,1,7,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-18,mavilis-rio,botafogo-football-club,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-18,confianca-rio,engenho-de-dentro-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-18,river-rio,olaria-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-25,sport-club-brasil-rio,mavilis-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-25,andarahy-rio,cocota-rio,8,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-06-25,portuguesa-rio,river-rio,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-02,cocota-rio,portuguesa-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-02,botafogo-football-club,sport-club-brasil-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-02,andarahy-rio,confianca-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-02,engenho-de-dentro-rio,river-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-09,sport-club-brasil-rio,cocota-rio,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-09,river-rio,mavilis-rio,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-09,confianca-rio,olaria-rio,2,1,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; printed: suspended at 77 minutes after a pitch invasion, the remaining minutes were scheduled for 3 Dec but Olaria withdrew, so the result stood"
+1933-07-16,botafogo-football-club,cocota-rio,7,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-23,olaria-rio,botafogo-football-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-23,mavilis-rio,andarahy-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-23,sport-club-brasil-rio,engenho-de-dentro-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-30,cocota-rio,river-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-30,portuguesa-rio,mavilis-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-07-30,engenho-de-dentro-rio,olaria-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-13,confianca-rio,sport-club-brasil-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-13,andarahy-rio,engenho-de-dentro-rio,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-20,portuguesa-rio,confianca-rio,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-20,engenho-de-dentro-rio,botafogo-football-club,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-20,andarahy-rio,olaria-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-27,olaria-rio,cocota-rio,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-27,mavilis-rio,confianca-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-08-27,botafogo-football-club,portuguesa-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-03,engenho-de-dentro-rio,mavilis-rio,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-03,botafogo-football-club,confianca-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-03,portuguesa-rio,olaria-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-03,andarahy-rio,sport-club-brasil-rio,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-10,engenho-de-dentro-rio,portuguesa-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-10,confianca-rio,cocota-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-10,river-rio,botafogo-football-club,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-10,mavilis-rio,olaria-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-17,cocota-rio,engenho-de-dentro-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-17,sport-club-brasil-rio,olaria-rio,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-17,botafogo-football-club,andarahy-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-09-17,river-rio,confianca-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-01,portuguesa-rio,sport-club-brasil-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-01,engenho-de-dentro-rio,confianca-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-01,olaria-rio,river-rio,6,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-01,cocota-rio,andarahy-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-01,botafogo-football-club,mavilis-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-08,river-rio,portuguesa-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-15,sport-club-brasil-rio,portuguesa-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-15,andarahy-rio,river-rio,4,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-22,portuguesa-rio,cocota-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-22,river-rio,engenho-de-dentro-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-22,confianca-rio,andarahy-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-22,sport-club-brasil-rio,botafogo-football-club,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-29,olaria-rio,confianca-rio,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-29,mavilis-rio,river-rio,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-29,cocota-rio,sport-club-brasil-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-10-29,andarahy-rio,portuguesa-rio,4,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-05,engenho-de-dentro-rio,sport-club-brasil-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-05,botafogo-football-club,olaria-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-05,andarahy-rio,mavilis-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-12,river-rio,cocota-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; walkover: printed ""0 x WO"""
+1933-11-12,olaria-rio,engenho-de-dentro-rio,5,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-12,mavilis-rio,portuguesa-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-15,river-rio,sport-club-brasil-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-19,portuguesa-rio,andarahy-rio,2,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-19,confianca-rio,mavilis-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-19,cocota-rio,botafogo-football-club,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-11-19,sport-club-brasil-rio,river-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; walkover: printed ""0 x WO"""
+1933-11-26,mavilis-rio,sport-club-brasil-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm
+1933-12-03,cocota-rio,mavilis-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1933.htm; walkover: printed ""0 x WO"""
