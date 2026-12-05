@@ -23,6 +23,9 @@ public final class Career {
         if (mine(game, club)) {
             CareerRecord c = game.careerRecord();
             c.setSeasons(c.getSeasons() + 1);
+            if (com.rndmodgames.futtoboru.system.newgame.RpgPicks.fifthSeason(c.getSeasons())) {
+                com.rndmodgames.futtoboru.system.newgame.RpgPicks.milestone(game, "seasons"); // DIFF-04
+            }
         }
     }
 
@@ -31,6 +34,7 @@ public final class Career {
         if (mine(game, club)) {
             CareerRecord c = game.careerRecord();
             c.setCups(c.getCups() + 1);
+            com.rndmodgames.futtoboru.system.newgame.RpgPicks.milestone(game, "cup"); // DIFF-04
         }
     }
 

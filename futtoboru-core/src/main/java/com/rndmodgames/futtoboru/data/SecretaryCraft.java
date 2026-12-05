@@ -52,10 +52,26 @@ public class SecretaryCraft implements Serializable {
     /** CAREER-11: how fast he learns languages (null: 1; a "born linguist" pick sets 2) */
     private Double languageRate;
 
+    /** DIFF-04: the game aids he took at New Career ({@code engine.career.RpgPicks} entries); optional in saves, empty for an AI man */
+    private List<String> picks;
+
     /** CAREER-05: style key ({@code engine.team.Familiarity} layer key) to his familiarity 0..100; optional in saves */
     private Map<String, Double> styles;
 
     public SecretaryCraft() {
+    }
+
+    /** DIFF-04: @return his game-aid pick entries (a copy-free live list; empty when he has none) */
+    public List<String> getPicks() {
+        if (picks == null) {
+            picks = new ArrayList<>();
+        }
+        return picks;
+    }
+
+    /** DIFF-04: @return true when he has any pick (does not create the list) */
+    public boolean hasPicks() {
+        return picks != null && !picks.isEmpty();
     }
 
     /** @return his familiarity per style he has run (a copy-free live map; empty for an older save) */

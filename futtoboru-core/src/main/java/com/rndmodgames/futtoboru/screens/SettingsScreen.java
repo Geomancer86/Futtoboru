@@ -38,6 +38,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
+import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -638,6 +639,10 @@ public class SettingsScreen implements Screen {
                     text("difficulty_made_easier"));
         }
         if (level == Difficulty.CUSTOM) {
+            java.util.List<String> aids = RpgPicks.of(current); // DIFF-04
+            if (!aids.isEmpty()) {
+                worldRow(pane, text("rpg_picks_label"), RpgPicks.recordLine(aids), text("rpg_fixed_help"));
+            }
             buildCustomRows(pane, current);
         } else {
             for (DifficultyMods.Row row : DifficultyMods.rows()) {

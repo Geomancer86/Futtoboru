@@ -83,6 +83,14 @@ final class SaveSlotRow {
         return s.isMadeEasier() ? LanguageModLoader.format("difficulty_tag_made_easier", name) : name;
     }
 
+    /** DIFF-04: @return "Game aid: Born linguist", or null when the save has no pick */
+    public static String gameAid(SaveSummary s) {
+        if (s.getRpgPicks() == null) {
+            return null;
+        }
+        return com.rndmodgames.futtoboru.system.newgame.RpgPicks.recordLine(java.util.List.of(s.getRpgPicks().split(",")));
+    }
+
     /** W-11: @return "Sandbox: the penalty kick from 1888", or null when the career is not a Sandbox one */
     public static String sandbox(SaveSummary s) {
         return s.getSandboxTag();

@@ -80,6 +80,11 @@ public final class ClubRecordsPanel {
         Cards.section(card, LanguageModLoader.getValue("career_heading"), 2);
         CareerRecord c = game != null && game.getCareerRecord() != null ? game.getCareerRecord() : new CareerRecord();
         Cards.fact(card, LanguageModLoader.getValue("career_difficulty"), difficultyTag(game)); // DIFF-03
+        String aid = com.rndmodgames.futtoboru.system.newgame.RpgPicks.recordLine(
+                com.rndmodgames.futtoboru.system.newgame.RpgPicks.of(game)); // DIFF-04: "Game aid: Born linguist"
+        if (!aid.isEmpty()) {
+            Cards.fact(card, LanguageModLoader.getValue("rpg_picks_label"), aid);
+        }
         String sandbox = com.rndmodgames.futtoboru.engine.era.SandboxRules.tag(game); // W-11
         if (sandbox != null) {
             Cards.fact(card, LanguageModLoader.getValue("career_world"), sandbox);
