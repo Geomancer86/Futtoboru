@@ -174,7 +174,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     eds = [e for e in sj.get("editions") or [] if isinstance(e, dict)]
     domestic = {c for e in eds if not is_european(e) for c in e.get("participants") or []}  # a Welsh club in the League stays in
     euro_only = {c for e in eds if is_european(e) for c in e.get("participants") or []}
-    out_of_scope = sorted(c for c in set(all_members) | euro_only
+    # GATE-SCOPE2: staged squads of foreign clubs count as out of scope even when no edition names them
+    squad_clubs = {t[0] for t in rep["squads"]} | set(by_club)
+    out_of_scope = sorted(c for c in set(all_members) | euro_only | squad_clubs
                           if countries and club_country.get(c) and club_country[c] not in countries and c not in domestic)
     members = [c for c in all_members if c not in out_of_scope]  # unknown country stays in scope: nothing hides silently
     sq_in = [t for t in rep["squads"] if t[0] not in out_of_scope]

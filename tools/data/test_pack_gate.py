@@ -323,3 +323,25 @@ def test_wartime_seasons_are_history_only(tmp_path):
         if c["key"] in pack_gate.HISTORY_SKIP:
             assert all(v is None for v in c["pass"].values())
     assert sum("history-only" in line for line in pack_gate.render(res)) == len(pack_gate.HISTORY_SKIP)
+
+
+def test_foreign_squad_clubs_without_a_competition_are_out_of_scope(tmp_path):
+    """GATE-SCOPE2: a staged foreign champion (squad only, in no edition) is out of scope; Welsh league clubs, unknown countries stay."""
+    staging, core_root = _fixture(tmp_path)
+    sdir = staging / "seasons" / SEASON
+    _w(staging / "clubs.json", [{"id": "blackburn-rovers", "name": "Blackburn Rovers", "country": "england"},
+                                {"id": "cardiff-city", "name": "Cardiff City", "country": "wales"},
+                                {"id": "hamburg", "name": "Hamburg", "country": "germany"},
+                                {"id": "nowhere-fc", "name": "Nowhere", "country": ""}])
+    _w(sdir / "season.json", {"countries": ["england"], "editions": [
+        {"id": "football-league-1892-93", "competition": "football-league", "participants": ["blackburn-rovers", "cardiff-city"]}]})
+    _w(sdir / "squads.json", [{"club": "blackburn-rovers", "players": []}, {"club": "cardiff-city", "players": []},
+                              {"club": "hamburg", "players": []}, {"club": "nowhere-fc", "players": []}])
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["_detail"]["out_of_scope"] == ["hamburg"]
+    assert m["_detail"]["clubs"] == 2  # G1.core still counts every league participant, Cardiff included
+
+
+def test_history_only_is_an_allowed_season_field():
+    import validate
+    assert validate.SPECS["season"]["historyOnly"] == ("bool", False)
