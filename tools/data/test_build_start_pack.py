@@ -59,6 +59,7 @@ def test_history_seasons_skip_calendar_year_ids(tmp_path):
     (root / "core" / "pack.json").write_text(json.dumps({"seasons": ["1888-89"]}), encoding="utf-8")
     (root / "season-1889-90").mkdir()
     (root / "season-1889-90" / "pack.json").write_text(json.dumps({"seasons": ["1889-90"]}), encoding="utf-8")
+    (root / "index.txt").write_text("# packs\ncore\nseason-1889-90\n", encoding="utf-8")
     assert bsp.history_seasons("1892-93", root, "season-1892-93", tmp_path) == ["1890-91", "1891-92"]
 
 

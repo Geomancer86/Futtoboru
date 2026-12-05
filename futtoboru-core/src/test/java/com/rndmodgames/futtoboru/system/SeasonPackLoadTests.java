@@ -102,7 +102,11 @@ class SeasonPackLoadTests extends BaseTest {
         String withPack = newCareer(SeasonPackFixture.load());
         assertTrue(shipped.contains("preston-north-end") && shipped.contains("stoke"));
         assertFalse(withPack.contains(SeasonPackFixture.LEAGUE_EDITION));
-        assertEquals(shipped, withPack, "same clubs, squads, competitions and editions in the new 1888-89 game");
+        // PACK-92: the shipped season-1892-93 pack brings the Second Division's competition record (LG-1892a's record,
+        // used by SecondDivision.create when the game forms it in 1892); an 1888-89 game lists it without editions
+        assertTrue(shipped.contains("\nfootball-league-second:\n"), "the record is listed, with no edition");
+        assertEquals(shipped.replace("\nfootball-league-second:\n", "\n"), withPack,
+                "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
     /** A new 1888-89 career managing Preston on {@code data}: its clubs, squads and competitions. */

@@ -90,7 +90,17 @@ class EraGameDataTests {
         assertEquals("", data.getReport().errorsText());
         EraProfile fromData = data.era();
         assertNotNull(fromData);
-        EraProfile fromFiles = EraProfile.loadDefault();
+        // PACK-92: a shipped start pack may carry League events core lacks (season-1892-93: the 1892 sixteen clubs);
+        // the files are core's plus those, in load order
+        GameData.Source cp = new GameData.ClasspathSource("gamedata");
+        List<String> events = new ArrayList<>();
+        for (String pack : data.getPacks()) {
+            String text = cp.read(pack + "/era/events.json");
+            if (text != null) {
+                events.add(text);
+            }
+        }
+        EraProfile fromFiles = EraProfile.parse(cp.read("core/era/baseline.json"), events);
         assertEquals(ids(fromFiles), ids(fromData));
         for (LocalDate d = LocalDate.of(1888, 9, 8); d.getYear() < 1940; d = d.plusMonths(5)) {
             assertEquals(fromFiles.at(d).asMap(), fromData.at(d).asMap(), d.toString());

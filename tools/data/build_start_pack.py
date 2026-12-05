@@ -80,12 +80,21 @@ def registered(squads: list, start: datetime.date) -> dict:
     return out
 
 
+def earlier_packs(root: Path, pack: str) -> list:
+    """PACK-92: the pack folders loaded before `pack` (gamedata/index.txt order; every listed pack when `pack` is not
+    listed yet). A build reads only these, so rebuilding an earlier start pack never depends on a later one."""
+    names = [l.strip() for l in (root / "index.txt").read_text(encoding="utf-8").splitlines()
+             if l.strip() and not l.lstrip().startswith("#")]
+    if pack in names:
+        names = names[:names.index(pack)]
+    return [root / n for n in names if (root / n).is_dir()]
+
+
 def other_packs_people(root: Path, pack: str) -> set:
     ids = set()
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            for r in _read(p / "people.json") or []:
-                ids.add(r.get("id"))
+    for p in earlier_packs(root, pack):
+        for r in _read(p / "people.json") or []:
+            ids.add(r.get("id"))
     return ids
 
 
@@ -129,13 +138,14 @@ def _remap_squad(sq: dict, keep: dict) -> dict:
 def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
     """Staged seasons after the latest one a loaded pack declares and before `season` (PACK-92)."""
     declared = set()
-    for p in root.iterdir():
-        m = _read(p / "pack.json") if p.is_dir() and p.name != pack else None
+    for p in earlier_packs(root, pack):
+        m = _read(p / "pack.json")
         if isinstance(m, dict):
             declared |= set(m.get("seasons") or [])
     last = max((s for s in declared if s < season), default=None)
     return [d.name for d in sorted((staging / "seasons").iterdir())
-            if d.is_dir() and SEASON_ID.match(d.name) and (last is None or d.name > last) and d.name < season and (d / "season.json").exists()]
+            if d.is_dir() and SEASON_ID.match(d.name) and (last is None or d.name > last) and d.name < season
+            and (d / "season.json").exists()]
 
 
 def season_results(season: str, root: Path, editions: set) -> list:
@@ -195,9 +205,8 @@ def league_era_events(staging: Path, root: Path, pack: str, season: str) -> list
     base = _read(root / "core" / "era" / "baseline.json") or {}
     params = {f"{g}.{k}" for g, t in (base.get("parameters") or {}).items() for k in t}
     have = set()
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            have |= {e.get("id") for e in _read(p / "era" / "events.json") or [] if isinstance(e, dict)}
+    for p in earlier_packs(root, pack):
+        have |= {e.get("id") for e in _read(p / "era" / "events.json") or [] if isinstance(e, dict)}
     end = f"{int(season[:4]) + 1}-06-30"
     out = []
     for rel in promote_season.DRYRUN_ERA_FILES:
@@ -227,10 +236,9 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
 
     # records the season needs that no other loaded pack has, from staging (promote_season's rule)
     have = {k: set() for k in promote_season.KIND_FILE}
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            for kind, fname in promote_season.KIND_FILE.items():
-                have[kind] |= {r.get("id") for r in _read(p / fname) or [] if isinstance(r, dict)}
+    for p in earlier_packs(root, pack):
+        for kind, fname in promote_season.KIND_FILE.items():
+            have[kind] |= {r.get("id") for r in _read(p / fname) or [] if isinstance(r, dict)}
     # PACK-92: a staged man that dedupe.json merged into a man a loaded pack has takes that pack's id (one man, one id)
     keep = keep_ids(staging, have["person"])
     squads = [_remap_squad(sq, keep) for sq in squads]
@@ -328,11 +336,10 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
             g["notes"] = (str(g.get("notes", "")) + " START-89: capacity generated (placeholder, D67); no source "
                           "gave one.").strip()
     ground_ids = {g.get("id") for g in added["ground"]} | {
-        r.get("id") for p in root.iterdir() if p.is_dir() and p.name != pack for r in _read(p / "grounds.json") or []}
+        r.get("id") for p in earlier_packs(root, pack) for r in _read(p / "grounds.json") or []}
     club_recs = {r["id"]: r for r in added["club"]}
-    for p in root.iterdir():
-        if p.is_dir() and p.name != pack:
-            club_recs.update({r["id"]: r for r in _read(p / "clubs.json") or [] if isinstance(r, dict)})
+    for p in earlier_packs(root, pack):
+        club_recs.update({r["id"]: r for r in _read(p / "clubs.json") or [] if isinstance(r, dict)})
     for sq in squads:
         if sq.get("ground"):
             continue
