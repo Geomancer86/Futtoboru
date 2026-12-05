@@ -545,5 +545,18 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
     ],
     "notes": "R-836. From 1924 two Rio championships ran side by side: the LMDT (competition campeonato-carioca) and the AMEA (Fluminense champions 1924, Flamengo 1925). pt Wikipedia names the AMEA as organiser of the 1925 championship; the 1925 LMDT tournament (unofficial per RSSSF Brasil) has no printed table and is not staged."
+  },
+  {
+    "id": "campeonato-paulista-laf",
+    "name": "Campeonato Paulista (LAF)",
+    "longName": "The Sao Paulo championship of the Liga de Amadores de Futebol, rival of the APEA championship (1926-1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839. From 1926 to 1929 two Sao Paulo championships ran side by side: the APEA (competition campeonato-paulista-apea) and the LAF (Paulistano champions 1926, 1927, 1929; SC Internacional 1928 after a playoff). The 1929 LAF was interrupted before the end and the two leagues merged (page note); 1930 prints one league."
   }
 ]

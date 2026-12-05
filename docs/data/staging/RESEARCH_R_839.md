@@ -28,3 +28,9 @@ Sources: RSSSF Brasil `rsssfbrasil.com/tablesr/rj<YYYY>.htm` and `tablessz/sp<YY
 - 1927 Sao Paulo APEA runs to 12 Mar 1928 and 1930 to 4 Jan 1931 (rows kept in the year file).
 - The match lists came through a summarising tool; small misreadings are possible where table and rows differ without a cause (1930 Sao Paulo above all).
 - Not staged: LMDT (unofficial) championships of Rio, top scorers, line-ups.
+
+## Fold (R-839, 2026-12-05)
+- `incoming/R-839/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -14,3 +14,12 @@ Sources read: RSSSF tablesu/uruhist.html (tables 1926-1929, "No championship" fo
 
 ## Not found / next
 Printed match lists for the other clubs; Series B 1926 table and clubs (Chaná, Fénix: no ids); a results source for the 1926-1929 leagues beyond Peñarol; 1930 official games (Centenario opening tournaments, if any); RSSSF 1925 FUF season finale.
+
+## Fold (R-840, 2026-12-05)
+- `incoming/R-840/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

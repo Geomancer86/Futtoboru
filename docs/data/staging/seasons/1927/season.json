@@ -1,0 +1,176 @@
+{
+  "id": "1927",
+  "name": "1927 Season",
+  "description": "Staged pack for the 1927 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1927-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1927/partidos",
+          "notes": "First printed match 1927-04-10 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1927/partidos",
+          "notes": "Last printed match within the year 1927-12-31. Dates are printed for the Penarol matches only (1891.uy club database); the season can run into the following year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1927/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1927, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1927.htm",
+          "notes": "First match printed 1927-04-03 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+          "notes": "Last match printed 1927-12-18 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1927.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1927, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1927",
+      "competition": "uruguayan-primera-division",
+      "name": "1927 Uruguayan Primera Division",
+      "participants": [
+        "rampla-juniors-montevideo",
+        "curcc",
+        "nacional-uruguay",
+        "montevideo-wanderers-uruguay",
+        "sud-america-montevideo",
+        "defensor-montevideo",
+        "misiones-football-club-montevideo",
+        "olimpia-montevideo",
+        "lito-montevideo",
+        "bella-vista-montevideo",
+        "uruguay-club-montevideo",
+        "capurro-montevideo",
+        "cerro-montevideo",
+        "liverpool-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "solferino-montevideo",
+        "rosarino-central-montevideo",
+        "belgrano-montevideo",
+        "universal-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927",
+        "https://1891.uy/campeonatos/1/1927/partidos"
+      ],
+      "notes": "Twenty clubs, 38 rounds (380 matches, 936 goals), Rampla Juniors champions, Colón promoted and five clubs relegated (RSSSF). RSSSF prints 'Uruguay Club' in 11th place, es Wikipedia 'Uruguay Onward'; Uruguay Club is a new record (1891.uy: fusion of Uruguay Onward and Uruguayo). Rows staged: 40 Peñarol rows (1891.uy, 2 pages), 36 scored, 2 unscored counted matches (walkover, award) and 2 void rows; the season ran to 11 Mar 1928."
+    },
+    {
+      "id": "campeonato-carioca-amea-1927",
+      "competition": "campeonato-carioca-amea",
+      "name": "1927 Campeonato Carioca (AMEA)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "bangu-athletic-club",
+        "andarahy-rio",
+        "sport-club-brasil-rio",
+        "villa-isabel-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1927.htm"
+      ],
+      "notes": "R-839: 10 clubs in the printed table, 90 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table clube-de-regatas-do-flamengo."
+    },
+    {
+      "id": "campeonato-paulista-apea-1927",
+      "competition": "campeonato-paulista-apea",
+      "name": "1927 Campeonato Paulista (APEA)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "guarani-campinas",
+        "portuguesa-sao-paulo",
+        "comercial-futebol-clube-ribeirao-preto",
+        "sp-alpargatas-sao-paulo",
+        "republica-sao-paulo",
+        "silex-sao-paulo",
+        "barra-funda-sao-paulo",
+        "corinthians-sbc-sao-paulo",
+        "sport-club-americano-sao-paulo",
+        "primeiro-de-maio-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "comercial-sp-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+      ],
+      "notes": "R-839: 14 clubs in the printed table, 91 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. The table differs from the rows for 4 clubs (table_exceptions)."
+    },
+    {
+      "id": "campeonato-paulista-laf-1927",
+      "competition": "campeonato-paulista-laf",
+      "name": "1927 Campeonato Paulista (LAF)",
+      "participants": [
+        "clube-athletico-paulistano",
+        "hespanha-sao-paulo",
+        "paulista-jundiai",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "germania-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "internacional-sao-paulo",
+        "atletico-santista-santos",
+        "antarctica-sao-paulo",
+        "sant-anna-sao-paulo",
+        "esporte-clube-sirio",
+        "independencia-sao-paulo",
+        "silex-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "taubate-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+      ],
+      "notes": "R-839: 10 clubs in the printed table, 73 rows (29 without goals: walkovers, awards, void or annulled, see the row notes); first in the table clube-athletico-paulistano. The table differs from the rows for 4 clubs (table_exceptions)."
+    }
+  ]
+}
