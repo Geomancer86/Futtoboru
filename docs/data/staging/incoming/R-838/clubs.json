@@ -8,5 +8,15 @@
       "https://www.rsssf.org/tablesa/arg24.html"
     ],
     "notes": "R-838: AAF Copa Campeonato 1924 (16th, 18 points) per RSSSF \"Sportsman\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "excursionistas-buenos-aires",
+    "name": "Excursionistas",
+    "fullName": "Excursionistas",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html"
+    ],
+    "notes": "R-838: Asociacion Amateurs 1925 (14th, 22 points) per RSSSF \"Excursionistas\". Town, founding and full name not researched; not identified with any other club."
   }
 ]

@@ -37,5 +37,31 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg24.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1925",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "velez-sarsfield",
+      "club-atletico-lanus",
+      "gimnasia-y-esgrima-la-plata",
+      "estudiantil-porteno",
+      "sportivo-buenos-aires",
+      "club-atletico-san-isidro",
+      "hispano-argentino",
+      "argentino-del-sud",
+      "banfield-athletic-club",
+      "club-atletico-atlanta",
+      "barracas-central",
+      "club-atletico-tigre",
+      "ferro-carril-oeste",
+      "quilmes-cricket-club"
+    ],
+    "reason": "Asociacion Amateurs 1925. The printed table equals the rows for 21 of 25 clubs. Independiente and Velez Sarsfield: the table counts the goals of Independiente v Velez Sarsfield (25 October, printed 1-1, suspended at 78 minutes, Velez Sarsfield won the points), the rows hold it as an award without goals (Independiente GF 30 GA 18 against 29 and 17; Velez Sarsfield GF 19 GA 30 against 18 and 29). Lanus and Gimnasia y Esgrima LP: the table counts the printed 1-2 of Lanus v Gimnasia y Esgrima LP (21 June, 'Later Lanus won points'; award to Lanus, row without goals; Lanus GF 22 GA 21 against 21 and 19, Gimnasia y Esgrima GF 21 GA 25 against 19 and 24). Also listed: awards (withdrawals) as rows without goals: Sportivo Buenos Aires lp-wp San Isidro, Argentino del Sud lp-wp Sportivo Almagro, Banfield wp-lp Atlanta (Atlanta withdrew), Barracas Central wp-lp San Isidro, Gimnasia y Esgrima LP wp-lp Tigre, San Isidro lp-wp Independiente, Sportivo Buenos Aires lp-wp Barracas Central; matches suspended and continued or played again are a row without goals plus the later row (Velez Sarsfield v Sportivo Almagro, printed 0-1 at 45 minutes on 14 June, continued 6 December; Ferro Carril Oeste v Quilmes, printed 0-1 at 30 minutes on 5 July, continued 29 November; Estudiantil Porteno v Sportivo Buenos Aires, printed 0-0 at 65 minutes on 16 August, played again 22 November). Matches suspended and not continued keep the printed score. Sportivo Almagro is mapped to hispano-argentino (as R-832).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html"
+    ]
   }
 ]
