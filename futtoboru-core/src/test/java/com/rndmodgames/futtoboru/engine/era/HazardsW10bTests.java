@@ -112,9 +112,7 @@ class HazardsW10bTests extends BaseTest {
             m.setName("A");
             m.setLastname(role);
             m.setRole(role);
-            StaffJudgement j = new StaffJudgement();
-            j.setMental(CommitteeMember.TREASURER.equals(role) ? mental : 12);
-            m.setJudgement(j);
+            m.setJudgement(new StaffJudgement(10, 10, CommitteeMember.TREASURER.equals(role) ? mental : 12, 10, null, List.of()));
             cc.getMembers().add(m);
         }
         c.setCommittee(cc);
