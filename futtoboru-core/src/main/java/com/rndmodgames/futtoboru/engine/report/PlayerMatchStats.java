@@ -40,10 +40,14 @@ public final class PlayerMatchStats {
         FAIR_CHARGES("stats_fair_charges"),
         /** the ball taken off a dribbler (CHARGE, ball won) */
         TACKLES("stats_tackles"),
-        /** passes and crosses kicked (PASS) */
+        /** passes kicked (PASS); PASS-WHY: along the ground only, in a log that marks its long balls */
         PASSES("stats_passes"),
         /** of those, the ones that found a team-mate */
-        PASSES_FOUND("stats_passes_found");
+        PASSES_FOUND("stats_passes_found"),
+        /** PASS-WHY: long balls kicked: lofted passes and crosses (a log since the split; before, inside PASSES) */
+        LONG_BALLS("stats_long_balls"),
+        /** of those, the ones that found a team-mate */
+        LONG_FOUND("stats_long_found");
 
         private final String labelKey;
 
@@ -61,6 +65,8 @@ public final class PlayerMatchStats {
     private final int[][] counts = new int[N][Count.values().length];
     /** true when the log keeps passes and charges (MD-02h) */
     private boolean passesKept;
+    /** PASS-WHY: true when the log counts long balls apart from the passes */
+    private boolean longKept;
 
     private PlayerMatchStats() {
     }
@@ -93,7 +99,11 @@ public final class PlayerMatchStats {
     public java.util.List<Count> shown() {
         java.util.List<Count> out = new java.util.ArrayList<>();
         for (Count c : Count.values()) {
-            if (passesKept || (c != Count.PASSES && c != Count.PASSES_FOUND && c != Count.FAIR_CHARGES
+            if (c == Count.LONG_BALLS || c == Count.LONG_FOUND) {
+                if (longKept) {
+                    out.add(c);
+                }
+            } else if (passesKept || (c != Count.PASSES && c != Count.PASSES_FOUND && c != Count.FAIR_CHARGES
                     && c != Count.TACKLES)) {
                 out.add(c);
             }
@@ -129,8 +139,14 @@ public final class PlayerMatchStats {
             row[Count.GOALS.ordinal()] = goals;
             row[Count.FOULS.ordinal()] = given(c, ref, MatchEventType.FOUL);
             row[Count.OFFSIDES.ordinal()] = given(c, ref, MatchEventType.OFFSIDE_APPEAL);
-            row[Count.PASSES.ordinal()] = c.count(ref, MatchEventType.PASS, false);
+            // PASS-WHY: buckets 0/1 ground (an older count: all), 2/3 long balls; the odd ones found a man
+            row[Count.PASSES.ordinal()] = c.count(ref, MatchEventType.PASS, false, 0)
+                    + c.count(ref, MatchEventType.PASS, false, 1);
             row[Count.PASSES_FOUND.ordinal()] = c.count(ref, MatchEventType.PASS, false, 1);
+            row[Count.LONG_BALLS.ordinal()] = c.count(ref, MatchEventType.PASS, false, 2)
+                    + c.count(ref, MatchEventType.PASS, false, 3);
+            row[Count.LONG_FOUND.ordinal()] = c.count(ref, MatchEventType.PASS, false, 3);
+            s.longKept |= row[Count.LONG_BALLS.ordinal()] > 0;
             row[Count.FAIR_CHARGES.ordinal()] = c.count(ref, MatchEventType.CHARGE, false, MatchEvent.CHARGE_FAIR);
             row[Count.TACKLES.ordinal()] = c.count(ref, MatchEventType.CHARGE, false, MatchEvent.BALL_WON);
         }
@@ -182,9 +198,10 @@ public final class PlayerMatchStats {
                     break;
                 case PASS:
                     s.passesKept = true;
-                    s.add(a, Count.PASSES);
+                    s.longKept |= e.passLong();
+                    s.add(a, e.passLong() ? Count.LONG_BALLS : Count.PASSES);
                     if (e.passFound()) {
-                        s.add(a, Count.PASSES_FOUND);
+                        s.add(a, e.passLong() ? Count.LONG_FOUND : Count.PASSES_FOUND);
                     }
                     break;
                 case CHARGE:
@@ -200,6 +217,11 @@ public final class PlayerMatchStats {
             }
         }
         return s;
+    }
+
+    /** PASS-WHY: the "found" count shown with {@code c} as "found/kicked" (passes, long balls), null for the others */
+    public static Count foundOf(Count c) {
+        return c == Count.PASSES ? Count.PASSES_FOUND : c == Count.LONG_BALLS ? Count.LONG_FOUND : null;
     }
 
     private void add(int i, Count c) {

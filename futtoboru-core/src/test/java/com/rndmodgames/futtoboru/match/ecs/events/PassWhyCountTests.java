@@ -8,7 +8,10 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.engine.report.MatchManCounts;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.PlayerMatchStats;
+import com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count;
 import com.rndmodgames.futtoboru.engine.report.MatchStats.Row;
 import com.rndmodgames.futtoboru.engine.report.TallyAccess;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
@@ -133,6 +136,53 @@ class PassWhyCountTests {
         assertEquals(live.encode(), MatchStats.decode(live.encode()).encode(), "T3 round trip");
     }
 
+    /** the log of {@link #script()} and {@link #script2()} as the stored log keeps it */
+    private static MatchEventLog scriptedLog() {
+        MatchEventLog log = new MatchEventLog(30, 45, -1, 0);
+        StatsDetector d = new StatsDetector(teams(), slots(), log);
+        for (ActionRecord r : script()) {
+            d.action(r, r.tick);
+        }
+        d.law(out(180), 180);
+        for (ActionRecord r : script2()) {
+            d.action(r, r.tick);
+        }
+        return log;
+    }
+
+    /** the men's counts (from the log and from the stored per-man counts) add up to the team rows, side by side */
+    private static void assertMenAddUp(MatchEventLog log) {
+        MatchStats team = MatchStats.fromEvents(log, null);
+        PlayerMatchStats[] all = { PlayerMatchStats.fromEvents(log),
+                PlayerMatchStats.fromCounts(MatchManCounts.decode(MatchManCounts.fromLog(log).encode())) };
+        for (PlayerMatchStats men : all) {
+            for (boolean home : new boolean[] { true, false }) {
+                String side = home ? "home" : "away";
+                assertEquals(team.value(Row.PASSES, home), men.total(home, Count.PASSES), "passes " + side);
+                assertEquals(team.value(Row.PASSES_FOUND, home), men.total(home, Count.PASSES_FOUND), "found " + side);
+                if (team.shown(Row.LONG_BALLS)) {
+                    assertEquals(team.value(Row.LONG_BALLS, home), men.total(home, Count.LONG_BALLS), "long " + side);
+                    assertEquals(team.value(Row.LONG_FOUND, home), men.total(home, Count.LONG_FOUND),
+                            "long found " + side);
+                }
+            }
+            assertEquals(team.shown(Row.LONG_BALLS), men.shown().contains(Count.LONG_BALLS), "long balls shown alike");
+        }
+    }
+
+    @Test
+    void theMensPassesAddUpToTheTeamRows() {
+        MatchEventLog log = scriptedLog();
+        assertMenAddUp(log);
+        PlayerMatchStats men = PlayerMatchStats.fromEvents(log);
+        assertEquals(1, men.count(true, 2, Count.PASSES), "the home ground pass");
+        assertEquals(1, men.count(true, 3, Count.LONG_BALLS));
+        assertEquals(1, men.count(true, 3, Count.LONG_FOUND));
+        assertEquals(1, men.count(false, 3, Count.LONG_BALLS), "the away cross");
+        assertEquals(Count.LONG_FOUND, PlayerMatchStats.foundOf(Count.LONG_BALLS));
+        assertEquals(Count.PASSES_FOUND, PlayerMatchStats.foundOf(Count.PASSES));
+    }
+
     @Test
     void aLogFromBeforeTheSplitKeepsItsLongBallsInThePasses() {
         MatchEventLog log = new MatchEventLog(30, 45, -1, 0);
@@ -143,6 +193,8 @@ class PassWhyCountTests {
         assertEquals(MatchStats.UNKNOWN, s.value(Row.LONG_BALLS, true));
         assertFalse(s.shown(Row.LONG_BALLS));
         assertFalse(s.unknownRows(1888).contains(Row.LONG_BALLS), "not listed as uncounted");
+        assertMenAddUp(log); // the men keep the combined figure too
+        assertEquals(2, PlayerMatchStats.fromEvents(log).total(true, Count.PASSES));
 
         MatchStats t2 = MatchStats.decode("T2:55,2,9,5,4,3,2,1,2,3,0,120,80,67,6,4,45,1,6,3,2,2,3,2,1,3,1,100,60,60,5,3");
         assertEquals(120, t2.value(Row.PASSES, true));

@@ -73,6 +73,15 @@ class MatchStatsTallyPlayTest {
             }
             assertEquals(watched.encode(), live.result().stats(), "the result keeps the same numbers");
             assertTrue(unwatched.value(Row.PASSES, true) > 0);
+            // PASS-WHY: the men's passes and long balls add up to the team rows
+            com.rndmodgames.futtoboru.engine.report.PlayerMatchStats men =
+                    com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.fromEvents(stored);
+            for (boolean home : new boolean[] { true, false }) {
+                assertEquals(unwatched.value(Row.PASSES, home), men.total(home,
+                        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES), surface + " passes");
+                assertEquals(unwatched.value(Row.LONG_BALLS, home), men.total(home,
+                        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.LONG_BALLS), surface + " long");
+            }
         }
     }
 }
