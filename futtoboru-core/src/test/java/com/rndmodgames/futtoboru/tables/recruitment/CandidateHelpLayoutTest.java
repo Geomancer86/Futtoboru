@@ -64,6 +64,10 @@ class CandidateHelpLayoutTest extends ScreenHarness {
                 place(stage, size, screen);
                 String where = where("candidates help", size);
                 assertFits(stage, screen, where);
+                assertFalse(text(screen).contains(LanguageModLoader.getValue("candidates_help_what")),
+                        where + ": the long help is folded away");
+                press(screen.<com.badlogic.gdx.scenes.scene2d.ui.Button>findActor("u8-help")); // QOL2-U8: the "?"
+                settle(stage);
                 String shown = text(screen);
                 assertTrue(shown.contains(LanguageModLoader.getValue("candidates_help_what")), where + ": what is this");
                 assertTrue(shown.contains(advice.stepLine()), where + ": next step");
