@@ -34,7 +34,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
 | PROMO-PEOPLE: D68: core births R-710/722/725/729/733, R-726 core-id dedupes (Kelso by hand), R-747 core restores | WORKSTATION | `ws/PROMO-PEOPLE` | 2026-12-05 |
-| CAREER-04c: D67 staff school (DIFFICULTY §2.3): mentors (trainer, committee men, captain, clerk, friendly paper) speed his learning, ranks, 8-week rule, cap +50%; AI season-end step; facilities behind grounds fields | WORKSTATION | `ws/CAREER-04c` | 2026-12-05 |
 | DIFF-03: D67 Custom rows panel (each row Easy/Normal/Hard or a value inside the bounds), difficulty tags on career and save lists, Make it easier + difficultyFloor checked | WORKSTATION | `ws/DIFF-03` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
