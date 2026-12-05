@@ -1,0 +1,60 @@
+{
+  "id": "1896",
+  "name": "1896 Season",
+  "description": "Staged pack for the 1896 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1896-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1896.html",
+    "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1896",
+      "competition": "argentine-primera-division",
+      "name": "1896 Argentine Association Football League",
+      "participants": [
+        "lomas-academy",
+        "flores-athletic",
+        "lomas-athletic",
+        "belgrano-athletic-club",
+        "retiro-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1896.html",
+        "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Five clubs as printed by RSSSF (Championship Cup: Lomas Academy, Flores Athletic, Lomas Athletic, Belgrano Athletic, Retiro Athletic) and en Wikipedia. Format as printed by en Wikipedia: a league of five teams, each playing each other twice (eight matches per club; RSSSF lists 16 rounds and 20 matches, en says 21 matches). Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). Dates 10 May (Flores Athletic 4-2 Retiro Athletic) to 15 August (RSSSF round dates are bracketed, i.e. reconstructed; round 16 is dated 5 July, out of sequence). Belgrano Athletic debuts. 'Championship Cup' is the RSSSF heading; no separate cup edition. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1896.html",
+          "notes": "First match printed 10 May 1896 (RSSSF, bracketed date, and en Wikipedia). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-15",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1896.html",
+          "notes": "Last match printed 15 August 1896 (RSSSF round 15, bracketed date, and en Wikipedia). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1896.html",
+          "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1896, every month in the start year (inverted)."
+    }
+  ]
+}
