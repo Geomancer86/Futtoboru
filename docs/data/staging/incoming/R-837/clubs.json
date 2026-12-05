@@ -1,0 +1,285 @@
+[
+  {
+    "id": "lito-montevideo",
+    "name": "Lito",
+    "fullName": "Lito (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1921"
+    ],
+    "notes": "R-837: Lito, 6th in 1921 and promoted for 1921 (es Wikipedia 1921); stayed in the AUF league 1921-1924. A Lito faction (\"Lito cuadrado\", told apart by its crest, es Wikipedia 1923) went to the FUF: see atletico-lito-montevideo. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-wanderers-montevideo",
+    "name": "Atletico Wanderers",
+    "fullName": "Atletico Wanderers (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+    ],
+    "notes": "R-837: The side that won the dissident FUF league 1923 as printed by RSSSF \"Atletico Wanderers\" (es Wikipedia 1923: Wanderers entered the FUF as Atletico Wanderers). The AUF league kept montevideo-wanderers-uruguay (both played in 1923 and 1924), so the two are separate records; whether they share an institution is not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-lito-montevideo",
+    "name": "Atletico Lito",
+    "fullName": "Atletico Lito (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF faction of Lito, printed Lito by RSSSF and Atletico Lito on 1891.uy (es Wikipedia 1923: \"Lito cuadrado\"). The AUF league kept lito-montevideo (both played in 1923 and 1924), so separate records; link not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-charley-montevideo",
+    "name": "Atletico Charley",
+    "fullName": "Atletico Charley (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF Charley (printed Charley by RSSSF, Atletico Charley on 1891.uy 1924). The AUF league kept charley-montevideo (both played in 1923 and 1924), so separate records; link not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "penarol-del-plata-montevideo",
+    "name": "Penarol del Plata",
+    "fullName": "Penarol del Plata",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (5th and 10th); Parque Dallegri on Av. Larranaga y Asilo per 1891.uy 1924. Not Penarol (curcc). No founding date, ground or colours read."
+  },
+  {
+    "id": "rosarino-central-montevideo",
+    "name": "Rosarino Central",
+    "fullName": "Rosarino Central",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "olimpia-montevideo",
+    "name": "Olimpia",
+    "fullName": "Olimpia (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924; city not printed in the sources read (assumed Montevideo area: unverified). No founding date, ground or colours read."
+  },
+  {
+    "id": "roberto-chery-montevideo",
+    "name": "Roberto Chery",
+    "fullName": "Roberto Chery",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "roland-moor-montevideo",
+    "name": "Roland Moor",
+    "fullName": "Roland Moor",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924; own field per 1891.uy 1924 (\"Field de Roland Moor\"). No founding date, ground or colours read."
+  },
+  {
+    "id": "las-piedras-futbol-club",
+    "name": "Las Piedras",
+    "fullName": "Las Piedras Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (1891.uy: Las Piedras F.C., Parque Alfonso de Las Piedras). Not juventud-las-piedras (not merged on name). No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguayo-montevideo",
+    "name": "Uruguayo",
+    "fullName": "Uruguayo",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (Uruguayo, distinct from Uruguay Bequelo, which has its own FUF row in 1923). No founding date, ground or colours read."
+  },
+  {
+    "id": "oriental-pocitos-montevideo",
+    "name": "Oriental Pocitos",
+    "fullName": "Oriental Pocitos",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. Not merged with oriental-montevideo (name only). No founding date, ground or colours read."
+  },
+  {
+    "id": "solferino-montevideo",
+    "name": "Solferino",
+    "fullName": "Solferino",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguay-bequelo-montevideo",
+    "name": "Uruguay Bequelo",
+    "fullName": "Uruguay Bequelo",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923 (RSSSF: Bequelo; 1891.uy: Uruguay Bequelo), relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "sayago-montevideo",
+    "name": "Sayago",
+    "fullName": "Sayago",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated; Parque Reyes, the old Bristol field on Av. Millan y 2da Rivera (1891.uy). No founding date, ground or colours read."
+  },
+  {
+    "id": "san-carlos-taurino",
+    "name": "San Carlos Taurino",
+    "fullName": "San Carlos Taurino",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "triumph-juniors-montevideo",
+    "name": "Triumph Juniors",
+    "fullName": "Triumph Juniors",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "treinta-y-tres-uruguay-club",
+    "name": "Treinta y Tres",
+    "fullName": "Treinta y Tres-Uruguay",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated (1891.uy: Treinta y Tres-Uruguay). No founding date, ground or colours read."
+  },
+  {
+    "id": "miguelete-montevideo",
+    "name": "Miguelete",
+    "fullName": "Miguelete",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "belvedere-montevideo",
+    "name": "Belvedere",
+    "fullName": "Belvedere",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "firestone-montevideo",
+    "name": "Firestone",
+    "fullName": "Firestone",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "livingstone-montevideo",
+    "name": "Livingstone",
+    "fullName": "Livingstone",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "sportivo-aguada-montevideo",
+    "name": "Sportivo Aguada",
+    "fullName": "Sportivo Aguada",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguay-for-ever-montevideo",
+    "name": "Uruguay For Ever",
+    "fullName": "Uruguay For Ever",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, last (0-1-30), relegated (RSSSF: Uruguay Forever). No founding date, ground or colours read."
+  }
+]
