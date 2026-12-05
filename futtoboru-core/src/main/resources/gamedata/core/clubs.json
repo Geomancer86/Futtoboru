@@ -842,5 +842,101 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
     ],
     "notes": "Founded 1872 at Alexandria, Vale of Leven, backed by Archibald Orr-Ewing's dye works (the page says the works gave players time and facilities; 'works' origin is an interpretation). Scottish Cup winners 1877, 1878, 1879. League founder member; re-elected 1891; last in 1891-92 with 5 points and not re-elected. Exact founding date not stated."
+  },
+  {
+    "id": "mossend-swifts",
+    "name": "Mossend Swifts",
+    "fullName": "Mossend Swifts Football Club",
+    "founded": 1880,
+    "country": "scotland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+    ],
+    "notes": "Founded 1880 in the shale-mining village of Mossend, West Lothian (not the Mossend in Lanarkshire). Played at Burnvale Park, then Mossend Park (1888-1903). Won the Rosebery Charity Cup 1888-89, East of Scotland Shield 1887-88, King Cup 1886-87 and 1887-88. Merged with West Calder in May 1903 as West Calder Swifts. Capped: Bob Boyd (1889, 1891) and Dave Ellis (1892). 'Works' origin is an interpretation (mining village side)."
+  },
+  {
+    "id": "montrose",
+    "name": "Montrose",
+    "fullName": "Montrose Football Club",
+    "founded": 1879,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose_F.C."
+    ],
+    "notes": "Association rules adopted at the annual meeting of 13 October 1879 (earlier clubs 1871 and 8 September 1877); first match v Arbroath Wanderers 8 November 1879 (lost 0-4). Links Park (present ground) from 1887 on land rented from the Auld Kirk. Scottish Cup debut 1887 (7-5 at Broughty); beat Aberdeen by 1890; first trophy the Forfarshire Cup in 1892 (5-3 v Dundee East End). Joined the Scottish League only in 1923. Nickname The Gable Endies. Alexander Keiller (spelt Keillor on the page) was the first Montrose man capped (1891); George Bowman capped 1892."
+  },
+  {
+    "id": "hurlford",
+    "name": "Hurlford",
+    "fullName": "Hurlford Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford",
+      "https://en.wikipedia.org/wiki/Hurlford_United_F.C."
+    ],
+    "notes": "Ayrshire village club of the 1880s-90s, supplier of David Black (Scotland, 1889) and Thomas Hamilton (1891). Founding and ground not sourced; Hurlford United (page infobox 1912, Blair Park) is a later club and is not claimed as its successor. Name-only record."
+  },
+  {
+    "id": "ayr",
+    "name": "Ayr",
+    "fullName": "Ayr Football Club",
+    "country": "scotland",
+    "founded": 1879,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_F.C.",
+      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+    ],
+    "notes": "R-38: Ayr FC, founded 1879 by the merger of Ayr Thistle and Ayr Academicals; Springvale Park 1879-84, Beresford Park 1884-88, Somerset Park from 1888 (merged with Ayr Parkhouse into Ayr United in 1910). First Scottish Cup entry 1879-80. James Logan, capped v Wales 21 Mar 1891, was an Ayr man (name as printed in the cap source). | R-77: ended in 1910 when it merged with Ayr Parkhouse into ayr-united (Somerset Park, Division Two 1897-1910)."
+  },
+  {
+    "id": "linthouse",
+    "name": "Linthouse",
+    "fullName": "Linthouse Football Club",
+    "country": "scotland",
+    "founded": 1881,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linthouse_F.C."
+    ],
+    "notes": "R-38: Govan club founded 1881 out of an athletics club; navy blue; Langlands Park (south edge of Govan), moved to Govandale Park in 1894; a founder of the Scottish Football Alliance in 1891 and its first champions (1891-92); dissolved 1900. William Bowie, capped v Ireland 28 Mar 1891, was a Linthouse man."
+  },
+  {
+    "id": "royal-albert",
+    "name": "Royal Albert",
+    "fullName": "Royal Albert Football Club",
+    "country": "scotland",
+    "founded": 1878,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+    ],
+    "notes": "R-38: Larkhall club founded 1878 by the merger of two pit sides owned by a Capt. Johns, who named it after his boat; Raploch Park (record 5,000 v Celtic in the 1890-91 Scottish Cup, fifth round). Played in the first penalty kick in football, v Airdrieonians on 6 Jun 1891 (James McLuggage scored it). John Clelland was its only full Scotland cap (v Ireland 28 Mar 1891). Senior club wound up 1927."
+  },
+  {
+    "id": "moffat",
+    "name": "Moffat",
+    "fullName": "Moffat Football Club",
+    "country": "scotland",
+    "founded": 1880,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat_F.C."
+    ],
+    "notes": "R-38: Dumfriesshire club founded 1880; Scottish Cup from 1881-82; Churchill Cup 1888 and 1890, Southern Counties Charity Cup 1888; beat the 5th Kirkcudbrightshire Rifle Volunteers in 1889-90 and lost a fifth-round replay to Dundee East End; stayed amateur and declined by 1893; played on the Well Village Cricket Field, Ballplay Road. James Fraser, capped v Ireland 28 Mar 1891, was a Moffat man."
+  },
+  {
+    "id": "dykebar",
+    "name": "Dykebar",
+    "fullName": "Dykebar Football Club",
+    "country": "scotland",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dykebar_F.C."
+    ],
+    "notes": "R-38: Paisley club founded 1879, first competitive season 1885-86, SFA member 1887; Thistle Park (Paisley Thistle cricket ground) from Oct 1885, earlier Greenhill; 'fully 5,000' v St Mirren in the 1888-89 Scottish Cup; best Cup run 1887-88 (beat Morton 5-2, third round); Renfrewshire Cup semi-finalists 1889-90. Dissolved 1895 after money troubles. William Paul (b. 1867), capped v Ireland 28 Mar 1891, was its man."
   }
 ]

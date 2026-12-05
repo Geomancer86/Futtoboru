@@ -185,6 +185,8 @@ public final class LeagueFoundingDay {
         save.getMainAuthority().getLeagues().add(league);
         fillShort(ctx, founders, year, now);
         new LeagueFixtureGenerator(save).generateLeagueFixtures(league, first.getStartDate(), first.getEndDate());
+        List<Club> outside = enterLeagueless(ctx, f, year, now);
+        fillShort(ctx, outside, year, now);
         Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", league.getName() + " founded on " + now.toLocalDate()
                 + " with " + founders.size() + " clubs; " + first.getName() + " opens " + first.getStartDate().toLocalDate());
 
@@ -269,6 +271,38 @@ public final class LeagueFoundingDay {
         }
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
         return founders;
+    }
+
+    /**
+     * PACK-89 (producer's pick): the country's clubs that were not founders (competitions.json {@code leaguelessClubs}:
+     * Queen's Park, Hibernian... in 1890) enter the world the same day, outside the league: no table row, but grounds,
+     * squads, committees, friendlies, local cups and finances like every AI club (D31). Only clubs with a squad in the
+     * data (built by the loader as of the day) enter; a club already in the world or in a league is left as it is.
+     */
+    static List<Club> enterLeagueless(Context ctx, FoundedLeague f, int year, LocalDateTime now) {
+        SaveGame save = ctx.game();
+        List<Club> out = new ArrayList<>();
+        ClubIdentities identities = null;
+        for (String id : f.leagueless()) {
+            Club club = ctx.database().getClubByDataId(id);
+            if (club == null || f.founders().contains(id) || out.contains(club) || Leagues.of(save, club) != null) {
+                continue;
+            }
+            if (save.addClub(club)) {
+                if (identities == null) {
+                    identities = ClubIdentities.loadDefault();
+                }
+                CommitteeManager.ensure(save, club, ctx.random());
+                AiTactics.ensure(club, now, identities);
+                out.add(club);
+            }
+        }
+        if (!out.isEmpty()) {
+            com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
+            Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", out.size() + " " + f.countryDataId()
+                    + " clubs outside the " + f.competitionDataId() + " enter the world on " + now.toLocalDate());
+        }
+        return out;
     }
 
     /** true when {@code other} is a league of the same country above {@code level} (a smaller number). */

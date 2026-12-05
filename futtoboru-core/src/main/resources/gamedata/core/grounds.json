@@ -773,5 +773,90 @@
     ],
     "capacity": 5000,
     "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+  },
+  {
+    "id": "hurlford-ground",
+    "name": "Hurlford ground",
+    "capacity": 2000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford"
+    ],
+    "notes": "PACK-89: generated ground for hurlford 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+  },
+  {
+    "id": "raith-rovers-ground",
+    "name": "Raith Rovers ground",
+    "capacity": 2000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+    ],
+    "notes": "PACK-89: generated ground for raith-rovers 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+  },
+  {
+    "id": "mossend-park",
+    "name": "Mossend Park",
+    "opened": 1888,
+    "description": "Mossend Swifts' ground in the West Lothian shale village of Mossend from 1888 until the 1903 merger; the club played at Burnvale Park before. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+    ],
+    "notes": "R-29: no capacity, landlord or rent found."
+  },
+  {
+    "id": "links-park-1887",
+    "name": "Links Park",
+    "opened": 1887,
+    "description": "Montrose ground on rented Auld Kirk land, moved to in 1887 after the first Links Park east of Dorward House proved unsuitable for football. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose_F.C."
+    ],
+    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent."
+  },
+  {
+    "id": "somerset-park",
+    "name": "Somerset Park",
+    "opened": 1888,
+    "description": "Ayr FC's ground from 1888 (after a clash with the Annual Cattle Show at Beresford Park) until the 1910 merger into Ayr United and beyond. First match a 3-0 win over Aston Villa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_F.C.",
+      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+    ],
+    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185."
+  },
+  {
+    "id": "langlands-park",
+    "name": "Langlands Park",
+    "description": "Linthouse's ground on the southern edge of Govan until the move to Govandale Park in 1894.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linthouse_F.C."
+    ],
+    "notes": "R-38: opening year, capacity and rent not given."
+  },
+  {
+    "id": "raploch-park",
+    "name": "Raploch Park",
+    "description": "Royal Albert's ground at Larkhall, where a record 5,000 saw the 1890-91 Scottish Cup tie with Celtic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+    ],
+    "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity."
+  },
+  {
+    "id": "well-village-cricket-field",
+    "name": "Well Village Cricket Field",
+    "description": "Moffat's ground on Ballplay Road, shared with cricket.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat_F.C."
+    ],
+    "notes": "R-38: opening year, capacity and rent not given."
+  },
+  {
+    "id": "thistle-park-paisley",
+    "name": "Thistle Park (Paisley)",
+    "description": "The Paisley Thistle cricket club's ground, rented by Dykebar from October 1885 (earlier Greenhill). About 5,000 attended the 1888-89 Scottish Cup tie with St Mirren.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dykebar_F.C."
+    ],
+    "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given."
   }
 ]

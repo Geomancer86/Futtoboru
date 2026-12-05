@@ -287,7 +287,9 @@ public class GameData {
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                 "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
-                "replaces", "ref:competition");
+                "replaces", "ref:competition",
+                // PACK-89: the country's clubs that enter the world on the founding day outside the league
+                "leaguelessClubs", "refs?:club");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",
@@ -798,7 +800,9 @@ public class GameData {
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
                     && !playsCountry(season, c.ref("country"))) { // FOUND-DIV3: see playsCountry
-                for (String club : c.refs("founders")) {
+                java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
+                entering.addAll(c.refs("leaguelessClubs")); // PACK-89
+                for (String club : entering) {
                     if (!participants.contains(club)) {
                         out.add(club);
                     }

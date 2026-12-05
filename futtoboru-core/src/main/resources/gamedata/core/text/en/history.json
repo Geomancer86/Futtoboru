@@ -647,6 +647,79 @@
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
       ]
+    },
+    "mossend-swifts": {
+      "hook": "A West Lothian shale-village club with two Scotland men.",
+      "history": [
+        "Mossend Swifts were founded in 1880 in the mining village of Mossend in West Lothian and played at Mossend Park from 1888. They won the Rosebery Charity Cup in 1888-89 and the East of Scotland Shield and King Cup in 1887-88.",
+        "Bob Boyd played for Scotland in 1889 and 1891 and Dave Ellis in 1892. The club merged with West Calder in 1903."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+      ]
+    },
+    "montrose": {
+      "hook": "The Gable Endies: first capped in 1891, first trophy in 1892.",
+      "history": [
+        "Montrose took up association rules in 1879 and settled at Links Park in 1887. Within a few years they were counted among the stronger sides in Scotland, beating Aberdeen by 1890. Alexander Keiller became their first Scotland international in 1891 and George Bowman followed in 1892, the year the club won its first trophy, the Forfarshire Cup. The club did not join the Scottish League until 1923."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montrose_F.C."
+      ]
+    },
+    "hurlford": {
+      "hook": "Hurlford: an Ayrshire village side that sent two men to Scotland.",
+      "history": [
+        "Hurlford, a village near Kilmarnock, supplied two Scotland internationals in these years: David Black in 1889 and Thomas Hamilton in 1891. Nothing else about the club has been found."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hurlford"
+      ]
+    },
+    "ayr": {
+      "hook": "Ayr before Ayr United",
+      "history": [
+        "Ayr FC were formed in 1879 when Ayr Thistle and Ayr Academicals joined forces. They played at Springvale Park, then Beresford Park, and in 1888 moved to Somerset Park, which they kept until the 1910 merger with Ayr Parkhouse made Ayr United. James Logan of Ayr played for Scotland against Wales in March 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayr_F.C."
+      ]
+    },
+    "linthouse": {
+      "hook": "Linthouse: the first Alliance champions",
+      "history": [
+        "Linthouse grew out of an athletics club in 1881 and played at Langlands Park, on the southern edge of Govan, in navy blue. In 1891 they helped found the Scottish Football Alliance and won its first title in 1891-92. William Bowie was capped for Scotland from Linthouse in March 1891. The club was dissolved in 1900."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Linthouse_F.C."
+      ]
+    },
+    "royal-albert": {
+      "hook": "Royal Albert of Larkhall",
+      "history": [
+        "Royal Albert were formed in 1878 at Larkhall from two pit teams whose owner named the club after his boat. At Raploch Park 5,000 watched the 1890-91 Scottish Cup tie with Celtic. On 6 June 1891 they were in the first match to see a penalty kick given, at Airdrie, and James McLuggage scored it. John Clelland was their one full Scotland international, in March 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+      ]
+    },
+    "moffat": {
+      "hook": "Moffat: an amateur club in the Borders",
+      "history": [
+        "Moffat were founded in 1880 and played on the Well Village cricket field. Several local clergy held office in the club. They won the Churchill Cup in 1888 and 1890 and reached the fifth round of the Scottish Cup in 1889-90, losing to Dundee East End after a replay. They stayed amateur while the game turned professional. James Fraser played for Scotland from Moffat in March 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moffat_F.C."
+      ]
+    },
+    "dykebar": {
+      "hook": "Dykebar of Paisley",
+      "history": [
+        "Dykebar were founded in 1879 but only played competitively from 1885-86. They rented Thistle Park, the Paisley Thistle cricket ground, and drew about 5,000 for a Scottish Cup tie with St Mirren in 1888-89. William Paul played for Scotland from Dykebar in March 1891. Money troubles and the cost of renting a cricket ground ended the club in 1895."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dykebar_F.C."
+      ]
     }
   },
   "person": {

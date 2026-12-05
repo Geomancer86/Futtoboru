@@ -268,7 +268,9 @@ SPECS = {
                     # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                     "founded": ("datetime", False), "founders": ("refs?:club", False),
                     # FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
-                    "replaces": ("ref:competition", False)},
+                    "replaces": ("ref:competition", False),
+                    # PACK-89: the country's clubs that enter the world on the founding day outside the league
+                    "leaguelessClubs": ("refs?:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
