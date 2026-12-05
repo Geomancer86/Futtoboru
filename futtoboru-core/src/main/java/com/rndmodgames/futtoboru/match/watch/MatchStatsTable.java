@@ -17,11 +17,19 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <p>MD-01i: never a bare dash. The rows the match has no count of (every row but the goals and the men hurt on an
  * instant result) are not printed as dashes; they are named together under the table with "the reporter kept no
  * count" (no number is drawn for them, pillar 3).
+ *
+ * <p>PASS-WHY: when the passes are counted, a line under the table says why so few find a man in the era of the match
+ * (the dribbling game before 1900) and what is counted: passes along the ground, long balls (lofted kicks and crosses)
+ * apart, clearances in neither.
  */
 public final class MatchStatsTable extends VisTable {
 
     /** name of the "kept no count" line (tests) */
     public static final String NO_COUNT = "stats-no-count";
+    /** name of the pass "why" line (tests) */
+    public static final String PASS_WHY = "stats-pass-why";
+    /** PASS-WHY: the last season of the dribbling game's line (placeholder, D30: combination play spread by 1900) */
+    static final int DRIBBLING_ERA_LAST_YEAR = 1899;
 
     /** @param ink colour token of the numbers and names, {@code soft} that of the labels */
     public MatchStatsTable(MatchStats stats, String homeName, String awayName, int year, String ink, String soft) {
@@ -35,7 +43,7 @@ public final class MatchStatsTable extends VisTable {
         // so a label never draws over the away column (PT-FIX-STATS)
         float centre = UiTheme.size("col.value");
         for (MatchStats.Row row : MatchStats.rows(year)) {
-            if (!unknown.contains(row)) {
+            if (stats.shown(row)) {
                 centre = Math.max(centre, new WrapLabel(LanguageModLoader.getValue(row.labelKey())).getPrefWidth()
                         + 2 * UiTheme.space("md"));
             }
@@ -47,7 +55,7 @@ public final class MatchStatsTable extends VisTable {
         add().width(centre);
         add(away).width(UiTheme.size("col.club")).left().row();
         for (MatchStats.Row row : MatchStats.rows(year)) {
-            if (unknown.contains(row)) {
+            if (!stats.shown(row)) {
                 continue;
             }
             int h = stats.value(row, true);
@@ -60,6 +68,14 @@ public final class MatchStatsTable extends VisTable {
             label.setAlignment(com.badlogic.gdx.utils.Align.center);
             add(label).center().width(centre);
             add(value(a, percent, a > h, ink, soft)).left().padLeft(UiTheme.space("xs")).row();
+        }
+        String why = passWhyLine(stats, year);
+        if (why != null) {
+            VisLabel w = new WrapLabel(why);
+            w.setName(PASS_WHY);
+            w.setWrap(true);
+            w.setColor(UiTheme.color(soft));
+            add(w).colspan(3).growX().padTop(UiTheme.space("xs")).row();
         }
         String note = noCountLine(unknown);
         if (note != null) {
@@ -82,6 +98,18 @@ public final class MatchStatsTable extends VisTable {
             labels.add(LanguageModLoader.getValue(r.labelKey()));
         }
         return LanguageModLoader.format("stats_no_count", String.join(", ", labels));
+    }
+
+    /**
+     * PASS-WHY: why the passes found are few, and what counts as one: the dribbling game's line for a season up to
+     * {@link #DRIBBLING_ERA_LAST_YEAR}, the plain count line later (or with no year); null when no pass was counted.
+     */
+    public static String passWhyLine(MatchStats stats, int year) {
+        if (stats == null || !stats.shown(MatchStats.Row.PASSES)) {
+            return null;
+        }
+        boolean dribbling = year > 0 && year <= DRIBBLING_ERA_LAST_YEAR;
+        return LanguageModLoader.getValue(dribbling ? "stats_pass_why_dribbling" : "stats_pass_why");
     }
 
     private static VisLabel value(int v, boolean percent, boolean leads, String ink, String soft) {
