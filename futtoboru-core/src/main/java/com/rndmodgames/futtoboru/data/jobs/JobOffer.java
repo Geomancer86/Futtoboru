@@ -66,6 +66,36 @@ public class JobOffer implements Serializable {
     private String whyArg;
     /** CAREER-03: he asked for time once (the deadline moved) */
     private boolean timeAsked;
+    /** CAREER-06: how his own committee took the approach ("match", "grumble", "wish_well"), null until it did */
+    private String reaction;
+    /** CAREER-06: he showed the letter to his committee */
+    private boolean shown;
+    /** CAREER-06: the paper reported the approach */
+    private boolean reported;
+
+    public String getReaction() {
+        return reaction;
+    }
+
+    public void setReaction(String reaction) {
+        this.reaction = reaction;
+    }
+
+    public boolean isShown() {
+        return shown;
+    }
+
+    public void setShown(boolean shown) {
+        this.shown = shown;
+    }
+
+    public boolean isReported() {
+        return reported;
+    }
+
+    public void setReported(boolean reported) {
+        this.reported = reported;
+    }
 
     public boolean isApproach() {
         return approach;

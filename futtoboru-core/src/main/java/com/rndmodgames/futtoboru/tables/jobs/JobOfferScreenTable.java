@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.jobs.CommitteeReaction;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -45,6 +46,9 @@ public class JobOfferScreenTable extends VisTable {
     public static final String NAME_DECLINE = "offer.decline";
     public static final String NAME_TIME = "offer.askTime";
     public static final String NAME_WHY = "offer.why";
+    /** CAREER-06: the committee's reaction line, and the button that shows it the letter */
+    public static final String NAME_REACTION = "offer.reaction";
+    public static final String NAME_SHOW = "offer.showCommittee";
     static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("dd MMM yyyy", Locale.ENGLISH);
 
     Game game;
@@ -131,6 +135,14 @@ public class JobOfferScreenTable extends VisTable {
                 VisLabel why = Cards.prose(JobManager.approachWhy(offer), "text.primary");
                 why.setName(NAME_WHY);
                 card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+                // CAREER-06: how his own committee took it, and why (words and stars)
+                String reaction = CommitteeReaction.reactionWhy(currentGame, offer);
+                if (!reaction.isEmpty()) {
+                    VisLabel line = Cards.prose(CommitteeReaction.reactionHeadline(offer)
+                            + " " + reaction, "text.primary");
+                    line.setName(NAME_REACTION);
+                    card.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                }
             }
             VisTable buttonsTable = new VisTable(true);
             buttonsTable.add(button(offer.isApproach() ? "approach_decline" : "jobs_reject", null, () -> {
@@ -142,6 +154,12 @@ public class JobOfferScreenTable extends VisTable {
                     jobManager.askForTime(offer);
                     updateDynamicComponents();
                 }, NAME_TIME));
+            }
+            if (offer.isApproach() && !offer.isShown() && currentGame.getCurrentClub() != null) {
+                buttonsTable.add(button("career06_show", null, () -> {
+                    jobManager.showToCommittee(offer);
+                    updateDynamicComponents();
+                }, NAME_SHOW));
             }
             if (offer.canNegotiate(gameDate)) {
                 buttonsTable.add(button("jobs_negotiate", null, () -> {

@@ -139,6 +139,11 @@ public final class SecretaryMoves {
                 weights.put(man, weight);
             } else if (root.fork("secretary-approach:" + key + ":" + man.getId()).nextDouble() < APPROACH_CHANCE) {
                 // CAREER-03: AI parity: a club writes to a man who holds a post and did not apply
+                // CAREER-06: his own committee may match the wage and keep him (the same rule as the player's)
+                JobOpening advert = jobs.getOpenOpening(club, post);
+                if (advert != null && CommitteeReaction.aiCounters(game, other, man, advert.getSalary())) {
+                    continue;
+                }
                 out.add(man);
                 weights.put(man, weight);
                 approachedIds.add(man.getId());
