@@ -83441,5 +83441,25 @@
       "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
     ],
     "notes": "R-836: APEA Paulista club in 1925 (10 games, 3 points, last of the table)."
+  },
+  {
+    "id": "sportsman-buenos-aires",
+    "name": "Sportsman",
+    "fullName": "Sportsman",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ],
+    "notes": "R-838: AAF Copa Campeonato 1924 (16th, 18 points) per RSSSF \"Sportsman\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "excursionistas-buenos-aires",
+    "name": "Excursionistas",
+    "fullName": "Excursionistas",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html"
+    ],
+    "notes": "R-838: Asociacion Amateurs 1925 (14th, 22 points) per RSSSF \"Excursionistas\". Town, founding and full name not researched; not identified with any other club."
   }
 ]

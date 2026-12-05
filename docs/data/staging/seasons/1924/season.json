@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina"
   ],
   "editions": [
     {
@@ -125,6 +126,74 @@
         "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
       ],
       "notes": "First round of 11 clubs, then a second round of 8; Palestra Italia abandoned on 3 May (two void rows); Corinthians champions. The three-way tie-break for the 7th and 8th places (12, 19, 26 Oct) is in the _playoff file. Two walkovers (printed 0 x WO, marker on Portuguesa) are rows without goals. Competition assumed APEA as in 1917-1920; the page lists no other league. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1924",
+      "competition": "argentine-aam-primera-division",
+      "name": "1924 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-independiente",
+        "platense",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "club-atletico-tigre",
+        "sportivo-buenos-aires",
+        "club-atletico-san-isidro",
+        "estudiantes-la-plata",
+        "club-atletico-defensores-de-belgrano",
+        "banfield-athletic-club",
+        "club-atletico-atlanta",
+        "sportivo-palermo-buenos-aires",
+        "barracas-central",
+        "club-atletico-lanus",
+        "velez-sarsfield",
+        "hispano-argentino",
+        "estudiantil-porteno",
+        "club-atletico-liberal-argentino",
+        "argentino-del-sud",
+        "quilmes-cricket-club",
+        "ferro-carril-oeste",
+        "estudiantes-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg24.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1924 (RSSSF arg24.html): 24 clubs, 23 matches each, San Lorenzo champions with 39 points. Argentino del Sud had 2 points deducted (printed). Positions 21-23 (Argentino del Sud, Quilmes, Ferro Carril Oeste) played a relegation play-off in January-February 1925; the association then changed the rules and Quilmes and Estudiantes BA stayed up (RSSSF). Sportivo Almagro is mapped to hispano-argentino (as R-832, the 1923 Hispano Argentino); Estudiantes BA to estudiantes-buenos-aires. Awards, forfeits and matches suspended and decided on points are rows without goals (the printed table counts the goals of two of them); matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1924",
+      "competition": "argentine-primera-division",
+      "name": "1924 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-temperley",
+        "sportivo-dock-sud",
+        "all-boys",
+        "club-el-porvenir",
+        "sportivo-barracas",
+        "club-atletico-huracan",
+        "nueva-chicago",
+        "boca-alumni",
+        "club-san-fernando",
+        "argentino-de-banfield",
+        "argentinos-juniors",
+        "platense-ii-buenos-aires",
+        "sportivo-del-norte",
+        "palermo-buenos-aires",
+        "sportsman-buenos-aires",
+        "argentino-de-quilmes",
+        "club-atletico-alvear",
+        "porteno-athletic-club",
+        "club-progresista",
+        "club-atletico-del-plata",
+        "sportivo-villa-urquiza"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg24.html"
+      ],
+      "notes": "The AAF Copa Campeonato 1924 (RSSSF arg24.html): 22 clubs, 226 matches played or awarded (RSSSF numbers 27 rounds, with unequal numbers of matches), Boca Juniors champions with 37 points; five matches were never disputed (All Boys-Boca Juniors, Alvear-Huracan, Huracan-Porteno, Progresista-Boca Juniors, Huracan-Sportsman: no rows). Argentinos Juniors withdrew (one award), Platense II withdrew (one award), one match suspended and decided on points. Sportsman is a new club record; Platense (BA, printed 'Platense II' in the table) is mapped to platense-ii-buenos-aires. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -179,6 +248,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1924, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg24.html",
+          "notes": "First matches printed 1924-04-06 (Asociacion Amateurs; the AAF Copa Campeonato starts 1924-04-13). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg24.html",
+          "notes": "Last league match printed within the calendar year 1924-12-28 (AAF); one AAF match is printed 1925-01-04 and the Amateurs relegation play-off runs 1925-01-11 to 1925-02-15 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg24.html"
+        ],
+        "notes": "Matches on Sundays, with a few midweek dates printed (AAF round 6 on Thursday 29 May); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
     }
   ]
 }

@@ -9,3 +9,8 @@ Sources: RSSSF arg23.html, arg24.html, arg25.html (Ciullini), read through the s
 - 1925 Amateurs: 25 clubs, 303 rows (300 matches + 3 suspended-then-continued/replayed rows). Table equals rows for 21 clubs; goals of two matches decided on points differ (Independiente, Velez Sarsfield, Lanus, Gimnasia y Esgrima LP). New club: excursionistas-buenos-aires.
 - NOT DONE (time): 1925 AAF Copa Campeonato (23 clubs; table read: Huracan and Nueva Chicago level on 38, play-off 22 Aug 1926 1-1 awarded to Huracan; Boca Juniors 7 matches only; 3 fixtures never played, 18 not disputed; Boca Alumni 0-0 Sportivo Barracas abandoned at 65, result stood).
 - Exceptions in table_exceptions_R-838.json (3). seasons/1924 and 1925 season.json hold all existing editions plus the Argentine ones (1925 has Amateurs only).
+
+## Fold (R-838, 2026-12-05)
+- `incoming/R-838/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
