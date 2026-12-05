@@ -141,13 +141,8 @@ class TestMatchReportTests extends BaseTest {
     }
 
     private static Function<String, String> english() {
-        Properties p = new Properties();
-        try (InputStream in = TestMatchReportTests.class.getResourceAsStream("/mods/language/BaseBundle_en_uk.properties")) {
-            assertNotNull(in);
-            p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-        } catch (IOException e) {
-            throw new AssertionError(e);
-        }
+        // the bundle the game sees: base + every lane fragment (the paper uses fragment keys, e.g. ARG-AI's abroad rows)
+        Properties p = com.rndmodgames.localization.BundleFragments.builtIn("en_uk");
         return key -> p.getProperty(key, key);
     }
 

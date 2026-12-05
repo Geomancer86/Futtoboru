@@ -3236,3 +3236,31 @@ def test_r592_staged_final_and_champion_events_already_exist():
         assert any(e.startswith(f"press-{year}-irish-cup-final-") for e in events)
         assert any(e.startswith(f"press-{year}-welsh-cup-final-") for e in events)
         assert any(e.startswith(f"press-{year}-fai-cup-final-") for e in events)
+
+
+def test_r813_irish_league_1890_91_grid_with_awards_reproduces_the_printed_table():
+    """R-813: 49 played rows + 7 printed goalless awards; the printed table matches the grid bar Ulster GA, Distillery GF, Glentoran GF."""
+    results = _rows(DATA / "irish_results_1890-91.csv")
+    assert len(results) == 49
+    awards = [("clarence", "milford", 1, 0), ("distillery", "milford", 1, 0), ("oldpark", "clarence", 1, 0),
+              ("glentoran", "ulster", 0, 1), ("milford", "clarence", 0, 1), ("milford", "cliftonville", 0, 1), ("milford", "oldpark", 0, 1)]
+    calc = pack_ready.table_from_results(results)
+    for h, a, hw, aw in awards:
+        for club, win in ((h, hw), (a, aw)):
+            x = calc.setdefault(club, [0] * 7)
+            x[0] += 1
+            x[1 if win else 3] += 1
+            x[6] += 2 if win else 0
+    table = _rows(DATA / "irish_table_1890-91.csv")
+    breaks = {"ulster": ("ga", 37), "distillery": ("gf", 45), "glentoran": ("gf", 38)}
+    assert len(table) == 8
+    for r in table:
+        got = calc[r["club_id"]]
+        assert got[:4] == [int(r["played"]), int(r["won"]), int(r["drawn"]), int(r["lost"])], r["club_id"]
+        assert got[6] == int(r["points"]) == 2 * int(r["won"]) + int(r["drawn"])
+        gf, ga = int(r["gf"]), int(r["ga"])
+        if r["club_id"] in breaks:
+            kind, val = breaks[r["club_id"]]
+            assert (got[4], got[5]) == ((gf, val) if kind == "ga" else (val, ga))
+        else:
+            assert (got[4], got[5]) == (gf, ga), r["club_id"]

@@ -296,6 +296,34 @@ public final class Postponements {
     }
 
     /**
+     * W-10b: a League or cup match put off for a reason that is not the weather (a death at a club, see
+     * {@code Hazards}); the same rearranging rule as a frozen ground. A friendly is not touched.
+     *
+     * @param why the reason, kept in {@link Match#getPostponedWhy()} (for example "bereavement")
+     * @return the new day, or null when the match was not put off (played, a friendly, or no type)
+     */
+    public static LocalDate postponeFor(SaveGame game, Match match, LocalDate today, String why) {
+        if (game == null || match == null || match.getMatchDateTime() == null || Boolean.TRUE.equals(match.getIsPlayed())
+                || match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {
+            return null;
+        }
+        LocalDateTime from = match.getMatchDateTime();
+        LocalDate day = match.getMatchType() == Match.LEAGUE_MATCH ? leagueDate(game, match, today)
+                : cupDate(game, match, today);
+        LocalDateTime newDate = day.atTime(from.toLocalTime());
+        if (match.getPostponedFrom() == null) {
+            match.setPostponedFrom(from);
+        }
+        match.setPostponements((match.getPostponements() != null ? match.getPostponements() : 0) + 1);
+        match.setPostponedWhy(why);
+        match.setMatchDateTime(newDate);
+        if (match.getMatchType() == Match.LEAGUE_MATCH) {
+            stretchSeason(game, match, from, newDate);
+        }
+        return day;
+    }
+
+    /**
      * FIX-RED: a League match rearranged after its season's closing (no free day before it) still belongs to that
      * season: the edition's end moves to the new day, so the season's table, its fixture count and the edition's
      * matches all keep it (it used to fall outside the edition: the season counted one match short).

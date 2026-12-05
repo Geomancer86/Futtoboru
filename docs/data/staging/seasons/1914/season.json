@@ -1,0 +1,63 @@
+{
+  "id": "1914",
+  "name": "1914 Season",
+  "description": "Staged pack for the 1914 Bolivian season (calendar-year season): the first championship of the La Paz Football Association (rules and reference; start state stays 1888-89).",
+  "start": "1914-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesb/bol14.html",
+    "https://www.rsssf.org/tablesb/boldeptchamp.html",
+    "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+  ],
+  "countries": [
+    "bolivia"
+  ],
+  "editions": [
+    {
+      "id": "la-paz-football-association-championship-1914",
+      "competition": "la-paz-football-association-championship",
+      "name": "1914 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "colegio-militar-la-paz",
+        "club-bolivia-la-paz",
+        "the-law-players-la-paz",
+        "national-club-la-paz",
+        "bolivian-railway-la-paz",
+        "new-fighters-la-paz",
+        "nimbles-sport-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol14.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html"
+      ],
+      "notes": "Eight clubs as printed by RSSSF, seven played each. Only the final table is printed (no results, no dates): The Strongest 7 played, 6-1-0, 13 points; the rest points only. Points as implied by the table: 2 a win, 1 a draw. RSSSF's list of departmental champions gives The Strongest champion, Colegio Militar runner-up. The Copa Pinto and the Segunda División cup are not staged. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol14.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol14.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol14.html"
+        ],
+        "notes": "No match date is printed; association founded 22 February 1914 (es Wikipedia)."
+      },
+      "notes": "Calendar-year season: label 1914, every month in the start year (inverted)."
+    }
+  ]
+}

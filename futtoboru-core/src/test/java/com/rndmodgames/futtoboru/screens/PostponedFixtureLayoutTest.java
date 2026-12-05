@@ -139,4 +139,40 @@ class PostponedFixtureLayoutTest extends BaseTest {
             assertTrue(card.getPrefWidth() > 0 && card.getPrefHeight() > 0);
         }
     }
+
+    /** W-10b: a match put off after a death at a club says so, not "frost". */
+    @Test
+    void aMatchPutOffForADeathSaysWhy() throws Exception {
+        SaveGame save = new SaveGame();
+        Club mine = new Club("Preston North End");
+        mine.setId(1L);
+        mine.setShortName("Preston");
+        Club other = new Club("Bolton Wanderers");
+        other.setId(2L);
+        other.setShortName("Bolton");
+        save.getAllClubs().add(mine);
+        save.getAllClubs().add(other);
+        Person owner = new Person();
+        owner.setCurrentClubId(1L);
+        save.setOwner(owner);
+        save.setGameDate(LocalDateTime.of(1889, 1, 13, 9, 0));
+        Match putOff = league(10L, mine, other, LocalDate.of(1889, 1, 16));
+        putOff.setPostponedFrom(LocalDateTime.of(1889, 1, 12, 15, 0));
+        putOff.setPostponements(1);
+        putOff.setPostponedWhy("bereavement");
+        Method m = Class.forName("com.rndmodgames.futtoboru.tables.schedule.MonthView").getDeclaredMethod(
+                "upcomingCard", SaveGame.class, ShellSkin.class, Consumer.class);
+        m.setAccessible(true);
+        for (float[] size : new float[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            graphics.set((int) size[0], (int) size[1]);
+            Table card = (Table) m.invoke(null, save, null, null);
+            card.pack();
+            card.layout();
+            List<String> lines = new ArrayList<>();
+            texts(card, lines);
+            assertTrue(lines.stream().anyMatch(s -> s.contains("Rearranged") && s.contains("a death at a club")),
+                    String.join(" | ", lines));
+            assertTrue(card.getPrefWidth() > 0 && card.getPrefHeight() > 0);
+        }
+    }
 }

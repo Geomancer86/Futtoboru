@@ -76,9 +76,12 @@ class MatchStatsTallyTests {
         assertEquals(4, s.value(Row.PASSES, true));
         assertEquals(2, s.value(Row.PASSES_FOUND, true));
         assertEquals(50, s.value(Row.PASS_PERCENT, true));
-        assertEquals(1, s.value(Row.PASSES, false));
-        assertEquals(0, s.value(Row.PASSES_FOUND, false));
-        assertEquals(0, s.value(Row.PASS_PERCENT, false));
+        // PASS-WHY: the away cross is a long ball, not a pass along the ground
+        assertEquals(0, s.value(Row.PASSES, false));
+        assertEquals(MatchStats.UNKNOWN, s.value(Row.PASS_PERCENT, false));
+        assertEquals(1, s.value(Row.LONG_BALLS, false));
+        assertEquals(0, s.value(Row.LONG_FOUND, false));
+        assertEquals(0, s.value(Row.LONG_BALLS, true));
         assertTrue(Row.PASS_PERCENT.percent());
     }
 
@@ -156,7 +159,7 @@ class MatchStatsTallyTests {
         t.action(touch(40, 7));
         MatchStats live = MatchStats.fromEvents(new MatchEventLog(30, 45, -1, 0), t);
         String saved = live.encode();
-        assertTrue(saved.startsWith("T2:"), saved);
+        assertTrue(saved.startsWith("T3:"), saved);
         MatchStats back = MatchStats.decode(saved);
         assertNotNull(back);
         for (Row r : Row.values()) {
@@ -177,7 +180,7 @@ class MatchStatsTallyTests {
         assertEquals(2, old.value(Row.CHARGES, false));
         assertEquals(MatchStats.UNKNOWN, old.value(Row.PASSES, true));
         assertEquals(MatchStats.UNKNOWN, old.value(Row.FAIR_CHARGES, false));
-        assertTrue(old.encode().startsWith("T2:"), "an old form is saved again as T2");
+        assertTrue(old.encode().startsWith("T3:"), "an old form is saved again as T3");
         assertEquals(old.encode(), MatchStats.decode(old.encode()).encode());
 
         assertNull(MatchStats.decode("T2:1,2"));

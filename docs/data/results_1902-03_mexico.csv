@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1902-10-19,mexico-cricket-club,british-club-mexico-city,1,5,,SRC:https://www.rsssf.org/tablesm/mex1903.html;season opener
+1902-11-01,cf-pachuca,reforma-athletic-club-mexico-city,3,3,,"SRC:https://www.rsssf.org/tablesm/mex1903.html;printed ""Pachuca AC"""
+1902-11-30,mexico-cricket-club,reforma-athletic-club-mexico-city,0,5,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1902-12-07,british-club-mexico-city,cf-pachuca,2,0,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1902-12-14,orizaba-athletic-club,british-club-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1902-12-20,cf-pachuca,mexico-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1902-12-28,reforma-athletic-club-mexico-city,british-club-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1903-01-01,orizaba-athletic-club,cf-pachuca,1,0,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1903-01-11,orizaba-athletic-club,reforma-athletic-club-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex1903.html
+1903-02-01,orizaba-athletic-club,mexico-cricket-club,,,,"SRC:https://www.rsssf.org/tablesm/mex1903.html;rescheduled from 2 November (postponed); Mexico CC did not start; awarded to Orizaba (printed ""awd""/""dns""), no score printed; year 1903 follows the season, the page prints ""Feb 1"""

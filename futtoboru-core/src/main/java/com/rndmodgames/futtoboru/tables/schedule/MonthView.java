@@ -412,7 +412,9 @@ final class MonthView {
         String key = state(match);
         if ("schedule_rearranged".equals(key)) {
             boolean flood = Postponements.Cause.FLOOD.id.equals(match.getPostponedWhy());
-            String why = text(flood ? "schedule_why_flood" : "schedule_why_frost");
+            // W-10b: a match put off for a death at a club says so
+            String why = text(flood ? "schedule_why_flood"
+                    : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement" : "schedule_why_frost");
             return FriendlyArranger.fill(text(key), GameFormat.mediumDate(match.getPostponedFrom().toLocalDate()), why);
         }
         return text(key);

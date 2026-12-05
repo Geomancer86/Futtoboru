@@ -208,7 +208,7 @@ public final class Succession {
         }
         Person man = men.get(index);
         LocalDateTime today = game.getGameDate();
-        int year = CommitteeManager.footballYear(today);
+        int year = CommitteeManager.seasonOf(game, today);
         Club club = old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
         boolean successful = !SuccessionOffer.JOBLESS.equals(offer.getReason());
 
@@ -325,7 +325,7 @@ public final class Succession {
             p.setPreviousClubId(club.getId());
         }
         p.setCurrentClubId(null);
-        p.setRetiredSeason(CommitteeManager.footballYear(today));
+        p.setRetiredSeason(CommitteeManager.seasonOf(game, today));
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(p) + " (" + age + ") " + (dies ? "died" : "retired")
                 + (club != null ? ", the post at " + club.getName() + " falls vacant" : ""));
         return true;

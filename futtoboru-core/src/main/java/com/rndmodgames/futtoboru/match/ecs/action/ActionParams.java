@@ -91,6 +91,11 @@ public final class ActionParams {
      * so a full-power shot keeps the old noise and a side-foot at power 0.6 about 0.82 of it.
      */
     public double shotNoiseAtSoft = 0.55;
+    /**
+     * CAL-25 (placeholder D30): a penalty kick (1891+) is a dead ball struck in his own time, nobody near: its input noise
+     * x this (era conversion about 70-75 %; before CAL-25 the kick went in about one time in three).
+     */
+    public double penaltyNoiseScale = 0.7;
     /** Iterations of the launch solver (shooting method on the real ball model) and its tolerance, m. */
     public int solverIterations = 8;
     public double solverToleranceM = 0.02;
@@ -130,6 +135,12 @@ public final class ActionParams {
      * CAL-C: 0.45 again after "team and era" (with wetBallGain 0.3: wet days gave the home side 75 % of their matches).
      */
     public double awayNoiseGain = 0.45;
+    /**
+     * CAL-25 (placeholder D30): a side {@code heartFromGoals} or more goals behind loses heart ("the visitors fairly gave
+     * it up"): its men's input noise x (1 + {@code heartGain} x (deficit - heartFromGoals + 1)), the steps capped at
+     * {@code heartMaxSteps}. Wins by five or more ran at 6-10 % of matches against 11.5 % in 1888-93. 0: off.
+     */
+    public double heartGain = 0.4, heartFromGoals = 3, heartMaxSteps = 3;
     /**
      * TAC-08 (placeholder D30): a pass or cross between two men under the cohesion neutral point: the input noise x
      * (1 + gain x deficit), combination play feeling all of it, any other passing game {@code understandingOtherShare}.
@@ -283,6 +294,7 @@ public final class ActionParams {
                 && spinSigmaWorst >= 0, "noise");
         req(fatigueGain >= 0 && pressureGain >= 0 && wetBallGain >= 0 && awkwardGain >= 0 && stumbleGain >= 0
                 && pressureRadiusM > 0 && awayNoiseGain >= 0, "noise gains");
+        req(heartGain >= 0 && heartFromGoals >= 1 && heartMaxSteps >= 1, "heart");
         req(understandingPassGain >= 0 && understandingPassLift >= 0 && understandingPassLift < 1
                 && understandingOtherShare >= 0, "understanding (TAC-08)");
         req(headRestitution >= 0 && headDriveMax >= headDriveMin && headDriveMin >= 0, "header");
@@ -293,7 +305,7 @@ public final class ActionParams {
                 && parryTangentKeep >= 0 && parryTangentKeep <= 1,
                 "catch");
         req(diveReachMaxM >= diveReachMinM && diveReachMinM >= 0 && diveCatchFactor > 0 && diveCatchFactor <= 1
-                && shotNoiseAtSoft > 0, "dive/placed shot");
+                && shotNoiseAtSoft > 0 && penaltyNoiseScale > 0, "dive/placed shot");
         req(punchDriveMax >= punchDriveMin && punchDriveMin >= 0 && punchRestitution >= 0, "punch");
         req(holdZ > 0 && maxCarrySteps >= 0 && stepLengthM > 0 && bounceSpeedMps > 0, "carry");
         req(throwReleaseZ > 0 && throwSpeedMax >= throwSpeedMin && throwSpeedMin > 0, "throw");

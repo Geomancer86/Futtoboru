@@ -163,11 +163,11 @@ public final class RuleBook {
 
     /** @return how many offences a man of the club has on the books in the football year of {@code day}, this one included */
     public static int offencesThisYear(SaveGame game, Player p, LocalDateTime day) {
-        int year = CommitteeManager.footballYear(day);
+        int year = CommitteeManager.seasonOf(game, day);
         int n = 0;
         for (DisciplineCase c : game.getDisciplineCases()) {
             if (p.getId().equals(c.getPlayerId()) && c.getOffenceDate() != null
-                    && CommitteeManager.footballYear(c.getOffenceDate()) == year) {
+                    && CommitteeManager.seasonOf(game, c.getOffenceDate()) == year) {
                 n++;
             }
         }

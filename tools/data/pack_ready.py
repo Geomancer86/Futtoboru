@@ -97,12 +97,20 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
     return out
 
 
+LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "uruguayan-primera-division": "_uruguay",
+                 "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
+                 "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "la-paz-football-association-championship": "_bolivia"}
+
+
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     """(competition, file suffix) per League of a season: from the season.json editions, else the fallback dict."""
     comps = {e.get("competition") for e in (sj or {}).get("editions") or [] if isinstance(e, dict)}
-    if "argentine-primera-division" in comps:
-        # PACKS_ROADMAP item 3 (Argentina 1893, D43): calendar-year seasons, files results_<YYYY>_argentina.csv
-        return [("argentine-primera-division", "_argentina")]
+    latam = [(c, x) for c, x in LATAM_LEAGUES.items() if c in comps]
+    if latam and len(season) == 4:  # calendar-year seasons only: a split season (England, Mexico 1902-03) gates England
+        # PACKS_ROADMAP item 3 (Argentina 1893, D43) and the LATAM first seasons (producer 5 Dec): calendar-year
+        # seasons, one League per country, files results_<YYYY>_<country>.csv
+        return latam
     if "football-league-second" in comps:
         # R-571: the Third Division(s) of 1920-21 and later are Leagues of their own, each with its reference files
         thirds = [(c, x) for c, x in THIRDS if c in comps]
@@ -281,7 +289,7 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             blockers.append(f"{d['label']}: {d['results_file']} missing or empty")
         else:
             n = len(d["members"])
-            if d["label"] == "argentine-primera-division":
+            if d["label"] in LATAM_LEAGUES:
                 # Argentina 1893 (roadmap item 3): no fixed round robin (triple rounds, withdrawals, a scratched round);
                 # the printed table's games played set the count; annulled/void rows are not matches
                 played = sum(_int(r.get("played")) or 0 for r in d.get("table_rows_data") or [])

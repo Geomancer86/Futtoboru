@@ -39,7 +39,7 @@ public final class DrinkRumourActions {
         VisTable t = new VisTable(true);
         if (!d.isOpen()) {
             String pre = d.isHealth() ? "health_rumour_done_" : "rumour_done_"; // VH-6b
-            VisLabel done = new WrapLabel(LanguageModLoader.getValue(pre + switch (d.getAnswer()) {
+            VisLabel done = WrapLabel.wrapped(LanguageModLoader.getValue(pre + switch (d.getAnswer()) {
                 case "WORD" -> "word";
                 case "WATCH" -> "watch";
                 default -> "ignore";
@@ -68,12 +68,13 @@ public final class DrinkRumourActions {
             });
             t.add(b).left().fillX();
             String whyPre = d.isHealth() ? "health_rumour_why_" : "rumour_why_";
-            VisLabel why = new WrapLabel(LanguageModLoader.getValue(whyPre + switch (a) {
+            VisLabel why = WrapLabel.wrapped(LanguageModLoader.getValue(whyPre + switch (a) {
                 case WORD -> "word";
                 case WATCH -> "watch";
                 default -> "ignore";
             }));
             why.setColor(UiTheme.color("text.secondary"));
+            // ROLL-FLOW: the reason wraps (one line of it ran past the inbox's right edge at 1280 wide)
             t.add(why).left().colspan(2).row();
         }
         return t;

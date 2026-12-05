@@ -7372,741 +7372,815 @@
     "id": "joseph-johnson-1868",
     "firstName": "Joseph",
     "lastName": "Johnson",
-    "born": "1868",
+    "born": "1868-12-10",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "joseph-thomas-1867",
     "firstName": "Joseph",
     "lastName": "Thomas",
-    "born": "1867",
+    "born": "1867-01-16",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "elijah-walker-1861",
     "firstName": "Elijah",
     "lastName": "Walker",
-    "born": "1861",
+    "born": "1861-02-10",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "morgan-cooper-1861",
     "firstName": "Morgan",
     "lastName": "Cooper",
-    "born": "1861",
+    "born": "1861-12-19",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "phillip-moore-1864",
     "firstName": "Phillip",
     "lastName": "Moore",
-    "born": "1864",
+    "born": "1864-09-02",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "morgan-jones-1862",
     "firstName": "Morgan",
     "lastName": "Jones",
-    "born": "1862",
+    "born": "1862-01-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "oliver-wright-1862",
     "firstName": "Oliver",
     "lastName": "Wright",
-    "born": "1862",
+    "born": "1862-11-25",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alexander-edwards-1868",
     "firstName": "Alexander",
     "lastName": "Edwards",
-    "born": "1868",
+    "born": "1868-02-27",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "lawrence-turner-1866",
     "firstName": "Lawrence",
     "lastName": "Turner",
-    "born": "1866",
+    "born": "1866-11-20",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ebenezer-lee-1863",
     "firstName": "Ebenezer",
     "lastName": "Lee",
-    "born": "1863",
+    "born": "1863-09-16",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "amos-james-1867",
     "firstName": "Amos",
     "lastName": "James",
-    "born": "1867",
+    "born": "1867-03-03",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "fred-green-1869",
     "firstName": "Fred",
     "lastName": "Green",
-    "born": "1869",
+    "born": "1869-09-06",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "paul-williams-1869",
     "firstName": "Paul",
     "lastName": "Williams",
-    "born": "1869",
+    "born": "1869-01-07",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "richard-martin-1868",
     "firstName": "Richard",
     "lastName": "Martin",
-    "born": "1868",
+    "born": "1868-04-16",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "benjamin-white-1863",
     "firstName": "Benjamin",
     "lastName": "White",
-    "born": "1863",
+    "born": "1863-10-12",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "albert-carter-1866",
     "firstName": "Albert",
     "lastName": "Carter",
-    "born": "1866",
+    "born": "1866-05-19",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jeremiah-smith-1867",
     "firstName": "Jeremiah",
     "lastName": "Smith",
-    "born": "1867",
+    "born": "1867-10-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "nathaniel-harris-1864",
     "firstName": "Nathaniel",
     "lastName": "Harris",
-    "born": "1864",
+    "born": "1864-08-14",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "morris-cooper-1869",
     "firstName": "Morris",
     "lastName": "Cooper",
-    "born": "1869",
+    "born": "1869-06-26",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ernest-watson-1869",
     "firstName": "Ernest",
     "lastName": "Watson",
-    "born": "1869",
+    "born": "1869-11-04",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "oliver-davies-1862",
     "firstName": "Oliver",
     "lastName": "Davies",
-    "born": "1862",
+    "born": "1862-09-12",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jeremiah-green-1861",
     "firstName": "Jeremiah",
     "lastName": "Green",
-    "born": "1861",
+    "born": "1861-09-14",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-morris-1861",
     "firstName": "Thomas",
     "lastName": "Morris",
-    "born": "1861",
+    "born": "1861-09-02",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "herbert-carter-1866",
     "firstName": "Herbert",
     "lastName": "Carter",
-    "born": "1866",
+    "born": "1866-12-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-ward-1867",
     "firstName": "John",
     "lastName": "Ward",
-    "born": "1867",
+    "born": "1867-11-17",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "horace-wright-1868",
     "firstName": "Horace",
     "lastName": "Wright",
-    "born": "1868",
+    "born": "1868-09-28",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "israel-thompson-1867",
     "firstName": "Israel",
     "lastName": "Thompson",
-    "born": "1867",
+    "born": "1867-08-05",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ellis-jones-1865",
     "firstName": "Ellis",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1864-04-27",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "seth-watson-1866",
     "firstName": "Seth",
     "lastName": "Watson",
-    "born": "1866",
+    "born": "1866-12-22",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "cornelius-james-1867",
     "firstName": "Cornelius",
     "lastName": "James",
-    "born": "1867",
+    "born": "1867-03-12",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "phillip-brown-1861",
     "firstName": "Phillip",
     "lastName": "Brown",
-    "born": "1861",
+    "born": "1861-11-21",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "benjamin-johnson-1869",
     "firstName": "Benjamin",
     "lastName": "Johnson",
-    "born": "1869",
+    "born": "1869-03-07",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "eli-lewis-1863",
     "firstName": "Eli",
     "lastName": "Lewis",
-    "born": "1863",
+    "born": "1863-07-21",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "seth-wilson-1864",
     "firstName": "Seth",
     "lastName": "Wilson",
-    "born": "1864",
+    "born": "1864-07-08",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-baker-1861",
     "firstName": "James",
     "lastName": "Baker",
-    "born": "1861",
+    "born": "1861-11-05",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "simon-evans-1861",
     "firstName": "Simon",
     "lastName": "Evans",
-    "born": "1861",
+    "born": "1861-02-09",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "edgar-carter-1864",
     "firstName": "Edgar",
     "lastName": "Carter",
-    "born": "1864",
+    "born": "1864-04-25",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "wilson-hughes-1865",
     "firstName": "Wilson",
     "lastName": "Hughes",
-    "born": "1865",
+    "born": "1865-11-07",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "edward-jackson-1869",
     "firstName": "Edward",
     "lastName": "Jackson",
-    "born": "1869",
+    "born": "1869-04-06",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "abraham-hall-1863",
     "firstName": "Abraham",
     "lastName": "Hall",
-    "born": "1863",
+    "born": "1863-12-09",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "abel-turner-1863",
     "firstName": "Abel",
     "lastName": "Turner",
-    "born": "1863",
+    "born": "1863-06-25",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "josiah-brown-1867",
     "firstName": "Josiah",
     "lastName": "Brown",
-    "born": "1867",
+    "born": "1867-03-12",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jacob-williams-1865",
     "firstName": "Jacob",
     "lastName": "Williams",
-    "born": "1865",
+    "born": "1860-04-09",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-johnson-1869",
     "firstName": "John",
     "lastName": "Johnson",
-    "born": "1869",
+    "born": "1869-09-06",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "leonard-cook-1865",
     "firstName": "Leonard",
     "lastName": "Cook",
-    "born": "1865",
+    "born": "1860-01-07",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "morris-james-1862",
     "firstName": "Morris",
     "lastName": "James",
-    "born": "1862",
+    "born": "1862-02-08",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "tom-clark-1869",
     "firstName": "Tom",
     "lastName": "Clark",
-    "born": "1869",
+    "born": "1869-10-11",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "aaron-brown-1863",
     "firstName": "Aaron",
     "lastName": "Brown",
-    "born": "1863",
+    "born": "1863-08-27",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "gilbert-lee-1861",
     "firstName": "Gilbert",
     "lastName": "Lee",
-    "born": "1861",
+    "born": "1861-12-20",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "dennis-hill-1864",
     "firstName": "Dennis",
     "lastName": "Hill",
-    "born": "1864",
+    "born": "1864-08-25",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jesse-harris-1865",
     "firstName": "Jesse",
     "lastName": "Harris",
-    "born": "1865",
+    "born": "1863-08-12",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "dan-johnson-1866",
     "firstName": "Dan",
     "lastName": "Johnson",
-    "born": "1866",
+    "born": "1866-12-14",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "elijah-williams-1863",
     "firstName": "Elijah",
     "lastName": "Williams",
-    "born": "1863",
+    "born": "1863-03-17",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "roger-griffiths-1863",
     "firstName": "Roger",
     "lastName": "Griffiths",
-    "born": "1863",
+    "born": "1863-03-15",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "leonard-wilson-1867",
     "firstName": "Leonard",
     "lastName": "Wilson",
-    "born": "1867",
+    "born": "1867-03-22",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jonah-edwards-1868",
     "firstName": "Jonah",
     "lastName": "Edwards",
-    "born": "1868",
+    "born": "1868-02-23",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "fred-cook-1863",
     "firstName": "Fred",
     "lastName": "Cook",
-    "born": "1863",
+    "born": "1863-02-15",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-thomas-1869",
     "firstName": "James",
     "lastName": "Thomas",
-    "born": "1869",
+    "born": "1869-01-05",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "benjamin-clark-1863",
     "firstName": "Benjamin",
     "lastName": "Clark",
-    "born": "1863",
+    "born": "1863-09-21",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "amos-wilson-1869",
     "firstName": "Amos",
     "lastName": "Wilson",
-    "born": "1869",
+    "born": "1869-04-19",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "oliver-lewis-1869",
     "firstName": "Oliver",
     "lastName": "Lewis",
-    "born": "1869",
+    "born": "1869-05-06",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "fred-martin-1861",
     "firstName": "Fred",
     "lastName": "Martin",
-    "born": "1861",
+    "born": "1861-01-05",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ben-lee-1865",
     "firstName": "Ben",
     "lastName": "Lee",
-    "born": "1865",
+    "born": "1866-04-23",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "reuben-jones-1865",
     "firstName": "Reuben",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1866-09-03",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "israel-hall-1868",
     "firstName": "Israel",
     "lastName": "Hall",
-    "born": "1868",
+    "born": "1868-09-21",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "christopher-harrison-1862",
     "firstName": "Christopher",
     "lastName": "Harrison",
-    "born": "1862",
+    "born": "1862-06-02",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jeremiah-harris-1861",
     "firstName": "Jeremiah",
     "lastName": "Harris",
-    "born": "1861",
+    "born": "1861-11-15",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "emanuel-wood-1868",
     "firstName": "Emanuel",
     "lastName": "Wood",
-    "born": "1868",
+    "born": "1868-03-11",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-davies-1869",
     "firstName": "William",
     "lastName": "Davies",
-    "born": "1869",
+    "born": "1869-07-05",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ephraim-ward-1867",
     "firstName": "Ephraim",
     "lastName": "Ward",
-    "born": "1867",
+    "born": "1867-05-28",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "matthew-watson-1865",
     "firstName": "Matthew",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1866-12-01",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "rowland-morgan-1863",
     "firstName": "Rowland",
     "lastName": "Morgan",
-    "born": "1863",
+    "born": "1863-07-02",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jabez-cooper-1868",
     "firstName": "Jabez",
     "lastName": "Cooper",
-    "born": "1868",
+    "born": "1868-10-18",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "bernard-baker-1862",
     "firstName": "Bernard",
     "lastName": "Baker",
-    "born": "1862",
+    "born": "1862-05-10",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "frank-sugg-1862",
@@ -8151,81 +8225,89 @@
     "id": "mark-wright-1861",
     "firstName": "Mark",
     "lastName": "Wright",
-    "born": "1861",
+    "born": "1861-02-16",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "nathan-carter-1865",
     "firstName": "Nathan",
     "lastName": "Carter",
-    "born": "1865",
+    "born": "1861-03-08",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "isaac-morris-1864",
     "firstName": "Isaac",
     "lastName": "Morris",
-    "born": "1864",
+    "born": "1864-04-25",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "horatio-davies-1866",
     "firstName": "Horatio",
     "lastName": "Davies",
-    "born": "1866",
+    "born": "1866-01-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "edgar-phillips-1864",
     "firstName": "Edgar",
     "lastName": "Phillips",
-    "born": "1864",
+    "born": "1864-10-23",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "timothy-king-1862",
     "firstName": "Timothy",
     "lastName": "King",
-    "born": "1862",
+    "born": "1862-09-18",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "noah-carter-1865",
     "firstName": "Noah",
     "lastName": "Carter",
-    "born": "1865",
+    "born": "1868-09-21",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "tom-jones-1866",
     "firstName": "Tom",
     "lastName": "Jones",
-    "born": "1866",
+    "born": "1866-08-10",
     "country": "england",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people)."
+    "notes": "Placeholder filler: generated period name, not a historical person (producer short-squad rule, 2026-11-27, docs/data/REVIEW_1888-89_FINDINGS.md; added in H-01b after removing wrong people). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "arthur-wharton-1865",
@@ -8269,20 +8351,21 @@
     "id": "james-fleming-1865",
     "firstName": "James",
     "lastName": "Fleming",
-    "born": "1865",
+    "born": "1866-07-04",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189103281.html",
       "https://londonhearts.com/scores/games/189104251.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-cuthbertson-1865",
     "firstName": "Andrew",
     "lastName": "Cuthbertson",
-    "born": "1865",
+    "born": "1867-11-13",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8291,13 +8374,14 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "david-cuthbertson-1865",
     "firstName": "David",
     "lastName": "Cuthbertson",
-    "born": "1865",
+    "born": "1866-09-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8306,7 +8390,8 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-johnston-1865",
@@ -8326,7 +8411,7 @@
     "id": "james-bowie-1865",
     "firstName": "James",
     "lastName": "Bowie",
-    "born": "1865",
+    "born": "1860-01-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8335,13 +8420,14 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-reid-1865",
     "firstName": "John",
     "lastName": "Reid",
-    "born": "1865",
+    "born": "1862-12-12",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8354,26 +8440,28 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. | R-11: Ireland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Scotland (1-4, Belfast). First Ireland cap of the 1888-92 matches read here: 29 Mar 1890 (earlier caps not checked)."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. | R-11: Ireland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Scotland (1-4, Belfast). First Ireland cap of the 1888-92 matches read here: 29 Mar 1890 (earlier caps not checked). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-wallace-1865",
     "firstName": "Alex",
     "lastName": "Wallace",
-    "born": "1865",
+    "born": "1861-02-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189103281.html",
       "https://londonhearts.com/scores/games/189104251.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-nicol-1865",
     "firstName": "Thomas",
     "lastName": "Nicol",
-    "born": "1865",
+    "born": "1867-07-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8382,13 +8470,14 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "peter-mclaren-1865",
     "firstName": "Peter",
     "lastName": "McLaren",
-    "born": "1865",
+    "born": "1867-12-04",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8397,7 +8486,8 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-buchanan-1867",
@@ -8426,7 +8516,7 @@
     "id": "john-bonnar-1865",
     "firstName": "John",
     "lastName": "Bonnar",
-    "born": "1865",
+    "born": "1867-07-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8435,7 +8525,8 @@
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91, abercorn 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "bob-barr-1865",
@@ -8454,145 +8545,157 @@
     "id": "john-mcintyre-abercorn-1865",
     "firstName": "John",
     "lastName": "McIntyre",
-    "born": "1865",
+    "born": "1867-01-09",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-clark-abercorn-1865",
     "firstName": "William",
     "lastName": "Clark",
-    "born": "1865",
+    "born": "1866-10-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-k-black-abercorn-1865",
     "firstName": "John K.",
     "lastName": "Black",
-    "born": "1865",
+    "born": "1864-09-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-fulton-abercorn-1865",
     "firstName": "James",
     "lastName": "Fulton",
-    "born": "1865",
+    "born": "1865-07-07",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "george-buchanan-abercorn-1865",
     "firstName": "George",
     "lastName": "Buchanan",
-    "born": "1865",
+    "born": "1863-08-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-goudie-abercorn-1865",
     "firstName": "John",
     "lastName": "Goudie",
-    "born": "1865",
+    "born": "1866-02-22",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-paterson-abercorn-1865",
     "firstName": "John",
     "lastName": "Paterson",
-    "born": "1865",
+    "born": "1865-07-11",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-inglis-abercorn-1865",
     "firstName": "Alex",
     "lastName": "Inglis",
-    "born": "1865",
+    "born": "1867-03-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "archie-mcauley-abercorn-1865",
     "firstName": "Archie",
     "lastName": "McAuley",
-    "born": "1865",
+    "born": "1864-12-19",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-fulton-abercorn-1865",
     "firstName": "William",
     "lastName": "Fulton",
-    "born": "1865",
+    "born": "1861-03-18",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-martin-abercorn-1865",
     "firstName": "Alex",
     "lastName": "Martin",
-    "born": "1865",
+    "born": "1863-11-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-allander-abercorn-1865",
     "firstName": "John",
     "lastName": "Allander",
-    "born": "1865",
+    "born": "1863-12-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the photo caption of the first Abercorn side to play in the Scottish League, 1890 (Cairter's Corner Abercorn history, https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/); the caption does not say which played the first League match. Seen in: abercorn 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "sydney-ross-1865",
@@ -8616,7 +8719,7 @@
     "id": "william-smith-1865-2",
     "firstName": "William",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1861-09-15",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8625,26 +8728,28 @@
       "https://londonhearts.com/scores/games/189109051.html",
       "https://londonhearts.com/scores/games/189112261.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-collins-1865",
     "firstName": "James",
     "lastName": "Collins",
-    "born": "1865",
+    "born": "1862-06-28",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102141.html",
       "https://londonhearts.com/scores/games/189105021.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-russell-1865",
     "firstName": "John",
     "lastName": "Russell",
-    "born": "1865",
+    "born": "1868-02-04",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8655,20 +8760,22 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Ireland (4-1, Belfast). Debut for Scotland on 29 Mar 1890."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Ireland (4-1, Belfast). Debut for Scotland on 29 Mar 1890. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-jackson-1865",
     "firstName": "Andrew",
     "lastName": "Jackson",
-    "born": "1865",
+    "born": "1860-11-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102141.html",
       "https://londonhearts.com/scores/games/189105021.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jimmy-jamieson-1865",
@@ -8692,7 +8799,7 @@
     "id": "james-low-1865",
     "firstName": "James",
     "lastName": "Low",
-    "born": "1865",
+    "born": "1865-01-22",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8705,7 +8812,8 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-buchanan-1865",
@@ -8744,7 +8852,7 @@
     "id": "hugh-gourlay-1865",
     "firstName": "Hugh",
     "lastName": "Gourlay",
-    "born": "1865",
+    "born": "1860-08-08",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8753,13 +8861,14 @@
       "https://londonhearts.com/scores/games/189109051.html",
       "https://londonhearts.com/scores/games/189112261.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-brown-1865",
     "firstName": "Robert",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1867-06-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8772,39 +8881,42 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "archibald-scoular-1865",
     "firstName": "Archibald",
     "lastName": "Scoular",
-    "born": "1865",
+    "born": "1867-07-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102141.html",
       "https://londonhearts.com/scores/games/189105021.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-guy-1865",
     "firstName": "Robert",
     "lastName": "Guy",
-    "born": "1865",
+    "born": "1860-06-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102141.html",
       "https://londonhearts.com/scores/games/189105021.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-ramsay-1865",
     "firstName": "James",
     "lastName": "Ramsay",
-    "born": "1865",
+    "born": "1866-09-18",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8813,7 +8925,8 @@
       "https://londonhearts.com/scores/games/189109051.html",
       "https://londonhearts.com/scores/games/189112261.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "ebenezer-white-1864",
@@ -8954,7 +9067,7 @@
     "id": "james-mclaren-1865",
     "firstName": "James",
     "lastName": "McLaren",
-    "born": "1865",
+    "born": "1865-03-11",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -8969,7 +9082,8 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow). Cap 2 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window)."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow). Cap 2 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-madden-1865",
@@ -9032,7 +9146,7 @@
     "id": "bernard-crossan-1865",
     "firstName": "Bernard",
     "lastName": "Crossan",
-    "born": "1865",
+    "born": "1860-10-08",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9042,13 +9156,14 @@
       "https://londonhearts.com/scores/games/189205071.html",
       "https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "patrick-gallacher-1865",
     "firstName": "Patrick",
     "lastName": "Gallacher",
-    "born": "1865",
+    "born": "1863-06-15",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9059,7 +9174,8 @@
       "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91, celtic 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91, celtic 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-boyle-1865",
@@ -9149,7 +9265,7 @@
     "id": "thomas-duff-1865",
     "firstName": "Thomas",
     "lastName": "Duff",
-    "born": "1865",
+    "born": "1862-06-08",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9160,7 +9276,8 @@
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1891-92, cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1891-92, cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-mcleod-1865",
@@ -9180,7 +9297,7 @@
     "id": "james-masterton-1865",
     "firstName": "James",
     "lastName": "Masterton",
-    "born": "1865",
+    "born": "1863-07-25",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9211,98 +9328,106 @@
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1891-92, cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1891-92, cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-mcpherson-1865",
     "firstName": "James",
     "lastName": "McPherson",
-    "born": "1865",
+    "born": "1866-06-15",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-binks-1865",
     "firstName": "James",
     "lastName": "Binks",
-    "born": "1865",
+    "born": "1861-03-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-dickson-1865",
     "firstName": "Andrew",
     "lastName": "Dickson",
-    "born": "1865",
+    "born": "1862-10-01",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-henderson-1865",
     "firstName": "Thomas",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1868-10-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-bishop-1865",
     "firstName": "Andrew",
     "lastName": "Bishop",
-    "born": "1865",
+    "born": "1860-08-17",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-lyle-1865",
     "firstName": "Thomas",
     "lastName": "Lyle",
-    "born": "1865",
+    "born": "1868-07-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-shanks-1865",
     "firstName": "John",
     "lastName": "Shanks",
-    "born": "1865",
+    "born": "1867-06-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
       "https://londonhearts.com/scores/games/189103071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "christopher-wright-1864",
@@ -9413,52 +9538,56 @@
     "id": "john-hannah-1865",
     "firstName": "John",
     "lastName": "Hannah",
-    "born": "1865",
+    "born": "1861-05-21",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season"
     ],
-    "notes": "Defender, Dumbarton 1890-91 (9 apps). Not the Sunderland Hannahs. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender, Dumbarton 1890-91 (9 apps). Not the Sunderland Hannahs. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-mcdonald-1865",
     "firstName": "Alex",
     "lastName": "McDonald",
-    "born": "1865",
+    "born": "1860-08-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
     ],
-    "notes": "Defender/midfielder, Dumbarton 1890-92. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender/midfielder, Dumbarton 1890-92. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-miller-1865",
     "firstName": "Alex",
     "lastName": "Miller",
-    "born": "1865",
+    "born": "1867-04-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
     ],
-    "notes": "Defender, Dumbarton 1890-92 (24 and 21 apps). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender, Dumbarton 1890-92 (24 and 21 apps). No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "daniel-watson-1865",
     "firstName": "Daniel",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1860-04-20",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
     ],
-    "notes": "Midfielder, Dumbarton 1890-92. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Midfielder, Dumbarton 1890-92. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "dickie-boyle-1869",
@@ -9496,14 +9625,15 @@
     "id": "alex-lang-1865",
     "firstName": "Alex",
     "lastName": "Lang",
-    "born": "1865",
+    "born": "1868-02-06",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
     ],
-    "notes": "Midfielder, Dumbarton 1890-92; core/staged sandy-lang-1865 (Ireland) is another man by country; same name not checked. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Midfielder, Dumbarton 1890-92; core/staged sandy-lang-1865 (Ireland) is another man by country; same name not checked. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-mcnaught-1870",
@@ -9550,14 +9680,15 @@
     "id": "james-galbraith-1865",
     "firstName": "James",
     "lastName": "Galbraith",
-    "born": "1865",
+    "born": "1867-08-09",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
     ],
-    "notes": "Forward, Dumbarton 1890-92 (12 goals in 1890-91). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Forward, Dumbarton 1890-92 (12 goals in 1890-91). No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-hutcheson-1865",
@@ -9616,7 +9747,7 @@
     "lastName": "Thomson",
     "born": "1868-05-04",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season",
@@ -9631,7 +9762,7 @@
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
     ],
-    "notes": "Forward, Dumbarton 1890-92 (the 1891-92 list was cut off in the fetch). No birth year found, 1865 is a placeholder estimate. Born Cardross. Dumbarton 1889-93, later Aston Villa and Newton Heath. | id year is a placeholder (id never changes). | was: Forward, Dumbarton 1890-92 (the 1891-92 list was cut off in the fetch). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 26 Mar 1892. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (4): 18 Mar 1893 v Wales (Racecourse Ground) for Dumbarton; 21 Mar 1896 v Wales (Carolina Port) for Dundee; 19 Mar 1898 v Wales (Fir Park) for Dumbarton; 26 Mar 1898 v Ireland (Solitude) for Dumbarton."
+    "notes": "Forward, Dumbarton 1890-92 (the 1891-92 list was cut off in the fetch). No birth year found, 1865 is a placeholder estimate. Born Cardross. Dumbarton 1889-93, later Aston Villa and Newton Heath. | id year is a placeholder (id never changes). | was: Forward, Dumbarton 1890-92 (the 1891-92 list was cut off in the fetch). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 26 Mar 1892. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (4): 18 Mar 1893 v Wales (Racecourse Ground) for Dumbarton; 21 Mar 1896 v Wales (Carolina Port) for Dundee; 19 Mar 1898 v Wales (Fir Park) for Dumbarton; 26 Mar 1898 v Ireland (Solitude) for Dumbarton. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
   },
   {
     "id": "john-miller-1870",
@@ -9777,7 +9908,7 @@
     "id": "willie-gibson-1865",
     "firstName": "Willie",
     "lastName": "Gibson",
-    "born": "1865",
+    "born": "1868-10-25",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9803,7 +9934,8 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "jimmy-adams-1864",
@@ -9931,7 +10063,7 @@
     "id": "james-cairns-1865",
     "firstName": "James",
     "lastName": "Cairns",
-    "born": "1865",
+    "born": "1867-03-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9957,13 +10089,14 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-foyers-1865",
     "firstName": "Andrew",
     "lastName": "Foyers",
-    "born": "1865",
+    "born": "1864-02-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -9989,7 +10122,8 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "isaac-begbie-1868",
@@ -10212,7 +10346,7 @@
     "id": "willie-mason-1865",
     "firstName": "Willie",
     "lastName": "Mason",
-    "born": "1865",
+    "born": "1860-06-24",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10238,7 +10372,8 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "davie-russell-1871",
@@ -10337,7 +10472,7 @@
     "id": "jimmy-common-1865",
     "firstName": "Jimmy",
     "lastName": "Common",
-    "born": "1865",
+    "born": "1867-01-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10363,7 +10498,8 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "george-scott-1865",
@@ -10492,7 +10628,7 @@
     "id": "davie-ross-1865",
     "firstName": "Davie",
     "lastName": "Ross",
-    "born": "1865",
+    "born": "1861-06-06",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10541,13 +10677,14 @@
       "https://londonhearts.com/scores/games/189204301.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-stirling-1865",
     "firstName": "John",
     "lastName": "Stirling",
-    "born": "1865",
+    "born": "1861-04-12",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10596,13 +10733,14 @@
       "https://londonhearts.com/scores/games/189204301.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-waterston-1865",
     "firstName": "John",
     "lastName": "Waterston",
-    "born": "1865",
+    "born": "1860-10-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10651,13 +10789,14 @@
       "https://londonhearts.com/scores/games/189204301.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "caury-lumsden-1865",
     "firstName": "Caury",
     "lastName": "Lumsden",
-    "born": "1865",
+    "born": "1866-10-21",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -10683,7 +10822,8 @@
       "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-boyd-1867",
@@ -10709,49 +10849,53 @@
     "id": "robert-somerville-1865",
     "firstName": "Robert",
     "lastName": "Somerville",
-    "born": "1865",
+    "born": "1863-12-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189009061.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-young-1865",
     "firstName": "William",
     "lastName": "Young",
-    "born": "1865",
+    "born": "1868-01-10",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188909211.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1889-90); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1889-90); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-lamb-1865",
     "firstName": "Thomas",
     "lastName": "Lamb",
-    "born": "1865",
+    "born": "1866-07-05",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189003291.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "rab-henderson-1865",
     "firstName": "Rab",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1863-10-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188809271.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-fraser-1868",
@@ -10839,13 +10983,14 @@
     "id": "david-reid-1865",
     "firstName": "David",
     "lastName": "Reid",
-    "born": "1865",
+    "born": "1860-09-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season"
     ],
-    "notes": "Goalkeeper, Rangers 1890-91 (18 apps). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Goalkeeper, Rangers 1890-91 (18 apps). No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "donald-gow-1868",
@@ -10867,7 +11012,7 @@
     "lastName": "Marshall",
     "born": "1864-10-30",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season",
@@ -10880,7 +11025,7 @@
       "https://londonhearts.com/scores/games/189608221.html",
       "https://londonhearts.com/scores/games/189610311.html"
     ],
-    "notes": "Rangers 1890-92 (18 and 26 apps). No birth year found, 1865 is a placeholder estimate. Robert William Marshall (1864-1924); Rangers. Identity matched on name and club only (probable). | id year is a placeholder (id never changes). | was: Rangers 1890-92 (18 and 26 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 31 Mar 1894 v Ireland (Solitude) for Rangers. Merged duplicate robert-w-marshall-1865. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: robert-marshall-1865, robert-marshall-1865-2."
+    "notes": "Rangers 1890-92 (18 and 26 apps). No birth year found, 1865 is a placeholder estimate. Robert William Marshall (1864-1924); Rangers. Identity matched on name and club only (probable). | id year is a placeholder (id never changes). | was: Rangers 1890-92 (18 and 26 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 31 Mar 1894 v Ireland (Solitude) for Rangers. Merged duplicate robert-w-marshall-1865. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: robert-marshall-1865, robert-marshall-1865-2. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
   },
   {
     "id": "andrew-mccreadie-1863",
@@ -10931,14 +11076,15 @@
     "id": "william-hodge-1865",
     "firstName": "William",
     "lastName": "Hodge",
-    "born": "1865",
+    "born": "1864-06-06",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season"
     ],
-    "notes": "Defender, Rangers 1890-92. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender, Rangers 1890-92. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-mcintyre-1865",
@@ -10958,14 +11104,15 @@
     "id": "john-muir-1865",
     "firstName": "John",
     "lastName": "Muir",
-    "born": "1865",
+    "born": "1867-03-18",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season"
     ],
-    "notes": "Rangers 1890-92. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Rangers 1890-92. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "thomas-wyllie-1865",
@@ -10973,7 +11120,7 @@
     "lastName": "Wyllie",
     "born": "1870-04-05",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/Thomas_Wyllie",
@@ -10982,44 +11129,47 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "Midfielder, Rangers 1890-91 (5 apps). No birth year found, 1865 is a placeholder estimate. Born Maybole, Ayrshire. Rangers 1888-90 then Everton 1890-92 per Wikipedia; four SFL apps for Rangers in 1890-91 (staged 5 apps), so identity is probable. | id year is a placeholder (id never changes). | was: Midfielder, Rangers 1890-91 (5 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Ireland (4-1, Belfast). Debut for Scotland on 29 Mar 1890."
+    "notes": "Midfielder, Rangers 1890-91 (5 apps). No birth year found, 1865 is a placeholder estimate. Born Maybole, Ayrshire. Rangers 1888-90 then Everton 1890-92 per Wikipedia; four SFL apps for Rangers in 1890-91 (staged 5 apps), so identity is probable. | id year is a placeholder (id never changes). | was: Midfielder, Rangers 1890-91 (5 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (1): 29 Mar 1890 v Ireland (4-1, Belfast). Debut for Scotland on 29 Mar 1890. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
   },
   {
     "id": "archibald-mckenzie-1865",
     "firstName": "Archibald",
     "lastName": "McKenzie",
-    "born": "1865",
+    "born": "1868-04-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season"
     ],
-    "notes": "Goalkeeper/forward, Rangers 1890-92. No birth year found, 1865 is a placeholder estimate."
+    "notes": "Goalkeeper/forward, Rangers 1890-92. No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-white-1865",
     "firstName": "John",
     "lastName": "White",
-    "born": "1865",
+    "born": "1861-11-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season"
     ],
-    "notes": "Midfielder, Rangers 1890-91 (2 apps). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Midfielder, Rangers 1890-91 (2 apps). No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-wilson-1865",
     "firstName": "William",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1868-05-10",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season"
     ],
-    "notes": "Midfielder, Rangers 1890-91 (1 app). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Midfielder, Rangers 1890-91 (1 app). No birth year found, 1865 is a placeholder estimate. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "neil-kerr-1871",
@@ -11252,27 +11402,29 @@
     "id": "james-cameron-1865",
     "firstName": "James",
     "lastName": "Cameron",
-    "born": "1865",
+    "born": "1865-06-11",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alexander-mcbain-1865",
     "firstName": "Alexander",
     "lastName": "McBain",
-    "born": "1865",
+    "born": "1862-11-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-mccartney-1865",
@@ -11319,7 +11471,7 @@
     "id": "edward-mcbain-1865",
     "firstName": "Edward",
     "lastName": "McBain",
-    "born": "1865",
+    "born": "1862-11-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11329,13 +11481,14 @@
       "https://londonhearts.com/scores/games/189110101.html",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Wales (Rugby Park) for St Mirren."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Wales (Rugby Park) for St Mirren. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-morrison-1865",
     "firstName": "James",
     "lastName": "Morrison",
-    "born": "1865",
+    "born": "1868-02-08",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11344,20 +11497,22 @@
       "https://londonhearts.com/scores/games/189108221.html",
       "https://londonhearts.com/scores/games/189110101.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-mcaulay-1865",
     "firstName": "James",
     "lastName": "McAulay",
-    "born": "1865",
+    "born": "1864-01-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-wylie-1865",
@@ -11401,7 +11556,7 @@
     "id": "john-douglas-1865",
     "firstName": "John",
     "lastName": "Douglas",
-    "born": "1865",
+    "born": "1867-06-04",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11410,26 +11565,28 @@
       "https://londonhearts.com/scores/games/189108221.html",
       "https://londonhearts.com/scores/games/189110101.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "dan-mcphee-1865",
     "firstName": "Dan",
     "lastName": "McPhee",
-    "born": "1865",
+    "born": "1867-01-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-mcfarlane-1865-2",
     "firstName": "Robert",
     "lastName": "McFarlane",
-    "born": "1865",
+    "born": "1860-07-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11438,31 +11595,34 @@
       "https://londonhearts.com/scores/games/189108221.html",
       "https://londonhearts.com/scores/games/189110101.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-bowles-st-mirren-1865",
     "firstName": "John",
     "lastName": "Bowles",
-    "born": "1865",
+    "born": "1860-01-22",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/2022/04/26/1890-91/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "harry-brandon-st-mirren-1865",
     "firstName": "Harry",
     "lastName": "Brandon",
-    "born": "1865",
+    "born": "1868-08-21",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/2022/04/26/1890-91/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-brandon-1865",
@@ -11482,13 +11642,14 @@
     "id": "john-deans-st-mirren-1865",
     "firstName": "John",
     "lastName": "Deans",
-    "born": "1865",
+    "born": "1867-02-28",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/2022/04/26/1890-91/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "tom-dunbar-1865",
@@ -11496,24 +11657,25 @@
     "lastName": "Dunbar",
     "born": "1868-08-18",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
     ],
-    "notes": "Defender, Rangers 1891-92 (17 apps). No birth year found, 1865 is a placeholder estimate. Thomas Dunbar (1868-1908); Celtic and Rangers. | id year is a placeholder (id never changes). | was: Defender, Rangers 1891-92 (17 apps). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender, Rangers 1891-92 (17 apps). No birth year found, 1865 is a placeholder estimate. Thomas Dunbar (1868-1908); Celtic and Rangers. | id year is a placeholder (id never changes). | was: Defender, Rangers 1891-92 (17 apps). No birth year found, 1865 is a placeholder estimate. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
   },
   {
     "id": "joseph-foran-st-mirren-1865",
     "firstName": "Joseph",
     "lastName": "Foran",
-    "born": "1865",
+    "born": "1865-09-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://cairterscorner.com/2022/04/26/1890-91/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "richard-hunter-1865",
@@ -11534,43 +11696,46 @@
     "id": "thomas-johnstone-1865",
     "firstName": "Thomas",
     "lastName": "Johnstone",
-    "born": "1865",
+    "born": "1863-08-11",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188809271.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-mcbain-1865",
     "firstName": "William",
     "lastName": "McBain",
-    "born": "1865",
+    "born": "1868-03-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188910121.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1889-90); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1889-90); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-paterson-1865",
     "firstName": "John",
     "lastName": "Paterson",
-    "born": "1865",
+    "born": "1862-01-19",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188809291.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-smith-st-mirren-1865",
     "firstName": "Alex",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1865-03-21",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11578,7 +11743,8 @@
       "https://cairterscorner.com/2022/04/26/1891-92/",
       "https://cairterscorner.com/2022/04/26/1892-92/"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Cairter's Corner St Mirren season page(s) https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, name as printed). Seen in: st-mirren 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-downie-1867",
@@ -11631,7 +11797,7 @@
     "id": "hugh-fleming-smith-1865",
     "firstName": "Hugh Fleming",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1860-03-27",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11642,13 +11808,14 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-scott-1865",
     "firstName": "Robert",
     "lastName": "Scott",
-    "born": "1865",
+    "born": "1862-06-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11658,13 +11825,14 @@
       "https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 31 Mar 1894 v Ireland (Solitude) for Airdrieonians."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 31 Mar 1894 v Ireland (Solitude) for Airdrieonians. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-love-1865",
     "firstName": "William",
     "lastName": "Love",
-    "born": "1865",
+    "born": "1868-05-19",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11675,13 +11843,14 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-lapsley-1865",
     "firstName": "William",
     "lastName": "Lapsley",
-    "born": "1865",
+    "born": "1865-09-28",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11692,13 +11861,14 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-thomson-1865-2",
     "firstName": "William",
     "lastName": "Thomson",
-    "born": "1865",
+    "born": "1866-11-06",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11709,13 +11879,14 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-johnstone-1865",
     "firstName": "Andrew",
     "lastName": "Johnstone",
-    "born": "1865",
+    "born": "1864-01-13",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11727,13 +11898,14 @@
       "https://londonhearts.com/scores/games/189112051.html",
       "https://londonhearts.com/scores/games/189204161.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, clyde 1891-92. Third Lanark 1890-91 and Clyde 1891-92 pages print the same name (count marker [1]); one id assumed, may be two men."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, clyde 1891-92. Third Lanark 1890-91 and Clyde 1891-92 pages print the same name (count marker [1]); one id assumed, may be two men. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "neil-mcinnes-1865",
     "firstName": "Neil",
     "lastName": "McInnes",
-    "born": "1865",
+    "born": "1863-07-13",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11742,13 +11914,14 @@
       "https://londonhearts.com/scores/games/189104181.html",
       "https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-burke-1865",
     "firstName": "James",
     "lastName": "Burke",
-    "born": "1865",
+    "born": "1860-03-01",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11759,13 +11932,14 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "robert-mcfarlane-1865",
     "firstName": "Robert",
     "lastName": "McFarlane",
-    "born": "1865",
+    "born": "1867-05-04",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11776,7 +11950,8 @@
       "https://londonhearts.com/scores/games/189109261.html",
       "https://londonhearts.com/scores/games/189205071.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Third Lanark. Another Robert McFarlane (page count 10) played for St Mirren in 1890-92 (robert-mcfarlane-1865-2); possibly one man, not assumed."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91, third-lanark 1891-92. Third Lanark. Another Robert McFarlane (page count 10) played for St Mirren in 1890-92 (robert-mcfarlane-1865-2); possibly one man, not assumed. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "alex-lochhead-1863",
@@ -11800,7 +11975,7 @@
     "id": "william-wilson-1865-2",
     "firstName": "William",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1864-10-25",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -11809,7 +11984,8 @@
       "https://londonhearts.com/scores/games/189104181.html",
       "https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "william-johnstone-1864",
@@ -11924,40 +12100,43 @@
     "id": "robert-mcleod-1865",
     "firstName": "Robert",
     "lastName": "McLeod",
-    "born": "1865",
+    "born": "1862-06-17",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-nicol-1865",
     "firstName": "John",
     "lastName": "Nicol",
-    "born": "1865",
+    "born": "1861-03-10",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "andrew-paterson-1865",
     "firstName": "Andrew",
     "lastName": "Paterson",
-    "born": "1865",
+    "born": "1863-09-11",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-cowan-1865",
@@ -12003,27 +12182,29 @@
     "id": "thomas-graham-1865",
     "firstName": "Thomas",
     "lastName": "Graham",
-    "born": "1865",
+    "born": "1866-03-05",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-buchanan-1865-2",
     "firstName": "James",
     "lastName": "Buchanan",
-    "born": "1865",
+    "born": "1863-08-09",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "daniel-bruce-1865",
@@ -12075,14 +12256,15 @@
     "id": "john-gallacher-1865",
     "firstName": "John",
     "lastName": "Gallacher",
-    "born": "1865",
+    "born": "1867-12-28",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-darroch-1865",
@@ -14454,26 +14636,28 @@
     "id": "alex-mcleod-1865",
     "firstName": "Alex",
     "lastName": "McLeod",
-    "born": "1865",
+    "born": "1862-02-19",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
       "https://londonhearts.com/scores/games/189204301.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "charles-kelly-1865-2",
     "firstName": "Charles",
     "lastName": "Kelly",
-    "born": "1865",
+    "born": "1863-04-26",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189011011.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "frank-watt-1865",
@@ -14481,7 +14665,7 @@
     "lastName": "Watt",
     "born": "1866-02-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/Frank_Watt_(footballer)",
@@ -14499,7 +14683,7 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
     ],
-    "notes": "Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. Born Kilbirnie. Francis Watt (1866-1951); Kilbirnie, Queen's Park, Rangers. | id year is a placeholder (id never changes). | was: Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (4): 9 Mar 1889 v Ireland (7-0, Glasgow); 15 Apr 1889 v Wales (0-0, Wrexham); 22 Mar 1890 v Wales (5-0, Paisley); 4 Apr 1891 v England (1-2, Blackburn). Debut for Scotland on 9 Mar 1889."
+    "notes": "Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. Born Kilbirnie. Francis Watt (1866-1951); Kilbirnie, Queen's Park, Rangers. | id year is a placeholder (id never changes). | was: Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (4): 9 Mar 1889 v Ireland (7-0, Glasgow); 15 Apr 1889 v Wales (0-0, Wrexham); 22 Mar 1890 v Wales (5-0, Paisley); 4 Apr 1891 v England (1-2, Blackburn). Debut for Scotland on 9 Mar 1889. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
   },
   {
     "id": "george-anderson-1865",
@@ -14540,25 +14724,27 @@
     "id": "george-mcmillan-1865",
     "firstName": "George",
     "lastName": "McMillan",
-    "born": "1865",
+    "born": "1869-03-12",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189005101.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1889-90); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1889-90); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "hugh-mcaulay-1865",
     "firstName": "Hugh",
     "lastName": "McAulay",
-    "born": "1865",
+    "born": "1865-10-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189011011.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "hugh-mcqueen-1865",
@@ -14610,14 +14796,15 @@
     "id": "james-gray-1865",
     "firstName": "James",
     "lastName": "Gray",
-    "born": "1865",
+    "born": "1864-11-23",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189003221.html",
       "https://londonhearts.com/scores/games/189101101.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-logan-1865",
@@ -14662,62 +14849,67 @@
     "id": "james-quigley-1865",
     "firstName": "James",
     "lastName": "Quigley",
-    "born": "1865",
+    "born": "1869-06-03",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189305181.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1892-93); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1892-93); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "james-white-1865",
     "firstName": "James",
     "lastName": "White",
-    "born": "1865",
+    "born": "1863-08-07",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188903021.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-dewar-1865",
     "firstName": "John",
     "lastName": "Dewar",
-    "born": "1865",
+    "born": "1863-01-05",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/188903021.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-lappin-1865",
     "firstName": "John",
     "lastName": "Lappin",
-    "born": "1865",
+    "born": "1867-01-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189003221.html",
       "https://londonhearts.com/scores/games/189101101.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "john-quigley-1865",
     "firstName": "John",
     "lastName": "Quigley",
-    "born": "1865",
+    "born": "1867-09-08",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189011011.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "matthew-mcqueen-1865",
@@ -14765,14 +14957,15 @@
     "id": "robert-laing-1865",
     "firstName": "Robert",
     "lastName": "Laing",
-    "born": "1865",
+    "born": "1863-07-14",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
       "https://londonhearts.com/scores/games/189204301.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
+    "generated": true
   },
   {
     "id": "roddy-mcleod-1865",

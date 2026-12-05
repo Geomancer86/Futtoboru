@@ -119,7 +119,7 @@
     "footballIq": {
       "fred-dewhurst-1863": {
         "value": 16,
-        "source": "docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final, schoolmaster, 9 England caps",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final, schoolmaster, 9 England caps",
         "confidence": "placeholder"
       }
     },
@@ -366,7 +366,7 @@
     "footballIq": {
       "archie-hunter-1859": {
         "value": 17,
-        "source": "docs/data/history/PLAYERS_1888-89.md: captain of the 1887 Cup winners, \"The Old Warhorse\"",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain of the 1887 Cup winners, \"The Old Warhorse\"",
         "confidence": "placeholder"
       }
     },
@@ -606,7 +606,7 @@
     "footballIq": {
       "john-brodie-1862": {
         "value": 15,
-        "source": "docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final and England captain on his debut",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final and England captain on his debut",
         "confidence": "placeholder"
       }
     },
@@ -2003,7 +2003,7 @@
     "footballIq": {
       "nick-ross-1863": {
         "value": 18,
-        "source": "docs/data/history/PLAYERS_1888-89.md: Preston's captain, called a \"footballing genius\" by William Pickford (1906)",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: Preston's captain, called a \"footballing genius\" by William Pickford (1906)",
         "confidence": "placeholder"
       }
     },
@@ -2319,7 +2319,7 @@
     "footballIq": {
       "dan-friel-1860": {
         "value": 15,
-        "source": "docs/data/history/PLAYERS_1888-89.md: club captain since 1883, 300+ games",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: club captain since 1883, 300+ games",
         "confidence": "placeholder"
       }
     },
@@ -3245,7 +3245,7 @@
     "footballIq": {
       "tommy-clare-1865": {
         "value": 14,
-        "source": "docs/data/history/PLAYERS_1888-89.md: captain in 1888, 4 England caps",
+        "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in 1888, 4 England caps",
         "confidence": "placeholder"
       }
     },

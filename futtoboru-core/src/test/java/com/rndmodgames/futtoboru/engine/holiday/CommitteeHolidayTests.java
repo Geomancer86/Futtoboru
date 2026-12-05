@@ -22,6 +22,10 @@ class CommitteeHolidayTests {
         // on the rollover day itself (or after it) the next season's
         assertEquals(LocalDate.of(1890, 5, 1), CommitteeHoliday.dateFor(LocalDate.of(1889, 5, 1), Until.SEASON_END, null));
         assertEquals(LocalDate.of(1890, 5, 1), CommitteeHoliday.dateFor(LocalDate.of(1889, 6, 1), Until.SEASON_END, null));
+        // ROLL-FLOW: in April (the calendar's season has turned, the rollover has not) the coming 1 May, not a year on
+        assertEquals(LocalDate.of(1889, 5, 1), CommitteeHoliday.dateFor(LocalDate.of(1889, 4, 1), Until.SEASON_END, null));
+        assertEquals(LocalDate.of(1889, 5, 1), CommitteeHoliday.dateFor(LocalDate.of(1889, 4, 30), Until.SEASON_END, null));
+        assertEquals(LocalDate.of(1889, 5, 1), CommitteeHoliday.dateFor(LocalDate.of(1889, 3, 31), Until.SEASON_END, null));
     }
 
     @Test

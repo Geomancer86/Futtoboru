@@ -1563,3 +1563,26 @@
 - 2026-12-05 · DONE · PACE-2 · merged eb0afb47 (holiday freeze fixed, ECS warm-up; steady day unchanged ~one ECS match: <=2 s = producer call vs D53 C-9; MatchDayPaceTest timing advisory, re-measure on Jenkins)
 
 - 2026-12-05 · NOTE · SAVE-DIET2 dropped · producer: performance is not a goal, stop optimization. SAVE-DIET2 stopped unmerged (branch/worktree removed); 2.5 R6 pace target removed from the plan. PACE-2 stays merged (its holiday freeze fix is a bug fix).
+- 2026-12-05 · CLAIM (research) · next pack after Argentina 1893: roadmap item 4 era start 1965-66 (staging had 10 squads, no season.json/CSVs): R-808 season+tables+results, R-809 Div 1 squads, R-810 Div 2 squads.
+- 2026-12-05 · MERGE (research) · R-810 (1965-66 Div 2: 3 clubs, 55 new men); age check 0; CLAIM R-811 births.
+- 2026-12-05 · MERGE (research) · R-808 (1965-66 season + 4 tables + Div1/2 results; competition football-league-fourth) + R-809 + R-811 (56 births); validate 0, age 0; branches deleted (D49). Producer LATAM decisions saved (AI-only real-then-simulated, first-season snapshots, tours+news, sea leg now).
+- 2026-12-05 · CLAIM · R-812 GOLD-DATA, R-813 PACK-90 prep (WS PM asks), R-814/R-815 LATAM first seasons, SEA-01 sea leg + tours (WS code lane, ws/SEA-01); ARG-AI league lane waits for PACK-AR93.
+- 2026-12-05 · NOTE · sea-leg lane renamed SEA-LEG-01 (ws/SEA-LEG-01); SEA-01 is the older SEASON_PACKS card (WS PM).
+- 2026-12-05 · MERGE (develop) · SEA-LEG-01 @ ec3e3f91 (sea leg + summer tours) and PACK-AR93 @ bba84b61 (Argentina 1893 playable start; id space core 1-49,999, packs 10k blocks down from 99,999; history waits for season end); PLACEHOLDERS.md regenerated; Jenkins: latest finished develop builds SUCCESS. CLAIM ARG-AI (ws/ARG-AI).
+- 2026-12-05 · MERGE (research) · R-814 LATAM first seasons (Uruguay 1900, Sao Paulo 1902, Rio 1906); pack_ready maps LATAM leagues (several per season); tests 376 passed; validate 0.
+- 2026-12-05 · MERGE (research) · R-813 (1890-91 prep) + R-815 (Paraguay 1906, Peru 1912, Bolivia 1914, Mexico 1902-03); tests 377 passed, validate 0; branches deleted (D49).
+
+- 2026-12-05 · DONE · ROLL-FLOW · merged 10f9096a (headless sitting 4 SeasonEndFlowTest slow ~70 s; 6 bugs fixed: committee holiday from April ran 13 months -> dismissal on carry-on, retained-list buttons off-screen, 2 letters overflow, shortlist overflow, settled AGM greyed buttons, committee reply wording); auto-merge with PACE-2 in CommitteeHoliday: holiday tests + 9 guards green (157/0)
+- 2026-12-05 · CLAIM · FIX-FYEAR · D31 fix lane for the April footballYear boundary
+
+- 2026-12-05 · DONE · FIX-FYEAR · merged bf4533aa (April events count in the closing season; rollover-day rule from CalendarRules; auto-merge in Hazards: fix + hazard tests + 9 guards green 188/0)
+
+- 2026-12-05 · DONE · GOLD-DATA (R-812, research) · 1888-89 + 1889-90 placeholders 866 -> 0 (5 sourced, 861 labelled generated D65); register 4797 -> 2288 (generated listed apart). R-813 PACK-90 prep folded (FA Cup Q0-Q4 + exemptions sourced, 92 men rated, Irish League 1890-91 record), not promoted.
+- 2026-12-05 · NOTE · Jenkins · VM overloaded ~18:40-18:50 (no HTTP/SSH, recovered alone, OOM guard held); DEV #468 (888729fa) aborted by timeout in engine.team at the same time; engine.team package green locally on develop 9cc2cf96 (27 classes, 160/0): read as the stall, next DEV build confirms.
+- 2026-12-05 · CLAIM · ID-SPACE · free id blocks before PACK-90 (no number moves)
+
+- 2026-12-05 · DONE · CAL-25 · merged (ecs-0.50: 5+ wins 7.8 -> 11.3% (real 11.5), penalties 40 -> 71-73%, bands held by probe; refereeDiscretionShare 0.105; slow CAL-E gate to confirm on Jenkins); STATUS docs conflict merged by hand
+- 2026-12-05 · CLAIM · PASS-WHY · last Season 2.5 card
+
+- 2026-12-05 · BLOCKED->DONE · FIX-RED469 · DEV #469 red (2): ReferenceResults seasons unsorted after the 1893 Argentina pack (History listed 1893 last; now sorted), TestMatchReportTests read the base bundle only (ARG-AI paper_abroad keys raw in the test; now BundleFragments.builtIn); fixed by WS PM inline, tests + 9 guards green
+- 2026-12-05 · DONE · PASS-WHY · merged (long balls counted apart, team + player pass columns ground-only with Long column, era why line; no engine change). Season 2.5 R1-R8 + S2-S4 all merged; S1 green streak next.

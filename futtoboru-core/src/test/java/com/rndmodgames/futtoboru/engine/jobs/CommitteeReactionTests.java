@@ -138,6 +138,9 @@ class CommitteeReactionTests extends JobGameTestBase {
         assertEquals(CommitteeReaction.WISH_WELL, offer.getReaction());
         assertTrue(lastLetter().getPlainTextMessage().contains("wish you well"));
         assertEquals(32, committee.getConfidence());
+        // ROLL-FLOW: the why line reads as English ("They think Satisfied (3.5 stars) of you" did not)
+        String why = CommitteeReaction.reactionWhy(game, offer);
+        assertTrue(why.startsWith("Their opinion of you: " + CommitteeReaction.standingWords(32) + "."), why);
     }
 
     @Test

@@ -129,7 +129,9 @@ class DrinkRumourLayoutTest {
                     assertNotNull(actions.findActor(DrinkRumourActions.BUTTON + a.name()), a + " is offered");
                 }
                 assertEquals(1, count(actions, StarRating.class), "stars for how far to trust the source");
-                assertTrue(actions.getPrefWidth() <= stage.getWidth() + 1,
+                // ROLL-FLOW: within the inbox's letter pane (right of the menu and the letter list: about 68% of the
+                // window), not the whole window: the long lines wrap
+                assertTrue(actions.getPrefWidth() <= stage.getWidth() * 0.68f,
                         "the answers fit " + size[0] + ": " + actions.getPrefWidth() + " > " + stage.getWidth());
                 assertNoRawKeys(actions);
                 assertTrue(ReplyMarks.awaiting(game, letter, game.getGameDate().toLocalDate()));

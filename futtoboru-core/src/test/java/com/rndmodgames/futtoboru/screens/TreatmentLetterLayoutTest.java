@@ -134,7 +134,9 @@ class TreatmentLetterLayoutTest {
                             o + " is offered");
                 }
                 assertEquals(3, count(actions, StarRating.class), "stars for each option's risk");
-                assertTrue(actions.getPrefWidth() <= stage.getWidth() + 1,
+                // ROLL-FLOW: within the inbox's letter pane (right of the menu and the letter list: about 68% of the
+                // window), not the whole window: the long lines wrap
+                assertTrue(actions.getPrefWidth() <= stage.getWidth() * 0.68f,
                         "the options fit " + size[0] + ": " + actions.getPrefWidth() + " > " + stage.getWidth());
                 assertNoRawKeys(actions);
                 assertTrue(ReplyMarks.awaiting(game, letter, game.getGameDate().toLocalDate()));
