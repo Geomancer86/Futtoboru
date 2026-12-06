@@ -16,8 +16,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
-| FIX-ENTERSLATER (D31): UI 1888-89/1889-90 starts with all countries ticked put the 30 Scots in the world from day one; NewGameClubs.addTo ignores entersLater (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-ENTERSLATER` | 2026-12-06 |
 | SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
+| FIX-ENTERS89 (D31): 1889-90 start: 11 league-less Scots (kilmarnock, mossend-swifts, montrose, hurlford, greenock-morton, raith-rovers, ayr, linthouse, royal-albert, moffat, dykebar) have no club record, so never enter on 30 Apr 1890 | BOOK3PRO | `b3/FIX-ENTERS89` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
