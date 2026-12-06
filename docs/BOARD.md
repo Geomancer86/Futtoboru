@@ -9,11 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TRF-17 / TRF-18 (D73): 1961 wage rush; words + stars on the market | WORKSTATION | `ws/TRF-17`, `ws/TRF-18` | 2026-12-06 |
-| ARG-PLAY-6 / PACK-91b (research PM lanes): Argentine packs to L2 with squads 16+; Scottish League 1891-92 to 12 clubs + staged clubless squads | WORKSTATION | `ws/ARG-PLAY-6`, `ws/PACK-91b` | 2026-12-06 |
-| PACK-95 / FIX-LEAGUE-ENTRY (research PM lanes): season-1895-96 pack; AI league with a sourced new-season edition takes its membership (Southern League 10+9) | WORKSTATION | `ws/PACK-95`, `ws/FIX-LEAGUE-ENTRY` | 2026-12-06 |
-| C2-14 (D73, COMPETITIONS_V2): promoción + round + closed + averages | WORKSTATION | `ws/C2-14` | 2026-12-06 |
-| MGR-12 (D73): Argentina comisión directiva elections can dismiss the coach; amateur-era hidden coach under the D71 lever | WORKSTATION | `ws/MGR-12` | 2026-12-06 |
+| PACK-91b / W65-11 / TRF-16 / FIX-LEAGUE-ENTRY (research PM lanes) | WORKSTATION | `ws/PACK-91b`, `ws/W65-11`, `ws/TRF-16`, `ws/FIX-LEAGUE-ENTRY` | 2026-12-06 |
 | ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
 | PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
