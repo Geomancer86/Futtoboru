@@ -26,5 +26,18 @@
     "sources": [
       "https://www.rsssf.org/tablesm/mex6970.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "union-espanola",
+      "union-san-felipe"
+    ],
+    "reason": "The table prints 34 played for both (Union Espanola 20 W 9 D 5 L 48-20, 49 pts; Union San Felipe 9 W 5 D 20 L 44-64, 23 pts). The page lists no first-half Union Espanola v Union San Felipe match; round 17 prints the pair Universidad Catolica 2-0 Union San Felipe, which repeats the round 25 pair (Universidad Catolica 1-1 Union San Felipe) and puts Universidad Catolica twice in the round (with Green Cross 1-0 Universidad Catolica). That line is not staged. Rows kept as printed: Union Espanola 33 played, 19 W, 46 GF, 47 pts; Union San Felipe 33 played, 19 L, 62 GA. Universidad Catolica equals the table without that line; every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile72.html"
+    ]
   }
 ]
