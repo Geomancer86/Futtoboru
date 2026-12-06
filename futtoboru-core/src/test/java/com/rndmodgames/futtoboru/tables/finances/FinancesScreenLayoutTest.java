@@ -349,6 +349,38 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** ECO-16: an Argentine club's overdraft shows its own banks' rate (9 per cent in the 1890 crisis) and why */
+    @Test
+    void anArgentineOverdraftShowsItsOwnBanksRateAndWhy() {
+        Club club = world.club(0);
+        club.setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
+        world.game.setGameDate(LocalDateTime.of(1890, 11, 20, 12, 0));
+        club.setClubBalance(new BigDecimal("-520"));
+        com.rndmodgames.futtoboru.finances.Budget b = new com.rndmodgames.futtoboru.finances.Budget();
+        b.setSeason(1890);
+        b.setFacilityLimit(new BigDecimal("600"));
+        club.setBudget(b);
+        BigDecimal yearly = com.rndmodgames.futtoboru.engine.finances.BudgetManager.annualRate(club,
+                world.game.getGameDate().toLocalDate());
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                String rate = ((Label) screen.findActor("finance-bank-rate")).getText().toString();
+                assertTrue(rate.contains("9") && rate.contains(
+                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(yearly)), where + ": " + rate);
+                assertFalse(rate.startsWith("Bank Rate"), where + ": the bank of its own country: " + rate);
+                String why = ((Label) screen.findActor("finance-bank-why")).getText().toString();
+                assertEquals(LanguageModLoader.format("finances_bank_why_ar_crisis", "9"), why, where);
+                assertFalse(why.contains("{") || rate.contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** VH-4b: the doctor's bills, the fines collected and the wages still paid to men abed read in words, at two sizes */
     @Test
     void theDoctorsBillsAndFinesReadInWordsAtTwoSizes() {
