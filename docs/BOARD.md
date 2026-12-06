@@ -17,7 +17,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
-| FIX-FULLSEASON (D31): FullSeasonTests reds: Darwen keeps 12 men after joining the League (no squad top-up on joining?); the player's 1889-90 committee expectations letter missing | BOOK3PRO | `b3/FIX-FULLSEASON` | 2026-12-06 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
