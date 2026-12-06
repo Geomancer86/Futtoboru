@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.ui;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.ui.Cell;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.Value;
@@ -53,10 +54,12 @@ public final class UiFit {
     /** the fixed cells of the table and of the tables nested in it (not those of a nested scroll pane) */
     private static void relaxAll(Table table) {
         for (Cell<?> cell : table.getCells()) {
-            relax(cell);
+            // the nested table first, so the floor of this cell is the nested table's relaxed minimum
             if (cell.getActor() instanceof Table) {
                 relaxAll((Table) cell.getActor());
+                ((Table) cell.getActor()).invalidate();
             }
+            relax(cell);
         }
     }
 
@@ -67,9 +70,21 @@ public final class UiFit {
         if (min instanceof Value.Fixed && pref instanceof Value.Fixed) {
             float w = pref.get(null);
             if (w > 0f && min.get(null) >= w) {
-                cell.minWidth(w * SHRINK);
+                cell.minWidth(Math.min(w, Math.max(w * SHRINK, contentFloor(cell.getActor()))));
             }
         }
+    }
+
+    /**
+     * FIX-UXWALK: how narrow a cell may go for what it holds. A label clips or ellipsises (the walker catches a clipped
+     * one) and a wrapped one wraps, so a label column shrinks freely; anything else (the trainer's word and stars, a
+     * star rating) is drawn at its own size and would spill into the next column, so its cell keeps its minimum.
+     */
+    static float contentFloor(Actor actor) {
+        if (actor instanceof com.badlogic.gdx.scenes.scene2d.utils.Layout && !(actor instanceof Label)) {
+            return ((com.badlogic.gdx.scenes.scene2d.utils.Layout) actor).getMinWidth();
+        }
+        return 0f;
     }
 
     /** the action column: at the right edge, taking the slack, so the buttons never float with a name's length */
