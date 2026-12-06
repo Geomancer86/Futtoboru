@@ -1,0 +1,65 @@
+{
+ "_comment": "RP-04c: positions from the Wikipedia club list pages (GK/FW/FB/HB only; DF/MF not written, as R-810).",
+ "rows": [
+  {
+   "person": "eddie-hopkinson-1935",
+   "nameAsPrinted": "Eddie Hopkinson",
+   "club": "bolton-wanderers",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1952-1970"
+  },
+  {
+   "person": "fred-hill-1940",
+   "nameAsPrinted": "Fred Hill",
+   "club": "bolton-wanderers",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1957-1969"
+  },
+  {
+   "person": "francis-lee-1944",
+   "nameAsPrinted": "Francis Lee",
+   "club": "bolton-wanderers",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1959-1967"
+  },
+  {
+   "person": "wyn-davies-1942",
+   "nameAsPrinted": "Wyn Davies",
+   "club": "bolton-wanderers",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1962-1966"
+  },
+  {
+   "person": "john-jackson-1942",
+   "nameAsPrinted": "John Jackson",
+   "club": "crystal-palace",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964-1974"
+  }
+ ]
+}

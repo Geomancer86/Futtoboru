@@ -1,0 +1,50 @@
+[
+ {
+  "club": "bolton-wanderers",
+  "players": [
+   "eddie-hopkinson-1935",
+   "roy-hartle-1931",
+   "warwick-rimmer-1941",
+   "syd-farrimond-1940",
+   "fred-hill-1940",
+   "francis-lee-1944",
+   "dave-hatton-1943",
+   "dave-lennard-1944",
+   "wyn-davies-1942",
+   "gordon-taylor-1944",
+   "john-hulme-1945",
+   "brian-bromley-1946",
+   "roy-greaves-1947",
+   "ronnie-phillips-1947"
+  ],
+  "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "crystal-palace",
+  "players": [
+   "terry-long-1934",
+   "bert-howe-1938",
+   "brian-wood-1940",
+   "alan-stephenson-1944",
+   "john-sewell-1936",
+   "david-payne-1947",
+   "john-jackson-1942",
+   "jack-bannister-1942",
+   "steve-kember-1948"
+  ],
+  "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "ipswich-town",
+  "players": [
+   "ray-crawford-1936",
+   "billy-baxter-1939",
+   "danny-hegan-1943",
+   "ken-hancock-1937",
+   "cyril-lea-1934",
+   "frank-brogan-1942",
+   "mick-mcneil-1940"
+  ],
+  "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ }
+]
