@@ -313,6 +313,22 @@
             "of": "youth-coach",
             "label": "Youth coach"
           }
+        ],
+        "bodies": [
+          {
+            "of": "members-committee",
+            "from": "1863-10-26",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "members' clubs run by an elected committee (MANAGER_CAREER 2.2, verify)"
+          },
+          {
+            "of": "board",
+            "from": "1900",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "League clubs incorporate from the late 1880s (Small Heath 1888 often called the first, verify); the norm by 1900"
+          }
         ]
       },
       {
@@ -431,6 +447,22 @@
           {
             "of": "youth-coach",
             "label": "Youth coach"
+          }
+        ],
+        "bodies": [
+          {
+            "of": "members-committee",
+            "from": "1873-03-13",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "members' clubs from the SFA's founding (verify)"
+          },
+          {
+            "of": "board",
+            "from": "1905",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "Scottish League clubs incorporate after professionalism in 1893 (verify)"
           }
         ]
       },
@@ -551,6 +583,22 @@
             "of": "youth-coach",
             "label": "Youth coach"
           }
+        ],
+        "bodies": [
+          {
+            "of": "members-committee",
+            "from": "1876-02-02",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "members' clubs (verify)"
+          },
+          {
+            "of": "board",
+            "from": "1910",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Welsh club researched yet (verify)"
+          }
         ]
       },
       {
@@ -669,6 +717,22 @@
           {
             "of": "youth-coach",
             "label": "Youth coach"
+          }
+        ],
+        "bodies": [
+          {
+            "of": "members-committee",
+            "from": "1880-11-18",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "members' clubs (verify)"
+          },
+          {
+            "of": "board",
+            "from": "1910",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Irish club researched yet (verify)"
           }
         ]
       },
@@ -794,7 +858,16 @@
             "native": "entrenador de inferiores"
           }
         ],
-        "notes": "English UI by default (D71 Q7), the Spanish term shown in italics; the DT title date is a placeholder (R-MGR-5)"
+        "notes": "English UI by default (D71 Q7), the Spanish term shown in italics; the DT title date is a placeholder (R-MGR-5)",
+        "bodies": [
+          {
+            "of": "comision-directiva",
+            "from": "1891",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "member clubs led by an elected comision directiva and its presidente (verify, R-MGR-5)"
+          }
+        ]
       }
     ],
     "confidence": "placeholder",

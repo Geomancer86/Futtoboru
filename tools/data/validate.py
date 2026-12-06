@@ -890,6 +890,8 @@ POWER_HOLDERS = {"committee", "chairman", "top-post", "captain", "trainer", "coa
 ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "ladder_power": LADDER_POWERS,
               "power_holder": POWER_HOLDERS})
 LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
+# MGR-04 (MANAGER_CAREER §2.2): the kinds of a club's governing body, dated per country in `bodies`
+LADDER_BODIES = {"members-committee", "board", "comision-directiva"}
 SPECS.update({
     "role_ladder": {"id": ("str", True), "rungs": ("list:ladder_rung", False), "posts": ("list:ladder_post", False),
                     "countries": ("list:ladder_country", False), "confidence": ("enum:data_confidence", True),
@@ -903,7 +905,7 @@ SPECS.update({
                     "notes": ("str", False)},
     "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
                        "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
-                       "notes": ("str", False)},
+                       "bodies": ("list:ladder_step", False), "notes": ("str", False)},
     "ladder_step": {"of": ("str", True), "from": ("date", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     "ladder_label": {"of": ("str", True), "label": ("str", True), "native": ("str", False), "from": ("date", False),
@@ -962,6 +964,17 @@ def check_role_ladder(rec: dict, spec_name: str, where: str, rep: Report):
                     steps[of] = s.get("from")
                 if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
                     rep.error(f"{w}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+        bodies = set()
+        for i, s in items("bodies"):
+            w = f"{where}.bodies[{i}]"
+            of = s.get("of")
+            if of not in LADDER_BODIES:
+                rep.error(f"{w}.of", f"`{of}` is not one of {sorted(LADDER_BODIES)}")
+            elif of in bodies:
+                rep.error(f"{w}.of", f"`{of}` listed twice")
+            bodies.add(of)
+            if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                rep.error(f"{w}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
         if "secretary" not in steps:
             rep.error(f"{where}.rungs", "needs the `secretary` rung (the base of the ladder)")
         held = [r for r in LADDER_RUNGS if r in steps]

@@ -33,6 +33,10 @@ public final class Ladder {
     public static final Set<String> HOLDERS = Collections.unmodifiableSet(new TreeSet<>(Arrays.asList("committee",
             "chairman", "top-post", "captain", "trainer", "coach")));
 
+    /** MGR-04 (§2.2): the kinds of a club's governing body (validate.py LADDER_BODIES). */
+    public static final Set<String> BODIES = Collections.unmodifiableSet(new TreeSet<>(Arrays.asList(
+            "members-committee", "board", "comision-directiva")));
+
     /** The specs checked here (validate.py LADDER_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("role_ladder", "ladder_rung", "ladder_country"));
 
@@ -57,6 +61,7 @@ public final class Ladder {
         final Map<String, LocalDate> rungs = new LinkedHashMap<>();
         final Map<String, LocalDate> posts = new LinkedHashMap<>();
         final Map<String, List<Label>> labels = new LinkedHashMap<>();
+        final Map<String, LocalDate> bodies = new LinkedHashMap<>();
     }
 
     private final Map<String, Rung> rungs = new LinkedHashMap<>();
@@ -99,6 +104,9 @@ public final class Ladder {
                 }
                 for (JsonValue s = child(c, "posts"); s != null; s = s.next) {
                     country.posts.put(s.getString("of"), date(s.getString("from")));
+                }
+                for (JsonValue s = child(c, "bodies"); s != null; s = s.next) {
+                    country.bodies.put(s.getString("of"), date(s.getString("from")));
                 }
                 for (JsonValue x = child(c, "labels"); x != null; x = x.next) {
                     String from = x.getString("from", null);
@@ -152,6 +160,26 @@ public final class Ladder {
             LocalDate from = c.rungs.get(r);
             if (from != null && !from.isAfter(date)) {
                 best = r;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * MGR-04: the kind of governing body a club of the country has on the date by default: the body whose
+     * {@code from} is the latest not after it, or null when the country has no row or no body yet
+     */
+    public String bodyAt(String country, LocalDate date) {
+        Country c = countries.get(country);
+        if (c == null || date == null) {
+            return null;
+        }
+        String best = null;
+        LocalDate bestFrom = null;
+        for (Map.Entry<String, LocalDate> e : c.bodies.entrySet()) {
+            if (!e.getValue().isAfter(date) && (bestFrom == null || e.getValue().isAfter(bestFrom))) {
+                best = e.getKey();
+                bestFrom = e.getValue();
             }
         }
         return best;
@@ -374,6 +402,24 @@ public final class Ladder {
                 if (unsourced(s)) {
                     report.error(w + ".sources", UNSOURCED);
                 }
+            }
+        }
+        Set<String> bodies = new HashSet<>();
+        List<JsonValue> bs = items(v, "bodies");
+        for (int i = 0; i < bs.size(); i++) {
+            JsonValue s = bs.get(i);
+            if (s == null) {
+                continue;
+            }
+            String w = where + ".bodies[" + i + "]";
+            String of = str(s, "of");
+            if (!BODIES.contains(of)) {
+                report.error(w + ".of", "`" + of + "` is not one of " + BODIES);
+            } else if (!bodies.add(of)) {
+                report.error(w + ".of", "`" + of + "` listed twice");
+            }
+            if (unsourced(s)) {
+                report.error(w + ".sources", UNSOURCED);
             }
         }
         if (!steps.containsKey("secretary")) {

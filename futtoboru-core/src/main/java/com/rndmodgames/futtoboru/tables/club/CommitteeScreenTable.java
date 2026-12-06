@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeBodies;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -66,8 +67,10 @@ public class CommitteeScreenTable extends VisTable {
         }
         ClubCommittee c = club.getCommittee();
         float gap = UiTheme.space("sm");
+        // MGR-04: a members' committee, a board of directors or a comision directiva: its own words
+        String kind = CommitteeBodies.kindOf(currentGame, club);
 
-        add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.heading(LanguageModLoader.format("committee_title", club.getName()), "title"), "committee_title")).colspan(2).left()
+        add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.heading(LanguageModLoader.format(CommitteeBodies.titleKey(kind), club.getName()), "title"), "committee_title")).colspan(2).left()
                 .pad(gap).row();
 
         if (c == null || c.getSeasonYear() == null) {
@@ -91,11 +94,11 @@ public class CommitteeScreenTable extends VisTable {
                     LanguageModLoader.getValue("committee_secretary_none"));
         }
         // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)
-        VisLabel confidenceLabel = new WrapLabel(LanguageModLoader.getValue("committee_confidence"));
+        VisLabel confidenceLabel = new WrapLabel(LanguageModLoader.getValue(CommitteeBodies.confidenceLabelKey(kind)));
         confidenceLabel.setColor(UiTheme.color("text.secondary"));
         standing.add(confidenceLabel).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         VisTable confidence = new VisTable();
-        confidence.add(new StatusChip(LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())),
+        confidence.add(new StatusChip(LanguageModLoader.getValue(CommitteeBodies.confidenceKey(kind, c.getConfidence())),
                 confidenceColour(c.getConfidence()))).left().padRight(UiTheme.space("xs"));
         confidence.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
                 com.rndmodgames.futtoboru.tables.person.ManagerDetailsData.confidenceStars(c.getConfidence()))).left();
@@ -160,7 +163,7 @@ public class CommitteeScreenTable extends VisTable {
         add(companyCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
 
         // members: a table of their own (header, bands)
-        add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
+        add(Cards.heading(LanguageModLoader.getValue(CommitteeBodies.membersKey(kind)), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();
         VisTable members = new VisTable(true);
         for (String key : new String[] { "committee_col_name", "committee_col_role", "committee_col_occupation",
@@ -170,7 +173,7 @@ public class CommitteeScreenTable extends VisTable {
         members.row();
         for (CommitteeMember m : c.getMembers()) {
             members.add(new WrapLabel(m.getFullName())).left();
-            members.add(new WrapLabel(LanguageModLoader.getValue(Committee.roleKey(m.getRole())))).left();
+            members.add(new WrapLabel(LanguageModLoader.getValue(CommitteeBodies.roleKey(kind, m.getRole())))).left();
             members.add(new WrapLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
             members.add(new WrapLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
             members.row();
@@ -363,7 +366,8 @@ public class CommitteeScreenTable extends VisTable {
                     GameFormat.integer(m.getVotes().size() - yes)), "text.primary")).colspan(2).left().row();
             for (CommitteeMotion.MemberVote v : m.getVotes()) {
                 card.add(Cards.prose(LanguageModLoader.format(v.isYes() ? "motion_vote_yes" : "motion_vote_no",
-                        v.getName(), LanguageModLoader.getValue(Committee.roleKey(v.getRole())),
+                        v.getName(), LanguageModLoader.getValue(CommitteeBodies.roleKey(
+                                CommitteeBodies.kindOf(currentGame, club), v.getRole())),
                         LanguageModLoader.getValue(v.getReason())), "text.secondary")).colspan(2).left()
                         .padLeft(UiTheme.space("lg")).row();
             }
@@ -679,7 +683,8 @@ public class CommitteeScreenTable extends VisTable {
     /** WHY-01b: the mood and its last causes, the place against the target, how far the next warning is. */
     static List<String> whyLines(SaveGame game, Club club, ClubCommittee c) {
         List<String> lines = new ArrayList<>();
-        String mood = LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence()));
+        String mood = LanguageModLoader.getValue(
+                CommitteeBodies.confidenceKey(CommitteeBodies.kindOf(game, club), c.getConfidence()));
         List<String> causes = new ArrayList<>();
         for (CommitteeMover m : CommitteeReadout.lately(c)) {
             if (m.isRetainedList()) {

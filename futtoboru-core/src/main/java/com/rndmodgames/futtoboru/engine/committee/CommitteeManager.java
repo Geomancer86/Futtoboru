@@ -306,6 +306,7 @@ public final class CommitteeManager {
             return club.getCommittee();
         }
         ClubCommittee c = new ClubCommittee();
+        c.setKind(CommitteeBodies.defaultKind(game, club)); // MGR-04: the country's body on the day it is seated
         seatMembers(game, club, c, root);
         c.setConfidence(START_CONFIDENCE);
         c.setWarnings(0);
