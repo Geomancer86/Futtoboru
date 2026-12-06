@@ -144,6 +144,102 @@
    "confidence": "medium",
    "idMatch": "new",
    "note": "Club list page prints the position next to his club years 1962–1972"
+  },
+  {
+   "person": "peter-knowles-1945",
+   "nameAsPrinted": "Peter Knowles",
+   "club": "wolverhampton-wanderers",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1963–1970"
+  },
+  {
+   "person": "john-galley-1944",
+   "nameAsPrinted": "John Galley",
+   "club": "rotherham-united",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964–1967"
+  },
+  {
+   "person": "les-chappell-1947",
+   "nameAsPrinted": "Les Chappell",
+   "club": "rotherham-united",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1965–1967"
+  },
+  {
+   "person": "reg-matthews-1933",
+   "nameAsPrinted": "Reg Matthews",
+   "club": "derby-county",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1961–1968"
+  },
+  {
+   "person": "eddie-thomas-1933",
+   "nameAsPrinted": "Eddie Thomas",
+   "club": "derby-county",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964–1967"
+  },
+  {
+   "person": "colin-boulton-1945",
+   "nameAsPrinted": "Colin Boulton",
+   "club": "derby-county",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964–1978"
+  },
+  {
+   "person": "mick-hopkinson-1942",
+   "nameAsPrinted": "Mick Hopkinson",
+   "club": "derby-county",
+   "season": "1965-66",
+   "position": "full-back",
+   "printedAs": "FB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1960–1968"
+  },
+  {
+   "person": "geoff-barrowcliffe-1931",
+   "nameAsPrinted": "Geoff Barrowcliffe",
+   "club": "derby-county",
+   "season": "1965-66",
+   "position": "full-back",
+   "printedAs": "FB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1951–1966"
   }
  ]
 }
