@@ -6648,5 +6648,48 @@
     "sources": [
       "https://www.rsssf.org/tablesm/mex79.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "junior-barranquilla",
+      "atletico-bucaramanga"
+    ],
+    "reason": "Apertura, fecha 24 (printed 14 June, year not printed): Junior v Bucaramanga was recorded on the field as 1-3 and awarded to Junior 1-0 after a protest (footnote 1, desk result). The printed Apertura and Reclasificacion rows count it as a win for Junior and a loss for Bucaramanga with goals 1-0; the staged row has no goals (award rule), so the figures computed from the rows are 1 win and 1 goal for fewer for junior-barranquilla and 1 loss and 1 goal against fewer for atletico-bucaramanga than the printed rows (Reclasificacion Junior 20-14-13, GF 61, Bucaramanga 15-12-20, GA 74).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "union-magdalena",
+      "deportivo-cali"
+    ],
+    "reason": "Cuadrangulares semifinales Grupo B: the 12 matches read twice (identical) reproduce only 2 of the 4 printed rows (half, so the reliability bar is not met and the Grupo B rows are NOT staged; the printed table is not staged either, the page table is in no CSV). Computed vs printed: union-magdalena GF 6 GA 3 vs printed GF 5 GA 2; deportivo-cali GF 6 GA 5 vs printed GF 5 GA 4 (santa-fe and once-caldas reproduce). The one-goal surplus on both sides points at the Deportivo Cali v Magdalena match (read 1-1, fecha 2, 7 November 1979); no score was changed to fit. Printed Grupo B table: Union Magdalena 7 (2-3-1, 5-2), Santa Fe 7 (2-3-1, 9-6), Deportivo Cali 6 (1-4-1, 5-4), Once Caldas 4 (1-2-3, 5-12).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "emelec",
+      "cd-universidad-catolica-ecuador",
+      "manta-sport-club",
+      "cd-tecnico-universitario",
+      "ldu-quito",
+      "deportivo-cuenca"
+    ],
+    "reason": "RSSSF Liguilla final points include bonus points carried from the first and second stage (printed in brackets: Emelec 3, Universidad Catolica 1, Manta 1, Tecnico Universitario 2, LDU de Quito 2, Deportivo Cuenca 3), so the staged table points (sum of the printed Pts: Emelec 61, Universidad Catolica 54, Manta 31, Tecnico Universitario 50, LDU de Quito 48, Deportivo Cuenca 48) equal 2W+D of the matches plus those bonus points; the matches themselves reproduce every printed W-D-L and goals.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua79.html"
+    ]
   }
 ]

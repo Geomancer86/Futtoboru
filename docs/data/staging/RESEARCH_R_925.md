@@ -32,3 +32,8 @@ Sources: es Wikipedia `Campeonato_colombiano_1979`; RSSSF `tablese/ecua79.html` 
 
 ## Not done
 Colombia Apertura dates beyond the confirmed fecha list; Colombia Cuadrangular semifinal Grupo B (reliability bar); Finalizacion fecha dates; Ecuador es Wikipedia cross-check and Serie B; Mexico Segunda and Tercera, goalscorers; Colombia promotion/relegation (not printed).
+
+## Fold (R-925, 2026-12-06)
+- `incoming/R-925/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1979-80/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

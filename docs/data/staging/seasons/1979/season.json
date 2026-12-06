@@ -10,7 +10,9 @@
   "countries": [
     "peru",
     "uruguay",
-    "chile"
+    "chile",
+    "colombia",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -83,6 +85,56 @@
         },
         "sources": [
           "https://www.rsssf.org/tablesc/chile79.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979",
+          "notes": "First Apertura fecha printed \"febrero 17\" (year not printed on the list; the season label gives 1979). Read through the fetch tool. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979",
+          "notes": "Last Cuadrangular final match printed 19 December 1979 (within the year); confidence unverified (read through the fetch tool). Weekday of 12-31 is the calendar day, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua79.html",
+          "notes": "No match date printed (RSSSF round lists carry none); placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua79.html",
+          "notes": "No close date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablese/ecua79.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -169,6 +221,54 @@
         "https://www.rsssf.org/tablesc/chile79.html"
       ],
       "notes": "R-923: Campeonato Oficial (First Division, 18 clubs, double round robin, 34 rounds of 9, 306 rows, 2-1-0 points plus printed bonus points). No dates printed (round in each row note). Table = the printed final table in the printed order, points as printed (bonus: Universidad de Chile 2, Colo Colo, Cobreloa and Union Espanola 1 each, for wins by 4 or more goals in the Apertura; printed GF-GA of Cobreloa 61-36 and O'Higgins 47-40 are 1 more than the rows). Colo Colo champions (55). Playoff file (85 rows): the Campeonato de Apertura first phase (four groups, 66 matches; all four printed group tables equal the rows), its quarterfinals, semifinals and final (Universidad de Chile won), the Liguilla Pre-Libertadores (O'Higgins won the play-off v Universidad de Chile) and the Promotion/Relegation Liguilla match Audax Italiano 0-0 Santiago Wanderers (Arica and Independiente of the Second Division are not participants; both First Division clubs stay up). Relegated Santiago Morning and Nublense; promoted Iquique and Magallanes (not staged). Second Division not read."
+    },
+    {
+      "id": "colombian-primera-division-1979",
+      "competition": "colombian-primera-division",
+      "name": "1979 Colombian Primera Division",
+      "participants": [
+        "america-de-cali",
+        "deportivo-cali",
+        "junior-barranquilla",
+        "union-magdalena",
+        "once-caldas",
+        "deportivo-pereira",
+        "santa-fe",
+        "millonarios",
+        "atletico-nacional",
+        "deportes-quindio",
+        "atletico-bucaramanga",
+        "independiente-medellin",
+        "cucuta-deportivo",
+        "deportes-tolima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+      ],
+      "notes": "R-925: 14 clubs, 2-1-0 points. Torneo Apertura (26 fechas, 182 matches from the 14 x 14 matrix; all 14 printed rows reproduce; the fecha lists, read through the fetch tool, agree with the matrix for 170 of 182 ordered pairs, so home = row is confirmed, dates are not staged because the year is not printed and the list reads were not exact) and Torneo Finalizacion (147 matches from its matrix, the cells with two scores are two rows; all 14 printed group rows reproduce), 329 rows. Table = the printed Reclasificacion (Apertura + Finalizacion, 47 matches; the staged rows reproduce all 14 rows). Junior v Bucaramanga (Apertura, fecha 24) was awarded to Junior 1-0 after a protest (field result 1-3 as printed in footnote 1): row without goals, exception filed. Playoff file (26 rows): Desempate Apertura (America de Cali v Deportivo Cali, 0-0 and 0-0; Cali declared winner on goals scored), Cuadrangulares semifinales Grupo A (12) and the Cuadrangular final (12), dated with year as printed, Local/Visitante as printed, every printed table reproduced. Cuadrangular semifinal Grupo B is NOT staged (the 12 rows read twice reproduce only 2 of 4 printed rows: Union Magdalena and Deportivo Cali one goal too many each; printed table kept as exception). America de Cali champions (Cuadrangular final, 8 points) and Santa Fe runners-up (8 points), both to the Copa Libertadores 1980. No relegation printed."
+    },
+    {
+      "id": "ecuadorian-national-championship-1979",
+      "competition": "ecuadorian-national-championship",
+      "name": "1979 Ecuadorian Serie A",
+      "participants": [
+        "emelec",
+        "cd-universidad-catolica-ecuador",
+        "manta-sport-club",
+        "cd-tecnico-universitario",
+        "ldu-quito",
+        "deportivo-cuenca",
+        "barcelona-sc",
+        "america-de-quito",
+        "deportivo-quito",
+        "el-nacional-quito",
+        "aucas",
+        "bonita-banana-ecuador"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/ecua79.html"
+      ],
+      "notes": "R-925: Primera etapa (10 clubs, 90 matches), Segunda etapa (10 clubs, 90 matches; Manta Sport and Aucas promoted from Serie B replace El Nacional and Bonita Banana, relegated after the Primera etapa) and Liguilla final (6 clubs, 30 matches: the top three of each stage) from the RSSSF round lists (home team first, no dates printed), 210 rows. Every printed stage table equals the sum of its matches for all clubs. The es Wikipedia page was not read. Table = sum of the three printed stage tables, points as printed (the Liguilla Pts include the bonus points 3/1/1/2/2/3 carried from the stages, brackets as printed; exception filed). Emelec champions (17), Universidad Catolica second (Copa Libertadores). Aucas and Deportivo Quito relegated after the Segunda etapa. No play-off listed."
     }
   ]
 }
