@@ -21,3 +21,12 @@ Notes
 - Uru 1943: round 13 prints Racing twice and Rampla Juniors not at all; both rows kept as printed, exception filed.
 - Uru 1944: Penarol and Nacional level on 27; Nacional printed with "." instead of a position (staged pos 2, note says so). Playoffs 0-0 aet (10 Dec) and Penarol 3-2 (17 Dec), Estadio Centenario, attendances in the notes.
 - Sub-agents and Wikidata not used.
+
+## Fold (R-864, 2026-12-05)
+- `incoming/R-864/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1941/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
