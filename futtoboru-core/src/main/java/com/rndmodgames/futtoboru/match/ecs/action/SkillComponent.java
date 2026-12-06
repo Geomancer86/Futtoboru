@@ -20,68 +20,68 @@ public final class SkillComponent implements Component, HashedComponent {
     public static final SkillComponent AVERAGE = new SkillComponent(0.5, 0.5, 0.5, 0.5, 0.5);
 
     /** Full-swing foot speed and accuracy of shots and clearances. */
-    public final double kicking;
+    public double kicking;
     /** Passing and crossing accuracy, first touch. */
-    public final double technique;
+    public double technique;
     /** Header accuracy, drive and jump. */
-    public final double heading;
+    public double heading;
     /** Keeper catching and punching. */
-    public final double handling;
+    public double handling;
     /** Close control: dribble touches and first touch (E-01 {@code dribbling}). */
-    public final double dribbling;
+    public double dribbling;
     /** B-04: reach and poke of a lunging tackle ({@code tackling}). */
-    public final double tackling;
+    public double tackling;
     /**
      * B-16: keeps his hands down when a ball comes at him ({@code concentration}); B-14: with his match reserve, the
      * sharpness of his perception (falls as he tires, {@code AiParams#perceptionScale}).
      */
-    public final double concentration;
+    public double concentration;
 
     /** B-14: the jump of a header, shared with heading ({@code ActionSystem} reach). */
-    public final double jumping;
+    public double jumping;
     /** B-14: goes into a tackle rather than a shoulder charge ({@code OnBallRole#tackle}). */
-    public final double courage;
+    public double courage;
     /** B-14: keeps his cruising pace as his match reserve empties ({@code AiContext#cruise}). */
-    public final double determination;
+    public double determination;
     /** B-14: the captain's half-time talk lands harder (the side's best on the field, {@code DecisionSystem}). */
-    public final double leadership;
+    public double leadership;
     /** B-14: perception noise ({@code AiParams#perceptionScale}). */
-    public final double perception;
+    public double perception;
     /** B-14: recovers to his place in the shape sooner ({@code OffBallRole#defend}). */
-    public final double positioning;
+    public double positioning;
     /** B-14: gives the pass rather than keeping the ball ({@code OnBallRole} pass utility). */
-    public final double teamwork;
+    public double teamwork;
     /** B-14: accuracy of a shot from beyond {@code ActionParams#longShotFromM}, shared with kicking. */
-    public final double longShots;
+    public double longShots;
     /** B-14: accuracy of a volley or half-volley shot (the ball off the ground), shared with kicking. */
-    public final double trickShots;
+    public double trickShots;
     /** B-14: the give-and-go: the return pass to the man who just passed to him ({@code OnBallRole}). */
-    public final double oneTwos;
+    public double oneTwos;
     /** B-14: accuracy of a free kick, shared with the kick's own skill ({@code ActionSystem}). */
-    public final double freeKicks;
+    public double freeKicks;
     /** B-14: accuracy of a corner kick. */
-    public final double cornerKicks;
+    public double cornerKicks;
     /** B-14: accuracy of a penalty kick. */
-    public final double penaltyKicks;
+    public double penaltyKicks;
     /** B-14: accuracy and length of a throw-in. */
-    public final double throwIns;
+    public double throwIns;
     /** B-14: how tight he marks his man ({@code OffBallRole#defend}). */
-    public final double marking;
+    public double marking;
     /** B-14: a keeper who commands his area catches high balls among bodies instead of punching. */
-    public final double areaControl;
+    public double areaControl;
     /** B-14: drive and accuracy of a keeper's punch, shared with handling. */
-    public final double punching;
+    public double punching;
     /** B-14: a keeper comes off his line for a loose ball sooner ({@code KeeperRole}). */
-    public final double rushingOut;
+    public double rushingOut;
     /** B-14: a keeper narrows the angle by standing out on the ball's line ({@code KeeperRole#keeperPosition}). */
-    public final double areaPositioning;
+    public double areaPositioning;
     /**
      * B-06H IQ-06: Football sense ({@code footballIq}, MATCH_AI_HYBRID 7): what he sees, when, and what he chooses
      * ({@code Sense}); never the physics of a kick.
      */
-    public final double sense;
+    public double sense;
     /** B-06H IQ-07: his condition at kick-off (0..1, not a skill: the {@code Sense} fatigue term). */
-    public final double condition;
+    public double condition;
 
     public SkillComponent(double kicking, double technique, double heading, double handling, double dribbling) {
         this(kicking, technique, heading, handling, dribbling, 0.5, 0.5);
@@ -157,6 +157,44 @@ public final class SkillComponent implements Component, HashedComponent {
         this.areaPositioning = s.areaPositioning;
         this.sense = s.sense;
         this.condition = condition;
+    }
+
+    /**
+     * SUB-05b (D73): this slot's man is replaced by a substitute: takes every skill of {@code s} in place, so every
+     * system's cached reference to this component sees the new man. Never called on {@link #AVERAGE}.
+     */
+    public void takeOver(SkillComponent s) {
+        if (this == AVERAGE) {
+            throw new IllegalStateException("the shared average skills are never replaced");
+        }
+        this.kicking = s.kicking;
+        this.technique = s.technique;
+        this.heading = s.heading;
+        this.handling = s.handling;
+        this.dribbling = s.dribbling;
+        this.tackling = s.tackling;
+        this.concentration = s.concentration;
+        this.jumping = s.jumping;
+        this.courage = s.courage;
+        this.determination = s.determination;
+        this.leadership = s.leadership;
+        this.perception = s.perception;
+        this.positioning = s.positioning;
+        this.teamwork = s.teamwork;
+        this.longShots = s.longShots;
+        this.trickShots = s.trickShots;
+        this.oneTwos = s.oneTwos;
+        this.freeKicks = s.freeKicks;
+        this.cornerKicks = s.cornerKicks;
+        this.penaltyKicks = s.penaltyKicks;
+        this.throwIns = s.throwIns;
+        this.marking = s.marking;
+        this.areaControl = s.areaControl;
+        this.punching = s.punching;
+        this.rushingOut = s.rushingOut;
+        this.areaPositioning = s.areaPositioning;
+        this.sense = s.sense;
+        this.condition = s.condition;
     }
 
     /** The same skills with this kick-off condition (0..1). */

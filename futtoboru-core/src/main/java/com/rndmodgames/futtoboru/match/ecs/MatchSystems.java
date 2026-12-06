@@ -95,7 +95,9 @@ public final class MatchSystems {
             BrainComponent.class,
             TeamPhaseComponent.class,
             // B-19 voices on the pitch
-            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
+            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class,
+            // SUB-05a named substitutes (only BENCH entities carry it: no hash moves without a bench)
+            com.rndmodgames.futtoboru.match.ecs.body.BenchComponent.class);
 
     private MatchSystems() {
     }
@@ -126,6 +128,7 @@ public final class MatchSystems {
         if (vp.enabled) {
             laws.setVoice(voice, vp.pressureGain, vp.refereePressureGain, vp.maxLeanFactor); // B-19 appeals
         }
+        world.addSimulation(new com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem(world)).setPitch(pitch); // SUB-05b
         CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
         world.engine().getSystem(ActionSystem.class).setCrowd(crowd);

@@ -57,6 +57,17 @@ public final class InjuryComponent implements Component, HashedComponent {
         }
     }
 
+    /**
+     * SUB-05b (D73): a substitute has taken this slot: the new man is unhurt (the injuries suffered this match stay
+     * counted on the slot).
+     */
+    public void substituted() {
+        state = NONE;
+        knockTicksLeft = 0;
+        offTicks = 0;
+        carriedOff = false;
+    }
+
     public boolean isOff() {
         return state == OFF;
     }
