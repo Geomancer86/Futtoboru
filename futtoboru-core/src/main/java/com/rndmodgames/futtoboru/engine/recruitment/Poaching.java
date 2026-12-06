@@ -131,7 +131,8 @@ public final class Poaching {
             Club browsed = season(day) ? others.get(rng.nextInt(others.size())) : null;
             for (Club own : others) {
                 for (Player p : own.getPlayers()) {
-                    if ((own == browsed || OpenToOffers.isOpen(own, p)) && approachable(game, own, p)) {
+                    if ((own == browsed || OpenToOffers.isOpen(own, p)) && approachable(game, own, p)
+                            && TransferGates.allowed(p, own, rival, day)) { // TRF-10: never a move a gate refuses
                         men.add(p);
                         homes.put(p.getId(), own);
                     }
@@ -304,7 +305,8 @@ public final class Poaching {
             for (Player p : mine.getPlayers()) {
                 PlayerContract c = p != null && p.getId() != null ? mine.getContractForPlayer(p.getId()) : null;
                 if (c != null && !c.isAmateur() && p.getRegistrationDue() == null
-                        && Registrations.pendingOf(game, p.getId()) == null) {
+                        && Registrations.pendingOf(game, p.getId()) == null
+                        && TransferGates.allowed(p, mine, club, day)) { // TRF-10: the three gates, as AI clubs
                     men.add(p);
                 }
             }
@@ -560,8 +562,9 @@ public final class Poaching {
                 continue;
             }
             int current = Signings.pence(c.getWeeklyWage());
-            String feeWhy = null;
-            if (a.getFeePence() != null && !a.isReleased()) {
+            // TRF-10: a rule that changed since the approach (a body closing its doors) stops the move abroad
+            String feeWhy = TransferGates.refusal(p, own, rival, today);
+            if (feeWhy == null && a.getFeePence() != null && !a.isReleased()) {
                 // RULE-FEE: retain and transfer: he goes only with his club's consent to a fee
                 if (a.getAskedFeePence() != null && rivalMeets(a, rival, own, today)) {
                     a.setFeePence(a.getAskedFeePence());

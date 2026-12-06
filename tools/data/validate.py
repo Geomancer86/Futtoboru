@@ -171,6 +171,7 @@ TRANSFER_SYSTEMS = {"FREE", "RETAIN_1893", "RETAIN_1963", "PASE", "LIFE_CONTRACT
 AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
 FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
 FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
+EXIT_ALLOWED = {"OPEN", "AGE", "NONE"}  # TRF-10
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # ECO-02 (ECONOMY_1965 §2.3): what a rate is quoted against, the money's regime, its market (same lists as GameData)
 # ECO-03: `gold-premium` is a paper money per its own country's gold coin (`gold-coin`, Argentina's gold peso), the
@@ -247,7 +248,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
          "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS,
          "country_calendar": COUNTRY_CALENDARS, "transfer_system": TRANSFER_SYSTEMS,
-         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS}
+         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS,
+         "exit_allowed": EXIT_ALLOWED}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -690,6 +692,9 @@ SPECS = {
                         # TRF-08: the signing-on limit in pounds (absent = no such term, 0 = no limit) and the
                         # man's share of a transfer fee (0-1)
                         "signingOnMax": ("num", False), "playerShare": ("num", False),
+                        # TRF-10: may a man of this body sign abroad (AGE with exitAge); a body outside FIFA
+                        "exitAllowed": ("enum:exit_allowed", False), "exitAge": ("int", False),
+                        "outsideFifa": ("bool", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -2087,6 +2092,8 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
             rep.error(f"{w}.signingOnMax", "must not be negative")
         if is_num(r.get("playerShare")) and not 0 <= r["playerShare"] <= 1:
             rep.error(f"{w}.playerShare", "must be from 0 to 1")
+        if (r.get("exitAllowed") == "AGE") != ("exitAge" in r):  # TRF-10
+            rep.error(f"{w}.exitAge", "is given with AGE, and only then")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
