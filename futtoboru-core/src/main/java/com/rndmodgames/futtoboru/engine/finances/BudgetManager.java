@@ -88,6 +88,7 @@ public class BudgetManager {
     private BiFunction<Club, LocalDateTime, ClubExpenses> weekSampler;
     private Supplier<Map<String, BigDecimal>> rules = FinanceRules::rules;
     private Supplier<List<BankRate.Change>> rates = BankRate::series;
+    private Supplier<Map<String, List<OverdraftRates.Step>>> own = OverdraftRates::series;
 
     /** @param messages the inbox for the player's club's warnings (null: no letters) */
     public BudgetManager(Supplier<SaveGame> game, MessageManager messages) {
@@ -99,6 +100,13 @@ public class BudgetManager {
     public void setData(Supplier<Map<String, BigDecimal>> rules, Supplier<List<BankRate.Change>> rates) {
         this.rules = rules;
         this.rates = rates;
+    }
+
+    /** ECO-16: also the countries' own overdraft series (tests; the loaded data by default, none: every club follows Bank Rate) */
+    public void setData(Supplier<Map<String, BigDecimal>> rules, Supplier<List<BankRate.Change>> rates,
+            Supplier<Map<String, List<OverdraftRates.Step>>> own) {
+        setData(rules, rates);
+        this.own = own;
     }
 
     public void addListener(DebtListener listener) {
@@ -129,8 +137,9 @@ public class BudgetManager {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         if (balance.signum() < 0) {
             // FIN-OD: Bank Rate on the day plus the margin, a week's worth on the debt the week opened with
+            // ECO-16: the club's country's own series while its books are in that country's money, else the UK's
             BigDecimal interest = Overdraft.weeklyInterest(balance.negate(),
-                    Overdraft.annualRate(rates.get(), rules.get(), now.toLocalDate()));
+                    OverdraftRates.annualRate(own.get(), club, rates.get(), rules.get(), now.toLocalDate()));
             week.setInterestExpenses(interest);
             week.calculateTotal();
         }
@@ -370,11 +379,15 @@ public class BudgetManager {
         }
         List<BankRate.Change> series = rates.get();
         LocalDate day = now.toLocalDate();
+        OverdraftRates.Step step = OverdraftRates.stepFor(own.get(), club, day);
+        if (step != null && step.rate() != null) {
+            return; // ECO-16: a bank with its own rate (Argentina) does not move with the Bank of England
+        }
         BankRate.Change changed = BankRate.changedBetween(series, day.minusDays(7), day);
         if (changed == null) {
             return;
         }
-        BigDecimal rate = Overdraft.annualRate(series, rules.get(), day);
+        BigDecimal rate = OverdraftRates.annualRate(own.get(), club, series, rules.get(), day);
         Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
                 Overdraft.percent(changed.rate()), Overdraft.percent(rate), BookMoney.text(club, debt(club)),
                 BookMoney.text(club, Overdraft.weeklyInterest(debt(club), rate)) };
@@ -390,9 +403,20 @@ public class BudgetManager {
         return Overdraft.annualRate(BankRate.series(), FinanceRules.rules(), day);
     }
 
+    /** ECO-16: what an overdraft costs {@code club} a year on {@code day}, in per cent (its country's series, else the UK's) */
+    public static BigDecimal annualRate(Club club, LocalDate day) {
+        return OverdraftRates.annualRate(OverdraftRates.series(), club, BankRate.series(), FinanceRules.rules(), day);
+    }
+
+    /** ECO-16: true when {@code club}'s overdraft moves with the Bank of England's rate (not an own bank rate such as Argentina's) */
+    public static boolean followsBankRate(Club club, LocalDate day) {
+        OverdraftRates.Step step = OverdraftRates.stepFor(OverdraftRates.series(), club, day);
+        return step == null || step.rate() == null;
+    }
+
     /** FIN-OD: this week's interest on the club's debt at the rate of {@code day} (pounds; none out of debt) */
     public static BigDecimal weeklyInterest(Club club, LocalDate day) {
-        return Overdraft.weeklyInterest(debt(club), annualRate(day));
+        return Overdraft.weeklyInterest(debt(club), annualRate(club, day));
     }
 
     /** FIN-OD: the why line of the bank's rate on {@code day}: "The Bank has raised its rate to 6 per cent..." */

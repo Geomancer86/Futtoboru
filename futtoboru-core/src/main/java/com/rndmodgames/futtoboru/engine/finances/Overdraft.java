@@ -19,7 +19,8 @@ import com.rndmodgames.localization.GameFormat;
  * ({@link FinanceRules#OVERDRAFT_GROUND_SHARE}) and the names of its guarantors, the committee men who sign for it
  * (each stands for his generosity's worth of {@link FinanceRules#OVERDRAFT_GUARANTEE_LEAGUE} or
  * {@link FinanceRules#OVERDRAFT_GUARANTEE_OTHER} pounds). Each week the debt costs Bank Rate ({@link BankRate}) plus
- * {@link FinanceRules#OVERDRAFT_MARGIN} points a year. Past the limit the guarantors are called on
+ * {@link FinanceRules#OVERDRAFT_MARGIN} points a year (ECO-16: a club of a country with its own series pays that
+ * instead, {@link OverdraftRates}). Past the limit the guarantors are called on
  * ({@link Guarantors}, through {@link BudgetManager}). Every club, the player's and the AI's alike (D31). All the
  * numbers are placeholders (D30).
  */

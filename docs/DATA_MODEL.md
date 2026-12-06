@@ -568,6 +568,19 @@ the gold of a pre-1914 pound, `usd`, `gbp`), exactly one of `perPivot` (money pe
 per money: US$ 2.80 a pound), `regime` (gold/paper/peg/float/controlled), `market` (official default, free),
 `sources`, `confidence`. A record may sit in the money before or after a redenomination (the `Currencies` ratio bridges it).
 
+`core/finances/bank_rate.json` (FIN-OD, continued to 1971 by ECO-16), spec `bank_rate`, no runtime ids (read by
+`engine/finances/BankRate`): `id`, `date`, `rate` (the Bank of England's rate in per cent from that day, 0-20; holds until
+the next, the first holds before it, the last after), `reason` (a why-line key: `baring`, `gold-drain`, `easy-money`),
+`sources`, `confidence`. 1888-92 and 1892-1971 are `placeholder` until the research lane stages the Bank's dated series.
+
+`core/finances/overdraft_rates.json` (ECO-16), spec `overdraft_rate`, no runtime ids (read by
+`engine/finances/OverdraftRates`): `id`, `country`, `date` (holds until that country's next step; before its first the
+UK rule below), exactly one of `margin` (points over Bank Rate: England) / `rate` (the bank's whole charge in per cent a
+year, its own series: Argentina), 0-100, `sources`, `confidence`. A club reads its country's series only while its book
+money is that country's money on the day (an Argentine club with pound books follows the UK); a country with no series
+(Scotland, Wales, Ireland), a day before the first step, or another money pays Bank Rate plus the finance rule
+`overdraft-margin`. AI and player clubs alike (D31). Pre-1892 days are unchanged: both series' new steps start in 1892.
+
 `core/price_index.json` (ECO-07), spec `price_index`, no runtime ids (read by `engine/finances/PriceIndex`; the
 today's-value hover reads the `england` series): `id`, `country`, `currency` (the country's money on that day), `date`,
 `index` (price level counted in that money), `sources`, `confidence`. Straight lines between records in fractional

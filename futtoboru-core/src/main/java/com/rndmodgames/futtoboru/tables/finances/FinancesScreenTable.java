@@ -918,10 +918,10 @@ public class FinancesScreenTable extends VisTable {
         if (today != null) {
             com.rndmodgames.futtoboru.engine.finances.BankRate.Change now = com.rndmodgames.futtoboru.engine.finances
                     .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.series(), today);
-            if (now != null) {
+            if (now != null && BudgetManager.followsBankRate(club, today)) { // ECO-16: not for an own bank rate
                 VisLabel rate = Cards.tinted(LanguageModLoader.format("finances_bank_rate_line",
                         com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(now.rate()),
-                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(today))),
+                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(club, today))),
                         "text.primary");
                 rate.setName("finance-bank-rate");
                 com.rndmodgames.futtoboru.system.data.GameData data = gameData(); // FILLER-MARK: Bank Rate and margin

@@ -673,6 +673,10 @@ SPECS = {
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-16 (D73): a country's own overdraft rate from a day: `rate` per cent a year, or `margin` points over Bank Rate
+    "overdraft_rate": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                       "rate": ("num", False), "margin": ("num", False), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     # ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
     "league_distribution": {"id": ("str", True), "body": ("str", True), "kind": ("str", True),
                             "season": ("int", True), "total": ("num", True), "members": ("int", False),
@@ -1074,6 +1078,7 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
+    "finances/overdraft_rates.json": ("overdraft_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
@@ -2208,6 +2213,23 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
+def check_overdraft_rates(data, where: str, rep: Report):
+    """ECO-16 (same checks in GameData): ids once; exactly one of `rate` (per cent a year) or `margin` (points over Bank
+    Rate), from 0 to 100; each country's days in order, each once; a source or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        if r.get("id") in seen:
+            rep.error(w, f"overdraft rate `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        _dated_by_country(r, w, rep, last, "overdraft rate")
+        given = [k for k in ("rate", "margin") if r.get(k) is not None]
+        if len(given) != 1:
+            rep.error(w, "give exactly one of `rate` / `margin`")
+        for k in given:
+            if is_num(r.get(k)) and not 0 <= r[k] <= 100:
+                rep.error(f"{w}.{k}", "must be from 0 to 100 per cent")
+
+
 def check_league_distributions(data, where: str, rep: Report):
     """ECO-13: ids once; kind `pools` (1959 on) or `tv` (1964 on); one record per body, kind and season; a total above
     zero; members above zero when given; a source or `placeholder`."""
@@ -2707,6 +2729,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
+               "finances/overdraft_rates.json": check_overdraft_rates,
                "finances/league_distributions.json": check_league_distributions,
                "finances/admission.json": check_admission,
                "finances/gate_shares.json": check_gate_shares,

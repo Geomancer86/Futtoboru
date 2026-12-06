@@ -709,6 +709,9 @@ public class GameData {
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-16 (D73): a country's own overdraft rate from a day: `rate` per cent a year, or `margin` points over Bank Rate
+        spec("overdraft_rate", "id", "str!", "country", "ref:country!", "date", "date!", "rate", "num", "margin", "num",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -808,6 +811,7 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
+        PACK_FILES.put("finances/overdraft_rates.json", new String[] { "overdraft_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
@@ -2809,6 +2813,22 @@ public class GameData {
                 report.error(where, "a bank rate is from 0 to 20 per cent");
             }
             return;
+        case "overdraft_rate": {
+            checkSourced(v, where);
+            int given = 0;
+            for (String k : new String[] { "rate", "margin" }) {
+                if (v.has(k) && !v.get(k).isNull()) {
+                    given++;
+                    if (v.getDouble(k, 0) < 0 || v.getDouble(k, 0) > 100) {
+                        report.error(where, "`" + k + "` is from 0 to 100 per cent");
+                    }
+                }
+            }
+            if (given != 1) {
+                report.error(where, "give exactly one of `rate` / `margin`");
+            }
+            return;
+        }
         case "league_distribution":
             checkSourced(v, where);
             if (!"pools".equals(v.getString("kind", "")) && !"tv".equals(v.getString("kind", ""))) {

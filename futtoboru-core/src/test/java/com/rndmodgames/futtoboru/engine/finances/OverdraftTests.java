@@ -129,7 +129,8 @@ class OverdraftTests extends BaseTest {
     @Test
     void theShippedDataIsTheCodeSeries() {
         List<BankRate.Change> loaded = BankRate.series(DatabaseLoader.getInstance().getGameData());
-        assertEquals(RATES.size(), loaded.size());
+        // ECO-16: the shipped data continues the code series (1892-1971); the code defaults are its first part
+        assertTrue(loaded.size() > RATES.size());
         for (int i = 0; i < RATES.size(); i++) {
             assertEquals(RATES.get(i).day(), loaded.get(i).day());
             assertEquals(0, RATES.get(i).rate().compareTo(loaded.get(i).rate()), RATES.get(i).day().toString());
