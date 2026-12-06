@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| MGR-03 (D73, MANAGER_CAREER): role on the career + job board by rung | WORKSTATION | `ws/MGR-03` | 2026-12-06 |
+| MGR-03b (D73, MANAGER_CAREER): topPostOf rename, rung latch on Club, contract title, save bump | WORKSTATION | `ws/MGR-03b` | 2026-12-06 |
 | MGR-04 (D73, MANAGER_CAREER): ClubCommittee.kind + chairman casting vote | WORKSTATION | `ws/MGR-04` | 2026-12-06 |
 | TRF-12 (D73, TRANSFERS_ABROAD): residency and quotas | WORKSTATION | `ws/TRF-12` | 2026-12-06 |
 | C2-10 (D73, COMPETITIONS_V2): tie resolver | WORKSTATION | `ws/C2-10` | 2026-12-06 |
