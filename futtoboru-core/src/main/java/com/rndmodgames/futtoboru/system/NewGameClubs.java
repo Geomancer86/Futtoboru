@@ -34,6 +34,9 @@ public final class NewGameClubs {
                 if (comp == null || foundedLater(game, comp)) {
                     continue; // SCO-1890: a league founded during the game joins the lists on its founding day
                 }
+                if (cupOfAnotherCountry(comp, selectedCountries)) {
+                    continue; // FIX-ARG-WORLD: no FA Cup (its clubs, draws and letters) in an Argentine career
+                }
                 // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
                 if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
                     if (!listsCompetition(game.getAllCups(), comp)) {
@@ -88,6 +91,23 @@ public final class NewGameClubs {
             }
         }
         return game.getAllClubs().size();
+    }
+
+    /**
+     * FIX-ARG-WORLD: true for a cup played in a country the career did not select (the FA Cup in an Argentina-only
+     * career). A cup without a country, or with no country selected, stays. Leagues abroad stay as background.
+     */
+    static boolean cupOfAnotherCountry(Competition comp, List<Country> selectedCountries) {
+        if (!Competition.COMPETITION_CUP.equals(comp.getCompetitionType()) || comp.getCountryId() == null
+                || selectedCountries == null || selectedCountries.isEmpty()) {
+            return false;
+        }
+        for (Country country : selectedCountries) {
+            if (country != null && comp.getCountryId().equals(country.getId())) {
+                return false;
+            }
+        }
+        return true;
     }
 
     /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */

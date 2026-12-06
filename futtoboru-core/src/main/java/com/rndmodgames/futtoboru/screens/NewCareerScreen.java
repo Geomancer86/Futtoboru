@@ -255,12 +255,8 @@ public class NewCareerScreen implements Screen {
         season = built;
         choices.season(season);
         countries = builder.countries(season);
-        List<Country> selected = new ArrayList<>();
-        for (CountryOption option : countries) {
-            if (option.available()) {
-                selected.add(option.country());
-            }
-        }
+        // FIX-ARG-WORLD: a calendar-year start ticks only its own countries (Argentina 1893 without the British world)
+        List<Country> selected = builder.defaultCountries(season, countries);
         choices.countries(selected);
         // PACK-98: the career starts in the season's own country (England for 1898-99), not the first one with clubs
         // in data order (the 1898 Vienna clubs made Austria the default)

@@ -75,8 +75,17 @@ public final class CompetitionListing {
 
     /** @return the rows by country name, then governing body, then the order they came in */
     public static List<Row> grouped(List<Row> rows) {
+        return grouped(rows, null);
+    }
+
+    /**
+     * FIX-ARG-WORLD: {@link #grouped(List)} with the player's own country first ({@code home}, null: none), so the
+     * screen opens on his league, not on another country's
+     */
+    public static List<Row> grouped(List<Row> rows, Country home) {
         List<Row> out = new ArrayList<>(rows);
-        out.sort(Comparator.comparing((Row r) -> AuthorityDirectory.countryName(r.country()))
+        out.sort(Comparator.comparing((Row r) -> home != null && sameCountry(r.country(), home) ? 0 : 1)
+                .thenComparing((Row r) -> AuthorityDirectory.countryName(r.country()))
                 .thenComparing(r -> r.authority() == null || r.authority().getName() == null ? ""
                         : r.authority().getName()));
         return out;

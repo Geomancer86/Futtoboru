@@ -1362,6 +1362,28 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         return false;
     }
 
+    /**
+     * FIX-ARG-WORLD: true when a cup's draw is the player's business, so its letter may stop time: his club is in the
+     * edition, or the cup is played in his club's country (his own country without a club). Unknown country on
+     * either side: true, as before.
+     */
+    public static boolean drawConcernsPlayer(SaveGame game, Competition cup, CompetitionEdition edition) {
+        if (game == null || cup == null) {
+            return true;
+        }
+        Club club = game.getCurrentClub();
+        if (club != null && club.getId() != null && edition != null && edition.getParticipantClubsIds() != null
+                && edition.getParticipantClubsIds().contains(club.getId())) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.data.Country country = club != null ? club.getCountry()
+                : game.getOwner() != null ? game.getOwner().getCurrentCountry() : null;
+        if (country == null || country.getId() == null || cup.getCountryId() == null) {
+            return true;
+        }
+        return country.getId().equals(cup.getCountryId());
+    }
+
     /** The ties of a bracket's first round */
     private static int round1Ties(List<Match> bracket) {
         int n = 0;
@@ -1690,7 +1712,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // early delivery.
         // FIX-CUPDRAW: a qualifying draw opens the draw screen only for a club in it; an exempt club sees its draw
         // when it enters (the first round proper, drawRound)
-        Message mandatoryDrawMessage = qualifyingDates == null || playsInRound1(allMatches, currentGame.getCurrentClub())
+        // FIX-ARG-WORLD: and only for a cup the player's club is in or his own country runs (an English cup's draw
+        // stopped time on day one for an Argentine secretary)
+        Message mandatoryDrawMessage = drawConcernsPlayer(currentGame, cup, edition)
+                && (qualifyingDates == null || playsInRound1(allMatches, currentGame.getCurrentClub()))
                 ? messageManager.createCupDrawMessage(cup, edition, 1,
                         com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)))
                 : null;
