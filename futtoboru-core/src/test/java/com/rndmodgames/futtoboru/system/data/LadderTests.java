@@ -165,4 +165,31 @@ class LadderTests {
             assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
         }
     }
+
+    @Test
+    void clubRungsAreReadAndChecked() {
+        String clubs = ", \"clubs\": [{\"club\": \"alumni\", \"select\": \"top-post\", \"rungs\": [{\"of\": \"manager\","
+                + " \"from\": \"1935\", \"confidence\": \"placeholder\", \"sources\": []}]}]}]";
+        Ladder l = parse(LADDER.replace("\"1950\"}]}],", "\"1950\"}]" + clubs + ","));
+        assertEquals(LocalDate.of(1935, 1, 1), l.clubFrom("argentina", "alumni", "manager"));
+        assertNull(l.clubFrom("argentina", "alumni", "secretary"));
+        assertEquals("top-post", l.clubSelect("argentina", "alumni"));
+        assertNull(l.clubSelect("argentina", "lomas"));
+        assertEquals(LocalDate.of(1885, 8, 1), shipped().clubFrom("england", "wolverhampton-wanderers",
+                "secretary-manager"));
+
+        String bad = ", \"clubs\": [{\"club\": \"alumni\", \"select\": \"captain\", \"rungs\": ["
+                + "{\"of\": \"manager\", \"from\": \"1920\", \"confidence\": \"high\", \"sources\": []},"
+                + "{\"of\": \"secretary\", \"from\": \"1940\", \"confidence\": \"placeholder\", \"sources\": []}]},"
+                + " {\"club\": \"alumni\", \"rungs\": [{\"of\": \"chairman\", \"from\": \"1940\"}]}]}]";
+        JsonValue ladder = new JsonReader().parse(LADDER.replace("\"1950\"}]}],", "\"1950\"}]" + bad + ",")).child;
+        DataReport report = new DataReport();
+        Ladder.check("ladder_country", ladder.get("countries").child, "country", report);
+        String errors = report.errorsText();
+        for (String expected : new String[] { "club `alumni` listed twice", "`captain` is not `committee` or",
+                "1920 is before the country's `manager` (1931-06)", "`manager` (1920) comes before `secretary` (1940)",
+                "only an `estimate` or `placeholder` may have no source", "`chairman` is not one of" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
 }

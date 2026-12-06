@@ -588,7 +588,8 @@ man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 ## Role ladder (MGR-01, D73)
 `roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by
 `system/data/Ladder` (`Ladder.of(gameData)`: `rungAt(country, date)`, `label`/`nativeLabel`, `holder(rung, power)`,
-`postOpen`). Nothing in the game reads it yet (MGR-02 does). Checks are the same in `validate.py` and `Ladder.check`.
+`postOpen`, `clubFrom`/`clubSelect`). `engine/club/ClubRoles` (MGR-02) gives a club's `rungOf(club, date)` and
+`holderOf(club, power, date)`; gameplay wires it from MGR-03/05. Checks are the same in `validate.py` and `Ladder.check`.
 - `rungs`: `id` (`secretary`, `secretary-manager`, `manager`), `rank`, `name`, `powers` = one entry for each of
   `select`, `tactics`, `train`, `sign`, `fee`, `staff`, `retained-list`, `ground`, `appoint`, with `holder` (`committee`,
   `chairman`, `top-post`, `captain`, `trainer`, `coach`), optional `or` (the club-by-club alternative) and `proposer`.
@@ -599,6 +600,11 @@ man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
   optional `from`). A country needs the `secretary` rung, its rungs in rank order by date, and an undated label for
   each rung it holds. A rung's `from` is the first date any club of the country may hold it. Later packs replace a
   country, rung or post by id.
+- `countries[].clubs` (MGR-02, optional): `club`, `rungs` = the club's own dated steps (same shape; a rung the country
+  has, not before the country's date, in rank order), optional `select` (`committee`/`top-post`: who picks the side
+  where the rung leaves it club by club). A club without its own date reaches a rung at the country's date plus a
+  seeded delay (`fork("mgr:rung:<club>")`, bigger clubs earlier, placeholder); Living moves sourced dates up to 24
+  months, Sandbox lets the world option `rung:<club>` set any rung.
 
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in

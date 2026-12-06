@@ -82,3 +82,22 @@ def test_malformed_ladder_is_rejected(pack):
                      "rung `manager` has no undated label", "`kitman` is not a rung or a post",
                      "unknown field `promoted`", "needs the `secretary` rung", "atlantis"):
         assert expected in out, expected
+
+
+def test_club_rungs_are_checked(pack):
+    """MGR-02: a club's own rung dates exist in the country, are not before its date, come in order, once per club."""
+    ladder = copy.deepcopy(shipped())
+    eng = next(c for c in ladder[0]["countries"] if c["country"] == "england")
+    assert {c["club"] for c in eng["clubs"]} >= {"stoke", "wolverhampton-wanderers"}
+    eng["clubs"].append({"club": "stoke", "select": "captain", "rungs": [
+        {"of": "secretary-manager", "from": "1880", "confidence": "placeholder", "sources": []},
+        {"of": "manager", "from": "1870", "confidence": "high", "sources": []},
+        {"of": "chairman", "from": "1890", "confidence": "placeholder", "sources": []}]})
+    eng["clubs"].append({"club": "no-such-club", "rungs": []})
+    write(pack, ladder)
+    out = errors(pack)
+    for expected in ("club `stoke` listed twice", "`captain` is not `committee` or `top-post`",
+                     "1880 is before the country's `secretary-manager` (1884)", "`chairman` is not one of",
+                     "`manager` (1870) comes before `secretary-manager` (1880)",
+                     "only an `estimate` or `placeholder` may have no source", "no-such-club"):
+        assert expected in out, expected

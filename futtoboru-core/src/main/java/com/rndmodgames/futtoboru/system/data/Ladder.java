@@ -18,7 +18,8 @@ import com.badlogic.gdx.utils.JsonValue;
  * MGR-01 (D73, docs/design/MANAGER_CAREER.md §2-§5): the role ladder of {@code roles/ladder.json}. The rungs
  * (secretary, secretary-manager, manager) and who holds each power on them, the staff posts, and per country the date
  * each rung and post first exists and the words shown for them. Records of later packs add or replace countries,
- * rungs and posts by id. Data only: nothing in the game reads it yet (MGR-02 asks it for a club's rung).
+ * rungs and posts by id. MGR-02: a country may list clubs with their own sourced rung dates ({@link #clubFrom}) and
+ * who picks their side ({@link #clubSelect}); {@code engine.club.ClubRoles} reads them for a club's rung.
  * The record checks below are the same as {@code tools/data/validate.py} check_role_ladder.
  */
 public final class Ladder {
@@ -57,6 +58,10 @@ public final class Ladder {
         final Map<String, LocalDate> rungs = new LinkedHashMap<>();
         final Map<String, LocalDate> posts = new LinkedHashMap<>();
         final Map<String, List<Label>> labels = new LinkedHashMap<>();
+        /** MGR-02: club id -> its own sourced rung dates */
+        final Map<String, Map<String, LocalDate>> clubs = new LinkedHashMap<>();
+        /** MGR-02: club id -> who picks its side on the secretary-manager rung, where sourced */
+        final Map<String, String> select = new LinkedHashMap<>();
     }
 
     private final Map<String, Rung> rungs = new LinkedHashMap<>();
@@ -76,7 +81,7 @@ public final class Ladder {
     }
 
     /** @return the ladder of these {@code role_ladder} records, later ones replacing earlier ids */
-    static Ladder parse(List<JsonValue> records) {
+    public static Ladder parse(List<JsonValue> records) {
         Ladder l = new Ladder();
         for (JsonValue rec : records) {
             for (JsonValue r = child(rec, "rungs"); r != null; r = r.next) {
@@ -104,6 +109,17 @@ public final class Ladder {
                     String from = x.getString("from", null);
                     country.labels.computeIfAbsent(x.getString("of"), k -> new ArrayList<>()).add(new Label(
                             x.getString("label"), x.getString("native", null), from == null ? null : date(from)));
+                }
+                for (JsonValue x = child(c, "clubs"); x != null; x = x.next) {
+                    Map<String, LocalDate> own = new LinkedHashMap<>();
+                    for (JsonValue s = child(x, "rungs"); s != null; s = s.next) {
+                        own.put(s.getString("of"), date(s.getString("from")));
+                    }
+                    country.clubs.put(x.getString("club"), own);
+                    String select = x.getString("select", null);
+                    if (select != null) {
+                        country.select.put(x.getString("club"), select);
+                    }
                 }
                 l.countries.put(c.getString("country"), country);
             }
@@ -161,6 +177,19 @@ public final class Ladder {
     public LocalDate rungFrom(String country, String rung) {
         Country c = countries.get(country);
         return c == null ? null : c.rungs.get(rung);
+    }
+
+    /** MGR-02: @return the club's own sourced date for the rung, or null when the data has none */
+    public LocalDate clubFrom(String country, String club, String rung) {
+        Country c = countries.get(country);
+        Map<String, LocalDate> own = c == null ? null : c.clubs.get(club);
+        return own == null ? null : own.get(rung);
+    }
+
+    /** MGR-02: @return who picks the club's side where the rung leaves it club by club (sourced), or null */
+    public String clubSelect(String country, String club) {
+        Country c = countries.get(country);
+        return c == null ? null : c.select.get(club);
     }
 
     /** @return true when the post exists in the country on the date (before it, {@link Post#coveredBy} covers it) */
@@ -415,6 +444,69 @@ public final class Ladder {
             }
             if (!undated) {
                 report.error(where + ".labels", "rung `" + r + "` has no undated label");
+            }
+        }
+        checkClubs(v, where, steps, report);
+    }
+
+    /** MGR-02: a club's own rungs exist in the country, are not before its date and come in rank order. */
+    private static void checkClubs(JsonValue v, String where, Map<String, String> steps, DataReport report) {
+        Set<String> seen = new HashSet<>();
+        List<JsonValue> clubs = items(v, "clubs");
+        for (int i = 0; i < clubs.size(); i++) {
+            JsonValue c = clubs.get(i);
+            if (c == null) {
+                continue;
+            }
+            String w = where + ".clubs[" + i + "]";
+            if (!seen.add(str(c, "club"))) {
+                report.error(w, "club `" + str(c, "club") + "` listed twice");
+            }
+            String select = str(c, "select");
+            if (select != null && !"committee".equals(select) && !"top-post".equals(select)) {
+                report.error(w + ".select", "`" + select + "` is not `committee` or `top-post`");
+            }
+            Map<String, String> mine = new LinkedHashMap<>();
+            List<JsonValue> own = items(c, "rungs");
+            for (int j = 0; j < own.size(); j++) {
+                JsonValue s = own.get(j);
+                if (s == null) {
+                    continue;
+                }
+                String sw = w + ".rungs[" + j + "]";
+                String of = str(s, "of");
+                if (!RUNGS.contains(of)) {
+                    report.error(sw + ".of", "`" + of + "` is not one of " + RUNGS);
+                    continue;
+                }
+                if (mine.containsKey(of)) {
+                    report.error(sw + ".of", "`" + of + "` listed twice");
+                    continue;
+                }
+                mine.put(of, str(s, "from"));
+                if (!steps.containsKey(of)) {
+                    report.error(sw + ".of", "the country has no `" + of + "` rung");
+                } else if (dateKey(str(s, "from")) < dateKey(steps.get(of))) {
+                    report.error(sw + ".from",
+                            str(s, "from") + " is before the country's `" + of + "` (" + steps.get(of) + ")");
+                }
+                if (unsourced(s)) {
+                    report.error(sw + ".sources", UNSOURCED);
+                }
+            }
+            List<String> held = new ArrayList<>();
+            for (String r : RUNGS) {
+                if (mine.containsKey(r)) {
+                    held.add(r);
+                }
+            }
+            for (int k = 0; k + 1 < held.size(); k++) {
+                String lower = held.get(k);
+                String upper = held.get(k + 1);
+                if (dateKey(mine.get(upper)) < dateKey(mine.get(lower))) {
+                    report.error(w + ".rungs", "`" + upper + "` (" + mine.get(upper) + ") comes before `" + lower
+                            + "` (" + mine.get(lower) + ")");
+                }
             }
         }
     }
