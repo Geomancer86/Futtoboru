@@ -11,7 +11,8 @@ futtoboru-core/src/main/resources/gamedata/
   core/                      the base pack; a mod is another folder with its own pack.json
     pack.json                id, name, version, dataVersion, seasons, files (every file, explicitly); optional
                              startSeasons (LOAD-02: seasons a career may start in, a subset of seasons; core: 1888-89); ARG-PLAY-6:
-                             optional level (D61 "L1".."L3", the gate level the pack reached), sources (strs), notes.
+                             optional level (D61 "L1".."L3", the gate level the pack reached), sources (strs), notes;
+                             squadTarget (int, default 11: men per squad; promote_season and fill_pack_squads both read it).
                              The start season (first listed, else the first season read) gives the start state
                              (squads, editions, League members); every other season gives rules only (calendar,
                              contracts.json, economy.json) and reference, never read by play (D17)
