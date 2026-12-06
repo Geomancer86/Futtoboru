@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionRules;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker;
+import com.rndmodgames.futtoboru.engine.era.TableRules;
 
 /**
  * League Standings Manager v1.0
@@ -98,6 +99,14 @@ public class LeagueStandingsManager {
                 // Ascending order (fewer goals conceded is better)
                 return Comparator.comparing((Club c) -> c.getGoalsConceded() != null ? c.getGoalsConceded() : 0);
                 
+            case WINS:
+                return Comparator.comparing((Club c) -> c.getMatchesWon() != null ? c.getMatchesWon() : 0).reversed();
+
+            case LOTS:
+                // C2-06 placeholder: lots drawn in a fixed order (club id), so a table never depends on a draw
+                return Comparator.comparing((Club c) -> c.getId() != null ? c.getId() : Long.MAX_VALUE);
+
+            case HEAD_TO_HEAD_GOALS:
             case HEAD_TO_HEAD:
                 // Complex: would need to compare head-to-head records between tied teams
                 // For v1.0, fall back to alphabetical as head-to-head requires match history lookup
@@ -128,7 +137,37 @@ public class LeagueStandingsManager {
         
         return (double) goalsFor / (double) goalsAgainst;
     }
-    
+
+    /**
+     * C2-06 {@code tableTie} hook: the clubs level on points across the line below {@code place} (1 = the title line,
+     * between first and second) when {@code rules} say that line's tie is played off ({@link TableRules#decider});
+     * empty when the table's order decides, the line has no club below it or the two clubs on it differ on points.
+     * The decider itself (a neutral match, two legs) is C2-08's: this only names who plays it.
+     *
+     * @param standings the table in order (from {@link #calculateStandings})
+     */
+    public List<Club> tableTie(List<Club> standings, int place, TableRules rules, TableRules.Zone zone) {
+        List<Club> out = new ArrayList<>();
+        if (standings == null || rules == null || zone == null || !rules.decider(zone) || place < 1
+                || place >= standings.size()) {
+            return out;
+        }
+        int line = points(standings.get(place - 1));
+        if (points(standings.get(place)) != line) {
+            return out;
+        }
+        for (Club c : standings) {
+            if (points(c) == line) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    private static int points(Club c) {
+        return c != null && c.getPoints() != null ? c.getPoints() : 0;
+    }
+
     /**
      * Check if league season is complete (all matches played)
      * 
