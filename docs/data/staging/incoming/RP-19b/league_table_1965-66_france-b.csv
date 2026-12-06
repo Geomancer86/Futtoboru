@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,stade-de-reims,36,22,6,8,76,38,50,champions; promoted,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,2,olympique-de-marseille,36,20,8,8,58,31,48,promoted (fr Wikipedia text),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,3,limoges-fc-1965,36,18,10,8,50,27,46,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,4,bastia,36,18,9,9,60,46,45,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,5,sporting-toulon-var,36,17,10,9,56,38,44,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,6,fc-avignon-1965,36,17,9,10,68,42,43,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,7,as-beziers-1965,36,19,5,12,59,42,43,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,8,fc-metz,36,15,12,9,54,50,42,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,9,us-boulogne,36,15,10,11,60,56,40,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,10,grenoble-foot-38,36,16,7,13,62,58,39,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,11,as-cherbourg-1965,36,12,11,13,39,50,35,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,12,sc-angouleme-1965,36,11,10,15,48,42,32,GA 42 staged; en Wikipedia prints 52 (exception),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,13,montpellier-hsc,36,12,6,18,46,60,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,14,rcfc-besancon-1965,36,9,11,16,47,72,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,15,ac-ajaccio,36,8,11,17,45,64,27,GA 64 staged; en Wikipedia prints 65 (exception),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,16,us-forbach-1965,36,8,9,19,43,67,25,returned to amateur status (fr Wikipedia text),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,17,racing-club-de-france,36,9,6,21,46,70,24,en Wikipedia note Merge; fr Wikipedia text: merged with UA Sedan-Torcy,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,18,as-aix-1965,36,6,11,19,39,62,23,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
+1965-66,19,us-marignane-1965,36,7,5,24,32,73,19,returned to amateur status (fr Wikipedia text),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2;https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966
