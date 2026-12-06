@@ -9,7 +9,8 @@
   "countries": [
     "chile",
     "peru",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -86,6 +87,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1978, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1978.htm",
+          "notes": "First match printed 20 Aug 1978 (Sao Paulo, 1st turn first phase; the Rio 1st stage opens 2 Sep 1978). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1978.htm",
+          "notes": "The Rio 2nd stage ends 3 Dec 1978; the Sao Paulo championship runs on into 1979 (3rd turn Final 28 Jun 1979), so the calendar-year close is a placeholder (D30). Weekday is the calendar day of 12-31, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1978.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1978.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1978 (Sao Paulo spans Aug 1978 to Jun 1979, an exception to the calendar-year shape)."
     }
   ],
   "editions": [
@@ -167,6 +194,60 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1978"
       ],
       "notes": "R-919: 12 clubs, 22 rounds, 2-1-0 points, table only (the page prints no round list or grid; 382 goals for and against, every row consistent). Penarol champions (Liguilla Pre-Libertadores winner), Nacional second. Liguilla Pre-Libertadores (6 clubs, 5 matches each, table only): Penarol 10, Nacional 8, Wanderers 4, Defensor 3, Fenix 3, Huracan Buceo 2. No relegation named on the page."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1978",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1978 Campeonato Carioca (Taca Guanabara and Taca Rio de Janeiro)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "olaria-rio",
+        "bangu-athletic-club",
+        "portuguesa-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1978.htm"
+      ],
+      "notes": "R-923: 12 clubs, 2-1-0 points, two single round robins (Taca Guanabara 2 Sep to 15 Oct 1978, Taca Rio de Janeiro 21 Oct to 3 Dec 1978; 66 matches each, 132 rows). The printed final classification (points and games only) is the sum of both stages and equals the staged rows for all 12 clubs; both printed stage tables equal the rows for every club. Flamengo champions (won the 2nd stage and the 1st stage on goal difference, three clubs level on 17); the top six qualified for the final phase (the 1979 Special Championship). The national Campeonato Brasileiro is not staged. No play-off match. pt Wikipedia cross-check not read."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1978",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1978 Campeonato Paulista (Divisao Especial)",
+      "participants": [
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "juventus-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "aa-francana",
+        "comercial-futebol-clube-ribeirao-preto",
+        "xv-de-novembro-jau",
+        "xv-de-novembro-piracicaba",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "marilia-atletico-clube",
+        "esporte-clube-noroeste",
+        "america-fc-sao-jose-do-rio-preto",
+        "esporte-clube-sao-bento",
+        "paulista-futebol-clube",
+        "portuguesa-santista-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1978.htm"
+      ],
+      "notes": "R-923: 20 clubs, three turns: 1st turn and 2nd turn first phases (every club plays every other once, 190 matches each) and a 3rd turn of ten clubs (45 matches), 425 rows from 20 Aug 1978 to 14 Jun 1979 (the page prints a year from 28 Jan 1979; earlier dates carry no year, 1978 from the season label). The knockout rounds of each turn, the championship Final (Sao Paulo v Santos) and the Paulista v Velo Clube promotion/relegation play-off (Velo Clube, 2nd level, not a participant: not staged) are not in any printed table (playoff file: 19 rows). The page prints no table of all stages (its Final Points list adds the 1st and 2nd turn only); the staged table is the sum of the printed stage tables, order ours. All 3rd turn rows and 19 of 20 clubs equal the printed stage tables (Corinthians 1st turn row differs: exception). Santos champions on the better campaign although the three Final scores total Sao Paulo 4, Santos 3; Corinthians won the 1st turn, Ponte Preta the 2nd. Paulista relegated, Portuguesa Santista relegated (printed after the 1st turn; the page names Paulista in the play-off)."
     }
   ]
 }

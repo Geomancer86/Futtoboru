@@ -28,3 +28,7 @@ Sources: RSSSF Brasil `tablesr/rj1978.htm`, `tablessz/sp1978.htm`; RSSSF `tables
 - `seasons/1978/season.json` (existing chile, peru, uruguay content kept; brazil added with a calendar and 2 editions), `seasons/1979/season.json` (new: chile with calendar and edition; R-922 may create the same file in parallel, the PM merges).
 - `table_exceptions_R-923.json`: 3 entries, kind conflict (SP: 1 club; Chile: 2 clubs goals, 4 clubs bonus).
 - Not done: pt Wikipedia cross-checks, Chile Second Division, Copa Chile, goalscorers.
+
+## Fold (R-923, 2026-12-06)
+- `incoming/R-923/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

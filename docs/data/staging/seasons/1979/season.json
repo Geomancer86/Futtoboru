@@ -9,7 +9,8 @@
   ],
   "countries": [
     "peru",
-    "uruguay"
+    "uruguay",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -57,6 +58,31 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile79.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile79.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile79.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -114,6 +140,35 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979"
       ],
       "notes": "R-922: 13 clubs, 24 rounds (156 matches, 367 goals as printed, equal to the sum of the rows), 2-1-0 points inferred from every row, table only (the page prints no round list or grid). Penarol champions (34th AUF title as printed), Nacional second. Liguilla Pre-Libertadores (6 clubs, 5 matches each, table only): Defensor 7 (won the tie-break 1-0 over Nacional), Nacional 7, Penarol 6, River Plate 5, Danubio 3, Fenix 2; Nacional beat Penarol 2-0 in a second tie-break (both tie-break results printed without date). Defensor and Nacional to the Copa Libertadores 1980. The legend marks one place as relegated to the Segunda Division but the page names no club."
+    },
+    {
+      "id": "chilean-primera-division-1979",
+      "competition": "chilean-primera-division",
+      "name": "1979 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "cobreloa",
+        "union-espanola",
+        "universidad-de-chile",
+        "cd-ohiggins",
+        "green-cross-temuco",
+        "coquimbo-unido",
+        "palestino",
+        "deportes-concepcion",
+        "universidad-catolica",
+        "aviacion-santiago",
+        "club-de-deportes-lota-schwager",
+        "deportes-naval",
+        "everton-vina-del-mar",
+        "audax-italiano",
+        "santiago-wanderers",
+        "santiago-morning",
+        "club-de-deportes-nublense"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile79.html"
+      ],
+      "notes": "R-923: Campeonato Oficial (First Division, 18 clubs, double round robin, 34 rounds of 9, 306 rows, 2-1-0 points plus printed bonus points). No dates printed (round in each row note). Table = the printed final table in the printed order, points as printed (bonus: Universidad de Chile 2, Colo Colo, Cobreloa and Union Espanola 1 each, for wins by 4 or more goals in the Apertura; printed GF-GA of Cobreloa 61-36 and O'Higgins 47-40 are 1 more than the rows). Colo Colo champions (55). Playoff file (85 rows): the Campeonato de Apertura first phase (four groups, 66 matches; all four printed group tables equal the rows), its quarterfinals, semifinals and final (Universidad de Chile won), the Liguilla Pre-Libertadores (O'Higgins won the play-off v Universidad de Chile) and the Promotion/Relegation Liguilla match Audax Italiano 0-0 Santiago Wanderers (Arica and Independiente of the Second Division are not participants; both First Division clubs stay up). Relegated Santiago Morning and Nublense; promoted Iquique and Magallanes (not staged). Second Division not read."
     }
   ]
 }
