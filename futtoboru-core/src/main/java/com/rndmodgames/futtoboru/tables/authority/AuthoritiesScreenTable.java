@@ -120,7 +120,10 @@ public class AuthoritiesScreenTable extends VisTable {
             row.add().width(entry.depth() * UiTheme.size("col.mid") / 2f);
             VisLabel name = EntityLink.toAuthority(menu, a, a.getName());
             name.setName(ROW_NAME + index++);
-            row.add(name).width(UiTheme.size("col.xwide")).left();
+            // FIX-UXWALK: a long body name ("Confederation of North, Central America and Caribbean...") wraps in its
+            // column instead of running under the country
+            name.setWrap(true);
+            row.add(name).width(UiTheme.size("col.xwide")).left().top();
             row.add(EntityLink.toCountry(menu, a.getCountry(), AuthorityDirectory.countryName(a.getCountry())))
                 .width(UiTheme.size("col.label")).left();
             row.add(CompetitionUi.dim(founded(a))).left();

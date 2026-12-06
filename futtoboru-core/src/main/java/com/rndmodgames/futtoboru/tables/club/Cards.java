@@ -84,6 +84,7 @@ public final class Cards {
     public static VisLabel fact(Table table, String label, String value, String valueToken) {
         VisLabel k = new WrapLabel(label);
         k.setColor(UiTheme.color("text.secondary"));
+        k.setWrap(true); // FIX-UXWALK: a long key ("Clubs that dismissed you") wraps when the card squeezes its column
         table.add(k).left().top().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         VisLabel v = new WrapLabel(value == null ? "" : value);
         if (valueToken != null) {
@@ -98,6 +99,7 @@ public final class Cards {
     public static void fact(Table table, String label, Actor value) {
         VisLabel k = new WrapLabel(label);
         k.setColor(UiTheme.color("text.secondary"));
+        k.setWrap(true); // FIX-UXWALK: a long key ("Clubs that dismissed you") wraps when the card squeezes its column
         table.add(k).left().top().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         table.add(value).left().expandX();
         table.row();

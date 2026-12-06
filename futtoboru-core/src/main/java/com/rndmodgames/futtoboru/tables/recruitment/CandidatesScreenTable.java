@@ -90,6 +90,8 @@ public class CandidatesScreenTable extends VisTable {
     static final float PANEL_W = 300f;
     /** marker, name, age, position, trainer, committee, tipped by, action */
     // QOL2 after-tour: the trainer column holds a word plus five stars (~165 px); at 120 the stars ran over the committee
+    /** FIX-UXWALK: the name of a row's trainer cell (his word and stars) */
+    static final String TRAINER_CELL = "cand-trainer";
     private static final float[] COL_W = { 36f, 126f, 30f, 46f, 166f, 88f, 72f, 66f };
 
     /** QOL2-U8: the "?" help block is open */
@@ -487,11 +489,16 @@ public class CandidatesScreenTable extends VisTable {
             put(pos, 3);
             // PT-C04: the trainer's word and its stars (D46: as sure as his own view)
             VisTable trainer = new VisTable();
+            trainer.setName(TRAINER_CELL);
             if (v.trainer().seen()) {
                 boolean keeper = p.getPosition() == Position.GOALKEEPER;
                 VisLabel word = oneLine(CandidateSourcesText.trainerLevel(v.trainer()));
                 word.setColor(UiTheme.color("text.primary"));
-                trainer.add(word).left().growX().padRight(UiTheme.space("xs"));
+                // FIX-UXWALK: "A fair player, no more" and five stars is ~215 px, over the column; the word gives way
+                // (ends in "...", whole on hover) and the stars never do: UiFit floors the cell at the stars, so they
+                // cannot run over the committee column
+                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(word, CandidateSourcesText.trainerLevel(v.trainer()));
+                trainer.add(word).left().growX().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.zero).padRight(UiTheme.space("xs"));
                 trainer.add(PerceptionCard.stars(CandidateSourcesText.levelStars(
                         CandidateOpinions.trainerRanges(r.report()), keeper))).left();
             } else {
