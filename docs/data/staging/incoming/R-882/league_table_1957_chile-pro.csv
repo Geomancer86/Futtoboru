@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,audax-italiano,26,15,4,7,51,42,34,champions,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,2,universidad-de-chile,26,10,11,5,51,41,31,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,3,palestino,26,11,6,9,68,54,28,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,4,santiago-wanderers,26,11,5,10,43,37,27,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,5,union-espanola,26,11,4,11,54,49,26,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,6,rangers-talca,26,11,4,11,35,37,26,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,7,everton-vina-del-mar,26,12,2,12,49,62,26,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,8,colo-colo,26,10,5,11,60,53,25,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,9,magallanes,26,10,5,11,43,58,25,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,10,green-cross-santiago,26,8,7,11,58,58,23,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,11,club-deportivo-ferrobadminton,26,8,5,13,40,40,21,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,12,cd-ohiggins,26,7,7,12,34,47,21,,SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,13,universidad-catolica,26,8,5,13,35,49,21,"the 3-club relegation group of Universidad Catolica, Ferrobadminton and O'Higgins relegated Universidad Catolica; the page says that relegation was revoked",SRC:https://www.rsssf.org/tablesc/chile57.html
+1957,14,san-luis-quillota,26,12,6,8,42,36,17,"13 points deducted (ineligible player J.J. Negri; 30 points on the field, 17 printed); relegated instead of Universidad Catolica",SRC:https://www.rsssf.org/tablesc/chile57.html
