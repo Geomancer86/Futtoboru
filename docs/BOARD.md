@@ -14,6 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | DSN-1965 (D72; Argentina T1 like England): nine design docs for the 1965-66 era (COMPETITIONS_V2, WORLD_1965, CONTINENTAL_CUPS, TRANSFERS_ABROAD, ERA_RULES_1946_1966, MANAGER_CAREER, NATIONAL_SIDES, ECONOMY_1965, RESEARCH_PLAN_1965), docs only | WORKSTATION | `ws/DSN-1965-*` | 2026-12-06 |
 | SCO-CUP (producer pick 6 Dec; gap from PACK-89): the Scottish Cup — cup engine beyond the FA Cup, Scottish clubs (founders + league-less) entered, AI the same | BOOK3PRO | `b3/SCO-CUP` | 2026-12-06 |
+| FIX-CUPREDS (D31): develop reds CharityDataTests.theYearsInvitations (Burnley two matches 13 Apr 1889) + CupEntrySeasonTests.exemptClubsAreThisSavesLastSixteen | BOOK3PRO | `b3/FIX-CUPREDS` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
