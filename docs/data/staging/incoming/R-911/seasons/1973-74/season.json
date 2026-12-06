@@ -1,0 +1,43 @@
+{
+  "id": "1973-74",
+  "name": "1973-74 Season",
+  "description": "Staged pack for the 1973-74 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1973-07-14T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex74.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1973-74",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1973-74 Primera Division",
+      "participants": [
+        "cruz-azul",
+        "monterrey-mexico-1956",
+        "necaxa-mexico-city",
+        "club-leon",
+        "puebla-fc",
+        "deportivo-toluca",
+        "pumas-unam",
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "cd-oro-guadalajara",
+        "cd-guadalajara",
+        "club-atletico-zacatepec",
+        "cd-laguna-torreon",
+        "cd-torreon-mexico",
+        "atlante-mexico-city",
+        "ciudad-madero-mexico",
+        "cd-veracruz",
+        "san-luis-de-potosi"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex74.html"
+      ],
+      "notes": "R-911: Primera Division 1973-74: 18 clubs in Group A and Group 1 (nine each), 34 rounds, 306 matches staged (printed [Jul 14] to [Apr 21], year not printed so dates blank). Eight clubs refused to play round 1 (their matches first recorded 0-1, the decision revoked on [Jul 17]): the seven postponed round 1 matches are staged once as their rescheduled matches ([Oct 2] to [Dec 26]), as is the round 7 Veracruz v Zacatepec match suspended by a storm ([Oct 24]). Copa Mexico group tables are not staged. Cruz Azul champions (3-0 and 1-2 v Atletico Espanol); San Luis Potosi lost the relegation final to Laguna (0-0, 0-2) and was relegated, Tigres U.A.N.L. promoted (as printed). Atletico Espanol = necaxa-mexico-city; Ciudad Madero = ciudad-madero-mexico. Computed rows equal the printed rows for 16 of 18 clubs: Atletico Espanol and Atlante differ in W/D/L only (goals and points equal), exception filed."
+    }
+  ]
+}
