@@ -1,0 +1,15 @@
+[
+  {
+    "season": "1965",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "club-rubio-nu",
+      "nacional-asuncion"
+    ],
+    "reason": "RSSSF 1965 round 15: Rubio Nu v Nacional was abandoned at 1-2 in 73 minutes after incidents; the remaining 17 minutes were fixtured for Dec 9 but Nacional did not show. The footnote prints that the win and 2 points were awarded to Rubio Nu and the goal records were not changed. The row is staged without goals (award, R-897 rule), so the rows give Rubio Nu 15 played, 3-6-6, GF 22 GA 21, 12 points and Nacional 15 played, 3-6-6, GF 19 GA 18, 12 points against the printed 16 played 4-6-6 GF 23 GA 23 14 points (Rubio Nu) and 16 played 3-6-7 GF 21 GA 19 12 points (Nacional). Nothing changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para65.html"
+    ]
+  }
+]
