@@ -13,3 +13,8 @@ Source for every row: the club's Wikipedia "List of <Club> managers" page, or th
 - England Div 3: millwall-athletic (list redirects to a long club article, text cut), scunthorpe-united, workington, new-brompton, reading, walsall, shrewsbury-town, grimsby-town, bristol-rovers, swansea-town, afc-bournemouth, mansfield-town, southend-united, exeter-city, brentford, york-city.
 - England Div 4 (24 clubs) and Scotland Div Two (19 clubs): not started.
 - Birth dates and person ids for all managers: need each man's own article (second request each).
+
+## Fold (RP-17a, 2026-12-06)
+- `incoming/RP-17a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/managers_RP-17a.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
