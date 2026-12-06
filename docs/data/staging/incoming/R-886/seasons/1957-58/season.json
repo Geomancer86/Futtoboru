@@ -1,0 +1,39 @@
+{
+  "id": "1957-58",
+  "name": "1957-58 Season",
+  "description": "Staged pack for the 1957-58 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1957-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex58.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1957-58",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1957-58 Liga Mayor",
+      "participants": [
+        "club-atletico-zacatepec",
+        "deportivo-toluca",
+        "cd-guadalajara",
+        "atlas-guadalajara",
+        "club-leon",
+        "atlante-mexico-city",
+        "zamora-fc-mexico",
+        "deportivo-irapuato",
+        "cd-oro-guadalajara",
+        "club-america-mexico-city",
+        "necaxa-mexico-city",
+        "atletico-morelia",
+        "cuautla-mexico",
+        "tampico-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex58.html"
+      ],
+      "notes": "R-886: Liga Mayor 1957-58: 14 clubs, 26 rounds, 182 matches staged; table equals the rows. Zacatepec champions (printed). Tampico relegated; Celaya promoted (printed)."
+    }
+  ]
+}

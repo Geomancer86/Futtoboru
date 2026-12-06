@@ -1,0 +1,38 @@
+{
+  "id": "1956-57",
+  "name": "1956-57 Season",
+  "description": "Staged pack for the 1956-57 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1956-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex57.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1956-57",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1956-57 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "deportivo-toluca",
+        "club-leon",
+        "atlante-mexico-city",
+        "deportivo-irapuato",
+        "atlas-guadalajara",
+        "cd-oro-guadalajara",
+        "cuautla-mexico",
+        "necaxa-mexico-city",
+        "tampico-mexico",
+        "club-america-mexico-city",
+        "club-atletico-zacatepec",
+        "monterrey-mexico-1956"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex57.html"
+      ],
+      "notes": "R-886: Liga Mayor 1956-57: 13 clubs, 26 rounds with a bye each round, 156 matches staged; table equals the rows. Guadalajara champions (printed). Monterrey relegated; promoted Zamora and Morelia (replacing Puebla), all printed."
+    }
+  ]
+}
