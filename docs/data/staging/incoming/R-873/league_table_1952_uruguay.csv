@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1952,1,nacional-uruguay,18,15,1,2,59,20,31,champions after the championship playoff,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,2,curcc,18,15,1,2,46,14,31,printed without a position; lost the championship playoff,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,3,rampla-juniors-montevideo,18,6,7,5,34,29,19,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,4,danubio-montevideo,18,7,4,7,33,28,18,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,5,ca-river-plate-montevideo,18,7,2,9,29,34,16,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,6,cerro-montevideo,18,6,3,9,24,28,15,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,7,defensor-montevideo,18,5,5,8,29,40,15,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,8,liverpool-montevideo,18,4,5,9,19,42,13,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,9,central-football-club-montevideo,18,4,4,10,29,45,12,,SRC:https://www.rsssf.org/tablesu/uru52.html
+1952,10,sud-america-montevideo,18,3,4,11,27,49,10,relegated,SRC:https://www.rsssf.org/tablesu/uru52.html
