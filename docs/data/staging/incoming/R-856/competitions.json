@@ -1,0 +1,13 @@
+[
+  {
+    "id": "argentine-copa-de-honor",
+    "name": "Argentine Copa de Honor Municipalidad de Buenos Aires",
+    "longName": "The Copa de Honor Municipalidad de la Ciudad de Buenos Aires, the first of the three cups of the 1936 Argentine season (Copa de Honor, Copa Campeonato, Copa de Oro)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html",
+      "https://www.rsssf.org/tablesa/arg36.html"
+    ],
+    "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
+  }
+]
