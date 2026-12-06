@@ -1,0 +1,15 @@
+[
+  {
+    "season": "1932",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "sportivo-barracas",
+      "estudiantil-porteno"
+    ],
+    "reason": "The rows give Sportivo Barracas GF 75 and Estudiantil Porteno GA 62 against the printed 74 and 61 (W/D/L equal): the two clubs met twice (3 Apr Sportivo Barracas 2-0 Estudiantil Porteno, 25 Sep Estudiantil Porteno 2-4 Sportivo Barracas) and both printed scores were re-read on the page; the printed table is one goal lower for both, so one of the two printed scores or the table is misprinted. The rows keep the printed scores.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg32a.html"
+    ],
+    "kind": "conflict"
+  }
+]
