@@ -227,12 +227,12 @@
         "comercial-fc-sao-paulo",
         "sao-paulo-railway-fc-sao-paulo",
         "juventus-sao-paulo",
-        "hespanha-sao-paulo"
+        "jabaquara-atletico-clube-santos"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
       ],
-      "notes": "R-870: 11 clubs (page prints Jabaquara = hespanha-sao-paulo, Palmeiras = palestra-italia-sao-paulo), 110 rows; Sao Paulo champions. pt Wikipedia names the Federacao Paulista de Futebol as organiser (not used for the id)."
+      "notes": "R-870: 11 clubs (page prints Jabaquara = hespanha-sao-paulo, Palmeiras = palestra-italia-sao-paulo), 110 rows; Sao Paulo champions. pt Wikipedia names the Federacao Paulista de Futebol as organiser (not used for the id). PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     },
     {
       "id": "chilean-primera-division-1946",

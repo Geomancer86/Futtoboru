@@ -120,13 +120,13 @@
         "juventus-sao-paulo",
         "portuguesa-santista-santos",
         "comercial-fc-sao-paulo",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "sao-paulo-railway-fc-sao-paulo"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
       ],
-      "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions."
+      "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     },
     {
       "id": "chilean-primera-division-1948",

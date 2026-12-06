@@ -9,7 +9,7 @@ season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
 1953,8,xv-de-novembro-piracicaba,28,10,7,11,58,55,27,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
 1953,9,comercial-fc-sao-paulo,28,10,6,12,45,44,26,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
 1953,10,clube-atletico-linense,28,10,5,13,51,61,25,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
-1953,11,xv-de-novembro-jau,28,10,5,13,52,64,24,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
+1953,11,xv-de-novembro-jau,28,10,5,13,52,64,24,"1 point deducted (printed: lost the point of the 1-1 v Juventus, 30 Aug 1953; the row stays as played)",SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
 1953,12,club-athletico-ypiranga-sao-paulo,28,6,7,15,39,64,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
 1953,13,juventus-sao-paulo,28,6,7,15,34,66,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm
 1953,14,portuguesa-santista-santos,28,6,7,15,34,53,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1953.htm

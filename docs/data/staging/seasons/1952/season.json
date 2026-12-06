@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,32 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1952.htm",
+          "notes": "First match printed 1952-08-17 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1952.htm",
+          "notes": "Last match printed 1952-12-31 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1952.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
     }
   ],
   "editions": [
@@ -111,6 +138,55 @@
         "https://www.rsssf.org/tablesa/arg52.html"
       ],
       "notes": "R-873: 16 clubs, 30 rounds, 240 rows (1 without goals: Newell's v River Plate suspended at 60 minutes, decided on points); River Plate champions; Atlanta relegated. Table differs from the rows for River Plate and Newell's (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1952",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1952 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "olaria-rio",
+        "madureira-esporte-clube",
+        "sao-cristovao-rio",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1952.htm"
+      ],
+      "notes": "R-874: 11 clubs, 110 rows (the last 20 in Jan 1953); Vasco champions on points; the page also prints a Vasco 2-1 Bangu title match dated 18 Jan 1953, staged once as the 17 Jan league row."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1952",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1952 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "santos-futebol-clube",
+        "xv-de-novembro-piracicaba",
+        "xv-de-novembro-jau",
+        "comercial-fc-sao-paulo",
+        "guarani-campinas",
+        "club-athletico-ypiranga-sao-paulo",
+        "ponte-preta-campinas",
+        "sao-paulo-railway-fc-sao-paulo",
+        "portuguesa-santista-santos",
+        "juventus-sao-paulo",
+        "jabaquara-atletico-clube-santos",
+        "radium-fc"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+      ],
+      "notes": "R-874: 16 clubs, 240 rows (to 1 Feb 1953); Corinthians champions; Jabaquara and Radium relegated. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     }
   ]
 }

@@ -85340,5 +85340,17 @@
       "https://www.rsssf.org/tablesm/mex46.html"
     ],
     "notes": "R-872: Liga Mayor club 1945-46 (last, 14 points); RSSSF says it dissolved before the next season. Probable pair with cf-monterrey (founded 1945), not merged on name alone."
+  },
+  {
+    "id": "sao-bento-sao-caetano-do-sul",
+    "name": "Sao Bento (SCS)",
+    "fullName": "Sao Bento (Sao Caetano do Sul)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1954.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1954"
+    ],
+    "notes": "R-874: Paulista first division 1954 and 1955; the RSSSF tables print 'Sao Bento (SCS)' (1955 table 'Sao Bento (SC)'), the pt Wikipedia 1954 page lists it as from Sao Caetano do Sul. Not merged with associacao-atletica-sao-bento-sao-paulo on name alone (the pt 1955 page links 'Associacao Atletica Sao Bento')."
   }
 ]

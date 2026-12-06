@@ -331,12 +331,12 @@
         "comercial-fc-sao-paulo",
         "portuguesa-santista-santos",
         "sao-paulo-railway-fc-sao-paulo",
-        "hespanha-sao-paulo"
+        "jabaquara-atletico-clube-santos"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1943.htm"
       ],
-      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sao-paulo-futebol-clube. Rows or table differences are filed in table_exceptions."
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sao-paulo-futebol-clube. Rows or table differences are filed in table_exceptions. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     },
     {
       "id": "chilean-primera-division-1943",

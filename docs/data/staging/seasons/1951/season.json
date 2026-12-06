@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,32 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-02",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "notes": "First match printed 1951-06-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1951.htm",
+          "notes": "Last match printed 1951-12-30 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
     }
   ],
   "editions": [
@@ -112,6 +139,54 @@
         "https://www.rsssf.org/tablesa/arg51.html"
       ],
       "notes": "R-873: 17 clubs, 34 rounds, 272 rows + a two-leg championship playoff (Racing Club v Banfield, 1 and 5 Dec, Racing champions); Quilmes and Gimnasia y Esgrima relegated. Table (arghist) equals the rows for every club (Racing printed without a position)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1951",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1951 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1951.htm"
+      ],
+      "notes": "R-874: 11 clubs, 110 rows (5 dated Jan 1952); Fluminense and Bangu level on 31 points, Fluminense champions by two tie-break matches (13 and 20 Jan 1952) in results_1951_rio-lfrj_playoff.csv. Madureira 2-1 Botafogo (9 Dec): Botafogo claim for the points not upheld, match counted."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1951",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1951 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "radium-fc",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "sao-paulo-railway-fc-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "jabaquara-atletico-clube-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+      ],
+      "notes": "R-874: 15 clubs, 210 rows (to 27 Jan 1952); Corinthians champions; XV de Jau v Jabaquara 3-match playoff (Feb 1952) in the playoff file. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     }
   ]
 }

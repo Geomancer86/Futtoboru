@@ -228,7 +228,7 @@
         "sport-club-corinthians-paulista",
         "portuguesa-santista-santos",
         "xv-de-novembro-piracicaba",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "juventus-sao-paulo",
         "sao-paulo-railway-fc-sao-paulo",
         "comercial-fc-sao-paulo"
@@ -236,7 +236,7 @@
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
       ],
-      "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated."
+      "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
     },
     {
       "id": "chilean-primera-division-1949",
