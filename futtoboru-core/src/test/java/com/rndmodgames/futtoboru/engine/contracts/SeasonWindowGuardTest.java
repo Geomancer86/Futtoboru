@@ -48,12 +48,11 @@ class SeasonWindowGuardTest {
             Map.entry(P + "engine/foreign/ForeignLeagues.java", "Argentina's own AI league opening (23 April), sourced"),
             // the climate: northern-hemisphere winter, not the season
             Map.entry(P + "engine/finances/Holidays.java", "bank holidays (Christmas, New Year)"),
-            Map.entry(P + "engine/training/RivalTrainingNews.java", "winter wording by month (climate)"),
+            Map.entry(P + "engine/temporal/Climate.java", "the climate source (ARG-PLAY-2b: hemisphere by country)"),
             // calendar maths that are not season windows
             Map.entry(P + "match/ecs/view/AtmosphereEra.java", "first/last day of a calendar year"),
             Map.entry(P + "system/newgame/NewCareerBuilder.java", "April start option of an England season"),
-            Map.entry(P + "tables/authority/RuleBookPanel.java", "a law's year picked as 1 September of that year"),
-            Map.entry(P + "ui/gfx/ClubKits.java", "kit label of an England club's season"));
+            Map.entry(P + "tables/authority/RuleBookPanel.java", "a law's year picked as 1 September of that year"));
 
     private static final Pattern MONTH_COMPARED = Pattern.compile(
             "getMonthValue\\s*\\(\\s*\\)\\s*(>=|<=|==|!=|>|<)\\s*\\d"

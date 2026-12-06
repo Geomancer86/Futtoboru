@@ -274,7 +274,7 @@ public class GameData {
     static {
         spec("continent", "id", "str!", "name", "str!");
         spec("country", "id", "str!", "name", "str!", "formalName", "str", "continent", "ref:continent!",
-                "selectableByDefault", "bool");
+                "selectableByDefault", "bool", "southernHemisphere", "bool");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");

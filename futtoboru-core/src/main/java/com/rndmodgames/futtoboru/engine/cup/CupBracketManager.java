@@ -439,7 +439,7 @@ public class CupBracketManager {
         java.time.LocalDateTime currentDate = currentGame.getGameDate();
         java.time.LocalDateTime tieDate = originalMatch.getMatchDateTime() != null
                 ? originalMatch.getMatchDateTime() : currentDate;
-        java.time.LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(tieDate)
+        java.time.LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(tieDate)
                 .nextCupDateAfter(tieDate.toLocalDate());
         java.time.LocalDate before = nextRound != null ? nextRound.toLocalDate() : null;
         // the edition's own next round, when its dates are not the era calendar's (a replay on that day left the next

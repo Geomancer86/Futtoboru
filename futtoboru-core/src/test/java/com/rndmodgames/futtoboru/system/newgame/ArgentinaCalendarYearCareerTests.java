@@ -38,6 +38,10 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * reviewed once the league is over (never a "1892" season from England's April turn), no candidate arrives in the
  * Argentine close season (September on), the "not retained" lists come in January (1893's at the start, 1894's
  * when the year turns), never in May.
+ *
+ * <p>ARG-PLAY-2b: a season question without a country follows the Argentine year too (February 1894 is season 1894,
+ * never England's 1893), the Argentine wage bands are keyed "1893" (and no longer over England's 1892-93 bands), and
+ * the climate is the southern one: the Buenos Aires grounds freeze in July, never in January.
  */
 @Tag("slow")
 class ArgentinaCalendarYearCareerTests extends BaseTest {
@@ -60,6 +64,12 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
     static Integer notRetainedAtEnd;
     static String arrivalsInOctober;
     static Integer committeeYearAtEnd;
+    static int startYearInFebruary1894;
+    static int playedSeasonInFebruary1893;
+    static List<String> argentineBandClubs = new ArrayList<>();
+    static int frozenInJuly;
+    static int frozenInJanuary;
+    static List<String> englishBandClubs1892 = new ArrayList<>();
 
     @BeforeAll
     static void start() {
@@ -136,6 +146,29 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
             }
         }
         reached = game.getGameDate();
+        // ARG-PLAY-2b: the season keys, the bands and the climate of the Argentine career
+        startYearInFebruary1894 = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(
+                LocalDate.of(1894, 2, 10));
+        playedSeasonInFebruary1893 = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.playedSeasonOf(
+                LocalDate.of(1893, 2, 10));
+        for (com.rndmodgames.futtoboru.data.ContractBand b : db.getContractBands(1893)) {
+            argentineBandClubs.addAll(b.getClubs());
+        }
+        com.rndmodgames.futtoboru.engine.random.RandomSource root = Futtoboru.randomOf(app);
+        for (Club c : db.getClubs()) {
+            if (c.getCountry() == null || !"argentina".equals(c.getCountry().getDataId())) {
+                continue;
+            }
+            String ground = com.rndmodgames.futtoboru.engine.simulation.MatchWeather.groundOf(c);
+            for (int d = 1; d <= 31; d++) {
+                if (frozen(root, LocalDate.of(1893, 7, d), ground)) {
+                    frozenInJuly++;
+                }
+                if (frozen(root, LocalDate.of(1893, 1, d), ground)) {
+                    frozenInJanuary++;
+                }
+            }
+        }
         seasonOnNewYear = game.getContractsSeason();
         notRetainedAtEnd = game.getNotRetainedListSeason();
         committeeYearAtEnd = mine.getCommittee() != null ? mine.getCommittee().getSeasonYear() : null;
@@ -150,6 +183,15 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
         DatabaseLoader.resetDatabaseLoaderInstance();
         new Futtoboru(SEED).prepareNewGame();
         englandAfter = !ContractCalendar.isCalendarYear();
+        for (com.rndmodgames.futtoboru.data.ContractBand b : DatabaseLoader.getInstance().getContractBands(1892)) {
+            englishBandClubs1892.addAll(b.getClubs());
+        }
+    }
+
+    private static boolean frozen(com.rndmodgames.futtoboru.engine.random.RandomSource root, LocalDate day,
+            String ground) {
+        return com.rndmodgames.futtoboru.engine.simulation.MatchWeather.of(root, day, ground)
+                .surface() == com.rndmodgames.futtoboru.match.ecs.Surface.FROZEN;
     }
 
     @AfterAll
@@ -206,5 +248,24 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
     @Test
     void anEnglandBuildIsBackOnMayToApril() {
         assertTrue(englandAfter);
+    }
+
+    @Test
+    void theSeasonKeysAreTheCalendarYear() {
+        assertEquals(1894, startYearInFebruary1894, "February 1894 is season 1894, not England's 1893");
+        assertEquals(1893, playedSeasonInFebruary1893, "February 1893 counts in 1893, not 1892");
+    }
+
+    @Test
+    void theArgentineBandsAreKeyed1893AndLeaveEnglandsAlone() {
+        assertTrue(argentineBandClubs.contains("lomas-athletic"), "1893 bands: " + argentineBandClubs);
+        assertTrue(englishBandClubs1892.contains("old-carthusians"), "1892-93 bands: " + englishBandClubs1892);
+        assertFalse(englishBandClubs1892.contains("lomas-athletic"), "1892-93 bands: " + englishBandClubs1892);
+    }
+
+    @Test
+    void theBuenosAiresGroundsFreezeInJulyNotJanuary() {
+        assertTrue(frozenInJuly > 0, "no frozen ground in July");
+        assertEquals(0, frozenInJanuary, "frozen grounds in the Argentine summer");
     }
 }
