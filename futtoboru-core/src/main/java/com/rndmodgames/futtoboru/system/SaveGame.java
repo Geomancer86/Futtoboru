@@ -340,6 +340,10 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
     /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
+    /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailUpgrade> detailUpgrades = new ArrayList<>();
+    /** LD-09: men of leagues compacted down to Scores, drawn back first when a league rises (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -627,6 +631,22 @@ public class SaveGame implements Serializable {
             aiSquads = new ArrayList<>();
         }
         return aiSquads;
+    }
+
+    /** LD-08: never null */
+    public List<com.rndmodgames.futtoboru.data.DetailUpgrade> getDetailUpgrades() {
+        if (detailUpgrades == null) {
+            detailUpgrades = new ArrayList<>();
+        }
+        return detailUpgrades;
+    }
+
+    /** LD-09: the dormant pool (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.DormantMan> getDormantMen() {
+        if (dormantMen == null) {
+            dormantMen = new ArrayList<>();
+        }
+        return dormantMen;
     }
 
     public void setAiSquads(List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads) {
