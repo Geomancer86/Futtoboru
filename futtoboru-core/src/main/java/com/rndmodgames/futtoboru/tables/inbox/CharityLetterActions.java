@@ -23,6 +23,8 @@ public final class CharityLetterActions {
     /** a button is named this + {@code accept} or {@code decline} */
     public static final String BUTTON_NAME = "charity-";
     public static final String DONE_NAME = "charity-done";
+    /** DEPTH-TICKETS: the expected-gate line (tests find it by name). */
+    public static final String EXPECTED_NAME = "charity-expected";
 
     private CharityLetterActions() {
     }
@@ -34,6 +36,17 @@ public final class CharityLetterActions {
         }
         VisTable t = new VisTable(true);
         t.setName(TABLE_NAME);
+        // DEPTH-TICKETS: the expected gate of a home tie and the charity's share, before and after accepting
+        Boolean given = CharityCups.answerOf(game, letter);
+        String expected = Boolean.FALSE.equals(given) ? null
+                : CharityCups.expectedLine(game, DatabaseLoader.getInstance().getGameData(), letter);
+        if (expected != null) {
+            VisLabel e = new WrapLabel(expected);
+            e.setName(EXPECTED_NAME);
+            e.setWrap(true);
+            e.setColor(UiTheme.color("text.secondary"));
+            t.add(e).left().growX().colspan(2).row();
+        }
         if (!CharityCups.canAnswer(game, letter)) {
             Boolean answer = CharityCups.answerOf(game, letter);
             String key = answer == null ? "charity_answer_closed"

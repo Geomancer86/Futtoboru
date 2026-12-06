@@ -875,6 +875,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /** CHARITY-01: invites and draws the charity cups of the year (data from the game's database). */
     private void checkCharityCups() {
         try {
+            if (currentGame != null && game.getGameEngine() != null) { // DEPTH-TICKETS: a week of the summer sale
+                com.rndmodgames.futtoboru.engine.finances.SeasonTickets.weekly(currentGame, currentGame.getGameDate(),
+                        game.getGameEngine().getMessageManager());
+            }
             com.rndmodgames.futtoboru.system.data.GameData data = charityData();
             if (data == null || currentGame == null || game.getGameEngine() == null) {
                 return;
