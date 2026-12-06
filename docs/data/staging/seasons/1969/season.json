@@ -7,7 +7,8 @@
     "https://www.rsssf.org/tablesc/chile69.html"
   ],
   "countries": [
-    "chile"
+    "chile",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -30,6 +31,31 @@
         },
         "sources": [
           "https://www.rsssf.org/tablesc/chile69.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-08",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+          "notes": "First match printed 1969-03-08 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+          "notes": "Last match printed 1969-06-22 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1969.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -65,6 +91,30 @@
         "https://www.rsssf.org/tablesc/chile69.html"
       ],
       "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase (Metropolitano, Provincial) is not. Printed points include first-phase bonus points (5 to 1 for the top five of each first-phase table). The six-club final stage is in the playoff file."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1969",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1969 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "bangu-athletic-club",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1969"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (8 Mar to 22 Jun 1969). 1st turno for all 12, 2nd turno for the top 8; Fluminense champions (3-2 v Flamengo on 15 Jun, printed again as a title match: staged once). Aggregate table equals the rows for all 12; pt Wikipedia prints the same final table."
     }
   ]
 }

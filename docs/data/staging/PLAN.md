@@ -844,6 +844,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-893 | Ecuador 1961-1965 (Guayaquil pro + national), Paraguay 1961-1965 | merged (research, part) | Ecuador 1961-65: Guayaquil professional (page-own exceptions; cuadrangulares in _playoff) + national championship (1965 Aucas awards); Paraguay 1961-62 full rows; Paraguay 1963-65 -> R-897 |
 | R-894 | Mexico 1962-63..1964-65 | merged (research) | Mexico 1962-63..1964-65 (all tables equal RSSSF first pass; es Wikipedia matches bar one Morelia goal, exception; 1963-64 promotion tournament in _playoff) |
 | R-895 | Chile + Peru 1966-1970 | merged (research, part) | Chile 1966-70 (1966-68 equal; 1968-70 Torneo Nacional stage only; 1969-70 printed points carry first-phase bonus, exceptions; final stages + play-offs in _playoff), Peru 1966 (Descentralizado; 5 page-own exceptions); Peru 1967-70 -> R-898 |
-| R-896 | Rio + Sao Paulo 1966-1970 | running | `ws/R-R-896` 2026-12-06 |
+| R-896 | Rio + Sao Paulo 1966-1970 | merged (research, part) | Rio 1966-70 (1966-69 equal, pt Wikipedia identical; 1970 one page-own conflict; title matches staged once), Sao Paulo 1966-67 (page-own exceptions; 1966 one unprinted meeting not staged); SP 1968-70 -> R-899 |
 | R-897 | Paraguay 1963-1965, Mexico 1965-66..1966-67 | running | `ws/R-R-897` 2026-12-06 |
 | R-898 | Peru 1967-1970 | running | `ws/R-R-898` 2026-12-06 |

@@ -7,7 +7,8 @@
     "https://www.rsssf.org/tablesc/chile70.html"
   ],
   "countries": [
-    "chile"
+    "chile",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -30,6 +31,31 @@
         },
         "sources": [
           "https://www.rsssf.org/tablesc/chile70.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-27",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+          "notes": "First match printed 1970-06-27 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+          "notes": "Last match printed 1970-09-20 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1970.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -65,6 +91,30 @@
         "https://www.rsssf.org/tablesc/chile70.html"
       ],
       "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase is not. Printed points include first-phase bonus points. The eight-club final stage, the championship play-off and the relegation play-off are in the playoff file."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1970",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1970 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo",
+        "olaria-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1970"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (27 Jun to 20 Sep 1970). 1st turno for all 12, 2nd turno for the top 8; Vasco champions (2-1 v Botafogo on 17 Sep, printed again as a title match: staged once). Aggregate table equals the rows except Madureira (GA) and Campo Grande (GF, GA): the printed 2nd turno lines of both disagree with the printed match lines (exception filed)."
     }
   ]
 }

@@ -9,7 +9,8 @@
   ],
   "countries": [
     "chile",
-    "peru"
+    "peru",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -57,6 +58,32 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "notes": "First match printed 1966-07-31 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "notes": "Last match printed 1966-12-19 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1966.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -117,6 +144,57 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
       ],
       "notes": "R-895. First Descentralizado: 14 clubs including provincial clubs; 2-1-0 points; single home-and-away round robin, no round or date per match on the page."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1966",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1966 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "bangu-athletic-club",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "olaria-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1966"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (11 Sep to 18 Dec 1966). 1st turno of 11 rounds (all 12 clubs), 2nd turno for the top 8 (7 rounds); Bangu champions on 32 points. The printed table is the aggregate (games, points); the table file is the 1st plus 2nd turno (pt Wikipedia stage tables summed) and equals the rows for all 12. Bangu v Flamengo (18 Dec) was ended after a brawl with nine sendings-off and the 3-0 stood."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1966",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1966 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "comercial-futebol-clube-ribeirao-preto",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "associacao-prudentina-de-esportes-atleticos",
+        "portuguesa-santista-santos",
+        "esporte-clube-sao-bento",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "guarani-campinas",
+        "esporte-clube-noroeste",
+        "clube-atletico-bragantino"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1966.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1966"
+      ],
+      "notes": "R-896: 15 clubs, 209 rows (31 Jul to 19 Dec 1966) plus one tie-break match (22 Dec, Guarani 3-1 Noroeste, printed by pt Wikipedia only) in the play-off file. Palmeiras champions; Noroeste and Bragantino relegated. The page prints 27 lines for Corinthians and Portuguesa Santista (28 games in the table). The printed table differs from the rows for 7 clubs (exception filed)."
     }
   ]
 }

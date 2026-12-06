@@ -20,3 +20,7 @@ Sao Paulo 1968, 1969, 1970 (RSSSF sp1968..sp1970 and pt Wikipedia not read). Sea
 
 ## Seasons
 `seasons/1966..1970/season.json` in this folder carry the Rio editions (1966, 1967 also Sao Paulo) with `countries` and a Brazil calendar; no top-level season files existed for these years at fetch time.
+
+## Fold (R-896, 2026-12-06)
+- `incoming/R-896/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

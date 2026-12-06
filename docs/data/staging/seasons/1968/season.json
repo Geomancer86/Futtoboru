@@ -7,7 +7,8 @@
     "https://www.rsssf.org/tablesc/chile68.html"
   ],
   "countries": [
-    "chile"
+    "chile",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -30,6 +31,31 @@
         },
         "sources": [
           "https://www.rsssf.org/tablesc/chile68.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-09",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1968.htm",
+          "notes": "First match printed 1968-03-09 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1968.htm",
+          "notes": "Last match printed 1968-06-09 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1968.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -57,6 +83,30 @@
         "https://www.rsssf.org/tablesc/chile68.html"
       ],
       "notes": "R-895. Only the final stage (Torneo Nacional, 10 clubs, 90 matches) is staged; the Metropolitano, Provincial, Promocional, Serie A/B stages of the 18 first-division clubs are not (see RESEARCH.md)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1968",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1968 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "portuguesa-rio",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1968.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1968"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (9 Mar to 9 Jun 1968). 1st turno for all 12 (two groups of 6 in the pt Wikipedia table), 2nd turno for the top 8; Botafogo champions. Aggregate table equals the rows for all 12."
     }
   ]
 }

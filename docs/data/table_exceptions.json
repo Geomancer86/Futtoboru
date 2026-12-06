@@ -5546,5 +5546,56 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
     ]
+  },
+  {
+    "season": "1970",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "madureira-esporte-clube",
+      "campo-grande-atletico-clube"
+    ],
+    "reason": "The aggregate table (RSSSF 2nd turno table, pt Wikipedia aggregate) prints Madureira GF 13 GA 30 and Campo Grande GF 14 GA 41; the 2nd turno match lines give Madureira 4 for 15 against and Campo Grande 6 for 17 against (13 for 32 and 16 for 37 over both turnos). Both clubs' 2nd turno lines were re-read verbatim and equal the rows; table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1970"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1966",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "santos-futebol-clube",
+      "associacao-prudentina-de-esportes-atleticos",
+      "portuguesa-santista-santos",
+      "juventus-sao-paulo",
+      "guarani-campinas",
+      "esporte-clube-noroeste"
+    ],
+    "reason": "The printed table differs from the match lines for 7 clubs (printed GF/GA, W/D/L): Corinthians 28 games 57-33 39 pts against 27 lines 55-32 38 pts; Santos 16-6-6 70-42 38 pts against 15-6-7 69-43 36 pts; Prudentina 46-46 against 45-45; Portuguesa Santista 28 games 34-41 25 pts against 27 lines 33-40 24 pts; Juventus 26-44 against 25-42; Guarani 9-3-16 34-43 21 pts against 10-3-15 35-45 23 pts; Noroeste GF 33 against 36. The page prints only 27 lines for Corinthians and Portuguesa Santista (the first-turno Corinthians v Portuguesa Santista match is not printed, none was added). Every club's lines were re-read verbatim and equal the rows; table kept as printed (pt Wikipedia prints the same table).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1966.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1966"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1967",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "america-fc-sao-jose-do-rio-preto",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "esporte-clube-sao-bento",
+      "portuguesa-santista-santos",
+      "juventus-sao-paulo"
+    ],
+    "reason": "The printed table differs from the match lines: Santos GA 32 against 29; America GA 41 against 42 (rows exclude the awarded Juventus walkover, no goals); Botafogo 38-55 against 33-53; Sao Bento 25-38 against 23-36; Portuguesa Santista GF 24 against 25. Every club's lines were re-read verbatim and equal the rows; table kept as printed (pt Wikipedia prints the same figures except Juventus 19 pts, Santos and Sao Paulo with the 21 Dec tie-break counted). PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: juventus-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1967.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1967"
+    ],
+    "kind": "conflict"
   }
 ]
