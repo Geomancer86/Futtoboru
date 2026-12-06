@@ -104,6 +104,11 @@ class TransferMoneyTests extends BaseTest {
         assertNotNull(rate, "the table quotes m$n against the pound in 1965");
 
         Approach a = move(g, everton, boca, 1000 * 240, OCT_1965);
+        // ECO-10: Argentina's exchange control holds the payment 30 days (placeholder); the rate has not moved by then
+        assertEquals(30, CrossBorderFees.controlDays(boca, OCT_1965));
+        assertTrue(a.feeOwing(), "the fee waits for the central bank's permission");
+        CrossBorderFees.daily(g, OCT_1965.plusDays(30).atTime(4, 0));
+        assertFalse(a.feeOwing());
         BigDecimal original = new BigDecimal("11450.00"); // £1,000 offered in the buyer's money, at its book rate
         BigDecimal received = original.multiply(rate.setScale(8, RoundingMode.HALF_UP)).setScale(2, RoundingMode.HALF_UP);
         same(new BigDecimal("1000000").subtract(original).subtract(retainingBooks(boca, OCT_1965)).subtract(

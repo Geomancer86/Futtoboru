@@ -54,7 +54,12 @@ class WrapLabelGuardTest {
                 if (rel.endsWith("ui/WrapLabel.java")) {
                     continue;
                 }
-                found.addAll(scan(rel, Files.readAllLines(file, StandardCharsets.UTF_8)));
+                List<String> lines = Files.readAllLines(file, StandardCharsets.UTF_8);
+                // FIX-UI65: a class of its own named Label (Ladder's data record) is not a widget: only files that
+                // touch scene2d or VisUI can build one
+                if (lines.stream().anyMatch(l -> l.contains("scenes.scene2d") || l.contains("kotcrab"))) {
+                    found.addAll(scan(rel, lines));
+                }
             }
         }
         assertTrue(found.isEmpty(), "raw labels: a wrapped one collapses to one word per line; use new WrapLabel(...)"
