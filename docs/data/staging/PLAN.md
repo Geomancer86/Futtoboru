@@ -846,6 +846,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-895 | Chile + Peru 1966-1970 | merged (research, part) | Chile 1966-70 (1966-68 equal; 1968-70 Torneo Nacional stage only; 1969-70 printed points carry first-phase bonus, exceptions; final stages + play-offs in _playoff), Peru 1966 (Descentralizado; 5 page-own exceptions); Peru 1967-70 -> R-898 |
 | R-896 | Rio + Sao Paulo 1966-1970 | merged (research, part) | Rio 1966-70 (1966-69 equal, pt Wikipedia identical; 1970 one page-own conflict; title matches staged once), Sao Paulo 1966-67 (page-own exceptions; 1966 one unprinted meeting not staged); SP 1968-70 -> R-899 |
 | R-897 | Paraguay 1963-1965, Mexico 1965-66..1966-67 | merged (research) | Paraguay 1963-65 full rows (1965 Rubio Nu award exception; playoffs), Mexico 1965-66 + 1966-67 (1965-66 two one-goal page-own exceptions; Oro 1966-67 losses 12 per its rows) |
-| R-898 | Peru 1967-1970 | running | `ws/R-R-898` 2026-12-06 |
+| R-898 | Peru 1967-1970 | merged (research) | Peru 1967-70 (1968 equal, 3-1-0; 1967 page-own exception; 1969 first stage only, liguilla grids unpairable; 1970 printed standings only, no rows) |
 | R-899 | Sao Paulo 1968-1970, Mexico 1967-68..1969-70 | running | `ws/R-R-899` 2026-12-06 |
 | R-900 | Colombia, Ecuador, Bolivia, Venezuela 1966-1970 | running | `ws/R-R-900` 2026-12-06 |
+| R-901 | Uruguay + Paraguay 1966-1970 | running | `ws/R-R-901` 2026-12-06 |

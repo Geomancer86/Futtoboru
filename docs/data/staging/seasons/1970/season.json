@@ -8,7 +8,8 @@
   ],
   "countries": [
     "chile",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -56,6 +57,31 @@
         },
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1970.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-20",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+          "notes": "Season start 20 June 1970 as printed on the page (Saturday); ended 10 January 1971."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -115,6 +141,31 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1970"
       ],
       "notes": "R-896: 12 clubs, 94 rows (27 Jun to 20 Sep 1970). 1st turno for all 12, 2nd turno for the top 8; Vasco champions (2-1 v Botafogo on 17 Sep, printed again as a title match: staged once). Aggregate table equals the rows except Madureira (GA) and Campo Grande (GF, GA): the printed 2nd turno lines of both disagree with the printed match lines (exception filed)."
+    },
+    {
+      "id": "peruvian-primera-division-1970",
+      "competition": "peruvian-primera-division",
+      "name": "1970 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "universitario-de-deportes",
+        "defensor-arica-lima",
+        "juan-aurich",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "octavio-espinosa-peru",
+        "sport-boys",
+        "alianza-lima",
+        "porvenir-miraflores-lima",
+        "atletico-torino",
+        "carlos-a-mannucci",
+        "deportivo-sima-peru",
+        "club-atletico-grau"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
+      ],
+      "notes": "R-898. Descentralizado 1970, 20 June 1970 to 10 January 1971, 14 clubs. First stage: two rounds of 26 matches; the first round scored 2-1-0 and the second round and the liguillas 4-2-0 (4 per win, 2 per draw), so the printed points fit no single system (Universitario first stage 16 won 7 drawn 56). Then the top seven played the Liguilla Final and the bottom seven the Liguilla Descenso (6 more matches each, 32 played in the printed final tables). The page prints no match result of the league at all (tables only; 224 matches and 578 goals stated), so there are no result rows and no table check. The staged table is the two printed final liguilla tables joined (positions 1-7 Liguilla Final, 8-14 Liguilla Descenso). First-stage table as printed (pos, pts): 1 Universitario 56, 2 Defensor Arica 53, 3 Sporting Cristal 49, 4 Juan Aurich 45, 5 Deportivo Municipal 44, 6 Octavio Espinosa 39, 7 Defensor Lima 37, 8 Sport Boys 36, 9 Alianza Lima 34, 10 Porvenir Miraflores 33, 11 Carlos Mannucci 32, 12 Deportivo Sima 32, 13 Atletico Grau 28, 14 Atletico Torino 28. Sporting Cristal champions (71 against 70), Universitario second; both to the Copa Libertadores 1971; Deportivo Sima and Atletico Grau relegated (Sima 40 and Grau 40, listed as printed). The RSSSF page peru70.html holds only the Copa Presidente de la Republica 1970 (a cup, not staged). Atletico Torino = existing atletico-torino and Carlos Mannucci = carlos-a-mannucci, matched by name; Deportivo Sima is a new club record."
     }
   ]
 }

@@ -8,7 +8,8 @@
   ],
   "countries": [
     "chile",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -56,6 +57,31 @@
         },
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1969.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "Season start 17 May 1969 as printed in the page text (Saturday); ended 6 January 1970."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -115,6 +141,31 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1969"
       ],
       "notes": "R-896: 12 clubs, 94 rows (8 Mar to 22 Jun 1969). 1st turno for all 12, 2nd turno for the top 8; Fluminense champions (3-2 v Flamengo on 15 Jun, printed again as a title match: staged once). Aggregate table equals the rows for all 12; pt Wikipedia prints the same final table."
+    },
+    {
+      "id": "peruvian-primera-division-1969",
+      "competition": "peruvian-primera-division",
+      "name": "1969 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "defensor-arica-lima",
+        "alianza-lima",
+        "juan-aurich",
+        "club-atletico-grau",
+        "octavio-espinosa-peru",
+        "sport-boys",
+        "defensor-lima",
+        "carlos-a-mannucci",
+        "porvenir-miraflores-lima",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "kdt-nacional-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+      ],
+      "notes": "R-898. Descentralizado 1969, 17 May 1969 to 6 January 1970, 14 clubs, 2-1-0 points. Stages on the page: an Apertura (14 clubs, single round, printed table and grid; its winner Atletico Grau entered the Liguilla Final; NOT staged, left over); the first stage (single round, 13 matches per club, 91 rows staged in results_1969_peru.csv with its printed table); then the Liguilla Final (top 6, single round) and the Liguilla Descenso (bottom 8, single round), both starting from the first-stage points. The liguilla results grids read back flattened (empty cells dropped, home/away and opponent of each score not recoverable), so the 15 + 28 liguilla matches are NOT staged. Printed final standings (first stage plus liguilla, played 18/20): Universitario champions 25 points, Defensor Arica 22, Deportivo Municipal 22, Alianza Lima 21, Juan Aurich 21, Atletico Grau 16; Defensor Lima 23, Sport Boys 22, Sporting Cristal 21, Carlos A. Mannucci 20, Octavio Espinosa 19, Porvenir Miraflores 17, Centro Iqueno 13 and KDT Nacional 6 (both relegated). Second place decided by a play-off, 6 Jan 1970, Estadio Nacional: Defensor Arica 2-1 Deportivo Municipal (staged in results_1969_peru_playoff.csv; the page prints no home side, printed order kept). No points deduction printed."
     }
   ]
 }

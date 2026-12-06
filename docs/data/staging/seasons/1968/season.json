@@ -8,7 +8,8 @@
   ],
   "countries": [
     "chile",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -60,6 +61,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-15",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1968",
+          "notes": "Season start 15 June 1968 as printed in the page header (Saturday); ended 15 January 1969."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1968",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1968"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -107,6 +133,31 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1968"
       ],
       "notes": "R-896: 12 clubs, 94 rows (9 Mar to 9 Jun 1968). 1st turno for all 12 (two groups of 6 in the pt Wikipedia table), 2nd turno for the top 8; Botafogo champions. Aggregate table equals the rows for all 12."
+    },
+    {
+      "id": "peruvian-primera-division-1968",
+      "competition": "peruvian-primera-division",
+      "name": "1968 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "juan-aurich",
+        "alianza-lima",
+        "universitario-de-deportes",
+        "octavio-espinosa-peru",
+        "defensor-lima",
+        "club-atletico-grau",
+        "sport-boys",
+        "carlos-a-mannucci",
+        "defensor-arica-lima",
+        "kdt-nacional-lima",
+        "porvenir-miraflores-lima",
+        "centro-iqueno-lima",
+        "mariscal-sucre-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1968"
+      ],
+      "notes": "R-898. Descentralizado 1968: 14 clubs, single home-and-away round robin (26 matches each, 182 rows; the page lists each match once by home club, no round or date); ran 15 June 1968 to 15 January 1969. The rules text prints 2 points per win, but the printed points fit 3 per win and 1 per draw (Sporting Cristal 15 wins 7 draws = 52; Juan Aurich 16-5 = 53), so the table is read as 3-1-0. Tie-breakers printed: goal difference, then head-to-head goal difference, then a draw. Juan Aurich 53 points against Sporting Cristal 52 in the printed table, with a title play-off (Sporting Cristal 2-1 Juan Aurich, 15 Jan 1969, Estadio Nacional, in results_1968_peru_playoff.csv); the page prints no points deduction or explanation of the order. Relegation play-off Centro Iqueno 1-0 Mariscal Sucre (same day and venue): Mariscal Sucre relegated. Carlos A. Mannucci (9th) relegated to the Copa Peru 1969 as the lowest-placed provincial club. Deportivo Municipal and Alfonso Ugarte (relegated 1967) are not in the edition. Ids matched by name from earlier Peruvian editions: porvenir-miraflores-lima, juan-aurich, kdt-nacional-lima, carlos-a-mannucci."
     }
   ]
 }

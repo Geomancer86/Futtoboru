@@ -85998,5 +85998,16 @@
       "https://www.rsssf.org/tablesm/mex67.html"
     ],
     "notes": "R-897: printed \"Nuevo Leon\" (city bracket Monterrey in the 1966-67 table); promoted to the Liga Mayor after 1965-66 (RSSSF mex66 prints Nuevo Leon promoted) and 6th in 1966-67. Not merged with monterrey-mexico-1956 (a separate club in the same table). Founding date and ground not printed."
+  },
+  {
+    "id": "deportivo-sima-peru",
+    "name": "Deportivo SIMA",
+    "fullName": "Deportivo SIMA",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
+    ],
+    "notes": "R-898: printed \"Deportivo Sima\" in the 1970 Peruvian Primera Division (12th in the first stage, 13th and relegated; promoted for 1970 per the page). RSSSF (Copa Presidente de la Republica 1970 page, not the league) prints \"Deportivo SIMA (Callao)\"; no founding date read. No existing record to match."
   }
 ]

@@ -10,3 +10,8 @@ Every page was read through the fetch tool's summary (a small model), so a score
 
 ## Left over
 Peru 1969 Apertura (table and grid), 1969 liguilla matches (needs a source with a clear grid or another read of the page), 1970 league match results (none printed on the es Wikipedia page; look for another source), RSSSF peru67-69 as second source.
+
+## Fold (R-898, 2026-12-06)
+- `incoming/R-898/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

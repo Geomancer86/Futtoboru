@@ -8,7 +8,8 @@
   ],
   "countries": [
     "chile",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -57,6 +58,31 @@
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
           "http://www.rsssfbrasil.com/tablessz/sp1967.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1967, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967",
+          "notes": "No date printed on the page read; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -142,6 +168,31 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1967"
       ],
       "notes": "R-896: 14 clubs, 182 rows (2 Jul to 19 Dec 1967) plus the 21 Dec tie-break (Santos 2-1 Sao Paulo, level on 41 points) in the play-off file. Santos champions, Prudentina relegated. Juventus v America (10 Dec) is a walkover award (printed 1-0, no goals staged). The printed table differs from the rows for 5 clubs (exception filed)."
+    },
+    {
+      "id": "peruvian-primera-division-1967",
+      "competition": "peruvian-primera-division",
+      "name": "1967 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "universitario-de-deportes",
+        "sporting-cristal",
+        "alianza-lima",
+        "defensor-lima",
+        "defensor-arica-lima",
+        "club-atletico-grau",
+        "sport-boys",
+        "porvenir-miraflores-lima",
+        "juan-aurich",
+        "centro-iqueno-lima",
+        "octavio-espinosa-peru",
+        "mariscal-sucre-fc",
+        "deportivo-municipal-lima",
+        "alfonso-ugarte-peru"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967"
+      ],
+      "notes": "R-898. Descentralizado 1967: 14 clubs, single home-and-away round robin (26 matches each, 182 rows; the page lists each match once by home club, no round or date). Printed points fit 2-1-0 (2 win, 1 draw). Tie-breakers printed: goal difference, then head-to-head goal difference, then a draw; a title play-off was not needed (Universitario 5 points clear). Universitario champions (41); Universitario and Sporting Cristal to the Copa Libertadores 1968; Deportivo Municipal and Alfonso Ugarte relegated. The page prints \"Alfonso Ugarte de Chiclin\": staged as alfonso-ugarte-peru (the R-895 1966 club, an invited provincial club of the same name; identity by name and competition, not by a printed link). Porvenir Miraflores = porvenir-miraflores-lima (1957 Primera club of the same name) and Juan Aurich = juan-aurich, matched by name."
     }
   ]
 }
