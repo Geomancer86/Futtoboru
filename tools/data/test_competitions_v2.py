@@ -141,6 +141,32 @@ def test_malformed_qualification_is_rejected(pack):
     assert "only an `estimate` or `placeholder` may have no source" in out
 
 
+def test_qualification_graph_fields(pack):
+    """C2-13: count/closed, an edge's round/fill/fallback/qualificationDay load; bad stage/round/fill refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q.update({"count": 16, "closed": False})
+    q["edges"] = [{"source": "HOLDER", "round": "3"},
+                  {"source": "STAGE", "stage": "L16", "qualificationDay": "05-01"},
+                  {"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1], "fill": True,
+                   "fallback": "NEXT_PLACE"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"][0] = {"source": "HOLDER", "round": "1-SF", "fill": True}
+    q["edges"][1]["stage"] = "2"
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "`2` is not a stage" in out
+    assert "`1-SF` is not a round" in out
+    assert "`fill` is a `LEAGUE_PLACE` edge's" in out
+
+
+def test_shipped_fa_cup_graph_has_the_1927_holder_record():
+    _, _, quals = _shipped()
+    fa = [q for q in quals if q["to"] == "fa-cup"]
+    assert [q["from"] for q in fa] == ["1888-89", "1927-28"] and fa[0]["until"] == "1926-27"
+    assert fa[0]["count"] == 16 and [e["source"] for e in fa[1]["edges"]] == ["HOLDER"]
+
+
 @pytest.mark.parametrize("key,ok", [("1888-89", True), ("1899-1900", True), ("1891", True), ("1888-90", False),
                                     ("88-89", False), ("1899-00", True)])
 def test_season_keys(key, ok):

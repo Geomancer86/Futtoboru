@@ -92,7 +92,7 @@ class CompetitionsV2SchemaTests {
         assertEquals(1, shipped.all(GameData.PYRAMID).size());
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
         assertEquals(4, fl.raw("levels").size);
-        assertEquals(1, shipped.records("qualification", null).size());
+        assertEquals(2, shipped.records("qualification", null).size()); // C2-13: FA Cup 1888-1926 and from 1927-28
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
         assertEquals("core", second.pack);
@@ -134,6 +134,23 @@ class CompetitionsV2SchemaTests {
         for (String expected : new String[] { "unknown field `tier`", "a `auto` move needs `count` or `perGroup`",
                 "a season key", "level 5 is not in `levels`", "a `CUP_WINNER` edge needs `competition`",
                 "3 is not 1 or 2", "`Final` is not a round", "three whole numbers" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
+
+    /** C2-13: the graph's own fields load; a bad stage, entry round or a fill off a table edge is refused. */
+    @Test
+    void qualificationGraphFields() {
+        String good = "[{\"to\": \"fa-cup\", \"from\": \"1888-89\", \"count\": 16, \"closed\": false,"
+                + " \"qualificationDay\": \"08-01\", \"edges\": [{\"source\": \"HOLDER\", \"round\": \"3\"},"
+                + " {\"source\": \"STAGE\", \"stage\": \"L16\", \"qualificationDay\": \"05-01\"},"
+                + " {\"source\": \"LEAGUE_PLACE\", \"pyramid\": \"england-fl\", \"level\": 1, \"places\": [1],"
+                + " \"fill\": true, \"fallback\": \"NEXT_PLACE\"}], \"sources\": [], \"confidence\": \"placeholder\"}]";
+        assertEquals("", shippedWith(PYRAMID, good, CUP_BLOCKS, TABLE).getReport().errorsText());
+        String bad = good.replace("\"L16\"", "\"2\"").replace("\"round\": \"3\"", "\"round\": \"1-SF\", \"fill\": true");
+        String errors = shippedWith(PYRAMID, bad, CUP_BLOCKS, TABLE).getReport().errorsText();
+        for (String expected : new String[] { "`2` is not a stage", "`1-SF` is not a round",
+                "`fill` is a `LEAGUE_PLACE` edge's" }) {
             assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
         }
     }
