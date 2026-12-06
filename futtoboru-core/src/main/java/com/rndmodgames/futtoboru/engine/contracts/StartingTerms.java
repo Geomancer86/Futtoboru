@@ -44,6 +44,12 @@ public final class StartingTerms {
 
     private static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
 
+    /** ECO-11: {@link #MIN_WAGE_SHILLINGS} in the club's own money (whole twentieths of it; the same for a £ club) */
+    public static int minWageShillings(Club club) {
+        return ContractBand.shillings(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club,
+                ContractBand.ofShillings(MIN_WAGE_SHILLINGS)));
+    }
+
     private StartingTerms() {
     }
 
@@ -160,6 +166,7 @@ public final class StartingTerms {
         for (Club club : g.getAllClubs()) {
             BigDecimal means = club != null && club.getPlayerContracts() != null ? meansOf(g, club, season) : null;
             if (means != null) {
+                means = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, means); // ECO-11: its money
                 cutToMeans(club, means);
             }
         }
@@ -211,7 +218,8 @@ public final class StartingTerms {
      * club, the player's and the AI's alike.
      */
     public static BigDecimal engagingMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
-        BigDecimal ground = meansOf(g, club, season);
+        // ECO-11: in the club's own money, as its terms and wage bill are (the ground's means are reckoned in pounds)
+        BigDecimal ground = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, meansOf(g, club, season));
         BigDecimal books = ClubBooks.means(club, day);
         BigDecimal means = ground == null ? books : books == null ? ground : ground.min(books);
         return WageRelief.withGrant(means, club, season); // MEANS-01 rule 3: the committee's grant for wages

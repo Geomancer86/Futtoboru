@@ -626,12 +626,12 @@ public class FinancesScreenTable extends VisTable {
         t.add().minWidth(UiTheme.size("col.long"));
         t.row();
         // ECO-06: the bill is contract terms (engine pounds), shown as the books will pay it
-        BigDecimal seasonBill = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, ContractTerms.wageBill(club, false));
+        BigDecimal seasonBill = ContractTerms.wageBill(club, false);
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), seasonBill);
         poundLine(t, "finance-wage-pound-line", seasonBill);
         t.row();
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"),
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, ContractTerms.wageBill(club, true)));
+                ContractTerms.wageBill(club, true));
         VisLabel men = Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs),
                 "text.secondary");
         men.setName("finance-wage-men");

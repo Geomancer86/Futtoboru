@@ -159,6 +159,27 @@ public class ContractBand {
     }
 
     /**
+     * ECO-11 (D73): a copy of this band in a club's own money: every wage and the amateur expenses times {@code rate}
+     * (its money per engine pound), to the centavo; the same band for no rate. The band itself is never changed.
+     */
+    public ContractBand inMoney(BigDecimal rate) {
+        if (rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0) {
+            return this;
+        }
+        ContractBand b = cappedAt(seasonWageMax.max(summerWageMax));
+        b.seasonWageMin = times(seasonWageMin, rate);
+        b.seasonWageMax = times(seasonWageMax, rate);
+        b.summerWageMin = times(summerWageMin, rate);
+        b.summerWageMax = times(summerWageMax, rate);
+        b.amateurExpenses = times(amateurExpenses, rate);
+        return b;
+    }
+
+    private static BigDecimal times(BigDecimal v, BigDecimal rate) {
+        return v == null ? null : v.multiply(rate).setScale(2, java.math.RoundingMode.HALF_UP);
+    }
+
+    /**
      * ARG-PLAY-3 (D71 Q4): a copy of this band under a strictly amateur body: no professionals, no wage, no summer
      * pay; the expenses and squad sizes stay. The band itself is static data and is never changed.
      */
