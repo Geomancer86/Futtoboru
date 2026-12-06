@@ -42,6 +42,11 @@ class CharityDataTests extends BaseTest {
         NewGameFixture.play(application, game, 1, true); // the League fixtures are made on the first day
     }
 
+    /** FIX-SOAK (f7327ab1f): a later round is held by every entrant until its clubs are known; only a tie naming the club is its match. */
+    private static boolean names(Match m, Club c) {
+        return c.getId().equals(m.getHomeClubId()) || c.getId().equals(m.getAwayClubId());
+    }
+
     private void goTo(int month, int day) {
         game.setGameDate(LocalDateTime.of(1889, month, day, 12, 0));
     }
@@ -98,11 +103,11 @@ class CharityDataTests extends BaseTest {
         // no charity tie on a day its clubs have another match: the cups do not clash with the League or each other
         for (Club c : game.getAllClubs()) {
             for (Match m : c.getScheduledMatches()) {
-                if (m == null || m.getCharity() == null || m.getMatchDateTime() == null) {
+                if (m == null || m.getCharity() == null || m.getMatchDateTime() == null || !names(m, c)) {
                     continue;
                 }
                 for (Match other : c.getScheduledMatches()) {
-                    assertTrue(other == m || other.getMatchDateTime() == null
+                    assertTrue(other == m || !names(other, c) || other.getMatchDateTime() == null
                             || !other.getMatchDateTime().toLocalDate().equals(m.getMatchDateTime().toLocalDate()),
                             c.getName() + " has two matches on " + m.getMatchDateTime());
                 }

@@ -119,7 +119,16 @@ class CupEntrySeasonTests extends BaseTest {
         }
         assertEquals(16, lastSixteen.size(), "1888-89's last sixteen in this save");
         assertFalse(next.getExemptClubsIds().isEmpty());
-        assertTrue(lastSixteen.containsAll(next.getExemptClubsIds()), "exempt only by this save's run");
+        // START-89 (dc174d127) put the 1889-90 entry rule in the data: 22 exempt, the League plus the previous run (GD-PACK2).
+        // The run's last sixteen are all exempt; the places the run cannot fill go to League clubs by last table.
+        assertTrue(next.getExemptClubsIds().containsAll(lastSixteen), "this save's last sixteen are exempt");
+        Set<Long> league = new HashSet<>();
+        for (Club c : Leagues.footballLeague(run.save).getLeagueClubs()) {
+            league.add(c.getId());
+        }
+        for (Long id : next.getExemptClubsIds()) {
+            assertTrue(lastSixteen.contains(id) || league.contains(id), "exempt by this save's run or as a League club: " + id);
+        }
         assertTrue(next.getExemptClubsIds().contains(run.cupEdition.getChampionsId()), "the holders are exempt");
     }
 
