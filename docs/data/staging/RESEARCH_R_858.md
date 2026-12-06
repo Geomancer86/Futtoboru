@@ -22,3 +22,9 @@ Sources: RSSSF `tablesm/mex36..mex40.html`, `tablesb/boldeptchamp.html`, `tables
 | Colombia 1936-1940 | - | - | - | - | none staged: no printed regional championship table or champion read (the national league starts in 1948) |
 
 Notes: Mexico draws are 1 point, wins 2 (as printed). Not merged on name alone (new ids): Atletico Ayacucho (Bolivia 1939-40) v ayacucho-la-paz and deportivo-ayacucho-la-paz; Diablo Rojo (the 1939 page links it as "Sporting Packard", a red link) v sporting-packard-guayaquil; Ferroviario v es Wikipedia "Ferroviarios" (1938 Primera B). Reused ids: the-strongest, bolivar-la-paz, atletico-alianza-la-paz and ayacucho-la-paz (same printed name in the same La Paz league) and always-ready-la-paz. 11 new clubs. Cups (Copa Mexico 1935-40, Copa Venezuela, the Campeonato de Aragua), the Bolivian Primera B and lower categories, and Mexican/Venezuelan scorers are not staged. The Venezuelan match results printed without a date (Dos Caminos 3-0 Centro Atletico 1936, Union 4-4 Dos Caminos 1937, Union 9-0 Deportivo Espanol 1940) are in the edition notes only.
+
+## Fold (R-858, 2026-12-05)
+- `incoming/R-858/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939-40/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -13,7 +13,10 @@
     "argentina",
     "chile",
     "paraguay",
-    "peru"
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -167,6 +170,82 @@
         "notes": "Midweek or no-match days are not printed."
       },
       "notes": "Calendar-year season: label 1938, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1938_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1938_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1938_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -336,6 +415,51 @@
         "https://www.rsssf.org/tablesp/peruhist.html"
       ],
       "notes": "R-857: 9 clubs, 8 rounds (36 rows, es Wikipedia; matchday 6 carries only a date range) + relegation playoff Sucre 2-0 Alianza Lima (27 Nov, results_1938_peru_playoff.csv; Alianza Lima and Sucre tied on 14 points). Deportivo Municipal champions (first title). Table equals the rows for every club. Alianza Lima and Progresista Apurimac relegated; Atletico Cordoba promoted."
+    },
+    {
+      "id": "la-paz-football-association-championship-1938",
+      "competition": "la-paz-football-association-championship",
+      "name": "1938 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "the-strongest",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-858: Champion only: The Strongest, runner-up Bolivar (es Wikipedia, Categoria Primera A; RSSSF boldeptchamp prints a second 1938 entry with the same champion and runner-up). RSSSF's other 1938 entry reads champion Bolivar, runner-up Atletico Alianza (linked to a bol38.html that returns 404); es Wikipedia files that pair under 1937. The champion conflict is in table_exceptions. No table or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1938",
+      "competition": "venezuelan-primera-division",
+      "name": "1938 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "dos-caminos-sport-club-caracas",
+        "litoral-osp-la-guaira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1938_(Venezuela)"
+      ],
+      "notes": "R-858: 18th edition, amateur era. Champion Dos Caminos Sport Club (third title), runner-up Litoral OSP. Participants not listed (Deportivo Venezuela and Union Sport Club are named only in national-team call-ups; Union won the Copa Venezuela). No table or results printed. The page's only results belong to a separate Campeonato de Aragua (not staged)."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1938",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1938 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "panama-guayaquil-amateur",
+        "patria-guayaquil",
+        "italia-guayaquil",
+        "norteamerica-guayaquil",
+        "9-de-octubre-guayaquil",
+        "lde-g-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-858: 6 clubs, single round-robin of 5 rounds, 20 Nov-18 Dec 1938; Panama champions (first title, unbeaten), Patria runners-up; LDE(G) last and relegated to the Serie Intermedia, Uruguay promoted. 14 rows (15 matches): the round-3 Italia v Patria match is missing from the page and is not staged (Italia and Patria show 4 matches in the rows, 5 in the table: table_exceptions). The table prints rank 4 for both Italia and Norte America, the infobox gives Italia third. No dates printed (round only); the infobox says 75 goals, the 14 scores add up to 68."
     }
   ]
 }

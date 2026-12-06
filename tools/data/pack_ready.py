@@ -234,6 +234,9 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
             want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
             got = list(calc.get(r["club_id"], [0] * 7))
             got[6] += (adj or {}).get(r["club_id"], 0)  # sourced points deduction (history.json `adjustment`)
+            alt = POINTS.get(label)
+            if alt and want[6] is not None and want[6] != got[6] and want[:6] == got[:6]                     and want[6] == alt[0] * got[1] + alt[1] * got[2] + alt[2] * got[3]:
+                got[6] = want[6]  # the league's printed points system (POINTS)
             if want != got and r["club_id"] in pinned:
                 out["exception_notes"].append(f"{label} {season}: printed conflict kept, {r['club_id']} table {want} "
                                               f"vs results {got}")

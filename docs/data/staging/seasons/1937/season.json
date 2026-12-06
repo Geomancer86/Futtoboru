@@ -13,7 +13,10 @@
     "argentina",
     "chile",
     "paraguay",
-    "peru"
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -167,6 +170,82 @@
         "notes": "Midweek or no-match days are not printed."
       },
       "notes": "Calendar-year season: label 1937, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -359,6 +438,53 @@
         "https://www.rsssf.org/tablesp/peruhist.html"
       ],
       "notes": "R-857: 10 clubs, 9 rounds (45 rows, es Wikipedia; two matchdays carry only a date range). Sport Boys champions (second title). Table equals the rows for every club (W/D/L points 3/2/1, points as printed). Telmo Carbajo, Sportivo Melgar and Sportivo Tarapaca Ferrocarril relegated; Ciclista Lima and Progresista Apurimac promoted; first division reduced to 9 clubs for 1938 (RSSSF). Reserves tournament not staged."
+    },
+    {
+      "id": "la-paz-football-association-championship-1937",
+      "competition": "la-paz-football-association-championship",
+      "name": "1937 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "atletico-alianza-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html"
+      ],
+      "notes": "R-858: Champion only: Bolivar, runner-up Atletico Alianza (es Wikipedia 'Competiciones oficiales del futbol paceno', Categoria Primera A, the only 1937 entry). RSSSF boldeptchamp prints no 1937 row; it prints that same pair as the first of its two 1938 entries. No participants, table or results printed; participants lists the two named clubs only."
+    },
+    {
+      "id": "venezuelan-primera-division-1937",
+      "competition": "venezuelan-primera-division",
+      "name": "1937 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "dos-caminos-sport-club-caracas",
+        "union-sport-club-caracas",
+        "litoral-osp-la-guaira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)"
+      ],
+      "notes": "R-858: 17th edition, amateur era. Champion Dos Caminos Sport Club (second title, consecutive), runner-up Litoral OSP (La Guaira, 'a muy poca distancia'; also Copa Venezuela champion). Participants not fully listed; the page names Union Sport Club, Dos Caminos, Litoral and Deportivo Espanol (relegated to the second division by the Spanish Civil War). No table or results printed; the opening match Union 4-4 Dos Caminos has no date and is not staged."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1937",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1937 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "italia-guayaquil",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "panama-guayaquil-amateur",
+        "norteamerica-guayaquil",
+        "lde-g-guayaquil",
+        "espanol-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-858: 7 clubs, single round-robin of 7 rounds, 31 Oct-12 Dec 1937 at the Estadio Ramon Unamuno; Italia champions (second title, unbeaten); Espanol last and relegated to the Serie Intermedia. 20 rows, no dates printed (round only): the page's round-2 row is printed with Norteamerica on both sides, so that match is NOT staged (the table implies 9 de Octubre 2-1 Norte America, never printed as such). The table disagrees with the rows for 9 de Octubre, Norte America, Patria and Espanol (table_exceptions). The infobox says 122 goals, the scores add up to 124."
     }
   ]
 }

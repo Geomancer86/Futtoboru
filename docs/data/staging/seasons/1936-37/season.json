@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "calendar": {
     "league": {
@@ -293,6 +294,23 @@
         "notes": "Round 1 proper Sat 28 November 1936 (68 clubs, 34 ties); R2 12 December, R3 16 January 1937, R4 30 January, R5 20 February, R6 (quarter-finals) 6 March, SF 10 April, F 1 May 1937; qualifying rounds from Saturday 5 September 1936 (Wikipedia calendar)."
       },
       "notes": "Round 1 proper Sat 28 November 1936 (68 clubs, 34 ties); R2 12 December, R3 16 January 1937, R4 30 January, R5 20 February, R6 (quarter-finals) 6 March, SF 10 April, F 1 May 1937; qualifying rounds from Saturday 5 September 1936 (Wikipedia calendar). Qualifying rounds are not staged (no free per-tie source)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1936-37",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1936-37 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex37.html"
+      ],
+      "notes": "R-858: Five clubs, 20 matches (8 each), 29 Nov 1936-13 Jun 1937; suspended 7 Feb-4 Apr 1937 for the visit of Independiente de Mendoza (Argentina). Necaxa champions. Copa Mexico 1936-37 (Asturias 5-3 America in the final) not staged; Marte's comeback trial matches (Oct 1936) are friendlies, not staged. Marte had been relegated to the minor leagues after 1932-33. 20 rows, all scored; the table checks 3 of 5 clubs (asturias gf and espana ga differ: table_exceptions). Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
-  ]
+  ],
+  "countryCalendars": []
 }
