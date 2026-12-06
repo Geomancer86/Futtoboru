@@ -9,9 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| W65-07 (D73, WORLD_1965): build_foreign.py for many leagues (LATAM + Mexico) | WORKSTATION | `ws/W65-07` | 2026-12-06 |
-| W65-02 (D73, WORLD Q1 B): historical states incl. west-germany id | WORKSTATION | `ws/W65-02` | 2026-12-06 |
-| ECO-01 (D73, ECONOMY_1965): currencies.json + loader | WORKSTATION | `ws/ECO-01` | 2026-12-06 |
+| ER65-01b (D73): goal-nets scope + remaining unscoped era reads | WORKSTATION | `ws/ER65-01b` | 2026-12-06 |
+| W65-03 (D73, WORLD_1965): FIFA + confederations as bodies | WORKSTATION | `ws/W65-03` | 2026-12-06 |
 | C2-02 (D73, COMPETITIONS_V2): parity harness | WORKSTATION | `ws/C2-02` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
@@ -27,8 +26,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ER65-01b | goal-nets event scope covers the FA Cup (and other cups that used nets), then scope the ECS pitch read + EraRules.goalNets/refereeOnField helpers; competitions.json record for football-league-second (country, family) | Sonnet | ER65-01 merge note |
-| W65-03 | FIFA + confederations as bodies | Sonnet | WORLD_1965 |
 | TRF-02, TRF-04 | market params by country/league; multi-season engagements | Sonnet | TRANSFERS_ABROAD |
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
