@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| LD-06 (D73, LEAGUE_DETAIL): New Game league-detail rows (preset dial, per-country level rows) | WORKSTATION | `ws/LD-06` | 2026-12-06 |
 | LD-05 (D73, LEAGUE_DETAIL): playable gate (start clubs, applications, job offers) | WORKSTATION | `ws/LD-05` | 2026-12-06 |
 | ECO-05 (D73, ECONOMY_1965): Club.bookCurrency + save migration | WORKSTATION | `ws/ECO-05` | 2026-12-06 |
 | C2-05a (D73, COMPETITIONS_V2): pyramid levels, engine half | WORKSTATION | `ws/C2-05a` | 2026-12-06 |
