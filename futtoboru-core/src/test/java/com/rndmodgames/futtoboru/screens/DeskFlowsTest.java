@@ -279,7 +279,7 @@ class DeskFlowsTest {
         Actor panel = find(MatchResultScreenTable.INTERVAL_PANEL_NAME);
         assertNotNull(panel, "the interval panel");
         assertFalse(text(panel).isEmpty(), "the panel speaks");
-        for (HurtCall c : HurtCall.values()) {
+        for (HurtCall c : List.of(HurtCall.KEEP, HurtCall.WING, HurtCall.SHORT)) { // SUB-04: no substitute in 1888
             assertNotNull(find(MatchResultScreenTable.HURT_CALL_NAME + c.name()), "the hurt man's question: " + c);
         }
         assertFits("the interval panel");

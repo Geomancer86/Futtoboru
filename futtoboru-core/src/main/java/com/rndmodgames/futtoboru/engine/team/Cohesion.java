@@ -393,7 +393,7 @@ public final class Cohesion {
                     int back = i.getReturnedMinute() != null ? Math.min(length, i.getReturnedMinute()) : length;
                     clear(b, i.getMinute(), back);
                 }
-                if (i.getCallEnum() == HurtCall.SHORT) {
+                if (i.getCallEnum() == HurtCall.SHORT || i.getCallEnum() == HurtCall.SUBSTITUTE) {
                     clear(b, MINUTES / 2, length);
                 }
                 if (i.getWorsenedMinute() != null) {

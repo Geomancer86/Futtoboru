@@ -134,6 +134,8 @@ public class MatchResultScreenTable extends VisTable {
     private com.rndmodgames.futtoboru.data.MatchInjury hurtMan;
     private com.rndmodgames.futtoboru.data.HurtCall hurtCall;
     private VisTable hurtButtons;
+    /** SUB-04: true when the rules allow the substitute for the hurt man the panel asks about */
+    private boolean substituteOffered;
 
     private VisTable intervalPanel;
     private boolean intervalShown;
@@ -173,7 +175,8 @@ public class MatchResultScreenTable extends VisTable {
 
     /** MATCH-03: chooses what becomes of the hurt man; it acts when the word is given. */
     public void chooseHurtCall(com.rndmodgames.futtoboru.data.HurtCall call) {
-        if (hurtMan == null || call == null) {
+        if (hurtMan == null || call == null
+                || call == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE && !substituteOffered) {
             return;
         }
         hurtCall = call;
@@ -189,6 +192,7 @@ public class MatchResultScreenTable extends VisTable {
         List<com.rndmodgames.futtoboru.data.MatchInjury> hurt = engine != null ? engine.intervalHurt() : List.of();
         hurtMan = hurt.isEmpty() ? null : hurt.get(0);
         hurtCall = null;
+        substituteOffered = false;
         hurtButtons = null;
         if (hurtMan == null) {
             return;
@@ -198,8 +202,13 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.Player man =
                 com.rndmodgames.futtoboru.engine.simulation.IntervalWords.playerOf(mine, hurtMan.getPersonId());
         String name = man != null && MatchVoices.surname(man) != null ? MatchVoices.surname(man) : "?";
-        hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId());
-        VisLabel line = new WrapLabel(LanguageModLoader.format("interval_hurt_line", name, hurtMan.getMinute()));
+        // SUB-04: the substitute is a call only where the rules of the day allow him for this man
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval bench = engine.intervalBench();
+        substituteOffered = bench.offers(hurtMan.getPersonId());
+        hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId(),
+                substituteOffered);
+        VisLabel line = new WrapLabel(LanguageModLoader.format(
+                bench.rule().allows() ? "interval_hurt_line_subs" : "interval_hurt_line", name, hurtMan.getMinute()));
         line.setWrap(true);
         intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
         VisLabel advice = new WrapLabel(LanguageModLoader.format("interval_voice",
@@ -207,6 +216,12 @@ public class MatchResultScreenTable extends VisTable {
                 LanguageModLoader.format(adviceKey(hurtCall), name)));
         advice.setWrap(true);
         intervalPanel.add(advice).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        String whyNot = bench.whyNotKey(hurtMan.getPersonId());
+        if (whyNot != null) {
+            VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(whyNot));
+            why.setWrap(true);
+            intervalPanel.add(why).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
         hurtButtons = new VisTable(true);
         fillHurtButtons();
         intervalPanel.add(hurtButtons).center().padTop(UiTheme.space("xxs")).row();
@@ -218,6 +233,7 @@ public class MatchResultScreenTable extends VisTable {
             case KEEP -> "hurt_advice_keep";
             case WING -> "hurt_advice_wing";
             case SHORT -> "hurt_advice_short";
+            case SUBSTITUTE -> "hurt_advice_substitute";
         };
     }
 
@@ -228,6 +244,9 @@ public class MatchResultScreenTable extends VisTable {
         }
         hurtButtons.clear();
         for (com.rndmodgames.futtoboru.data.HurtCall call : com.rndmodgames.futtoboru.data.HurtCall.values()) {
+            if (call == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE && !substituteOffered) {
+                continue; // SUB-04: no substitute allowed for him
+            }
             VisTextButton b = call == hurtCall
                     ? new VisTextButton(LanguageModLoader.getValue(call.labelKey()), UiTheme.style("button.primary"))
                     : new VisTextButton(LanguageModLoader.getValue(call.labelKey()));

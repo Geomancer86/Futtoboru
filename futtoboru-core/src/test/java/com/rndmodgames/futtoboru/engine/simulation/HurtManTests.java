@@ -185,7 +185,7 @@ class HurtManTests {
         for (int seed = 0; seed < seeds; seed++) {
             MatchFixture f = fixture("m" + seed, List.of(passenger(CENTRE, 30)));
             MatchOutcome base = new InstantMatchEngine().play(f, stream(seed));
-            for (HurtCall c : HurtCall.values()) {
+            for (HurtCall c : List.of(HurtCall.KEEP, HurtCall.WING, HurtCall.SHORT)) { // SUB-04: no substitute in 1888
                 MatchOutcome o = new InstantMatchEngine(call(CENTRE, c)).play(f, stream(seed));
                 assertEquals(base.halfTime(), o.halfTime(), "the first half draws the same");
                 second[c.ordinal()] += o.homeGoals() - o.halfTime().homeGoals();
