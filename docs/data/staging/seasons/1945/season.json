@@ -13,7 +13,10 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -166,6 +169,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -322,6 +400,56 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-868: 10 clubs, table as printed from ABC Color (full columns). Libertad first on 27 and winner of the final round 5-0 v Cerro Porteno; no champion label printed. Bes 96 omits River Plate and gives Sportivo Luqueno 10 points (conflict, not staged)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1945",
+      "competition": "la-paz-football-association-championship",
+      "name": "1945 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "the-strongest",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-871: champion The Strongest, runner-up Bolivar (RSSSF boldeptchamp and es Wikipedia list). No year page found; no table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1945",
+      "competition": "venezuelan-primera-division",
+      "name": "1945 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-venezuela-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-871: champion Deportivo Venezuela (named in the prose of the es Wikipedia article on the Venezuelan Primera Division; the 1945 season page returns 404). Runner-up, participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1945",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1945 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "emelec",
+        "panama-guayaquil-amateur",
+        "ldu-guayaquil",
+        "norteamerica-guayaquil",
+        "guayaquil-sc-guayaquil",
+        "barcelona-guayaquil-amateur",
+        "california-guayaquil",
+        "estrella-guayaquil",
+        "huancavilca-guayaquil",
+        "espanol-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-871: 12 clubs, single round-robin of 11 rounds, 30 Sep-9 Dec 1945 (infobox); Patria champions (3rd title), 9 de Octubre runners-up, Emelec third, Panama fourth; the bottom six (Guayaquil SC, Barcelona, California, Estrella, Huancavilca, Espanol) relegated to Serie B. 66 rows, no dates printed; LDU is printed \"LDU(G)\" in the rows and \"LDU\" in the table, staged as ldu-guayaquil; Espanol GA printed 37, rows 38 (exception filed). The infobox says 313 goals, equal to the table GF sum."
     }
   ]
 }
