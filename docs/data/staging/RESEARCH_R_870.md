@@ -25,3 +25,7 @@ Notes
 - Seasons `seasons/1946..1950/season.json` carry Brazil only (countries, countryCalendars, the two editions); the PM merges with the Argentina/Uruguay lane's files. Calendar weekdays are computed, unverified.
 - Not staged: top scorers, second-level tables, Rio-Sao Paulo tournaments.
 - Remaining: nothing of the brief; 1951 onwards.
+
+## Fold (R-870, 2026-12-05)
+- `incoming/R-870/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

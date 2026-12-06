@@ -818,7 +818,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-867 | Rio + Sao Paulo 1941-1945 | merged (research) | Rio LFRJ 1941-45 (tables equal; 1945 award counted as a win in points as printed), Sao Paulo LPF 1941-45 (6 exceptions; SP 1944-45 printed goals unbalanced); pt Wikipedia read only for Rio 1941 and 1945 |
 | R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | merged (research, part) | Chile 1941-45 (2 same-name rows unstaged), Peru 1941-45 (3-2-1, 2-1-0, 3-1-0 as printed; gate knows 3-1-0), Paraguay 1941-45 (points tables, no rows), Mexico 1940-41..1944-45 (1942-43 later matches carry the printed round date); Bolivia/Ecuador/Venezuela 1941-45 -> R-871 |
 | R-869 | Argentina + Uruguay 1946-1950 | merged (research) | Argentina 1946-50 (all tables equal; 1948 Racing deduction + 2 awards as exception; 1949-50 playoffs), Uruguay 1946-50 (1948 abandoned in the strike, no title; 1947 and 1950 playoffs) |
-| R-870 | Rio + Sao Paulo 1946-1950 (pt Wikipedia cross-check every season) | running | `ws/R-R-870` 2026-12-05 |
+| R-870 | Rio + Sao Paulo 1946-1950 (pt Wikipedia cross-check every season) | merged (research) | Rio LFRJ 1946-50 (tables equal bar 2 awards; PM moved the 1946 tie-break tournament to _playoff), Sao Paulo LPF 1946-50 (10 exceptions; pt/en Wikipedia tables equal RSSSF every season) |
 | R-871 | Bolivia, Ecuador, Venezuela 1941-1945 | running | `ws/R-R-871` 2026-12-05 |
 | R-872 | Chile, Peru, Paraguay 1946-1950, Mexico 1945-46..1949-50 | running | `ws/R-R-872` 2026-12-05 |
 | R-873 | Argentina + Uruguay 1951-1955 | running | `ws/R-R-873` 2026-12-05 |
