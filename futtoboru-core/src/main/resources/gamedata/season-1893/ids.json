@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90080,
+  "next": 90087,
   "ids": {
     "continent": {},
     "country": {},
@@ -105,7 +105,13 @@
     "rule": {},
     "wage": {},
     "origin": {},
-    "origin-club": {},
+    "origin-club": {
+      "st-andrews-scots-school": 90080,
+      "english-high-school": 90081,
+      "bags-railway": 90082,
+      "central-argentine-railway": 90083,
+      "rosario-athletic": 90084
+    },
     "area": {},
     "language": {},
     "injury": {},
@@ -115,7 +121,10 @@
     "discipline-rule": {},
     "finance-rule": {},
     "advice-rule": {},
-    "pool-region": {},
+    "pool-region": {
+      "buenos-aires": 90085,
+      "rosario": 90086
+    },
     "newspaper": {},
     "agent": {},
     "press-paper": {},

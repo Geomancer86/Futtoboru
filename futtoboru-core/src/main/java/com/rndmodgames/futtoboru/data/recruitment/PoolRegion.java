@@ -20,12 +20,39 @@ import java.util.Map;
  * @param foreignBorn country data id -> share of the region's men born there (D28 Q13)
  * @param upbringing  the football culture a man raised here learned (D28 Q14)
  * @param people      real sourced men who enter this pool first (D28 Q2)
+ * @param community   ARG-POOL: the country a man born here takes his names and home language from (a British
+ *                    community abroad), or null (his birth country's)
+ * @param careerCountries ARG-POOL: the region is built only in a career whose countries include one of these; empty =
+ *                    every career
  */
 public record PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
         List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
-        List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people) {
+        List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
+        String community, List<String> careerCountries) {
+
+    /** The region without the ARG-POOL fields: no community, built in every career. */
+    public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
+            List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
+            List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people) {
+        this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
+                foreignBorn, upbringing, people, null, List.of());
+    }
+
+    /** @return true when a career of these country data ids builds this region (ARG-POOL; no list = every career) */
+    public boolean builtFor(java.util.Collection<String> countries) {
+        if (careerCountries.isEmpty()) {
+            return true;
+        }
+        for (String c : careerCountries) {
+            if (countries != null && countries.contains(c)) {
+                return true;
+            }
+        }
+        return false;
+    }
 
     public PoolRegion {
+        careerCountries = careerCountries == null ? List.of() : List.copyOf(careerCountries);
         places = List.copyOf(places);
         clubs = List.copyOf(clubs);
         sourceKinds = List.copyOf(sourceKinds);

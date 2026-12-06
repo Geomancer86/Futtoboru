@@ -54,7 +54,9 @@ class ArgentinaDefaultWorldTests extends BaseTest {
     static String labelInMay;
     static List<String> bodies;
     static boolean offices;
-    static boolean homePool;
+    static String homePool;
+    static int homeMen;
+    static List<String> builtRegions = new ArrayList<>();
     static String lomasLeague;
     static String lomasLeagueCountry;
 
@@ -96,7 +98,11 @@ class ArgentinaDefaultWorldTests extends BaseTest {
         bodies = AuthorityOverview.bodiesFor(Meetings.data(), country);
         offices = AuthorityOverview.officesInCountry(Meetings.data(), country,
                 com.rndmodgames.futtoboru.engine.era.Council.BODY);
-        homePool = CandidatePools.homeRegionOf(lomas) != null;
+        homePool = CandidatePools.homeRegionOf(lomas) == null ? null : CandidatePools.homeRegionOf(lomas).dataId();
+        homeMen = homePool == null ? 0 : CandidatePools.inRegion(game, homePool).size();
+        for (com.rndmodgames.futtoboru.data.recruitment.PoolRegion r : CandidatePools.regions(game)) {
+            builtRegions.add(r.dataId());
+        }
 
         FuttoboruGameEngine engine = app.getGameEngine();
         LocalDate stop = LocalDate.of(1893, 5, 1);
@@ -173,8 +179,11 @@ class ArgentinaDefaultWorldTests extends BaseTest {
         assertEquals("argentina", lomasLeagueCountry);
     }
 
+    /** ARG-POOL: the Candidates screen opens on Buenos Aires (no "these are the British regions" line), with men */
     @Test
-    void noArgentinePoolYetSoTheScreenSaysSo() {
-        assertFalse(homePool, "no pool region of Argentina in recruitment/pools.json yet (the screen says so)");
+    void theCandidatesScreenOpensOnAnArgentinePoolWithMen() {
+        assertEquals("buenos-aires", homePool, "Lomas's own pool region");
+        assertTrue(homeMen > 0, "Buenos Aires has men on day one");
+        assertTrue(builtRegions.contains("rosario"), "the career builds the Argentine regions: " + builtRegions);
     }
 }

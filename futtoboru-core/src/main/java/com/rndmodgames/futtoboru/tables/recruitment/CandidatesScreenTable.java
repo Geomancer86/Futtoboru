@@ -105,7 +105,9 @@ public class CandidatesScreenTable extends VisTable {
             return;
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
-        List<PoolRegion> regions = new ArrayList<>(data.getPools().values());
+        // ARG-POOL: the regions this career builds (the Argentine ones only with Argentina)
+        List<PoolRegion> built = CandidatePools.regions(save);
+        List<PoolRegion> regions = built.isEmpty() ? new ArrayList<>(data.getPools().values()) : built;
         // FIX-ARG-WORLD: the club's own region, else one of its country's
         PoolRegion home = CandidatePools.homeRegionOf(currentClub);
         if (regionId == null || !data.getPools().containsKey(regionId)) {
