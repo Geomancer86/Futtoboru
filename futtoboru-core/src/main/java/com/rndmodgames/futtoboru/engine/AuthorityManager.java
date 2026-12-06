@@ -941,7 +941,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     } else {
                         // Activate the upcoming edition on the calendar's opening day (P2-14; the cup creation
                         // script runs that day too)
-                        SeasonCalendar opening = SeasonCalendar.forDate(currentDate).withCup(cup.getDataId());
+                        SeasonCalendar opening = SeasonCalendar.forCupDate(currentDate).withCup(cup.getDataId());
                         if (!currentDate.toLocalDate().isBefore(opening.cupOpens())) {
                             edition.setStartDate(currentDate);
                             edition.setEndDate(opening.cupEnd()); // P2-11: past the final
@@ -997,7 +997,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // LOAD-02: the not yet opened edition of the season the date belongs to (was a match on the name "1888-89");
         // a later season's data edition is reference (D17) and never opens
-        String season = com.rndmodgames.futtoboru.data.Season.label(SeasonCalendar.startYearOf(currentDate.toLocalDate()));
+        String season = com.rndmodgames.futtoboru.data.Season.label(
+                SeasonCalendar.defaultStartYearOf(currentDate.toLocalDate())); // ARG-PLAY-2b: the cups' reckoning
         for (CompetitionEdition edition : cup.getEditions()) {
             if (edition.getStartDate() == null && DatabaseLoader.getInstance().isPlayEdition(edition)
                     && edition.getName() != null && edition.getName().contains(season)) {
@@ -1036,7 +1037,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         edition.setId(ids().nextId());
         edition.setName(cup.getName() + " " + currentDate.getYear());
         edition.setStartDate(currentDate);
-        edition.setEndDate(SeasonCalendar.forDate(currentDate).cupEnd()); // P2-11: past the final
+        edition.setEndDate(SeasonCalendar.forCupDate(currentDate).cupEnd()); // P2-11: past the final
         
         // Get participant clubs (all clubs from leagues)
         List<Long> participantIds = getCupParticipantClubs();
@@ -1122,7 +1123,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
     /** {@link #cupRoundDates(int, LocalDateTime)} on the calendar of one cup competition (data id, P2-14) */
     static List<LocalDateTime> cupRoundDates(String competition, int rounds, LocalDateTime today) {
-        SeasonCalendar calendar = SeasonCalendar.forDate(today).withCup(competition);
+        SeasonCalendar calendar = SeasonCalendar.forCupDate(today).withCup(competition);
         List<LocalDateTime> dates = calendar.cupRoundDates(rounds);
         if (dates.get(0).toLocalDate().isAfter(today.toLocalDate())) {
             return dates;
@@ -1145,7 +1146,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /** P2-14: the calendar of a cup edition's season (its start date's season, else today's), on that cup's rules */
     static SeasonCalendar cupCalendar(Competition cup, CompetitionEdition edition, LocalDateTime today) {
         LocalDateTime when = edition != null && edition.getStartDate() != null ? edition.getStartDate() : today;
-        return SeasonCalendar.forDate(when).withCup(cup != null ? cup.getDataId() : null);
+        return SeasonCalendar.forCupDate(when).withCup(cup != null ? cup.getDataId() : null);
     }
 
     /**
@@ -1957,7 +1958,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // Schedule next round matches on the next cup date of the era calendar (P2-11), else 2 weeks from now
         LocalDateTime currentDate = currentGame.getGameDate();
-        LocalDateTime nextRoundDate = SeasonCalendar.forDate(currentDate).nextCupDateAfter(currentDate.toLocalDate());
+        LocalDateTime nextRoundDate = SeasonCalendar.forCupDate(currentDate).nextCupDateAfter(currentDate.toLocalDate());
         if (nextRoundDate == null) {
             nextRoundDate = currentDate.toLocalDate().plusWeeks(2)
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SATURDAY))
@@ -2260,7 +2261,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         replay.setRound(originalMatch.getRound());
         // P2-11: the following Saturday, else midweek, when both clubs are free and before the next round
         java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
-        LocalDateTime nextRound = SeasonCalendar.forDate(originalMatch.getMatchDateTime())
+        LocalDateTime nextRound = SeasonCalendar.forCupDate(originalMatch.getMatchDateTime())
                 .nextCupDateAfter(originalMatch.getMatchDateTime().toLocalDate());
         replay.setMatchDateTime(SeasonCalendar.replayDate(currentGame, originalMatch, today,
                 nextRound != null ? nextRound.toLocalDate() : null));
@@ -2455,6 +2456,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
+            // PROMO-91: an AI-only founded league takes the season's sourced members (Clyde, Leith Athletic in 1891-92)
+            com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
+                    league, startYear, currentDate, Futtoboru.randomOf(game));
         } else {
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
@@ -2498,7 +2502,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // season), and not while the edition being played has no winner yet. P2-14: the next edition opens on its
         // season calendar's opening day (October, with the qualifying rounds), like the first one; it is drawn on
         // the calendar's draw day (checkAndScheduleCupDraws), not at once
-        int nextYear = SeasonCalendar.startYearOf(currentDate.toLocalDate());
+        int nextYear = SeasonCalendar.defaultStartYearOf(currentDate.toLocalDate());
         if (currentDate.toLocalDate().isBefore(SeasonCalendar.forSeason(nextYear).withCup(cup.getDataId()).cupOpens())) {
             return false;
         }
@@ -2524,12 +2528,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         CompetitionEdition nextEdition = new CompetitionEdition();
         nextEdition.setId(ids().nextId());
-        int startYear = SeasonCalendar.startYearOf(currentDate.toLocalDate());
+        int startYear = SeasonCalendar.defaultStartYearOf(currentDate.toLocalDate());
         nextEdition.setName(cup.getName() + " " + com.rndmodgames.futtoboru.data.Season.label(startYear));
 
         // Set dates for cup staging
         nextEdition.setStartDate(currentDate);
-        nextEdition.setEndDate(SeasonCalendar.forDate(currentDate).withCup(cup.getDataId()).cupEnd()); // P2-11
+        nextEdition.setEndDate(SeasonCalendar.forCupDate(currentDate).withCup(cup.getDataId()).cupEnd()); // P2-11
         
         // CUP-02: the entry by rule from this save's world (every club with an XI and a ground; exempt by last
         // season's run here), never a copy of last year's list nor a later season's real entry (D17)

@@ -1,0 +1,307 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1935-03-17,platense,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,club-atletico-tigre,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-03-17,boca-juniors,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,talleres-remedios-de-escalada,san-lorenzo-de-almagro,3,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,club-atletico-huracan,club-atletico-lanus,6,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,chacarita-juniors,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,ferro-carril-oeste,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-17,estudiantes-la-plata,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-24,racing-club-avellaneda,ferro-carril-oeste,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-24,gimnasia-y-esgrima-la-plata,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-24,club-atletico-lanus,talleres-remedios-de-escalada,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-24,quilmes-cricket-club,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-31,san-lorenzo-de-almagro,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-31,river-plate-buenos-aires,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-31,velez-sarsfield,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-31,club-atletico-atlanta,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-03-31,argentinos-juniors,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,boca-juniors,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,club-atletico-independiente,club-atletico-atlanta,7,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,ferro-carril-oeste,club-atletico-huracan,1,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,club-atletico-tigre,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Huracan
+1935-04-07,talleres-remedios-de-escalada,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,platense,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,estudiantes-la-plata,club-atletico-lanus,9,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-07,chacarita-juniors,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,velez-sarsfield,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,gimnasia-y-esgrima-la-plata,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,racing-club-avellaneda,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Independiente
+1935-04-14,quilmes-cricket-club,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,club-atletico-lanus,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,club-atletico-atlanta,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,river-plate-buenos-aires,chacarita-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Platense
+1935-04-14,club-atletico-huracan,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-14,argentinos-juniors,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,boca-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,club-atletico-independiente,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,san-lorenzo-de-almagro,club-atletico-atlanta,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,platense,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,velez-sarsfield,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,estudiantes-la-plata,ferro-carril-oeste,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,talleres-remedios-de-escalada,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-21,club-atletico-tigre,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-04-21,chacarita-juniors,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,racing-club-avellaneda,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Independiente
+1935-04-28,club-atletico-atlanta,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,argentinos-juniors,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,club-atletico-lanus,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,club-atletico-huracan,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,quilmes-cricket-club,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,ferro-carril-oeste,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-04-28,river-plate-buenos-aires,club-atletico-independiente,4,3,,SRC:https://www.rsssf.org/tablesa/arg35.html;at San Lorenzo
+1935-05-05,club-atletico-independiente,club-atletico-lanus,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,club-atletico-tigre,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-05-05,talleres-remedios-de-escalada,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,chacarita-juniors,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,platense,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,boca-juniors,quilmes-cricket-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,5,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,san-lorenzo-de-almagro,racing-club-avellaneda,5,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-05,velez-sarsfield,river-plate-buenos-aires,4,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,river-plate-buenos-aires,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,club-atletico-atlanta,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,quilmes-cricket-club,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,club-atletico-huracan,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,argentinos-juniors,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,racing-club-avellaneda,boca-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Independiente
+1935-05-12,ferro-carril-oeste,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,club-atletico-lanus,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-12,estudiantes-la-plata,talleres-remedios-de-escalada,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,boca-juniors,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,chacarita-juniors,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,club-atletico-tigre,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-05-19,talleres-remedios-de-escalada,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,club-atletico-independiente,ferro-carril-oeste,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,argentinos-juniors,river-plate-buenos-aires,1,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,velez-sarsfield,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-19,san-lorenzo-de-almagro,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,club-atletico-lanus,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,quilmes-cricket-club,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,club-atletico-huracan,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,estudiantes-la-plata,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,club-atletico-atlanta,argentinos-juniors,4,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,platense,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,racing-club-avellaneda,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-26,ferro-carril-oeste,club-atletico-tigre,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-30,boca-juniors,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-05-30,argentinos-juniors,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Platense
+1935-06-02,san-lorenzo-de-almagro,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-02,club-atletico-atlanta,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-02,velez-sarsfield,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-02,club-atletico-independiente,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-02,gimnasia-y-esgrima-la-plata,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-02,club-atletico-tigre,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-06-02,talleres-remedios-de-escalada,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,racing-club-avellaneda,argentinos-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,estudiantes-la-plata,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,platense,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,chacarita-juniors,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,club-atletico-lanus,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,river-plate-buenos-aires,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,club-atletico-huracan,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-09,ferro-carril-oeste,boca-juniors,4,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,club-atletico-independiente,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,talleres-remedios-de-escalada,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,velez-sarsfield,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,san-lorenzo-de-almagro,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,argentinos-juniors,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,club-atletico-atlanta,club-atletico-lanus,2,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,river-plate-buenos-aires,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-16,boca-juniors,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,platense,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,racing-club-avellaneda,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,quilmes-cricket-club,club-atletico-atlanta,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,club-atletico-tigre,talleres-remedios-de-escalada,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-06-23,ferro-carril-oeste,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,chacarita-juniors,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,club-atletico-lanus,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,club-atletico-huracan,gimnasia-y-esgrima-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-23,estudiantes-la-plata,san-lorenzo-de-almagro,4,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,boca-juniors,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,racing-club-avellaneda,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,argentinos-juniors,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,talleres-remedios-de-escalada,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,gimnasia-y-esgrima-la-plata,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,river-plate-buenos-aires,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,club-atletico-atlanta,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,san-lorenzo-de-almagro,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-06-30,velez-sarsfield,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,club-atletico-independiente,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,club-atletico-tigre,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-07-21,chacarita-juniors,san-lorenzo-de-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,platense,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,ferro-carril-oeste,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,club-atletico-huracan,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,club-atletico-lanus,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-21,quilmes-cricket-club,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,club-atletico-atlanta,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,river-plate-buenos-aires,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,racing-club-avellaneda,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,argentinos-juniors,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,quilmes-cricket-club,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,gimnasia-y-esgrima-la-plata,chacarita-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,velez-sarsfield,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,talleres-remedios-de-escalada,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-07-28,san-lorenzo-de-almagro,club-atletico-independiente,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,velez-sarsfield,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,gimnasia-y-esgrima-la-plata,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,club-atletico-atlanta,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,river-plate-buenos-aires,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,quilmes-cricket-club,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,argentinos-juniors,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,san-lorenzo-de-almagro,talleres-remedios-de-escalada,4,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,racing-club-avellaneda,estudiantes-la-plata,2,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-04,club-atletico-lanus,club-atletico-huracan,0,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,club-atletico-huracan,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,ferro-carril-oeste,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,estudiantes-la-plata,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,platense,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,chacarita-juniors,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,club-atletico-tigre,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-08-11,club-atletico-independiente,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,boca-juniors,san-lorenzo-de-almagro,4,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-11,talleres-remedios-de-escalada,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,club-atletico-huracan,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,club-atletico-lanus,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,river-plate-buenos-aires,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,quilmes-cricket-club,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Boca Juniors
+1935-08-18,racing-club-avellaneda,chacarita-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,argentinos-juniors,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,velez-sarsfield,talleres-remedios-de-escalada,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-18,club-atletico-atlanta,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,boca-juniors,gimnasia-y-esgrima-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,san-lorenzo-de-almagro,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Huracan
+1935-08-25,chacarita-juniors,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,platense,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-08-25,ferro-carril-oeste,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,club-atletico-tigre,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-08-25,estudiantes-la-plata,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,talleres-remedios-de-escalada,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-08-25,club-atletico-independiente,argentinos-juniors,6,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,river-plate-buenos-aires,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,gimnasia-y-esgrima-la-plata,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,club-atletico-huracan,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,racing-club-avellaneda,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,argentinos-juniors,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,club-atletico-atlanta,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Chacarita Juniors
+1935-09-01,quilmes-cricket-club,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Platense
+1935-09-01,ferro-carril-oeste,estudiantes-la-plata,5,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-01,club-atletico-lanus,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,club-atletico-independiente,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,estudiantes-la-plata,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,platense,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,club-atletico-tigre,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-09-08,talleres-remedios-de-escalada,ferro-carril-oeste,3,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,chacarita-juniors,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,san-lorenzo-de-almagro,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-08,boca-juniors,club-atletico-atlanta,8,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,racing-club-avellaneda,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,river-plate-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,estudiantes-la-plata,platense,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,ferro-carril-oeste,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,club-atletico-lanus,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at San Lorenzo
+1935-09-15,quilmes-cricket-club,boca-juniors,0,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,argentinos-juniors,talleres-remedios-de-escalada,4,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-15,club-atletico-huracan,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,boca-juniors,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,san-lorenzo-de-almagro,river-plate-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,club-atletico-tigre,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-09-22,talleres-remedios-de-escalada,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-09-22,chacarita-juniors,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,club-atletico-independiente,quilmes-cricket-club,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,velez-sarsfield,club-atletico-atlanta,6,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,platense,ferro-carril-oeste,3,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-09-22,gimnasia-y-esgrima-la-plata,argentinos-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,quilmes-cricket-club,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,club-atletico-huracan,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,ferro-carril-oeste,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-10-06,club-atletico-lanus,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,estudiantes-la-plata,club-atletico-tigre,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,club-atletico-atlanta,talleres-remedios-de-escalada,3,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,platense,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-06,river-plate-buenos-aires,argentinos-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+,argentinos-juniors,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,talleres-remedios-de-escalada,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27);at River Plate
+,velez-sarsfield,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,club-atletico-independiente,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,san-lorenzo-de-almagro,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,boca-juniors,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,club-atletico-tigre,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27);at Platense
+,chacarita-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,6,4,,SRC:https://www.rsssf.org/tablesa/arg35.html;date not printed (round 27)
+1935-10-20,ferro-carril-oeste,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,quilmes-cricket-club,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,platense,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,river-plate-buenos-aires,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,racing-club-avellaneda,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,club-atletico-lanus,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,club-atletico-huracan,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,chacarita-juniors,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-20,estudiantes-la-plata,boca-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,talleres-remedios-de-escalada,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,boca-juniors,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,san-lorenzo-de-almagro,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Ferro Carril Oeste
+1935-10-27,velez-sarsfield,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,club-atletico-atlanta,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,argentinos-juniors,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-10-27,club-atletico-tigre,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-10-27,club-atletico-independiente,estudiantes-la-plata,5,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-10,quilmes-cricket-club,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-10,racing-club-avellaneda,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-10,club-atletico-lanus,club-atletico-atlanta,8,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-10,estudiantes-la-plata,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-24,chacarita-juniors,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-24,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-24,club-atletico-tigre,club-atletico-independiente,3,9,,SRC:https://www.rsssf.org/tablesa/arg35.html;at River Plate
+1935-11-24,platense,san-lorenzo-de-almagro,2,6,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-11-24,club-atletico-huracan,argentinos-juniors,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,san-lorenzo-de-almagro,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Chacarita Juniors
+1935-12-01,gimnasia-y-esgrima-la-plata,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,argentinos-juniors,club-atletico-lanus,2,3,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,club-atletico-atlanta,quilmes-cricket-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Huracan
+1935-12-01,club-atletico-independiente,chacarita-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,boca-juniors,platense,6,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,river-plate-buenos-aires,racing-club-avellaneda,5,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Ferro Carril Oeste
+1935-12-01,talleres-remedios-de-escalada,club-atletico-tigre,5,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-01,velez-sarsfield,ferro-carril-oeste,7,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,ferro-carril-oeste,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,chacarita-juniors,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,club-atletico-lanus,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,club-atletico-independiente,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,estudiantes-la-plata,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,club-atletico-huracan,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,platense,gimnasia-y-esgrima-la-plata,8,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-08,club-atletico-tigre,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Argentinos Juniors
+1935-12-08,quilmes-cricket-club,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-15,san-lorenzo-de-almagro,chacarita-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-15,racing-club-avellaneda,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-15,river-plate-buenos-aires,club-atletico-lanus,4,2,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Ferro Carril Oeste
+1935-12-17,velez-sarsfield,platense,4,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-18,boca-juniors,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg35.html;Boca Juniors won the championship in this round (printed note)
+1935-12-19,talleres-remedios-de-escalada,club-atletico-independiente,2,6,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-24,argentinos-juniors,ferro-carril-oeste,6,4,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-29,club-atletico-atlanta,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-29,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-21,club-atletico-tigre,velez-sarsfield,2,5,,SRC:https://www.rsssf.org/tablesa/arg35.html;at Chacarita Juniors
+1935-12-22,club-atletico-independiente,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,ferro-carril-oeste,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,club-atletico-huracan,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,platense,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,club-atletico-lanus,quilmes-cricket-club,9,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,estudiantes-la-plata,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,chacarita-juniors,gimnasia-y-esgrima-la-plata,5,0,,SRC:https://www.rsssf.org/tablesa/arg35.html
+1935-12-22,boca-juniors,talleres-remedios-de-escalada,4,1,,SRC:https://www.rsssf.org/tablesa/arg35.html

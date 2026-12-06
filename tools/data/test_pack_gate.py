@@ -381,3 +381,34 @@ def test_foreign_squad_clubs_without_a_competition_are_out_of_scope(tmp_path):
 def test_history_only_is_an_allowed_season_field():
     import validate
     assert validate.SPECS["season"]["historyOnly"] == ("bool", False)
+
+
+def test_points_systems():
+    """Peru printed 3-2-1 points; a "lost N point" note is a sourced deduction (R-852 editions)."""
+    import pack_ready
+    a = dict(club_id="a", played="2", won="1", drawn="1", lost="0", gf="3", ga="1", points="5", note="")
+    b = dict(club_id="b", played="2", won="0", drawn="1", lost="1", gf="1", ga="3", points="3", note="")
+    assert pack_ready.table_problems([a, b], "peruvian-primera-division") == []
+    assert pack_ready.table_problems([a, b]) != []
+    c = dict(b, points="0", note="printed: lost 1 point for a walkover")
+    assert pack_ready.table_problems([dict(a, points="3"), c]) == []
+
+
+def test_noted_deduction_in_results_comparison():
+    """A table row whose note prints a deduction may show fewer points than its results give (Argentina 1941)."""
+    import pack_ready
+    from pathlib import Path
+    import tempfile, csv
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d)
+        (root / "staging").mkdir()
+        with open(root / "results_1941_argentina.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f); w.writerow(["season", "date", "home_id", "home_goals", "away_goals", "away_id", "note"])
+            w.writerow(["1941", "", "a", "2", "0", "b", ""]); w.writerow(["1941", "", "b", "1", "0", "a", ""])
+        with open(root / "league_table_1941_argentina.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["season", "pos", "club_id", "played", "won", "drawn", "lost", "gf", "ga", "points", "note", "source"])
+            w.writerow(["1941", "1", "a", "2", "1", "0", "1", "2", "1", "2", "", ""])
+            w.writerow(["1941", "2", "b", "2", "1", "0", "1", "1", "2", "0", "2 points deducted for bribery", ""])
+        out = pack_ready.division_report(root, "1941", "_argentina", "argentine-primera-division", {})
+        assert out["mismatches"] == []

@@ -2982,6 +2982,2863 @@
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
   {
+   "person": "alec-boggie-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8,
+   "confidence": 0.8,
+   "R": 0.7444,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.44,
+    "longShots": 16.44,
+    "heading": 16.44,
+    "acceleration": 16.44,
+    "positioning": 16.44
+   },
+   "otherCentre": 12.94,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.8222
+   },
+   "evidence": [
+    "R-702:alec-boggie-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-milarvie-1864",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4,
+   "confidence": 0.8,
+   "R": 0.4244,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.24,
+    "longShots": 13.24,
+    "heading": 13.24,
+    "acceleration": 13.24,
+    "positioning": 13.24
+   },
+   "otherCentre": 9.74,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7111,
+    "O": 0.3333
+   },
+   "evidence": [
+    "R-702:bob-milarvie-1864:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "danny-whittle-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5556,
+   "confidence": 0.8,
+   "R": 0.5144,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.14,
+    "stamina": 14.14,
+    "tackling": 14.14,
+    "teamwork": 14.14,
+    "endurance": 14.14
+   },
+   "otherCentre": 10.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.6667
+   },
+   "evidence": [
+    "R-702:danny-whittle-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-robson-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4444,
+   "confidence": 0.8,
+   "R": 0.4256,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.26,
+    "stamina": 11.76,
+    "tackling": 13.26,
+    "teamwork": 11.76,
+    "endurance": 11.76
+   },
+   "otherCentre": 9.76,
+   "draw": 2,
+   "roles": [],
+   "age": 18,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:david-robson-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-middleton-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0,
+   "confidence": 0.16,
+   "R": 0.294,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.94,
+    "stamina": 11.94,
+    "tackling": 11.94,
+    "teamwork": 11.94,
+    "endurance": 11.94
+   },
+   "otherCentre": 8.44,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:harry-middleton-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-morris-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8889,
+   "confidence": 0.8,
+   "R": 0.8156,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.16,
+    "longShots": 17.16,
+    "heading": 17.16,
+    "acceleration": 17.16,
+    "positioning": 17.16
+   },
+   "otherCentre": 13.66,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9333,
+    "O": 0.7889
+   },
+   "evidence": [
+    "R-702:hugh-morris-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-milne-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6,
+   "confidence": 0.8,
+   "R": 0.5844,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.84,
+    "longShots": 14.84,
+    "heading": 14.84,
+    "acceleration": 14.84,
+    "positioning": 14.84
+   },
+   "otherCentre": 11.34,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.5556
+   },
+   "evidence": [
+    "R-702:john-milne-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-robinson-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0778,
+   "confidence": 0.08,
+   "R": 0.4867,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.87,
+    "longShots": 13.87,
+    "heading": 13.87,
+    "acceleration": 13.87,
+    "positioning": 13.87
+   },
+   "otherCentre": 10.37,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:robert-robinson-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-douglas-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.8571,
+   "confidence": 0.8,
+   "R": 0.7557,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 16.56,
+    "areaControl": 16.56,
+    "handToHand": 16.56,
+    "areaPositioning": 16.56,
+    "concentration": 16.56
+   },
+   "otherCentre": 13.06,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8571,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:william-douglas-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-hopkins-1865",
+   "season": "1891-92",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2222,
+   "confidence": 0.4,
+   "R": 0.2989,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.99,
+    "stamina": 11.99,
+    "tackling": 11.99,
+    "teamwork": 11.99,
+    "endurance": 11.99
+   },
+   "otherCentre": 8.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2222,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:william-hopkins-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alec-stewart-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2444,
+   "confidence": 0.8,
+   "R": 0.2661,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.66,
+    "longShots": 11.66,
+    "heading": 11.66,
+    "acceleration": 11.66,
+    "positioning": 11.66
+   },
+   "otherCentre": 8.16,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5444,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:alec-stewart-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alexander-mclardie-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8222,
+   "confidence": 0.8,
+   "R": 0.7283,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.28,
+    "longShots": 16.28,
+    "heading": 16.28,
+    "acceleration": 16.28,
+    "positioning": 16.28
+   },
+   "otherCentre": 12.78,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7667,
+    "O": 0.7222
+   },
+   "evidence": [
+    "R-702:alexander-mclardie-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-mcfettridge-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4615,
+   "confidence": 0.8,
+   "R": 0.4367,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.37,
+    "stamina": 13.37,
+    "tackling": 13.37,
+    "teamwork": 13.37,
+    "endurance": 13.37
+   },
+   "otherCentre": 9.87,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6154,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:bill-mcfettridge-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-bowes-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6222,
+   "confidence": 0.8,
+   "R": 0.5683,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.68,
+    "longShots": 14.68,
+    "heading": 14.68,
+    "acceleration": 14.68,
+    "positioning": 14.68
+   },
+   "otherCentre": 11.18,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7667,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:billy-bowes-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "daniel-spiers-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2308,
+   "confidence": 0.48,
+   "R": 0.2861,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.86,
+    "stamina": 11.86,
+    "tackling": 11.86,
+    "teamwork": 11.86,
+    "endurance": 11.86
+   },
+   "otherCentre": 8.36,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2308,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:daniel-spiers-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hugh-galbraith-1866",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4889,
+   "confidence": 0.4,
+   "R": 0.4072,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.07,
+    "longShots": 13.07,
+    "heading": 13.07,
+    "acceleration": 13.07,
+    "positioning": 13.07
+   },
+   "otherCentre": 9.57,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.6778
+   },
+   "evidence": [
+    "R-702:hugh-galbraith-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-hillman-1871",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5714,
+   "confidence": 0.8,
+   "R": 0.5271,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.27,
+    "areaControl": 14.27,
+    "handToHand": 14.27,
+    "areaPositioning": 14.27,
+    "concentration": 13.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5714,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:jack-hillman-1871:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-keenan-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3077,
+   "confidence": 0.8,
+   "R": 0.3136,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.14,
+    "stamina": 12.14,
+    "tackling": 12.14,
+    "teamwork": 12.14,
+    "endurance": 12.14
+   },
+   "otherCentre": 8.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3077,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:jack-keenan-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-matthew-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6923,
+   "confidence": 0.8,
+   "R": 0.6213,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.21,
+    "stamina": 15.21,
+    "tackling": 15.21,
+    "teamwork": 15.21,
+    "endurance": 15.21
+   },
+   "otherCentre": 11.71,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5385,
+    "O": 0.8462
+   },
+   "evidence": [
+    "R-702:james-matthew-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-hill-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4667,
+   "confidence": 0.8,
+   "R": 0.4439,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.44,
+    "longShots": 13.44,
+    "heading": 13.44,
+    "acceleration": 13.44,
+    "positioning": 13.44
+   },
+   "otherCentre": 9.94,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6889,
+    "O": 0.4667
+   },
+   "evidence": [
+    "R-702:jimmy-hill-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jock-espie-1868",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3333,
+   "confidence": 0.8,
+   "R": 0.3372,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.37,
+    "longShots": 12.37,
+    "heading": 12.37,
+    "acceleration": 12.37,
+    "positioning": 12.37
+   },
+   "otherCentre": 8.87,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4222,
+    "O": 0.4
+   },
+   "evidence": [
+    "R-702:jock-espie-1868:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-walker-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4444,
+   "confidence": 0.8,
+   "R": 0.4293,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.29,
+    "marking": 13.29,
+    "positioning": 13.29,
+    "strength": 13.29,
+    "heading": 13.29
+   },
+   "otherCentre": 9.79,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:john-walker-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-haresnape-1866",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6444,
+   "confidence": 0.08,
+   "R": 0.3761,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.76,
+    "longShots": 12.76,
+    "heading": 12.76,
+    "acceleration": 12.76,
+    "positioning": 12.76
+   },
+   "otherCentre": 9.26,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0222,
+    "O": 0.9556
+   },
+   "evidence": [
+    "R-702:robert-haresnape-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sandy-lang-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.8889,
+   "confidence": 0.8,
+   "R": 0.7848,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.85,
+    "marking": 16.85,
+    "positioning": 16.85,
+    "strength": 16.85,
+    "heading": 16.85
+   },
+   "otherCentre": 13.35,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8889,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:sandy-lang-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-nicol-1870",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9556,
+   "confidence": 0.8,
+   "R": 0.835,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 16.85,
+    "longShots": 17.35,
+    "heading": 17.35,
+    "acceleration": 16.85,
+    "positioning": 16.35
+   },
+   "otherCentre": 13.85,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 0.9111
+   },
+   "evidence": [
+    "R-702:tom-nicol-1870:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-place-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2667,
+   "confidence": 0.64,
+   "R": 0.2977,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.98,
+    "longShots": 11.98,
+    "heading": 11.98,
+    "acceleration": 11.98,
+    "positioning": 11.98
+   },
+   "otherCentre": 8.48,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.3778,
+    "O": 0.3111
+   },
+   "evidence": [
+    "R-702:walter-place-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-graham-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3111,
+   "confidence": 0.8,
+   "R": 0.3194,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.19,
+    "longShots": 12.19,
+    "heading": 12.19,
+    "acceleration": 12.19,
+    "positioning": 12.19
+   },
+   "otherCentre": 8.69,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5444,
+    "O": 0.2889
+   },
+   "evidence": [
+    "R-702:william-graham-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-jeffrey-1865",
+   "season": "1891-92",
+   "club": "burnley",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2222,
+   "confidence": 0.56,
+   "R": 0.2866,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.87,
+    "marking": 11.87,
+    "positioning": 11.87,
+    "strength": 11.87,
+    "heading": 11.87
+   },
+   "otherCentre": 8.37,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.2222,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:william-jeffrey-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-millard-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4222,
+   "confidence": 0.32,
+   "R": 0.5076,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.08,
+    "longShots": 14.08,
+    "heading": 14.08,
+    "acceleration": 14.08,
+    "positioning": 14.08
+   },
+   "otherCentre": 10.58,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.3111,
+    "O": 0.6111
+   },
+   "evidence": [
+    "R-702:arthur-millard-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-taylor-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.3333,
+   "confidence": 0.8,
+   "R": 0.3774,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.77,
+    "marking": 12.77,
+    "positioning": 12.77,
+    "strength": 12.77,
+    "heading": 12.77
+   },
+   "otherCentre": 9.27,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:bill-taylor-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-ollis-1871",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8462,
+   "confidence": 0.8,
+   "R": 0.8315,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.32,
+    "stamina": 16.82,
+    "tackling": 17.32,
+    "teamwork": 16.32,
+    "endurance": 16.82
+   },
+   "otherCentre": 13.82,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9615,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:billy-ollis-1871:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-pratt-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0778,
+   "confidence": 0.08,
+   "R": 0.5102,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.1,
+    "longShots": 14.1,
+    "heading": 14.1,
+    "acceleration": 14.1,
+    "positioning": 14.1
+   },
+   "otherCentre": 10.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:billy-pratt-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-walton-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7333,
+   "confidence": 0.8,
+   "R": 0.6962,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.46,
+    "longShots": 15.96,
+    "heading": 15.96,
+    "acceleration": 15.46,
+    "positioning": 14.96
+   },
+   "otherCentre": 12.46,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6444,
+    "O": 0.6778
+   },
+   "evidence": [
+    "R-702:billy-walton-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "caesar-jenkyns-1866",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9231,
+   "confidence": 0.8,
+   "R": 0.8931,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.93,
+    "stamina": 17.93,
+    "tackling": 17.93,
+    "teamwork": 17.93,
+    "endurance": 17.93
+   },
+   "otherCentre": 14.43,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7692,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:caesar-jenkyns-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-simms-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.322,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.22,
+    "areaControl": 12.22,
+    "handToHand": 12.22,
+    "areaPositioning": 12.22,
+    "concentration": 12.22
+   },
+   "otherCentre": 8.72,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:charlie-simms-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "chris-charsley-1864",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2857,
+   "confidence": 0.8,
+   "R": 0.2986,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 11.99,
+    "areaControl": 11.99,
+    "handToHand": 11.99,
+    "areaPositioning": 11.99,
+    "concentration": 11.99
+   },
+   "otherCentre": 8.49,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2857,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:chris-charsley-1864:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edward-burton-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0778,
+   "confidence": 0.08,
+   "R": 0.5102,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.1,
+    "longShots": 14.1,
+    "heading": 14.1,
+    "acceleration": 14.1,
+    "positioning": 14.1
+   },
+   "otherCentre": 10.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:edward-burton-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-allen-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2222,
+   "confidence": 0.24,
+   "R": 0.4696,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.7,
+    "longShots": 13.7,
+    "heading": 13.7,
+    "acceleration": 13.7,
+    "positioning": 13.7
+   },
+   "otherCentre": 10.2,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2778,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:fred-allen-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-speller-1863",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9107,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 18.11,
+    "marking": 18.11,
+    "positioning": 18.11,
+    "strength": 18.11,
+    "heading": 18.11
+   },
+   "otherCentre": 14.61,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:fred-speller-1863:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-wheldon-1869",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9096,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.6,
+    "longShots": 18.1,
+    "heading": 18.1,
+    "acceleration": 17.6,
+    "positioning": 17.1
+   },
+   "otherCentre": 14.6,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9889,
+    "O": 0.9333
+   },
+   "evidence": [
+    "R-702:fred-wheldon-1869:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frederick-wilkes-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3778,
+   "confidence": 0.4,
+   "R": 0.4798,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.8,
+    "longShots": 13.8,
+    "heading": 13.8,
+    "acceleration": 13.8,
+    "positioning": 13.8
+   },
+   "otherCentre": 10.3,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.3556,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:frederick-wilkes-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-hollis-1869",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.4286,
+   "confidence": 0.8,
+   "R": 0.4129,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.13,
+    "areaControl": 13.13,
+    "handToHand": 13.13,
+    "areaPositioning": 13.13,
+    "concentration": 13.13
+   },
+   "otherCentre": 9.63,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4286,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:george-hollis-1869:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-short-1866",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0778,
+   "confidence": 0.08,
+   "R": 0.5102,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.1,
+    "longShots": 14.1,
+    "heading": 14.1,
+    "acceleration": 14.1,
+    "positioning": 14.1
+   },
+   "otherCentre": 10.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:george-short-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-morris-1866",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2889,
+   "confidence": 0.8,
+   "R": 0.3407,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.41,
+    "longShots": 12.41,
+    "heading": 12.41,
+    "acceleration": 12.41,
+    "positioning": 12.41
+   },
+   "otherCentre": 8.91,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4667,
+    "O": 0.2667
+   },
+   "evidence": [
+    "R-702:harry-morris-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-hallam-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9111,
+   "confidence": 0.8,
+   "R": 0.8384,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.38,
+    "longShots": 17.38,
+    "heading": 17.38,
+    "acceleration": 17.38,
+    "positioning": 17.38
+   },
+   "otherCentre": 13.88,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9889,
+    "O": 0.7889
+   },
+   "evidence": [
+    "R-702:jack-hallam-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "len-curryer-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1556,
+   "confidence": 0.16,
+   "R": 0.485,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.85,
+    "longShots": 13.85,
+    "heading": 13.85,
+    "acceleration": 13.85,
+    "positioning": 13.85
+   },
+   "otherCentre": 10.35,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.2,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:len-curryer-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-devey-1871",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9546,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.55,
+    "stamina": 18.05,
+    "tackling": 18.55,
+    "teamwork": 17.55,
+    "endurance": 18.05
+   },
+   "otherCentre": 15.05,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9615,
+    "O": 0.7692
+   },
+   "evidence": [
+    "R-702:ted-devey-1871:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-bayley-1868",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7778,
+   "confidence": 0.8,
+   "R": 0.733,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.33,
+    "marking": 16.33,
+    "positioning": 16.33,
+    "strength": 16.33,
+    "heading": 16.33
+   },
+   "otherCentre": 12.83,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7778,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:tom-bayley-1868:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-hands-1870",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5556,
+   "confidence": 0.8,
+   "R": 0.554,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.04,
+    "longShots": 14.54,
+    "heading": 14.54,
+    "acceleration": 14.04,
+    "positioning": 13.54
+   },
+   "otherCentre": 11.04,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 0.4222
+   },
+   "evidence": [
+    "R-702:tommy-hands-1870:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "w-kendrick-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1538,
+   "confidence": 0.08,
+   "R": 0.7235,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.24,
+    "stamina": 16.24,
+    "tackling": 16.24,
+    "teamwork": 16.24,
+    "endurance": 16.24
+   },
+   "otherCentre": 12.74,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1538,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:w-kendrick-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-brown-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7111,
+   "confidence": 0.24,
+   "R": 0.587,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.87,
+    "longShots": 14.87,
+    "heading": 14.87,
+    "acceleration": 14.87,
+    "positioning": 14.87
+   },
+   "otherCentre": 11.37,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2778,
+    "O": 0.8778
+   },
+   "evidence": [
+    "R-702:walter-brown-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "wilbert-harrison-1865",
+   "season": "1891-92",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7667,
+   "confidence": 0.08,
+   "R": 0.5653,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.65,
+    "longShots": 14.65,
+    "heading": 14.65,
+    "acceleration": 14.65,
+    "positioning": 14.65
+   },
+   "otherCentre": 11.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.1111,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:wilbert-harrison-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-underwood-1869",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6111,
+   "confidence": 0.8,
+   "R": 0.5589,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.59,
+    "marking": 14.59,
+    "positioning": 14.59,
+    "strength": 14.59,
+    "heading": 14.59
+   },
+   "otherCentre": 11.09,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:alf-underwood-1869:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-rowley-1863",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7143,
+   "confidence": 0.8,
+   "R": 0.6414,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.41,
+    "areaControl": 15.41,
+    "handToHand": 15.41,
+    "areaPositioning": 15.41,
+    "concentration": 15.41
+   },
+   "otherCentre": 11.91,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7143,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:bill-rowley-1863:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-draycott-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0385,
+   "confidence": 0.08,
+   "R": 0.3958,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.96,
+    "stamina": 12.96,
+    "tackling": 12.96,
+    "teamwork": 12.96,
+    "endurance": 12.96
+   },
+   "otherCentre": 9.46,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0385,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:billy-draycott-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-dunn-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4444,
+   "confidence": 0.8,
+   "R": 0.4417,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.42,
+    "longShots": 13.42,
+    "heading": 13.42,
+    "acceleration": 13.42,
+    "positioning": 13.42
+   },
+   "otherCentre": 9.92,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8,
+    "O": 0.3556
+   },
+   "evidence": [
+    "R-702:billy-dunn-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-forrester-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0111,
+   "confidence": 0.08,
+   "R": 0.3974,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.97,
+    "longShots": 12.97,
+    "heading": 12.97,
+    "acceleration": 12.97,
+    "positioning": 12.97
+   },
+   "otherCentre": 9.47,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0222,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:billy-forrester-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-fraser-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1889,
+   "confidence": 0.24,
+   "R": 0.3729,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.73,
+    "longShots": 12.73,
+    "heading": 12.73,
+    "acceleration": 12.73,
+    "positioning": 12.73
+   },
+   "otherCentre": 9.23,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2333,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:billy-fraser-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-smith-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0385,
+   "confidence": 0.08,
+   "R": 0.3958,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.96,
+    "stamina": 12.96,
+    "tackling": 12.96,
+    "teamwork": 12.96,
+    "endurance": 12.96
+   },
+   "otherCentre": 9.46,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0385,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:bobby-smith-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "davy-brodie-1863",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7692,
+   "confidence": 0.8,
+   "R": 0.7008,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.01,
+    "stamina": 16.01,
+    "tackling": 16.01,
+    "teamwork": 16.01,
+    "endurance": 16.01
+   },
+   "otherCentre": 12.51,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6923,
+    "O": 0.6923
+   },
+   "evidence": [
+    "R-702:davy-brodie-1863:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "davy-christie-1867",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6154,
+   "confidence": 0.8,
+   "R": 0.5777,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.78,
+    "stamina": 14.78,
+    "tackling": 14.78,
+    "teamwork": 14.78,
+    "endurance": 14.78
+   },
+   "otherCentre": 11.28,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8462,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:davy-christie-1867:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-bateman-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1111,
+   "confidence": 0.4,
+   "R": 0.2544,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.54,
+    "marking": 11.54,
+    "positioning": 11.54,
+    "strength": 11.54,
+    "heading": 11.54
+   },
+   "otherCentre": 8.04,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:george-bateman-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hughie-clifford-1873",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5385,
+   "confidence": 0.8,
+   "R": 0.5162,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.16,
+    "stamina": 12.66,
+    "tackling": 14.16,
+    "teamwork": 12.66,
+    "endurance": 12.66
+   },
+   "otherCentre": 10.66,
+   "draw": 2,
+   "roles": [],
+   "age": 18,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3846,
+    "O": 0.9231
+   },
+   "evidence": [
+    "R-702:hughie-clifford-1873:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ike-brookes-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.1429,
+   "confidence": 0.16,
+   "R": 0.3169,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.17,
+    "areaControl": 12.17,
+    "handToHand": 12.17,
+    "areaPositioning": 12.17,
+    "concentration": 12.67
+   },
+   "otherCentre": 8.67,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1429,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:ike-brookes-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-proctor-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3846,
+   "confidence": 0.8,
+   "R": 0.3931,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.93,
+    "stamina": 12.93,
+    "tackling": 12.93,
+    "teamwork": 12.93,
+    "endurance": 12.93
+   },
+   "otherCentre": 9.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4615,
+    "O": 0.3077
+   },
+   "evidence": [
+    "R-702:jack-proctor-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jesse-stanley-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0,
+   "confidence": 0.24,
+   "R": 0.266,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.66,
+    "marking": 11.66,
+    "positioning": 11.66,
+    "strength": 11.66,
+    "heading": 11.66
+   },
+   "otherCentre": 8.16,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:jesse-stanley-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-schofield-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8444,
+   "confidence": 0.8,
+   "R": 0.7617,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.12,
+    "longShots": 16.62,
+    "heading": 16.62,
+    "acceleration": 16.12,
+    "positioning": 15.62
+   },
+   "otherCentre": 13.12,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5778,
+    "O": 0.8444
+   },
+   "evidence": [
+    "R-702:joe-schofield-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-cameron-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6667,
+   "confidence": 0.72,
+   "R": 0.6007,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.01,
+    "longShots": 15.01,
+    "heading": 15.01,
+    "acceleration": 15.01,
+    "positioning": 15.01
+   },
+   "otherCentre": 11.51,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.4,
+    "O": 0.7556
+   },
+   "evidence": [
+    "R-702:john-cameron-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-tunnicliffe-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1889,
+   "confidence": 0.24,
+   "R": 0.3729,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.73,
+    "longShots": 12.73,
+    "heading": 12.73,
+    "acceleration": 12.73,
+    "positioning": 12.73
+   },
+   "otherCentre": 9.23,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2333,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:john-tunnicliffe-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "lewis-ballham-1864",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5556,
+   "confidence": 0.8,
+   "R": 0.5306,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.31,
+    "longShots": 14.31,
+    "heading": 14.31,
+    "acceleration": 14.31,
+    "positioning": 14.31
+   },
+   "otherCentre": 10.81,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.5556
+   },
+   "evidence": [
+    "R-702:lewis-ballham-1864:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-evans-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5111,
+   "confidence": 0.8,
+   "R": 0.4951,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.95,
+    "longShots": 13.95,
+    "heading": 13.95,
+    "acceleration": 13.95,
+    "positioning": 13.95
+   },
+   "otherCentre": 10.45,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5111,
+    "O": 0.6111
+   },
+   "evidence": [
+    "R-702:ted-evans-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-arthern-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0111,
+   "confidence": 0.08,
+   "R": 0.3974,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.97,
+    "longShots": 12.97,
+    "heading": 12.97,
+    "acceleration": 12.97,
+    "positioning": 12.97
+   },
+   "otherCentre": 9.47,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0222,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:tommy-arthern-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-clare-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6111,
+   "confidence": 0.8,
+   "R": 0.5589,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.59,
+    "marking": 14.59,
+    "positioning": 14.59,
+    "strength": 14.59,
+    "heading": 14.59
+   },
+   "otherCentre": 11.09,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:tommy-clare-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "willie-naughton-1870",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3556,
+   "confidence": 0.8,
+   "R": 0.3706,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.21,
+    "longShots": 12.71,
+    "heading": 12.71,
+    "acceleration": 12.21,
+    "positioning": 11.71
+   },
+   "otherCentre": 9.21,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4889,
+    "O": 0.3778
+   },
+   "evidence": [
+    "R-702:willie-naughton-1870:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "wilmot-turner-1865",
+   "season": "1891-92",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6889,
+   "confidence": 0.8,
+   "R": 0.6373,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.37,
+    "longShots": 15.37,
+    "heading": 15.37,
+    "acceleration": 15.37,
+    "positioning": 15.37
+   },
+   "otherCentre": 11.87,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9556,
+    "O": 0.4444
+   },
+   "evidence": [
+    "R-702:wilmot-turner-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-hannah-1867",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5556,
+   "confidence": 0.8,
+   "R": 0.5784,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.78,
+    "longShots": 14.78,
+    "heading": 14.78,
+    "acceleration": 14.78,
+    "positioning": 14.78
+   },
+   "otherCentre": 11.28,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.5556
+   },
+   "evidence": [
+    "R-702:david-hannah-1867:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "donald-gow-1868",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3333,
+   "confidence": 0.8,
+   "R": 0.3833,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.83,
+    "stamina": 12.83,
+    "tackling": 12.83,
+    "teamwork": 12.83,
+    "endurance": 12.83
+   },
+   "otherCentre": 9.33,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:donald-gow-1868:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "hughie-wilson-1869",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7667,
+   "confidence": 0.8,
+   "R": 0.7473,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.47,
+    "longShots": 16.47,
+    "heading": 16.47,
+    "acceleration": 16.47,
+    "positioning": 16.47
+   },
+   "otherCentre": 12.97,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7333,
+    "O": 0.6444
+   },
+   "evidence": [
+    "R-702:hughie-wilson-1869:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-logan-1865",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1333,
+   "confidence": 0.16,
+   "R": 0.5841,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.34,
+    "longShots": 14.84,
+    "heading": 14.84,
+    "acceleration": 14.34,
+    "positioning": 13.84
+   },
+   "otherCentre": 11.34,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1778,
+    "O": 0.1222
+   },
+   "evidence": [
+    "R-702:james-logan-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-hannah-1868",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8889,
+   "confidence": 0.8,
+   "R": 0.8278,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.28,
+    "stamina": 17.28,
+    "tackling": 17.28,
+    "teamwork": 17.28,
+    "endurance": 17.28
+   },
+   "otherCentre": 13.78,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7778,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:jimmy-hannah-1868:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-millar-1871",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9333,
+   "confidence": 0.8,
+   "R": 0.8807,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.31,
+    "longShots": 17.81,
+    "heading": 17.81,
+    "acceleration": 17.31,
+    "positioning": 16.81
+   },
+   "otherCentre": 14.31,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8444,
+    "O": 0.8778
+   },
+   "evidence": [
+    "R-702:jimmy-millar-1871:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-auld-1862",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.9167,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 18.17,
+    "stamina": 17.17,
+    "tackling": 18.17,
+    "teamwork": 18.67,
+    "endurance": 17.17
+   },
+   "otherCentre": 14.67,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8889,
+    "O": 0.8889
+   },
+   "evidence": [
+    "R-702:john-auld-1862:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-campbell-1869",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9778,
+   "confidence": 0.8,
+   "R": 0.9162,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 18.16,
+    "longShots": 18.16,
+    "heading": 18.16,
+    "acceleration": 18.16,
+    "positioning": 18.16
+   },
+   "otherCentre": 14.66,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9,
+    "O": 0.9778
+   },
+   "evidence": [
+    "R-702:john-campbell-1869:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-oliver-1865",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1111,
+   "confidence": 0.24,
+   "R": 0.47,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.7,
+    "stamina": 13.7,
+    "tackling": 13.7,
+    "teamwork": 13.7,
+    "endurance": 13.7
+   },
+   "otherCentre": 10.2,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:john-oliver-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-scott-1865",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8667,
+   "confidence": 0.8,
+   "R": 0.8273,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.27,
+    "longShots": 17.27,
+    "heading": 17.27,
+    "acceleration": 17.27,
+    "positioning": 17.27
+   },
+   "otherCentre": 13.77,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9,
+    "O": 0.7222
+   },
+   "evidence": [
+    "R-702:john-scott-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ned-doig-1866",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.87,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.7,
+    "areaControl": 17.7,
+    "handToHand": 17.7,
+    "areaPositioning": 17.7,
+    "concentration": 17.7
+   },
+   "otherCentre": 14.2,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:ned-doig-1866:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-porteous-1865",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7778,
+   "confidence": 0.8,
+   "R": 0.7389,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.39,
+    "stamina": 16.39,
+    "tackling": 16.39,
+    "teamwork": 16.39,
+    "endurance": 16.39
+   },
+   "otherCentre": 12.89,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:tom-porteous-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "will-gibson-1865",
+   "season": "1891-92",
+   "club": "sunderland",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6667,
+   "confidence": 0.8,
+   "R": 0.65,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.5,
+    "stamina": 15.5,
+    "tackling": 15.5,
+    "teamwork": 15.5,
+    "endurance": 15.5
+   },
+   "otherCentre": 12.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5556,
+    "O": 0.7778
+   },
+   "evidence": [
+    "R-702:will-gibson-1865:1891-92",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
    "person": "bob-chatt-1865",
    "season": "1892-93",
    "club": "aston-villa",

@@ -146,6 +146,10 @@ class DeskOverviewScreenTest {
                 desk.layout();
                 assertNotNull(deepFind(desk, DeskOverview.ROW_NAME + "recruitment"), "a row for recruitment");
                 assertNotNull(deepFind(desk, DeskOverview.ROW_NAME + "friendly-invitation"), "a row for friendlies");
+                // QOL-DESK: the committee's motions, reporters' letters and League committee questions are desks too
+                for (String rule : new String[] { "tabled-motion", "press-reporter", "committee-question" }) {
+                    assertNotNull(deepFind(desk, DeskOverview.ROW_NAME + rule), "a row for " + rule);
+                }
                 assertTrue(desk.getMinWidth() <= stage.getWidth() + 1, size[0] + "x" + size[1]
                         + ": the desk fits the window (" + desk.getMinWidth() + ")");
             } finally {

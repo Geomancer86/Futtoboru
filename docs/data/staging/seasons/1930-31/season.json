@@ -5,10 +5,12 @@
   "start": "1930-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League",
-    "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex31.html"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +235,25 @@
         "notes": "Round 1 proper Sat 29 November 1930 (68 clubs, 34 ties; replays 3-4 December), R2 13 December (17 ties), R3 10 January 1931 (64 clubs), R4 24 January, R5 14 February, R6 (quarter-finals) 28 February, SF 14 March, F 25 April 1931. Qualifying: extra preliminary 6 Sep, preliminary 20 Sep, qualifying 1-4 on 4 Oct, 18 Oct, 1 Nov and 15 Nov 1930."
       },
       "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the clubs that went out in rounds 1 and 2 only are in docs/data/facup_1930-31.csv (139 rows)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1930-31",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1930-31 Campeonato de Primera Fuerza (cancelled)",
+      "participants": [
+        "marte-mexico-city",
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "germania-fv-mexico-city",
+        "necaxa-mexico-city",
+        "asturias-mexico-city",
+        "club-mexico-city-1910",
+        "club-america-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex31.html"
+      ],
+      "notes": "R-852: Eight clubs; the Campeonato de Primera Fuerza (RSSSF) was suspended after 4 rounds (8 matches, all scored) for the 'Juegos de la Revolucion' and then cancelled: in December 1930 Espana, America and Necaxa left the federation (schism; Federacion del Centro), the other five ('Grupo de los cinco': Asturias, Germania, Atlante, Marte, Club Mexico) added Leones and Sporting. Table as of the cancellation (2 played each, Marte first on goals), no champion; the 3-3 of Marte v Necaxa is read from a corrupted character on the page. The table checks the rows for all 8 clubs. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +315,6 @@
       }
     ],
     "notes": "R-581: league dates from four club season pages; cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

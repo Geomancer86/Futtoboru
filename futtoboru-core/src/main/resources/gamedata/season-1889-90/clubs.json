@@ -431,6 +431,7 @@
     "fullName": "Sheffield United Football Club",
     "country": "england",
     "founded": 1889,
+    "foundedOn": "1889-03-22",
     "origin": "cricket",
     "sources": [
       "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",

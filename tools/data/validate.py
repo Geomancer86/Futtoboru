@@ -250,7 +250,8 @@ SPECS = {
                     "newsOnly": ("bool", False)},
     "continent": {"id": ("str", True), "name": ("str", True)},
     "country": {"id": ("str", True), "name": ("str", True), "formalName": ("str", False),
-                "continent": ("ref:continent", True), "selectableByDefault": ("bool", False)},
+                "continent": ("ref:continent", True), "selectableByDefault": ("bool", False),
+                "southernHemisphere": ("bool", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -280,6 +281,8 @@ SPECS = {
                   "notes": ("str", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
+             # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
+             "foundedOn": ("date", False),
              "notes": ("str", False),
              # H-05: identity facts (the prose is in text/<lang>/history.json)
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),

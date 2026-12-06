@@ -761,6 +761,13 @@ public final class GameInvariants {
                 // LG-14/LG-1892b: a League that grows by the era's rule has the new size
                 com.rndmodgames.futtoboru.data.ReElection vote = eds.get(i - 1).getReElection();
                 int expected = vote != null && vote.getGrowsTo() != null ? vote.getGrowsTo() : before;
+                // PROMO-91: an AI-only founded league takes its season's sourced members (Scotland 1891-92: 12)
+                if (eds.get(i).getStartDate() != null) {
+                    int rollCall = com.rndmodgames.futtoboru.engine.season.LeagueRollCall.members(
+                            com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(), league,
+                            eds.get(i).getStartDate().getYear()).size();
+                    expected = rollCall > 0 ? rollCall : expected;
+                }
                 check(chairs != null ? now <= chairs : now == expected, where + " " + league.getName(),
                         eds.get(i).getName() + " has " + now + " clubs, the season before " + before
                                 + (chairs != null ? ", chairs " + chairs : ""));

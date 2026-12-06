@@ -307,7 +307,7 @@ public final class SeasonTickets {
 
     /** The day the summer sale of the season starting {@code season} closes: the League's opening day. */
     public static LocalDate saleCloses(int season) {
-        return SeasonCalendar.forSeason(season).leagueOpening();
+        return SeasonCalendar.forSeason(season, SeasonCalendar.activeCountry()).leagueOpening(); // ARG-PLAY-2b
     }
 
     /**

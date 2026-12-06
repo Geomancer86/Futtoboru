@@ -41,6 +41,11 @@ A mixed career (an English club picked in an Argentine start, or a move abroad) 
 
 - **ARG-PLAY-1** (done): this note; calendar-year engagements; tests `CalendarYearContractsTests`, `ArgentinaCalendarYearCareerTests`.
 - **ARG-PLAY-2**: the season windows above read one helper (`ContractCalendar.seasonOf` / a `SeasonWindow`), England byte-identical.
+- **ARG-PLAY-2b**: `SeasonCalendar.startYearOf`/`playedSeasonOf`/`forDate` without a country follow the career's calendar
+  (`ContractCalendar.country()`); cups and data keys keep England's reckoning (`forCupDate`, `defaultStartYearOf`).
+  Calendar-year seasons key their wage bands/economies by their own year ("1893") in a separate map, so they no
+  longer overwrite England's 1892-93 bands. Climate (`engine/temporal/Climate`, `countries.json` `southernHemisphere`):
+  weather, frost, turf upkeep and winter wording follow the hemisphere (Argentina's winter Jun-Aug). Kit labels "1893".
 - **ARG-PLAY-3**: AAFL authority record + league `authority` ref; amateur rules for the AAFL (no retain-and-transfer, no fees, professional share 0).
 - **ARG-PLAY-4**: money: pesos display decision (producer question), Argentine bands/economy (placeholder until research).
 - **ARG-PLAY-5**: New Game card "why" line (calendar year) + es_la default text on an Argentine start; Buenos Aires letters.

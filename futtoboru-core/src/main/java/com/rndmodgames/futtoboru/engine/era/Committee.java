@@ -299,6 +299,14 @@ public final class Committee {
         return LEAGUE.lastElection(game, year);
     }
 
+    /**
+     * QOL-DESK: the middle answer of a question (of three, the second), the one a delegate or the committee gives in
+     * the secretary's place.
+     */
+    public static Option middle(Question q) {
+        return q == null || q.options().isEmpty() ? null : q.options().get((q.options().size() - 1) / 2);
+    }
+
     public static Question question(String id) {
         return LEAGUE.question(id);
     }

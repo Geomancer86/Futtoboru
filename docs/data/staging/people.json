@@ -2636,14 +2636,15 @@
     "id": "john-sneddon-1865",
     "firstName": "John",
     "lastName": "Sneddon",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
       "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
-      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/sneddon_john.html"
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/sneddon_john.html",
+      "https://en.wikipedia.org/wiki/John_Sneddon"
     ],
     "notes": "mufcinfo: John Sneddon, forward, born Scotland; Airdrieonians, Hearts to Nov 1888, Accrington trial Apr 1891, Newton Heath 1891-92, left Oct 1892. Birth date unknown."
   },

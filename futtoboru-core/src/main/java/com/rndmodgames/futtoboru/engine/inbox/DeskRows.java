@@ -200,6 +200,9 @@ public final class DeskRows {
             case "SUPPORTERS_PETITION" -> "inbox_deleg_category_petition";
             case "UNREST_REQUEST" -> "inbox_deleg_category_unrest";
             case "TRAINER_APPLICANTS" -> "inbox_deleg_category_trainer";
+            case "COMMITTEE_TABLED_MOTION" -> "inbox_deleg_category_motion";
+            case "PRESS_REPORTER_LETTER" -> "inbox_deleg_category_reporter";
+            case "COMMITTEE_QUESTION" -> "inbox_deleg_category_question";
             default -> key;
         };
     }

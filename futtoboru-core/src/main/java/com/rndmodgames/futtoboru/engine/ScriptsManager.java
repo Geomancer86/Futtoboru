@@ -704,7 +704,7 @@ public class ScriptsManager {
             edition.setName(cupName + " " + seasonName);
         }
         edition.setStartDate(gameDate);
-        edition.setEndDate(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(gameDate).cupEnd()); // P2-11
+        edition.setEndDate(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(gameDate).cupEnd()); // P2-11
 
         if (currentGame.getAllClubs() == null) {
             currentGame.setAllClubs(new java.util.ArrayList<>());
@@ -762,7 +762,7 @@ public class ScriptsManager {
                 creationMsg.setTitle(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_created_title", cupName));
                 // P2-14: the cup opens on its calendar day (October); its first round is drawn later (January), by
                 // AuthorityManager on the calendar's draw day, which then sends the mandatory draw message
-                java.time.LocalDate drawDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(gameDate)
+                java.time.LocalDate drawDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(gameDate)
                         .withCup(cup.getDataId()).cupFirstDraw();
                 creationMsg.setPlainTextMessage(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_text",
                         edition.getName(), edition.getParticipantClubsIds().size(),

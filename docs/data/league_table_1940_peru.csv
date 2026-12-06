@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1940,1,deportivo-municipal-lima,14,8,2,4,29,21,32,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,2,universitario-de-deportes,14,6,4,4,29,19,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,3,alianza-lima,14,6,4,4,23,14,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,4,atletico-chalaco,14,6,3,5,23,28,29,"es Wikipedia table; RSSSF prints 5-3-6, 20-31, 27 points",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,5,sport-boys,14,6,1,7,27,23,27,"es Wikipedia table; RSSSF prints 7-1-6, 30-23, 29 points",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,6,sporting-tabaco-lima,14,5,3,6,25,23,27,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,7,sucre-fbc-lima,14,6,0,8,22,27,26,liguilla de promocion place,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1940,8,ciclista-lima,14,3,3,8,23,43,23,liguilla de promocion place; relegated (RSSSF),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940;SRC:https://www.rsssf.org/tablesp/peruhist.html

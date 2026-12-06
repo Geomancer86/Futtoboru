@@ -43,7 +43,7 @@ public final class ContractCalendar {
      * ARG-PLAY-1: the calendar year in use, or null for England's (May to April). The months of a calendar-year
      * league: the close season is every month outside {@code leagueFrom}..{@code leagueTo}.
      */
-    private record CalendarYear(Month leagueFrom, Month leagueTo) {
+    private record CalendarYear(String country, Month leagueFrom, Month leagueTo) {
     }
 
     private static volatile CalendarYear calendarYear;
@@ -61,7 +61,24 @@ public final class ContractCalendar {
      * {@code leagueFrom} to {@code leagueTo} (the close season is every other month).
      */
     public static void useCalendarYear(Month leagueFrom, Month leagueTo) {
-        calendarYear = new CalendarYear(leagueFrom, leagueTo);
+        useCalendarYear(null, leagueFrom, leagueTo);
+    }
+
+    /**
+     * ARG-PLAY-2b: the same for the start season's country (data id): the season calendar a question without a
+     * country follows ({@code SeasonCalendar.startYearOf}, {@code Climate}).
+     */
+    public static void useCalendarYear(String country, Month leagueFrom, Month leagueTo) {
+        calendarYear = new CalendarYear(country, leagueFrom, leagueTo);
+    }
+
+    /**
+     * ARG-PLAY-2b: the country (data id) whose season calendar the career runs on, null on England's year (and on a
+     * calendar year set without one)
+     */
+    public static String country() {
+        CalendarYear y = calendarYear;
+        return y != null ? y.country() : null;
     }
 
     /** ARG-PLAY-2: the first month of the league (September on England's year; the league's first month) */

@@ -11,9 +11,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| ARG-PLAY-2b (calendar-year season keys + southern climate) | WORKSTATION | `ws/ARG-PLAY-2b` | 2026-12-05 |
-| CLUB-ARRIVALS (later clubs enter running careers on their founding date) | WORKSTATION | `ws/CLUB-ARRIVALS` | 2026-12-05 |
-| QOL-DESK (delegate GB-2 questions, reporter letters, tabled motions) | WORKSTATION | `ws/QOL-DESK` | 2026-12-05 |
+| ARG-PLAY-3 (D71 Q4: AAFL body + strict amateurism + under-the-table lever) | WORKSTATION | `ws/ARG-PLAY-3` | 2026-12-05 |
+| ARG-PLAY-4 (D71 Q3: pesos m$n + £ line + gold premium era fact) | WORKSTATION | `ws/ARG-PLAY-4` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -36,7 +35,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Countries:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ARG-PLAY-2b..6 | Argentina playable, after ARG-PLAY-1/2 (merged; **2b** SeasonCalendar.startYearOf/playedSeasonOf ~30 call sites still on England's April turn (AuthorityManager, AnnualMeeting, TestMatches, ClubBooks keys, loadSeasons band keys) + southern-hemisphere climate (frost, winter upkeep) + ClubKits labels; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in **pesos moneda nacional (m$n)** (WS PM research 5 Dec, producer to confirm: amateur 1893-1930 = no player contracts, club money in paper pesos; 1931 professional contracts + fees in pesos, e.g. Ferreyra 1932 35,000 pesos; dollar-denominated contracts only in the modern high-inflation era; model the paper/gold premium as an era fact: volatile 1890-99, fixed 2.27 paper per gold 1899-1914 and 1927-29; £ only as an optional comparison line); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
+| ARG-PLAY-5..8 | Argentina (D71), after ARG-PLAY-3/4: **5** New Game card line, English default text with Spanish available (D71 Q7), Buenos Aires press (The Standard, Buenos Aires Herald) and officials; **6** pack manifest + gates to L2, squads of 16+; **7** START-ARG91: 1891 first-league start from staged R-16 (D71 Q1); **8** ARG-PRE: pre-league "beginnings" start with full club growing + jump-ahead-with-digest (D71 Q2/Q5), after research R-ARG-PRE (1867-1890: clubs, schools, railway/works sides, matches, tours) | Sonnet (8: Opus design) | D71, ARGENTINA_PLAYABLE.md |
 | SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**

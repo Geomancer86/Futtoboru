@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1934,1,magallanes,11,10,1,0,63,11,21,champions; ,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,2,audax-italiano,11,9,2,0,50,21,19,"+1 and -2 points adjustment (printed, reason not clear: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,3,colo-colo,11,7,2,2,51,19,17,"+1 point adjustment (printed, reason not clear: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,4,union-espanola,11,7,0,4,46,20,16,"+2 points adjustment (printed, reason not clear: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,5,badminton-santiago,11,6,3,2,42,23,13,"-2 points adjustment (printed, reason not clear: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,6,santiago-fc-santiago,11,6,0,5,34,24,12,,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,7,santiago-national,11,5,1,5,23,45,11,; relegated,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,8,carlos-walker-santiago,11,3,0,8,21,40,6,; relegated,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,9,ferroviarios-santiago,11,2,1,8,21,36,5,; relegated,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,10,green-cross-santiago,11,2,1,8,19,53,5,; relegated,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,11,deportivo-aleman-santiago,11,2,1,8,15,42,5,; relegated,SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
+1934,12,morning-star-santiago,11,0,2,9,17,68,2,"; es Wikipedia prints 2 points, RSSSF read as 3: 2 kept (equals W/D/L); relegated",SRC:https://www.rsssf.org/tablesc/chile34.html;https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934
