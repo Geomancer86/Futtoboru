@@ -1,0 +1,257 @@
+{
+  "id": "1945",
+  "name": "1945 Season",
+  "description": "Staged pack for the 1945 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1945-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru45.html",
+    "https://www.rsssf.org/tablesa/arg45.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "chile",
+    "peru",
+    "paraguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru45.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru45.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru45.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg45.html",
+          "notes": "First match printed 1945-04-22. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg45.html",
+          "notes": "Last match printed within 1945: 1945-12-02. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg45.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile45.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile45.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile45.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1945",
+      "competition": "uruguayan-primera-division",
+      "name": "1945 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "rampla-juniors-montevideo",
+        "liverpool-montevideo",
+        "sportivo-miramar-montevideo",
+        "montevideo-wanderers-uruguay",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru45.html"
+      ],
+      "notes": "R-864: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Sud America relegated. Table equals the rows for every club. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1945",
+      "competition": "argentine-primera-division",
+      "name": "1945 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "club-atletico-huracan",
+        "estudiantes-la-plata",
+        "platense",
+        "newells-old-boys",
+        "velez-sarsfield",
+        "racing-club-avellaneda",
+        "club-atletico-atlanta",
+        "rosario-central",
+        "club-atletico-lanus",
+        "ferro-carril-oeste",
+        "chacarita-juniors",
+        "gimnasia-y-esgrima-la-plata"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg45.html"
+      ],
+      "notes": "R-864: 240 rows, champions River Plate, 16 clubs, 30 rounds; Gimnasia y Esgrima relegated. Three matches were suspended and continued later (final scores kept, see row notes). Table (arghist) equals the rows for every club."
+    },
+    {
+      "id": "chilean-primera-division-1945",
+      "competition": "chilean-primera-division",
+      "name": "1945 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "green-cross-santiago",
+        "union-espanola",
+        "universidad-de-chile",
+        "audax-italiano",
+        "santiago-wanderers",
+        "magallanes",
+        "santiago-morning",
+        "universidad-catolica",
+        "everton-vina-del-mar",
+        "santiago-national",
+        "colo-colo",
+        "badminton-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile45.html"
+      ],
+      "notes": "R-868: 12 clubs, 22 rounds, 132 rows from RSSSF (no dates). Green Cross champions. Table equals the rows for every club. Segunda Division: Iberia (not staged); Campeonato de Apertura not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1945",
+      "competition": "peruvian-primera-division",
+      "name": "1945 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "alianza-lima",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "centro-iqueno-lima",
+        "sport-boys"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows from the home-by-away grid (no dates). Universitario champions; points 2-1-0 as printed; table equals the rows for every club. Sport Boys (last) won the promotion playoff v Santiago Barranco (1-3 and 2-0, Jan 1946, not staged); the page's Ascensos section names Sporting Tabaco v Ciclista Lima instead (conflict, not staged)."
+    },
+    {
+      "id": "paraguayan-primera-division-1945",
+      "competition": "paraguayan-primera-division",
+      "name": "1945 Paraguayan Primera Division",
+      "participants": [
+        "libertad-asuncion",
+        "cerro-porteno",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sportivo-luqueno",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: 10 clubs, table as printed from ABC Color (full columns). Libertad first on 27 and winner of the final round 5-0 v Cerro Porteno; no champion label printed. Bes 96 omits River Plate and gives Sportivo Luqueno 10 points (conflict, not staged)."
+    }
+  ]
+}

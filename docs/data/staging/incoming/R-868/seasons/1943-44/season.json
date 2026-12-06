@@ -1,0 +1,35 @@
+{
+  "id": "1943-44",
+  "name": "1943-44 Season",
+  "description": "Staged pack for the 1943-44 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1943-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex44.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1943-44",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1943-44 Liga Mayor (professional)",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "moctezuma-orizaba",
+        "atlante-mexico-city",
+        "atlas-guadalajara",
+        "cd-guadalajara",
+        "cd-veracruz",
+        "club-america-mexico-city",
+        "marte-mexico-city",
+        "ado-orizaba"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex44.html"
+      ],
+      "notes": "R-868: 10 clubs (Guadalajara, Atlas, Veracruz, A.D.O. join), 90 rows plus the title playoff (16 Apr 1944, Asturias 4-1 Espana, not counted in the table), 17 Oct 1943-9 Apr 1944. Asturias champions, level on 27 with Espana. Table equals the rows for every club. Copa Mexico (Espana) and Campeon de Campeones not staged."
+    }
+  ]
+}
