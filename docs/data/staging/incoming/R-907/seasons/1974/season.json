@@ -1,0 +1,70 @@
+{
+  "id": "1974",
+  "name": "1974 Season",
+  "description": "Staged pack for the 1974 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1974-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile74.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile74.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile74.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile74.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1974",
+      "competition": "chilean-primera-division",
+      "name": "1974 Chilean Primera Division",
+      "participants": [
+        "huachipato-talcahuano",
+        "palestino",
+        "colo-colo",
+        "union-espanola",
+        "magallanes",
+        "deportes-concepcion",
+        "green-cross-temuco",
+        "deportes-naval",
+        "cd-ohiggins",
+        "aviacion-santiago",
+        "club-de-deportes-lota-schwager",
+        "cd-antofagasta",
+        "universidad-de-chile",
+        "deportes-la-serena",
+        "santiago-wanderers",
+        "rangers-talca",
+        "union-la-calera",
+        "union-san-felipe"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile74.html"
+      ],
+      "notes": "R-907: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points. Huachipato champions (54); Union La Calera and Union San Felipe relegated, Santiago Morning and Everton promoted. Table equals the rows for all 18. The Liguilla Pre-Libertadores (Colo Colo, Palestino, Santiago Wanderers, Union Espanola; 6 matches and a play-off, Union Espanola winners) is in the playoff file."
+    }
+  ]
+}

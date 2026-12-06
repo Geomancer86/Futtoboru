@@ -1,0 +1,145 @@
+{
+  "id": "1973",
+  "name": "1973 Season",
+  "description": "Staged pack for the 1973 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships and the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1973-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1973.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+    "https://www.rsssf.org/tablesc/chile73.html"
+  ],
+  "countries": [
+    "brazil",
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-10",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+          "notes": "First match printed 1973-03-10 (earliest of the editions, Rio 1st turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+          "notes": "Last match printed 1973-09-04 within the year (latest of the editions, Sao Paulo 2nd turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1973.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1973.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile73.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile73.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile73.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1973",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1973 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "olaria-rio",
+        "bangu-athletic-club",
+        "madureira-esporte-clube",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1973.htm"
+      ],
+      "notes": "R-907: 12 clubs, 114 rows (10 Mar to 22 Aug 1973). 1st turno (Taca Guanabara, 12 clubs, 66), 2nd turno (Taca Francisco Laport, 8, 28), 3rd turno (16 matches between the groups A and B), two tie-break matches and the final phase (Flamengo 0-0 Vasco, final Fluminense 4-2 Flamengo). The printed final classification counts all of them (TPG, games); the table equals the rows for all 12 and each stage table equals the rows. Olaria v America (15 Aug) was not played (staged without a score, not counted). Fluminense champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1973",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1973 Campeonato Paulista (Divisao Especial)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "america-fc-sao-jose-do-rio-preto",
+        "sao-paulo-futebol-clube",
+        "juventus-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1973.htm"
+      ],
+      "notes": "R-907: 12 clubs, 132 rows (11 Mar to 4 Sep 1973): 1st and 2nd turno, each a single round robin of 66 (the turn tables equal the rows, goal columns are GF then GA in the data although the header says GA GF). The 12-club Preliminary Qualifying Competition (points only) is not staged. The final Portuguesa 0-0 Santos (26 Aug) is in the playoff file; both clubs declared champions by the FPF. No relegation. No combined table is printed: the staged table is the sum of the two turn tables."
+    },
+    {
+      "id": "chilean-primera-division-1973",
+      "competition": "chilean-primera-division",
+      "name": "1973 Chilean Primera Division",
+      "participants": [
+        "union-espanola",
+        "colo-colo",
+        "huachipato-talcahuano",
+        "cd-ohiggins",
+        "deportes-concepcion",
+        "magallanes",
+        "green-cross-temuco",
+        "deportes-la-serena",
+        "cd-antofagasta",
+        "union-la-calera",
+        "rangers-talca",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "club-de-deportes-lota-schwager",
+        "palestino",
+        "deportes-naval",
+        "union-san-felipe",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile73.html"
+      ],
+      "notes": "R-907: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points. Union Espanola champions (55); Universidad Catolica relegated, Aviacion promoted. Table equals the rows for 9 clubs; for the other 9 the printed goal columns differ from the rows by 3 goals in all (exception)."
+    }
+  ]
+}
