@@ -200,7 +200,10 @@ public final class GameFormat {
         if (own != null) {
             return com.rndmodgames.futtoboru.engine.finances.CareerCurrency.format(amount, own);
         }
-        if (com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL) {
+        // ECO-09: from Decimal Day (15 Feb 1971) the pound is shown decimal, whatever the chosen style
+        if (com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL
+                || com.rndmodgames.futtoboru.engine.finances.Money.decimalPounds(
+                        com.rndmodgames.futtoboru.engine.finances.Money.displayDay())) {
             return com.rndmodgames.futtoboru.engine.finances.Money.formatDecimal(amount);
         }
         // FIN-WORDS: the ledger "£3 4s 6d" or the short "£3/4/6"
