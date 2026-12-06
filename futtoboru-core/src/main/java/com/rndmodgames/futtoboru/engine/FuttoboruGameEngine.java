@@ -948,6 +948,10 @@ public class FuttoboruGameEngine {
                 eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
             }
         });
+        // ELECT-92: the League expansion campaign (23 Mar 1892 resolution: canvass letters, AI canvass, ballot letter)
+        step("era.expansion", () -> com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager,
+                () -> authorityManager.getReElectionManager().campaignField(newDate.toLocalDate())));
         // W-06: the minutes of a meeting held today (and a press editorial on a notable result)
         step("era.minutes", () -> com.rndmodgames.futtoboru.engine.era.Minutes.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));

@@ -123,6 +123,29 @@ public class ReElectionManager {
     /** LG-1892f: the First Division places the test matches decide for the season opening on a day (0: none). */
     private BiFunction<League, LocalDate, Integer> testMatchPlaces = (l, d) -> 0;
 
+    /**
+     * ELECT-92: the divisions history gave the season starting in a year, in a Historical world (null elsewhere, or
+     * when the data has none): the meeting that forms the Second Division elects those clubs.
+     */
+    private Function<Integer, com.rndmodgames.futtoboru.history.HistoricalElections.Divisions> history =
+            this::historyFromData;
+
+    /** Tests: the divisions history gave the season starting in a year (null: the save's own vote decides). */
+    public void setHistory(Function<Integer, com.rndmodgames.futtoboru.history.HistoricalElections.Divisions> history) {
+        this.history = history != null ? history : y -> null;
+    }
+
+    private com.rndmodgames.futtoboru.history.HistoricalElections.Divisions historyFromData(Integer year) {
+        if (save() == null || com.rndmodgames.futtoboru.system.newgame.WorldOptions.worldMode(save())
+                != com.rndmodgames.futtoboru.system.newgame.WorldMode.HISTORICAL) {
+            return null;
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        com.rndmodgames.futtoboru.history.HistoricalElections.Divisions d = db != null && db.getGameData() != null
+                ? com.rndmodgames.futtoboru.history.HistoricalElections.of(db.getGameData(), year) : null;
+        return d == null || d.isEmpty() ? null : d;
+    }
+
     /** LG-1892f: wired by the authority to {@link TestMatches#placesFor}: those places hold no re-election. */
     public void setTestMatchPlaces(BiFunction<League, LocalDate, Integer> places) {
         this.testMatchPlaces = places != null ? places : (l, d) -> 0;
@@ -275,6 +298,9 @@ public class ReElectionManager {
         // fewer candidates than the meeting's places and chairs, solvent clubs that did not roll apply too, best
         // standing first, until there are enough; the rest stay where they are (the Alliance carries on at level 3)
         floorApplicants(vote, floor, league, season, now);
+        if (vote.hasSecondBallot()) {
+            historyApplicants(vote, league, startYear + 1, ownBefore); // ELECT-92: Historical, the clubs history elected
+        }
         season.setReElection(vote);
         Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": " + retiring + " clubs seek re-election, "
                 + extra + " new places, " + vote.getApplicantIds().size() + " applicants, meeting "
@@ -779,8 +805,12 @@ public class ReElectionManager {
         // RE-01: the canvass (the player's by letter, the AI's drawn now) nudges each candidate's standing
         Club ownClub = ownClub();
         ReElectionCanvass.canvassAi(game, vote, season.getId(), ownClub != null ? ownClub.getId() : null, now);
+        int campaignYear = season.getStartDate() != null ? season.getStartDate().getYear() + 1 : now.getYear();
         for (int i = 0; i < candidates.size(); i++) {
             standing[i] += ReElectionCanvass.bonus(vote.canvassOf(candidates.get(i)));
+            if (vote.hasSecondBallot()) {
+                standing[i] += ExpansionCampaign.bonus(save(), candidates.get(i), campaignYear); // ELECT-92
+            }
         }
         List<Club> voters = new ArrayList<>();
         for (Club c : league.getLeagueClubs()) {
@@ -805,9 +835,25 @@ public class ReElectionManager {
         for (int k = 0; k < Math.min(vote.getPlaces(), order.size()); k++) {
             vote.getElectedIds().add(candidates.get(order.get(k)));
         }
+        com.rndmodgames.futtoboru.history.HistoricalElections.Divisions past =
+                vote.hasSecondBallot() ? history.apply(campaignYear) : null;
+        if (past != null) {
+            List<Long> ranked = new ArrayList<>();
+            for (int k : order) {
+                ranked.add(candidates.get(k));
+            }
+            vote.setElectedIds(historical(ranked, vote.getPlaces(), past.first(), past.second()));
+        }
         if (vote.hasSecondBallot()) {
             secondBallot(league, season, vote, candidates, standing, clubs); // LG-1892b
+            if (past != null) {
+                List<Long> ranked = new ArrayList<>(vote.getSecondCandidateIds());
+                ranked.sort(Comparator.comparing((Long id) -> -vote.secondVotesOf(id)));
+                vote.setSecondElectedIds(historical(ranked, vote.getSecondPlaces(), past.second(), past.first()));
+            }
         }
+        String campaignLine = vote.hasSecondBallot() ? ExpansionCampaign.judge(save(), campaignYear,
+                vote.getElectedIds(), vote.getSecondElectedIds(), past != null) : ""; // ELECT-92
         vote.setHeld(true);
         AnnualMeeting.hold(game, league, season, now); // AGM-01a: each club's meeting, from the books as they stand
 
@@ -840,8 +886,113 @@ public class ReElectionManager {
         messages.deliverMessage(meetingMessage(league, season, vote, clubs, order));
         Club own = ownClub();
         if (own != null && candidates.contains(own.getId())) {
-            messages.deliverMessage(resultMessage(league, season, vote, own, now));
+            Message result = resultMessage(league, season, vote, own, now);
+            if (!campaignLine.isEmpty()) {
+                result.setPlainTextMessage(result.getPlainTextMessage() + "\n\n" + campaignLine); // ELECT-92
+            }
+            messages.deliverMessage(result);
+        } else if (own != null && !campaignLine.isEmpty()) {
+            // ELECT-92: a League secretary who backed candidates hears how they fared
+            messages.deliverMessage(message(MessageCategory.AUTHORITY, ExpansionCampaign.MSG_RESULT,
+                    MessagePriority.NORMAL, LanguageModLoader.getValue("elect92_result_title"), campaignLine));
         }
+    }
+
+    /**
+     * ELECT-92: a Historical meeting elects the clubs history put in the division ({@code wanted}, data ids) among the
+     * save's candidates, most votes first; the places left go to the most votes among the rest, the clubs history put
+     * in the other division last (a world whose candidates differ still fills every place, INV-01).
+     */
+    List<Long> historical(List<Long> ranked, Integer places, List<String> wanted, List<String> other) {
+        int n = places != null ? places : 0;
+        List<Long> out = new ArrayList<>();
+        for (int pass = 0; pass < 3; pass++) {
+            for (Long id : ranked) {
+                if (out.size() >= n || out.contains(id)) {
+                    continue;
+                }
+                Club c = save().getClubById(id);
+                String dataId = c != null ? c.getDataId() : null;
+                boolean inWanted = dataId != null && wanted.contains(dataId);
+                boolean inOther = dataId != null && other.contains(dataId);
+                if ((pass == 0 && inWanted) || (pass == 1 && !inOther) || pass == 2) {
+                    out.add(id);
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * ELECT-92: in a Historical world the clubs history elected that are outside the League apply (the player's club
+     * answers its own letter); they keep the Second Division clause.
+     */
+    private void historyApplicants(ReElection vote, League league, int nextYear, Club own) {
+        com.rndmodgames.futtoboru.history.HistoricalElections.Divisions past = history.apply(nextYear);
+        if (past == null) {
+            return;
+        }
+        for (Club c : eligibleApplicants(league)) {
+            if (c.getDataId() == null || (own != null && own.getId().equals(c.getId()))
+                    || !(past.first().contains(c.getDataId()) || past.second().contains(c.getDataId()))) {
+                continue;
+            }
+            if (!vote.getApplicantIds().contains(c.getId())) {
+                vote.getApplicantIds().add(c.getId());
+            }
+            vote.setFirstOnly(c.getId(), false);
+        }
+    }
+
+    /**
+     * ELECT-92: the field of the expansion campaign on {@code today}: null unless the next season's era gives the
+     * Football League a Second Division it does not have yet. Voters are the members not likely to retire (the bottom
+     * of the table as it stands), the places the new size less those who sit on, the outsiders every club that may
+     * apply; each case as {@link #standing} weighs it today (cached for the day).
+     */
+    public ExpansionCampaign.Field campaignField(LocalDate today) {
+        SaveGame s = save();
+        League league = s != null ? Leagues.footballLeague(s) : null;
+        if (league == null || today == null || league.isLapsed() || Leagues.byDataId(s, SecondDivision.DATA_ID) != null) {
+            return null;
+        }
+        LocalDate opening = AuthorityManager.nextSeasonStart(today.getYear()).toLocalDate();
+        Divisions split = divisions.apply(league, opening);
+        if (split == null || split.secondDivisionClubs() <= 0) {
+            return null;
+        }
+        CompetitionEdition season = editionStarting(league, today.getYear() - 1);
+        if (season == null) {
+            return null;
+        }
+        List<Club> members = new ArrayList<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null) {
+                members.add(c);
+            }
+        }
+        if (members.size() < 2) {
+            return null;
+        }
+        ReElectionRule rule = rules.apply(league);
+        int retiringN = rule != null && rule.appliesTo(today.getYear() - 1)
+                ? Math.min(rule.getPlaces(), members.size() - 1) : 0;
+        List<Club> table = new ArrayList<>(members);
+        table.sort(Comparator.comparing((Club c) -> -(c.getPoints() != null ? c.getPoints() : 0))
+                .thenComparing(Club::getId));
+        List<Club> retiring = new ArrayList<>(table.subList(table.size() - retiringN, table.size()));
+        int voters = members.size() - retiringN;
+        int first = placesToFill(members.size(), retiringN, sizes.apply(league, opening));
+        Set<Long> memberIds = new LinkedHashSet<>();
+        for (Club c : members) {
+            memberIds.add(c.getId());
+        }
+        LocalDateTime now = today.atStartOfDay();
+        Map<Long, Double> cache = new LinkedHashMap<>();
+        java.util.function.ToDoubleFunction<Club> st = c -> cache.computeIfAbsent(c.getId(),
+                id -> standing(c, league, season, now, memberIds.contains(id)));
+        return new ExpansionCampaign.Field(voters, first, split.secondDivisionClubs(), eligibleApplicants(league),
+                members, retiring, st);
     }
 
     /**

@@ -871,6 +871,14 @@ public class InboxScreenTable extends VisTable {
         if (penaltyVote != null) {
             messageDetailTable.add(penaltyVote).left().pad(UiTheme.space("xs")).row();
         }
+        // ELECT-92: the 1892 expansion campaign (canvass acts with why lines and likely votes; the League's ballot)
+        VisTable expansion = ExpansionCampaignActions.of(currentGame, message,
+                () -> ((Futtoboru) game).getGameEngine().getAuthorityManager().getReElectionManager()
+                        .campaignField(currentGame.getGameDate().toLocalDate()),
+                () -> displayMessageDetail(message));
+        if (expansion != null) {
+            messageDetailTable.add(expansion).left().pad(UiTheme.space("xs")).row();
+        }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
             VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));

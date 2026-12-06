@@ -28,6 +28,7 @@ era.hazards
 era.delegate
 era.committee
 era.penaltyVote
+era.expansion
 era.minutes
 era.announce
 era.levy
