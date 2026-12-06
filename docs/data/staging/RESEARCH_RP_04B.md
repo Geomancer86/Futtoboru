@@ -12,3 +12,10 @@ Method: Wikipedia "List of <Club> F.C. players" (and the 25-99 list for Southamp
 
 ## Not reached
 portsmouth, norwich-city, carlisle-united, ipswich-town, charlton-athletic, preston-north-end, plymouth-argyle, bury, cardiff-city, middlesbrough, clapton-orient, bolton-wanderers, crystal-palace.
+
+## Fold (RP-04b, 2026-12-06)
+- `incoming/RP-04b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 59 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-04b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -639619,5 +639619,713 @@
       "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1965"
     ],
     "notes": "RP-02: birth 1933-03-31 as printed by the StatsCrew 1965-66 Blackburn Rovers roster page (birthplace Golborne, England); name as printed there. Country is the birthplace country (nationality not read)."
+  },
+  {
+    "id": "john-sydenham-1939",
+    "firstName": "John",
+    "lastName": "Sydenham",
+    "born": "1939-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Sydenham"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1957–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "cliff-huxford-1937",
+    "firstName": "Cliff",
+    "lastName": "Huxford",
+    "born": "1937-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliff_Huxford"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1959–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "tony-knapp-1936",
+    "firstName": "Tony",
+    "lastName": "Knapp",
+    "born": "1936-10-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Knapp"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1961–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ken-wimshurst-1938",
+    "firstName": "Ken",
+    "lastName": "Wimshurst",
+    "born": "1938-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ken_Wimshurst"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1961–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "denis-hollywood-1944",
+    "firstName": "Denis",
+    "lastName": "Hollywood",
+    "born": "1944-11-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denis_Hollywood"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1962–1972). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "tony-byrne-1946",
+    "firstName": "Tony",
+    "lastName": "Byrne",
+    "born": "1946-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Byrne_(footballer,_born_1946)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1965–1974). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dave-walker-1941",
+    "firstName": "Dave",
+    "lastName": "Walker",
+    "born": "1941-10-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Walker_(footballer,_born_1941)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1965–1973). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "david-chadwick-1943",
+    "firstName": "David",
+    "lastName": "Chadwick",
+    "born": "1943-08-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Chadwick_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1961–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ian-white-1935",
+    "firstName": "Ian",
+    "lastName": "White",
+    "born": "1935-12-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_White_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ken-jones-1944",
+    "firstName": "Ken",
+    "lastName": "Jones",
+    "born": "1944-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ken_Jones_(footballer,_born_1944)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1965–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fred-kemp-1946",
+    "firstName": "Fred",
+    "lastName": "Kemp",
+    "born": "1946-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Kemp"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at southampton in 1965-66 by the club years printed on List_of_Southampton_F.C._players (1965–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "george-curtis-1939",
+    "firstName": "George",
+    "lastName": "Curtis",
+    "born": "1939-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Curtis_(footballer,_born_1939)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1955–1969). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "brian-hill-1941",
+    "firstName": "Brian",
+    "lastName": "Hill",
+    "born": "1941-07-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_Hill_(footballer,_born_1941)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1957–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mick-kearns-1938",
+    "firstName": "Mick",
+    "lastName": "Kearns",
+    "born": "1938-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Kearns_(footballer,_born_1938)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1957–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ron-farmer-1936",
+    "firstName": "Ron",
+    "lastName": "Farmer",
+    "born": "1936-03-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ron_Farmer_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1958–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dietmar-bruck-1944",
+    "firstName": "Dietmar",
+    "lastName": "Bruck",
+    "born": "1944-04-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dietmar_Bruck"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1961–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "george-hudson-1937",
+    "firstName": "George",
+    "lastName": "Hudson",
+    "born": "1937-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hudson_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ken-hale-1939",
+    "firstName": "Ken",
+    "lastName": "Hale",
+    "born": "1939-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ken_Hale_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "john-sillett-1936",
+    "firstName": "John",
+    "lastName": "Sillett",
+    "born": "1936-07-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Sillett"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ernie-machin-1944",
+    "firstName": "Ernie",
+    "lastName": "Machin",
+    "born": "1944-04-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Machin"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1963–1972). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dave-clements-1945",
+    "firstName": "Dave",
+    "lastName": "Clements",
+    "born": "1945-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Clements"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1964–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "bill-glazier-1943",
+    "firstName": "Bill",
+    "lastName": "Glazier",
+    "born": "1943-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Glazier"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1964–1975). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "alec-briggs-1939",
+    "firstName": "Alec",
+    "lastName": "Briggs",
+    "born": "1939-06-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Briggs"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1957–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "gordon-parr-1938",
+    "firstName": "Gordon",
+    "lastName": "Parr",
+    "born": "1938-12-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Parr"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1957–1972). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jantzen-derrick-1943",
+    "firstName": "Jantzen",
+    "lastName": "Derrick",
+    "born": "1943-01-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jantzen_Derrick"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1959–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "terry-bush-1943",
+    "firstName": "Terry",
+    "lastName": "Bush",
+    "born": "1943-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Bush"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1960–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "brian-clark-1943",
+    "firstName": "Brian",
+    "lastName": "Clark",
+    "born": "1943-01-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_Clark_(footballer_born_1943)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1960–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jack-connor-1934",
+    "firstName": "Jack",
+    "lastName": "Connor",
+    "born": "1934-07-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Connor_(footballer_born_1934)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1960–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "gordon-low-1940",
+    "firstName": "Gordon",
+    "lastName": "Low",
+    "born": "1940-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Low"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1960–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "lou-peters-1944",
+    "firstName": "Lou",
+    "lastName": "Peters",
+    "born": "1944-03-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Peters"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1960–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "tony-ford-1944",
+    "firstName": "Tony",
+    "lastName": "Ford",
+    "born": "1944-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Ford_(footballer_born_1944)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1961–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mike-gibson-1939",
+    "firstName": "Mike",
+    "lastName": "Gibson",
+    "born": "1939-07-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Gibson_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1962–1972). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "danny-bartley-1947",
+    "firstName": "Danny",
+    "lastName": "Bartley",
+    "born": "1947-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Bartley"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1964–1973). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "gerry-sharpe-1946",
+    "firstName": "Gerry",
+    "lastName": "Sharpe",
+    "born": "1946-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Sharpe_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1964–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "trevor-tainton-1948",
+    "firstName": "Trevor",
+    "lastName": "Tainton",
+    "born": "1948-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trevor_Tainton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at bristol-city in 1965-66 by the club years printed on List_of_Bristol_City_F.C._players (1965–1982). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "peter-knowles-1945",
+    "firstName": "Peter",
+    "lastName": "Knowles",
+    "born": "1945-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Knowles"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at wolverhampton-wanderers in 1965-66 by the club years printed on List_of_Wolverhampton_Wanderers_F.C._players (1963–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "terry-wharton-1942",
+    "firstName": "Terry",
+    "lastName": "Wharton",
+    "born": "1942-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Wharton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at wolverhampton-wanderers in 1965-66 by the club years printed on List_of_Wolverhampton_Wanderers_F.C._players (1957–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "david-woodfield-1943",
+    "firstName": "David",
+    "lastName": "Woodfield",
+    "born": "1943-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Woodfield"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at wolverhampton-wanderers in 1965-66 by the club years printed on List_of_Wolverhampton_Wanderers_F.C._players (1959–1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "john-haselden-1943",
+    "firstName": "John",
+    "lastName": "Haselden",
+    "born": "1943-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Haselden"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1961–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "frank-casper-1944",
+    "firstName": "Frank",
+    "lastName": "Casper",
+    "born": "1944-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Casper"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "colin-clish-1944",
+    "firstName": "Colin",
+    "lastName": "Clish",
+    "born": "1944-01-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Clish"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1963–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "barry-lyons-1945",
+    "firstName": "Barry",
+    "lastName": "Lyons",
+    "born": "1945-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Lyons_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1963–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "john-galley-1944",
+    "firstName": "John",
+    "lastName": "Galley",
+    "born": "1944-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Galley"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1964–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "les-chappell-1947",
+    "firstName": "Les",
+    "lastName": "Chappell",
+    "born": "1947-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Les_Chappell"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at rotherham-united in 1965-66 by the club years printed on List_of_Rotherham_United_F.C._players (1965–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "reg-matthews-1933",
+    "firstName": "Reg",
+    "lastName": "Matthews",
+    "born": "1933-12-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reg_Matthews"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1961–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "phil-waller-1943",
+    "firstName": "Phil",
+    "lastName": "Waller",
+    "born": "1943-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Waller_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1961–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ron-webster-1943",
+    "firstName": "Ron",
+    "lastName": "Webster",
+    "born": "1943-06-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ron_Webster"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1961–1978). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "john-richardson-1945",
+    "firstName": "John",
+    "lastName": "Richardson",
+    "born": "1945-04-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Richardson_(footballer,_born_1945)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1962–1971). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "gordon-hughes-1936",
+    "firstName": "Gordon",
+    "lastName": "Hughes",
+    "born": "1936-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Hughes"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1963–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "eddie-thomas-1933",
+    "firstName": "Eddie",
+    "lastName": "Thomas",
+    "born": "1933-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Thomas_(footballer,_born_1933)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1964–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "bobby-saxton-1943",
+    "firstName": "Bobby",
+    "lastName": "Saxton",
+    "born": "1943-09-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Saxton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1964–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "colin-boulton-1945",
+    "firstName": "Colin",
+    "lastName": "Boulton",
+    "born": "1945-09-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Boulton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1964–1978). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "peter-daniel-1946",
+    "firstName": "Peter",
+    "lastName": "Daniel",
+    "born": "1946-12-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Daniel_(footballer,_born_1946)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1965–1979). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ian-buxton-1938",
+    "firstName": "Ian",
+    "lastName": "Buxton",
+    "born": "1938-04-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_Buxton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1959–1967). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mick-hopkinson-1942",
+    "firstName": "Mick",
+    "lastName": "Hopkinson",
+    "born": "1942-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Hopkinson"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1960–1968). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ray-young-1934",
+    "firstName": "Ray",
+    "lastName": "Young",
+    "born": "1934-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ray_Young_(footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1954–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "frank-upton-1934",
+    "firstName": "Frank",
+    "lastName": "Upton",
+    "born": "1934-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Upton"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1954–1961, 1965–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "geoff-barrowcliffe-1931",
+    "firstName": "Geoff",
+    "lastName": "Barrowcliffe",
+    "born": "1931-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geoff_Barrowcliffe"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1951–1966). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jack-parry-1931",
+    "firstName": "Jack",
+    "lastName": "Parry",
+    "born": "1931-07-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Parry_(English_footballer)"
+    ],
+    "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at derby-county in 1965-66 by the club years printed on List_of_Derby_County_F.C._players (1948–1966). Country is the nation of his club (nationality not read)."
   }
 ]
