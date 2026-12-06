@@ -101,12 +101,12 @@ def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_hist
 
 
 def test_the_1905_pack_starts_with_two_divisions_of_twenty_and_1899_1905_as_history():
-    """PACK-05: season-1905-06 holds 20 + 20 League clubs that each field eleven, and 1899-1900..1904-05 as history
+    """PACK-05: season-1905-06 holds 20 + 20 League clubs that each field eleven, and 1900-01..1904-05 as history
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1905-06"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1905-06"]
-    assert manifest["seasons"] == ["1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05", "1905-06"]
+    assert manifest["seasons"] == ["1900-01", "1901-02", "1902-03", "1903-04", "1904-05", "1905-06"]
     rec = json.loads((pack / "seasons/1905-06/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 20 and sizes["football-league-second"] == 20

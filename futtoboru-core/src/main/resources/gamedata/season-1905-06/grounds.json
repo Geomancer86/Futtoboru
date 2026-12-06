@@ -63,17 +63,6 @@
     "capacity": 10000
   },
   {
-    "id": "blundell-park",
-    "name": "Blundell Park",
-    "opened": 1899,
-    "description": "Grimsby Town's ground at Cleethorpes, opened 2 September 1899 with a 3-3 Second Division draw with Luton Town (about 4,000); the club left Abbey Park for it in summer 1899.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Blundell_Park"
-    ],
-    "notes": "R-82: original capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
     "id": "brentford-ground",
     "name": "Brentford ground",
     "capacity": 3000,
@@ -225,20 +214,6 @@
     "notes": "START-89: generated ground for norwich-city 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "owlerton-hillsborough",
-    "name": "Owlerton Stadium (Hillsborough)",
-    "opened": 1899,
-    "ownedByClub": true,
-    "description": "The Wednesday's ground from 1899, bought from James Willis Dixon of Hillsborough House; known as Owlerton Stadium until renamed Hillsborough in 1914.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hillsborough_Stadium",
-      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
-    ],
-    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
     "id": "pittodrie",
     "name": "Pittodrie",
     "description": "Aberdeen, first used by the old Aberdeen FC in 1899 and taken over by the 1903 merged club (first match 15 Aug 1903, about 8,000).",
@@ -287,18 +262,6 @@
     "notes": "START-89: generated ground for queens-park-rangers 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "saltergate",
-    "name": "Saltergate",
-    "opened": 1871,
-    "description": "Chesterfield's ground, opened in 1871 as the New Recreation Ground and shared with the cricket club until 1894, when the football club paid the full rent.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Saltergate",
-      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
-    ],
-    "notes": "R-69: the club owned the ground per the page; 8,504 is the late capacity and not an 1899 figure (record 30,561 v Tottenham, Feb 1938); the pitch sloped from north to south and the club removed a hill in the north-west corner and enlarged the grandstand (about 800) around the move into the League. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
     "id": "stamford-bridge",
     "name": "Stamford Bridge",
     "opened": 1877,
@@ -329,19 +292,6 @@
     ],
     "notes": "R-82: dates of use not given; replaced by the Anlaby Road ground in March 1906. (The Circle (stadium) page was not found.) START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000
-  },
-  {
-    "id": "the-hawthorns",
-    "name": "The Hawthorns",
-    "capacity": 35500,
-    "opened": 1900,
-    "ownedByClub": false,
-    "description": "West Bromwich Albion's ground from 1900, on land owned by Sandwell Park Colliery, replacing Stoney Lane (1885-1900).",
-    "sources": [
-      "https://en.wikipedia.org/wiki/The_Hawthorns",
-      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
-    ],
-    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639."
   },
   {
     "id": "tunbridge-wells-rangers-ground",

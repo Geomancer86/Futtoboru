@@ -5213,19 +5213,6 @@
     "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Fred_Gibson_(soccer,_born_1888) for coventry-city. Wikipedia infobox span 1919–1922 (both years printed). Birth 1888-12-08 as printed in the infobox. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "fred-hawkes-1881",
-    "firstName": "Fred",
-    "lastName": "Hawkes",
-    "born": "1881-04-17",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5495407",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "R-524: Wikidata P54 full statement (club list holds luton-town) with span 1899-1920, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "fred-hawley-1890",
     "firstName": "Fred",
     "lastName": "Hawley",

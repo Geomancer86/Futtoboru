@@ -1,0 +1,29 @@
+{
+  "club": {
+    "portsmouth": {
+      "hook": "Una sociedad formada en 1898 que construyó Fratton Park y fue segunda en su primera temporada.",
+      "history": [
+        "El Portsmouth se formó el 5 de abril de 1898 en el 12 de High Street, en Old Portsmouth, como sociedad de fútbol y atletismo presidida por John Brickwood. La sociedad compró un huerto en Milton a la familia Goldsmith; Fratton Park se abrió al público el 15 de agosto de 1899.",
+        "El Pompey ganó 2-0 su primer partido, un amistoso contra el Southampton el 6 de septiembre de 1899, y 2-0 su primer partido de la Southern League, contra el Reading, tres días después. Había sido admitido directamente en la División Uno.",
+        "En 1899-1900 ganó 20 de 28 y fue segundo detrás del Tottenham; en 1900-01 acabó tercero y ganó la Western League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
+        "https://en.wikipedia.org/wiki/Fratton_Park",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "queens-park-rangers": {
+      "hook": "Un club del oeste de Londres que cambió de campo muchas veces antes de entrar en la Southern League en 1899.",
+      "history": [
+        "El Queens Park Rangers hace remontar su fundación al Christchurch Rangers de 1882 y a una fusión con el St Jude's hacia 1886; la fuente no es coherente sobre cuál fecha cuenta. El nombre viene del barrio de Queen's Park, en el noroeste de Londres.",
+        "El club se hizo profesional en 1889 y jugó en Welford Fields y luego en una serie de campos, entre ellos Barn Elms, antes de instalarse en el Kensal Rise Athletic Ground en 1899.",
+        "Ese año entró en la Southern League, acabó octavo de quince en 1899-1900 y, en la misma temporada, ganó 1-0 en casa del Wolverhampton Wanderers en la FA Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    }
+  }
+}
