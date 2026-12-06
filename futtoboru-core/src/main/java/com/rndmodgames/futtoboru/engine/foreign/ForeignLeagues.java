@@ -32,6 +32,10 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * league id (the overloads without one are Argentina's). A league's season cache and its RNG fork carry its id
  * ({@code foreign:<league>:<year>}, the name Argentina always used, so its seasons do not change).
  * <p>
+ * W65-09 (D73): a league whose manifest entry has {@code relegation.mode swap} changes members between generated seasons:
+ * the bottom {@code count} of the season before leave and as many seeded picks from its pool (and clubs relegated
+ * earlier) come in ({@code seed.fork("world:swap:<league>:<year ended>")}). Closed membership stays the default.
+ * <p>
  * Nothing is saved: a season is a pure function of the game's seed, its league and its year (clubs, fixtures and scores are drawn
  * from {@code seed.fork("foreign:...")}, a generated season's strengths from the table of the season before), and what
  * the player sees is that season cut at the game's date. So no save version moves, the paper and the screen agree,
@@ -522,6 +526,50 @@ public final class ForeignLeagues {
             } catch (IOException | RuntimeException e) {
                 Log.error(Log.DATA_LOADING, "ForeignLeagues", "cannot read " + resource + ": " + e);
             }
+            for (ForeignLeagueManifest.PoolClub c : entry.relegation().pool()) { // W65-09: the pool's own names
+                if (c.name() != null) {
+                    names.putIfAbsent(c.id(), c.name());
+                }
+            }
+        }
+
+        /**
+         * W65-09: the swap at the end of {@code before}: its bottom {@code count} leave {@code clubs} and as many seeded
+         * picks come in from the outside clubs (the pool, then clubs relegated in earlier swaps; never one just sent
+         * down). Fewer come in (and so fewer leave) when the outside runs short; at least two members stay.
+         *
+         * @return the clubs that came in
+         */
+        private List<String> swap(long seed, Season before, List<Row> beforeRows, List<String> clubs) {
+            ForeignLeagueManifest.Relegation rel = entry.relegation();
+            int n = Math.min(rel.count(), Math.max(0, clubs.size() - 2));
+            List<String> down = new ArrayList<>();
+            for (int i = beforeRows.size() - 1; i >= 0 && down.size() < n; i--) {
+                down.add(beforeRows.get(i).club());
+            }
+            List<String> outside = new ArrayList<>();
+            for (ForeignLeagueManifest.PoolClub c : rel.pool()) {
+                if (!clubs.contains(c.id()) && !outside.contains(c.id())) {
+                    outside.add(c.id());
+                }
+            }
+            // clubs relegated in earlier swaps: members of a season since the last real one, not of the one ended
+            for (int y = Math.max(entry.firstYear(), lastRealYear()); y < before.year(); y++) {
+                for (String c : season(seed, y).clubs()) {
+                    if (!clubs.contains(c) && !outside.contains(c)) {
+                        outside.add(c);
+                    }
+                }
+            }
+            RandomSource rng = RandomSource.seeded(seed).fork(swapForkName(entry.id(), before.year()));
+            for (int i = outside.size() - 1; i > 0; i--) {
+                Collections.swap(outside, i, rng.nextInt(i + 1));
+            }
+            int moves = Math.min(down.size(), outside.size());
+            List<String> up = new ArrayList<>(outside.subList(0, moves));
+            clubs.removeAll(down.subList(0, moves));
+            clubs.addAll(up);
+            return up;
         }
 
         /** The members of a generated season: the clubs of the season before. */
@@ -532,10 +580,16 @@ public final class ForeignLeagues {
             // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
             Map<String, Double> strength = new LinkedHashMap<>();
             ForeignLeagueManifest.Rules rules = entry.rules();
-            for (Row r : before.finalRows().isEmpty() ? table(before.clubs(), before.results(), LocalDate.MAX, rules)
-                    : before.finalRows()) {
+            List<Row> beforeRows = before.finalRows().isEmpty()
+                    ? table(before.clubs(), before.results(), LocalDate.MAX, rules) : before.finalRows();
+            for (Row r : beforeRows) {
                 double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
                 strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            if (entry.relegation().swaps()) { // W65-09: the bottom clubs swap with the pool
+                for (String up : swap(seed, before, beforeRows, clubs)) {
+                    strength.put(up, PROMOTED_STRENGTH);
+                }
             }
             List<Result> results = new ArrayList<>();
             int n = clubs.size();
@@ -587,6 +641,14 @@ public final class ForeignLeagues {
     static String forkName(String league, int year) {
         return "foreign:" + league + ":" + year;
     }
+
+    /** W65-09: the RNG fork of the swap at the end of a season: {@code world:swap:<league>:<year ended>} */
+    static String swapForkName(String league, int year) {
+        return "world:swap:" + league + ":" + year;
+    }
+
+    /** W65-09: the strength of a club come up from the pool, below the middle ({@code placeholder}, D30) */
+    static final double PROMOTED_STRENGTH = 0.35;
 
     /** Poisson goals (Knuth), the mean kept above a floor so no side is shut out for ever. */
     private static int goals(RandomSource rng, double mean) {
