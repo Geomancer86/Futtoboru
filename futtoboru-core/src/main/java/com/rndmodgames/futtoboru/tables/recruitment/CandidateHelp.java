@@ -86,11 +86,11 @@ final class CandidateHelp {
         Advice a = advise(rows);
         VisTable t = new VisTable(true);
         t.add(wrapped(LanguageModLoader.getValue("candidates_help_what"), "text.muted")).left()
-                .width(UiTheme.size("text.wrap")).row();
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         if (!a.adviceLine().isEmpty()) {
-            t.add(wrapped(a.adviceLine(), "state.positive")).left().width(UiTheme.size("text.wrap")).row();
+            t.add(wrapped(a.adviceLine(), "state.positive")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
-        t.add(wrapped(a.stepLine(), "accent")).left().width(UiTheme.size("text.wrap")).row();
+        t.add(wrapped(a.stepLine(), "accent")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         return t;
     }
 
@@ -99,9 +99,9 @@ final class CandidateHelp {
         Advice a = advise(rows);
         VisTable t = new VisTable(true);
         if (!a.adviceLine().isEmpty()) {
-            t.add(wrapped(a.adviceLine(), "state.positive")).left().width(UiTheme.size("text.wrap")).row();
+            t.add(wrapped(a.adviceLine(), "state.positive")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
-        t.add(wrapped(a.stepLine(), "accent")).left().width(UiTheme.size("text.wrap")).row();
+        t.add(wrapped(a.stepLine(), "accent")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         return t;
     }
 

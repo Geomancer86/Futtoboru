@@ -217,7 +217,7 @@ public class TacticSheetScreenTable extends VisTable {
         line.setName(STATUS);
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
-        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).row();
+        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** a library tactic in the choice box */

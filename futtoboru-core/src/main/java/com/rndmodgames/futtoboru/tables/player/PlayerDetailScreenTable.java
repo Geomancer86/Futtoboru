@@ -1249,7 +1249,7 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(LanguageModLoader.getValue("player_bio"))).left().top().width(UiTheme.size("col.label"));
             VisLabel bio = new WrapLabel(h.bio);
             bio.setWrap(true);
-            infoTable.add(bio).left().width(UiTheme.size("text.wrap.narrow"));
+            infoTable.add(bio).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         }
     }
 

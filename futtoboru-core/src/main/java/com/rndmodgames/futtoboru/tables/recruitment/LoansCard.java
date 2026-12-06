@@ -284,7 +284,7 @@ public final class LoansCard {
         if (name != null) {
             l.setName(name);
         }
-        t.add(l).left().width(UiTheme.size("text.wrap")).row();
+        t.add(l).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }
 
     private static String text(String key) {

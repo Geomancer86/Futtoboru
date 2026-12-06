@@ -102,7 +102,7 @@ public final class PerceptionCard {
         VisLabel club = new WrapLabel(LanguageModLoader.format("perceive_club_view", summary(report.consensus(), p,
                 numbers)));
         club.setWrap(true);
-        card.add(club).left().width(UiTheme.size("text.wrap")).colspan(2).row();
+        card.add(club).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).colspan(2).row();
 
         VisTable groups = new VisTable(true);
         boolean keeper = p.getPosition() == Position.GOALKEEPER;
@@ -134,7 +134,7 @@ public final class PerceptionCard {
                 line.setColor(UiTheme.color("text.muted"));
             }
             VisTable said = new VisTable();
-            said.add(line).left().width(UiTheme.size("text.wrap.narrow")).row();
+            said.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             if (v.minutes() > 0) {
                 // PT1-04: his word and stars per area, as precise as he is
                 said.add(areas(v.ranges(), keeper, true)).left().padTop(UiTheme.space("xxs")).row();

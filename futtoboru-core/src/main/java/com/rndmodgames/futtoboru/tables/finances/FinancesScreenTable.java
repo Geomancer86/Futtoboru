@@ -402,7 +402,7 @@ public class FinancesScreenTable extends VisTable {
         card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT || f.kind() == FinanceForecast.Kind.IN_DEBT
                 ? "state.negative" : f.kind() == FinanceForecast.Kind.MENDING ? "state.warning"
                 : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
-                .width(UiTheme.size("text.wrap")).row();
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {
             card.add(Cards.tinted(LanguageModLoader.format("finances_forecast_rate", books(f.weeklyRate())),
                     "text.secondary")).colspan(2).left().row();
@@ -654,7 +654,7 @@ public class FinancesScreenTable extends VisTable {
         section(LanguageModLoader.getValue("finances_budget"));
         if (b == null || !b.isPlanned()) {
             this.add(Cards.prose(LanguageModLoader.getValue("finances_budget_none"), "text.secondary")).left()
-                    .width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("sm")).row();
+                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).row();
             return;
         }
         sub(LanguageModLoader.format("finances_budget_season", ContractCalendar.seasonName(b.getSeason())));

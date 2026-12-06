@@ -166,7 +166,7 @@ public class CandidatesScreenTable extends VisTable {
                 VisLabel more = new WrapLabel(text(key));
                 more.setWrap(true);
                 more.setColor(UiTheme.color("text.muted"));
-                this.add(more).left().width(UiTheme.size("text.wrap")).row();
+                this.add(more).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             }
         }
         // the next step: our pick and what to do (filled once the rows are built)
@@ -197,8 +197,8 @@ public class CandidatesScreenTable extends VisTable {
         VisLabel count = new WrapLabel(GameFormat.plural("candidates_count", men.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
-        top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
-                .padLeft(UiTheme.space("lg"));
+        VisTable actions = new VisTable(true); // FIX-FITPANE: the second half of the row, under the first when narrow
+        actions.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left();
         // R-05: the club's shortlist
         VisTextButton shortlist = new VisTextButton(LanguageModLoader.format("candidates_shortlist",
                 Shortlists.listed(save, currentClub).size()));
@@ -208,7 +208,7 @@ public class CandidatesScreenTable extends VisTable {
                 openShortlist();
             }
         });
-        top.add(shortlist).left().padLeft(UiTheme.space("lg"));
+        actions.add(shortlist).left().padLeft(UiTheme.space("lg"));
         VisTextButton order = new VisTextButton(controls.column() == null ? text("candidates_sort_pool")
                 : controls.column() == CandidateListData.Column.PICK ? text("candidates_sort_rec")
                         : text("candidates_sort_by"));
@@ -220,8 +220,8 @@ public class CandidatesScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        top.add(order).left().padLeft(UiTheme.space("lg"));
-        this.add(top).left().row();
+        actions.add(order).left().padLeft(UiTheme.space("lg"));
+        this.add(new com.rndmodgames.futtoboru.ui.SideBySide(top, actions, UiTheme.space("lg"), 0, false)).left().row();
         VisTable filters = controls.filterBar(this::updateDynamicComponents);
         // TRF-11: the Abroad filter swaps the pool for the men of clubs in other countries we may approach
         ListControls.check(filters, ABROAD_KEY, abroad, on -> abroad = on, this::updateDynamicComponents);
@@ -243,7 +243,7 @@ public class CandidatesScreenTable extends VisTable {
             strip.setName(DEADLINE_STRIP);
             strip.setWrap(true);
             strip.setColor(UiTheme.color("state.warning"));
-            this.add(strip).left().width(UiTheme.size("text.wrap")).padBottom(UiTheme.space("sm")).row();
+            this.add(strip).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padBottom(UiTheme.space("sm")).row();
         }
         // ARG-PLAY-3: under a strictly amateur body (the AAFL), money or a clerkship slipped to a man of a rival club
         VisTable marron = MarronCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
@@ -307,14 +307,18 @@ public class CandidatesScreenTable extends VisTable {
         UiFit.fit(list); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(list);
         UiFit.open(scroll);
-        VisTable body = new VisTable(true);
-        body.add(scroll).grow().top();
+        VisTable body;
         if (open != null) {
             VisTable panel = detail(save, open, today);
             panel.setName("cand-panel");
             VisScrollPane side = UiScroll.vertical(panel);
             UiFit.open(side);
-            body.add(side).width(PANEL_W).growY().top();
+            // FIX-FITPANE: the panel moves under the list when the content panel is too narrow for both (960x540);
+            // beside it, list and panel pinned the screen 185 px wider than the panel, which cut it off
+            body = new com.rndmodgames.futtoboru.ui.SideBySide(scroll, side, UiTheme.space("xs"), PANEL_W, true);
+        } else {
+            body = new VisTable(true);
+            body.add(scroll).grow().top();
         }
         UiFit.fit(body);
         this.add(body).grow().row();
@@ -558,12 +562,12 @@ public class CandidatesScreenTable extends VisTable {
         VisLabel head = PlayerLink.to(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
                 p, person.getName() + " " + person.getLastname());
         head.setColor(UiTheme.color("accent"));
-        t.add(head).left().width(inner).row();
+        t.add(head).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         String plays = c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
         VisLabel where = new WrapLabel(origin(c, person) + " - " + plays);
         where.setWrap(true);
         where.setColor(UiTheme.color("text.secondary"));
-        t.add(where).left().width(inner).row();
+        t.add(where).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         // REC-READ: why he is in the list and the next step
         boolean onList = r.entry() != null && r.entry().isListed();
         RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, onList, today));
@@ -572,7 +576,7 @@ public class CandidatesScreenTable extends VisTable {
         step.setWrap(true);
         step.setName("rec-read-step");
         step.setColor(UiTheme.color("text.secondary"));
-        t.add(step).left().width(inner).padTop(UiTheme.space("xs")).row();
+        t.add(step).left().width(inner).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         // the trainer
         t.add(panelHead("candidates_col_trainer")).left().padTop(UiTheme.space("sm")).row();
         boolean keeper = p.getPosition() == Position.GOALKEEPER;
@@ -585,7 +589,7 @@ public class CandidatesScreenTable extends VisTable {
             t.add(level).left().row();
             VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
             detail.setWrap(true);
-            t.add(detail).left().width(inner).row();
+            t.add(detail).left().width(inner).minWidth(WrapLabel.narrowest()).row();
             t.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
                     .padTop(UiTheme.space("xxs")).row();
         } else {
@@ -600,14 +604,14 @@ public class CandidatesScreenTable extends VisTable {
         for (CandidateOpinions.Judge j : r.judges()) {
             VisLabel said = new WrapLabel(CandidateSourcesText.judgeLine(j));
             said.setWrap(true);
-            t.add(said).left().width(inner).padTop(UiTheme.space("xxs")).row();
+            t.add(said).left().width(inner).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
             t.add(PerceptionCard.stars(CandidateSourcesText.judgeStars(j))).left().row();
         }
         String doubt = CandidateSourcesText.disagreeLine(r.judges());
         if (!doubt.isEmpty()) {
             VisLabel said = new WrapLabel(doubt);
             said.setWrap(true);
-            t.add(said).left().width(inner).row();
+            t.add(said).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         }
         // the committee
         t.add(panelHead("candidates_col_committee")).left().padTop(UiTheme.space("sm")).row();
@@ -617,13 +621,13 @@ public class CandidatesScreenTable extends VisTable {
         if (v.committee().wage() == CandidateOpinions.Wage.OVER) {
             committee.setColor(UiTheme.color("state.warning"));
         }
-        t.add(committee).left().width(inner).row();
+        t.add(committee).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         // who tipped him
         if (v.tipped() && r.entry() != null) {
             t.add(panelHead("candidates_col_tip")).left().padTop(UiTheme.space("sm")).row();
             VisLabel tip = new WrapLabel(CandidateSourcesText.suggestedBy(r.entry()));
             tip.setWrap(true);
-            t.add(tip).left().width(inner).row();
+            t.add(tip).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         }
         // the secondary actions: Report, Offer (once he is listed), Compare, trial
         VisTable actions = new VisTable(true);
