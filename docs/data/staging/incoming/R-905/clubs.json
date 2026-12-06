@@ -1,0 +1,49 @@
+[
+  {
+    "id": "jose-galvez-chimbote",
+    "name": "José Gálvez",
+    "fullName": "José Gálvez Foot Ball Club",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ],
+    "notes": "R-905: printed \"José Gálvez\" in the 1971 and 1972 Descentralizado (es Wikipedia links José Gálvez FBC / José Gálvez Foot Ball Club, city Chimbote); promoted for 1971. Not merged with sport-jose-galvez-lima (La Victoria, Lima, founded 1907, champion 1915-16) on the name alone: review whether they are related. No founding date printed on the pages read."
+  },
+  {
+    "id": "union-tuman",
+    "name": "Unión Tumán",
+    "fullName": "Unión Tumán",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ],
+    "notes": "R-905: printed \"Unión Tumán\" in the 1971 and 1972 Descentralizado (city Tumán); promoted for 1971. The 1971 page links the standings row to Club Sport José Pardo and the teams list to Club Federado José Pardo (a club of the Tumán sugar estate); no founding date read."
+  },
+  {
+    "id": "atletico-deportivo-olimpico-callao",
+    "name": "Atlético Deportivo Olímpico",
+    "fullName": "Atlético Deportivo Olímpico",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971"
+    ],
+    "notes": "R-905: printed \"Atlético Deportivo Olímpico\" in the 1971 Descentralizado (page link Atlético Deportivo Olímpico, city Callao); promoted for 1971, 14th and relegated. No founding date read."
+  },
+  {
+    "id": "central-espanol-montevideo",
+    "name": "Central Español",
+    "fullName": "Central Español Fútbol Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
+    ],
+    "notes": "R-905: printed \"Central Español\" in the Uruguayan Primera Division 1971 and 1972 (promoted for 1971 as Segunda 1970 play-off runner-up). City not printed on the pages read (Montevideo club); no founding date or ground read."
+  }
+]
