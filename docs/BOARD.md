@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CARRY-91 Season 4: a 1890-91 career carries on into 1891-92 | WORKSTATION | `ws/CARRY-91` | 2026-12-05 |
 | FIX-SOAK-LINFIELD (Windows Soak red #174-178) | WORKSTATION | `ws/FIX-SOAK-LINFIELD` | 2026-12-05 |
-| QOL-INBOX (Back numbers digest) | WORKSTATION | `ws/QOL-INBOX` | 2026-12-05 |
 | QOL-PREVIEW + QOL-DASH (small UI) | WORKSTATION | `ws/QOL-PREVIEW` | 2026-12-05 |
 | GB-2 League management committee seat | WORKSTATION | `ws/GB-2` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
@@ -54,7 +53,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **QoL (QOL2 after-report open items, futtoboru-private ui-ux-inventory-2026-12-04/after.html):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| QOL-INBOX | 390 unread letters by late February: file other clubs' results as a "Back numbers" newspaper digest by default (setting to turn off) | Sonnet | after.html §PO items |
 | QOL-PREVIEW | Match Preview taller than the window: move Result only / Minute by minute / Watch up beside the venue card (or a split play button in the top bar) | inline (small UI) | after.html §PO items |
 | QOL-DASH | fixture line: the dash sticks to the home name with a wide gap before the away name; centre it in a shared widget (fix the class at the root) | inline (small UI) | after.html §Before and after |
 
