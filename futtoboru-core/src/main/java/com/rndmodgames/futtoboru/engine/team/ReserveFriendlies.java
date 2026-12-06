@@ -230,8 +230,9 @@ public final class ReserveFriendlies {
             return Reason.NONE;
         }
         if (opponent.getId() == null || opponent.getId().equals(club.getId())
-                || !ContractManager.uniqueClubs(game).contains(opponent)) {
-            return Reason.NO_OPPONENT;
+                || !ContractManager.uniqueClubs(game).contains(opponent)
+                || !com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.withinReach(club, opponent)) {
+            return Reason.NO_OPPONENT; // FIX-ARG-MATCHDAY: a second eleven does not cross the ocean either
         }
         return checkClub(game, opponent, day, today, false) == Reason.NONE ? Reason.NONE : Reason.THEIR_BUSY;
     }

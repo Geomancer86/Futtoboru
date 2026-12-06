@@ -19,6 +19,16 @@ class TopBarNameTest {
         assertNull(MainGameMenuTable.fullName(null));
     }
 
+    /** FIX-ARG-MATCHDAY: a long opponent ends in "..." in the next-fixture fact, cut at a word */
+    @Test
+    void longOpponentNamesAreCutAtAWord() {
+        assertEquals("Accrington", MainGameMenuTable.barName("Accrington"));
+        assertEquals("Preston North End", MainGameMenuTable.barName("Preston North End"));
+        assertEquals("Buenos Aires English...", MainGameMenuTable.barName("Buenos Aires English High School"));
+        assertEquals("Buenos Aires and...", MainGameMenuTable.barName("Buenos Aires and Rosario Railway"));
+        assertNull(MainGameMenuTable.barName(null));
+    }
+
     private static Person person(String name, String lastname) {
         Person p = new Person();
         p.setName(name);

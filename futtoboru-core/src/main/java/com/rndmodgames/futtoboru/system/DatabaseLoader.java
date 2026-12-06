@@ -540,7 +540,11 @@ public class DatabaseLoader {
 
     private void loadCountries(GameData data) {
         Set<String> southern = new HashSet<>(); // ARG-PLAY-2b: the climate's hemisphere
+        java.util.Map<String, String> reach = new java.util.HashMap<>(); // FIX-ARG-MATCHDAY: friendly partners
         for (DataRecord r : data.all(GameData.COUNTRY)) {
+            if (r.has("friendlyReach")) {
+                reach.put(r.id(), r.str("friendlyReach"));
+            }
             if (r.bool("southernHemisphere", false)) {
                 southern.add(r.id());
             }
@@ -565,6 +569,7 @@ public class DatabaseLoader {
             clubsByCountry.put(country.getId(), new ArrayList<>());
         }
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
+        com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
     }
 
