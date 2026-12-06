@@ -101,6 +101,12 @@ public final class ReplyMarks {
                     com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(game, m);
             return r == null || !r.isOpen(); // MOR-02: answered once the secretary chose
         }
+        if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
+        }
+        if (PressLetters.MSG_REPORTER.equals(type)) {
+            return PressLetters.answered(game, m); // DEPTH-PRESS
+        }
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.answered(game, m); // DEL-01a
         }

@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
 | DEPTH-INDIV (individual training on TR-2) | WORKSTATION | `ws/DEPTH-INDIV` | 2026-12-05 |
-| DEPTH-PRESS (press relations + committee motions) | WORKSTATION | `ws/DEPTH-PRESS` | 2026-12-05 |
 | ARG-PLAY-2 (Argentina: engine season windows on the calendar year) | WORKSTATION | `ws/ARG-PLAY-2` | 2026-12-05 |
 | ELECT-92 Season 4 lever: 1892 League expansion / Second Division election campaign (canvass, AI clubs too) | WORKSTATION | `ws/ELECT-92` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
@@ -44,7 +43,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Gameplay:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| DEPTH-PRESS | press relations + monthly committee motions: deepen into real choices with consequences (only 2 merges so far) | Sonnet | D60 P5 |
 | DEPTH-INDIV | individual training on TR-2: per-man focus, visible progress in stars | Sonnet | D60 P5, TR-2 |
 | Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
 

@@ -54,7 +54,9 @@ spirits
 words
 words.ai
 motions.ai
+motions.tabled
 press.ai
+press.letters
 ground-works
 ground-lease
 turf

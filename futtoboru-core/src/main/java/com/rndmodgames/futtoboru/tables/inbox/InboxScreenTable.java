@@ -856,6 +856,12 @@ public class InboxScreenTable extends VisTable {
         if (petition != null) {
             messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
         }
+        // DEPTH-PRESS: the committee's tabled motion (Support / Oppose / Amend) and the reporter's letter
+        VisTable tabledPress = TabledPressLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (tabledPress != null) {
+            messageDetailTable.add(tabledPress).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {

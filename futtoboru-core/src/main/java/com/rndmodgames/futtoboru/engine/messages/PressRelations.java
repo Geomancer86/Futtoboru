@@ -39,9 +39,14 @@ public final class PressRelations {
     public static final String PROMISE_BETTER = "promise_better";
     public static final String NO_COMMENT = "no_comment";
     public static final String LEAK_RUMOUR = "leak_rumour";
+    /** DEPTH-PRESS: a letter to the editor defending the club, only in the week after a defeat */
+    public static final String LETTER_EDITOR = "letter_editor";
 
     public static final List<String> STATEMENTS = List.of(PRAISE_MEN, BLAME_REFEREE, PROMISE_BETTER, NO_COMMENT,
-            LEAK_RUMOUR);
+            LEAK_RUMOUR, LETTER_EDITOR);
+
+    /** DEPTH-PRESS: a letter to the editor may follow a defeat within this many days */
+    public static final int EDITOR_DAYS = 7;
 
     /** a relation is held within this, either way */
     public static final int LIMIT = 100;
@@ -67,6 +72,8 @@ public final class PressRelations {
             return new double[] { 2, 1, 1 };
         case LEAK_RUMOUR:
             return new double[] { 6, 0, -2 };
+        case LETTER_EDITOR:
+            return new double[] { -3, 3, 1 };
         default:
             return new double[] { -1, 0, 0 };
         }
@@ -95,6 +102,40 @@ public final class PressRelations {
             return "press_this_week";
         }
         return null;
+    }
+
+    /**
+     * DEPTH-PRESS: {@link #whyNot(Club, LocalDateTime, PressRules)} for one statement: a letter to the editor needs a
+     * defeat in the last {@link #EDITOR_DAYS} days.
+     */
+    public static String whyNot(Club club, String statement, LocalDateTime now, PressRules rules) {
+        String why = whyNot(club, now, rules);
+        if (why == null && LETTER_EDITOR.equals(statement) && lastDefeat(club, now, EDITOR_DAYS) == null) {
+            return "press_no_defeat";
+        }
+        return why;
+    }
+
+    /** @return the club's latest defeat played in the last {@code days} days up to {@code now}, or null */
+    public static com.rndmodgames.futtoboru.data.Match lastDefeat(Club club, LocalDateTime now, int days) {
+        if (club == null || club.getId() == null || now == null || club.getPlayedMatches() == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.Match best = null;
+        for (com.rndmodgames.futtoboru.data.Match m : club.getPlayedMatches()) {
+            if (m == null || m.getMatchDateTime() == null || m.getHomeGoals() == null || m.getAwayGoals() == null) {
+                continue;
+            }
+            long ago = ChronoUnit.DAYS.between(m.getMatchDateTime().toLocalDate(), now.toLocalDate());
+            boolean home = club.getId().equals(m.getHomeClubId());
+            boolean away = club.getId().equals(m.getAwayClubId());
+            boolean lost = (home && m.getHomeGoals() < m.getAwayGoals()) || (away && m.getAwayGoals() < m.getHomeGoals());
+            if (lost && ago >= 0 && ago <= days
+                    && (best == null || m.getMatchDateTime().isAfter(best.getMatchDateTime()))) {
+                best = m;
+            }
+        }
+        return best;
     }
 
     /** @return how closely a club is watched: 1 for a parish side, more for a great name (placeholder) */
@@ -170,7 +211,7 @@ public final class PressRelations {
      */
     public static boolean give(SaveGame game, Club club, Press.Paper paper, String statement, LocalDateTime now,
             PressRules rules) {
-        if (paper == null || !STATEMENTS.contains(statement) || whyNot(club, now, rules) != null) {
+        if (paper == null || !STATEMENTS.contains(statement) || whyNot(club, statement, now, rules) != null) {
             return false;
         }
         ClubCommittee c = club.getCommittee();
@@ -222,6 +263,28 @@ public final class PressRelations {
     }
 
     /**
+     * DEPTH-PRESS: once a month the committee and the terraces read the club's own paper. A sharp paper costs the
+     * committee's confidence and the supporters' mood {@link PressRules#STANCE_CONFIDENCE} /
+     * {@link PressRules#STANCE_MOOD} points, a soft one adds them, a plain one leaves them (placeholders, D30).
+     *
+     * @return the stance read, or null when the club has no committee or no paper
+     */
+    public static Stance hearsOf(Club club, Press.Paper paper, PressRules rules) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c == null || paper == null) {
+            return null;
+        }
+        Stance stance = stance(club, paper.id(), rules);
+        int sign = stance == Stance.SHARP ? -1 : stance == Stance.SOFT ? 1 : 0;
+        if (sign != 0) {
+            c.setConfidence(clamp(c.getConfidence() + sign * rules.getInt(PressRules.STANCE_CONFIDENCE), 0, 100));
+            SupportersMood s = Supporters.of(club);
+            s.setMood(clamp(s.getMood() + sign * rules.getInt(PressRules.STANCE_MOOD), 0, 100));
+        }
+        return stance;
+    }
+
+    /**
      * D31: on the first Monday of a month every AI secretary gives his club's paper his standing statement (the same
      * {@link #give}, once a week at most); every Monday every relation drifts one point towards nothing.
      *
@@ -242,11 +305,16 @@ public final class PressRelations {
                     e.setRelation(e.getRelation() - Integer.signum(e.getRelation()));
                 }
             }
-            if (TeamSheets.isManaged(club, game) || now.getDayOfMonth() > 7) {
+            if (now.getDayOfMonth() > 7) {
                 continue;
             }
             PoolRegion r = CandidatePools.regionOf(club);
-            if (give(game, club, press.forRegion(r == null ? null : r.dataId()), aiStatement(club, rules), now, rules)) {
+            Press.Paper own = press.forRegion(r == null ? null : r.dataId());
+            hearsOf(club, own, rules); // DEPTH-PRESS: every club alike, the player's too
+            if (TeamSheets.isManaged(club, game)) {
+                continue;
+            }
+            if (give(game, club, own, aiStatement(club, rules), now, rules)) {
                 given++;
             }
         }
