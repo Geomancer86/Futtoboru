@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ECO-13 (D73, ECONOMY_1965): LeagueDistributions (pools 1959-60, TV 1964-65) | WORKSTATION | `ws/ECO-13` | 2026-12-06 |
 | TRF-09 (D73, TRANSFERS_ABROAD): fees between currencies | WORKSTATION | `ws/TRF-09` | 2026-12-06 |
 | C2-07 (D73, COMPETITIONS_V2): generic PyramidSeason step (auto, assign); ThirdDivision as adapter | WORKSTATION | `ws/C2-07` | 2026-12-06 |
 | ECO-12 (D73, ECONOMY_1965): 1965 gates (admission tables 1946-66, visitors' share/levy) | WORKSTATION | `ws/ECO-12` | 2026-12-06 |
