@@ -110,10 +110,11 @@ class OverdraftTests extends BaseTest {
 
     @Test
     void bankRateFollowsTheDatedSeriesWithTheBaringSpike() {
-        assertEquals(0, d("4").compareTo(BankRate.on(RATES, LocalDate.of(1890, 11, 6))));
+        // ECO-16b re-pin: the sourced 1888-92 series (R-411, Palgrave Table 13): 5 per cent from 25 Sep 1890, 4 in Jan 1888
+        assertEquals(0, d("5").compareTo(BankRate.on(RATES, LocalDate.of(1890, 11, 6))));
         assertEquals(0, d("6").compareTo(BankRate.on(RATES, LocalDate.of(1890, 11, 7))), "the Baring crisis");
         assertEquals(0, d("5").compareTo(BankRate.on(RATES, LocalDate.of(1890, 12, 4))));
-        assertEquals(0, d("3").compareTo(BankRate.on(RATES, LocalDate.of(1887, 6, 1))), "before the series: its first");
+        assertEquals(0, d("4").compareTo(BankRate.on(RATES, LocalDate.of(1887, 6, 1))), "before the series: its first");
         // ECO-16 re-pin: the series now runs to 1971 (1899 reads 4 per cent); after its end its last change holds
         assertEquals(0, d("4").compareTo(BankRate.on(RATES, LocalDate.of(1899, 1, 1))), "the continued series");
         assertEquals(0, d("5").compareTo(BankRate.on(RATES, LocalDate.of(1980, 1, 1))), "after it: its last");
@@ -121,7 +122,8 @@ class OverdraftTests extends BaseTest {
                 "Bank Rate plus one point");
         assertEquals("finances_bank_why_baring", Overdraft.whyKey(RATES, LocalDate.of(1890, 11, 20)));
         assertEquals("finances_bank_why_down", Overdraft.whyKey(RATES, LocalDate.of(1890, 12, 20)));
-        assertEquals("finances_bank_why_stands", Overdraft.whyKey(RATES, LocalDate.of(1888, 2, 1)));
+        assertEquals("finances_bank_why_stands", Overdraft.whyKey(RATES, LocalDate.of(1888, 1, 5)));
+        assertEquals("finances_bank_why_down", Overdraft.whyKey(RATES, LocalDate.of(1888, 2, 1)), "3 from 19 Jan 1888");
         assertEquals("The Bank has raised its rate to 6 per cent after the Baring trouble.",
                 LanguageModLoader.format("finances_bank_why_baring", Overdraft.percent(d("6"))).replace("percent",
                         "per cent"));
@@ -151,7 +153,8 @@ class OverdraftTests extends BaseTest {
         club.setClubBalance(d("-520.00"));
         ClubExpenses before = week();
         budgets.beforeBooking(club, before, LocalDateTime.of(1890, 11, 1, 4, 0));
-        assertEquals(0, d("0.50").compareTo(before.getInterestExpenses()), "4 + 1 = 5% a year: " + before);
+        // ECO-16b re-pin: sourced Bank Rate 5 per cent from 25 Sep 1890 (was a 4 per cent placeholder)
+        assertEquals(0, d("0.60").compareTo(before.getInterestExpenses()), "5 + 1 = 6% a year: " + before);
         ClubExpenses baring = week();
         budgets.beforeBooking(club, baring, LocalDateTime.of(1890, 11, 8, 4, 0));
         assertEquals(0, d("0.70").compareTo(baring.getInterestExpenses()), "6 + 1 = 7% a year");

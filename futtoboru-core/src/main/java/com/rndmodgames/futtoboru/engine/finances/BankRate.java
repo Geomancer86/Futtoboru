@@ -17,7 +17,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /**
  * FIN-OD: the Bank of England's rate, a dated series ({@code gamedata/core/finances/bank_rate.json}, spec
  * {@code bank_rate}): each change holds from its day until the next. An overdraft costs this rate plus a margin
- * ({@link FinanceRules#OVERDRAFT_MARGIN}). ECO-16 (D73): the series runs 1888-1971 (1892-93 from the staged R-411
+ * ({@link FinanceRules#OVERDRAFT_MARGIN}). ECO-16 (D73): the series runs 1888-1971 (1888-93 from the staged R-411
  * table, the rest a placeholder, D30) and a country may carry its own series (a record's {@code country}; Argentina's
  * banks from 1888): a club's overdraft follows its own country's series, the Bank of England's where its country has
  * none. The code defaults below are the shipped series, so a pack without the file plays the same game.
@@ -33,25 +33,50 @@ public final class BankRate {
 
     /** The shipped series: "country day rate [reason]", {@link #BASE} for the Bank of England */
     private static final String[] DEFAULTS = {
-            "- 1888-01-01 3",
+            "- 1888-01-01 4",
+            "- 1888-01-12 3.5",
+            "- 1888-01-19 3",
+            "- 1888-02-16 2.5",
             "- 1888-03-15 2 easy-money",
+            "- 1888-05-10 3",
+            "- 1888-06-07 2.5",
             "- 1888-08-09 3",
+            "- 1888-09-13 4",
             "- 1888-10-04 5 gold-drain",
             "- 1889-01-10 4",
-            "- 1889-02-14 3",
+            "- 1889-01-24 3.5",
+            "- 1889-01-31 3",
             "- 1889-04-18 2.5 easy-money",
-            "- 1889-09-26 4",
+            "- 1889-08-08 3",
+            "- 1889-08-29 4",
+            "- 1889-09-26 5",
             "- 1889-12-30 6 gold-drain",
-            "- 1890-02-13 4",
-            "- 1890-04-10 3",
+            "- 1890-02-20 5",
+            "- 1890-03-06 4.5",
+            "- 1890-03-13 4",
+            "- 1890-04-10 3.5",
+            "- 1890-04-17 3",
             "- 1890-06-26 4",
+            "- 1890-07-31 5",
+            "- 1890-08-21 4",
+            "- 1890-09-25 5",
             "- 1890-11-07 6 baring",
             "- 1890-12-04 5",
-            "- 1891-01-22 3",
-            "- 1891-05-07 5 gold-drain",
+            "- 1891-01-08 4",
+            "- 1891-01-22 3.5",
+            "- 1891-01-29 3",
+            "- 1891-04-16 3.5",
+            "- 1891-05-07 4",
+            "- 1891-05-14 5 gold-drain",
+            "- 1891-06-04 4",
+            "- 1891-06-18 3",
             "- 1891-07-02 2.5 easy-money",
-            "- 1891-10-01 3",
-            "- 1892-04-07 2 easy-money",
+            "- 1891-09-24 3",
+            "- 1891-10-29 4",
+            "- 1891-12-10 3.5",
+            "- 1892-01-21 3",
+            "- 1892-04-07 2.5",
+            "- 1892-04-28 2 easy-money",
             "- 1892-10-20 3",
             "- 1893-01-26 2.5",
             "- 1893-05-04 3",
