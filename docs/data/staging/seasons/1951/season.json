@@ -13,7 +13,11 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -166,6 +170,106 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951",
+          "notes": "Span start as printed; weekday not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-25",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951",
+          "notes": "Span end as printed; weekday not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -331,6 +435,80 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-880: 11 clubs, points-only (the played column printed without a header, 20 each; the 220 points fit 110 matches at 2-1-0). Sportivo Luqueno first on 29, no champion label printed; Sport Colombia last on 11, printed \"Relegated\". No results staged."
+    },
+    {
+      "id": "colombian-primera-division-1951",
+      "competition": "colombian-primera-division",
+      "name": "1951 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "boca-juniors-de-cali",
+        "cucuta-deportivo",
+        "deportivo-cali",
+        "deportes-quindio",
+        "santa-fe",
+        "sporting-barranquilla",
+        "junior-barranquilla",
+        "once-deportivo-de-manizales",
+        "deportes-caldas-manizales",
+        "deportivo-pereira",
+        "atletico-bucaramanga",
+        "america-de-cali",
+        "deportivo-samarios",
+        "atletico-nacional",
+        "independiente-medellin",
+        "universidad-nacional-bogota",
+        "huracan-medellin"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+      ],
+      "notes": "R-881: 18 clubs, double round-robin of 34 fechas (306 rows). Millonarios champions, Boca Juniors de Cali runners-up, no play-off. No match date printed. The page infobox says 210 matches but the fecha lists give 306. Fecha lists print \"Atletico Quindio\", the table \"Deportes Quindio\" (one club, deportes-quindio); \"Sporting Barranquilla\" is staged as new club sporting-barranquilla. 17 clubs disagree between the printed table and the rows (exception filed; the fetch tool returns a page summary, so a transcription slip is possible). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1951",
+      "competition": "guayaquil-professional-championship",
+      "name": "1951 Campeonato de Futbol del Guayas",
+      "participants": [
+        "rio-guayas-guayaquil",
+        "patria-guayaquil",
+        "barcelona-sc",
+        "everest-guayaquil",
+        "emelec",
+        "reed-club-guayaquil",
+        "9-de-octubre-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+      ],
+      "notes": "R-881: 8 clubs, home and away, 14 rounds of 4 matches (52 rows staged), 5 July to 25 November 1951 (only the span is printed). Rio Guayas champions (first professional title), Patria runners-up on goal average over level Barcelona and Everest (16 points each). Round 14 is printed identically to round 7 (checked twice), so it is not staged (R-884); the table prints 14 games each, the rows 13. Goals agree with the rows for every club but all 8 clubs differ between table and rows (exception filed). First professional season after the amateur championship (es Wikipedia); Norte America staged as the existing norteamerica-guayaquil and Barcelona as barcelona-sc (the page prints no link). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1951",
+      "competition": "la-paz-football-association-championship",
+      "name": "1951 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "always-ready-la-paz",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion Always Ready, runner-up Bolivar (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1951",
+      "competition": "venezuelan-primera-division",
+      "name": "1951 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "universidad-central-de-venezuela-fc",
+        "loyola-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion Universidad Central, runner-up Loyola S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
     }
   ]
 }

@@ -50,3 +50,8 @@ Findings, with the printed lines:
 - Guayaquil 1955 round 16 as printed: "Valdez 2-0 Emelec", "Ferroviarios 1-1 Everest", "Patria 1-1 Norte America", "Espanol 1-2 Norte America"; 9 de Octubre and Barcelona absent. The table fits only if the Patria line is a 9 de Octubre match (inference, not staged). The Patria v Norte America line is held back (exception filed). The final cuadrangular (6 matches) is in results_1955_ecuador_playoff.csv, its cumulative table only in the edition note. Espanol uses the existing id espanol-guayaquil (1937 amateur Guayaquil club of the same name and division; no new club record).
 
 Left: second sources for Colombia 1951-53 (RSSSF paths not found); Colombia 1954 not re-read (outside this batch); Bolivia and Venezuela unchanged.
+
+## Fold (R-881, 2026-12-06)
+- `incoming/R-881/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

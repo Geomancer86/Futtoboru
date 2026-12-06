@@ -13,7 +13,11 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -166,6 +170,106 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-21",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952",
+          "notes": "Span start as printed; weekday not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-22",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952",
+          "notes": "Span end as printed; weekday not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -331,6 +435,77 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-880: 11 clubs, points-only, no played column printed. Presidente Hayes first on 28, no champion label printed; Sp. San Lorenzo last on 13, printed \"Relegated\". Guarani's 15 points are printed as \"[inferred]\" (the page notes 15 points missing for a full 20-match programme); the printed points then sum to 220. No results staged."
+    },
+    {
+      "id": "colombian-primera-division-1952",
+      "competition": "colombian-primera-division",
+      "name": "1952 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "boca-juniors-de-cali",
+        "deportivo-pereira",
+        "deportivo-cali",
+        "deportes-quindio",
+        "junior-barranquilla",
+        "america-de-cali",
+        "cucuta-deportivo",
+        "santa-fe",
+        "universidad-nacional-bogota",
+        "deportivo-samarios",
+        "deportivo-manizales",
+        "atletico-nacional",
+        "sporting-colombia",
+        "atletico-bucaramanga"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
+      ],
+      "notes": "R-881: 15 clubs, 30 fechas of 7 matches (210 rows; one club rests per fecha), no match date printed. Millonarios champions, Boca Juniors de Cali runners-up, no play-off. Fecha 2 of the second round: Deportivo Samarios v Bucaramanga awarded (W.O.) to Samarios, Bucaramanga having refused to play for non-payment of the participation fee (page footnote): staged without goals. The printed \"rests\" labels of round 10 name Deportivo Manizales although it plays, and the rows give Manizales 30 games and Atletico Nacional 26 against the 28 printed. 12 clubs disagree between table and rows (exception filed). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1952",
+      "competition": "guayaquil-professional-championship",
+      "name": "1952 Campeonato de Futbol del Guayas",
+      "participants": [
+        "norteamerica-guayaquil",
+        "patria-guayaquil",
+        "everest-guayaquil",
+        "barcelona-sc",
+        "9-de-octubre-guayaquil",
+        "valdez-sporting-club",
+        "panama-sporting-guayaquil",
+        "emelec"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952"
+      ],
+      "notes": "R-881: 8 clubs, 14 rounds of 4 matches (56 rows), 21 June to 22 November 1952 (only the span is printed). Norte America champions (first professional title), Patria runners-up, Everest third; no relegation. 6 clubs disagree between table and rows (the page itself notes Norte America: rows give 9 W 4 D 1 L, table 9-2-3); exception filed. Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1952",
+      "competition": "la-paz-football-association-championship",
+      "name": "1952 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "the-strongest",
+        "always-ready-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion The Strongest, runner-up Always Ready (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1952",
+      "competition": "venezuelan-primera-division",
+      "name": "1952 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "la-salle-caracas",
+        "loyola-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion La Salle, runner-up Loyola S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
     }
   ]
 }

@@ -13,7 +13,11 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -166,6 +170,106 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-18",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954",
+          "notes": "Span start as printed; weekday not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-14",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954",
+          "notes": "Span end as printed; weekday not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -332,6 +436,73 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-880: 11 clubs, points-only (played column 20, unlabelled). Cerro Porteno first on 32, no champion label printed; River Plate and Atlantida printed \"Relegated\". Nacional is printed with 22 points on a row after two 19-point rows sharing position 5; the printed points sum to 223, so 22 is probably a misprint of 19 (exception). The page notes that Rubio Nu was not promoted because the top flight was reduced to nine clubs. No results staged."
+    },
+    {
+      "id": "colombian-primera-division-1954",
+      "competition": "colombian-primera-division",
+      "name": "1954 Colombian Primera Division",
+      "participants": [
+        "atletico-nacional",
+        "deportes-quindio",
+        "independiente-medellin",
+        "atletico-manizales",
+        "millonarios",
+        "boca-juniors-de-cali",
+        "america-de-cali",
+        "union-magdalena",
+        "deportivo-cali",
+        "santa-fe"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954"
+      ],
+      "notes": "R-881: 10 clubs, 18 fechas (86 rows staged of 90), fecha dates printed (4 April to 10 October 1954). Atletico Nacional champions (clinched three fechas before the end), Deportes Quindio runners-up, no play-off. Four fixtures have no printed score (Santa Fe v Boca Juniors fecha 9 and Boca Juniors v Santa Fe fecha 18, Union Magdalena v Millonarios fecha 9, Santa Fe v Cali fecha 13) and are not staged; the results matrix marks six walkovers (Union Magdalena v America 1-0, Boca Juniors v Union Magdalena 1-0, Atletico Manizales v Union Magdalena 1-0, Medellin v Union Magdalena 1-0, Millonarios v Boca Juniors 1-0, Union Magdalena v Millonarios 0-1) that the fecha lists do not carry, not staged. Played counts 15 to 18 differ per club as printed. \"(C)\" after Nacional in fecha 16 is unexplained. 2 clubs disagree between table and rows (exception filed). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1954",
+      "competition": "guayaquil-professional-championship",
+      "name": "1954 Campeonato de Futbol del Guayas",
+      "participants": [
+        "valdez-sporting-club",
+        "barcelona-sc",
+        "emelec",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "everest-guayaquil",
+        "norteamerica-guayaquil",
+        "panama-sporting-guayaquil",
+        "ferroviarios-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+      ],
+      "notes": "R-881: 9 clubs, first stage of 18 fechas of 4 matches (72 rows, table = first stage), 18 July to 14 November 1954 (only the span is printed). U.D. Valdez champions (second title, no final cuadrangular played), Barcelona runners-up, Emelec third, Patria fourth. The playoff csv holds the consolation tournament (7 matches; its partial table is not staged: it does not agree with the matches listed) and the promotion play-off Ferroviarios v Panama (6-0 and 0-1, Ferroviarios stays up). The printed points do not follow 2 per win for Valdez (11 W 2 D = 22 printed). 5 clubs disagree between table and rows (exception filed)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1954",
+      "competition": "la-paz-football-association-championship",
+      "name": "1954 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "litoral-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion Litoral, runner-up The Strongest (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1954",
+      "competition": "venezuelan-primera-division",
+      "name": "1954 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-vasco-caracas",
+        "loyola-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion Deportivo Vasco, runner-up Loyola S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
     }
   ]
 }

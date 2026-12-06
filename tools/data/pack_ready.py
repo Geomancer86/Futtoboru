@@ -111,7 +111,8 @@ LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-prim
                  "santiago-football-association-league": "_chile-santiago",
                  "liga-central-de-football-de-santiago": "_chile-santiago",
                  "chilean-primera-division": "_chile-pro", "venezuelan-primera-division": "_venezuela",
-                 "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
+                 "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador",
+                 "guayaquil-professional-championship": "_ecuador"}  # R-881: the professional Guayaquil league from 1951
 
 
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:

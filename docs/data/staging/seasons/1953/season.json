@@ -13,7 +13,11 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -166,6 +170,106 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-12",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953",
+          "notes": "Span start as printed; weekday not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-30",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953",
+          "notes": "Span end as printed; weekday not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -333,6 +437,75 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-880: 11 clubs, points-only (played column 20, unlabelled). Sportivo Luqueno first on 29, no champion label printed; General Genes last on 11, printed \"Relegated\". No results staged."
+    },
+    {
+      "id": "colombian-primera-division-1953",
+      "competition": "colombian-primera-division",
+      "name": "1953 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "deportes-quindio",
+        "boca-juniors-de-cali",
+        "santa-fe",
+        "deportivo-cali",
+        "cucuta-deportivo",
+        "atletico-nacional",
+        "junior-barranquilla",
+        "union-magdalena",
+        "sporting-colombia",
+        "deportivo-pereira",
+        "atletico-bucaramanga"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953"
+      ],
+      "notes": "R-881: 12 clubs, 22 fechas of 6 matches (132 rows), fecha dates printed (19 April to 11 October 1953). Millonarios champions, Deportes Quindio runners-up, no play-off. Atletico Bucaramanga withdrew mid-tournament: table shows 0 points; 9 of its games are walkovers (W.O.) and Santa Fe v Quindio (fecha 19) was awarded to Santa Fe by DIMAYOR (Quindio refused the game Santa Fe offered as a friendly, as Santa Fe lacked its players' registration cards): all 10 staged awarded, without goals, printed score in the note. The printed table counts the walkover scores as printed (e.g. Bucaramanga GA 45). Fecha 6 Union Magdalena 1-2 Boca Juniors is a replay ordered after Boca Juniors protested (first game 3-1 to Union Magdalena annulled). 10 clubs disagree between table and rows by one goal or one result (exception filed). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1953",
+      "competition": "guayaquil-professional-championship",
+      "name": "1953 Campeonato de Futbol del Guayas",
+      "participants": [
+        "valdez-sporting-club",
+        "barcelona-sc",
+        "emelec",
+        "everest-guayaquil",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil",
+        "panama-sporting-guayaquil",
+        "chacarita-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
+      ],
+      "notes": "R-881: 9 clubs, first stage of 18 fechas of 4 matches (72 rows, table = first stage), 12 July to 30 November 1953 (only the span is printed). The best four (Valdez, Barcelona, Emelec, Everest) played a final cuadrangular (6 matches in the playoff csv): Valdez 3 matches 5 points (9-5), Barcelona 4 (6-4), Everest 2 (3-6), Emelec 1 (4-7). U.D. Valdez champions (first title), Barcelona runners-up. Chacarita last, relegated to Serie B; the table prints 14 games for it, the rows 16. 6 clubs disagree between table and rows (exception filed). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1953",
+      "competition": "la-paz-football-association-championship",
+      "name": "1953 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "always-ready-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion Bolivar, runner-up Always Ready (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1953",
+      "competition": "venezuelan-primera-division",
+      "name": "1953 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "universidad-central-de-venezuela-fc",
+        "la-salle-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion Universidad Central, runner-up La Salle (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
     }
   ]
 }
