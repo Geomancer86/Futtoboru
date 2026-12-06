@@ -1,0 +1,39 @@
+[
+  {
+    "id": "coppa-italia",
+    "name": "Coppa Italia",
+    "longName": "Coppa Italia",
+    "type": "CUP",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia",
+      "https://it.wikipedia.org/wiki/Coppa_Italia"
+    ],
+    "notes": "RP-22a: Italian knockout cup; in 1965-66 single matches (extra time, then drawing of lots in the early rounds), Serie A clubs from the first round except Milan, Torino, Internazionale and Juventus who enter at the quarter-finals."
+  },
+  {
+    "id": "copa-del-generalisimo",
+    "name": "Copa del Generalisimo",
+    "longName": "Copa del Generalisimo (Spanish cup)",
+    "type": "CUP",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_del_Generalísimo",
+      "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    ],
+    "notes": "RP-22a: Spanish knockout cup, named Copa del Generalisimo 1940-76 (Copa del Rey since). In 1966: first round of Segunda Division clubs, Primera Division clubs from the round of 32; two legs per tie, a tiebreaker match when level, single-match final."
+  },
+  {
+    "id": "coupe-de-france",
+    "name": "Coupe de France",
+    "longName": "Coupe de France",
+    "type": "CUP",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/Coupe_de_France"
+    ],
+    "notes": "RP-22a: French knockout cup; in 1965-66 single matches with replays (and second replays), Division 1 clubs from the round of 64 (trente-deuxiemes de finale), single-match semi-finals and final."
+  }
+]
