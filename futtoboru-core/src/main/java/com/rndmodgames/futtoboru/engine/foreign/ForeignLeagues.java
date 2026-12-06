@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
-import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -79,7 +78,7 @@ public final class ForeignLeagues {
     /**
      * One season of the league.
      *
-     * @param year      the calendar year (Argentina's season is the calendar year)
+     * @param year      the start year (a CY season is its calendar year; an AM/SJ season "1965" is 1965-66, W65-08)
      * @param generated true when the season is made by rule, not from sources
      * @param clubs     the member clubs' data ids
      * @param results   every league match of the season, by date
@@ -208,7 +207,7 @@ public final class ForeignLeagues {
     public static List<Integer> yearsOn(String league, LocalDate today, long seed) {
         List<Integer> out = new ArrayList<>();
         for (int y = entry(league).firstYear(); y <= LAST_YEAR && y <= today.getYear(); y++) {
-            if (!today.isBefore(season(league, seed, y).opening())) {
+            if (!today.isBefore(opening(league, season(league, seed, y)))) {
                 out.add(y);
             }
         }
@@ -256,12 +255,25 @@ public final class ForeignLeagues {
         return data(league).season(seed, year);
     }
 
+    /**
+     * W65-08: the opening of a season of {@code league}: its first match, else (a season with no match) the day the
+     * manifest's opening rule gives for its start year.
+     */
+    public static LocalDate opening(String league, Season season) {
+        return season.results().isEmpty() ? entry(league).rules().opening(season.year()) : season.opening();
+    }
+
     /** @return the table on {@code today}: the printed one once the season is over, else the matches played so far */
     public static List<Row> tableOn(Season season, LocalDate today) {
+        return tableOn(ARGENTINA, season, today);
+    }
+
+    /** @return the table of a season of {@code league} on {@code today}, the league's points and tie-break (W65-08) */
+    public static List<Row> tableOn(String league, Season season, LocalDate today) {
         if (!season.finalRows().isEmpty() && !today.isBefore(season.closing())) {
             return season.finalRows();
         }
-        return table(season.clubs(), season.results(), today);
+        return table(season.clubs(), season.results(), today, entry(league).rules());
     }
 
     /** @return true when the season's last match is on or before {@code today} */
@@ -338,20 +350,23 @@ public final class ForeignLeagues {
         for (String id : leagues) {
             String league = fill(text.apply(entry(id).textKey()));
             List<String> rows = new ArrayList<>();
-            for (Result r : between(id, seed, from, to)) {
-                if (rows.size() >= PAPER_LINES) {
-                    break;
+            // W65-08: a match belongs to its season (an AM/SJ season's spring matches fall in the year after its key)
+            for (int y : yearsOn(id, to, seed)) {
+                Season s = season(id, seed, y);
+                for (Result r : s.matches()) {
+                    if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
+                        continue;
+                    }
+                    rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
+                            r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
                 }
-                int y = r.date().getYear();
-                boolean sim = season(id, seed, y).generated();
-                rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
-                        r.awayGoals(), clubName(id, r.away(), y)) + (sim ? fill(text.apply("paper_abroad_sim")) : ""));
             }
             results.add(rows);
             Season ended = endedBetween(id, seed, from, to);
             if (ended != null && ended.champion() != null) {
                 champions.add(fill(text.apply("paper_abroad_champions"), clubName(id, ended.champion(), ended.year()),
-                        league, ended.year()) + (ended.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                        league, entry(id).seasonLabel(ended.year()))
+                        + (ended.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
             }
         }
         List<String> lines = new ArrayList<>();
@@ -516,9 +531,10 @@ public final class ForeignLeagues {
             RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year));
             // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
             Map<String, Double> strength = new LinkedHashMap<>();
-            for (Row r : before.finalRows().isEmpty() ? table(before.clubs(), before.results(), LocalDate.MAX)
+            ForeignLeagueManifest.Rules rules = entry.rules();
+            for (Row r : before.finalRows().isEmpty() ? table(before.clubs(), before.results(), LocalDate.MAX, rules)
                     : before.finalRows()) {
-                double ppg = r.played() == 0 ? 1.0 : r.points() / (2.0 * r.played());
+                double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
                 strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
             }
             List<Result> results = new ArrayList<>();
@@ -533,7 +549,8 @@ public final class ForeignLeagues {
                     ring.add(null);
                 }
                 int m = ring.size();
-                LocalDate day = LocalDate.of(year, 4, 23).with(java.time.temporal.TemporalAdjusters.nextOrSame(DayOfWeek.SUNDAY));
+                // W65-08: the opening and round day from the manifest (CY default: the Sunday on or after 23 April)
+                LocalDate day = rules.opening(year);
                 for (int leg = 0; leg < 2; leg++) {
                     for (int round = 0; round < m - 1; round++) {
                         for (int i = 0; i < m / 2; i++) {
@@ -555,7 +572,7 @@ public final class ForeignLeagues {
                     }
                 }
             }
-            List<Row> rows = table(clubs, results, LocalDate.MAX);
+            List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
             return new Season(year, true, clubs, Collections.unmodifiableList(results), List.of(), rows);
         }
     }
@@ -587,6 +604,17 @@ public final class ForeignLeagues {
 
     /** The table of the matches up to {@code today}: points (2 a win, 1 a draw), then goal average, goals for, name. */
     public static List<Row> table(List<String> clubs, List<Result> results, LocalDate today) {
+        return table(clubs, results, today, DEFAULT_RULES);
+    }
+
+    /** ARG-AI's table rules: 2 points a win, 1 a draw, goal average. */
+    private static final ForeignLeagueManifest.Rules DEFAULT_RULES = ForeignLeagueManifest.Rules.defaults(ForeignLeagueManifest.CY);
+
+    /**
+     * W65-08: the table of the matches up to {@code today} by a league's rules: points (its win and draw), then goal
+     * average or goal difference (its tie-break), goals for, name.
+     */
+    public static List<Row> table(List<String> clubs, List<Result> results, LocalDate today, ForeignLeagueManifest.Rules rules) {
         Map<String, int[]> t = new LinkedHashMap<>(); // p w d l gf ga
         for (String c : clubs) {
             t.put(c, new int[6]);
@@ -616,15 +644,15 @@ public final class ForeignLeagues {
         }
         List<Map.Entry<String, int[]>> list = new ArrayList<>(t.entrySet());
         list.sort(Comparator
-                .comparingInt((Map.Entry<String, int[]> e) -> -(2 * e.getValue()[1] + e.getValue()[2]))
-                .thenComparingDouble(e -> -average(e.getValue()))
+                .comparingInt((Map.Entry<String, int[]> e) -> -rules.points(e.getValue()[1], e.getValue()[2]))
+                .thenComparingDouble(e -> rules.goalDifference() ? -(e.getValue()[4] - e.getValue()[5]) : -average(e.getValue()))
                 .thenComparingInt(e -> -e.getValue()[4])
                 .thenComparing(Map.Entry::getKey));
         List<Row> out = new ArrayList<>();
         int pos = 0;
         for (Map.Entry<String, int[]> e : list) {
             int[] v = e.getValue();
-            out.add(new Row(++pos, e.getKey(), v[0], v[1], v[2], v[3], v[4], v[5], 2 * v[1] + v[2]));
+            out.add(new Row(++pos, e.getKey(), v[0], v[1], v[2], v[3], v[4], v[5], rules.points(v[1], v[2])));
         }
         return out;
     }
