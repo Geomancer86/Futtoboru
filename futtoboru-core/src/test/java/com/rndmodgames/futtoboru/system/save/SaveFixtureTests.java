@@ -114,7 +114,7 @@ class SaveFixtureTests {
         SaveGame game = decodeV061().getGame();
         com.rndmodgames.futtoboru.data.League league = game.getMainAuthority().getLeagues().get(0);
         assertEquals(null, league.getDataId(), "the old save has no league data id");
-        assertSame(league, com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(game));
+        assertSame(league, com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL));
         assertEquals(com.rndmodgames.futtoboru.engine.season.Leagues.FOOTBALL_LEAGUE,
                 com.rndmodgames.futtoboru.engine.season.Leagues.dataIdOf(game, league));
         assertTrue(com.rndmodgames.futtoboru.engine.contracts.ContractManager.isLeagueClub(game, game.getCurrentClub()));

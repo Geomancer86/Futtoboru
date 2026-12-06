@@ -67,7 +67,7 @@ class League1892CareerBotTest extends BaseTest {
         ReElectionManager rm = am.getReElectionManager();
         rm.setSizes((l, d) -> {
             SaveGame g = bot.app.getCurrentGame();
-            if (d == null || !Leagues.isFootballLeague(g, l)) {
+            if (d == null || !Leagues.isTopOf(g, l, Leagues.ENGLAND_FL)) {
                 return null;
             }
             if (!d.isBefore(ERA_1892)) {
@@ -77,7 +77,7 @@ class League1892CareerBotTest extends BaseTest {
             return era.has(ReElectionManager.TOP_DIVISION_CLUBS) ? era.getInt(ReElectionManager.TOP_DIVISION_CLUBS) : null;
         });
         rm.setDivisions((l, d) -> {
-            if (d == null || d.isBefore(ERA_1892) || !Leagues.isFootballLeague(bot.app.getCurrentGame(), l)) {
+            if (d == null || d.isBefore(ERA_1892) || !Leagues.isTopOf(bot.app.getCurrentGame(), l, Leagues.ENGLAND_FL)) {
                 return Divisions.NONE;
             }
             return new Divisions(12, d.getYear() == 1892);
@@ -122,7 +122,7 @@ class League1892CareerBotTest extends BaseTest {
             for (String line : r.seasonLines) {
                 sb.append(line).append('\n');
             }
-            League fl = Leagues.footballLeague(r.bot.game());
+            League fl = Leagues.topOf(r.bot.game(), Leagues.ENGLAND_FL);
             if (fl != null) {
                 sb.append(elections(r.bot.game(), fl)).append(membership(r.bot.game())).append('\n');
             }
@@ -151,15 +151,15 @@ class League1892CareerBotTest extends BaseTest {
             calProbe.scan(g);
             calProbe.write(engine());
         }
-        if (Leagues.footballLeague(g) != null) {
-            write(elections(g, Leagues.footballLeague(g))); // FIX-APPLICANTS: the meetings, even when a check fails
+        if (Leagues.topOf(g, Leagues.ENGLAND_FL) != null) {
+            write(elections(g, Leagues.topOf(g, Leagues.ENGLAND_FL))); // FIX-APPLICANTS: the meetings, even when a check fails
         }
         assertEquals(STOP, run.bot.today());
         SaveSizeProbe.assertMay1893Within(SaveSizeProbe.LIMIT_BYTES); // SAVE-93: info line only (no save-size gate)
         GameInvariants.reElectionFillsPlaces("end", g);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues: " + Leagues.inTwoLeagues(g));
 
-        League fl = Leagues.footballLeague(g);
+        League fl = Leagues.topOf(g, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(g);
         assertNotNull(fl);
         assertNotNull(second, "the Second Division was formed at the 1892 meeting");

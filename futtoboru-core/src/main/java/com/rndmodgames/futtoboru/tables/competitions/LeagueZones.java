@@ -66,7 +66,7 @@ public final class LeagueZones {
             return out;
         }
         LocalDate opening = AuthorityManager.nextSeasonStart(startYear(game, league) + 1).toLocalDate();
-        boolean first = Leagues.isFootballLeague(game, league);
+        boolean first = Leagues.isTopOf(game, league, Leagues.ENGLAND_FL);
         boolean second = league == SecondDivision.of(game);
         int pairsNow = first || second ? Math.max(0, Math.min(nz(pairs.apply(league, opening)), clubs / 2)) : 0;
         int reElect = Math.max(0, Math.min(nz(reElection.apply(league, opening)), clubs - 1));

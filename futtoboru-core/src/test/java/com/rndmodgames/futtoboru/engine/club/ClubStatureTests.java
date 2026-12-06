@@ -6,6 +6,8 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -14,7 +16,11 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -170,5 +176,31 @@ class ClubStatureTests extends BaseTest {
         assertNull(loaded.getCurrentClub().getStature(), "older saves carry none");
         ClubStature.ensureAll(loaded, data);
         assertNotNull(loaded.getCurrentClub().getStature());
+    }
+
+    /** C2-05b (D31): a Second Division with no stored level reads level 2 from its pyramid, never the old default 1. */
+    @Test
+    void aSecondDivisionClubIsRatedAtLevelTwo() {
+        League sd = new League();
+        sd.setId(990001L);
+        sd.setName("Second Division");
+        sd.setDataId("football-league-second");
+        Club top = new Club("Second Top");
+        top.setId(990002L);
+        Club last = new Club("Second Last");
+        last.setId(990003L);
+        game.getAllClubs().add(top);
+        game.getAllClubs().add(last);
+        sd.setLeagueClubs(new ArrayList<>(List.of(top, last)));
+        CompetitionEdition e = new CompetitionEdition();
+        e.setStartDate(LocalDateTime.of(1892, 9, 3, 15, 0));
+        e.setFinalStandings(new ArrayList<>(List.of(LeagueStandingRow.of(1, top), LeagueStandingRow.of(2, last))));
+        sd.setEditions(new ArrayList<>(List.of(e)));
+        game.getMainAuthority().getLeagues().add(sd);
+
+        assertNull(sd.getLevel(), "no stored level");
+        assertEquals(2, Leagues.levelOf(game, sd));
+        assertEquals(ClubStature.PLACE_PULL * (60 - 50), ClubStature.desire(game, top, 1892, 50), 1e-9,
+                "a Second Division top place pulls to 60 (level 2), not the First Division's 100");
     }
 }

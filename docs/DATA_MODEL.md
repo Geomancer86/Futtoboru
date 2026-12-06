@@ -579,6 +579,8 @@ trades under `england`'s, which must exist. Fields: `system` (`FREE`/`RETAIN_189
 opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (`OPEN`/`RESIDENCY` + `foreignYears`/
 `QUOTA` + `foreignQuota`/`CLOSED`), `foreignCounts`. Rules that are era events stay there: `retainParam`,
 `feeCapParam`, `wageCapParam` name a `league.*` era parameter, read for `eraCompetition` (`TransferFees`, `WageCap`).
+TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no limit) and `playerShare` (0-1, the
+man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in

@@ -571,6 +571,10 @@ public final class Poaching {
             }
             if (go && a.getFeePence() != null) {
                 body += " " + LanguageModLoader.format("fee_agreed_body", Signings.money(a.getFeePence()));
+                String share = TransferTerms.shareLine(rival, today, a.getFeePence()); // TRF-08
+                if (share != null) {
+                    body += " " + share;
+                }
             }
             if (Shortlists.isHuman(game, own)) {
                 Signings.post(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body);
@@ -627,6 +631,8 @@ public final class Poaching {
             // RULE-FEE: the transfer fee his club accepted passes at the move
             Shortlists.book(to, a.getFeePence(), now);
             Shortlists.receive(from, a.getFeePence(), now);
+            // TRF-08: the man's share of the fee, paid by the buyer (none before the market names one)
+            TransferTerms.book(to, p, c, a.getFeePence(), now);
         }
         int fee = Registrations.retainingFeePence(now.toLocalDate());
         if (fee > 0) {

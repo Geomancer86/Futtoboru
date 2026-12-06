@@ -176,7 +176,7 @@ class AllianceSeasonTests extends BaseTest {
             }
             assertEquals(bottom, aVote.getRetiringIds(), "the Alliance's bottom four");
             for (Long id : aVote.getApplicantIds()) {
-                assertFalse(Leagues.inFootballLeague(world.game, world.game.getClubById(id)),
+                assertFalse(Leagues.lists(Leagues.topOf(world.game, Leagues.ENGLAND_FL), world.game.getClubById(id)),
                         "no League club applies to the Alliance");
             }
 
@@ -209,7 +209,7 @@ class AllianceSeasonTests extends BaseTest {
         world.authorityManager.checkCompetitionsSchedule();
         assertTrue(flVote.isHeld());
         assertFalse(aVote.isHeld(), "the Alliance meets on a later day");
-        assertTrue(Leagues.inFootballLeague(world.game, champion), "elected to the League");
+        assertTrue(Leagues.lists(Leagues.topOf(world.game, Leagues.ENGLAND_FL), champion), "elected to the League");
         assertFalse(Leagues.lists(alliance, champion), "left the Alliance at once");
         assertTrue(Leagues.inTwoLeagues(world.game).isEmpty());
         assertEquals(13, world.league.getLeagueClubs().size());
@@ -220,7 +220,7 @@ class AllianceSeasonTests extends BaseTest {
         assertTrue(aVote.isHeld());
         assertEquals(5, aVote.getPlaces().intValue(), "four retiring places and the champion's empty chair");
         assertFalse(aVote.candidates().contains(champion.getId()));
-        assertTrue(Leagues.inFootballLeague(world.game, champion), "still in the League");
+        assertTrue(Leagues.lists(Leagues.topOf(world.game, Leagues.ENGLAND_FL), champion), "still in the League");
         AnnualMeetingRecord r = AnnualMeeting.find(world.game, champion.getId(), 1889);
         assertNotNull(r, "the champion held its meeting with the Alliance's table");
         assertEquals(Integer.valueOf(1), r.getPlace());

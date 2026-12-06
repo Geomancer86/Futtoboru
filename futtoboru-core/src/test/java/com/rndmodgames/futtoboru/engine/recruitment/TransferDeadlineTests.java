@@ -191,7 +191,7 @@ class TransferDeadlineTests extends BaseTest {
         Club ai = null;
         for (Club c : ContractManager.uniqueClubs(game)) {
             if (ai == null && c.getId() != null && !c.getId().equals(club.getId())
-                    && Leagues.inFootballLeague(game, c)) {
+                    && Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), c)) {
                 ai = c;
             }
         }
@@ -227,11 +227,11 @@ class TransferDeadlineTests extends BaseTest {
         Signings.aiOffers(game, after, application.random());
         Poaching.approachesBetweenClubs(game, after.with(java.time.DayOfWeek.MONDAY), application.random());
         long aiLeagueOffers = game.getOffers().stream().skip(offers)
-                .filter(o -> Leagues.inFootballLeague(game, game.getClubById(o.getClub()))).count();
+                .filter(o -> Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), game.getClubById(o.getClub()))).count();
         assertEquals(0, aiLeagueOffers, "no League club makes an offer past the deadline");
         for (var a : game.getApproaches()) {
             assertFalse(a.getMade() != null && !a.getMade().isBefore(after.minusDays(7))
-                    && Leagues.inFootballLeague(game, game.getClubById(a.getClub())), "no approach past it");
+                    && Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), game.getClubById(a.getClub())), "no approach past it");
         }
         assertFalse(LanguageModLoader.getValue("availability_deadline").startsWith("availability"));
     }

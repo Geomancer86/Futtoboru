@@ -205,7 +205,7 @@ public final class ClubHearsay {
             if (i >= 0) {
                 position = i + 1;
                 size = table.size();
-                level = league.getLevel() != null ? league.getLevel() : 1;
+                level = com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, league); // C2-05b: per pyramid
             }
         }
         List<Match> played = played(club);

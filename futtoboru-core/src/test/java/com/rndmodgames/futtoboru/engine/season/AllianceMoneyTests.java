@@ -295,7 +295,7 @@ class AllianceMoneyTests extends BaseTest {
     @Test
     void aiClubsNeverBookAFriendlyOverAnAllianceFixture() {
         SaveGame game = NewGameFixture.newGame(application);
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         League ally = new League();
         ally.setId(game.getIdAllocator().nextId());
         ally.setName("Football Alliance");
