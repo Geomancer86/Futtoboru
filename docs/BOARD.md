@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ARG-PLAYTEST (D71 Q6: jar + PM plays one Lomas season, then producer build) | WORKSTATION | (PM) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | SCO-CUP (producer pick 6 Dec; gap from PACK-89): the Scottish Cup — cup engine beyond the FA Cup, Scottish clubs (founders + league-less) entered, AI the same | BOOK3PRO | `b3/SCO-CUP` | 2026-12-06 |
-| FIX-PROMOTE16 (D31): promote_season tops squads to 11 only, so re-promoting a pack drops ARG-PLAY-6's 16+ fill; honour a pack's squad target | BOOK3PRO | `b3/FIX-PROMOTE16` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
