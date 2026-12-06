@@ -9,10 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-PARITY (D31): find the merge that moved CompetitionParityTests results (1919-20 runner-up), fix or re-pin | WORKSTATION | `ws/FIX-PARITY` | 2026-12-06 |
 | LD-03 (D73, LEAGUE_DETAIL): LeagueDetail resolver (preset -> override) | WORKSTATION | `ws/LD-03` | 2026-12-06 |
 | ER65-03 (D73, ERA_RULES): England era events 1946-66 | WORKSTATION | `ws/ER65-03` | 2026-12-06 |
 | C2-06 (D73, COMPETITIONS_V2): dated table rules + tie-breaks | WORKSTATION | `ws/C2-06` | 2026-12-06 |
-| C2-04 (D73, COMPETITIONS_V2): bodies in save, SAVE_VERSION migration | WORKSTATION | `ws/C2-04` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
