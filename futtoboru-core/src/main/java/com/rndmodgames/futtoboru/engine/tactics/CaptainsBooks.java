@@ -322,6 +322,9 @@ public final class CaptainsBooks {
             }
         }
         for (HurtCall c : HurtCall.values()) {
+            if (c == HurtCall.SUBSTITUTE) {
+                continue; // SUB-04: the substitute is the trainer's call at the interval, by the rules of the day
+            }
             out.add(new ThenChoice(BookTrigger.Then.HURT_CALL, null, null, c));
         }
         return out;

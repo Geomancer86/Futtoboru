@@ -39,12 +39,11 @@ public class MatchScheduler {
      * G-12a: the admission a club charges, by its standing and the kind of match (economy.json; before, a fixed 1d
      * friendly, 2d League, 2.5d Cup for every club).
      */
-    private BigDecimal ticketPrice(Club seller, Match match) {
+    BigDecimal ticketPrice(Club seller, Match match) {
         BigDecimal price = com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
                 .matchPence(seller, economyOf(seller, match), match));
-        // CRAM-POLISH: the admission follows the price level (1.0 unless the world has inflation); the crowd does not
-        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
-                : game.getCurrentGame().getGameDate().toLocalDate();
+        // ECO-08 (ECONOMY_1965 §4.1): admission is football rule/market money, not a price index, so it no longer
+        // takes the inflation factor (dated admission tables come with ECO-12)
         price = price.multiply(BigDecimal.valueOf(
                 com.rndmodgames.futtoboru.engine.finances.ExhibitionGate.admissionFactorOf(match))); // E-05
         if (seller != null && seller.getCommittee() != null && seller.getCommittee().getAdmissionPercent() != 100) {
@@ -52,8 +51,7 @@ public class MatchScheduler {
             price = price.multiply(BigDecimal.valueOf(seller.getCommittee().getAdmissionPercent()))
                     .divide(BigDecimal.valueOf(100), 6, java.math.RoundingMode.HALF_UP);
         }
-        return com.rndmodgames.futtoboru.system.newgame.Inflation.apply(price,
-                com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game.getCurrentGame(), day));
+        return price;
     }
 
     private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {
