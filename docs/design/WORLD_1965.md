@@ -226,7 +226,7 @@ between an L1 club and the player's club uses the real match engine (CONTINENTAL
   "opening": {"month": 4, "day": 15, "weekday": "SUNDAY"},
   "rounds": "double-round-robin",
   "points": {"win": 2, "draw": 1}, "tieBreak": "goal-average",
-  "detail": "L1",
+  "detail": "squads",
   "relegation": {"mode": "swap", "count": 1, "pool": ["...second-tier club ids"]},
   "resource": "foreign/uruguayan-primera-division.csv",
   "firstYear": 1900,
@@ -237,7 +237,7 @@ between an L1 club and the player's club uses the real match engine (CONTINENTAL
 ```
 
 Rules: `opening` is used for generated seasons only; `relegation` absent = closed membership (today's rule, kept for
-Argentina until §6); `detail` L1 needs club records in `clubs.json`; Brazil's state leagues are entries with
+Argentina until §6); `detail` takes the LEAGUE_DETAIL words (old `L0`/`L1`/`L2` read as aliases, `Detail.parse`); `squads` needs club records in `clubs.json`; Brazil's state leagues are entries with
 `country: brazil` and `region`; a T2 second tier is an entry with `level: 2` and `promotesTo` the T2 top flight
 (the link itself is a COMPETITIONS_V2 qualification edge). `build_foreign.py` reads the manifest and writes every CSV
 from `docs/data/league_table_*` and `results_*`.
