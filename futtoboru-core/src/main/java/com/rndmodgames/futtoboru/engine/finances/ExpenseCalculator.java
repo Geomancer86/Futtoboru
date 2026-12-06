@@ -183,6 +183,11 @@ public class ExpenseCalculator {
         // ECO-11: the contract terms are in the club's own money already; the rest of the week converts below
         boolean ownMoney = BookMoney.rate(club) != null;
         expenses.setPlayerWages(ownMoney ? BigDecimal.ZERO : playerWages);
+        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy;
+        // worked out in engine pounds like the lines above, booked in the club's own money by weekToBooks below
+        expenses.setMenExpenses(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(game != null ? game.getCurrentGame() : null,
+                        club, gameDate.toLocalDate()), level)); // running costs follow the price level
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match

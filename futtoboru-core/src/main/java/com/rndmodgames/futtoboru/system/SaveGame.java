@@ -977,6 +977,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
     private java.util.Map<String, Integer> trainerWages = new java.util.TreeMap<>();
+    /** SCOT-PLAY-2: a human club's men's-expenses policy (engine/era/AmateurExpenses), by club id. Optional. */
+    private java.util.Map<String, String> expensesPolicies = new java.util.TreeMap<>();
 
     /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
     private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
@@ -1047,6 +1049,14 @@ public class SaveGame implements Serializable {
             trainerSearches = new ArrayList<>();
         }
         return trainerSearches;
+    }
+
+    /** SCOT-PLAY-2: the men's-expenses policy a human club chose, by club id (never null; absent = strict) */
+    public java.util.Map<String, String> getExpensesPolicies() {
+        if (expensesPolicies == null) {
+            expensesPolicies = new java.util.TreeMap<>();
+        }
+        return expensesPolicies;
     }
 
     /** @return the weekly wage in pence agreed with the club's engaged trainer, by club id (never null) */

@@ -55,7 +55,7 @@ public final class BookMoney {
             "expensesHistory", Set.of("playerWages", "staffWages", "secretaryWage", "stadiumMaintenance",
                     "pitchMaintenance", "materialsEquipment", "travelExpenses", "matchdayExpenses",
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
-                    "subscriptions", "otherIncome", "stadiumValue"),
+                    "subscriptions", "otherIncome", "stadiumValue", "menExpenses"), // SCOT-PLAY-2: menExpenses
             // relegationWageDrop and sellOnFeePercentage are percentages, not money
             CONTRACTS, Set.of("weeklyWage", "signingBonus", "loyaltyBonus", "agentFee", "appearanceFee",
                     "unusedSubstituteFee", "goalBonus", "assistBonus", "cleanSheetBonus", "manOfTheMatchBonus",

@@ -56,6 +56,20 @@ public final class Amateurism {
         return until != null && day.isBefore(until);
     }
 
+    /** SCOT-PLAY-2: @return true when a strictly amateur body of the country allows no professionals on {@code day} */
+    public static boolean strictCountry(String countryDataId, LocalDate day) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (db == null || countryDataId == null || day == null) {
+            return false;
+        }
+        for (String id : db.getAmateurAuthoritiesOf(countryDataId)) {
+            if (strictBody(id, day)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** @return true when the club's governing body is strictly amateur on {@code day} (no wages, fees or retain) */
     public static boolean strict(SaveGame game, Club club, LocalDate day) {
         return day != null && strictBody(bodyOf(game, club), day);

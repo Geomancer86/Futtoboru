@@ -89,6 +89,9 @@ class StartSeason1890ScotlandTests extends BaseTest {
     static String aiStatus;
     static boolean aiAnswered;
     static boolean aiLetter;
+    static java.math.BigDecimal menExpensesBooked = java.math.BigDecimal.ZERO;
+    static int aiGenerous;
+    static int aiStrictPolicy;
 
     @BeforeAll
     static void start() {
@@ -264,6 +267,21 @@ class StartSeason1890ScotlandTests extends BaseTest {
         charityCupsDefined = CharityCupData.defs(db.getGameData(), 1890).stream()
                 .anyMatch(d -> "glasgow-charity-cup".equals(d.id()));
         strictInOctober = Amateurism.strict(game, club, game.getGameDate().toLocalDate());
+        // SCOT-PLAY-2: the men's expenses booked week by week, and the AI Scots' policies by October (D31)
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : club.getExpensesHistory()) {
+            menExpensesBooked = menExpensesBooked.add(e.getMenExpenses());
+        }
+        for (Club c : game.getAllClubs()) {
+            if (c != club && com.rndmodgames.futtoboru.engine.era.AmateurExpenses.applies(game, c,
+                    game.getGameDate().toLocalDate())) {
+                if (com.rndmodgames.futtoboru.engine.era.AmateurExpenses.GENEROUS.equals(
+                        com.rndmodgames.futtoboru.engine.era.AmateurExpenses.policyOf(game, c))) {
+                    aiGenerous++;
+                } else {
+                    aiStrictPolicy++;
+                }
+            }
+        }
         paidInOctober = paid(club);
         save = SaveCodec.encode(game, "Scotland 1890-91 (SCOT-PLAY-1)", LocalDateTime.of(1890, 10, 1, 0, 0));
     }
@@ -305,6 +323,14 @@ class StartSeason1890ScotlandTests extends BaseTest {
         assertFalse(englishStrict, "English clubs are not under the amateur rule");
         assertTrue(strictInOctober, "still amateur in October 1890");
         assertEquals(0, paidInOctober, "still no wages in October 1890");
+    }
+
+    /** SCOT-PLAY-2: the expenses are a real weekly line; the AI Scots pick their policy by standing and means */
+    @Test
+    void theMensExpensesAreBookedAndTheAiScotsChoose() {
+        assertTrue(menExpensesBooked.signum() > 0, "Dumbarton paid its men expenses: " + menExpensesBooked);
+        assertTrue(aiGenerous > 0, "League clubs in funds pay generously: " + aiGenerous);
+        assertTrue(aiStrictPolicy > 0, "others keep to true travel: " + aiStrictPolicy);
     }
 
     @Test
