@@ -147,6 +147,29 @@ public final class TransferFees {
     }
 
     /**
+     * TRF-09 (TRANSFERS_ABROAD 2.3): {@link #overCap(int, LocalDate)} for a fee between two clubs. In one money it is
+     * exactly the day's test; across moneys each club's market limit is tested in that market's money (the club's
+     * book money): the buyer's on what it pays, the seller's on what it receives at the day's rate.
+     */
+    public static boolean overCap(Club buyer, Club seller, int fee, LocalDate day) {
+        if (day == null) {
+            return false;
+        }
+        if (!TransferMoney.crossed(buyer, seller)) {
+            return overCap(fee, day);
+        }
+        TransferMoney.Fee f = TransferMoney.of(buyer, seller, fee, day);
+        return overOwnCap(buyer, f, day) || overOwnCap(seller, f, day);
+    }
+
+    /** the fee read in {@code owner}'s money against its market's limit (the limit's number is in that money) */
+    private static boolean overOwnCap(Club owner, TransferMoney.Fee f, LocalDate day) {
+        Integer cap = capPence(TransferMarkets.forClub(owner, day), day);
+        return cap != null && TransferMoney.overCap(f,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.ledgerMoney(owner), Shortlists.pounds(cap));
+    }
+
+    /**
      * A rival's opening fee for a man it offers {@code weeklyPence}: whole pounds, within the day's limit. The draw is
      * on its own stream {@code recruit:fee:<rival>:<man>:<day>}, so no other stream moves.
      */
@@ -163,10 +186,14 @@ public final class TransferFees {
         return (int) Math.ceil(feePence * ASK_STEP / PENCE_A_POUND) * PENCE_A_POUND;
     }
 
-    /** @return true when the rival can pay {@code feePence} on top of the season's wage S-02 asks for */
+    /**
+     * @return true when the rival can pay {@code feePence} (engine pence) on top of the season's wage S-02 asks for
+     *         ({@code weeklyPence} in its own money, ECO-11); reckoned in its book money (TRF-09), the same for a £ club
+     */
     public static boolean affords(Club rival, int weeklyPence, int feePence) {
-        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(rival);
-        return balance.subtract(Shortlists.pounds(feePence))
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(rival);
+        return balance.subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(rival,
+                Shortlists.pounds(feePence)))
                 .compareTo(Signings.needed(rival, Shortlists.pounds(weeklyPence))) >= 0;
     }
 

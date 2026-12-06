@@ -96,6 +96,44 @@ class LeagueDistributionsTests {
         }
     }
 
+    private static com.rndmodgames.futtoboru.data.MatchIncome gate(LocalDateTime day, int type, String levy) {
+        com.rndmodgames.futtoboru.data.MatchIncome mi = new com.rndmodgames.futtoboru.data.MatchIncome(1L, 1L,
+                BigDecimal.TEN, 100, day, type);
+        mi.setLeagueLevy(new BigDecimal(levy));
+        return mi;
+    }
+
+    @Test
+    void levyPoolOfTheSeasonIsSharedEqually() {
+        League l = league("football-league", 4);
+        LocalDateTime start = LocalDateTime.of(1964, 8, 1, 0, 0);
+        int league = com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH;
+        l.getLeagueClubs().get(0).getMatchIncomes().add(gate(LocalDateTime.of(1964, 9, 5, 15, 0), league, "30"));
+        l.getLeagueClubs().get(1).getMatchIncomes().add(gate(LocalDateTime.of(1965, 3, 6, 15, 0), league, "10"));
+        // last season's levy and a friendly's do not count
+        l.getLeagueClubs().get(2).getMatchIncomes().add(gate(LocalDateTime.of(1964, 4, 1, 15, 0), league, "500"));
+        l.getLeagueClubs().get(3).getMatchIncomes().add(gate(LocalDateTime.of(1964, 10, 1, 15, 0),
+                com.rndmodgames.futtoboru.data.Match.FRIENDLY_MATCH, "700"));
+        assertEquals(0, new BigDecimal("40").compareTo(LeagueDistributions.levyPool(l, start, END)));
+        // 1950: no pools or TV money yet, only the levy pool, 40 / 4 clubs
+        List<LeagueDistributions.Payment> paid = LeagueDistributions.pay(l, 1950, start, END,
+                LeagueDistributions.defaults(), true);
+        assertEquals(4, paid.size());
+        for (Club c : l.getLeagueClubs()) {
+            assertEquals(0, new BigDecimal("1010").compareTo(c.getClubBalance()));
+            assertEquals(LeagueDistributions.TAG, c.getExpensesHistory().get(0).getTag());
+        }
+        assertTrue(paid.stream().allMatch(p -> LeagueDistributions.LEVY.equals(p.distribution().kind())));
+        Message m = LeagueDistributions.letter(l.getLeagueClubs().get(0), paid, "1964-65", END, (k, a) -> k);
+        assertTrue(m.getPlainTextMessage().contains("league_dist_why_levy"));
+    }
+
+    @Test
+    void noLevyPoolNoLevyPayment() {
+        League l = league("football-league", 3);
+        assertTrue(LeagueDistributions.pay(l, 1950, null, END, LeagueDistributions.defaults(), true).isEmpty());
+    }
+
     @Test
     void equalShareFallsBackToClubsFoundWithoutMembers() {
         LeagueDistributions.Distribution d = new LeagueDistributions.Distribution("x", "b", "pools", 1959,
@@ -117,7 +155,8 @@ class LeagueDistributionsTests {
         assertTrue(m.getTitle().contains("1964-65"));
         assertNull(LeagueDistributions.letter(new Club(), paid, "1964-65", END, (k, a) -> k));
         for (String key : List.of("league_dist_title", "league_dist_line_pools", "league_dist_why_pools",
-                "league_dist_line_tv", "league_dist_why_tv", "league_dist_total")) {
+                "league_dist_line_tv", "league_dist_why_tv", "league_dist_total", "league_dist_line_levy",
+                "league_dist_why_levy")) {
             LanguageBundleKeysTest.assertKeyInAllBundles(key);
         }
     }

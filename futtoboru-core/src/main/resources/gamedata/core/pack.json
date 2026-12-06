@@ -53,6 +53,8 @@
     "finances/rules.json",
     "finances/bank_rate.json",
     "finances/league_distributions.json",
+    "finances/admission.json",
+    "finances/gate_shares.json",
     "grounds.json",
     "health/influenza.json",
     "health/tuning.json",

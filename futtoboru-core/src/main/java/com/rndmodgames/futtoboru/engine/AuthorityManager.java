@@ -378,6 +378,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
         List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
                 com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
+                        edition != null && edition.getStartDate() != null ? edition.getStartDate()
+                                : currentGame.getGameDate().minusWeeks(52),
                         currentGame.getGameDate());
 
         // Create completion and awards messages

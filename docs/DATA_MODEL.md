@@ -322,6 +322,9 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
   advert / tip / agent / released / own; status due / offered / unpaid / listed / ignored), `adverts` = `[{club,
   newspaper, wanted, placed, costPence, replies}]`, `notRetainedListSeason`; `Person.previousClubId` (the club he last
   left). An advert or an agent's fee is one `ClubExpenses` record of period type `ONE_OFF`.
+  TRF-09: an `SaveGame.approaches` entry whose fee crossed moneys keeps `fromCountry`, `toCountry`, `feeCurrency` (the
+  buyer's book money), `feeOriginal` (the fee in it), `feeReceivedCurrency` (the seller's) and `feeRate` (seller's units
+  per buyer's unit on the day of the move); all absent for a fee in one money (optional, no save step).
 - Java: `GameData` checks the same rules; `RecruitmentData` and `LanguageData` (from `DatabaseLoader`) are the
   read-only lookups.
 

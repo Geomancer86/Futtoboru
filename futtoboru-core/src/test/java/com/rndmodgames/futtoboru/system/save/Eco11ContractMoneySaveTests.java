@@ -64,6 +64,8 @@ class Eco11ContractMoneySaveTests {
     @AfterAll
     static void restore() {
         SaveLoadSystem.setGameFolder(null);
+        // FIX-FIXTURELEAK: the 1893 save chose its start season; the next class builds the shipped 1888-89 data
+        DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
     }
 

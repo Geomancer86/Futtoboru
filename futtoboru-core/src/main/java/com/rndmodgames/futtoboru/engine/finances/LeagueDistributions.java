@@ -12,6 +12,8 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
@@ -31,6 +33,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * that holds only some of its divisions pays each club the same share), booked as a one-off income record in the
  * club's own money ({@link Shortlists#receive}, ECO-06). Every member club is paid, the AI's as well as the player's
  * (D31). Before the first record (1959-60) nothing is paid. Sums are placeholders (D30) until research stages them.
+ * <p>
+ * ECO-12's League levy off each home gate (from 1946, {@code gate_shares.json}) is pooled here too: the levy a
+ * league's clubs paid on its League gates over the season is shared back equally among them at season end.
  */
 public final class LeagueDistributions {
 
@@ -40,6 +45,8 @@ public final class LeagueDistributions {
     public static final String MESSAGE_TYPE = "FINANCE_LEAGUE_DISTRIBUTION";
     public static final String POOLS = "pools";
     public static final String TV = "tv";
+    /** ECO-12's gate levy, pooled over the season and paid back out here (not a data record: the season's own sum) */
+    public static final String LEVY = "levy";
 
     /** One share-out: {@code body} pays {@code total} pounds of {@code kind} from season {@code season} to its members. */
     public record Distribution(String id, String body, String kind, int season, BigDecimal total, int members,
@@ -133,18 +140,61 @@ public final class LeagueDistributions {
     }
 
     /**
+     * ECO-12 + ECO-13: the League's levy pool of the season, in engine pounds: the {@code leagueLevy} each member club's
+     * League home gates paid between {@code from} and {@code to} (inclusive; each club's book money back to pounds).
+     */
+    public static BigDecimal levyPool(League league, LocalDateTime from, LocalDateTime to) {
+        BigDecimal pool = BigDecimal.ZERO;
+        if (league == null || league.getLeagueClubs() == null) {
+            return pool;
+        }
+        for (Club c : league.getLeagueClubs()) {
+            if (c == null || c.getMatchIncomes() == null) {
+                continue;
+            }
+            for (MatchIncome mi : c.getMatchIncomes()) {
+                if (mi == null || mi.getMatchType() == null || mi.getMatchType() != Match.LEAGUE_MATCH
+                        || mi.getLeagueLevy().signum() <= 0 || mi.getMatchDate() == null
+                        || from != null && mi.getMatchDate().isBefore(from)
+                        || to != null && mi.getMatchDate().isAfter(to)) {
+                    continue;
+                }
+                pool = pool.add(BookMoney.toPounds(c, mi.getLeagueLevy()));
+            }
+        }
+        return pool.setScale(2, RoundingMode.HALF_UP);
+    }
+
+    /**
      * Pays every member club of {@code league} its equal share of each distribution in force for the season starting
-     * in {@code season} (D31: every club), booked as a one-off income record in the club's own money.
+     * in {@code season} (D31: every club), booked as a one-off income record in the club's own money; no levy pool.
      *
      * @return the payments made (empty before 1959-60 or for a league no record names)
      */
     public static List<Payment> pay(League league, int season, LocalDateTime now, List<Distribution> series) {
+        return pay(league, season, null, now, series, false);
+    }
+
+    /**
+     * {@link #pay} plus, when {@code withLevy}, the season's levy pool ({@link #levyPool} from {@code from} to
+     * {@code now}) shared equally among the league's clubs.
+     */
+    public static List<Payment> pay(League league, int season, LocalDateTime from, LocalDateTime now,
+            List<Distribution> series, boolean withLevy) {
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return List.of();
         }
         List<Payment> paid = new ArrayList<>();
         List<Club> clubs = league.getLeagueClubs();
-        for (Distribution d : inForce(series, league.getDataId(), season)) {
+        List<Distribution> due = new ArrayList<>(inForce(series, league.getDataId(), season));
+        if (withLevy) {
+            BigDecimal pool = levyPool(league, from, now);
+            if (pool.signum() > 0) {
+                due.add(new Distribution("levy-" + league.getDataId() + "-" + season, league.getDataId(), LEVY,
+                        season, pool, 0, List.of(String.valueOf(league.getDataId()))));
+            }
+        }
+        for (Distribution d : due) {
             BigDecimal pounds = d.share(clubs.size());
             if (pounds.signum() <= 0) {
                 continue;
@@ -161,9 +211,9 @@ public final class LeagueDistributions {
         return paid;
     }
 
-    /** {@link #pay} with the loaded game data's records. */
-    public static List<Payment> pay(League league, int season, LocalDateTime now) {
-        return pay(league, season, now, series());
+    /** {@link #pay} with the loaded game data's records and the season's levy pool (since {@code from}). */
+    public static List<Payment> pay(League league, int season, LocalDateTime from, LocalDateTime now) {
+        return pay(league, season, from, now, series(), true);
     }
 
     /**
@@ -185,7 +235,8 @@ public final class LeagueDistributions {
             if (body.length() > 0) {
                 body.append("\n\n");
             }
-            String kind = TV.equals(p.distribution().kind()) ? TV : POOLS;
+            String k = p.distribution().kind();
+            String kind = TV.equals(k) || LEVY.equals(k) ? k : POOLS;
             body.append(text.apply("league_dist_line_" + kind,
                     new Object[] { BookMoney.text(club, p.books()), members(p.distribution()) }));
             body.append(' ').append(text.apply("league_dist_why_" + kind, new Object[0]));

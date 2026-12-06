@@ -667,6 +667,13 @@ public class GameData {
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
+        // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
+        spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
+                "price", "num!", "monthly", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
+                "str");
+        // ECO-12: a country's League gate rule from a day: the visitors' share and the league's levy (AdmissionTables)
+        spec("gate_share", "id", "str!", "country", "ref:country!", "date", "date!", "visitorsShare", "num!", "levy",
+                "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
         spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
                 "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
@@ -753,6 +760,8 @@ public class GameData {
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
+        PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
+        PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
@@ -2752,6 +2761,20 @@ public class GameData {
             }
             if (v.has("total") && v.getDouble("total", 0) <= 0) {
                 report.error(where, "a league distribution's total is above zero");
+            }
+            return;
+        case "admission_price":
+            checkSourced(v, where);
+            if (v.has("price") && v.getDouble("price", 0) <= 0) {
+                report.error(where, "`price` must be above 0");
+            }
+            return;
+        case "gate_share":
+            checkSourced(v, where);
+            for (String k : new String[] { "visitorsShare", "levy" }) {
+                if (v.has(k) && (v.getDouble(k, 0) < 0 || v.getDouble(k, 0) > 0.5)) {
+                    report.error(where, "`" + k + "` is a share from 0 to 0.5");
+                }
             }
             return;
         case "exchange_rate": {
