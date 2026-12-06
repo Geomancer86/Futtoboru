@@ -356,7 +356,40 @@
       "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
       "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
     ],
-    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) have none until a source dates them. A friendly (no competition) is not filtered. A new competition needs adding here to get nets."
+    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) get theirs from press-1891-goal-nets-ireland-argentina. A friendly (no competition) is not filtered. A new competition needs adding here to get nets."
+  },
+  {
+    "id": "press-1891-goal-nets-ireland-argentina",
+    "kind": "equipment",
+    "authority": "press",
+    "announced": "1891-08-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland",
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.goalNets",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.press-1891-goal-nets-ireland-argentina",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
+    "sources": [
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "no source; keeps pre-ER65-01b behaviour. ER65-01b scoped league-1891-goal-nets to named competitions; the Irish League and the Argentine leagues live in season packs, so this country-scoped placeholder (D30) keeps their nets from 1891-92 until a source dates them. The listed page dates the English adoption only, not the Irish or Argentine."
   },
   {
     "id": "press-1891-league-meeting-nets-levy-blackburn-fine",

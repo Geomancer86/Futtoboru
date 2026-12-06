@@ -121,6 +121,17 @@ class EraScopeTests {
                 .forEra(EraRules.at(after, "fa-cup"), 110, 70).nets(), "the ECS pitch of a cup tie");
     }
 
+    /** ER65-01b: the Irish and Argentine leagues keep their nets from 1891-92 (country-scoped placeholder). */
+    @Test
+    void irishAndArgentineMatchesKeepTheirNets() {
+        LocalDate day = LocalDate.of(1892, 3, 5);
+        for (String id : List.of("irish-league", "argentine-first-league", "argentine-primera-division")) {
+            assertTrue(EraRules.goalNets(day, id), id + " in 1892");
+            assertFalse(EraRules.goalNets(LocalDate.of(1891, 8, 31), id), id + " not before 1891-92");
+        }
+        assertArrayEquals(new String[] { "ireland", null }, EraRules.competitionScope("irish-league"));
+    }
+
     @Test
     void theShippedNumberedShirtsReachTheThirdDivisionSouth() {
         LocalDate day = LocalDate.of(1946, 9, 7);
