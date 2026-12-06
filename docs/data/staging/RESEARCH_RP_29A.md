@@ -52,3 +52,8 @@ side at home by venue country.
 - Squads, scorers, referees: not collected (scope).
 - Selection/manager rows (selection.json) are not part of this batch.
 - No season.json exists in this incoming folder; none was written.
+
+## Fold (RP-29a, 2026-12-06)
+- `incoming/RP-29a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `internationals_1965-66.json`: 89 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
