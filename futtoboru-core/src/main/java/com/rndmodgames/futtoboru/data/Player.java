@@ -249,6 +249,20 @@ public class Player implements Serializable {
         this.faBanUntil = faBanUntil;
     }
 
+    /**
+     * TRF-15: a defector's bar (FIFA's, on a man who left a body without its leave); he cannot play until the end of
+     * the day before this one. The bar itself, with its why line, is on his person ({@code PersonBar}). Optional in saves.
+     */
+    private java.time.LocalDateTime defectorBarUntil;
+
+    public java.time.LocalDateTime getDefectorBarUntil() {
+        return defectorBarUntil;
+    }
+
+    public void setDefectorBarUntil(java.time.LocalDateTime defectorBarUntil) {
+        this.defectorBarUntil = defectorBarUntil;
+    }
+
     /** MOR-02: the day his spirits first fell under the low line, still under it; null when not low. Optional in saves. */
     private java.time.LocalDateTime lowSince;
 

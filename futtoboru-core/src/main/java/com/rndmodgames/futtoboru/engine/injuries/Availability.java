@@ -33,6 +33,8 @@ public final class Availability {
         AWAY("availability_away"),
         /** VH-5a: in a retreat for the drink */
         IN_RETREAT("availability_retreat"),
+        /** TRF-15: barred by FIFA for leaving his body without its leave (a defector), until the bar runs out */
+        DEFECTOR_BAR("availability_defector_bar"),
         /** CALL-UP (D44): away with his country for an international on that day */
         CALLED_UP("availability_called_up"),
         /**
@@ -127,6 +129,12 @@ public final class Availability {
                     player.getRetreatUntil().toLocalDate()) + 1;
             return new Status(Reason.IN_RETREAT, null, (int) Math.max(1, left));
         }
+        if (player != null && player.getDefectorBarUntil() != null && (date == null
+                || date.toLocalDate().isBefore(player.getDefectorBarUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getDefectorBarUntil().toLocalDate());
+            return new Status(Reason.DEFECTOR_BAR, null, (int) Math.max(1, left));
+        }
         if (player != null && player.getCallUpDate() != null && (date == null ? player.isCallUpActive()
                 : date.toLocalDate().equals(player.getCallUpDate().toLocalDate()))) {
             return new Status(Reason.CALLED_UP, null, 1);
@@ -151,6 +159,7 @@ public final class Availability {
     public static boolean isAvailable(Player player) {
         return player != null && player.getInjury() == null && player.getRegistrationDue() == null
                 && player.getSuspendedUntil() == null && player.getFaBanUntil() == null && player.getAwayUntil() == null
+                && player.getDefectorBarUntil() == null // TRF-15
                 && !player.isCallUpActive();
     }
 

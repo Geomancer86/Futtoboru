@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.recruitment.StateFootball;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -33,6 +34,8 @@ public final class AbroadCard {
     public static final String APPROACH = "trf11-approach";
     public static final String NONE = "trf11-none";
     public static final String RESULT = "trf11-result";
+    /** TRF-15: the why line of a body that lets no man go abroad (state football) */
+    public static final String CLOSED = "trf15-closed";
 
     /** the last answer of a button (shown on the card; not saved) */
     private static String lastResult;
@@ -56,6 +59,12 @@ public final class AbroadCard {
             r.setName(RESULT);
             r.setColor(UiTheme.color("accent"));
             t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        // TRF-15: the bodies that let no man go (their men are never listed): one why line each
+        for (String line : StateFootball.closedExits(save, club, day)) {
+            VisLabel closed = muted(line);
+            closed.setName(CLOSED);
+            t.add(closed).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         if (men.isEmpty()) {
             VisLabel none = muted(text("trf11_abroad_none"));
