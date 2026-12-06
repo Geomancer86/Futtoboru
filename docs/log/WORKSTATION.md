@@ -1649,3 +1649,5 @@
 - 2026-12-05 · DONE · ARG-PLAY-1 · merged 532db2da (design note + calendar-year contracts; 1893 start already offered by PACK-AR93) · next: ARG-PLAY-2 (~18 engine season windows on the English year), ARG-PLAY-3 (AAFL body + amateur rules), ARG-PLAY-4 (pesos or £: producer), ARG-PLAY-5 (New Game card + es_la text), ARG-PLAY-6 (manifest/gates to L2) · CLAIM · ARG-PLAY-2
 
 - 2026-12-05 · CLAIM · ES-LEVERS, ELECT-92 (producer go), S1 Toshiba soaks, Season 4 release notes (PM docs); 1891-92 gaps sent to research PM
+
+- 2026-12-05 · NOTE · S1 soaks stay with match-engine-council-review (its claim; asked it to run 3 Toshiba soaks); 1891-92 gaps sent to research PM. DONE · Season 4 release notes draft docs/release/SEASON_4_NETS_AND_PENALTIES.md; Season 3 notes: SCOT-PRO + VOTE-91 written in
