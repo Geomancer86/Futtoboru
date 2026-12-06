@@ -1,0 +1,75 @@
+[
+  {
+    "season": "1942",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "colo-colo",
+      "santiago-national"
+    ],
+    "reason": "R-868: round-15 Santiago National v Colo Colo is printed as awarded 0-1 to Colo Colo (originally 2-1) and staged without goals (decided on points); the printed table counts it as a played win: Colo Colo printed 18 played, 10 won, GF 42 against rows 17, 9, 41; Santiago National printed 18 played, 15 lost, GA 65 against rows 17, 14, 64.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile42.html"
+    ]
+  },
+  {
+    "season": "1943",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago"
+    ],
+    "reason": "R-868: the round-17 list prints Santiago Morning in two matches (Santiago Morning 6-3 Santiago National and Audax Italiano 3-4 Santiago Morning) and Badminton in none; the second is not staged. Audax Italiano and Badminton show 17 played in the rows against 18 printed; a missing Audax Italiano 3-4 Badminton fits both printed lines exactly (Audax 4-6-8, GF 29 GA 35; Badminton 6-4-8, GF 36 GA 39), and the other clubs equal their rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile43.html"
+    ]
+  },
+  {
+    "season": "1944",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "universidad-catolica",
+      "santiago-national",
+      "everton-vina-del-mar"
+    ],
+    "reason": "R-868: (1) round 7 Everton v Santiago National is printed 2-1 with the win awarded to Santiago National and staged without goals; the printed table counts it (Santiago National 22 played, 10 won, GF 60 GA 57 against rows 21, 9, 59, 55; Everton 4-5-13, GF 41 GA 65 against rows without it). (2) round 13 prints Santiago Morning twice (Magallanes 2-2 Santiago Morning and Everton 0-2 Santiago Morning) and Universidad Catolica in no match; the Everton row is not staged (it fits Everton 0-2 Universidad Catolica: Universidad Catolica rows 21 played, 10 won, GF 53 against 22, 11, 55 printed; Everton rows 20 played). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile44.html"
+    ]
+  },
+  {
+    "season": "1941",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "deportivo-municipal-lima",
+      "sporting-tabaco-lima",
+      "sport-boys",
+      "sucre-fbc-lima",
+      "atletico-chalaco",
+      "telmo-carbajo-lima"
+    ],
+    "reason": "R-868: the page prints 166 goals in its table but its 56 match rows add up to 164 (re-read once). Win/draw/loss columns equal the rows for every club; goals differ: Municipal GA 15 printed against 16 in the rows, Sporting Tabaco GA 18 against 17, Sport Boys GA 26 against 25, Sucre GF 14 against 13, Chalaco GA 20 against 19, Telmo Carbajo GF 14 against 13. The page also lists a Telmo Carbajo 1-3 Alianza Lima result in its matrix that matches no round row.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941"
+    ]
+  },
+  {
+    "season": "1940-41",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "seleccion-jalisco-guadalajara",
+      "atlante-mexico-city",
+      "club-america-mexico-city",
+      "moctezuma-orizaba"
+    ],
+    "reason": "R-868: the three awarded rows (Asturias v Seleccion Jalisco 15 Dec, Asturias v Atlante 22 Dec, America v Asturias 29 Dec, printed 0-1, 0-1 and 1-0 after the Asturias ineligible-player ruling of 5 Feb 1941) are staged without goals; the printed official table counts them as played results. Rows give Atlante 13 played 10 won GF 47 against printed 14, 11, 48; Seleccion Jalisco 13, 7, 33 against 14, 8, 34; America 13 played 3 won GF 30 against 14, 4, 31; Asturias 11 played 4 lost GA 18 against 14, 7, 20 (the printed GA also is one lower than the awards give). Moctezuma printed GF 25, the rows (incl. Moctezuma 2-1 Asturias of 27 Oct, re-read as printed) give 26.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex41.html"
+    ]
+  }
+]

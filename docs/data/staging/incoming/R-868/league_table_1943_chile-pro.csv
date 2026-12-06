@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1943,1,union-espanola,18,9,8,1,39,26,26,champions,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,2,colo-colo,18,10,4,4,51,26,24,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,3,magallanes,18,10,4,4,47,29,24,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,4,green-cross-santiago,18,9,1,8,51,51,19,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,5,universidad-catolica,18,7,5,6,37,41,19,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,6,santiago-morning,18,7,3,8,45,51,17,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,7,badminton-santiago,18,6,4,8,36,39,16,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,8,universidad-de-chile,18,4,7,7,24,34,15,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,9,audax-italiano,18,4,6,8,29,35,14,,SRC:https://www.rsssf.org/tablesc/chile43.html
+1943,10,santiago-national,18,2,2,14,28,55,6,,SRC:https://www.rsssf.org/tablesc/chile43.html

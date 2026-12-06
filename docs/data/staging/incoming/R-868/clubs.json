@@ -1,0 +1,49 @@
+[
+  {
+    "id": "seleccion-jalisco-guadalajara",
+    "name": "Seleccion Jalisco",
+    "fullName": "Seleccion Jalisco",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex41.html",
+      "https://www.rsssf.org/tablesm/mex43.html"
+    ],
+    "notes": "R-868: the Jalisco state selection in the Mexico City Liga Mayor 1940-41 to 1942-43 (RSSSF mex43 prints Guadalajara as its city); dissolved at the move to professionalism in 1943."
+  },
+  {
+    "id": "moctezuma-orizaba",
+    "name": "Moctezuma",
+    "fullName": "Moctezuma (Orizaba)",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex43.html",
+      "https://www.rsssf.org/tablesm/mex44.html"
+    ],
+    "notes": "R-868: Moctezuma of Orizaba (city printed in the mex43-mex45 tables), in the Mexico City Liga Mayor 1940-41 to 1944-45; Copa Mexico winner 1942-43."
+  },
+  {
+    "id": "ado-orizaba",
+    "name": "A.D.O.",
+    "fullName": "A.D.O. (Orizaba)",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex44.html",
+      "https://www.rsssf.org/tablesm/mex45.html"
+    ],
+    "notes": "R-868: A.D.O. of Orizaba (city printed in the mex44 and mex45 tables), in the professional Liga Mayor 1943-44 and 1944-45."
+  },
+  {
+    "id": "santiago-barranco-lima",
+    "name": "Santiago Barranco",
+    "fullName": "Santiago Barranco",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942"
+    ],
+    "notes": "R-868: Lima regional league champion 1941, invited to the 1942 Primera Division (10 clubs) and relegated; promotion playoff loser in 1945."
+  }
+]

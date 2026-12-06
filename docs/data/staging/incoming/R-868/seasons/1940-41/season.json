@@ -1,0 +1,33 @@
+{
+  "id": "1940-41",
+  "name": "1940-41 Season",
+  "description": "Staged pack for the 1940-41 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1940-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex41.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1940-41",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1940-41 Liga Mayor del Distrito Federal",
+      "participants": [
+        "atlante-mexico-city",
+        "seleccion-jalisco-guadalajara",
+        "real-club-espana-mexico-city",
+        "necaxa-mexico-city",
+        "asturias-mexico-city",
+        "moctezuma-orizaba",
+        "club-america-mexico-city",
+        "marte-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex41.html"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows (53 scored), 21 Jul 1940-29 Dec 1940 and 5 Jan 1941; years not printed (derived from the season). Atlante champions on the OFFICIAL table (22 points; 2 a win, 1 a draw). On 5 Feb 1941 Seleccion Jalisco, Atlante and America were awarded their matches v Asturias of 15, 22 and 29 Dec (Asturias fielded Rene Hansen unduly) and Asturias lost 4 points; those 3 rows are staged without goals (printed 0-1, 0-1 and 1-0, originals 2-1, 1-1 and 5-5). The original table printed Asturias 16 points (second behind Atlante 21). Postponed America v Asturias (21 Nov) played 29 Dec; Asturias v Espana (5 Dec) played 5 Jan (2-4). Table exceptions: the 4 clubs of the awards and Moctezuma (GF 25 against 26 in the rows). Copa Mexico (Asturias, Espana refused the replay) not staged."
+    }
+  ]
+}
