@@ -3,11 +3,14 @@ package com.rndmodgames.futtoboru.engine.season;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Set;
 import java.util.function.ToDoubleFunction;
 
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.cup.TieResolver;
+import com.rndmodgames.futtoboru.engine.cup.TieRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
@@ -23,8 +26,13 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * the Third Division of 1920-21: {@link #assignByData}).</li>
  * </ul>
  * Pure functions over the tables; the caller applies the moves with {@link Leagues#join}, the same for the player's
- * club and the AI's (D31). {@link ThirdDivision} is the adapter for England's level 2/3 link; the level 1/2 link of
- * 1898 stays in {@link TestMatches} until C2-08, the votes in the meetings until C2-09.
+ * club and the AI's (D31). {@link ThirdDivision} is the adapter for England's level 2/3 link; the votes stay in the
+ * meetings until C2-09.
+ * <p>
+ * C2-08 adds the match mechanisms: {@code testMatches} ({@link #crossTies}) and {@code playoff}
+ * ({@link #playoffEntrants}, {@link #bracketRound}), ties settled by {@link #tieWinner} through C2-10's
+ * {@link TieResolver}, and the per-link {@code blocking} flag ({@link Link#blocks()}). {@link TestMatches} is the
+ * adapter for England's level 1/2 link: test matches 1893-98 and automatic moves from 1898, both read from the data.
  */
 public final class PyramidSeason {
 
@@ -34,17 +42,77 @@ public final class PyramidSeason {
     private PyramidSeason() {
     }
 
-    /** One mechanism of a link's {@code up} or {@code down} list. */
-    public record Mechanism(String kind, Integer count, Integer perGroup, String by) {
+    /** The mechanisms that play matches between the levels (C2-08: they block the close season by default). */
+    public static final Set<String> MATCH_KINDS = Set.of("testMatches", "playoff", "promocion", "round");
+
+    /**
+     * One mechanism of a link's {@code up} or {@code down} list. C2-08 adds the match fields: {@code pairs} and
+     * {@code pairing} (test matches), {@code places}/{@code upperPlaces}/{@code format} (a play-off's entrants and
+     * shape), {@code legs} and {@code tie} (the {@link TieRules} words), {@code blocking} (null: a match mechanism or
+     * {@code auto} blocks the next editions until it is applied) and {@code eraKey} (the era parameter that gives the
+     * count when the era has it).
+     */
+    public record Mechanism(String kind, Integer count, Integer perGroup, String by, Integer pairs, String pairing,
+            Integer legs, List<String> tie, List<Integer> places, List<Integer> upperPlaces, String format,
+            Boolean blocking, String eraKey) {
+
+        public Mechanism(String kind, Integer count, Integer perGroup, String by) {
+            this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null);
+        }
 
         static Mechanism parse(JsonValue v) {
+            JsonValue b = v.get("blocking");
             return new Mechanism(v.getString("kind", null), integer(v, "count"), integer(v, "perGroup"),
-                    v.getString("by", null));
+                    v.getString("by", null), integer(v, "pairs"), v.getString("pairing", null), integer(v, "legs"),
+                    strings(v.get("tie")), ints(v.get("places")), ints(v.get("upperPlaces")),
+                    v.getString("format", null), b != null && b.isBoolean() ? b.asBoolean() : null,
+                    v.getString("eraKey", null));
         }
 
         private static Integer integer(JsonValue v, String field) {
             JsonValue x = v.get(field);
             return x != null && x.isNumber() ? x.asInt() : null;
+        }
+
+        private static List<String> strings(JsonValue list) {
+            List<String> out = new ArrayList<>();
+            for (JsonValue x = list != null ? list.child : null; x != null; x = x.next) {
+                if (x.isString()) {
+                    out.add(x.asString());
+                }
+            }
+            return List.copyOf(out);
+        }
+
+        private static List<Integer> ints(JsonValue list) {
+            List<Integer> out = new ArrayList<>();
+            for (JsonValue x = list != null ? list.child : null; x != null; x = x.next) {
+                if (x.isNumber()) {
+                    out.add(x.asInt());
+                }
+            }
+            return List.copyOf(out);
+        }
+
+        /** True for a mechanism that plays matches ({@link #MATCH_KINDS}). */
+        public boolean playsMatches() {
+            return MATCH_KINDS.contains(kind);
+        }
+
+        /** True when the next editions wait until this mechanism is applied: the data's flag, else matches/auto. */
+        public boolean blocks() {
+            if (blocking != null) {
+                return blocking;
+            }
+            return playsMatches() || "auto".equals(kind);
+        }
+
+        /** The tie rules of this mechanism's matches ({@code legs}, {@code tie}); {@code fallback} with no words. */
+        public TieRules tieRules(TieRules fallback) {
+            if (tie == null || tie.isEmpty()) {
+                return fallback;
+            }
+            return TieRules.of(legs != null ? legs : 1, Integer.MAX_VALUE, tie.toArray(new String[0]));
         }
     }
 
@@ -75,6 +143,39 @@ public final class PyramidSeason {
                 }
             }
             return null;
+        }
+
+        /** @return the first mechanism of this kind, {@code up} then {@code down}, or null */
+        public Mechanism mechanism(String kind) {
+            Mechanism m = up(kind);
+            return m != null ? m : down(kind);
+        }
+
+        /** True when this link moves clubs between its levels (auto or a match mechanism). */
+        public boolean moves() {
+            for (List<Mechanism> side : List.of(up, down)) {
+                for (Mechanism m : side) {
+                    if ("auto".equals(m.kind()) || m.playsMatches()) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+        /**
+         * C2-08: true when the levels' next editions wait for this link's moves (a moving mechanism that
+         * {@link Mechanism#blocks()}): the close season's "blocks" flag, per pyramid link.
+         */
+        public boolean blocks() {
+            for (List<Mechanism> side : List.of(up, down)) {
+                for (Mechanism m : side) {
+                    if (("auto".equals(m.kind()) || m.playsMatches()) && m.blocks()) {
+                        return true;
+                    }
+                }
+            }
+            return false;
         }
 
         /** A link record of {@code pyramids.json}. */
@@ -130,6 +231,158 @@ public final class PyramidSeason {
             }
         }
         return null;
+    }
+
+    /**
+     * C2-08: the link that moves clubs between these two levels after the season starting in {@code year}. With a
+     * {@code kind} (the era's word: {@code testMatches}, {@code auto}...) the link with a mechanism of that kind, the
+     * one that holds in the year first, else the nearest in time (an era moved by the schedule keeps the data's
+     * details); without one, the moving link that holds in the year. Null when there is none.
+     */
+    public static Link moveLink(String pyramidId, int upper, int lower, int year, String kind) {
+        return moveLink(Pyramids.links(pyramidId), upper, lower, year, kind);
+    }
+
+    static Link moveLink(List<Link> links, int upper, int lower, int year, String kind) {
+        Link best = null;
+        long bestGap = Long.MAX_VALUE;
+        for (Link l : links) {
+            if (l.upper() == null || l.upper() != upper || l.lower() == null || l.lower() != lower || !l.moves()) {
+                continue;
+            }
+            if (kind == null) {
+                if (l.holdsIn(year)) {
+                    return l;
+                }
+                continue;
+            }
+            if (l.mechanism(kind) == null) {
+                continue;
+            }
+            long gap = l.holdsIn(year) ? 0 : year < l.from() ? (long) l.from() - year : (long) year - l.until();
+            if (gap < bestGap) {
+                best = l;
+                bestGap = gap;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * C2-08: how many ties or places a mechanism moves: the value of the era parameter its {@code eraKey} names when
+     * the era has it (the caller reads it, null when absent), else the mechanism's {@code pairs} or {@code count},
+     * else {@code fallback}.
+     */
+    public static int size(Mechanism m, Integer eraValue, int fallback) {
+        if (eraValue != null) {
+            return Math.max(0, eraValue);
+        }
+        if (m != null && m.pairs() != null) {
+            return m.pairs();
+        }
+        if (m != null && m.count() != null) {
+            return m.count();
+        }
+        return fallback;
+    }
+
+    // ------------------------------------------------------------------------------------------------ test matches
+
+    /** One tie: {@code upper} (side A, the upper side or the better seed) against {@code lower}. */
+    public record Tie<T>(T upper, T lower) {
+    }
+
+    /**
+     * {@code testMatches} with {@code pairing: cross} (the FL 1893-98): the upper table's n-k+1..n meet the lower
+     * table's k..1 (16th v 1st, 15th v 2nd, 14th v 3rd), the upper level's bottom club first.
+     */
+    public static <T> List<Tie<T>> crossTies(List<T> upper, List<T> lower, int n) {
+        List<Tie<T>> out = new ArrayList<>();
+        if (upper == null || lower == null) {
+            return out;
+        }
+        int k = Math.min(n, Math.min(upper.size(), lower.size()));
+        for (int i = 0; i < k; i++) {
+            out.add(new Tie<>(upper.get(upper.size() - 1 - i), lower.get(i)));
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------------ playoff
+
+    /**
+     * {@code playoff}: the entrants in seed order, the upper table's {@code upperPlaces} first (1 = top), then the
+     * lower table's {@code places}. A place beyond a table is left out.
+     */
+    public static <T> List<T> playoffEntrants(Mechanism playoff, List<T> upper, List<T> lower) {
+        List<T> out = new ArrayList<>();
+        if (playoff == null) {
+            return out;
+        }
+        pick(out, playoff.upperPlaces(), upper);
+        pick(out, playoff.places(), lower);
+        return out;
+    }
+
+    private static <T> void pick(List<T> out, List<Integer> places, List<T> table) {
+        if (places == null || table == null) {
+            return;
+        }
+        for (Integer p : places) {
+            if (p != null && p >= 1 && p <= table.size()) {
+                out.add(table.get(p - 1));
+            }
+        }
+    }
+
+    /**
+     * A {@code format: bracket} round: the best seed meets the worst, the second the second-worst, and so on (the
+     * better seed is side A, the nominal home side); an odd seed out goes through alone (a tie with no lower).
+     */
+    public static <T> List<Tie<T>> bracketRound(List<T> seeds) {
+        List<Tie<T>> out = new ArrayList<>();
+        if (seeds == null) {
+            return out;
+        }
+        int n = seeds.size();
+        for (int i = 0; i < n / 2; i++) {
+            out.add(new Tie<>(seeds.get(i), seeds.get(n - 1 - i)));
+        }
+        if (n % 2 == 1) {
+            out.add(new Tie<>(seeds.get(n / 2), null));
+        }
+        return out;
+    }
+
+    /**
+     * A tie of a match mechanism after the matches played, through C2-10's {@link TieResolver} with the mechanism's
+     * tie rules: the winner, or null while a match (a second leg, extra time, a replay) is still to come. The same call
+     * for the player's club and the AI's (D31).
+     *
+     * @param upperIsA for {@code UPPER_STAYS}: side A (the tie's {@code upper}) is the upper level's club
+     * @param fallback the rules when the mechanism names no {@code tie} words
+     */
+    public static <T> T tieWinner(Mechanism m, Tie<T> tie, List<TieResolver.Played> played, boolean upperIsA,
+            int seasonYear, TieRules fallback) {
+        TieResolver.Decision d = decide(m, tie, played, upperIsA, seasonYear, fallback);
+        if (d == null) {
+            return tie.lower() == null ? tie.upper() : null;
+        }
+        return d.kind != TieResolver.Kind.DECIDED ? null : d.aWins ? tie.upper() : tie.lower();
+    }
+
+    /** The resolver's answer for a tie (null with no lower side or no match played). */
+    public static <T> TieResolver.Decision decide(Mechanism m, Tie<T> tie, List<TieResolver.Played> played,
+            boolean upperIsA, int seasonYear, TieRules fallback) {
+        if (tie.lower() == null || played == null || played.isEmpty()) {
+            return null;
+        }
+        return TieResolver.resolve(m != null ? m.tieRules(fallback) : fallback, played, upperIsA, seasonYear, null);
+    }
+
+    /** How many clubs a {@code playoff} sends up ({@code count}, default 1). */
+    public static int playoffWinners(Mechanism playoff) {
+        return playoff != null && playoff.count() != null ? playoff.count() : 1;
     }
 
     // ------------------------------------------------------------------------------------------------ auto

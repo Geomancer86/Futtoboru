@@ -851,7 +851,7 @@ SPECS.update({
                      "format": ("enum:playoff_format", False), "groupSize": ("int", False), "qualify": ("int", False),
                      "seasons": ("int", False), "minSeasons": ("int", False), "by": ("enum:assign_by", False),
                      "body": ("str", False), "chairs": ("int", False), "targetSize": ("int", False),
-                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), **_GRADE},
+                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), "blocking": ("bool", False), **_GRADE},
     # §2.2-2.4: dated blocks of a competition record (D73 Q2)
     "competition_format": {**_DATED, "entry": ("obj:competition_entry", False),
                            "qualificationDay": ("monthday", False), "venue": ("enum:venue_kind", False),
