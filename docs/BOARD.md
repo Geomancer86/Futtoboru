@@ -14,7 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ARG-PLAY-7 (D71 Q1: START-ARG91, 1891 first-league start from staged R-16) | WORKSTATION | ws/ARG-PLAY-7 | 2026-12-06 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | ARG-PLAY-6 (D71): Argentina pack manifest + gates to L2, squads of 16+ | BOOK3PRO | `b3/ARG-PLAY-6` | 2026-12-06 |
-| FIX-AIDEBT4 (D31): AiSigningRateTest.aiLeagueClubsSignTwoToFiveMenASeason red on develop: Sunderland Albion slides into debt season on season (88, 155, 256) | BOOK3PRO | `b3/FIX-AIDEBT4` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
