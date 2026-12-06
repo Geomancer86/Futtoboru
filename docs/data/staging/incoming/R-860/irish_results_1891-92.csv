@@ -1,0 +1,91 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,linfield,lancashire-fusiliers,0,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,ulster,8,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,glentoran,8,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,distillery,6,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,cliftonville,8,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,milltown,14,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,ligoniel,7,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,oldpark,9,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,linfield,2,6,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,ulster,2,5,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,glentoran,1,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,cliftonville,1,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,milltown,4,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,lancashire-fusiliers,ligoniel,13,2,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,linfield,1,5,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,lancashire-fusiliers,5,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,glentoran,7,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,cliftonville,4,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,milltown,3,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,oldpark,2,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ulster,belfast-ymca,5,2,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,linfield,1,7,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,lancashire-fusiliers,2,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,ulster,6,5,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,distillery,4,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,cliftonville,4,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,milltown,11,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,ligoniel,3,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,glentoran,oldpark,15,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,distillery,linfield,2,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,distillery,ulster,5,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,distillery,cliftonville,3,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,distillery,ligoniel,5,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,distillery,oldpark,7,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,linfield,0,5,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,lancashire-fusiliers,1,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,ulster,0,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,glentoran,1,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,milltown,8,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,ligoniel,4,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,oldpark,7,1,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,cliftonville,belfast-ymca,3,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,linfield,1,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,lancashire-fusiliers,0,8,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,ulster,0,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,glentoran,0,9,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,distillery,0,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,ligoniel,7,3,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,milltown,belfast-ymca,3,2,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,linfield,3,8,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,lancashire-fusiliers,1,5,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,ulster,2,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,glentoran,0,9,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,cliftonville,2,2,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,ligoniel,milltown,4,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,oldpark,linfield,1,7,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,oldpark,lancashire-fusiliers,3,10,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,oldpark,ulster,2,9,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,oldpark,glentoran,0,7,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,oldpark,ligoniel,3,0,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,belfast-ymca,linfield,0,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,belfast-ymca,lancashire-fusiliers,3,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,belfast-ymca,glentoran,0,7,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,belfast-ymca,distillery,2,10,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,belfast-ymca,ligoniel,2,4,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+,linfield,belfast-ymca,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,lancashire-fusiliers,distillery,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; unplayed: grid footnote c says Lancashire Fusiliers-Distillery and Ligoniel-Cliftonville were not played and each team got a point at 0:0 goals; the page also says Lancashire Fusiliers were awarded 1 point for an unplayed match against Distillery; no score printed
+,lancashire-fusiliers,oldpark,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless home win (grid footnote d); no score printed
+,lancashire-fusiliers,belfast-ymca,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,ulster,distillery,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,ulster,ligoniel,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless home win (grid footnote d); no score printed
+,glentoran,belfast-ymca,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,distillery,lancashire-fusiliers,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless away win (grid footnote b); no score printed
+,distillery,glentoran,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,distillery,milltown,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,distillery,belfast-ymca,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,cliftonville,distillery,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,milltown,cliftonville,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless away win (grid footnote b); no score printed
+,milltown,oldpark,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless home win (grid footnote d); no score printed
+,ligoniel,distillery,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says Distillery fixtures v Milltown, Ulster, Cliftonville and Ligoniel were declared void"
+,ligoniel,oldpark,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless home win (grid footnote d); no score printed
+,ligoniel,belfast-ymca,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,oldpark,distillery,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played: grid prints a dash with no footnote; the page prints no award for it (Oldpark resigned 20 April 1892 after hostility for playing Distillery); not counted
+,oldpark,cliftonville,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless away win (grid footnote b); no score printed
+,oldpark,milltown,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless away win (grid footnote b); no score printed
+,oldpark,belfast-ymca,,,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; walkover award: match rated as goalless home win (grid footnote d); no score printed
+,belfast-ymca,ulster,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,belfast-ymca,cliftonville,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,belfast-ymca,milltown,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
+,belfast-ymca,oldpark,,,,"SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League; not played, no rating: grid prints a dash with footnote a (Match not played, no rating); void: the page says YMCA resigned 19 December 1891, remaining fixtures declared void"
