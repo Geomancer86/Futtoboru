@@ -232,6 +232,9 @@ public final class LeagueFoundingDay {
             // club object, never the database's copy: the league listed the copy, so its table read the copy's
             // points (0) while the matches scored the game's club, and the save (by id) loaded the other table
             Club inGame = club != null ? save.getClubById(club.getId()) : null;
+            if (inGame == null) {
+                inGame = ClubArrivals.inGame(save, id); // CLUB-ARRIVALS: it arrived earlier as a non-league club
+            }
             if (inGame != null) {
                 club = inGame;
             }

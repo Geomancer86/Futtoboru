@@ -1280,6 +1280,132 @@ public class DatabaseLoader {
         return club;
     }
 
+    /**
+     * CLUB-ARRIVALS (WORLD_DIVERGENCE §6): a club a later pack lists that enters a running career as a non-league club:
+     * its record (name, place, country), the starting balance of a club outside the League for {@code year}, and the
+     * ground of its squad in {@code squadSeason} (else its data ground as {@link #foundingClubFromRecord} finds it,
+     * else one named for the club). Not registered in the database: the save's object is the only one (FIX-SOAK175).
+     * No men (see {@link #arrivalMen}). No draw.
+     *
+     * @param inUse true for a stadium id some club of the game already holds (that ground gets a new number)
+     * @return the club, or null when the data has no record of it
+     */
+    public Club arrivalClub(String dataId, String squadSeason, int year, IdAllocator ids,
+            java.util.function.LongPredicate inUse) {
+        GameData data = gameData;
+        DataRecord record = data != null ? data.get(GameData.CLUB, dataId) : null;
+        if (record == null) {
+            return null;
+        }
+        Club club = new Club();
+        club.setId(record.runtimeId());
+        club.setDataId(record.id());
+        club.setName(record.str("name"));
+        club.setFullName(record.str("fullName", record.str("name")));
+        club.setUrlSource(record.first("sources"));
+        club.setYear(record.integer("founded"));
+        club.setCountry(countriesByDataId.get(record.ref("country")));
+        club.setPlace(placesByDataId.get(record.ref("place")));
+        club.setClubBalance(startingBalance(year, club.getDataId(), false));
+        DataRecord ground = null;
+        DataRecord squad = squadOf(data, record.id(), squadSeason);
+        if (squad != null && squad.ref("ground") != null) {
+            ground = data.get(GameData.GROUND, squad.ref("ground"));
+        }
+        if (ground == null) {
+            ground = groundOf(data, record.id(), year);
+        }
+        Stadium stadium = new Stadium();
+        if (ground != null) {
+            long id = ground.runtimeId();
+            stadium.setId(inUse != null && inUse.test(id) ? ids.nextId() : id);
+            stadium.setDataId(ground.id());
+            stadium.setName(ground.str("name"));
+            stadium.setBuiltYear(ground.integer("opened"));
+            stadium.setCapacity(capacityOf(data, ground, year));
+            stadium.setValue(ground.decimal("value"));
+            stadium.setDescription(ground.str("description"));
+            stadium.setUrlSource(ground.first("sources"));
+            stadium.setLandValue(ground.decimal("landValue"));
+            stadium.setOwned(ground.bool("ownedByClub", false));
+            stadium.setAnnualRent(ground.decimal("annualRent"));
+        } else {
+            stadium.setId(ids.nextId());
+            stadium.setName(club.getName() + " Ground");
+            stadium.setCapacity(capacityOf(data, null, year));
+        }
+        stadium.setClubOwnerId(club.getId());
+        club.setStadium(stadium);
+        return club;
+    }
+
+    /**
+     * CLUB-ARRIVALS: the men of an arriving club's squad in {@code squadSeason} (a pack's {@code squads.json}), as of
+     * {@code day}: each a copy of his data person (same id), attributes generated as of that day, his squad position
+     * and any sourced rating (RAT-01/RAT-E4). No engagement: the club signs them ({@code ContractManager}). A man
+     * {@code skip} names (already in the game: he stays where the save has him, SEASON_PACKS §5), or registered for
+     * another club that day (GD-PACK2), is left out. One stream per man, forked from {@code rng}.
+     */
+    public List<Player> arrivalMen(String clubDataId, String squadSeason, LocalDateTime day,
+            java.util.function.Predicate<String> skip, RandomSource rng) {
+        List<Player> out = new ArrayList<>();
+        GameData data = gameData;
+        DataRecord sq = data == null ? null : squadOf(data, clubDataId, squadSeason);
+        if (sq == null) {
+            return out;
+        }
+        Map<String, List<com.rndmodgames.futtoboru.system.data.SquadMove>> moves = new HashMap<>();
+        for (com.rndmodgames.futtoboru.system.data.SquadMove m : data.squadMoves(squadSeason)) {
+            moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
+        }
+        Map<String, Position> positions = data.squadPositions(sq);
+        Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
+                ? java.util.Collections.emptyMap() : data.squadRatings(sq);
+        int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate());
+        for (String personId : sq.refs("players")) {
+            Person canonical = personsByDataId.get(personId);
+            if (canonical == null || canonical.getBirthDate() == null || (skip != null && skip.test(personId))
+                    || !registeredHere(moves.get(personId), clubDataId, day.toLocalDate())) {
+                continue;
+            }
+            Person person = copyOf(canonical, canonical.getId());
+            Player player = new Player();
+            player.setId(person.getId());
+            player.setPerson(person);
+            RandomSource playerRng = rng.fork("player:" + person.getId());
+            new PlayerAttributeGenerator().generatePlayerAttributes(player, person, day, playerRng.fork("attributes"));
+            player.setPosition(positions.get(personId));
+            GameData.SquadRating rating = ratings.get(personId);
+            if (rating != null && rating.continuous()) {
+                DataRecord personRecord = data.get(GameData.PERSON, personId);
+                com.rndmodgames.futtoboru.system.generators.RatingProfile.applyContinuous(player, player.getPosition(),
+                        rating.r(), com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
+                                personRecord == null ? null : personRecord.str("born"), year),
+                        rating.roles(), playerRng.fork("rating"));
+            } else if (rating != null) {
+                com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
+                        rating.tier(), rating.roles(), playerRng.fork("rating"));
+            }
+            if (rating != null) {
+                player.setRatingBasis(basisOf(rating));
+            }
+            out.add(player);
+        }
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
+        return out;
+    }
+
+    /** CLUB-ARRIVALS: the club's squad record in a season's squads.json, or null. */
+    private static DataRecord squadOf(GameData data, String clubDataId, String season) {
+        for (DataRecord sq : data.records("squad", season)) {
+            DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
+            if (club != null && clubDataId.equals(club.id())) {
+                return sq;
+            }
+        }
+        return null;
+    }
+
     /** FOUND-DIV3: the club's ground in the data for a season (see {@link #foundingClubFromRecord}), or null. */
     private static DataRecord groundOf(GameData data, String clubDataId, int season) {
         DataRecord before = null;
