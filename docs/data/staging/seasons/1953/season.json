@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953"
         ],
         "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
     }
@@ -285,6 +311,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953"
       ],
       "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date; 6 Jun to 19 Dec 1953); table equals the rows; points 2-1-0. Mariscal Sucre champions; Union Callao relegated."
+    },
+    {
+      "id": "paraguayan-primera-division-1953",
+      "competition": "paraguayan-primera-division",
+      "name": "1953 Paraguayan Primera Division",
+      "participants": [
+        "sportivo-luqueno",
+        "cerro-porteno",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "general-genes-paraguay"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-880: 11 clubs, points-only (played column 20, unlabelled). Sportivo Luqueno first on 29, no champion label printed; General Genes last on 11, printed \"Relegated\". No results staged."
     }
   ]
 }

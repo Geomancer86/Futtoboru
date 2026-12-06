@@ -28,3 +28,11 @@ Paraguay 1952 (Guarani), 1954 (Nacional, Sportivo Luqueno, Presidente Hayes), 19
 ## Gaps
 - Paraguay results, scorers and the 1955 relegation playoff legs are not printed by parahist; es Wikipedia season pages were not read.
 - Mexico dates are blank in most rounds (see above).
+
+## Fold (R-880, 2026-12-06)
+- `incoming/R-880/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1954-55/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

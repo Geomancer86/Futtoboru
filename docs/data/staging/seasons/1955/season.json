@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955"
         ],
         "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
     }
@@ -284,6 +310,26 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955"
       ],
       "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima and Universitario level on 25 points; Alianza won the tie-break match 2-1 on 27 May 1956 (_playoff file). Union Callao relegated; Sporting Tabaco ceased that year (Sporting Cristal bought its place, per the page)."
+    },
+    {
+      "id": "paraguayan-primera-division-1955",
+      "competition": "paraguayan-primera-division",
+      "name": "1955 Paraguayan Primera Division",
+      "participants": [
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "nacional-asuncion",
+        "sportivo-luqueno",
+        "sportivo-san-lorenzo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-880: 9 clubs. First phase 16 matches each (aggregate table staged as printed: the top five carry the 4-match second phase added, 20 played); Libertad champions (printed, 32 points). Relegation: Sp. San Lorenzo printed \"Relegated\"; Nacional beat Luqueno in a 3-leg relegation playoff, no scores printed (no playoff file). The second-phase table's goals sum to 38-37 while the page notes a total goal difference of +1 (exception). No results staged."
     }
   ]
 }

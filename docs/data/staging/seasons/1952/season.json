@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
         ],
         "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
     }
@@ -283,6 +309,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
       ],
       "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima champions; Association Chorrillos (new id) relegated."
+    },
+    {
+      "id": "paraguayan-primera-division-1952",
+      "competition": "paraguayan-primera-division",
+      "name": "1952 Paraguayan Primera Division",
+      "participants": [
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion",
+        "guarani-asuncion",
+        "sportivo-san-lorenzo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-880: 11 clubs, points-only, no played column printed. Presidente Hayes first on 28, no champion label printed; Sp. San Lorenzo last on 13, printed \"Relegated\". Guarani's 15 points are printed as \"[inferred]\" (the page notes 15 points missing for a full 20-match programme); the printed points then sum to 220. No results staged."
     }
   ]
 }

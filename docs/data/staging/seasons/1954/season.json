@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
         ],
         "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
     }
@@ -284,6 +310,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
       ],
       "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima champions; Carlos Concha (new id) relegated."
+    },
+    {
+      "id": "paraguayan-primera-division-1954",
+      "competition": "paraguayan-primera-division",
+      "name": "1954 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "sportivo-luqueno",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "sportivo-san-lorenzo",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-880: 11 clubs, points-only (played column 20, unlabelled). Cerro Porteno first on 32, no champion label printed; River Plate and Atlantida printed \"Relegated\". Nacional is printed with 22 points on a row after two 19-point rows sharing position 5; the printed points sum to 223, so 22 is probably a misprint of 19 (exception). The page notes that Rubio Nu was not promoted because the top flight was reduced to nine clubs. No results staged."
     }
   ]
 }

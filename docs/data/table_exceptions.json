@@ -4676,5 +4676,47 @@
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "sportivo-luqueno",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "The printed table lists Nacional on 22 points on a row after two 19-point rows (Presidente Hayes, Sportivo Luqueno) that share position 5; the printed points sum to 223 against 220 for 110 matches, so 22 is probably a misprint of 19. No results are printed, so the table cannot be checked against rows. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "guarani-asuncion"
+    ],
+    "reason": "The page prints Guarani with 15 points tagged \"[inferred]\" and notes the points of Guarani are not given (15 points missing for a full programme of 20 matches each). The value is an inference by the page, not a printed count. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "libertad-asuncion",
+      "olimpia-asuncion",
+      "cerro-porteno",
+      "guarani-asuncion",
+      "sol-de-america-asuncion"
+    ],
+    "reason": "The printed second-phase table (4 matches each) has goals for 38 and goals against 37 while the page notes a total goal difference of +1, which cannot happen in a closed league; the page also gives Bes 96 points (37, 29, 29, 25, 19) differing from the printed aggregate points (32, 24, 23, 21, 19), which the page says appear to count the final-phase points twice. Aggregate rows kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
   }
 ]

@@ -829,5 +829,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-878 | Chile, Peru, Paraguay 1951-1955, Mexico 1950-51..1954-55 | merged (research, part) | Chile 1951-55 (1951 final in _playoff), Peru 1951-55 (2-1-0; 1955 tie-break in _playoff), Mexico 1950-51 + 1951-52 (tables equal); 3 exceptions; RESEARCH written by PM; Mexico 1952-53..1954-55 + Paraguay 1951-55 -> R-880 |
 | R-879 | Argentina + Uruguay 1956-1960 | merged (research) | Argentina 1956-60 (1958 River lp:wp award + deduction, 1959 award; playoffs), Uruguay 1956-60 (1960 from es Wikipedia; playoffs 1959-60); argentina.csv real to 1960, foreign tests re-pinned 1960/1961/1962; gate: lp:wp is an award |
 | R-882 | Sao Paulo 1959-1960, Chile + Peru 1956-1960 | running | `ws/R-R-882` 2026-12-06 |
-| R-880 | Mexico 1952-53..1954-55, Paraguay 1951-1955 | running | `ws/R-R-880` 2026-12-06 |
-| R-881 | Colombia, Ecuador, Bolivia, Venezuela 1951-1955 | running | `ws/R-R-881` 2026-12-06 |
+| R-880 | Mexico 1952-53..1954-55, Paraguay 1951-1955 | merged (research) | Mexico 1952-53..1954-55 (all tables equal; 1954-55 promotion tournament in _playoff), Paraguay 1951-55 (points tables; 3 printed-quirk exceptions) |
+| R-881 | Colombia, Ecuador, Bolivia, Venezuela 1951-1955 | held | Colombia 1951-55, Guayaquil professional 1951-54 (new guayaquil-professional-championship), Bolivia + Venezuela champions: many table-vs-row mismatches from single summarised reads and a Caldas/Quindio printed conflict -> verify lane R-884 before fold |
+| R-883 | Argentina + Uruguay 1961-1965 | running | `ws/R-R-883` 2026-12-06 |
+| R-884 | Verify R-881 (re-read Colombia 1951-53, Guayaquil 1951-54 where tables differ; Caldas/Quindio 1955; Ecuador 1955) | running | `ws/R-R-881` 2026-12-06 |

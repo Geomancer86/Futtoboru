@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
         ],
         "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
     }
@@ -283,6 +309,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
       ],
       "notes": "R-878: 10 clubs, 90 matches from the results grid (es Wikipedia; no round or date per match; opened 30 Jun, closed 18 Nov 1951). Points 2-1-0 fit the printed points. Sport Boys champions (no playoff needed). Table differs from the rows for Sport Boys GA, Mariscal Sucre GF and Union Callao GA (exception filed). Mariscal Sucre = mariscal-sucre-fc (the page's name; existing record says renamed from Sucre FC in 1951; not merged with sucre-fbc-lima on name alone)."
+    },
+    {
+      "id": "paraguayan-primera-division-1951",
+      "competition": "paraguayan-primera-division",
+      "name": "1951 Paraguayan Primera Division",
+      "participants": [
+        "sportivo-luqueno",
+        "cerro-porteno",
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "sportivo-san-lorenzo",
+        "sport-colombia-fernando-de-la-mora"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-880: 11 clubs, points-only (the played column printed without a header, 20 each; the 220 points fit 110 matches at 2-1-0). Sportivo Luqueno first on 29, no champion label printed; Sport Colombia last on 11, printed \"Relegated\". No results staged."
     }
   ]
 }
