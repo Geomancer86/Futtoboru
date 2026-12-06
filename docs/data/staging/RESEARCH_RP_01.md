@@ -11,3 +11,7 @@ Source: English Wikipedia "1965-66 Football League Third Division" and "... Four
 - Third: first read 22 of 24 clubs reproduced. Gillingham GA (53 v 54) and Grimsby GF (67 v 68) differed; one re-read of the Gillingham v Grimsby pair gave Gillingham 3-2 Grimsby (first read said 3-1). After the fix 24 of 24 reproduce, no exceptions.
 - Fourth: 24 of 24 reproduced at the first read, no exceptions.
 - No `table_exceptions_RP-01.json` is filed (nothing differs).
+
+## Fold (RP-01, 2026-12-06)
+- `incoming/RP-01/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
