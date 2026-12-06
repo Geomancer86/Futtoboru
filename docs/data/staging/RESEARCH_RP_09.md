@@ -21,3 +21,12 @@ Printed in Spanish on the player page: Arquero goalkeeper, Marcador defender, Vo
 
 ## Clubs left
 All other 19 Primera 1966 clubs and all 20 (18) of 1965. Lanús has PJ/goals (Pasión Granate) but needs births per man (e.g. a club history site or es Wikipedia articles). Other clubs likely have the same campaign pages as Pasión Granate (Lanús) or Historia de Boca; the missing piece everywhere is the birth date.
+
+## Fold (RP-09, 2026-12-06)
+- `incoming/RP-09/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/evidence_RP-09.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-09.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1966/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1966/squads.json: `boca-juniors` differs from the top-level record (top-level kept, sources/notes merged)

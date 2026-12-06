@@ -20176,5 +20176,25 @@
       "https://en.wikipedia.org/wiki/Trevor_Hockey"
     ],
     "notes": "PM scan: same last name and same full birth date 1943-05-01 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "angel-clemente-rojas-1944",
+    "drop": "angel-clemente-rojas-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1944-08-28 (placeholder id whose birth was corrected later)."
+  },
+  {
+    "keep": "ruben-alfredo-magdalena-1942",
+    "drop": "ruben-magdalena-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1942-03-30 (placeholder id with a club suffix whose birth was set later)."
   }
 ]
