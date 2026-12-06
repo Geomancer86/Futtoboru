@@ -41,6 +41,7 @@ public final class SaveMigrations {
         STEPS.put(5, SaveMigrations::addTactics);
         // CAREER-02: v6 -> v7 adds the optional Person.fameLog; the fame backfill runs after the load (SaveCodec)
         STEPS.put(6, UnaryOperator.identity());
+        STEPS.put(7, SaveMigrations::addBodies);
     }
 
     private SaveMigrations() {
@@ -271,6 +272,26 @@ public final class SaveMigrations {
         if (value != null) {
             o.addChild(field, new JsonValue(value));
         }
+    }
+
+    /**
+     * v7 -> v8 (C2-04, COMPETITIONS_V2 §4.3): the game gets {@code bodies}, its governing bodies, built from the one
+     * body an older save holds: {@code [mainAuthority]} (its runtime id), with every league it lists, in the same
+     * order, so {@code Leagues.all} sees the same leagues as before and the career plays on identically. A save without
+     * a main authority gets an empty list; a tree that already has {@code bodies} is left as it is.
+     */
+    static JsonValue addBodies(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        if (game == null || !game.isObject() || game.has("bodies")) {
+            return root;
+        }
+        JsonValue list = new JsonValue(JsonValue.ValueType.array);
+        JsonValue main = game.get("mainAuthority");
+        if (main != null && main.isLong()) {
+            list.addChild(new JsonValue(main.asLong()));
+        }
+        game.addChild("bodies", list);
+        return root;
     }
 
     private static JsonValue child(JsonValue v, String field) {

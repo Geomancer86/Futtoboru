@@ -97,7 +97,7 @@ class FootballIqSaveTests {
         String saved = SaveCodec.encode(game, "IQ-02", LocalDateTime.of(2000, 1, 1, 0, 0));
         assertTrue(saved.contains("\"saveVersion\":" + SaveCodec.SAVE_VERSION)
                 || saved.contains("\"saveVersion\": " + SaveCodec.SAVE_VERSION));
-        assertEquals(7, SaveCodec.SAVE_VERSION);
+        assertEquals(8, SaveCodec.SAVE_VERSION);
         LoadResult again = SaveCodec.decode(saved);
         assertTrue(again.isLoaded(), again.toString());
         Map<Long, Float> after = new HashMap<>();

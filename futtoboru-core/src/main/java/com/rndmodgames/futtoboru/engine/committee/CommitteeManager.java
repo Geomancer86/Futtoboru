@@ -1038,7 +1038,7 @@ public final class CommitteeManager {
         if (game == null || game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return null;
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league != null && lists(league, club)) {
                 return league;
             }

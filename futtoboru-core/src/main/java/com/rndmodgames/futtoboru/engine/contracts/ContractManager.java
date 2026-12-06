@@ -1509,7 +1509,7 @@ public class ContractManager {
         if (g == null || g.getMainAuthority() == null || g.getMainAuthority().getLeagues() == null) {
             return false;
         }
-        for (League league : g.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(g)) {
             if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.hasPendingMeeting(league)) {
                 return true;
             }

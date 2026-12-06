@@ -377,7 +377,7 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return null;
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getLeagueClubs() == null) {
                 continue;
             }
