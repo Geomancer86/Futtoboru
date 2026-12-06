@@ -124,6 +124,15 @@ class BenchEraTests {
         assertSame(frozen, TeamSheets.kickOff(m, club, true, null, null), "the frozen sheet is kept");
         assertEquals(List.of(sub), m.getHomeSheet().getBench(), "and its bench with it");
 
+        // SUB-02: an AI club names its bench by the 6.4 rule at kick-off, not the stale bench of its last sheet
+        Club ai = squad();
+        TeamSheet standing = TeamSheets.standing(ai);
+        standing.setBench(List.of(113L));
+        TeamSheet aiFrozen = TeamSheets.kickOff(match(9, AFTER), ai, true, null, null);
+        assertEquals(Bench.pick(aiFrozen, ai, 2, PostwarRules.SubstituteReason.INJURY), aiFrozen.getBench(),
+                "the AI pick: utility men first, the reserve keeper last");
+        assertEquals(List.of(112L, 113L), aiFrozen.getBench());
+
         EraRules.testLoaded = null;
         Match old = match(8, BEFORE);
         assertTrue(TeamSheets.kickOff(old, club, true, null, null).getBench().isEmpty(), "no bench before 1965");

@@ -86,6 +86,19 @@ public class TeamSheetEditor extends VisTable {
         return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
     }
 
+    /** SUB-02: the match whose era read sizes the bench (the club's next match); null: the game day's read */
+    private com.rndmodgames.futtoboru.data.Match benchMatch;
+
+    /** SUB-02: the match whose rules decide whether the sheet names substitutes (the club's next match). */
+    public void setBenchMatch(com.rndmodgames.futtoboru.data.Match benchMatch) {
+        this.benchMatch = benchMatch;
+    }
+
+    /** SUB-02: men named on the bench under the rules of the day (0: no bench rows, every era before 1965). */
+    int benchSize() {
+        return com.rndmodgames.futtoboru.engine.team.Bench.size(benchMatch, game);
+    }
+
     /** RES-01: a club's name by id (the second eleven's last opponent); null: names not shown */
     private java.util.function.Function<Long, String> clubNames;
 
@@ -184,6 +197,13 @@ public class TeamSheetEditor extends VisTable {
             Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(sheet, squad);
             head.add(editable ? penaltyBox(squad) : new WrapLabel(taker != null ? name(taker) : "-")).left()
                     .width(UiTheme.size("col.wide"));
+            head.row();
+        }
+        // SUB-02: the bench, only when the rules of the day name substitutes (none before 1965)
+        VisTable bench = BenchSlots.rows(club, sheet, benchSize(),
+                com.rndmodgames.futtoboru.engine.team.Bench.reason(benchMatch, game), editable, this::changed);
+        if (bench != null) {
+            head.add(bench).left().colspan(2);
             head.row();
         }
         // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
@@ -621,7 +641,7 @@ public class TeamSheetEditor extends VisTable {
         return "position_abbr_" + p.name().toLowerCase(java.util.Locale.ROOT);
     }
 
-    private static String name(Player p) {
+    static String name(Player p) {
         if (p.getPerson() == null) {
             return String.valueOf(p.getId());
         }
