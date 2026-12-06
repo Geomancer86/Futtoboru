@@ -189,8 +189,18 @@ public final class SecretaryProfileCard {
             Integer since = com.rndmodgames.futtoboru.engine.era.Committee.since(save,
                     com.rndmodgames.futtoboru.engine.era.Committee.BODY,
                     com.rndmodgames.futtoboru.engine.era.Committee.OFFICE);
-            WrapLabel offices = new WrapLabel(since == null ? LanguageModLoader.getValue("sp_offices_none")
-                    : LanguageModLoader.format("sp_offices_committee", since));
+            // GB-3: the FA council (the Association route) beside it, one per route (D64-7)
+            Integer council = com.rndmodgames.futtoboru.engine.era.Council.FA.since(save);
+            StringBuilder held = new StringBuilder();
+            if (since != null) {
+                held.append(LanguageModLoader.format("sp_offices_committee", since));
+            }
+            if (council != null) {
+                held.append(held.length() == 0 ? "" : "; ").append(LanguageModLoader.format("sp_offices_council",
+                        council));
+            }
+            WrapLabel offices = new WrapLabel(held.length() == 0 ? LanguageModLoader.getValue("sp_offices_none")
+                    : held.toString());
             offices.setName(OFFICES_NAME);
             Cards.pair(card, LanguageModLoader.getValue("sp_offices"), offices);
         } else {

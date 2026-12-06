@@ -2,25 +2,17 @@ package com.rndmodgames.futtoboru.engine.era;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
-import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
-import com.rndmodgames.futtoboru.data.MessageCategory;
-import com.rndmodgames.futtoboru.data.MessagePriority;
-import com.rndmodgames.futtoboru.engine.club.ClubStature;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
-import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
-import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
-import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -35,6 +27,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * matters of the committee, not dated laws, so they count in every setting; in Historical the seat's votes on dated
  * laws stay ceremonial (D63-1, the minutes of {@link Delegate}). Sandbox has no seats. Every number is a placeholder
  * (D30). No draws.
+ * <p>
+ * GB-3 shares the machinery: the per-seat logic lives in {@link Seat} ({@link #LEAGUE} here, {@link Council#FA}), and
+ * this class keeps the man's offices, the cap, the five judged values every seat moves, and GB-2's static API.
  * <p>
  * All of it lives in {@link SaveGame#getDelegateBook()} (keys {@code office ...}, {@code committee ...},
  * {@code question ...}, {@code index ...}), so the save format does not change.
@@ -90,7 +85,7 @@ public final class Committee {
         }
     }
 
-    /** One committee question: its id, the day it comes and its answers. */
+    /** One question: its id, the day it comes and its answers. */
     public record Question(String id, int month, int day, List<Option> options) {
     }
 
@@ -113,7 +108,7 @@ public final class Committee {
     public record Asked(Question question, int season, Club club) {
     }
 
-    private static Option opt(String id, int safety, int spectacle, int solvency, int fairness, int standing) {
+    static Option opt(String id, int safety, int spectacle, int solvency, int fairness, int standing) {
         return new Option(id, new int[] { safety, spectacle, solvency, fairness, standing });
     }
 
@@ -136,12 +131,16 @@ public final class Committee {
                     opt("warn", 2, 0, 0, 0, 1),
                     opt("close", 6, -3, -3, 0, -1))));
 
+    /** GB-2's seat: the Football League management committee (the saved keys of GB-2 unchanged). */
+    public static final Seat LEAGUE = new Seat(BODY, OFFICE, "committee", "", g -> THRESHOLD, SEATS, AI_LINE,
+            QUESTIONS);
+
     private Committee() {
     }
 
     // ------------------------------------------------------------------------------------------------ offices
 
-    private static String officeKey(String bodyId, String officeId) {
+    static String officeKey(String bodyId, String officeId) {
         return "office " + bodyId + " " + officeId;
     }
 
@@ -172,7 +171,7 @@ public final class Committee {
 
     /** True when the secretary sits on the League management committee. */
     public static boolean seated(SaveGame game) {
-        return since(game, BODY, OFFICE) != null;
+        return LEAGUE.seated(game);
     }
 
     /** The route of a body's offices: "league" or "association" (D64-7: one office per route). */
@@ -194,18 +193,13 @@ public final class Committee {
         return true;
     }
 
-    private static void take(SaveGame game, int season) {
-        game.getDelegateBook().put(officeKey(BODY, OFFICE), String.valueOf(season));
-    }
-
     /** Drops the committee seat: one rung down, back to the delegate's seat; Standing stays (D64-6). */
     static void drop(SaveGame game, int year, String why) {
-        game.getDelegateBook().remove(officeKey(BODY, OFFICE));
-        game.getDelegateBook().put("committee " + year + " dropped", why);
-        game.getDelegateBook().remove("committee low");
+        LEAGUE.drop(game, year, why);
     }
 
-    private static boolean active(SaveGame game) {
+    /** Sandbox has no seats. */
+    static boolean active(SaveGame game) {
         return game != null && WorldOptions.worldMode(game) != WorldMode.SANDBOX;
     }
 
@@ -223,7 +217,7 @@ public final class Committee {
         return new Reading(index, p, PressureLedger.stars(p / 100.0));
     }
 
-    private static void move(SaveGame game, Index index, int delta) {
+    static void move(SaveGame game, Index index, int delta) {
         if (delta == 0) {
             return;
         }
@@ -235,49 +229,13 @@ public final class Committee {
         game.getDelegateBook().put("index " + index.name().toLowerCase(Locale.ROOT), String.valueOf(p));
     }
 
-    private static boolean allLow(SaveGame game) {
+    static boolean allLow(SaveGame game) {
         for (Index i : Index.values()) {
             if (reading(game, i).stars() > LOW_STARS) {
                 return false;
             }
         }
         return true;
-    }
-
-    // ------------------------------------------------------------------------------------------------ the election
-
-    /** The League body, or null when the data has none. */
-    static Body body(LivingHistoryData data) {
-        return data == null ? null : data.body(BODY);
-    }
-
-    /** Seats on the committee: the body's {@code committee} office when it gives a number, else {@link #SEATS}. */
-    static int seats(Body body) {
-        for (LivingHistoryData.Office o : body.offices()) {
-            if (OFFICE.equals(o.id()) && o.seats() > 0) {
-                return o.seats();
-            }
-        }
-        return SEATS;
-    }
-
-    /** True when the player was asked to stand at the AGM of {@code year} and said yes. */
-    public static boolean standing(SaveGame game, int year) {
-        return "yes".equals(game.getDelegateBook().get("committee stand " + year));
-    }
-
-    /** Records the player's answer to the invitation (before the AGM). */
-    public static boolean stand(SaveGame game, int year, boolean yes) {
-        if (game == null || game.getDelegateBook().containsKey("committee stand " + year)) {
-            return false;
-        }
-        game.getDelegateBook().put("committee stand " + year, yes ? "yes" : "no");
-        return true;
-    }
-
-    /** True once the invitation of {@code year} is answered. */
-    public static boolean answeredInvite(SaveGame game, int year) {
-        return game.getDelegateBook().containsKey("committee stand " + year);
     }
 
     /** The record that counts: 1 for the top of the last table, 0 for its foot, a half when unknown. */
@@ -288,235 +246,9 @@ public final class Committee {
         return 1.0 - (s.position() - 1) / (double) (s.tableSize() - 1);
     }
 
-    /**
-     * The candidates at the AGM of {@code year}, best first: every League club's AI secretary whose club stature reaches
-     * {@link #AI_LINE}, and the player when he answered yes or sits already (he stands again each year).
-     */
-    public static List<Candidate> candidates(SaveGame game, LivingHistoryData data, int year) {
-        List<Candidate> out = new ArrayList<>();
-        Body body = body(data);
-        if (body == null || !active(game) || !body.meets()) {
-            return out;
-        }
-        LocalDate meeting = body.meeting(year);
-        Map<Long, Stances.ClubState> states = Stances.states(game, meeting);
-        Club mine = game.getCurrentClub();
-        for (Club c : Meetings.clubsOf(game, body, meeting)) {
-            boolean player = mine != null && mine.getId() != null && mine.getId().equals(c.getId());
-            double rec = record(states.get(c.getId()));
-            int st;
-            if (player) {
-                if (!standing(game, year) && !seated(game)) {
-                    continue;
-                }
-                st = Delegate.standing(game).points();
-            } else {
-                double stature = ClubStature.points(c);
-                if (stature < AI_LINE) {
-                    continue;
-                }
-                st = (int) Math.round(stature);
-            }
-            double score = W_STANDING * st / 100.0 + W_RECORD * rec;
-            out.add(new Candidate("club:" + c.getId(), c, player, st, rec, score));
-        }
-        out.sort(Comparator.comparingDouble(Candidate::score).reversed().thenComparing(Candidate::id));
-        return out;
-    }
-
-    /**
-     * Holds the election at the AGM of {@code year}: the low-values rule first, then the best {@link #seats} candidates
-     * sit. Records the committee and the player's result.
-     *
-     * @return the player's result ("elected", "re-elected", "defeated", "dropped") or null when he did not stand
-     */
-    public static String elect(SaveGame game, LivingHistoryData data, int year) {
-        Body body = body(data);
-        if (body == null || !active(game) || game.getDelegateBook().containsKey("committee " + year)) {
-            return null;
-        }
-        boolean sat = seated(game);
-        if (sat) {
-            int low = allLow(game) ? Integer.parseInt(game.getDelegateBook().getOrDefault("committee low", "0")) + 1 : 0;
-            if (low >= LOW_SEASONS) {
-                drop(game, year, "low");
-                game.getDelegateBook().put("committee " + year + " player", "dropped");
-                sat = false;
-            } else {
-                game.getDelegateBook().put("committee low", String.valueOf(low));
-            }
-        }
-        List<Candidate> cands = candidates(game, data, year);
-        int n = Math.min(seats(body), cands.size());
-        StringBuilder ids = new StringBuilder();
-        boolean playerStood = false;
-        boolean playerWon = false;
-        for (int i = 0; i < cands.size(); i++) {
-            Candidate c = cands.get(i);
-            if (i < n) {
-                ids.append(ids.length() == 0 ? "" : ",").append(c.club().getId());
-            }
-            if (c.player()) {
-                playerStood = true;
-                playerWon = i < n;
-            }
-        }
-        game.getDelegateBook().put("committee " + year, ids.toString());
-        if (!playerStood) {
-            return game.getDelegateBook().get("committee " + year + " player");
-        }
-        String result;
-        if (playerWon && !mayTake(game, BODY) && !sat) {
-            result = "defeated"; // the cap: he may not take a third office or a second on the League route
-        } else if (playerWon) {
-            result = sat ? "re-elected" : "elected";
-            if (!sat) {
-                take(game, year);
-                Delegate.adjust(game, ELECTED);
-            }
-        } else {
-            result = "defeated";
-            if (sat) {
-                drop(game, year, "defeated");
-            }
-        }
-        game.getDelegateBook().put("committee " + year + " player", result);
-        return result;
-    }
-
-    /** The clubs elected at the AGM of {@code year} (empty before it). */
-    public static List<Long> members(SaveGame game, int year) {
-        List<Long> out = new ArrayList<>();
-        String v = game == null ? null : game.getDelegateBook().get("committee " + year);
-        if (v == null || v.isEmpty()) {
-            return out;
-        }
-        for (String s : v.split(",")) {
-            out.add(Long.valueOf(s.trim()));
-        }
-        return out;
-    }
-
-    /** The latest AGM year with a recorded committee, at or before {@code year}, or 0. */
-    public static int lastElection(SaveGame game, int year) {
-        for (int y = year; y > year - 5; y--) {
-            if (game.getDelegateBook().containsKey("committee " + y)) {
-                return y;
-            }
-        }
-        return 0;
-    }
-
-    // ------------------------------------------------------------------------------------------------ questions
-
     /** The season (its first year) a day belongs to: July onward starts a season. */
     static int season(LocalDate d) {
         return d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
-    }
-
-    public static Question question(String id) {
-        for (Question q : QUESTIONS) {
-            if (q.id().equals(id)) {
-                return q;
-            }
-        }
-        return null;
-    }
-
-    /** The League club a question concerns: one of the other member clubs, the same for a season (no draw). */
-    static Club subject(SaveGame game, LivingHistoryData data, int season, int qIndex) {
-        Body body = body(data);
-        if (body == null) {
-            return null;
-        }
-        Club mine = game.getCurrentClub();
-        List<Club> clubs = new ArrayList<>();
-        for (Club c : Meetings.clubsOf(game, body, LocalDate.of(season, 9, 1))) {
-            if (mine == null || !c.getId().equals(mine.getId())) {
-                clubs.add(c);
-            }
-        }
-        if (clubs.isEmpty()) {
-            return null;
-        }
-        clubs.sort(Comparator.comparing(Club::getId));
-        return clubs.get(Math.floorMod(season * 7 + qIndex * 3, clubs.size()));
-    }
-
-    /** The answer given to a question, or null. */
-    public static String answer(SaveGame game, int season, String questionId) {
-        return game.getDelegateBook().get("answer " + season + " " + questionId);
-    }
-
-    /**
-     * Answers a question once: the answer's moves land on the judged values at once.
-     *
-     * @return true when it was answered now
-     */
-    public static boolean answer(SaveGame game, int season, String questionId, String optionId) {
-        Question q = question(questionId);
-        if (game == null || q == null || answer(game, season, questionId) != null || !seated(game)) {
-            return false;
-        }
-        for (Option o : q.options()) {
-            if (o.id().equals(optionId)) {
-                game.getDelegateBook().put("answer " + season + " " + questionId, optionId);
-                Index[] idx = Index.values();
-                for (int i = 0; i < idx.length; i++) {
-                    move(game, idx[i], o.moves()[i]);
-                }
-                return true;
-            }
-        }
-        return false;
-    }
-
-    /** The question a letter carries (action data "questionId|season|clubId"), or null. */
-    public static Asked ofLetter(SaveGame game, Message letter) {
-        if (game == null || letter == null || !MSG_QUESTION.equals(letter.getMessageType())
-                || !(letter.getActionData() instanceof String s)) {
-            return null;
-        }
-        String[] p = s.split("\\|");
-        if (p.length < 3 || question(p[0]) == null) {
-            return null;
-        }
-        try {
-            Club club = null;
-            long id = Long.parseLong(p[2]);
-            for (Club c : game.getAllClubs()) {
-                if (c != null && c.getId() != null && c.getId() == id) {
-                    club = c;
-                    break;
-                }
-            }
-            return new Asked(question(p[0]), Integer.parseInt(p[1]), club);
-        } catch (NumberFormatException ex) {
-            return null;
-        }
-    }
-
-    /** The invitation's AGM year (action data), or null. */
-    public static Integer inviteYear(Message letter) {
-        if (letter == null || !MSG_INVITE.equals(letter.getMessageType())
-                || !(letter.getActionData() instanceof String s)) {
-            return null;
-        }
-        try {
-            return Integer.valueOf(s);
-        } catch (NumberFormatException ex) {
-            return null;
-        }
-    }
-
-    /** True once a committee letter needs nothing more (ReplyMarks). */
-    public static boolean answered(SaveGame game, Message letter) {
-        Integer y = inviteYear(letter);
-        if (y != null) {
-            return answeredInvite(game, y);
-        }
-        Asked a = ofLetter(game, letter);
-        return a == null || answer(game, a.season(), a.question().id()) != null || !seated(game);
     }
 
     /** "Fairness +6, Spectacle -2": what an answer moves, in words. */
@@ -533,93 +265,69 @@ public final class Committee {
         return sb.toString();
     }
 
-    // ------------------------------------------------------------------------------------------------ the day
+    // ------------------------------------------------------------------------------------------------ GB-2's API
+
+    /** True when the player was asked to stand at the AGM of {@code year} and said yes. */
+    public static boolean standing(SaveGame game, int year) {
+        return LEAGUE.standing(game, year);
+    }
+
+    /** Records the player's answer to the invitation (before the AGM). */
+    public static boolean stand(SaveGame game, int year, boolean yes) {
+        return LEAGUE.stand(game, year, yes);
+    }
+
+    public static boolean answeredInvite(SaveGame game, int year) {
+        return LEAGUE.answeredInvite(game, year);
+    }
+
+    public static List<Candidate> candidates(SaveGame game, LivingHistoryData data, int year) {
+        return LEAGUE.candidates(game, data, year);
+    }
+
+    public static String elect(SaveGame game, LivingHistoryData data, int year) {
+        return LEAGUE.elect(game, data, year);
+    }
+
+    public static List<Long> members(SaveGame game, int year) {
+        return LEAGUE.members(game, year);
+    }
+
+    public static int lastElection(SaveGame game, int year) {
+        return LEAGUE.lastElection(game, year);
+    }
+
+    public static Question question(String id) {
+        return LEAGUE.question(id);
+    }
+
+    public static String answer(SaveGame game, int season, String questionId) {
+        return LEAGUE.answer(game, season, questionId);
+    }
+
+    public static boolean answer(SaveGame game, int season, String questionId, String optionId) {
+        return LEAGUE.answer(game, season, questionId, optionId);
+    }
+
+    public static Asked ofLetter(SaveGame game, Message letter) {
+        return LEAGUE.ofLetter(game, letter);
+    }
+
+    public static Integer inviteYear(Message letter) {
+        return LEAGUE.inviteYear(letter);
+    }
+
+    public static boolean answered(SaveGame game, Message letter) {
+        return LEAGUE.answered(game, letter);
+    }
 
     /** The daily hook with the loaded bodies. */
     public static List<Message> daily(SaveGame game, LocalDate today, MessageManager messages) {
         return daily(game, today, messages, Meetings.data());
     }
 
-    /**
-     * The invitation fourteen days before the AGM, the election on the AGM day (with its result letter), and the
-     * committee questions on their days while he sits. Returns the letters sent.
-     */
     public static List<Message> daily(SaveGame game, LocalDate today, MessageManager messages,
             LivingHistoryData data) {
-        List<Message> sent = new ArrayList<>();
-        Body body = body(data);
-        if (!active(game) || today == null || game.getCurrentClub() == null || body == null || !body.meets()) {
-            return sent;
-        }
-        LocalDate ahead = today.plusDays(LETTER_DAYS);
-        int year = ahead.getYear();
-        if (ahead.equals(body.meeting(year)) && !seated(game) && mayTake(game, BODY)
-                && Delegate.standing(game).points() >= THRESHOLD && Delegate.seatClub(game, body, ahead) != null
-                && !game.getDelegateBook().containsKey("committee invite " + year)) {
-            game.getDelegateBook().put("committee invite " + year, "sent");
-            Message m = letter(MSG_INVITE, LanguageModLoader.format("committee_invite_title", body.name()),
-                    LanguageModLoader.format("committee_invite_text", body.name(), GameFormat.mediumDate(ahead),
-                            THRESHOLD),
-                    String.valueOf(year), today);
-            ReplyMarks.mark(m, ahead.minusDays(1));
-            deliver(messages, m, sent);
-        }
-        if (today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
-            String result = elect(game, data, today.getYear());
-            if (result != null) {
-                String resultKey = "committee_result_" + result.replace('-', '_');
-                deliver(messages, letter(MSG_RESULT, LanguageModLoader.format("committee_result_title", body.name()),
-                        LanguageModLoader.format(resultKey, body.name()),
-                        String.valueOf(today.getYear()), today), sent);
-            }
-        }
-        if (seated(game)) {
-            for (int i = 0; i < QUESTIONS.size(); i++) {
-                Question q = QUESTIONS.get(i);
-                int season = season(today);
-                if (today.getMonthValue() == q.month() && today.getDayOfMonth() == q.day()
-                        && !game.getDelegateBook().containsKey("question " + season + " " + q.id())) {
-                    Club club = subject(game, data, season, i);
-                    if (club == null) {
-                        continue;
-                    }
-                    game.getDelegateBook().put("question " + season + " " + q.id(), "sent");
-                    String prefix = "committee_q_" + q.id();
-                    Message m = letter(MSG_QUESTION, LanguageModLoader.getValue(prefix + "_title"),
-                            LanguageModLoader.format(prefix + "_text", club.getName()) + "\n\n"
-                                    + LanguageModLoader.getValue(ceremonialNote(game)),
-                            q.id() + "|" + season + "|" + club.getId(), today);
-                    ReplyMarks.mark(m, today.plusDays(REPLY_DAYS));
-                    deliver(messages, m, sent);
-                }
-            }
-        }
-        return sent;
-    }
-
-    private static String ceremonialNote(SaveGame game) {
-        return Delegate.ceremonial(game) ? "committee_q_ask_historical" : "committee_q_ask";
-    }
-
-    private static void deliver(MessageManager messages, Message m, List<Message> sent) {
-        if (messages != null) {
-            messages.deliverMessage(m);
-        }
-        sent.add(m);
-    }
-
-    private static Message letter(String type, String title, String text, String data, LocalDate today) {
-        Message m = new Message();
-        m.setCategory(MessageCategory.AUTHORITY);
-        m.setMessageType(type);
-        m.setSender(BODY);
-        m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(title);
-        m.setPlainTextMessage(text);
-        m.setMessageTime(today.atStartOfDay());
-        m.setActionData(data);
-        m.setIsRead(false);
-        m.setIsDeleted(false);
-        return m;
+        return LEAGUE.daily(game, today, messages, data);
     }
 }
