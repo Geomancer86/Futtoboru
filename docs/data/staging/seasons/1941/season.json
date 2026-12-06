@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,32 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1941.htm",
+          "notes": "First match printed 1941-03-09 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "notes": "Last match printed 1941-11-23 within the year (latest of the editions; some matches may fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
     }
   ],
   "editions": [
@@ -112,6 +139,49 @@
         "https://www.rsssf.org/tablesa/arg41.html"
       ],
       "notes": "R-864: 241 rows (240 scheduled + one replay of the abandoned Rosario Central v Boca Juniors match), champions River Plate, 16 clubs, 30 rounds; Banfield was suspended 60 days for bribery after round 10 and had 2 points deducted per match (printed footnote), Rosario Central relegated. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1941",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1941 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "canto-do-rio-niteroi",
+        "sao-cristovao-rio",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1941.htm"
+      ],
+      "notes": "R-867: 10 clubs in the printed table, 120 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1941",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1941 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "portuguesa-santista-santos",
+        "club-athletico-ypiranga-sao-paulo",
+        "juventus-sao-paulo",
+        "comercial-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+      ],
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
     }
   ]
 }

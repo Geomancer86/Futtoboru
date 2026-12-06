@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,32 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1942, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1942.htm",
+          "notes": "First match printed 1942-03-22 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1942.htm",
+          "notes": "Last match printed 1942-10-11 within the year (latest of the editions; some matches may fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1942.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1942.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1942, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
     }
   ],
   "editions": [
@@ -111,6 +138,49 @@
         "https://www.rsssf.org/tablesa/arg42.html"
       ],
       "notes": "R-864: 240 rows, champions River Plate, 16 clubs, 30 rounds (two stages of 15); Tigre relegated. Table (arghist) equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1942",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1942 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "canto-do-rio-niteroi",
+        "bangu-athletic-club",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1942.htm"
+      ],
+      "notes": "R-867: 10 clubs in the printed table, 135 rows (0 without goals: awards, void or annulled, see the row notes); first in the table clube-de-regatas-do-flamengo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1942",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1942 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "santos-futebol-clube",
+        "portuguesa-sao-paulo",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "hespanha-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1942.htm"
+      ],
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (1 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
     }
   ]
 }

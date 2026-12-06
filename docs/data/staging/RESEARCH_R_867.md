@@ -22,3 +22,7 @@ Notes
 - Sao Paulo 1942: Corinthians 3 x Palmeiras (4 Oct) has no printed Palmeiras score; no goals staged, a 3-1 would fit the table but is not credited.
 - Not staged: top scorers, second-level tables, the Rio-Sao Paulo Tournament.
 - Remaining: pt Wikipedia cross-check of Rio 1942-44 and all Sao Paulo seasons; 1946 onwards.
+
+## Fold (R-867, 2026-12-05)
+- `incoming/R-867/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

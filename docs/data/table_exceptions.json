@@ -3875,5 +3875,89 @@
     "sources": [
       "https://www.rsssf.org/tablesu/uru43.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1945",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "madureira-esporte-clube"
+    ],
+    "reason": "The 15 Jul match Sao Cristovao 2-2 Madureira is printed with a note that the points were awarded to Sao Cristovao (Madureira fielded an irregular player), so the row has no goals. The printed table counts it as a played draw in P, D, GF and GA (Sao Cristovao 18 played, 4 D, 27 GF, 37 GA; Madureira 18, 3 D, 21 GF, 49 GA) but gives the award points (Sao Cristovao 15, Madureira 6). The rows give 17 played, 3 D, 25 GF, 35 GA, 13 points (Sao Cristovao) and 17 played, 2 D, 19 GF, 47 GA, 6 points (Madureira). pt Wikipedia prints the same table. Row and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1945.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1941",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "hespanha-sao-paulo",
+      "comercial-fc-sao-paulo"
+    ],
+    "reason": "Hespanha prints 8 W, 2 D, 18 points (rows: 7 W, 3 D, 17) and Comercial 3 D, 16 L, 27 GF, 5 points (rows: 4 D, 15 L, 24 GF, 6 points). The rows (re-read for both clubs, 38 lines, as printed) have the 10 May Comercial 2-2 Hespanha as their only meeting that could be a Hespanha win, but no score is printed for such a result and the Comercial GF (+3) fits no other row. No row changed, table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1942",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "sport-club-corinthians-paulista"
+    ],
+    "reason": "The last row is printed \"Corinthians 3 x Palmeiras\" with no Palmeiras score (re-read verbatim); no goals are staged for it. Without it Palmeiras has 19 played, 0 L, 64 GF, 16 GA and Corinthians 19 played, 14 W, 75 GF, 28 GA, 31 points against the printed 20/1/65/19 and 20/15/78/29/33; a 3-1 Corinthians win would make both clubs equal, but the 1 is not printed so it is not credited.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1942.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1942",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "portuguesa-santista-santos",
+      "sao-paulo-futebol-clube"
+    ],
+    "reason": "Portuguesa prints 8 W, 10 L, 52 GA, 18 points (rows, re-read for all three clubs: 7 W, 11 L, 51 GA, 16 points); Portuguesa Santista prints 5 W, 15 L, 10 points (rows: 6 W, 14 L, 12 points); Sao Paulo prints 28 GA (rows: 29). The two Portuguesa v Portuguesa Santista rows (23 May 4-2, 1 Aug 3-1) are consistent with one Portuguesa win more in the table than in the rows, but no score fits both goal columns. Rows and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1942.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1944",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "juventus-sao-paulo",
+      "comercial-fc-sao-paulo"
+    ],
+    "reason": "Santos prints 8 W, 4 D, 20 points (rows: 7 W, 5 D, 19) and Juventus 4 D, 9 L, 18 points (rows: 5 D, 8 L, 19): the 19 Mar Santos 2-2 Juventus fits as a Santos win, but no other score is printed. Comercial prints 57 GA (rows: 52), no row explains 5 goals. Rows and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1944.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1945",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "portuguesa-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo",
+      "juventus-sao-paulo",
+      "comercial-fc-sao-paulo",
+      "portuguesa-santista-santos"
+    ],
+    "reason": "The printed table differs from the 110 rows (re-read for Juventus and Comercial, all 20 lines each as printed): Palmeiras GA 17 (rows 18), Portuguesa GF 44 (rows 45), Ypiranga GF 37 (rows 38), Portuguesa Santista GA 69 (rows 67), Juventus 5 W, 13 L, 12 points (rows 6 W, 12 L, 14) and Comercial 4 W, 13 L, 32 GF, 11 points (rows 3 W, 14 L, 31 GF, 9). The Juventus 4-1 Comercial row of 16 Sep, read as a Comercial win, would fit the W/L/points of both but not the goals. Rows and table kept as printed, no cause stated.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1945.htm"
+    ]
   }
 ]
