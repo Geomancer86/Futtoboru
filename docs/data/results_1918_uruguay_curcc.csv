@@ -1,0 +1,20 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1918-12-29,curcc,reformers-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-11-24,nacional-uruguay,curcc,0,1,,"SRC:https://1891.uy/campeonatos/1/1918/partidos;suspended at 75 min, the last 15 min played on 25 Dec behind closed doors with no goals"
+1918-11-10,universal-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-10-27,curcc,central-football-club-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-10-20,reformers-montevideo,curcc,0,0,,"SRC:https://1891.uy/campeonatos/1/1918/partidos;suspended at 80 min by a pitch invasion, a 10-minute restart behind closed doors on 28 Dec with no goals"
+1918-10-16,river-plate-fc-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-10-13,charley-montevideo,curcc,1,6,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-09-15,misiones-football-club-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-09-08,montevideo-wanderers-uruguay,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-07-21,dublin-montevideo,curcc,1,0,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-07-07,curcc,montevideo-wanderers-uruguay,3,1,,SRC:https://1891.uy/campeonatos/1/1918/partidos;replay of the annulled match of 9 May
+1918-07-04,curcc,charley-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-06-09,nacional-uruguay,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-06-02,central-football-club-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-05-18,curcc,river-plate-fc-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-05-12,misiones-football-club-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-05-09,curcc,montevideo-wanderers-uruguay,,,,"SRC:https://1891.uy/campeonatos/1/1918/partidos;void: annulled (printed Anulado: penalty saved at 30 min, match rescheduled for 7 Jul); the page shows 1-0 before annulment; no goals entered"
+1918-05-05,dublin-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1918/partidos
+1918-04-28,universal-montevideo,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1918/partidos

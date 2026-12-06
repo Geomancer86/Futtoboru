@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1915-16,1,real-club-espana-mexico-city,10,7,2,1,27,3,16,champions; goal average 9.00,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-16,2,cf-pachuca,10,,,,14,7,13,"W-D-L printed ""-""; goal average 2.00",SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-16,3,junior-club-mexico-city,10,,,,13,7,12,"W-D-L printed ""-""; goal average 1.86",SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-16,4,rovers-fc-mexico-city,10,,,,8,13,10,"W-D-L printed ""-""; goal average 0.61",SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-16,5,club-mexico-city-1910,10,,,,7,10,7,"W-D-L printed ""-""; goal average 0.70",SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-16,6,deportivo-espanol-mexico-city,10,,,,2,31,2,"W-D-L printed ""-""; goal average 0.06",SRC:https://www.rsssf.org/tablesm/mex1916.html

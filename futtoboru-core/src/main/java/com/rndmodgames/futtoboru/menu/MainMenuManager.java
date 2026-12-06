@@ -387,6 +387,16 @@ public class MainMenuManager {
         }
     }
 
+    /** SCOT-PRO2: opens Candidates on this pool region (the Scotch professors' letter), or the club's own when null. */
+    public void openCandidatesOn(String regionId) {
+        Club club = currentGame != null ? currentGame.getCurrentClub() : null;
+        if (club != null && candidatesScreenTable != null) {
+            candidatesScreenTable.setCurrentClub(club);
+            candidatesScreenTable.showRegion(regionId);
+        }
+        openMenuEntry(GameScreenId.CANDIDATES);
+    }
+
     /**
      * Back button / Esc: shows the previous screen of the history.
      *

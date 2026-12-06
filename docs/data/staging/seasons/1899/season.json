@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
   ],
   "countries": [
-    "argentina"
+    "argentina",
+    "chile"
   ],
   "editions": [
     {
@@ -26,6 +27,23 @@
         "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
       ],
       "notes": "Four clubs as printed by RSSSF (Belgrano Athletic, Lobos, Lomas Athletic, Lanus Athletic) and en Wikipedia; RSSSF heading 'The Argentine Association Football League, 1899 Championship Cup'. Format: each club six matches; 14 May to 9 September. Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). RSSSF prints forfeits on 16 June (Lobos awarded v Lanus), 6 August (Lomas awarded v Lanus) and 15 August (Lomas v Lobos; en Wikipedia says it was awarded to Lobos). en Wikipedia: Palermo Athletic, United Banks and Banfield left the Association, reducing the league to four; Banfield registered with the new Segunda Division. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1899",
+      "competition": "football-association-of-chile-championship",
+      "name": "1899 Challenge Cup (Chile, league format)",
+      "participants": [
+        "victoria-rangers-valparaiso",
+        "valparaiso-fc",
+        "national-valparaiso",
+        "badminton-valparaiso",
+        "valparaiso-wanderers",
+        "escuela-naval-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Challenge_Cup_1899"
+      ],
+      "notes": "Six clubs, round-robin in two rounds, 7 May to 10 September 1899 (es Wikipedia, from The Chilian Times). 30 fixtures were scheduled and 22 were played (printed); Escuela Naval withdrew after three matches and Badminton forfeited its last match against National; forfeited matches were awarded to the opponents. The page lists the 22 played matches only: the 8 awarded fixtures (7 of Escuela Naval, 1 Badminton v National) are not listed with dates, home side or scores, so no award rows are staged. The printed table (P 10 each, points 2 a win, 1 a draw implied) does not match the 22 rows: e.g. Victoria Rangers rows give 9 played 6W 1D 2L, printed 8W 0D 2L; Valparaíso rows give 5W 0D 4L, printed 6W 1D 3L. Printed table kept as is (exception, conflict). Victoria Rangers champions 16 points of 20."
     }
   ],
   "countryCalendars": [
@@ -52,6 +70,31 @@
           "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1899, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Challenge_Cup_1899",
+          "notes": "First and last match printed 7 May and 10 September 1899 (es Wikipedia); weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Challenge_Cup_1899",
+          "notes": "First and last match printed 7 May and 10 September 1899 (es Wikipedia); weekday is the calendar day, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Challenge_Cup_1899"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1899, every month in the start year (inverted)."
     }

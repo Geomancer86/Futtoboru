@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1924,1,nacional-asuncion,10,9,0,1,26,8,18,champions; RSSSF; equals its 10 printed rows exactly,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,2,libertad-asuncion,,,,,,,16,RSSSF 16; the Nacional club website 14,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,3,olimpia-asuncion,,,,,,,12,Nacional website 11,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,4,river-plate-asuncion,,,,,,,11,Nacional website 8,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,5,guarani-asuncion,,,,,,,11,Nacional website 10,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,6,sol-de-america-asuncion,,,,,,,9,Nacional website 7,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,7,presidente-hayes-asuncion,,,,,,,9,Nacional website 6,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,8,cerro-porteno,,,,,,,8,Nacional website 8,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,9,atlantida-sport-club-asuncion,,,,,,,7,Nacional website 7,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,10,general-caballero-asuncion,,,,,,,6,relegated; Nacional website 4,SRC:https://www.rsssf.org/tablesp/parahist.html
+1924,11,sastre-sport-asuncion,,,,,,,3,relegated; inferred figure (RSSSF); Nacional website 5,SRC:https://www.rsssf.org/tablesp/parahist.html

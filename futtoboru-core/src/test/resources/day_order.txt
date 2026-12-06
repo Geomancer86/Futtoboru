@@ -26,8 +26,11 @@ reserves.play
 era.meetings
 era.hazards
 era.delegate
+era.committee
+era.penaltyVote
 era.minutes
 era.announce
+era.levy
 injuries.recover
 injuries.influenza
 internationals.callups
@@ -51,7 +54,9 @@ spirits
 words
 words.ai
 motions.ai
+motions.tabled
 press.ai
+press.letters
 ground-works
 ground-lease
 turf

@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916,1,america-football-club-rio,12,9,0,3,19,13,18,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,2,botafogo-football-club,12,5,3,4,30,28,13,second place after the 17 Dec tie-break,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,3,bangu-athletic-club,12,6,1,5,22,20,13,lost the 17 Dec tie-break for second place,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,4,clube-de-regatas-do-flamengo,12,4,3,5,23,22,11,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,4,fluminense-football-club,12,4,3,5,24,25,11,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,6,andarahy-rio,12,4,2,6,16,19,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916,7,sao-cristovao-rio,12,3,2,7,23,30,8,relegation play-off,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm

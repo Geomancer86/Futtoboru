@@ -1,0 +1,2 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1916-10-08,cerro-porteno,olimpia-asuncion,2,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates are the bracketed headings in RSSSF, no year (taken from its section); home/away order as printed, not verified"

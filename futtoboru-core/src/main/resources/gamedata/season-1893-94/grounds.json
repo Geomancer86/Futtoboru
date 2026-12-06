@@ -27,16 +27,6 @@
     "notes": "START-89: generated ground for gainsborough-trinity 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "gigg-lane",
-    "name": "Gigg Lane",
-    "description": "Bury's ground, leased from the Earl of Derby's estate before 1885-86; first match 12 September 1885 (4-3 v Wigan).",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bury_F.C."
-    ],
-    "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
-  },
-  {
     "id": "heanor-town-ground",
     "name": "Heanor Town ground",
     "capacity": 3000,
@@ -53,16 +43,6 @@
       "https://en.wikipedia.org/wiki/Luton_Town_F.C."
     ],
     "notes": "START-89: generated ground for luton-town 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "paradise-ground-middlesbrough",
-    "name": "Paradise Ground",
-    "capacity": 14000,
-    "description": "Ironopolis's ground, a former rugby pitch on Linthorpe Road next to Ayresome Park.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
-    ],
-    "notes": "Capacity from the infobox; opening not given. R-54: part of Ayresome Park was later built over a corner of the pitch; the club lost the ground at the end of 1893-94 (dissolved May 1894). Liverpool's first League match, 2 Sep 1893, was played here."
   },
   {
     "id": "reading-ground",

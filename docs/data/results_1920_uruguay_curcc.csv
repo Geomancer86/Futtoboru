@@ -1,0 +1,24 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-01-01,curcc,uruguay-onward-montevideo,2,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-12-26,curcc,dublin-montevideo,5,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos;played late in place of the annulled 19 Jun match
+1920-11-19,belgrano-montevideo,curcc,0,3,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-11-14,central-football-club-montevideo,curcc,2,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-11-07,curcc,reformers-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-10-31,curcc,river-plate-fc-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos;lasted 73 min because the River Plate players withdrew
+1920-10-24,curcc,liverpool-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-10-17,universal-montevideo,curcc,1,2,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-10-10,curcc,dublin-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-08-29,nacional-uruguay,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-08-15,montevideo-wanderers-uruguay,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-08-01,curcc,charley-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-06-27,river-plate-fc-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-06-19,dublin-montevideo,curcc,,,,SRC:https://1891.uy/campeonatos/1/1920/partidos;void: annulled (printed Anulado); the page shows 0-2 before annulment; replaced by the 26 Dec match; no goals entered
+1920-06-13,curcc,belgrano-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-06-06,curcc,central-football-club-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-05-30,reformers-montevideo,curcc,0,6,,SRC:https://1891.uy/campeonatos/1/1920/partidos;at 33 min Arigon and Tognola left the field in protest at the referee
+1920-05-25,universal-montevideo,curcc,,,,SRC:https://1891.uy/campeonatos/1/1920/partidos;printed WO (walkover) on the 1891.uy page (page also prints 0-0); the page does not name the winner here; no goals entered
+1920-05-23,liverpool-montevideo,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-05-09,uruguay-onward-montevideo,curcc,0,4,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-05-02,curcc,nacional-uruguay,1,0,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-04-25,curcc,montevideo-wanderers-uruguay,2,1,,SRC:https://1891.uy/campeonatos/1/1920/partidos
+1920-04-18,charley-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1920/partidos

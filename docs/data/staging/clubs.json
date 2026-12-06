@@ -81769,5 +81769,2671 @@
       "https://www.rsssf.org/tablesm/mex1903.html"
     ],
     "notes": "R-815: founding member of the 1902-03 Mexico Association Foot-ball League, last of five with 1 point (RSSSF \"Mexico Cricket Club\"/\"México CC\"); its captain Richard Norman Penny announced on 26 January that it could not field 11 men for the trip to Orizaba. Nothing else read."
+  },
+  {
+    "id": "nacional-b-montevideo",
+    "name": "Nacional B",
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-819: second team of Club Nacional de Football (substitute players) that played the 1906 Primera Division, 0 points in ten matches (RSSSF prints Nacional 'B'; es Wikipedia: the only time such a thing happened in the Uruguayan championships). The RSSSF 1907 notes also say Nacional 'B' was disjoint after forfeiting its first three matches; its 1907 table has no Nacional B row, nothing staged for 1907. Nothing else read about the club."
+  },
+  {
+    "id": "valparaiso-wanderers",
+    "name": "Valparaíso Wanderers",
+    "fullName": "Valparaíso Wanderers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: Valparaíso side of the Football Association of Chile cups, 1896 (lost 0-8 to Victoria Rangers), 1897 (runners-up, 0-3 to Valparaíso in the final) and 1898 (second, 8 points). Listed by es Wikipedia apart from Santiago Wanderers (staged santiago-wanderers); whether the two are one club is not printed in the pages read, so no tie is made. Nothing else read."
+  },
+  {
+    "id": "victoria-rangers-valparaiso",
+    "name": "Victoria Rangers",
+    "fullName": "Victoria Rangers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: Valparaíso club of the 1896 to 1898 Football Association of Chile championships (es Wikipedia page for 1898: Western Athletic Club was absorbed by Victoria Rangers). Nothing else read."
+  },
+  {
+    "id": "chilian-fc",
+    "name": "Chilian",
+    "fullName": "Chilian",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897"
+    ],
+    "notes": "R-816: entered the 1896 and 1897 Football Association of Chile cups (1896 semi-final lost 0-5 to Mackay and Sutherland). The pages read give only the name \"Chilian\"; town and founding not printed."
+  },
+  {
+    "id": "national-valparaiso",
+    "name": "National",
+    "fullName": "National",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897"
+    ],
+    "notes": "R-816: \"National\" of the 1896 and 1897 cups (lost 0-1 to Mackay and Sutherland in 1896). es Wikipedia names \"Valparaíso National\" for 1899 (Football Association of Chile table); the 1896 page prints only \"National\". NOT santiago-national (founded 1900 in Santiago)."
+  },
+  {
+    "id": "santiago-club-fc",
+    "name": "Santiago Club",
+    "fullName": "Santiago Club",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896"
+    ],
+    "notes": "R-816: named in the 1896 Challenge Cup first round (Chilian v Santiago Club, walkover). Nothing else read."
+  },
+  {
+    "id": "santiago-athletic-club",
+    "name": "Santiago Athletic",
+    "fullName": "Santiago Athletic",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896"
+    ],
+    "notes": "R-816: named in the 1896 Challenge Cup first round (Valparaíso v Santiago Athletic, walkover). Nothing else read."
+  },
+  {
+    "id": "escuela-naval-valparaiso",
+    "name": "Escuela Naval",
+    "fullName": "Escuela Naval",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: naval school side of the 1897 and 1898 championships (1898: 3 played, 1 point). Nothing else read."
+  },
+  {
+    "id": "britannia-valparaiso",
+    "name": "Britannia",
+    "fullName": "Britannia",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: entered the 1897 cup (lost 1-11 to Valparaíso) and the 1898 championship (4 played, lost all four, 0 points). Town taken from the Valparaíso competition, not printed."
+  },
+  {
+    "id": "atletico-municipal-medellin",
+    "name": "Atlético Municipal",
+    "fullName": "Atlético Municipal",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Medellín club, one of the ten clubs of the 1948 Colombian professional league (sixth, 18 points). Nothing else read."
+  },
+  {
+    "id": "deportes-caldas-manizales",
+    "name": "Deportes Caldas",
+    "fullName": "Deportes Caldas",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Manizales club of the 1948 Colombian professional league (third, 20 points). staged once-caldas and once-deportivo-de-manizales say the Once Deportivo and Deportes Caldas merged in 1961 into Once Caldas; this record is the 1948 club, no tie to once-caldas is made."
+  },
+  {
+    "id": "universidad-nacional-bogota",
+    "name": "Universidad Nacional",
+    "fullName": "Universidad Nacional",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Bogotá club that played its 1948 home games in Pereira (es Wikipedia); last of the ten, 8 points. Nothing else read. NOT pumas-unam (Mexico)."
+  },
+  {
+    "id": "americas-fc-caracas",
+    "name": "Las Américas",
+    "fullName": "Américas Fútbol Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816: champion of the 1921 first amateur-era tournament of the Venezuelan Primera División, Caracas (es Wikipedia: \"Las Américas Fútbol Club\", its first title; the page also says \"Américas\"). A magazine quoted there says the Salesians held a semi-official championship that América won. Nothing else read."
+  },
+  {
+    "id": "centro-atletico-sport-club-caracas",
+    "name": "Centro Atlético",
+    "fullName": "Centro Atlético Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816: runner-up of the 1921 Venezuelan championship, Caracas (es Wikipedia, quoting Arráiz on its strength at the time). Nothing else read."
+  },
+  {
+    "id": "racing-club-guayaquil",
+    "name": "Racing Club",
+    "fullName": "Racing Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816: champion of the first Campeonato Amateur de Guayaquil, 1922 (also 1924, 1931 per the page). Town Guayaquil from the competition; nothing else read. NOT racing-club-avellaneda."
+  },
+  {
+    "id": "oriente-guayaquil",
+    "name": "Oriente",
+    "fullName": "Oriente",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816: runner-up of the 1922 Campeonato Amateur de Guayaquil and champion of 1923 (es Wikipedia). Nothing else read."
+  },
+  {
+    "id": "nacional-buenos-aires",
+    "name": "Nacional",
+    "fullName": "Club Atletico Nacional (Floresta)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1908.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1908_(Argentina)"
+    ],
+    "notes": "R-820: Buenos Aires club of Floresta, promoted from the Segunda Division as its champion for 1908 (es Wikipedia). It played two Primera matches in 1908 (v Reformer on 10 May, v Lomas on 17 May, both annulled in RSSSF) and was disaffiliated by the Asociacion because it had no playing field in suitable condition. Named 'Nacional' by RSSSF; listed as disqualified and later disaffiliated in the 1909 es Wikipedia footnote. Founding year not researched (not printed in the sources used)."
+  },
+  {
+    "id": "comercio-football-club-buenos-aires",
+    "name": "Comercio",
+    "fullName": "Comercio Football Club",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Nunez, Buenos Aires (RSSSF lists it as 'Comercio FBC (Nunez, C)', ground at Nunez). Played the 1913 AFA Primera. Founding year not researched."
+  },
+  {
+    "id": "ferrocarril-sud-buenos-aires",
+    "name": "Ferrocarril Sud",
+    "fullName": "Club Atletico del Ferrocarril Sud",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Talleres, Buenos Aires province (RSSSF 'Ferrocarril Sud (Talleres, B)'). Played the 1913 AFA Primera. Founding year not researched."
+  },
+  {
+    "id": "olivos-buenos-aires",
+    "name": "Olivos",
+    "fullName": "Club Atletico Olivos",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Vicente Lopez, Buenos Aires province (RSSSF 'Olivos (Vicente Lopez, B)'). Played the 1913 AFA Primera and was relegated. Founding year not researched."
+  },
+  {
+    "id": "riachuelo-buenos-aires",
+    "name": "Riachuelo",
+    "fullName": "Club Atletico Riachuelo",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg13.html"
+    ],
+    "notes": "R-821: Barracas, Buenos Aires (RSSSF 'Riachuelo (Barracas, C)'); its ground hosted AFA matches in 1913. Played the 1913 AFA Primera and was relegated. Founding year not researched."
+  },
+  {
+    "id": "maranhao-sao-paulo",
+    "name": "Maranhao",
+    "fullName": "Maranhao (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ],
+    "notes": "R-825: 1915 LPF Paulista club (12 matches, 5 points; table and rows only)."
+  },
+  {
+    "id": "vicentino-sao-paulo",
+    "name": "Vicentino",
+    "fullName": "Vicentino (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ],
+    "notes": "R-825: 1915 LPF Paulista club (12 matches, 5 points; table and rows only)."
+  },
+  {
+    "id": "floresta-buenos-aires",
+    "name": "Floresta",
+    "fullName": "Floresta",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg14.html",
+      "https://www.rsssf.org/tablesa/arg15.html"
+    ],
+    "notes": "R-826: played the 1914 FAF Primera (last of eight, 14 games) and the 1915 AFA Primera (last of 25, relegated; RSSSF 'Floresta'). Town, founding year and full name not researched."
+  },
+  {
+    "id": "paulistano-football-club-rio",
+    "name": "Paulistano (Rio)",
+    "fullName": "Paulistano Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: club of the 1912 AFRJ (third of six, 10 points; 4-2-4). Not the Paulistano of Sao Paulo. Moved to the second division for 1913. No founding year read."
+  },
+  {
+    "id": "germania-football-club-rio",
+    "name": "Germania (Rio)",
+    "fullName": "Germania Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: club of the 1912 AFRJ (fourth of six, 7 points). Not Germania of Sao Paulo. Moved to the second division for 1913. No founding year read."
+  },
+  {
+    "id": "sport-club-americano-rio",
+    "name": "Americano (Rio)",
+    "fullName": "Sport Club Americano (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: S.C. Americano of the 1912 AFRJ (second of six, 17 points, 8-1-1) and of the 1913 merged championship (ten clubs; ninth/tenth, eliminated after the first turn, 0 points). Not Americano of Sao Paulo. No founding year read."
+  },
+  {
+    "id": "internacional-football-club-rio-afrj",
+    "name": "Internacional FC (Rio)",
+    "fullName": "Internacional Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: sixth of six in the 1912 AFRJ (1 win, 2 points). Whether it is the club of the 1907 LMSA (internacional-rio-de-janeiro, Associacao Athletica Internacional) is not stated by the source, so it is a separate record. No founding year read."
+  },
+  {
+    "id": "thunder-santiago",
+    "name": "Thunder",
+    "fullName": "Thunder",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, second in the Asociación de Football de Santiago 1904 (8 points) and 1905 (8 points). Nothing else read."
+  },
+  {
+    "id": "coquimbo-santiago",
+    "name": "Coquimbo",
+    "fullName": "Coquimbo",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club (es Wikipedia lists its city as Santiago), fourth in the Asociación de Football de Santiago 1905. Not Coquimbo Unido (staged coquimbo-unido). Nothing else read."
+  },
+  {
+    "id": "deutscher-turnverein-santiago",
+    "name": "Deutscher Turnverein",
+    "fullName": "Deutscher Turnverein",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, in the Asociación de Football de Santiago 1903 to 1905 (1904 last with 1 point, 1905 fifth with 1 point). Nothing else read."
+  },
+  {
+    "id": "tucapel-santiago",
+    "name": "Tucapel",
+    "fullName": "Tucapel",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827: Santiago club, in the Asociación de Football de Santiago 1903 to 1905 (1905 sixth, 1 point). Nothing else read."
+  },
+  {
+    "id": "mbigua-asuncion",
+    "name": "Mbiguá",
+    "fullName": "Club Nacional de Regatas El Mbiguá",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-829: one of the six clubs of the 1909 and 1910 Paraguayan championships (Copa El Diario); 1909 fifth with 6 points, 1910 listed without a rank. Not in the 1911 field (RSSSF); es Wikipedia 1912: Mbiguá allowed to skip the season without losing top-level status (RSSSF). es Wikipedia names the club 'Club Nacional de Regatas El Mbiguá' only as a redlink; no founding data read. Asuncion is the league city, not a printed address."
+  },
+  {
+    "id": "river-plate-asuncion",
+    "name": "River Plate (Asunción)",
+    "fullName": "River Plate",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-829: River Plate of Asuncion, a 1914 and 1915 Primera Division club (1914 third on 9 points, 1915 sixth on 6) that RSSSF also lists in the 1913 qualifying tournament and as the 1913 Segunda Division champion; es Wikipedia names a River Plate in the dissident Liga Centenario of 1911. Not the Buenos Aires or Montevideo club. No founding data read; Asuncion is the league city, not a printed address."
+  },
+  {
+    "id": "eureka-buenos-aires",
+    "name": "Eureka",
+    "fullName": "Eureka",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ],
+    "notes": "R-828: AFA 1919 (one of the six clubs of the restarted championship, 5 games, 4th) per RSSSF 'Eureka' (Buenos Aires); no other record read. Town, founding and full name not researched."
+  },
+  {
+    "id": "atletico-estudiantes-buenos-aires",
+    "name": "Atletico Estudiantes",
+    "fullName": "Atletico Estudiantes",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ],
+    "notes": "R-828: AFA 1919 first stage and Asociacion Amateurs 1919 (last of 14) per RSSSF 'Atletico Estudiantes' (Buenos Aires). Whether it is the same club as estudiantes-buenos-aires (Primera to 1918) or estudiantes-c-buenos-aires (1920) is not stated by RSSSF and is not decided here."
+  },
+  {
+    "id": "estudiantes-c-buenos-aires",
+    "name": "Estudiantes (C)",
+    "fullName": "Estudiantes (C)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: Asociacion Amateur 1920 (last of 19) per RSSSF 'Estudiantes (C)'; the bracket letter is not explained on the page. Whether it is atletico-estudiantes-buenos-aires (1919) is not stated and not decided here."
+  },
+  {
+    "id": "sportivo-buenos-aires",
+    "name": "Sportivo Buenos Aires",
+    "fullName": "Sportivo Buenos Aires",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: Asociacion Amateur 1920 (16th of 19) per RSSSF. Town, founding and full name not researched."
+  },
+  {
+    "id": "sportivo-del-norte",
+    "name": "Sportivo del Norte",
+    "fullName": "Sportivo del Norte",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: AFA Copa Campeonato 1920 (8th of 13) per RSSSF. Town, founding and full name not researched."
+  },
+  {
+    "id": "palermo-buenos-aires",
+    "name": "Palermo",
+    "fullName": "Palermo",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: AFA Copa Campeonato 1920 (last of 13, disaffiliated during the season) per RSSSF 'Palermo', listed beside Sportivo Palermo. Whether it is palermo-athletic-club is not stated and not decided here."
+  },
+  {
+    "id": "alumni-sao-paulo",
+    "name": "Alumni",
+    "fullName": "Alumni (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+    ],
+    "notes": "R-830: 1916 LPF Paulista club (7 games, 10 points; table and rows only)."
+  },
+  {
+    "id": "ruggerone-sao-paulo",
+    "name": "Ruggerone",
+    "fullName": "Ruggerone (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+    ],
+    "notes": "R-830: 1916 LPF Paulista club (11 games, 3 points; four of its matches were walkovers against it)."
+  },
+  {
+    "id": "italo-sao-paulo",
+    "name": "Italo",
+    "fullName": "Italo (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+    ],
+    "notes": "R-830: 1916 LPF Paulista club (6 games, 5 points; table and rows only)."
+  },
+  {
+    "id": "paysandu-sao-paulo",
+    "name": "Paysandu",
+    "fullName": "Paysandu (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+    ],
+    "notes": "R-830: 1916 LPF Paulista club (9 games, 7 points); not the Rio Paysandu Cricket Club (paysandu-cricket-club); no source links them."
+  },
+  {
+    "id": "carioca-rio",
+    "name": "Carioca",
+    "fullName": "Carioca (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1916.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1917.htm"
+    ],
+    "notes": "R-830: Rio club; second-division champion who played the 14 Jan 1917 relegation play-off v Sao Cristovao, in the first division 1917-1919 (3 seasons, last in 1919) and lost the 1920 relegation play-off."
+  },
+  {
+    "id": "villa-isabel-rio",
+    "name": "Villa Isabel",
+    "fullName": "Villa Isabel (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1917.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1920.htm"
+    ],
+    "notes": "R-830: Rio club in the first division 1917-1920; relegation qualifying test Villa Isabel 5-0 Cattete on 24 Feb 1918 (as last-placed 1917 club)."
+  },
+  {
+    "id": "palmeiras-rio",
+    "name": "Palmeiras",
+    "fullName": "Palmeiras (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1920.htm"
+    ],
+    "notes": "R-830: Rio second-division club that beat Carioca in the Jan-Mar 1920 relegation play-off and played the 1920 first division (18 games, 8 points); not the Sao Paulo AA das Palmeiras."
+  },
+  {
+    "id": "mackenzie-portuguesa-sao-paulo",
+    "name": "Mackenzie-Portuguesa",
+    "fullName": "Mackenzie-Portuguesa (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+    ],
+    "notes": "R-830: name printed by RSSSF for the 1920 APEA Paulista club in the Mackenzie slot (16 games, 3 points); no source read says whether it is the Mackenzie College club (mackenzie-college-sao-paulo) merged with Portuguesa, so it is a separate record."
+  },
+  {
+    "id": "atletico-grau-no-1-lima",
+    "name": "Atlético Grau Nº 1",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founded 1909; promoted from the 1912 Segunda División; did not enter 1915. Not the Piura club Atlético Grau (club-atletico-grau, founded 1919)."
+  },
+  {
+    "id": "union-miraflores-lima",
+    "name": "Unión Miraflores",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Miraflores, Lima, founded 1911; promoted from the 1912 Segunda División."
+  },
+  {
+    "id": "atletico-peruano-lima",
+    "name": "Atlético Peruano",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Rímac, Lima, founded 1910."
+  },
+  {
+    "id": "sporting-fry-lima",
+    "name": "Sporting Fry",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founding year not given."
+  },
+  {
+    "id": "jorge-chavez-no-2-lima",
+    "name": "Jorge Chávez Nº 2",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: RSSSF \"Jorge Chávez No. 2\"; es Wikipedia calls the same side \"Sportivo Jorge Chávez\" (Callao, founded 1913): the identification follows the matching positions (1915, 1918) in both pages, not a printed statement. Distinct from jorge-chavez-lima (Nº 1)."
+  },
+  {
+    "id": "sport-juan-bielovucic-lima",
+    "name": "Sport Juan Bielovucic",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founded 1911; promoted from the 1915 Segunda División."
+  },
+  {
+    "id": "sport-tacna-no-1-lima",
+    "name": "Sport Tacna Nº 1",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founding year unknown; only the 1916 season, last, relegated."
+  },
+  {
+    "id": "union-peru-lima",
+    "name": "Unión Perú",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1919. Lima is the league city, not a printed address."
+  },
+  {
+    "id": "sportivo-tarapaca-ferrocarril-lima",
+    "name": "Sportivo Tarapacá Ferrocarril",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: RSSSF name (es Wikipedia: Sportivo Tarapacá); promoted for 1917; did not enter 1919. Lima is the league city, not a printed address."
+  },
+  {
+    "id": "alianza-chorrillos-lima",
+    "name": "Alianza Chorrillos",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1920."
+  },
+  {
+    "id": "fraternal-barranco-lima",
+    "name": "Fraternal Barranco",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1919."
+  },
+  {
+    "id": "escuela-de-artes-y-oficios-lima",
+    "name": "Escuela de Artes y Oficios",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917, last in 1917; did not enter 1918."
+  },
+  {
+    "id": "sport-progreso-lima",
+    "name": "Sport Progreso",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; runners-up 1920."
+  },
+  {
+    "id": "sportivo-lima",
+    "name": "Sportivo Lima",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; did not enter 1919."
+  },
+  {
+    "id": "association-alianza-lima",
+    "name": "Association Alianza",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; played to 1920."
+  },
+  {
+    "id": "sport-huascar-lima",
+    "name": "Sport Huáscar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1919; played to 1920."
+  },
+  {
+    "id": "sport-calavera-lima",
+    "name": "Sport Calavera",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Surco Viejo; promoted for 1919; did not enter 1920."
+  },
+  {
+    "id": "sport-saenz-pena-lima",
+    "name": "Sport Sáenz Peña",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1919, runners-up 1919; played 1920."
+  },
+  {
+    "id": "workmen-la-paz",
+    "name": "Workmen",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: Runners-up of the first 1916 tournament (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "old-boys-la-paz",
+    "name": "Old Boys",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915-1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "la-paz-united",
+    "name": "La Paz United",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "tidy-la-paz",
+    "name": "Tidy",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "union-la-paz",
+    "name": "Union",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Union\"; La Paz FA championship 1915. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "juniors-la-paz",
+    "name": "Juniors",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Juniors\"; La Paz FA championship 1915. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "new-runners-la-paz",
+    "name": "New Runners",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "internacional-la-paz",
+    "name": "Internacional",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Internacional\"; La Paz FA championship 1916. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "primero-de-mayo-la-paz",
+    "name": "Primero de Mayo",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "ballivian-la-paz",
+    "name": "Ballivián",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "wedding-sport-la-paz",
+    "name": "Wedding Sport",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "sportivo-jorge-chavez-lima",
+    "name": "Sportivo Jorge Chávez",
+    "country": "peru",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_1919"
+    ],
+    "notes": "PM 2026-12-05: the name es Wikipedia prints in its 1919-1920 tables; possibly the same club as jorge-chavez-no-2-lima (RSSSF \"Jorge Chávez No. 2\"), but no page prints that, so it is kept apart (never merge on name or position)."
+  },
+  {
+    "id": "misiones-football-club-montevideo",
+    "name": "Misiones",
+    "fullName": "Misiones Football Club",
+    "founded": 1906,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Miramar_Misiones",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918"
+    ],
+    "notes": "R-833: Misiones Football Club (founded 26 March 1906 in Pocitos per the Miramar Misiones page, which merged it with Sportivo Miramar in 1980; that merged club is club-sportivo-miramar-misiones). Last of 10 in the 1918 Primera (0-3-15, 3 pts) and relegated; promoted for 1918. Appears in the 1891.uy Penarol rows as Misiones F.C."
+  },
+  {
+    "id": "belgrano-montevideo",
+    "name": "Belgrano",
+    "fullName": "Belgrano Football Club (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-833: Montevideo club promoted to the Primera for 1919; 8th of 10 in 1919 (1-9-8, 11 pts), 9th of 12 in 1920 (5-6-11, 16 pts). Name as printed (RSSSF \"Belgrano\", 1891.uy \"Belgrano\"); not the Argentine Belgrano clubs."
+  },
+  {
+    "id": "uruguay-onward-montevideo",
+    "name": "Uruguay Onward",
+    "fullName": "Uruguay Onward",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-833: Montevideo club promoted to the Primera for 1920; 7th of 12 in 1920 (8-3-11, 32-49, 19 pts). Name as printed (RSSSF and es Wikipedia \"Uruguay Onward\"); founding data not read."
+  },
+  {
+    "id": "general-mitre-buenos-aires",
+    "name": "General Mitre",
+    "fullName": "General Mitre",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ],
+    "notes": "R-832: Asociacion Amateurs 1921, disbanded after 17 matches (RSSSF note: General Mitre was disbanded after having played 17 matches); its matches are printed annulled. Town, founding and full name not researched."
+  },
+  {
+    "id": "platense-ii-buenos-aires",
+    "name": "Platense II",
+    "fullName": "Platense II",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ],
+    "notes": "R-832: AAF Copa Campeonato 1922 (last of 17, 9 points) per RSSSF \"Platense II\"; the AAF 1921 rows without a table row print \"Platense\". Whether it is the club platense is not stated on the page and not decided here."
+  },
+  {
+    "id": "san-pedro-golf-club",
+    "name": "San Pedro Golf Club",
+    "fullName": "San Pedro Golf Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1905.html"
+    ],
+    "notes": "R-834: 1904-05 member of the Mexican league (RSSSF 'San Pedro Golf Club'/'San Pedro GC', fourth of five). RSSSF's 1904 page says it emerged with most of the players of the dissolved Mexico Cricket Club; whether it is the same club as the 'Mexico Country Club' printed from 1905-06 is not stated, so the two have separate ids. Nothing else read."
+  },
+  {
+    "id": "puebla-athletic-club",
+    "name": "Puebla AC",
+    "fullName": "Puebla Athletic Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1905.html"
+    ],
+    "notes": "R-834: Puebla AC played the Mexican league 1904-05 to 1906-07 (RSSSF 'Puebla AC'; playing at the Segundo Velodromo; last in every table; did not start several matches; dissolved before 1907-08). Not puebla-fc. Nothing else read."
+  },
+  {
+    "id": "mexico-country-club",
+    "name": "Mexico Country Club",
+    "fullName": "Mexico Country Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1906.html"
+    ],
+    "notes": "R-834: Mexican league 1905-06 and 1906-07 (RSSSF 'Mexico Country Club'/'Mexico CC'; ground at San Pedro, from 21 October 1906 at Churubusco). RSSSF says it divided in 1907 and retired from the league; a new team called Mexico FC emerged. Whether it continues San Pedro Golf Club is not stated. Nothing else read."
+  },
+  {
+    "id": "mexico-fc-mexico-city",
+    "name": "Mexico FC",
+    "fullName": "Mexico FC",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1908.html"
+    ],
+    "notes": "R-834: 'Mexico FC (Churubusco)', league runner-up 1907-08 (4 clubs), formed from the division of the Mexico Country Club (RSSSF) and dissolved at the end of that season. Not club-mexico-city-1910 (which the RSSSF 1914-15 page also prints 'Mexico FC')."
+  },
+  {
+    "id": "british-popo-mexico-city",
+    "name": "British Popo",
+    "fullName": "British Popo",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1911.html"
+    ],
+    "notes": "R-834: merger of Popo FC and British Club (RSSSF 1909-10 'Changes for the next season: Popo Park FC and British Club merged as British-Popo'); Mexican league 1910-11 (third of four, Tower Cup 1911 winners). Nothing else read."
+  },
+  {
+    "id": "lamicale-francaise-mexico-city",
+    "name": "L'Amicale Francaise",
+    "fullName": "L'Amicale Francaise",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1914.html"
+    ],
+    "notes": "R-834: French club of Mexico City that entered the Mexican league in 1913-14 (RSSSF; last of six, did not start one match) and dissolved at the end of 1913-14. Nothing else read."
+  },
+  {
+    "id": "deportivo-espanol-mexico-city",
+    "name": "Deportivo Espanol",
+    "fullName": "Deportivo Espanol",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1916.html"
+    ],
+    "notes": "R-834: joined the Mexican league in 1915-16 (RSSSF 1914-15 page: 'Deportivo Espanol and Junior joined'); played to 1919-20, dissolved before the 1920 Copa Tower. Nothing else read."
+  },
+  {
+    "id": "junior-club-mexico-city",
+    "name": "Junior Club",
+    "fullName": "Junior Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1916.html"
+    ],
+    "notes": "R-834: joined the Mexican league in 1915-16 (RSSSF); withdrew in 1916-17 over disagreements with the league (all its matches annulled), rejoined in 1917-18. Nothing else read."
+  },
+  {
+    "id": "germania-fv-mexico-city",
+    "name": "Germania FV",
+    "fullName": "Germania Fussball-Verein",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mexhist.html"
+    ],
+    "notes": "R-834: German club of Mexico City, Mexican league 1916-17 (third) to 1919-20 (RSSSF 'Germania FV'); withdrew after round 17 of 1917-18 (all its matches annulled). Nothing else read."
+  },
+  {
+    "id": "espana-b-mexico-city",
+    "name": "Espanola B",
+    "fullName": "Club Espana B team",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mexhist.html"
+    ],
+    "notes": "R-834: sixth in the 1916-17 Mexican league as printed 'Espanola B' (RSSSF history table), the second team of Club Espana (the page's note: it left for one season after 1916-17). Whether it is the 'Espana de Veracruz' of 1918-19 is not stated; separate id. Nothing else read."
+  },
+  {
+    "id": "tigres-fc-mexico-city",
+    "name": "Tigres",
+    "fullName": "Tigres Football Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1919.html"
+    ],
+    "notes": "R-834: Mexico City club in the Mexican league 1918-19 (third) and 1919-20, when it was ejected after failing to appear for its last three matches (all matches annulled) (RSSSF 'Tigres'). Not tigres-uanl. Nothing else read."
+  },
+  {
+    "id": "espana-de-veracruz-mexico-city",
+    "name": "Espana de Veracruz",
+    "fullName": "Espana de Veracruz",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1919.html"
+    ],
+    "notes": "R-834: 1918-19 and 1919-20 Mexican league entrant printed 'Espana de Veracruz'/'Espana Veracruz'; the RSSSF page says it 'was really the team B of Club Espana' (called 'Espanita' in the papers) that was admitted instead of Club Asturias. Withdrew in 1919-20 with Club Espana. Nothing else read."
+  },
+  {
+    "id": "lito-montevideo",
+    "name": "Lito",
+    "fullName": "Lito (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1921"
+    ],
+    "notes": "R-837: Lito, 6th in 1921 and promoted for 1921 (es Wikipedia 1921); stayed in the AUF league 1921-1924. A Lito faction (\"Lito cuadrado\", told apart by its crest, es Wikipedia 1923) went to the FUF: see atletico-lito-montevideo. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-wanderers-montevideo",
+    "name": "Atletico Wanderers",
+    "fullName": "Atletico Wanderers (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+    ],
+    "notes": "R-837: The side that won the dissident FUF league 1923 as printed by RSSSF \"Atletico Wanderers\" (es Wikipedia 1923: Wanderers entered the FUF as Atletico Wanderers). The AUF league kept montevideo-wanderers-uruguay (both played in 1923 and 1924), so the two are separate records; whether they share an institution is not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-lito-montevideo",
+    "name": "Atletico Lito",
+    "fullName": "Atletico Lito (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF faction of Lito, printed Lito by RSSSF and Atletico Lito on 1891.uy (es Wikipedia 1923: \"Lito cuadrado\"). The AUF league kept lito-montevideo (both played in 1923 and 1924), so separate records; link not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "atletico-charley-montevideo",
+    "name": "Atletico Charley",
+    "fullName": "Atletico Charley (FUF)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF Charley (printed Charley by RSSSF, Atletico Charley on 1891.uy 1924). The AUF league kept charley-montevideo (both played in 1923 and 1924), so separate records; link not decided here. No founding date, ground or colours read."
+  },
+  {
+    "id": "penarol-del-plata-montevideo",
+    "name": "Penarol del Plata",
+    "fullName": "Penarol del Plata",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (5th and 10th); Parque Dallegri on Av. Larranaga y Asilo per 1891.uy 1924. Not Penarol (curcc). No founding date, ground or colours read."
+  },
+  {
+    "id": "rosarino-central-montevideo",
+    "name": "Rosarino Central",
+    "fullName": "Rosarino Central",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "olimpia-montevideo",
+    "name": "Olimpia",
+    "fullName": "Olimpia (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924; city not printed in the sources read (assumed Montevideo area: unverified). No founding date, ground or colours read."
+  },
+  {
+    "id": "roberto-chery-montevideo",
+    "name": "Roberto Chery",
+    "fullName": "Roberto Chery",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "roland-moor-montevideo",
+    "name": "Roland Moor",
+    "fullName": "Roland Moor",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924; own field per 1891.uy 1924 (\"Field de Roland Moor\"). No founding date, ground or colours read."
+  },
+  {
+    "id": "las-piedras-futbol-club",
+    "name": "Las Piedras",
+    "fullName": "Las Piedras Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (1891.uy: Las Piedras F.C., Parque Alfonso de Las Piedras). Not juventud-las-piedras (not merged on name). No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguayo-montevideo",
+    "name": "Uruguayo",
+    "fullName": "Uruguayo",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1924/partidos"
+    ],
+    "notes": "R-837: FUF club 1923-1924 (Uruguayo, distinct from Uruguay Bequelo, which has its own FUF row in 1923). No founding date, ground or colours read."
+  },
+  {
+    "id": "oriental-pocitos-montevideo",
+    "name": "Oriental Pocitos",
+    "fullName": "Oriental Pocitos",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. Not merged with oriental-montevideo (name only). No founding date, ground or colours read."
+  },
+  {
+    "id": "solferino-montevideo",
+    "name": "Solferino",
+    "fullName": "Solferino",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "R-837: FUF club 1923-1924. No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguay-bequelo-montevideo",
+    "name": "Uruguay Bequelo",
+    "fullName": "Uruguay Bequelo",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923 (RSSSF: Bequelo; 1891.uy: Uruguay Bequelo), relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "sayago-montevideo",
+    "name": "Sayago",
+    "fullName": "Sayago",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated; Parque Reyes, the old Bristol field on Av. Millan y 2da Rivera (1891.uy). No founding date, ground or colours read."
+  },
+  {
+    "id": "san-carlos-taurino",
+    "name": "San Carlos Taurino",
+    "fullName": "San Carlos Taurino",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "triumph-juniors-montevideo",
+    "name": "Triumph Juniors",
+    "fullName": "Triumph Juniors",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "treinta-y-tres-uruguay-club",
+    "name": "Treinta y Tres",
+    "fullName": "Treinta y Tres-Uruguay",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated (1891.uy: Treinta y Tres-Uruguay). No founding date, ground or colours read."
+  },
+  {
+    "id": "miguelete-montevideo",
+    "name": "Miguelete",
+    "fullName": "Miguelete",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "belvedere-montevideo",
+    "name": "Belvedere",
+    "fullName": "Belvedere",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "firestone-montevideo",
+    "name": "Firestone",
+    "fullName": "Firestone",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "livingstone-montevideo",
+    "name": "Livingstone",
+    "fullName": "Livingstone",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "sportivo-aguada-montevideo",
+    "name": "Sportivo Aguada",
+    "fullName": "Sportivo Aguada",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, relegated. No founding date, ground or colours read."
+  },
+  {
+    "id": "uruguay-for-ever-montevideo",
+    "name": "Uruguay For Ever",
+    "fullName": "Uruguay For Ever",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1923/partidos"
+    ],
+    "notes": "R-837: FUF club 1923, last (0-1-30), relegated (RSSSF: Uruguay Forever). No founding date, ground or colours read."
+  },
+  {
+    "id": "argentino-del-sud",
+    "name": "Argentino del Sud",
+    "fullName": "Argentino del Sud",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ],
+    "notes": "R-835: Asociacion Amateurs 1923 (11th, 19 points) per RSSSF \"Argentino del Sud\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "argentino-de-banfield",
+    "name": "Argentino de Banfield",
+    "fullName": "Argentino de Banfield",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg23.html"
+    ],
+    "notes": "R-835: AAF Copa Campeonato 1923 (20th of 23, 18 points) per RSSSF \"Argentino de Banfield\". Founding and full name not researched; not identified with banfield-athletic-club (a different club in the same town, in the Amateurs league the same year)."
+  },
+  {
+    "id": "river-rio",
+    "name": "River",
+    "fullName": "River Atletico Clube (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: LMDT Serie A club in 1924 (14 games, 13 points); the RSSSF Brasil 1925 page lists River Football Club (Piedade) as a LMDT Serie A participant; nothing else read."
+  },
+  {
+    "id": "mackenzie-rio",
+    "name": "Mackenzie",
+    "fullName": "Mackenzie (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ],
+    "notes": "R-836: LMDT Serie A club in 1924 (14 games, 8 points); a Rio club, not the Sao Paulo Mackenzie College (mackenzie-college-sao-paulo); no source read says more."
+  },
+  {
+    "id": "helenico-rio",
+    "name": "Helenico",
+    "fullName": "Helenico (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: AMEA club in 1924 (14 games, 9 points) and 1925 (18 games, 8 points); printed Helenico or Hellenico by RSSSF Brasil."
+  },
+  {
+    "id": "syrio-e-libanez-rio",
+    "name": "Syrio e Libanez",
+    "fullName": "Syrio e Libanez (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm"
+    ],
+    "notes": "R-836: AMEA club in 1925 (18 games, 8 points); a Rio club, separate from the Sao Paulo Sirio (esporte-clube-sirio) as no source links them."
+  },
+  {
+    "id": "engenho-de-dentro-rio",
+    "name": "Engenho de Dentro",
+    "fullName": "Engenho de Dentro Athletico Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+    ],
+    "notes": "R-836: LMDT Serie C winner 1924; played the 23 Nov 1924 first round of the LMDT final phase (0-5 Vasco)."
+  },
+  {
+    "id": "bras-sao-paulo",
+    "name": "Bras",
+    "fullName": "Bras (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+    ],
+    "notes": "R-836: APEA Paulista club in 1924 (16 games in the final table, 10 points; Sao Paulo district of Bras)."
+  },
+  {
+    "id": "auto-audax-sao-paulo",
+    "name": "Auto-Audax",
+    "fullName": "Auto-Audax (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+    ],
+    "notes": "R-836: APEA Paulista club in 1925 (10 games, 3 points, last of the table)."
+  },
+  {
+    "id": "sportsman-buenos-aires",
+    "name": "Sportsman",
+    "fullName": "Sportsman",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg24.html"
+    ],
+    "notes": "R-838: AAF Copa Campeonato 1924 (16th, 18 points) per RSSSF \"Sportsman\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "excursionistas-buenos-aires",
+    "name": "Excursionistas",
+    "fullName": "Excursionistas",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html"
+    ],
+    "notes": "R-838: Asociacion Amateurs 1925 (14th, 22 points) per RSSSF \"Excursionistas\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "uruguay-club-montevideo",
+    "name": "Uruguay Club",
+    "fullName": "Uruguay Club (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://1891.uy/campeonatos/1/1927/partidos"
+    ],
+    "notes": "R-840: 11th of 20 in 1927 and 14th of 16 in 1928 (RSSSF prints \"Uruguay Club\", relegated 1928; es Wikipedia prints \"Uruguay Onward\" for the same table rows). 1891.uy, 1927 round 1 and 21: \"Era la fusión de Uruguay Onward y Uruguayo de la Federación Uruguaya\"; no merge of ids decided (uruguay-onward-montevideo and uruguayo-montevideo stay apart). Founding data not read."
+  },
+  {
+    "id": "capurro-montevideo",
+    "name": "Capurro",
+    "fullName": "Capurro (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927"
+    ],
+    "notes": "R-840: promoted for 1927 (RSSSF 1926 note, Series B 4th per es Wikipedia Torneo del Consejo Provisorio 1926); 12th of 20 in 1927, 7th in 1928 and 1929. 1891.uy prints a Uruguay-flag label next to the name; the club name only is used. Founding data not read."
+  },
+  {
+    "id": "silex-sao-paulo",
+    "name": "Silex",
+    "fullName": "Silex (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: APEA club 1926-1930 (printed Silex in 1926 and 1929, Selex in 1927); the 1927 LAF page says Silex abandoned the LAF and joined the APEA. City not read; one id for both spellings because the page treats them as one club."
+  },
+  {
+    "id": "independencia-sao-paulo",
+    "name": "Independencia",
+    "fullName": "Independencia (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929; left the LAF in 1927 (joined the APEA per the page), back in the LAF 1928; on 24 Jun 1928 merged with Sant'Anna (printed Independencia/Sant'Anna). City not read."
+  },
+  {
+    "id": "antarctica-sao-paulo",
+    "name": "Antarctica",
+    "fullName": "Antarctica (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929 (printed Antarctica / Antartica). Nothing else read."
+  },
+  {
+    "id": "atletico-santista-santos",
+    "name": "Atletico Santista",
+    "fullName": "Atletico Santista (Santos)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929, the 1930 APEA table. Santos-based by the name; nothing else read. Not Santos FC."
+  },
+  {
+    "id": "paulista-jundiai",
+    "name": "Paulista",
+    "fullName": "Paulista (Jundiai)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1926-1929, printed Paulista (Jundiai)."
+  },
+  {
+    "id": "britannia-sao-paulo",
+    "name": "Britannia",
+    "fullName": "Britannia (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm"
+    ],
+    "notes": "R-839: LAF club 1926 (last in the table, 2 points). Printed Britannia; the Sao Paulo location is the page's league only."
+  },
+  {
+    "id": "barra-funda-sao-paulo",
+    "name": "Barra Funda",
+    "fullName": "Barra Funda (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (11 games). Nothing else read."
+  },
+  {
+    "id": "sp-alpargatas-sao-paulo",
+    "name": "SP Alpargatas",
+    "fullName": "SP Alpargatas (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (printed SP Alpargatas). Nothing else read."
+  },
+  {
+    "id": "comercial-sp-sao-paulo",
+    "name": "Comercial (SP)",
+    "fullName": "Comercial (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: printed once, 18 Dec 1927 APEA row 'Comercial (SP) 1-3 Corinthians'; the table has only Comercial (RP). Kept separate: not decided that it is the Ribeirao Preto club."
+  },
+  {
+    "id": "primeiro-de-maio-sao-paulo",
+    "name": "Primeiro de Maio",
+    "fullName": "Primeiro de Maio (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (12 games). City not read."
+  },
+  {
+    "id": "republica-sao-paulo",
+    "name": "Republica",
+    "fullName": "Republica (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 (13 games). City not read."
+  },
+  {
+    "id": "corinthians-sbc-sao-paulo",
+    "name": "Corinthians (SBC)",
+    "fullName": "Corinthians (SBC)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: APEA club 1927 printed Corinthians (SBC), distinct from Corinthians Paulista in the same table. SBC presumably Sao Bernardo do Campo; not read."
+  },
+  {
+    "id": "taubate-sao-paulo",
+    "name": "Taubate",
+    "fullName": "Taubate (Sao Paulo state)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm"
+    ],
+    "notes": "R-839: LAF club 1927 (left the league, matches void). Not merged with ec-taubate on name alone."
+  },
+  {
+    "id": "hespanha-sao-paulo",
+    "name": "Hespanha",
+    "fullName": "Hespanha (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839: LAF club 1927-1929 (match lists print Espanha, the tables Hespanha). One id."
+  },
+  {
+    "id": "sant-anna-sao-paulo",
+    "name": "Sant'Anna",
+    "fullName": "Sant'Anna (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm"
+    ],
+    "notes": "R-839: LAF club 1927 and early 1928; merged with Independencia on 24 Jun 1928."
+  },
+  {
+    "id": "ce-america-sao-paulo",
+    "name": "America (SP)",
+    "fullName": "CE America (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1930.htm"
+    ],
+    "notes": "R-839: APEA club 1930 (match list CE America, table America (SP)). Nothing else read."
+  },
+  {
+    "id": "mariscal-lopez-asuncion",
+    "name": "Mariscal Lopez",
+    "fullName": "Mariscal Lopez",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1916 (7th, 3 points) and 1917 (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "marte-atletico-asuncion",
+    "name": "Marte Atletico",
+    "fullName": "Marte Atletico",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1917, 1918 (7th) and 1919 (last, relegated) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "sastre-sport-asuncion",
+    "name": "Sastre Sport",
+    "fullName": "Sastre Sport",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1919 (9th), 1920 (last, relegated), 1923, 1924 (relegated) and 1926 (last, relegated); es Wikipedia 1918: champion of the second division and promoted (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "atletico-triunfo-asuncion",
+    "name": "Atletico Triunfo",
+    "fullName": "Atletico Triunfo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1921 (last, 5 points assumed by RSSSF, relegated) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "general-caballero-asuncion",
+    "name": "General Caballero",
+    "fullName": "General Caballero",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1924 (10th, relegated), 1929 and 1930 (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "vencedor-luque",
+    "name": "Vencedor",
+    "fullName": "Vencedor",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in the 1918 relegation playoff v Sol de America (5-2, played in 1919); es Wikipedia calls it the winner from Luque (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "presidente-alvear-paraguay",
+    "name": "Presidente Alvear",
+    "fullName": "Presidente Alvear",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-843: Paraguayan top-flight club in 1930 (final round, Libertad 2-1 Presidente Alvear) (RSSSF Paraguay history 1916-1930, read through the fetch summariser). No founding data read; Asuncion (Luque for Vencedor) is the league city per es Wikipedia, not a printed address, and the club is not merged with any other club of a similar name."
+  },
+  {
+    "id": "cinco-de-abril-santiago",
+    "name": "Cinco de Abril",
+    "fullName": "Cinco de Abril",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916 (8th), 1917 champions (first title), 1918-19 (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "liverpool-santiago",
+    "name": "Liverpool",
+    "fullName": "Liverpool",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916-1919 (1919 co-champions); possibly the Liverpool Wanderers of 1928-30, kept as a separate id until a source says so (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "maestranza-atletico-santiago",
+    "name": "Maestranza Atletico",
+    "fullName": "Maestranza Atletico",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1917-1919 and 1928 (Serie F) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "maestranza-electrica-santiago",
+    "name": "Maestranza Electrica",
+    "fullName": "Maestranza Electrica",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1918-1919 and 1928 (Serie A, 9th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "morning-star-santiago",
+    "name": "Morning Star",
+    "fullName": "Morning Star",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916-1917 and 1928 (Serie F) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "benjamin-davila-santiago",
+    "name": "Benjamin Davila",
+    "fullName": "Benjamin Davila",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1916 and 1928 (Serie E) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "britania-santiago",
+    "name": "Britania",
+    "fullName": "Britania",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1918-1919 (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "brigada-central-santiago",
+    "name": "Brigada Central",
+    "fullName": "Brigada Central",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: Club Atletico Brigada Central, champions 1921 (shared), 1922 (shared), 1925, 1926, 1927 (Serie de Honor) and 1928 (Serie B); renamed Carabineros de Chile during the 1929 championship; dissolved in early 1930 (es Wikipedia 1930) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "santiago-fc-santiago",
+    "name": "Santiago",
+    "fullName": "Santiago",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1926 (Copa Chile champions) and 1927-1930; 'Santiago' in the es Wikipedia tables; not merged with santiago-club-fc or santiago-athletic-club (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "liverpool-wanderers-santiago",
+    "name": "Liverpool Wanderers",
+    "fullName": "Liverpool Wanderers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 2nd) to 1930; came up from the Segunda Division (es Wikipedia 1929) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "mac-kay-santiago",
+    "name": "Union Sportivo Mac Kay",
+    "fullName": "Union Sportivo Mac Kay",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie B, 2nd) and 1929 (last, relegated) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "la-cruz-santiago",
+    "name": "La Cruz",
+    "fullName": "La Cruz",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 4th); a Santiago club of the Liga Central, not the Valparaiso La Cruz (la-cruz-valparaiso) unless a source says so (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "independencia-santiago",
+    "name": "Independencia",
+    "fullName": "Independencia",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 5th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "deutscher-santiago",
+    "name": "Deutscher",
+    "fullName": "Deutscher",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 6th); not merged with deutscher-turnverein-santiago (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "independiente-santiago",
+    "name": "Independiente",
+    "fullName": "Independiente",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 7th); es Wikipedia 1930: 1929 Segunda champion, not promoted (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "gold-cross-santiago",
+    "name": "Gold Cross",
+    "fullName": "Gold Cross",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, 8th, eliminado); not merged with gold-cross-valparaiso (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "barcelona-santiago",
+    "name": "Barcelona",
+    "fullName": "Barcelona",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1928 (Serie A, last) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "iberico-balompie-santiago",
+    "name": "Iberico Balompie",
+    "fullName": "Iberico Balompie",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1920 Copa Chile champions and Copa Union co-champions (with Magallanes); merged in 1922 with Union Espanola per its club page (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "internado-santiago",
+    "name": "Internado",
+    "fullName": "Internado",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1920 Copa Chile runner-up, 1921 Copa Chile co-champions, 1923 Copa Union and Copa Chile champions, 1925 Copa Chile runner-up (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "jorge-v-santiago",
+    "name": "Jorge V",
+    "fullName": "Jorge V",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+    ],
+    "notes": "R-843: Santiago club in the Asociacion de Football de Santiago / Liga Central de Football de Santiago: 1924 Copa Republica champions; 1928 Serie C (9th) (es Wikipedia season pages). No founding data read; not merged with any club of a similar name."
+  },
+  {
+    "id": "artilleria-de-costa-valparaiso",
+    "name": "Artilleria de Costa",
+    "fullName": "Artilleria de Costa",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-843: Liga de Valparaiso champions 1920 (RSSSF). Nothing else read; not merged with any club of a similar name."
+  },
+  {
+    "id": "ferroviarios-valparaiso",
+    "name": "Valparaiso Ferroviarios",
+    "fullName": "Valparaiso Ferroviarios",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-843: Liga de Valparaiso champions 1927 (RSSSF: CD Valparaiso Ferroviarios). Nothing else read; not merged with any club of a similar name."
+  },
+  {
+    "id": "sportivo-balcarce",
+    "name": "Sportivo Balcarce",
+    "fullName": "Sportivo Balcarce",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg26.html"
+    ],
+    "notes": "R-841: AAF Copa Campeonato 1926 (4th, 23 points) per RSSSF \"Sportivo Balcarce\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "retiro-universal-buenos-aires",
+    "name": "Retiro (later Universal)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html",
+      "https://www.rsssf.org/tablesa/arg26.html"
+    ],
+    "notes": "PM 2026-12-05: the AAF club RSSSF prints as \"Platense\", which \"became Retiro, then Universal\" (arg25/arg26). Possibly the same club as platense-ii-buenos-aires (\"Platense II\", 1924), but no page prints that link, so it is kept apart."
+  },
+  {
+    "id": "deportivo-internacional-mexico-city",
+    "name": "Deportivo Internacional",
+    "fullName": "Deportivo Internacional",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html"
+    ],
+    "notes": "R-846: Mexico City club, second in the official Liga Mexicana 1920-21 and in the Copa Tower final (lost 0-1 to Club Mexico); RSSSF says it was to drop to a second-level league for 1921-22. Not deportivo-espanol-mexico-city. Nothing else read."
+  },
+  {
+    "id": "morelos-mexico-city",
+    "name": "Morelos",
+    "fullName": "Morelos",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html"
+    ],
+    "notes": "R-846: Mexico City club, third in the official Liga Mexicana 1920-21; RSSSF says it was to drop to a second-level league for 1921-22. Nothing else read."
+  },
+  {
+    "id": "luz-y-fuerza-mexico-city",
+    "name": "Luz y Fuerza",
+    "fullName": "Luz y Fuerza",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex22.html"
+    ],
+    "notes": "R-846: Mexico City club in the unofficial Liga Nacional 1920-21 and 1921-22 and the Primera Fuerza 1922-23; RSSSF (mex23): merged with Tranvias on 21 August 1923 to form Necaxa. Nothing else read."
+  },
+  {
+    "id": "tranvias-mexico-city",
+    "name": "Tranvias",
+    "fullName": "Tranvias",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex22.html"
+    ],
+    "notes": "R-846: Mexico City club in the official Liga Mexicana 1921-22 (entered 1921-22) and the Primera Fuerza 1922-23; RSSSF (mex23): merged with Luz y Fuerza on 21 August 1923 to form Necaxa. Nothing else read."
+  },
+  {
+    "id": "guerra-y-marina-mexico-city",
+    "name": "Guerra y Marina",
+    "fullName": "Guerra y Marina",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex23.html"
+    ],
+    "notes": "R-846: Mexico City club that joined the Primera Fuerza in 1922-23 from the Liga Mexicana's second level; renamed Son-Sin (Sonora-Sinaloa) for 1923-24 (RSSSF mex23, a printed rename, so one id), and 'disolved' after 1923-24 (mex24). Nothing else read."
+  },
+  {
+    "id": "aurrera-mexico-city",
+    "name": "Aurrera",
+    "fullName": "Aurrera",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex23.html"
+    ],
+    "notes": "R-846: Mexico City club that joined the Primera Fuerza in 1923-24 (RSSSF mex23: 'Aurrera joined the league'); withdrew after round 18 of 1924-25 with Espana and Asturias and returned; withdrew before 1929-30 (mex29). Nothing else read."
+  },
+  {
+    "id": "lamicale-francaise-mexico-city-1920",
+    "name": "L'Amicale Francaise",
+    "fullName": "L'Amicale Francaise",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html"
+    ],
+    "notes": "R-846: French club of Mexico City in the unofficial Liga Nacional 1920-21 (third) and 1921-22 (withdrew). RSSSF prints no link to the 1913-14 club of the same name (lamicale-francaise-mexico-city, recorded as dissolved), so the two are not merged on the name alone. Nothing else read."
+  },
+  {
+    "id": "union-barranco-lima",
+    "name": "Unión Barranco",
+    "fullName": "Unión Barranco",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1921"
+    ],
+    "notes": "R-845: printed \"Unión Barranco\" in the 1921 Liga Peruana (es Wikipedia; RSSSF 1921 lists it unranked); RSSSF 1920 lists a promoted \"Unión Barranco\". Not merged with fraternal-barranco-lima (different printed name)."
+  },
+  {
+    "id": "circolo-sportivo-italiano-lima",
+    "name": "Circolo Sportivo Italiano",
+    "fullName": "Circolo Sportivo Italiano",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed in the Lima Liga Provincial 1926-1930 (es Wikipedia). Nothing else read."
+  },
+  {
+    "id": "escuela-de-hidroaviacion-lima",
+    "name": "Escuela de Hidroaviación",
+    "fullName": "Escuela de Hidroaviación",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929"
+    ],
+    "notes": "R-845: printed \"Hidroaviación\" (1929) and \"Escuela de Hidroaviación\" / \"Hidroaviación\" (1930, same page) in the Lima first division. One id from the 1930 page using both forms."
+  },
+  {
+    "id": "sportivo-tarapaca-lima",
+    "name": "Sportivo Tarapacá",
+    "fullName": "Sportivo Tarapacá",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed \"Sportivo Tarapacá\" 1926, 1929, 1930 (groups). The 1928 page and the 1930 reserve table print \"Sportivo Tarapacá Ferrocarril\" (sportivo-tarapaca-ferrocarril-lima). Probably the same club, NOT merged on name alone (PM may merge)."
+  },
+  {
+    "id": "jorge-chavez-unnumbered-lima",
+    "name": "Jorge Chávez (unnumbered)",
+    "fullName": "Jorge Chávez (unnumbered)",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed \"Jorge Chávez\" without number in 1926 and 1928. Nothing says whether this is Nº 1 (jorge-chavez-lima) or the Callao club of 1929; not merged."
+  },
+  {
+    "id": "jorge-chavez-callao",
+    "name": "Jorge Chávez (Callao)",
+    "fullName": "Jorge Chávez (Callao)",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1929"
+    ],
+    "notes": "R-845: the 1929 es Wikipedia infobox names \"Jorge Chávez (Callao)\" among the relegated. Not merged with the other Jorge Chávez ids."
+  },
+  {
+    "id": "teniente-ruiz-lima",
+    "name": "Teniente Ruiz",
+    "fullName": "Teniente Ruiz",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed in the 1926 Lima Liga Provincial table only."
+  },
+  {
+    "id": "jorge-washington-lima",
+    "name": "Jorge Washington",
+    "fullName": "Jorge Washington",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed 1926 and 1928 (group 2, 6th; promotion liguilla) in the Lima first division."
+  },
+  {
+    "id": "deportivo-nacional-lima",
+    "name": "Deportivo Nacional",
+    "fullName": "Deportivo Nacional",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed in the 1926 Lima Liga Provincial table only."
+  },
+  {
+    "id": "union-buenos-aires-lima",
+    "name": "Unión Buenos Aires",
+    "fullName": "Unión Buenos Aires",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1926"
+    ],
+    "notes": "R-845: printed 1926-1930 in the Lima first division (runner-up 1927 per RSSSF)."
+  },
+  {
+    "id": "sportivo-union-lima",
+    "name": "Sportivo Unión",
+    "fullName": "Sportivo Unión",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928-1930 in the Lima first division."
+  },
+  {
+    "id": "alianza-callao",
+    "name": "Alianza Callao",
+    "fullName": "Alianza Callao",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928 group 2 (8th)."
+  },
+  {
+    "id": "jose-olaya-lima",
+    "name": "José Olaya",
+    "fullName": "José Olaya",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928 group 2 (9th). Town not printed."
+  },
+  {
+    "id": "union-futbol-club-lima",
+    "name": "Unión Fútbol Club",
+    "fullName": "Unión Fútbol Club",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed \"Unión Fútbol Club\" 1928 group 2 (10th). Town not printed."
+  },
+  {
+    "id": "union-santa-catalina-lima",
+    "name": "Unión Santa Catalina",
+    "fullName": "Unión Santa Catalina",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928 group 1 (6th) and in the promotion liguilla."
+  },
+  {
+    "id": "lawn-tennis-de-la-exposicion-lima",
+    "name": "Lawn Tennis de la Exposición",
+    "fullName": "Lawn Tennis de la Exposición",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928 group 1 (7th), 1930 group 3."
+  },
+  {
+    "id": "alberto-secada-lima",
+    "name": "Alberto Secada",
+    "fullName": "Alberto Secada",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1928"
+    ],
+    "notes": "R-845: printed 1928 group 1 (9th, last)."
+  },
+  {
+    "id": "deportivo-militar-la-paz",
+    "name": "Deportivo Militar",
+    "fullName": "Deportivo Militar",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-845: La Paz champion 1928 (RSSSF \"Dv. Militar\"; es Wikipedia \"Deportivo Militar\"). Not merged with colegio-militar-la-paz (different name)."
+  },
+  {
+    "id": "atletico-vargas-litoral",
+    "name": "Atlético Vargas",
+    "fullName": "Atlético Vargas",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1924_(Venezuela)"
+    ],
+    "notes": "R-845: runner-up of the 1924 Primera División, from the Litoral, played at Maiquetía (es Wikipedia \"Atlético Vargas\"; infobox \"Vargas FC\")."
+  },
+  {
+    "id": "venzoleo-caracas",
+    "name": "Venzóleo",
+    "fullName": "Venzóleo",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)"
+    ],
+    "notes": "R-845: runner-up 1925 and 1926, champion 1927 (es Wikipedia)."
+  },
+  {
+    "id": "loyola-sport-club-caracas",
+    "name": "Loyola Sport Club",
+    "fullName": "Loyola Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)"
+    ],
+    "notes": "R-845: champion 1925 (first title); named among 1929 participants."
+  },
+  {
+    "id": "deportivo-venezuela-caracas",
+    "name": "Deportivo Venezuela",
+    "fullName": "Deportivo Venezuela",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)"
+    ],
+    "notes": "R-845: 1927 participant, champion 1928 and 1929 (es Wikipedia); the 1926 page says a club of this name was founded on 15 November (year not printed)."
+  },
+  {
+    "id": "union-sport-club-caracas",
+    "name": "Unión Sport Club",
+    "fullName": "Unión Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1925_(Venezuela)"
+    ],
+    "notes": "R-845: runner-up 1929 and 1930 (es Wikipedia); the 1925 page says it was founded on 15 June (year not printed)."
+  },
+  {
+    "id": "la-salle-caracas",
+    "name": "La Salle",
+    "fullName": "La Salle",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)"
+    ],
+    "notes": "R-845: named among the five 1926 teams (the 1924 page: the La Salle school team debuted in the youth divisions)."
+  },
+  {
+    "id": "el-paraiso-futbol-club-caracas",
+    "name": "El Paraíso Fútbol Club",
+    "fullName": "El Paraíso Fútbol Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Venezuela)"
+    ],
+    "notes": "R-845: named among the five 1926 teams."
+  },
+  {
+    "id": "nueva-esparta-caracas",
+    "name": "Nueva Esparta (Caracas)",
+    "fullName": "Nueva Esparta (Caracas)",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Venezuela)"
+    ],
+    "notes": "R-845: 1927 participant; the 1924 page says it is the Caracas team, not the island."
+  },
+  {
+    "id": "san-jose-los-teques",
+    "name": "San José (Los Teques)",
+    "fullName": "San José (Los Teques)",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)"
+    ],
+    "notes": "R-845: named among the other 1929 participants."
+  },
+  {
+    "id": "dos-caminos-sport-club-caracas",
+    "name": "Dos Caminos Sport Club",
+    "fullName": "Dos Caminos Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Venezuela)"
+    ],
+    "notes": "R-845: 1928 third-tier champion; named among the 1929 participants; the 1925 page says a club of this name was founded on 5 December (year not printed)."
+  },
+  {
+    "id": "ldu-guayaquil",
+    "name": "LDU (Guayaquil)",
+    "fullName": "LDU (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"LDU\" as 1923 runner-up of the Guayaquil amateur championship. NOT ldu-quito (no link on the page)."
+  },
+  {
+    "id": "sporting-packard-guayaquil",
+    "name": "Sporting Packard",
+    "fullName": "Sporting Packard",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: Guayaquil amateur champion 1926 (2nd), runner-up 1924, co-champion 1925; a footnote says it was called Diablo Rojo from 1926."
+  },
+  {
+    "id": "general-cordova-guayaquil",
+    "name": "General Córdova",
+    "fullName": "General Córdova",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Gral. Córdova\", Guayaquil amateur champion 1925 (shared), 1927-1930."
+  },
+  {
+    "id": "patria-guayaquil",
+    "name": "Patria",
+    "fullName": "Patria",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Patria\", third 1925, runner-up 1927."
+  },
+  {
+    "id": "guayaquil-sc-guayaquil",
+    "name": "Guayaquil SC",
+    "fullName": "Guayaquil SC",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Guayaquil SC\", runner-up 1926, third 1928."
+  },
+  {
+    "id": "barcelona-guayaquil-amateur",
+    "name": "Barcelona (Guayaquil amateur)",
+    "fullName": "Barcelona (Guayaquil amateur)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Barcelona\" in the amateur championship (fourth 1926, runner-up 1928, third 1930). Probably barcelona-sc but the page prints no link: NOT merged."
+  },
+  {
+    "id": "rocafuerte-guayaquil",
+    "name": "Rocafuerte",
+    "fullName": "Rocafuerte",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Rocafuerte\", fourth 1927, third 1929."
+  },
+  {
+    "id": "norteamerica-guayaquil",
+    "name": "Norteamérica",
+    "fullName": "Norteamérica",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Norteamérica\", fourth 1928 and 1930."
+  },
+  {
+    "id": "panama-guayaquil-amateur",
+    "name": "Panamá (Guayaquil amateur)",
+    "fullName": "Panamá (Guayaquil amateur)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-845: printed \"Panamá\", runner-up 1929 and 1930. Probably panama-sporting-guayaquil but the page prints no link: NOT merged."
+  },
+  {
+    "id": "ca-river-plate-montevideo",
+    "name": "River Plate",
+    "fullName": "Club Atletico River Plate (Montevideo)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru32.html"
+    ],
+    "notes": "R-848: RSSSF 1932 'Capurro and Olimpia merged into CA River Plate' (11 May 1932); in the 1932 Primera 6th of 10. A separate record from river-plate-fc-montevideo (the 1898 club in the 1908-1916 tables): no merge decided on the name. capurro-montevideo and olimpia-montevideo stay as they are. Founding data not read."
+  },
+  {
+    "id": "confianca-rio",
+    "name": "Confianca",
+    "fullName": "Confianca (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (10 clubs in 1933: 6th-equal with 19 points, 18 games); withdrew in 1934 in solidarity with SC Brasil. Table-only record; not linked to Associacao Desportiva Confianca (Sergipe)."
+  },
+  {
+    "id": "cocota-rio",
+    "name": "Cocota",
+    "fullName": "Cocota (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (printed Cocota in 1933, Cocoto in 1934); withdrew in 1934. Table-only record."
+  },
+  {
+    "id": "mavilis-rio",
+    "name": "Mavilis",
+    "fullName": "Mavilis (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (seventh in 1933, second in the 1934 valid-matches table). Table-only record."
+  },
+  {
+    "id": "portuguesa-rio",
+    "name": "Portuguesa (Rio)",
+    "fullName": "Portuguesa (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: Rio club called only Portuguesa on RSSSF Brasil: AMEA 1933-34 (eighth in 1933, last in 1934, withdrew 1934) and LCF 1935 (last). One record for the three seasons on the same name and city; not shown to be the Portuguesa-RJ record (associacao-atletica-portuguesa-rio-de-janeiro, Ilha do Governador, founded 1924) nor Portuguesa of Sao Paulo or Santos."
+  },
+  {
+    "id": "modesto-rio",
+    "name": "Modesto",
+    "fullName": "Modesto (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849: LCF 1935 club (fifth of six); lost 21 Jul match v Portuguesa on points (a player fielded under a false name). Table-only record."
+  },
+  {
+    "id": "paulista-sp",
+    "name": "Paulista (SP)",
+    "fullName": "Esporte Clube Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm"
+    ],
+    "notes": "R-849: printed Paulista (SP) in the table and EC Paulista in the match list; professional LPF 1934 (seventh of eight) and 1935 (sixth of seven). City not printed; not merged with paulista-jundiai."
+  },
+  {
+    "id": "estudantes-sao-paulo",
+    "name": "Estudantes",
+    "fullName": "Estudantes (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, third of eight. Table-only record."
+  },
+  {
+    "id": "ec-sao-caetano-sao-paulo",
+    "name": "EC Sao Caetano",
+    "fullName": "Esporte Clube Sao Caetano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, fourth of eight. Not merged with associacao-desportiva-sao-caetano (a 1989 club). Table-only record."
+  },
+  {
+    "id": "sirio-libanes-sao-paulo",
+    "name": "Sirio Libanes",
+    "fullName": "Sirio Libanes (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, fifth of eight (12 games). Not shown to be esporte-clube-sirio (professional LPF 1933-34); not merged on name alone."
+  },
+  {
+    "id": "jardim-america-sao-paulo",
+    "name": "Jardim America",
+    "fullName": "Jardim America (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, sixth of eight. Table-only record."
+  },
+  {
+    "id": "humberto-i-sao-paulo",
+    "name": "Humberto I",
+    "fullName": "Humberto I (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, seventh of eight. Table-only record."
+  },
+  {
+    "id": "ordem-e-progresso-sao-paulo",
+    "name": "Ordem e Progresso",
+    "fullName": "Ordem e Progresso (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, last of eight (13 games, 2 points). Table-only record."
+  },
+  {
+    "id": "independente-sao-paulo",
+    "name": "Independente",
+    "fullName": "Independente (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935 starter that abandoned the championship; its two matches (16 Jun 0-1 v Jardim America, 7 Jul 3-4 v EC Sao Caetano) are void rows. Table-only record."
+  },
+  {
+    "id": "honor-y-patria-buenos-aires",
+    "name": "Honor y Patria",
+    "fullName": "Honor y Patria",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg30.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
+    ],
+    "notes": "R-847: printed \"Honor y Patria\" in the 1930 Primera Division (35th of 36, 14 points, relegated). es Wikipedia: from Bernal, promoted as champion of the Segunda Division. Founding date and ground not read here."
   }
 ]

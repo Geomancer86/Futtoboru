@@ -31,6 +31,12 @@ public class CommitteeMotion implements Serializable {
     public static final String RULES_STRICTER = "rules_stricter";
     /** DIS-03: a softer scale of fines in the club's rule book. */
     public static final String RULES_SOFTER = "rules_softer";
+    /** DEPTH-PRESS: a committee man moves to give the trainer notice. */
+    public static final String SACK_TRAINER = "sack_trainer";
+    /** DEPTH-PRESS: a committee man moves a friendly abroad at the season's end. */
+    public static final String FRIENDLY_ABROAD = "friendly_abroad";
+    /** DEPTH-PRESS: a committee man moves to ban drink in the pavilion. */
+    public static final String BAN_DRINK = "ban_drink";
 
     private String kind;
     private LocalDateTime putOn;
@@ -42,8 +48,57 @@ public class CommitteeMotion implements Serializable {
     private String detail;
     /** TR-4b: for a booking vote, the cup tie it prepares for. */
     private Long matchId;
+    /** DEPTH-PRESS: tabled by the committee itself (not put by the secretary); null in older saves. */
+    private Boolean tabled;
+    /** DEPTH-PRESS: the secretary's stance on a tabled motion (TabledMotions.Stance name), null until taken. */
+    private String stance;
+    /** DEPTH-PRESS: the tabled motion was voted in its amended (smaller) form. */
+    private Boolean amended;
+    /** DEPTH-PRESS: the day a tabled motion's letter must be answered by, and the letter's id. */
+    private LocalDateTime replyBy;
+    private Long letterId;
 
     public CommitteeMotion() {
+    }
+
+    public boolean isTabled() {
+        return Boolean.TRUE.equals(tabled);
+    }
+
+    public void setTabled(Boolean tabled) {
+        this.tabled = tabled;
+    }
+
+    public String getStance() {
+        return stance;
+    }
+
+    public void setStance(String stance) {
+        this.stance = stance;
+    }
+
+    public boolean isAmended() {
+        return Boolean.TRUE.equals(amended);
+    }
+
+    public void setAmended(Boolean amended) {
+        this.amended = amended;
+    }
+
+    public LocalDateTime getReplyBy() {
+        return replyBy;
+    }
+
+    public void setReplyBy(LocalDateTime replyBy) {
+        this.replyBy = replyBy;
+    }
+
+    public Long getLetterId() {
+        return letterId;
+    }
+
+    public void setLetterId(Long letterId) {
+        this.letterId = letterId;
     }
 
     public String getKind() {

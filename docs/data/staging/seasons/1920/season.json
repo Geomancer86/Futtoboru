@@ -1,0 +1,364 @@
+{
+  "id": "1920",
+  "name": "1920 Season",
+  "description": "Staged pack for the 1920 season (calendar-year season): the Argentine Primera Division (AFA and the dissident Asociacion Amateurs) (rules and reference; start state stays 1888-89).",
+  "start": "1920-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg20.html"
+  ],
+  "countries": [
+    "argentina",
+    "brazil",
+    "peru",
+    "uruguay",
+    "chile",
+    "paraguay"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1920",
+      "competition": "argentine-primera-division",
+      "name": "1920 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "banfield-athletic-club",
+        "club-atletico-huracan",
+        "porteno-athletic-club",
+        "club-atletico-del-plata",
+        "sportivo-barracas",
+        "nueva-chicago",
+        "sportivo-del-norte",
+        "estudiantes-la-plata",
+        "sportivo-palermo-buenos-aires",
+        "club-atletico-lanus",
+        "hispano-argentino",
+        "palermo-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg20.html"
+      ],
+      "notes": "The AFA Copa Campeonato 1920 (RSSSF arg20.html): 13 clubs, 24 matches each; Boca Juniors champions with 43 points. Lanus, Sportivo Almagro and Palermo left the AFA during the season (the two first joined the Asociacion Amateur); the unplayed matches of those clubs were decided by point awarding, and some forfeits (Nueva Chicago, Estudiantes LP, Porteno) were awards too: all are rows without goals. Three matches are printed lp-lp (both clubs lost the points: Palermo v Lanus, Palermo v Sportivo Almagro, Sportivo Almagro v Lanus). Matches run to 9 January 1921. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1920",
+      "competition": "argentine-aam-primera-division",
+      "name": "1920 Argentine Asociacion Amateur Primera Division",
+      "participants": [
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "san-lorenzo-de-almagro",
+        "club-atletico-atlanta",
+        "gimnasia-y-esgrima-la-plata",
+        "velez-sarsfield",
+        "platense",
+        "club-atletico-independiente",
+        "club-atletico-san-isidro",
+        "quilmes-cricket-club",
+        "estudiantil-porteno",
+        "ferro-carril-oeste",
+        "club-atletico-defensores-de-belgrano",
+        "barracas-central",
+        "club-atletico-tigre",
+        "sportivo-buenos-aires",
+        "hispano-argentino",
+        "club-atletico-lanus",
+        "estudiantes-c-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg20.html"
+      ],
+      "notes": "The Asociacion Amateur Primera Division 1920 (RSSSF arg20.html, P. Wally): 19 clubs; River Plate champions with 56 points (two ahead of Racing Club). Lanus and Sportivo Almagro joined in round 22 from the AFA and played 17 matches. Matches run to 9 January 1921. Seven awards (Tigre, Sportivo Buenos Aires, San Isidro forfeits, Sportivo Almagro could not field a team, Estudiantil Porteno and others) are rows without goals. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1920",
+      "competition": "campeonato-carioca",
+      "name": "1920 Campeonato Carioca",
+      "participants": [
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "palmeiras-rio",
+        "america-football-club-rio",
+        "villa-isabel-rio",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "mangueira-rio",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1920.htm"
+      ],
+      "notes": "Ten clubs (Palmeiras promoted), double round-robin of 18 matches each (90 rows to 2 Jan 1921); Flamengo champions. Interrupted matches concluded in Jan 1921 keep the printed score; one walkover (Bangu awarded) is a row without goals. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1920",
+      "competition": "campeonato-paulista-apea",
+      "name": "1920 Campeonato Paulista (APEA)",
+      "participants": [
+        "associacao-atletica-sao-bento-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "internacional-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "santos-futebol-clube",
+        "clube-athletico-paulistano",
+        "club-athletico-ypiranga-sao-paulo",
+        "mackenzie-portuguesa-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+      ],
+      "notes": "Nine clubs in the table; Santos abandoned and its nine matches are void rows (two printed WO). Palestra Italia and Paulistano level on points; Palestra won the 19 Dec play-off 2-1 (in the _playoff file) and are champions. The printed table includes the play-off goals but not its result (see exceptions). Competition assumed APEA as in 1917-1919 (1920 page not read on pt Wikipedia). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "peruvian-primera-division-1920",
+      "competition": "peruvian-primera-division",
+      "name": "1920 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-inca-lima",
+        "sport-progreso-lima",
+        "alianza-lima",
+        "sportivo-jorge-chavez-lima",
+        "sport-jose-galvez-lima",
+        "jorge-chavez-lima",
+        "sport-huascar-lima",
+        "association-alianza-lima",
+        "sport-saenz-pena-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1920.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920"
+      ],
+      "notes": "Nine clubs, two rounds (16 played each), 20 June to 31 October 1920 (es Wikipedia). RSSSF prints positions 1-2 and the other seven unranked; positions 3-9 come from es Wikipedia alone (played only, no W-D-L, goals or points). Promoted: Sport Juan Bielovucic and Unión Barranco (RSSSF); es Wikipedia adds Unión Miraflores and Escuela de Artes y Oficios and is inconsistent on Bielovucic. No results printed. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "uruguayan-primera-division-1920",
+      "competition": "uruguayan-primera-division",
+      "name": "1920 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "central-football-club-montevideo",
+        "universal-montevideo",
+        "montevideo-wanderers-uruguay",
+        "reformers-montevideo",
+        "uruguay-onward-montevideo",
+        "liverpool-montevideo",
+        "belgrano-montevideo",
+        "dublin-montevideo",
+        "charley-montevideo",
+        "river-plate-fc-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920",
+        "https://1891.uy/campeonatos/1/1920/partidos"
+      ],
+      "notes": "Twelve clubs, double round-robin of 22 rounds (132 matches). Rows staged: the 23 Penarol rows (1891.uy): 21 scored, one annulled (19 Jun v Dublin, replaced by 26 Dec), one walkover (Universal, 25 May, winner not named in the note). RSSSF prints Penarol GF 45, es Wikipedia and the rows 47. River Plate relegated, Lito promoted."
+    },
+    {
+      "id": "paraguayan-primera-division-1920",
+      "competition": "paraguayan-primera-division",
+      "name": "1920 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "atlantida-sport-club-asuncion",
+        "presidente-hayes-asuncion",
+        "nacional-asuncion",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "river-plate-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs. Points only (sum 169 of 180: 11 points missing in the source). No league rows printed. Libertad top (RSSSF states no champion). Sastre Sport relegated. Cup finals (Copa Italia, Copa Manila) not staged. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1920",
+      "competition": "football-association-of-chile-championship",
+      "name": "1920 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "artilleria-de-costa-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Artilleria de Costa (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed)."
+    },
+    {
+      "id": "santiago-football-association-league-1920",
+      "competition": "santiago-football-association-league",
+      "name": "1920 Asociacion de Football de Santiago",
+      "participants": [
+        "magallanes",
+        "iberico-balompie-santiago",
+        "internado-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1920"
+      ],
+      "notes": "Series Copa Republica (Magallanes first with 13 points) and Copa Chile (Iberico Balompie two points above Internado and Santiago); no tables printed. The final was to decide the Copa Union: Magallanes 2-2 Iberico Balompie, 26 Dec 1920, then the Association named both clubs champions by special agreement 'given how late the season was'. Champions: Magallanes (3rd) and Iberico Balompie (1st)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg20.html",
+          "notes": "First match printed 1920-03-21 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg20.html",
+          "notes": "Last league match of the calendar year 1920-12-26; the printed matches run on to 1921-01-09 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg20.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "notes": "First match printed 1920-04-11 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "notes": "Last match printed 1920-12-26 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1920/partidos",
+          "notes": "First printed match 1920-04-18 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1920/partidos",
+          "notes": "Last printed match within the year 1920-12-26. The last printed Penarol match (22 league matches) is dated 1921-01-01, outside the calendar year. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1920/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1920"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. Copied from the 1915 Paraguayan entry."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted)."
+    }
+  ]
+}

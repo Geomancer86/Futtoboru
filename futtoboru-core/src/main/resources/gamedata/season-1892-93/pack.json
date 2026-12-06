@@ -4,7 +4,6 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1891-92",
     "1892-93"
   ],
   "startSeasons": [
@@ -15,9 +14,6 @@
     "competitions.json",
     "grounds.json",
     "people.json",
-    "seasons/1891-92/history.json",
-    "seasons/1891-92/results.json",
-    "seasons/1891-92/season.json",
     "seasons/1892-93/contracts.json",
     "seasons/1892-93/economy.json",
     "seasons/1892-93/history.json",

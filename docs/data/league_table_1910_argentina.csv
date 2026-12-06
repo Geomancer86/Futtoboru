@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1910,1,buenos-aires-english-high-school,16,10,5,1,42,13,25,champions,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,2,porteno-athletic-club,16,8,5,3,33,25,21,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,3,belgrano-athletic-club,16,8,3,5,42,24,19,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,4,estudiantes-buenos-aires,16,8,3,5,33,29,19,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,5,club-atletico-san-isidro,16,6,6,4,30,27,18,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,6,gimnasia-y-esgrima-buenos-aires,16,5,5,6,29,25,15,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,7,river-plate-buenos-aires,16,4,4,8,27,37,12,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,8,quilmes-cricket-club,16,2,4,10,24,52,8,,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)
+1910,9,argentino-de-quilmes,16,2,3,11,21,49,7,relegated,SRC:https://www.rsssf.org/tablesa/arg10.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1910_(Argentina)

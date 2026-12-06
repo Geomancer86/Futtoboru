@@ -39,19 +39,14 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 @Tag("slow")
 class ScottishSeasonBotTest extends BaseTest {
 
-    /**
-     * {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest. PACK-89 re-pin: develop ef17fb2a3 alone already
-     * gave this value and these fixtures (England's own run moved since the SCO-1890b pin: MEANS-01, START-89...);
-     * PACK-89 leaves both bit-identical to develop.
-     */
-    static final String ENGLAND_TO_FOUNDING = "8853382ce232c10a/1087";
-    /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run (develop ef17fb2a3 = PACK-89). */
-    static final String ENGLAND_FIXTURES_1890 = "ea82b9cb460f0607/242";
-    /**
-     * {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). PACK-89: the
-     * league-less Scots join the AI friendlies from the founding day (develop ef17fb2a3: cf07b022f79670b6/1639).
-     */
-    static final String ENGLAND_TO_1891 = "fe430899d06f899e/1641";
+    /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest, without the Scottish League. */
+    // PACK-91 (D31): re-pinned: the bot (at Linfield by May 1889) no longer stands for the English Alliance, which
+    // the Irish League then raided mid-season; England's run before May 1890 moves with the Alliance's members
+    static final String ENGLAND_TO_FOUNDING = "b3cc94dd3d1460b9/1100";
+    /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
+    static final String ENGLAND_FIXTURES_1890 = "07b5decc7f2d61bb/278";
+    /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
+    static final String ENGLAND_TO_1891 = "fd43075f67a1ed03/1758";
 
     @AfterAll
     static void finish() {

@@ -67,8 +67,9 @@ class EraCodedFlagTest {
         }
         assertTrue(checked > 50, "the core events were read: " + checked);
         // RULE-EFF2: 36 -> 38 (added time 1898, the advantage 1903); RULE-90: 39 (McCrum penalty put off, 1890-91);
+        // RULE-91: 41 (the League levy 1891, the club majority rule 1892);
         // a lane that removes a reader lowers this on purpose
-        assertTrue(codedCount >= 39, "coded events: " + codedCount);
+        assertTrue(codedCount >= 41, "coded events: " + codedCount);
         assertTrue(wrong.isEmpty(), "set `coded` in gamedata/core/era/events.json:\n" + String.join("\n", wrong));
     }
 }

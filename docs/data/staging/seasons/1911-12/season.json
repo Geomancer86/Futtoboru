@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,21 @@
         "notes": "1911-12: two preliminary rounds (Sat 9 and 16 September 1911) and five qualifying rounds (30 Sep, 14 Oct, 4 Nov, 18 Nov and 2 Dec 1911). Round 1 proper Sat 13 January 1912: 37 of the 40 League clubs joined the 12 clubs from the fifth qualifying round (Gainsborough Trinity, Stockport County, Watford, Reading, Walsall, Crewe Alexandra, Lincoln City, Southport Central, Croydon Common, Brentford, Darlington and Sutton Junction) and fifteen Southern League sides given byes to make 64. Replays 16-25 January (a second replay Crewe Alexandra v Blackpool at Hyde Road, 25 January); R2 Sat 3 Feb (replays 7-8 Feb), R3 Sat 24 Feb (replays 28-29 Feb), R4 Sat 9 Mar (replays 13-21 Mar: Barnsley v Bradford City needed three replays), SF Sat 30 Mar (replays Wed 3 April), F Sat 20 Apr 1912 (replay Wed 24 Apr at Bramall Lane)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1911-12.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1911-12",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1911-12 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "cf-pachuca",
+        "club-mexico-city-1910",
+        "british-club-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1912.html"
+      ],
+      "notes": "Four clubs listed; British Club withdrew (two dns, other matches cancelled) and is printed with no matches. Reforma and Pachuca finished level on 6 points and a playoff (24 Feb 1912, Reforma 3-0) decided the title; the playoff is staged in the _playoff file and is not in the printed table. Several results are printed only as 'unknown' and kept without goals. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -225,5 +241,6 @@
       }
     ],
     "notes": "R-538: calendar rules of 1911-12 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

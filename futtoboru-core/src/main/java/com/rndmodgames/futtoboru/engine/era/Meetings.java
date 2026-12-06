@@ -306,6 +306,9 @@ public final class Meetings {
                     || dates.get(e.id()) != null) {
                 continue; // not this body's, or not pending
             }
+            if (PenaltyVote.owns(game, e.id())) {
+                continue; // VOTE-91: the spring 1891 scene decides the penalty kick in this career
+            }
             if (!votable(e)) {
                 // D63 Q9: neutral, follows its anchor; decided at the last meeting before it
                 if (neutral != null && e.effective().isBefore(date.plusYears(1))) {

@@ -146,6 +146,12 @@ public final class CraftLearning {
         kind(CharityCups.MSG_INVITATION, "invitation", W_TRIVIAL, shares(ADMINISTRATION, 1), false);
         kind(GroundCalls.MSG_CALL, "ground", W_TRIVIAL, shares(ADMINISTRATION, 1), false);
         kind(Delegate.MSG_BRIEF, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.Committee.MSG_INVITE, "council", W_LETTER, shares(ADMINISTRATION, 1),
+                false);
+        kind(com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION, "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER, "council", W_LETTER, shares(ADMINISTRATION, 1),
+                false);
         kind(ReElectionManager.MSG_CANVASS, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
         kind(ReElectionManager.MSG_APPLY, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
         kind(AllianceFounding.MSG_INVITATION, "council", W_LETTER, shares(ADMINISTRATION, 1), false);

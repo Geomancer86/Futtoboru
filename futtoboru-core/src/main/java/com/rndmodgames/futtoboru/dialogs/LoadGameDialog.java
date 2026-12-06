@@ -449,6 +449,9 @@ public class LoadGameDialog extends VisDialog {
             curtain.remove();
             com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
                     "LoadGameDialog", "Error loading " + save.getFile(), error);
+            if (game.getSession().getGame() != null) {
+                com.rndmodgames.futtoboru.system.save.SaveCodec.rebind(game.getSession().getGame()); // FIX-CLUBREF
+            }
             UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(LoadResult.Status.UNREADABLE));
         });
     }
@@ -507,6 +510,11 @@ public class LoadGameDialog extends VisDialog {
 
     private static boolean startLoaded(Futtoboru game, Stage stage, LoadResult result) {
         if (!result.isLoaded()) {
+            // FIX-CLUBREF (D31): a save that fails after the database was rebuilt for it leaves the running game (if
+            // any) on lookups that are not its own objects: bind them back to it
+            if (result.getStatus() == LoadResult.Status.UNREADABLE && game.getSession().getGame() != null) {
+                com.rndmodgames.futtoboru.system.save.SaveCodec.rebind(game.getSession().getGame());
+            }
             if (stage != null) {
                 UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), SaveSlotRow.reason(result));
             }

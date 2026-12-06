@@ -195,7 +195,11 @@ public class MatchResultRecorder {
                         || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharityMatch(match)) // CHARITY-01
                 && (manager == null || manager.getId() == null
                         || (!manager.getId().equals(homeClub.getId()) && !manager.getId().equals(awayClub.getId())));
-        if (messageManager != null && !aiFriendly) {
+        if (messageManager != null && !aiFriendly
+                && com.rndmodgames.futtoboru.engine.messages.ResultsDigest.files(game, match)) {
+            // QOL-INBOX: another ground's result goes into the week's "Back numbers" digest, not a letter of its own
+            com.rndmodgames.futtoboru.engine.messages.ResultsDigest.file(game, match, homeClub, awayClub);
+        } else if (messageManager != null && !aiFriendly) {
             Message resultMessage = messageManager.createMatchResultMessage(match, homeClub, awayClub);
             if (resultMessage != null) {
                 messageManager.deliverMessage(resultMessage);

@@ -31,6 +31,10 @@ public class MatchResultRecorderTests extends BaseTest {
         Club away = world.club(1);
         Match match = world.leagueMatch(home, away);
         EngineTestWorld.score(match, 2, 1);
+        com.rndmodgames.futtoboru.data.Person owner = new com.rndmodgames.futtoboru.data.Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(home.getId()); // QOL-INBOX: the player's own result is a letter (others go to the digest)
+        world.game.setOwner(owner);
 
         recorder.record(match);
         recorder.record(match); // a second record of the same match must not count again

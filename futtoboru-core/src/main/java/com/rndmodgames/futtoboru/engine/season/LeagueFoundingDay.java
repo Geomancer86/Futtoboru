@@ -230,6 +230,13 @@ public final class LeagueFoundingDay {
         int stayed = 0;
         for (String id : f.founders()) {
             Club club = ctx.database().getClubByDataId(id);
+            // FIX-SOAK175: a founder already in the game (Linfield, in the world from the 1888 start) joins as the game's own
+            // club object, never the database's copy: the league listed the copy, so its table read the copy's
+            // points (0) while the matches scored the game's club, and the save (by id) loaded the other table
+            Club inGame = club != null ? save.getClubById(club.getId()) : null;
+            if (inGame != null) {
+                club = inGame;
+            }
             if (club == null) {
                 club = ctx.database().foundingClubFromRecord(id, year, save.getIdAllocator());
             }
@@ -237,12 +244,6 @@ public final class LeagueFoundingDay {
                 Log.error(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", f.competitionDataId() + ": founder `" + id
                         + "` has no record in the data, left out");
                 continue;
-            }
-            // a founder already in the world (Linfield played the 1888-89 FA Cup) joins as the save's own object:
-            // the loader's copy would put a second Club with the same id in the league (SaveCodec "share id")
-            Club inWorld = save.getClubById(club.getId());
-            if (inWorld != null) {
-                club = inWorld;
             }
             League now0 = Leagues.of(save, club);
             if (now0 != null && now0 != league && higher(save, now0, league, level)) {
@@ -400,14 +401,10 @@ public final class LeagueFoundingDay {
         if (ctx.random() == null) {
             return;
         }
-        // a league founded while a season runs (the Irish League, 14 March 1890) signs its men for the running season:
-        // they are squad men from today, and the rollover renews or replaces them as it does every club's
-        int season = Math.min(year,
-                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate()));
         for (Club club : founders) {
             if (club.getPlayers().size() < 11) {
                 int n = com.rndmodgames.futtoboru.engine.contracts.ContractManager.fillFoundingClub(ctx.game(), club,
-                        season, now.toLocalDate(), ctx.random());
+                        year, now.toLocalDate(), ctx.random());
                 Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", club.getName() + " signed " + n
                         + " men to found its League side");
             }

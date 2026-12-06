@@ -43,6 +43,12 @@ public final class RecruitmentLetterActions {
         if (approach != null) {
             return SigningForm.approachActions(game, approach, game.getGameDate(), refresh);
         }
+        // SCOT-PRO: an English club after one of our Scots (Find him a job / Let it ride)
+        com.rndmodgames.futtoboru.data.recruitment.ScotchApproach scot =
+                com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors.ofLetter(game, letter.getId());
+        if (scot != null) {
+            return ScotchProfessorsCard.letterActions(game, scot, game.getGameDate(), refresh);
+        }
         List<ShortlistEntry> entries = Shortlists.ofLetter(game, letter.getId());
         if (entries.isEmpty()) {
             return null;

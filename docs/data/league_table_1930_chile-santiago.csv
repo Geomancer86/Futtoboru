@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1930,1,colo-colo,9,7,1,1,33,5,15,champions,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,2,badminton-santiago,9,6,3,0,29,12,15,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,3,union-espanola,9,6,1,2,29,10,13,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,4,green-cross-santiago,9,5,0,4,15,23,10,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,5,audax-italiano,9,4,1,4,22,18,9,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,6,magallanes,9,4,0,5,21,23,8,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,7,liverpool-wanderers-santiago,9,4,0,5,18,34,8,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,8,santiago-fc-santiago,9,2,1,6,14,22,5,,SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,9,gimnastico-arturo-prat-santiago,9,1,2,6,17,33,4,"printed (D), 'Descenso a Primera Division'",SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930
+1930,10,santiago-national,9,1,1,7,22,40,3,"printed (D), 'Descenso a Primera Division'",SRC:https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1930

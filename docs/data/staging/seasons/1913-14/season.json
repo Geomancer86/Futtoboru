@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -164,6 +165,23 @@
         "notes": "1913-14: Round 1 proper Sat 1914-01-10; replays 14 and 15 January; R2 01-31 (replay 02-04), R3 02-21 (replay 02-25), R4 03-07 (replays 11, 12 and 16 March), SF 03-28 (replay 04-01), F 04-25. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1913-14.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Chesterfield `chesterfield-town`, Port Vale `burslem-port-vale`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1913-14",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1913-14 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "rovers-fc-mexico-city",
+        "club-mexico-city-1910",
+        "reforma-athletic-club-mexico-city",
+        "cf-pachuca",
+        "lamicale-francaise-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1914.html"
+      ],
+      "notes": "Six clubs (L'Amicale Francaise new), 30 matches. Five awards and one abandoned match kept without goals; Round 17 L'Amicale v Club Mexico is printed as disputed (the page ignores the final table's contrary data). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -227,5 +245,6 @@
       }
     ],
     "notes": "R-540: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

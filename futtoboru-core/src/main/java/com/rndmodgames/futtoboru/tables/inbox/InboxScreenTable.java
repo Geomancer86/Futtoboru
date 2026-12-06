@@ -856,10 +856,26 @@ public class InboxScreenTable extends VisTable {
         if (petition != null) {
             messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
         }
+        // DEPTH-PRESS: the committee's tabled motion (Support / Oppose / Amend) and the reporter's letter
+        VisTable tabledPress = TabledPressLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (tabledPress != null) {
+            messageDetailTable.add(tabledPress).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {
             messageDetailTable.add(delegate).left().pad(UiTheme.space("xs")).row();
+        }
+        // GB-2: the League management committee: Stand / Decline, and the committee's questions
+        VisTable committee = CommitteeLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (committee != null) {
+            messageDetailTable.add(committee).left().pad(UiTheme.space("xs")).row();
+        }
+        // VOTE-91: the spring 1891 penalty-kick letter (For / Against, the why line) and its result
+        VisTable penaltyVote = PenaltyVoteActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (penaltyVote != null) {
+            messageDetailTable.add(penaltyVote).left().pad(UiTheme.space("xs")).row();
         }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
@@ -909,6 +925,9 @@ public class InboxScreenTable extends VisTable {
                 buttonText = LanguageModLoader.getValue("inbox_view_league_draw");
             } else if ("MATCH_RESULT".equals(message.getMessageType())) {
                 buttonText = LanguageModLoader.getValue("inbox_read_report"); // G-03
+            } else if (com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors.MSG_POINTER
+                    .equals(message.getMessageType())) {
+                buttonText = LanguageModLoader.getValue("scotpro2_letter_button"); // SCOT-PRO2
             } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType()) != null) {
                 buttonText = LanguageModLoader.getValue(
                         com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType())); // FS-01
@@ -1162,6 +1181,12 @@ public class InboxScreenTable extends VisTable {
                 if (menuManager != null && message.getActionData() instanceof Number) {
                     menuManager.showMatchResult(menuManager.findPlayedMatch(
                             ((Number) message.getActionData()).longValue()));
+                }
+            } else if (com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors.MSG_POINTER
+                    .equals(message.getMessageType())) {
+                if (menuManager != null) { // SCOT-PRO2: Candidates on the Scottish region the letter names
+                    menuManager.openCandidatesOn(message.getActionData() instanceof String
+                            ? (String) message.getActionData() : null);
                 }
             } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason
                     .opensTeamSheet(message.getMessageType())) {

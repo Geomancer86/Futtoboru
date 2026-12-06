@@ -152,9 +152,15 @@ public class ContractManager {
             }
         }
         int season = earliest != null ? earliest
-                : g.getGameDate() != null ? SeasonCalendar.forDate(g.getGameDate()).getStartYear() : 1888;
+                : g.getGameDate() != null ? seasonOfDate(g.getGameDate()) : 1888;
         g.setContractsSeason(season);
         return season;
+    }
+
+    /** The season of a date's engagements: England's season of the date; on the calendar year its year (ARG-PLAY-1) */
+    private static int seasonOfDate(LocalDateTime date) {
+        return ContractCalendar.isCalendarYear() ? ContractCalendar.seasonOf(date.toLocalDate())
+                : SeasonCalendar.forDate(date).getStartYear();
     }
 
     /** @return true from the day the retained list opens to the season end (the manager may change it) */
@@ -874,6 +880,12 @@ public class ContractManager {
         }
         ContractBand band = bandOf(g, club, season);
         LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+        if (day != null && day.atStartOfDay().isBefore(start)) {
+            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
+            // today, so their engagement runs from today to the end of that season, as the founders the data lists
+            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
+            start = day.atStartOfDay();
+        }
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
         int signed = 0;
@@ -1242,7 +1254,7 @@ public class ContractManager {
                     continue;
                 }
                 LocalDateTime from = c.getStartDate() != null ? c.getStartDate() : g.getGameDate();
-                int season = from != null ? SeasonCalendar.forDate(from).getStartYear() : 1888;
+                int season = from != null ? seasonOfDate(from) : 1888;
                 c.setSeason(season);
                 c.setEndDate(ContractCalendar.seasonEnd(season));
                 if (c.getStartDate() != null) {

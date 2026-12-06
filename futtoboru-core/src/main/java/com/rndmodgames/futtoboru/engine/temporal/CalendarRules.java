@@ -173,6 +173,11 @@ public final class CalendarRules {
         return DEFAULTS.cups.values().iterator().next();
     }
 
+    /** MC-03: true for a calendar-year season (Argentina 1893), every month in its start year */
+    public boolean isInverted() {
+        return inverted;
+    }
+
     /** MC-03: the season (start year) a date belongs to under these rules */
     public int seasonOf(LocalDate date) {
         if (inverted) {

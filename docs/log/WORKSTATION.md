@@ -1598,3 +1598,65 @@
 - 2026-12-05 · DONE · PACK-90 · merged (gamedata/season-1890-91 follow-on, block 810k; Irish League AI founded 14 Mar 1890; pack L2 counting generated). **B3 PACK-89 note:** PACK-90 moved 1890-91 records out of season-1892-93 (history now 1891-92 only) via build_start_pack --follow-on; if PACK-89 conflicts, take develop's season packs + index.txt and re-run `python tools/data/build_start_pack.py --season 1890-91 --follow-on` (deterministic).
 - 2026-12-05 · DONE · RULE-90 · merged (McCrum penalty deferred, coded; G3 1890-91 100%; effective date 1890-09-01, announced 2 Jun 1890 kept in notes)
 - 2026-12-05 · CLAIM · CARRY-90
+- 2026-12-05 · MERGE (research) · R-819 (Uruguay 1901-10) + R-816 (Chile, Venezuela, Colombia, Ecuador firsts) + R-819b (walkover rows, 1910 calendar); validate 0, tests green; branches deleted (D49).
+- 2026-12-05 · RED (develop) · DEV #469/#470 red after my ARG-AI + research merge (c2fcb14d5): TestMatchReportTests (ARG-AI paper_abroad raw keys) + ReferenceResultsTests (1893 sorted last). Owner: research PM; FIX-RED-469 lane started (D57: 30 min, else revert -m 1).
+- 2026-12-05 · GREEN (develop) · #469 red fixed by 0856ddb6c (FIX-RED469, merged by another lane: test bundle loads fragments; ReferenceResults sorts seasons); FIX-RED-469 verified on develop head 12a3aeb23 (4 classes + 9 guards green), nothing to push, no revert.
+- 2026-12-05 · FREEZE · producer: no new Jenkins builds until further notice; no ci runs, no develop pushes (they build); research pushes only.
+- 2026-12-05 · MERGE (research) · R-820 (Argentina 1906-10); gate void rule (no goals + keyword); CLAIM R-821..R-823 (research only, Jenkins freeze).
+- 2026-12-05 · MERGE (research) · R-822 (Uruguay 1911-15, CURCC-only rows filed _curcc) + R-823 (Sao Paulo 1903-10); gate void keyword cancel; CLAIM R-824, R-825.
+- 2026-12-05 · MERGE (research) · R-825 (Sao Paulo 1911-15 + APEA), R-826 (Argentina 1914-15), R-824 (Rio 1907-15 + AFRJ); gate void-row rule; validate 0; branches deleted (D49). Research only (Jenkins freeze).
+- 2026-12-05 · MERGE (research) · R-827 (Chile 1899-1915) + R-829 (Paraguay 1907-15; inferred walkover credits removed) + R-828 (Argentina 1916-20 incl. AAm; table-implied replay score blanked); gate: AAm mapped, replay rows count; validate 0; research only (freeze).
+- 2026-12-05 · MERGE (research) · R-830 (Rio + Sao Paulo 1916-20), R-831 (Peru 1913-20, Bolivia 1915-17), R-833 (Uruguay 1916-20), R-832 (Argentina 1921-22 part); identity-by-position split, table-implied credits undecided; validate 0; research only (freeze). CLAIM R-835.
+- 2026-12-05 · MERGE (research) · R-834 (Mexico 1903-20), R-835 (Argentina 1922 AAm, 1923), R-836 (Rio + SP 1921-25 incl. AMEA), R-837 (Uruguay 1921-24 incl. FUF); inferred values undone; validate 0; research only (freeze). Jenkins controller stop is not this session (told WS PM). CLAIM R-838..R-840.
+- 2026-12-05 · MERGE (research) · R-838 (Argentina 1923 playoffs, 1924, 1925 AAm), R-840 (Uruguay 1926-29), R-839 (Rio + SP 1926-30 incl. LAF); validate 0, tests 378. Freeze lifted (producer via WS PM: Jenkins back, DEV #472).
+- 2026-12-05 · CLAIM · MERGE-ARG3 (research into develop + regenerate foreign/argentina.csv, ws/MERGE-ARG3) and research lanes R-841..R-843.
+
+- 2026-12-05 · DONE · FIX-SOAK175 · merged 3d94bb96 (Windows Soak #175 red: Irish League founding took Linfield from the database while the save held its own object -> table on a 0-point copy, save/load mismatch; founders via save.getClubById first). FIX-ECSGOLD (other WS session) fixed DEV #471 (PASS-WHY stats T3 re-pin).
+- 2026-12-05 · CLAIM · FIX-CLUBREF · sweep for the stale-object bug class after load
+
+- 2026-12-05 · DONE · CARRY-90 · merged (1889-90 save + running 1888 career roll into season-1890-91; fix: Irish founders without data men engaged from the founding day; founding/rollover tests + 9 guards green on the merged tree; slow SavedGameInto1890Test ~6.5 min on Jenkins). Season 3 G1-G4 for 1890-91 done; levers SCOT-PRO/VOTE-91 after 9 Dec.
+
+- 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)
+
+- 2026-12-05 · CLAIM · SCOT-PRO, VOTE-91 (producer: levers now, merge asap, pulled forward past D57), S3-TAIL, PACK-91 (Season 4 1891-92 started; RULE-91 + CARRY-91 queued) · WS PM
+
+- 2026-12-05 · DONE · S3-TAIL · merged (border leagues paper test slow, SCO-1890 es keys, Season 3 release notes draft; nets item already core) · CLAIM · RULE-91
+
+- 2026-12-05 · DONE · VOTE-91 · merged (penalty vote scene, player + AI, Living History pass-early/pass/fail through era schedule; placeholders D30: 2 Mar letter, 1 Apr meeting, 0.55/0.85 lines)
+
+- 2026-12-05 · DONE · RULE-91 · merged (G3 1891-92 50->100%: League levy Sep 1891 era.levy player+AI, majority ruling text Feb 1892, cup finals re-kinded; CODE_GUIDE day-loop conflict with VOTE-91 resolved, DayOrder/Rule91/PenaltyVote/EraCodedFlag green on merged tree)
+
+- 2026-12-05 · DONE · SCOT-PRO · merged (Scotch professors lever player + AI, SFA ban, counter-offers, 1893 legalisation event to core; numbers D30) · CLAIM · SCOT-PRO2 (pointer to the lever from Candidates/inbox + paper line for AI-AI lures)
+- 2026-12-05 · MERGE (research) · R-842 (SP cross-check), R-843 (Chile + Paraguay 1916-30), R-841 (Argentina 1925 AAF, 1926); MERGE-ARG3 content (develop + regenerated argentina.csv 1893-1924, tests green) is on research; develop push blocked by the permission classifier -> asked the producer. CLAIM R-844..R-846.
+- 2026-12-05 · MERGE (research) · R-846 (Mexico 1920-30), R-845 (Peru/Bolivia/Venezuela/Ecuador 1921-30), R-844 (Argentina 1927-28); validate 0. develop merge still waiting on the producer (push to develop blocked by the classifier). CLAIM R-847..R-849.
+- 2026-12-05 · MERGE (research) · R-848 (Uruguay 1931-35), R-849 (Rio + SP 1931-35), R-847 (Argentina 1929-30); gate: decided-on-points rows count; Argentina real 1893-1930 on research; develop merge waiting on the producer. CLAIM R-851, R-852.
+
+- 2026-12-05 · DONE · SCOT-PRO2 · merged (pointer letter + Candidates hint + paper lines; limit: quiet close-season weeks print no paper)
+
+- 2026-12-05 · DONE · PACK-91 · merged (season-1891-92 follow-on, block 820k; 3 D31 fixes: country calendar keying, foreign clubs out of Alliance, Irish calendars clear of FA Cup days; 7 G1/G2 gaps posted on BOARD for research) · CLAIM · CARRY-91
+- 2026-12-05 · NOTE · D69 · producer: no feature freeze (D57 12/20 Dec freezes + 9 Dec lever wait void); CLAUDE.md, ROADMAP D69, BOARD Ready queue refilled (FIX-SOAK-LINFIELD, CARRY-92/93, RES-PACK-A, PACK-94..97, ARG-PLAY-1, SCOT-PLAY-1, GB-2, DEPTH-*, QOL-INBOX/PREVIEW/DASH)
+- 2026-12-05 · CLAIM · FIX-SOAK-LINFIELD, QOL-INBOX, QOL-PREVIEW+QOL-DASH, GB-2 · WS PM (D69 queue)
+- 2026-12-05 · DONE · QOL-INBOX · merged 91d6a1a9 (other clubs' results in a weekly Back numbers digest, Settings > Gameplay toggle default on; own results/draws/mandatory stay letters; MessageManager EOL normalised, 1 real line)
+- 2026-12-05 · CLAIM · DEPTH-TICKETS · WS PM (D69 queue)
+- 2026-12-05 · DONE · QOL-PREVIEW + QOL-DASH · merged 7d045ac8 (follow choices beside venue card, above the fold at 1x/2x/borderless; CompetitionUi.fixtureRow shared + FixtureRowGuardTest) · CLAIM · ARG-PLAY-1 (design + calendar-year season code)
+
+- 2026-12-05 · DONE · CARRY-91 · merged (tests only, carry-on into 1891-92 clean; Carry91RolloverTests tagged slow by PM, 7-9 s). Batch done: S3-TAIL, VOTE-91, RULE-91, SCOT-PRO, SCOT-PRO2, PACK-91, CARRY-91. Next Season 4: 1891-92 research gaps (BOARD), a 1891-92 lever (D61 needs one new thing to do), PLACEHOLDERS regen
+- 2026-12-05 · DONE · GB-2 · merged 03cba900 (management committee seat, election, office cap, 4 question letters; follow-ups: seat votes/appeals/chair, AI answers, pressure-ledger readers, R-730c committee size, event-driven questions, GB-3 next)
+- 2026-12-05 · CLAIM · CARRY-92 + CARRY-93 (one lane) · WS PM
+- 2026-12-05 · DONE · FIX-SOAK-LINFIELD · merged 481a5311 (Leagues.join resets the table row on a new listing; open: a mid-season move leaves unplayed fixtures in the old league, no such move in data now). Watch the next Windows Soak.
+- 2026-12-05 · NOTE · Jenkins: DEV #472-476 green (5 in a row), Windows Soak #179 green after #174-178 red · CLAIM · DEPTH-PRESS
+- 2026-12-05 · DONE · DEPTH-TICKETS · merged f67c196c (bands + perks, weekly summer sale, charity holders + expected gate, AI; new 2s step moves a 3s club's poor-season proposal to 2s; follow-ups: stand split, derbies from fixtures, league sales column, stop/late discount, club-screen headless test) · CLAIM · DEPTH-INDIV
+- 2026-12-05 · DONE · ARG-PLAY-1 · merged 532db2da (design note + calendar-year contracts; 1893 start already offered by PACK-AR93) · next: ARG-PLAY-2 (~18 engine season windows on the English year), ARG-PLAY-3 (AAFL body + amateur rules), ARG-PLAY-4 (pesos or £: producer), ARG-PLAY-5 (New Game card + es_la text), ARG-PLAY-6 (manifest/gates to L2) · CLAIM · ARG-PLAY-2
+
+- 2026-12-05 · CLAIM · ES-LEVERS, ELECT-92 (producer go), S1 Toshiba soaks, Season 4 release notes (PM docs); 1891-92 gaps sent to research PM
+
+- 2026-12-05 · NOTE · S1 soaks stay with match-engine-council-review (its claim; asked it to run 3 Toshiba soaks); 1891-92 gaps sent to research PM. DONE · Season 4 release notes draft docs/release/SEASON_4_NETS_AND_PENALTIES.md; Season 3 notes: SCOT-PRO + VOTE-91 written in
+- 2026-12-06 · FIX · S1 · DEV #477 red on the data checks only (Java 3709/0): test_r574_pack_ready expected exactly the English five in the 1925-26 season file, R-846 added Mexico's leagues; the test now requires the five and allows others (11 passed). S1 count: DEV #472-476 five green; Windows Soak #179 (TOSHIBA, 8e9ffc1d, incl. FIX-SOAK175/CLUBREF) green = soak 1 of 3.
+
+- 2026-12-05 · DONE · ES-LEVERS · merged (23 fragments x sp_sp/sp_la/en_us) · CLAIM · ES-OLD (~30 older fragments, ~400 keys)
+- 2026-12-05 · NOTE · ARG-PLAY-4 researched (producer asked): Argentine football money was always pesos m$n, never a hard currency, until modern dollar-indexed contracts; recommendation pesos m$n + gold-premium era fact; R-ARG-GOLD posted
+
+- 2026-12-05 · DONE · ES-OLD · merged (30 fragments, 360 keys, no fragment English-only now); PM: W-06/W-13 Spanish drop the feminine article before the body name {0}
+- 2026-12-05 · DONE · DEPTH-PRESS · merged 1795137c (reporter letters, stance consequences, monthly tabled motions; AI too; watch Jenkins goldens/soak: AI clubs now get motions + stance nudges; follow-ups: desk/delegation for both letters, drink-ban benefit, friendly abroad as real fixture, open motion on committee screen)
+- 2026-12-05 · RED→FIX · DEV #477-479 red: (a) #477 pytest test_1925_26_season_files_shape (Argentine campeonato in set) gone by #479; (b) SpanishRegisterTest: tu forms in QOL-INBOX (mine), SCOT-PRO tip, u8_help_tip, DEPTH-INDIV stop label; fixed FIX-RED479/479b, register + bundle guards green · DONE · DEPTH-INDIV merged 5527abce (focuses, age/temper, stars progress, Training notes, AI; open producer call: 3-men-on-work cap from TR-IND; follow-ups: tuning.json rows, per-man focus column, AI heading for weak-headed defenders, lifetime progress)
+- 2026-12-05 · CLAIM · QOL-DESK, GB-3 · WS PM (D69 queue)

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918-19,1,real-club-espana-mexico-city,12,10,1,1,42,1,21,champions,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,2,club-america-mexico-city,12,7,1,4,14,15,15,,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,3,tigres-fc-mexico-city,12,5,5,2,9,7,15,,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,4,germania-fv-mexico-city,12,3,3,6,9,19,9,,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,5,cf-pachuca,12,4,1,7,5,14,9,,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,6,espana-de-veracruz-mexico-city,10,3,1,6,8,11,7,"printed ""Espana de Veracruz""; the page says it was Club Espana's team B (""Espanita"")",SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,7,deportivo-espanol-mexico-city,10,1,2,7,4,24,4,,SRC:https://www.rsssf.org/tablesm/mex1919.html
+1918-19,8,club-mexico-city-1910,,,,,,,,withdrew after disagreements with the league; all its matches annulled (table row printed with dashes),SRC:https://www.rsssf.org/tablesm/mex1919.html

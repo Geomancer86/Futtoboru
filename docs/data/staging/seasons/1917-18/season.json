@@ -12,7 +12,8 @@
   "countries": [
     "england",
     "scotland",
-    "ireland"
+    "ireland",
+    "mexico"
   ],
   "editions": [
     {
@@ -254,7 +255,26 @@
         "https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League"
       ],
       "notes": "R-566: Belfast and District League 1917-18, six clubs, 30 matches; table in docs/data/wartime_tables_1917-18.csv and grid in docs/data/irish_results_1917-18.csv (unofficial league, the Irish League being suspended)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1917-18",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1917-18 Mexico Association Foot-ball League",
+      "participants": [
+        "cf-pachuca",
+        "deportivo-espanol-mexico-city",
+        "club-mexico-city-1910",
+        "junior-club-mexico-city",
+        "club-america-mexico-city",
+        "real-club-espana-mexico-city",
+        "germania-fv-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1918.html"
+      ],
+      "notes": "Seven clubs; Espana and Germania FV withdrew and all their matches were annulled; the champion is Pachuca AC. Matches of the withdrawn clubs are kept without goals with the printed score in the note; unplayed rounds 19-25 printed as canceled are kept as void rows. Espana's later request to be recognised as champion was rejected by the league (printed). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
-  "historyOnly": true
+  "historyOnly": true,
+  "countryCalendars": []
 }

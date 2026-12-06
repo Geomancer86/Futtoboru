@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1905-09-08,mexico-country-club,cf-pachuca,0,0,,"SRC:https://www.rsssf.org/tablesm/mex1906.html;printed ""Mexico Country Club"""
+1905-09-16,cf-pachuca,reforma-athletic-club-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-09-24,british-club-mexico-city,puebla-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-10-01,mexico-country-club,british-club-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-10-08,puebla-athletic-club,mexico-country-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-10-15,reforma-athletic-club-mexico-city,british-club-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-10-22,reforma-athletic-club-mexico-city,puebla-athletic-club,7,0,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-11-01,cf-pachuca,british-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-11-05,mexico-country-club,reforma-athletic-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-11-12,puebla-athletic-club,british-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-11-19,mexico-country-club,puebla-athletic-club,,,,"SRC:https://www.rsssf.org/tablesm/mex1906.html;award: printed ""awd"" with ""Puebla dns; awarded match to Mexico CC""; no score printed"
+1905-11-26,puebla-athletic-club,reforma-athletic-club-mexico-city,0,5,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-12-03,british-club-mexico-city,mexico-country-club,1,2,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-12-08,reforma-athletic-club-mexico-city,cf-pachuca,2,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-12-12,puebla-athletic-club,cf-pachuca,1,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-12-17,british-club-mexico-city,reforma-athletic-club-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1905-12-26,cf-pachuca,puebla-athletic-club,,,,"SRC:https://www.rsssf.org/tablesm/mex1906.html;award: printed ""awd"" with ""Puebla dns; awarded match to Pachuca""; no score printed"
+1905-12-31,reforma-athletic-club-mexico-city,mexico-country-club,1,0,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1906-01-01,british-club-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html
+1906-01-06,cf-pachuca,mexico-country-club,0,1,,SRC:https://www.rsssf.org/tablesm/mex1906.html

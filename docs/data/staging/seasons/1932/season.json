@@ -1,0 +1,138 @@
+{
+  "id": "1932",
+  "name": "1932 Season",
+  "description": "Staged pack for the 1932 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1932-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru32.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesu/uru32.html",
+          "notes": "Round 1 printed 22 May 1932 (RSSSF uru32); no later date printed, the close is a placeholder. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru32.html",
+          "notes": "Round 1 printed 22 May 1932 (RSSSF uru32); no later date printed, the close is a placeholder. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru32.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1932, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1932.htm",
+          "notes": "First match printed 1932-04-24 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1932.htm",
+          "notes": "Last match printed 1932-12-18 within the year (latest of the editions; some matches fall in the next January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1932.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1932.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1932, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1932",
+      "competition": "uruguayan-primera-division",
+      "name": "1932 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "rampla-juniors-montevideo",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru32.html"
+      ],
+      "notes": "First professional league: created by the AUF General Assembly on 29 April 1932 (RSSSF); Capurro and Olimpia merged into CA River Plate on 11 May 1932, so ten clubs, 27 rounds (135 matches, 397 goals printed), Penarol champions, no promotion or relegation. Round 1 on 22 May 1932; no other date printed. All 135 matches staged (RSSSF uru32)."
+    },
+    {
+      "id": "campeonato-carioca-amea-1932",
+      "competition": "campeonato-carioca-amea",
+      "name": "1932 Campeonato Carioca (AMEA)",
+      "participants": [
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "andarahy-rio",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "bonsucesso-rio",
+        "america-football-club-rio",
+        "carioca-rio",
+        "olaria-rio",
+        "sport-club-brasil-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1932.htm"
+      ],
+      "notes": "R-849: 12 clubs in the printed table, 133 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table botafogo-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-apea-1932",
+      "competition": "campeonato-paulista-apea",
+      "name": "1932 Campeonato Paulista (APEA)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "juventus-sao-paulo",
+        "germania-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "atletico-santista-santos",
+        "esporte-clube-sirio",
+        "internacional-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1932.htm"
+      ],
+      "notes": "R-849: 12 clubs in the printed table, 66 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    }
+  ]
+}

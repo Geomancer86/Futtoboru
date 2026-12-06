@@ -257,7 +257,9 @@ public final class AllianceFounding {
                 f.getDeclinedIds().add(c.getId());
             }
         }
-        if (own != null && f.getPlayerClubId() == null && eligible(own)) {
+        // PACK-91 (D31): a club of another country (the player at Linfield) does not stand for an English chair; it
+        // was elected, then the Irish League took it mid-season on 14 March 1890 with 15 Alliance games on its table
+        if (own != null && f.getPlayerClubId() == null && eligible(own) && ofLeagueCountry(own)) {
             f.setPlayerClubId(own.getId()); // not on the list: may stand for an empty chair
         }
         Log.info(Log.ENGINE_AUTHORITY, "AllianceFounding", rule.name() + ": " + f.getInvitedIds().size()
@@ -349,7 +351,7 @@ public final class AllianceFounding {
             if (f.isPlayerInvited()) {
                 (LeagueFounding.JOIN.equals(a) ? f.getAcceptedIds() : f.getDeclinedIds()).add(own.getId());
             } else {
-                ownStands = LeagueFounding.JOIN.equals(a);
+                ownStands = LeagueFounding.JOIN.equals(a) && ofLeagueCountry(own);
             }
         }
         // a club that took a League place since its answer is no founder
@@ -358,9 +360,8 @@ public final class AllianceFounding {
         int empty = Math.max(0, rule.chairs() - f.getAcceptedIds().size());
         List<Club> candidates = new ArrayList<>();
         if (empty > 0) {
-            String country = leagueCountry(f);
-            if (ownStands && (country == null || country.equals(countryKey(own)))) {
-                candidates.add(own); // the player's club stands only for a league of its own country
+            if (ownStands) {
+                candidates.add(own);
             }
             for (Club c : standingCandidates(f, own)) {
                 if (stands(c, now)) {
@@ -392,26 +393,8 @@ public final class AllianceFounding {
         }
     }
 
-    /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */
-    private List<Club> standingCandidates(LeagueFounding f, Club own) {
-        String country = leagueCountry(f);
-        List<Club> out = new ArrayList<>();
-        for (Club c : save().getAllClubs()) {
-            if (!eligible(c) || f.getInvitedIds().contains(c.getId()) || (own != null && own.getId().equals(c.getId()))
-                    || out.contains(c)) {
-                continue;
-            }
-            if (country != null && !country.equals(countryKey(c))) {
-                continue;
-            }
-            out.add(c);
-        }
-        out.sort(Comparator.comparing(Club::getId));
-        return out;
-    }
-
-    /** The League's country (its clubs', else the invited clubs'), by {@link #countryKey}; null when none is known. */
-    private String leagueCountry(LeagueFounding f) {
+    /** true when the club is of the Football League's country (or the League has no country yet) */
+    boolean ofLeagueCountry(Club club) {
         String country = null;
         League fl = Leagues.footballLeague(save());
         if (fl != null && fl.getLeagueClubs() != null) {
@@ -422,18 +405,10 @@ public final class AllianceFounding {
                 }
             }
         }
-        // no League found by id (a save whose League carries no data id): the invited clubs' country
-        for (Long id : f.getInvitedIds()) {
-            if (country == null) {
-                country = countryKey(save().getClubById(id));
-            }
-        }
-        return country;
+        return country == null || country.equals(countryKey(club));
     }
 
-    /**
-     * The club's country by data id, else by runtime id (a country made by a save migration carries no runtime id).
-     */
+    /** The club's country by data id, else by runtime id (a country made by a save migration carries no runtime id). */
     private static String countryKey(Club c) {
         if (c == null || c.getCountry() == null) {
             return null;
@@ -442,6 +417,23 @@ public final class AllianceFounding {
             return c.getCountry().getDataId();
         }
         return c.getCountry().getId() != null ? "#" + c.getCountry().getId() : null;
+    }
+
+    /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */
+    private List<Club> standingCandidates(LeagueFounding f, Club own) {
+        List<Club> out = new ArrayList<>();
+        for (Club c : save().getAllClubs()) {
+            if (!eligible(c) || f.getInvitedIds().contains(c.getId()) || (own != null && own.getId().equals(c.getId()))
+                    || out.contains(c)) {
+                continue;
+            }
+            if (!ofLeagueCountry(c)) {
+                continue;
+            }
+            out.add(c);
+        }
+        out.sort(Comparator.comparing(Club::getId));
+        return out;
     }
 
     /** The ballot for the empty chairs: the founders vote ({@link ReElectionManager#tally}); all in when few stand. */

@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -163,6 +164,22 @@
         "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1905-09-23, four qualifying rounds 7 Oct, 28 Oct, 18 Nov and 9 Dec, round 1 proper Sat 1906-01-13 (32 ties; replays 17 and 18 Jan, Blackpool v Crystal Palace second replay 22 Jan at Villa Park, Birmingham), round 2 02-03 (replays 7 Feb; Brighton v Middlesbrough second replay 12 Feb at Bramall Lane), round 3 02-24 (Tottenham v Birmingham replay 02-28), round 4 03-10 (Birmingham v Newcastle replay 03-14), semi-finals 03-31, final 04-21. The FA abolished the intermediate round (staged 1900-01 to 1904-05) and cut the non-League places (at most 24 non-League clubs reach round 1 proper); rounds run Round 1 to the Final (R1 32 ties, R2 16, R3 8, R4 4 = quarter-finals)."
       },
       "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page, in tie order (home side first; 32 ties). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`; `new-crusaders` and `worcester-city` are not staged clubs yet. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1905-06",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1905-06 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "mexico-country-club",
+        "cf-pachuca",
+        "british-club-mexico-city",
+        "puebla-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1906.html"
+      ],
+      "notes": "Five clubs. Two matches awarded (Puebla did not start, Rounds 11 and 17) kept without goals. The printed Mexico Country Club and Pachuca rows do not agree with the printed results (see table exception). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -224,5 +241,6 @@
       }
     ],
     "notes": "R-533: calendar rules of 1905-06 from the dates on the Wikipedia and footballsite pages read."
-  }
+  },
+  "countryCalendars": []
 }

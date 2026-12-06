@@ -182,6 +182,33 @@ class AllianceFoundingTests extends BaseTest {
         assertTrue(Leagues.inTwoLeagues(world.game).isEmpty());
     }
 
+    /**
+     * PACK-91 (D31): the player at a club of another country (Linfield in a soak) is not asked to stand for an empty
+     * chair and is never balloted in: elected in 1889, the Irish League took it mid-season with its Alliance games.
+     */
+    @Test
+    void thePlayersClubOfAnotherCountryDoesNotStand() {
+        build(1888, 40, false);
+        com.rndmodgames.futtoboru.data.Country england = new com.rndmodgames.futtoboru.data.Country();
+        england.setId(9001L);
+        england.setDataId("england");
+        com.rndmodgames.futtoboru.data.Country ireland = new com.rndmodgames.futtoboru.data.Country();
+        ireland.setId(9002L);
+        ireland.setDataId("ireland");
+        for (Club c : world.clubs) {
+            c.setCountry(england);
+        }
+        world.club(30).setCountry(ireland);
+        owner(world.club(30));
+        FoundingRule r = rule(List.of("nl-12", "nl-13", "nl-14", "nl-15", "nl-16"), 12, 6);
+        LeagueFounding state = openAndHold(founding(r));
+        assertNull(state.getPlayerClubId(), "not asked to stand");
+        assertTrue(messages(AllianceFounding.MSG_INVITATION).isEmpty(), "no letter to stand");
+        assertFalse(state.getCandidateIds().contains(world.club(30).getId()), "not a candidate");
+        assertNull(Leagues.of(world.game, world.club(30)), "in no league");
+        assertFalse(state.getCandidateIds().isEmpty(), "the English clubs still stood");
+    }
+
     @Test
     void thePlayersClubStaysOutWhenItDeclinesAndTheCommitteeAcceptsWhenNoAnswerCame() {
         build(1888, 24, false);

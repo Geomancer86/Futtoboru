@@ -96,7 +96,12 @@ class CountryCalendarTests {
 
     @Test
     void englandIsUnchangedWhileTheOtherCountryIsInstalled() {
-        assertEquals(LocalDate.of(1891, 9, 12), SeasonCalendar.forSeason(1891).leagueOpening());
+        // PACK-91: England's 1891 opening is whatever the installed English rules give (5 Sep 1891 once the shipped
+        // season-1891-92 pack is loaded by an earlier test, the code default 12 Sep alone): the fake country leaves it
+        LocalDate withFake = SeasonCalendar.forSeason(1891).leagueOpening();
+        CalendarRules.install(before, beforeCountries);
+        assertEquals(SeasonCalendar.forSeason(1891).leagueOpening(), withFake);
+        assertTrue(withFake.equals(LocalDate.of(1891, 9, 12)) || withFake.equals(LocalDate.of(1891, 9, 5)), withFake.toString());
         assertEquals(1890, SeasonCalendar.forDate(LocalDate.of(1891, 3, 1)).getStartYear());
     }
 }

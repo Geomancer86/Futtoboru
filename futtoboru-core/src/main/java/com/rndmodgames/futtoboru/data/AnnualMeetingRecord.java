@@ -56,6 +56,11 @@ public class AnnualMeetingRecord implements Serializable {
     /** GATE-02: next season's season-ticket price in pence set at the meeting, and why (a bundle key); null in older saves. */
     private Integer seasonTicketPence;
     private String seasonTicketWhy;
+    /** DEPTH-TICKETS: the band chosen (cheap/fair/dear), the committee's band, and the perks offered. */
+    private String seasonTicketBand;
+    private String seasonTicketCommitteeBand;
+    private Boolean seasonTicketStand;
+    private Boolean seasonTicketCharity;
     /** GRD-03c: the limited-company motion voted at this meeting (CARRIED or LOST) and the members' support (0..100); null when none. */
     public static final String MOTION_CARRIED = "carried";
     public static final String MOTION_LOST = "lost";
@@ -570,5 +575,37 @@ public class AnnualMeetingRecord implements Serializable {
 
     public void setExtraPlaces(Integer extraPlaces) {
         this.extraPlaces = extraPlaces;
+    }
+
+    public String getSeasonTicketBand() {
+        return seasonTicketBand;
+    }
+
+    public void setSeasonTicketBand(String seasonTicketBand) {
+        this.seasonTicketBand = seasonTicketBand;
+    }
+
+    public String getSeasonTicketCommitteeBand() {
+        return seasonTicketCommitteeBand;
+    }
+
+    public void setSeasonTicketCommitteeBand(String seasonTicketCommitteeBand) {
+        this.seasonTicketCommitteeBand = seasonTicketCommitteeBand;
+    }
+
+    public boolean isSeasonTicketStand() {
+        return Boolean.TRUE.equals(seasonTicketStand);
+    }
+
+    public void setSeasonTicketStand(Boolean seasonTicketStand) {
+        this.seasonTicketStand = seasonTicketStand;
+    }
+
+    public boolean isSeasonTicketCharity() {
+        return Boolean.TRUE.equals(seasonTicketCharity);
+    }
+
+    public void setSeasonTicketCharity(Boolean seasonTicketCharity) {
+        this.seasonTicketCharity = seasonTicketCharity;
     }
 }

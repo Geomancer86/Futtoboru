@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1909-12-08,curcc,bristol-montevideo,,,,SRC:https://1891.uy/campeonatos/1/1909/partidos;printed WO (walkover): Bristol announced it would not appear; the page says Peñarol won by walkover; no goals entered
+1909-12-05,nacional-uruguay,curcc,1,4,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-12-01,curcc,oriental-montevideo,,,,SRC:https://1891.uy/campeonatos/1/1909/partidos;printed WO (walkover); the row does not name the winner; no goals entered
+1909-11-28,curcc,central-football-club-montevideo,3,2,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-11-21,montevideo-wanderers-uruguay,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-11-14,river-plate-fc-montevideo,curcc,2,0,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-11-07,curcc,colon-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-10-24,teutonia-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1909/partidos;the page prints the club as Montevideo (= teutonia-montevideo)
+1909-10-03,french-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-07-25,curcc,dublin-montevideo,2,1,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-06-29,curcc,french-montevideo,3,2,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-06-27,oriental-montevideo,curcc,2,4,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-06-06,central-football-club-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-05-30,bristol-montevideo,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-05-25,curcc,montevideo-wanderers-uruguay,1,0,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-05-20,colon-montevideo,curcc,0,2,,"SRC:https://1891.uy/campeonatos/1/1909/partidos;suspended at 55 min by rain, played to a finish on 23 May with the same Peñarol side; the page dates the row 20 May"
+1909-05-16,curcc,teutonia-montevideo,2,2,,SRC:https://1891.uy/campeonatos/1/1909/partidos;the page prints the club as Montevideo (= teutonia-montevideo)
+1909-05-09,dublin-montevideo,curcc,2,2,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-05-01,curcc,nacional-uruguay,1,0,,SRC:https://1891.uy/campeonatos/1/1909/partidos
+1909-04-19,curcc,river-plate-fc-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1909/partidos

@@ -12,7 +12,8 @@
   "countries": [
     "england",
     "scotland",
-    "ireland"
+    "ireland",
+    "mexico"
   ],
   "editions": [
     {
@@ -263,7 +264,25 @@
         "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Football_League"
       ],
       "notes": "R-563: Scottish League Division One, final table as printed (Wikipedia page; P W D L GF GA Pts in docs/data/wartime_tables_1915-16.csv, checked in code: P = W+D+L, Pts = 2W+D, total goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Millwall `millwall-athletic`."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1915-16",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1915-16 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "cf-pachuca",
+        "junior-club-mexico-city",
+        "rovers-fc-mexico-city",
+        "club-mexico-city-1910",
+        "deportivo-espanol-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1916.html"
+      ],
+      "notes": "Six clubs (Deportivo Espanol and Junior Club new); 'Some missing results' (printed note), so only 22 results are printed for 30 matches; table prints W-D-L only for Espana. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
     }
   ],
-  "historyOnly": true
+  "historyOnly": true,
+  "countryCalendars": []
 }

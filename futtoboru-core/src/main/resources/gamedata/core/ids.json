@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2015,
+  "next": 1956,
   "ids": {
     "continent": {
       "africa": 38,
@@ -365,14 +365,14 @@
       "st-mirren": 1242,
       "third-lanark": 1243,
       "vale-of-leven": 1244,
-      "mossend-swifts": 1767,
-      "montrose": 1768,
-      "hurlford": 1769,
-      "ayr": 1770,
-      "linthouse": 1771,
-      "royal-albert": 1772,
-      "moffat": 1773,
-      "dykebar": 1774
+      "mossend-swifts": 1773,
+      "montrose": 1774,
+      "hurlford": 1775,
+      "ayr": 1776,
+      "linthouse": 1777,
+      "royal-albert": 1778,
+      "moffat": 1779,
+      "dykebar": 1780
     },
     "ground": {
       "deepdale": 244,
@@ -429,15 +429,15 @@
       "west-march": 1254,
       "cathkin-park-old": 1255,
       "millburn-park": 1256,
-      "hurlford-ground": 1775,
-      "raith-rovers-ground": 1776,
-      "mossend-park": 1777,
-      "links-park-1887": 1778,
-      "somerset-park": 1779,
-      "langlands-park": 1780,
-      "raploch-park": 1781,
-      "well-village-cricket-field": 1782,
-      "thistle-park-paisley": 1783
+      "hurlford-ground": 1781,
+      "raith-rovers-ground": 1782,
+      "mossend-park": 1783,
+      "links-park-1887": 1784,
+      "somerset-park": 1785,
+      "langlands-park": 1786,
+      "raploch-park": 1787,
+      "well-village-cricket-field": 1788,
+      "thistle-park-paisley": 1789
     },
     "person": {
       "fred-dewhurst-1863": 361,
@@ -1208,7 +1208,7 @@
       "francis-marindin-1838": 1761,
       "charles-clegg-1850": 1762,
       "charles-james-hughes-1853": 1763,
-      "james-campbell-1869": 1787,
+      "james-campbell-1869": 1790,
       "alexander-keiller-1867": 1794,
       "thomas-simpson-1865": 1795,
       "adam-elliot-1865": 1796,
@@ -1515,7 +1515,13 @@
       "motion-famous-notice-days": 1230,
       "motion-hard-admission": 1231,
       "motion-hard-trainer": 1232,
-      "motion-hard-famous": 1233
+      "motion-hard-famous": 1233,
+      "press-letter-editor-relation": 1767,
+      "press-letter-editor-supporters": 1768,
+      "press-letter-editor-confidence": 1769,
+      "press-stance-confidence": 1770,
+      "press-stance-mood": 1771,
+      "press-reporter-days": 1772
     },
     "spirits-rule": {
       "level": 1084,

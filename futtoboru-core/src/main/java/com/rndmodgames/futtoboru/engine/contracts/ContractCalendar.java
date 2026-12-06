@@ -13,6 +13,13 @@ import java.time.MonthDay;
  *
  * Retain and transfer (a club keeps a man's registration after his engagement ends) starts in 1893-94: before it a
  * man not re-engaged is free to join anyone ({@link #RETAIN_AND_TRANSFER_FROM}, sourced in the same note, section 3).
+ *
+ * <p>ARG-PLAY-1 (D43, docs/design/ARGENTINA_PLAYABLE.md): a career whose start season is a calendar-year season
+ * (Argentina 1893) runs its engagements on the calendar year: season {@code S} (1893) ends on 31 December {@code S},
+ * the next starts on 1 January, the retained list opens on 17 December, and the close season is the months outside
+ * the country's league (September to March for Argentina 1893). {@code DatabaseLoader} picks the year for every
+ * database it builds ({@link #useCalendarYear}, else {@link #useEngland}); without one it is England's, so an
+ * England career is unchanged.
  */
 public final class ContractCalendar {
 
@@ -29,37 +36,85 @@ public final class ContractCalendar {
     /** The first season of retain and transfer; not modelled yet (no season after 1888-89 has data) */
     public static final int RETAIN_AND_TRANSFER_FROM = 1893;
 
+    /** ARG-PLAY-1: a calendar-year engagement ends on 31 December */
+    public static final MonthDay CALENDAR_YEAR_END = MonthDay.of(Month.DECEMBER, 31);
+
+    /**
+     * ARG-PLAY-1: the calendar year in use, or null for England's (May to April). The months of a calendar-year
+     * league: the close season is every month outside {@code leagueFrom}..{@code leagueTo}.
+     */
+    private record CalendarYear(Month leagueFrom, Month leagueTo) {
+    }
+
+    private static volatile CalendarYear calendarYear;
+
     private ContractCalendar() {
+    }
+
+    /** ARG-PLAY-1: engagements on England's year (1 May to 30 April); the default */
+    public static void useEngland() {
+        calendarYear = null;
+    }
+
+    /**
+     * ARG-PLAY-1: engagements on the calendar year (1 January to 31 December), the league played from
+     * {@code leagueFrom} to {@code leagueTo} (the close season is every other month).
+     */
+    public static void useCalendarYear(Month leagueFrom, Month leagueTo) {
+        calendarYear = new CalendarYear(leagueFrom, leagueTo);
+    }
+
+    /** ARG-PLAY-1: true when engagements run on the calendar year */
+    public static boolean isCalendarYear() {
+        return calendarYear != null;
+    }
+
+    /** @return the last day of the engagements of season {@code season} (30 April of the next year; 31 December) */
+    private static LocalDate lastDay(int season) {
+        return calendarYear != null ? CALENDAR_YEAR_END.atYear(season) : SEASON_END.atYear(season + 1);
     }
 
     /** @return the last moment of the engagements of season {@code season} (30 April of the next year, 23:59:59) */
     public static LocalDateTime seasonEnd(int season) {
-        return SEASON_END.atYear(season + 1).atTime(23, 59, 59);
+        return lastDay(season).atTime(23, 59, 59);
     }
 
     /** @return the first day of the next season's engagements (1 May of the next year, 00:00) */
     public static LocalDateTime nextSeasonStart(int season) {
-        return SEASON_END.atYear(season + 1).plusDays(1).atStartOfDay();
+        return lastDay(season).plusDays(1).atStartOfDay();
     }
 
     /** @return the day the retained list of season {@code season} opens (16 April of the next year) */
     public static LocalDate retainedListOpens(int season) {
-        return SEASON_END.atYear(season + 1).minusDays(RETAINED_LIST_DAYS);
+        return lastDay(season).minusDays(RETAINED_LIST_DAYS);
     }
 
     /** @return the season whose engagements are running on {@code day}: 1 May 1888 - 30 April 1889 = 1888 */
     public static int seasonOf(LocalDate day) {
+        if (calendarYear != null) {
+            return day.getYear();
+        }
         return day.isAfter(SEASON_END.atYear(day.getYear())) ? day.getYear() : day.getYear() - 1;
     }
 
-    /** @return true from May to August, when only men with summer pay are paid */
+    /** @return true from May to August, when only men with summer pay are paid (calendar year: outside the league) */
     public static boolean isCloseSeason(LocalDate day) {
         int m = day.getMonthValue();
+        CalendarYear y = calendarYear;
+        if (y != null) {
+            int from = y.leagueFrom().getValue();
+            int to = y.leagueTo().getValue();
+            boolean league = from <= to ? m >= from && m <= to : m >= from || m <= to;
+            return !league;
+        }
         return m >= CLOSE_SEASON_FROM.getValue() && m <= CLOSE_SEASON_TO.getValue();
     }
 
-    /** "1889-90" for 1889 */
+    /** "1889-90" for 1889; "1893" on the calendar year */
     public static String seasonName(int season) {
+        if (calendarYear != null) {
+            return String.valueOf(season);
+        }
         return season + "-" + String.format(java.util.Locale.ROOT, "%02d", (season + 1) % 100);
     }
 }

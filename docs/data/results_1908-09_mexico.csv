@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1908-10-11,reforma-athletic-club-mexico-city,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1909.html
+1908-10-25,british-club-mexico-city,reforma-athletic-club-mexico-city,0,2,,"SRC:https://www.rsssf.org/tablesm/mex1909.html;printed note ""uncertain score; Reforma won"""
+1908-11-15,british-club-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1909.html
+1908-12-08,cf-pachuca,british-club-mexico-city,6,1,,SRC:https://www.rsssf.org/tablesm/mex1909.html
+1908-12-20,reforma-athletic-club-mexico-city,british-club-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1909.html
+1909-01-01,cf-pachuca,reforma-athletic-club-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1909.html
