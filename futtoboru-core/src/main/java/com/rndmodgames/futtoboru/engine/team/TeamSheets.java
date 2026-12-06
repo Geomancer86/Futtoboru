@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeNight;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeSelection;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -200,8 +201,13 @@ public final class TeamSheets {
         }
         frozen = beforeCommittee(match, club, game, root, true);
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
-        CommitteeChange change = committeeChange(match, club, frozen, game, root);
+        // MGR-06: only where the committee holds selection; it may also put in a favourite, and the secretary may
+        // have stood firm on a man (an AI secretary decides here, by the same rule)
+        CommitteeChange[] night = committeeChanges(match, club, home, frozen, game, root, true);
+        CommitteeChange change = night[0];
+        CommitteeChange favour = night[1];
         CommitteeNight.apply(frozen, change);
+        CommitteeNight.apply(frozen, favour);
         // TRF-06: a man signed after the competition's transfer deadline may not play in it this season (every club)
         com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforce(frozen, match, club, game);
         // TRF-12: residency and foreigners per sheet (every club alike, D31; nothing read before a rule)
@@ -229,10 +235,12 @@ public final class TeamSheets {
         if (home) {
             match.setHomeSheet(frozen);
             match.setHomeCommitteeChange(change);
+            match.setHomeCommitteeFavour(favour);
             match.setHomeOutIds(outIds);
         } else {
             match.setAwaySheet(frozen);
             match.setAwayCommitteeChange(change);
+            match.setAwayCommitteeFavour(favour);
             match.setAwayOutIds(outIds);
         }
         return frozen;
@@ -241,9 +249,60 @@ public final class TeamSheets {
     /** The change the committee makes to {@code frozen} for {@code match} (null for none), on its own stream. */
     private static CommitteeChange committeeChange(Match match, Club club, TeamSheet frozen, SaveGame game,
             RandomSource root) {
-        return CommitteeNight.evaluate(club, frozen,
-                match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null,
-                root, matchKey(match));
+        return CommitteeNight.evaluate(club, frozen, dayOf(match, game), root, matchKey(match));
+    }
+
+    private static LocalDateTime dayOf(Match match, SaveGame game) {
+        return match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null;
+    }
+
+    /**
+     * MGR-06: the committee's changes to {@code sheet} for {@code match}: [D36-8a's better man, the favourite], each
+     * null for none. Nothing where the top post holds selection. A change on the man the secretary stood firm on is
+     * dropped. {@code atKickOff}: an AI secretary decides now whether to stand firm on the favourite (and pays).
+     */
+    private static CommitteeChange[] committeeChanges(Match match, Club club, boolean home, TeamSheet sheet,
+            SaveGame game, RandomSource root, boolean atKickOff) {
+        LocalDateTime day = dayOf(match, game);
+        if (!CommitteeSelection.committeeSelects(game, club, day != null ? day.toLocalDate() : null)) {
+            return new CommitteeChange[2];
+        }
+        CommitteeChange change = committeeChange(match, club, sheet, game, root);
+        java.util.Map<String, Double> rules = CommitteeSelection.rules();
+        CommitteeChange favour = CommitteeSelection.favourChange(rules, club, sheet, day, root, matchKey(match),
+                change, SecondEleven.chosenOn(club, day != null ? day.toLocalDate() : null));
+        if (atKickOff && favour != null && !isManaged(club, game)
+                && CommitteeSelection.stoodFirm(match, home) == null && CommitteeSelection.aiStandsFirm(rules, club,
+                        sheet, favour, CommitteeSelection.standFirmCost(rules, club.getId(), matchKey(match), root))) {
+            CommitteeSelection.standFirm(rules, match, club, favour.getOutPlayerId(), day, root);
+        }
+        Long firm = CommitteeSelection.stoodFirm(match, home);
+        if (firm != null) {
+            if (change != null && firm.equals(change.getOutPlayerId())) {
+                change = null;
+            }
+            if (favour != null && firm.equals(favour.getOutPlayerId())) {
+                favour = null;
+            }
+        }
+        return new CommitteeChange[] { change, favour };
+    }
+
+    /**
+     * MGR-06: the committee's changes (or those it would make at kick-off with the sheet as it stands now) for
+     * {@code club}'s side of {@code match}: [better man, favourite], nulls for none. Nothing is stored or paid.
+     */
+    public static CommitteeChange[] committeeChangesFor(Match match, Club club, boolean home, SaveGame game,
+            RandomSource root) {
+        if (match == null || club == null) {
+            return new CommitteeChange[2];
+        }
+        if ((home ? match.getHomeSheet() : match.getAwaySheet()) != null) {
+            return home ? new CommitteeChange[] { match.getHomeCommitteeChange(), match.getHomeCommitteeFavour() }
+                    : new CommitteeChange[] { match.getAwayCommitteeChange(), match.getAwayCommitteeFavour() };
+        }
+        TeamSheet pending = beforeCommittee(match, club, game, root, false);
+        return committeeChanges(match, club, home, pending, game, root, false);
     }
 
     /**
@@ -259,8 +318,7 @@ public final class TeamSheets {
         if ((home ? match.getHomeSheet() : match.getAwaySheet()) != null) {
             return home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
         }
-        TeamSheet pending = beforeCommittee(match, club, game, root, false);
-        return committeeChange(match, club, pending, game, root);
+        return committeeChangesFor(match, club, home, game, root)[0];
     }
 
     /**
@@ -330,6 +388,11 @@ public final class TeamSheets {
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
         return AiTactics.choose(game, match, club, fit, TeamSelector.form(fit, rng), rng);
+    }
+
+    /** MGR-06: {@link #matchKey} for other packages (the stand-firm stream). */
+    public static String matchKeyOf(Match match) {
+        return matchKey(match);
     }
 
     /** The match's stream key, as {@code MatchSimulator} builds it. */
@@ -480,11 +543,13 @@ public final class TeamSheets {
         Player out = squad.get(change.getOutPlayerId());
         Player in = squad.get(change.getInPlayerId());
         Position place = sheet != null ? sheet.position(change.getSlot()) : null;
-        String reasonKey = CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
+        // MGR-06: a favourite's reason names the committee's bias ("they would rather a local man than Jones")
+        String reasonKey = CommitteeSelection.isFavour(change) ? "committee_night_reason_" + change.getReason()
+                : CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
                 ? "committee_night_reason_out_of_position" : "committee_night_reason_weaker";
         return LanguageModLoader.format("committee_night_line", in != null ? nameOf(in) : "",
                 place != null ? LanguageModLoader.getValue(place.labelKey()) : "",
-                LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : ""));
+                LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : "", in != null ? nameOf(in) : ""));
     }
 
     /**
@@ -497,7 +562,8 @@ public final class TeamSheets {
         }
         boolean home = club.getId().equals(match.getHomeClubId());
         CommitteeChange change = home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
-        if (change == null) {
+        CommitteeChange favour = home ? match.getHomeCommitteeFavour() : match.getAwayCommitteeFavour();
+        if (change == null && favour == null) {
             return null;
         }
         Long opponentId = home ? match.getAwayClubId() : match.getHomeClubId();
@@ -507,7 +573,12 @@ public final class TeamSheets {
         m.setMessageType(MSG_COMMITTEE_NIGHT);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("committee_night_title", opponent != null ? opponent.getName() : ""));
-        m.setPlainTextMessage(committeeNightLine(change, club, home ? match.getHomeSheet() : match.getAwaySheet()));
+        TeamSheet played = home ? match.getHomeSheet() : match.getAwaySheet();
+        StringBuilder text = new StringBuilder(committeeNightLine(change, club, played));
+        if (favour != null) { // MGR-06: one why line per change
+            text.append(text.length() > 0 ? " " : "").append(committeeNightLine(favour, club, played));
+        }
+        m.setPlainTextMessage(text.toString());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
