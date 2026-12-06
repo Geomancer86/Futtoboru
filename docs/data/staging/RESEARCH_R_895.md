@@ -16,3 +16,13 @@ Every page was read through the fetch tool's summary (a small model), so a score
 
 ## Left over
 Peru 1967-1970 (es Wikipedia); Chile 1968-1970 first-phase and 1968 Promocional/Serie stages.
+
+## Fold (R-895, 2026-12-06)
+- `incoming/R-895/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1966/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1967/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1970/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
