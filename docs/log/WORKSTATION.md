@@ -1655,3 +1655,4 @@
 
 - 2026-12-05 · DONE · ES-LEVERS · merged (23 fragments x sp_sp/sp_la/en_us) · CLAIM · ES-OLD (~30 older fragments, ~400 keys)
 - 2026-12-05 · NOTE · ARG-PLAY-4 researched (producer asked): Argentine football money was always pesos m$n, never a hard currency, until modern dollar-indexed contracts; recommendation pesos m$n + gold-premium era fact; R-ARG-GOLD posted
+- 2026-12-05 · DONE · DEPTH-PRESS · merged 1795137c (reporter letters, stance consequences, monthly tabled motions; AI too; watch Jenkins goldens/soak: AI clubs now get motions + stance nudges; follow-ups: desk/delegation for both letters, drink-ban benefit, friendly abroad as real fixture, open motion on committee screen)
