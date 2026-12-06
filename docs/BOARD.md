@@ -17,11 +17,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
+| NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | NAT-01 | internationals/*.json (four files) + loader + schema test; home_championship.json still read | Sonnet | none; NATIONAL_SIDES §6-7 (then NAT-02, NAT-03) |
 | 2 | ECO-16 | Bank Rate continued 1892-1971 (placeholder) + per-country overdraft rates (Argentina its own series) | Sonnet | ECO-02; ECONOMY_1965 |
 | 3 | CONT-01+03 | continental schema + loader (european-cup history only); confederations as bodies (organiser resolves) | Sonnet | GBH-02, W65-03; CONTINENTAL_CUPS (then CONT-07 fixture tag) |
 | 4 | TRF-18 | market words + stars: eligibility, willingness, converted fee (original on hover); layout test 960x540 | Sonnet | TRF-11; TRANSFERS_ABROAD |
