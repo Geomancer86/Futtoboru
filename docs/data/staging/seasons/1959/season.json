@@ -16,7 +16,8 @@
     "paraguay",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -243,6 +244,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1959",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1959",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1959"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1959, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -463,6 +489,39 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-888: champion Deportivo Espanol, runner-up Deportivo Portugues (Anexo: Historial de la Primera Division de Venezuela; Third place Danubio (club not staged). No score printed). Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1959",
+      "competition": "guayaquil-professional-championship",
+      "name": "1959 Campeonato de Futbol del Guayas",
+      "participants": [
+        "patria-guayaquil",
+        "everest-guayaquil",
+        "emelec",
+        "liga-deportiva-estudiantil-guayaquil",
+        "barcelona-sc",
+        "panama-sporting-guayaquil",
+        "9-de-octubre-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1959"
+      ],
+      "notes": "R-891: 7 clubs (Panama and LDU in), first stage 14 fechas (42 rows), cuadrangular (6 matches in the playoff csv). Patria champions (second title) on tie-break over Everest (both 23 points), no relegation. Printed table equals the rows for 6 of 7 clubs; Emelec differs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1959",
+      "competition": "ecuadorian-national-championship",
+      "name": "1959 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "aucas",
+        "espana-quito",
+        "everest-guayaquil",
+        "patria-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1959"
+      ],
+      "notes": "R-891: edition cancelled for the second consecutive time (\"Desierto\"); the page lists the four qualifiers (AFNA: Aucas champion, Espana runner-up; Guayas: Patria champion, Everest runner-up) but no match or table. No results staged."
     }
   ]
 }

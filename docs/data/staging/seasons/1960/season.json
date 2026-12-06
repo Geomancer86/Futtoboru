@@ -16,7 +16,8 @@
     "paraguay",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -243,6 +244,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960",
+          "notes": "Guayas start not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "11-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960",
+          "notes": "Last national championship fecha printed 1960-11-27. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -461,6 +487,44 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-888: champion Deportivo Portugues, runner-up Deportivo Espanol (Anexo: Historial de la Primera Division de Venezuela; Third place Deportivo Italia. No score printed). Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1960",
+      "competition": "guayaquil-professional-championship",
+      "name": "1960 Campeonato de Futbol del Guayas",
+      "participants": [
+        "emelec",
+        "barcelona-sc",
+        "everest-guayaquil",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "panama-sporting-guayaquil",
+        "liga-deportiva-estudiantil-guayaquil",
+        "aduana-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+      ],
+      "notes": "R-891: 8 clubs (Aduana in), first stage 14 fechas; 55 rows staged: the Fecha 1 line \"Autoridad Portiaria 0-1 Everest\" prints a name that is not one of the 8 clubs and is not staged (no side credited), cuadrangular (6 matches in the playoff csv). Everest champions (first professional title) over Emelec on the accumulated table, Aduana relegated; Everest, Emelec, Barcelona, Patria qualified for the national championship. Printed table disagrees with the rows for 4 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1960",
+      "competition": "ecuadorian-national-championship",
+      "name": "1960 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "barcelona-sc",
+        "deportivo-quito",
+        "emelec",
+        "espana-quito",
+        "everest-guayaquil",
+        "ldu-quito",
+        "macara",
+        "patria-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960"
+      ],
+      "notes": "R-891: second national championship, 16 Oct to 27 Nov 1960: 8 clubs, single round-robin of 8 fechas of 4 (dated; 31 rows staged: fecha 5 prints Macara on two lines (Macara 1-2 Patria and Dep.Quito 1-2 Macara) and no Emelec match, the Dep.Quito line is not staged, see exception). Barcelona champions (first title, Copa de Campeones 1961), Emelec runners-up. Printed table disagrees with the rows for 4 clubs (exception filed)."
     }
   ]
 }

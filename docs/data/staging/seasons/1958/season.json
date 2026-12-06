@@ -16,7 +16,8 @@
     "paraguay",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -244,6 +245,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -460,6 +486,39 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-888: champion Deportivo Portugues, runner-up Deportivo Espanol (Anexo: Historial de la Primera Division de Venezuela; Third place Estudiantes (club not staged). No score printed). Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1958",
+      "competition": "guayaquil-professional-championship",
+      "name": "1958 Campeonato de Futbol del Guayas",
+      "participants": [
+        "patria-guayaquil",
+        "emelec",
+        "valdez-sporting-club",
+        "everest-guayaquil",
+        "liga-deportiva-estudiantil-guayaquil",
+        "9-de-octubre-guayaquil",
+        "barcelona-sc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958"
+      ],
+      "notes": "R-891: 7 clubs (LDU debuts), first stage 14 fechas (42 rows; Barcelona 0-10 9 de Octubre printed as such twice), cuadrangular (6 matches in the playoff csv). Patria champions (first professional title), Emelec runners-up. Barcelona last; the page says relegated in the intro but no relegation rule in the format section. Printed table disagrees with the rows for 3 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1958",
+      "competition": "ecuadorian-national-championship",
+      "name": "1958 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "emelec",
+        "patria-guayaquil",
+        "ldu-quito",
+        "espana-quito"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1958"
+      ],
+      "notes": "R-891: edition cancelled (\"Desierto\"); the page lists the four qualifiers (Guayas: Patria champion, Emelec runner-up; AFNA: LDU Quito champion, Espana runner-up) but no match or table. No results staged."
     }
   ]
 }

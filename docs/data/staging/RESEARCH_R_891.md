@@ -36,3 +36,8 @@ Existing ids: barcelona-sc, emelec, patria-guayaquil, valdez-sporting-club, ever
 
 ## Left
 Nothing for 1956-1960 Ecuador. Not staged by choice: the cumulative cuadrangular tables, the Fecha 1 1960 Autoridad Portiaria line, the Fecha 5 1960 Dep.Quito 1-2 Macara line (national). Seasons 1956-1960 gain country ecuador (calendar bounds from the printed dates where given, else placeholder); every existing edition, country and calendar kept.
+
+## Fold (R-891, 2026-12-06)
+- `incoming/R-891/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
