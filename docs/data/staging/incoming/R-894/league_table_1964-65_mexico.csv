@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1964-65,1,cd-guadalajara,30,15,10,5,47,29,40,champion (printed),SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,2,cd-oro-guadalajara,30,16,6,8,60,40,38,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,3,monterrey-mexico-1956,30,17,3,10,45,27,37,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,4,club-america-mexico-city,30,10,14,6,36,23,34,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,5,atlante-mexico-city,30,10,13,7,28,25,33,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,6,pumas-unam,30,11,9,10,39,39,31,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,7,club-leon,30,12,6,12,37,35,30,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,8,cruz-azul,30,10,9,11,45,42,29,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,9,atlas-guadalajara,30,10,9,11,37,45,29,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,10,cd-veracruz,30,10,8,12,41,44,28,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,11,deportivo-toluca,30,8,11,11,31,34,27,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,12,necaxa-mexico-city,30,9,9,12,34,43,27,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,13,atletico-morelia,30,10,6,14,44,52,26,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,14,club-atletico-zacatepec,30,8,10,12,29,37,26,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,15,deportivo-irapuato,30,7,9,14,29,46,23,,SRC:https://www.rsssf.org/tablesm/mex65.html
+1964-65,16,nacional-guadalajara,30,6,10,14,29,50,22,relegated (printed),SRC:https://www.rsssf.org/tablesm/mex65.html

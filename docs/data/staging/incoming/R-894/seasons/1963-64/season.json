@@ -1,0 +1,39 @@
+{
+  "id": "1963-64",
+  "name": "1963-64 Season",
+  "description": "Staged pack for the 1963-64 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1963-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex64.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1963-64",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1963-64 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "club-america-mexico-city",
+        "monterrey-mexico-1956",
+        "deportivo-irapuato",
+        "club-atletico-zacatepec",
+        "necaxa-mexico-city",
+        "pumas-unam",
+        "cd-oro-guadalajara",
+        "club-leon",
+        "atlas-guadalajara",
+        "deportivo-toluca",
+        "atletico-morelia",
+        "atlante-mexico-city",
+        "nacional-guadalajara"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex64.html"
+      ],
+      "notes": "R-894: Liga Mayor 1963-64: 14 clubs, 26 rounds, 182 matches staged (27 Jun 1963 to 7 Jan 1964); table equals the rows for every club and the es Wikipedia table. Guadalajara champions (printed). Nacional (14th, 12 points) played the promotion tournament (Nacional, Veracruz, Ciudad Madero, Poza Rica; 6 matches and a second-place playoff staged in the _playoff file) and remained at first level; Cruz Azul (second-level champions) and Veracruz promoted (printed). Three matches postponed by storm are staged once on the day played (Monterrey v Oro, Monterrey v Nacional, Atlas v Leon)."
+    }
+  ]
+}
