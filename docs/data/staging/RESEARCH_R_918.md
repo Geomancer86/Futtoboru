@@ -18,3 +18,7 @@ Sources: es Wikipedia `Campeonato_colombiano_1974`, `Campeonato_colombiano_1975`
 
 ## Not done
 - Colombia 1975 Apertura table mismatch and 1974 Apertura matches that still differ (exceptions); Finalizacion Grupo/Intergrupos labels; Ecuador 1976 promotion/Serie B.
+
+## Fold (R-918, 2026-12-06)
+- `incoming/R-918/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

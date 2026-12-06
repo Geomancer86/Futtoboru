@@ -6293,5 +6293,22 @@
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1976.htm"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1975",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "junior-barranquilla",
+      "deportivo-cali",
+      "atletico-bucaramanga",
+      "america-de-cali",
+      "once-caldas",
+      "deportes-tolima"
+    ],
+    "reason": "Finalizacion fecha lists (21 fechas, 147 matches, re-read once for the clubs below, identical) reproduce 8 of 14 printed group-table rows; the other six differ only in goals: junior-barranquilla computed 6-10-5 GF 27 GA 25, printed 6-10-5 GF 27 GA 26; deportivo-cali computed 7-7-7 GF 33 GA 33, printed 7-7-7 GF 35 GA 33; atletico-bucaramanga computed 10-6-5 GF 34 GA 22, printed 10-6-5 GF 34 GA 21; america-de-cali computed 10-5-6 GF 30 GA 25, printed 10-5-6 GF 30 GA 27; once-caldas computed 5-5-11 GF 18 GA 33, printed 5-5-11 GF 17 GA 33; deportes-tolima computed 3-7-11 GF 21 GA 29, printed 3-7-11 GF 22 GA 29. No score changed to fit the tables.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1975"
+    ]
   }
 ]

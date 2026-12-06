@@ -11,7 +11,8 @@
     "peru",
     "uruguay",
     "chile",
-    "brazil"
+    "brazil",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -110,6 +111,32 @@
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1976.htm",
           "http://www.rsssfbrasil.com/tablessz/sp1976.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua76.html",
+          "notes": "No match date printed (RSSSF and es Wikipedia list rounds without dates; only 27 de noviembre is mentioned for one Cuadrangular match). placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua76.html",
+          "notes": "No close date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablese/ecua76.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -251,6 +278,30 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1976"
       ],
       "notes": "R-917: 18 clubs, 219 rows (22 Feb to 28 Aug 1976): 1st turno (three groups of six, every club plays every other once, 153) and 2nd turno (the top four of each group, single round robin, 66; Guarani had 1 bonus point for winning the 1st turno). All four printed stage tables equal the rows (Guarani 13 printed = 12 earned + 1). RSSSF prints no combined table; the staged table is the sum of the printed stage tables (order ours). Palmeiras champions (2nd turno winner; 18 Aug 1976 1-0 v XV de Piracicaba clinched it); no final, no relegation. pt Wikipedia prints the same tables except Juventus GF 21 GA 21 (RSSSF and rows 12-23)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1976",
+      "competition": "ecuadorian-national-championship",
+      "name": "1976 Ecuadorian Serie A",
+      "participants": [
+        "el-nacional-quito",
+        "emelec",
+        "deportivo-cuenca",
+        "ldu-quito",
+        "aucas",
+        "barcelona-sc",
+        "cd-universidad-catolica-ecuador",
+        "audaz-octubrino",
+        "carmen-mora-ecuador",
+        "deportivo-quito",
+        "america-de-quito",
+        "9-de-octubre-guayaquil"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/ecua76.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+      ],
+      "notes": "R-918: first stage (10 clubs, 90 matches), second stage (10 clubs, 90 matches), Cuadrangular final (4 clubs, 12 matches) and a two-leg runners-up decider (Dep. Cuenca 2-0 and Emelec 0-0, Cuenca runners-up), all from RSSSF round lists (es Wikipedia prints the fecha blocks empty; stage tables agree with RSSSF); 194 matches. No dates printed. El Nacional champions (14 points with bonus 6). Table = sum of the three printed stage tables, points as printed (the Cuadrangular Pts include bonus points). The two sources differ on which clubs were relegated, so no relegation is staged."
     }
   ]
 }
