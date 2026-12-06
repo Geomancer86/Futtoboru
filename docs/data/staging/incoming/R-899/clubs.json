@@ -1,0 +1,12 @@
+[
+  {
+    "id": "paulista-futebol-clube-1969",
+    "name": "Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+    ],
+    "notes": "R-899: printed \"Paulista\" without a city in the 1969 Campeonato Paulista (last of the Group B table, 18 points). Not merged with paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone; no founding date or ground printed."
+  }
+]
