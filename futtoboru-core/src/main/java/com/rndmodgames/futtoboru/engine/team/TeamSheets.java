@@ -179,6 +179,8 @@ public final class TeamSheets {
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
         CommitteeChange change = committeeChange(match, club, frozen, game, root);
         CommitteeNight.apply(frozen, change);
+        // SUB-01: the bench the era names (rules.substitutesNamed; none before 1965), frozen with the eleven
+        Bench.freeze(frozen, match, club, game);
         // MATCH-05: under the 1891 laws the sheet names its penalty man: the one chosen when he plays, else the best
         // by attributes (every club by the same rule, D31); nothing is named before the laws have the kick
         LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime()
