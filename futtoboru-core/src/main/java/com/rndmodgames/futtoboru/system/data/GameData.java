@@ -514,6 +514,8 @@ public class GameData {
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
                 "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar",
                 "countryCalendars", "list:calendar",
+                // W65-11 (WORLD_1965 Q8): the world pack decides each country's tier (country id -> T1..T4)
+                "countryTiers", "countrytiers",
                 // START-89b: men released at the start season's retained lists, free on day one
                 "freeAgents", "refs:person",
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
@@ -2282,6 +2284,21 @@ public class GameData {
                     if (!x.isLong() || x.asLong() < FAN_TIER_MIN || x.asLong() > FAN_TIER_MAX) {
                         report.error(where + "." + x.name,
                                 "tier must be a whole number " + FAN_TIER_MIN + "-" + FAN_TIER_MAX);
+                    }
+                }
+            } else if (type.equals("countrytiers")) {
+                // W65-11 (WORLD_1965 Q8): an object country id -> T1..T4; the keys are checked against the countries
+                if (!v.isObject()) {
+                    expect(false, v, where, "an object of country id -> tier");
+                    break;
+                }
+                int i = 0;
+                for (JsonValue x = v.child; x != null; x = x.next, i++) {
+                    if (!x.isString() || !x.asString().matches("T[1-4]")) {
+                        report.error(where + "." + x.name, "tier must be T1, T2, T3 or T4");
+                    }
+                    if (rec != null) {
+                        rec.refs.add(new DataRecord.Ref(field, "country", x.name, i, where + "." + x.name));
                     }
                 }
             } else if (type.equals("seasontexts")) {

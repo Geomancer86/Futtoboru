@@ -18,6 +18,25 @@
     "venezuela",
     "ecuador"
   ],
+  "countryTiers": {
+    "argentina": "T1",
+    "sweden": "T3",
+    "norway": "T3",
+    "denmark": "T3",
+    "finland": "T3",
+    "iceland": "T3",
+    "soviet-union": "T3",
+    "hungary": "T3",
+    "brazil": "T3",
+    "uruguay": "T3",
+    "chile": "T3",
+    "paraguay": "T3",
+    "peru": "T3",
+    "colombia": "T3",
+    "ecuador": "T3",
+    "bolivia": "T3",
+    "venezuela": "T3"
+  },
   "countryCalendars": [
     {
       "country": "uruguay",

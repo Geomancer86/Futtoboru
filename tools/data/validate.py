@@ -441,6 +441,8 @@ SPECS = {
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
                "countryCalendars": ("list:calendar", False),
+               # W65-11 (WORLD_1965 Q8): the world pack decides each country's tier (country id -> T1..T4)
+               "countryTiers": ("countrytiers", False),
                # START-89b: men free on the start day (released at the retained lists)
                "freeAgents": ("refs:person", False),
                # GATE-SCOPE2: a season shipped as history only (no start, no play); data only, the game ignores it
@@ -1781,6 +1783,13 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
             refs.append((typ[6:], k, f"{where}.{k}"))
             if not is_int(x) or not FAN_TIER_MIN <= x <= FAN_TIER_MAX:
                 rep.error(f"{where}.{k}", f"tier must be a whole number {FAN_TIER_MIN}-{FAN_TIER_MAX}")
+    elif typ == "countrytiers":
+        if not isinstance(v, dict):
+            return bad("an object of country id -> tier")
+        for k, x in v.items():
+            refs.append(("country", k, f"{where}.{k}"))
+            if x not in ("T1", "T2", "T3", "T4"):
+                rep.error(f"{where}.{k}", "tier must be T1, T2, T3 or T4")
     elif typ == "seasontexts":
         if not isinstance(v, dict):
             return bad("an object of season id -> text")
