@@ -821,16 +821,23 @@ public class ContractManager {
                     c.clearRetainedList(); // a manager who left the club: his marks no longer count
                 }
             }
+            // MGR-05: where the top post holds the retained list, the committee does not settle it: his list stands
+            boolean ownList = managed && com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(g, club,
+                    com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
             // RET-02e: the men the secretary left undecided are the committee's to settle (named so in the summary)
             Set<PlayerContract> byCommittee = Collections.newSetFromMap(new IdentityHashMap<>());
             for (PlayerContract c : ending) {
-                if (c.getRetain() == null) {
+                if (c.getRetain() == null && !ownList) {
                     byCommittee.add(c);
                 }
             }
             // RET-02g: the advice on the list as the secretary left it, for the committee's memory (no draws)
             List<RetainedAdvice.Advice> advice = null;
-            if (managed) {
+            if (managed && ownList) {
+                // MGR-05: no committee vote; the men he left undecided follow his own trainer's advice
+                advice = RetainedAdvice.forClub(g, random(), club, season, day);
+                FollowAdvice.apply(advice, true, bandOf(club, next), day);
+            } else if (managed) {
                 advice = RetainedAdvice.forClub(g, random(), club, season, day);
                 committeeDecides(club, ending, season, day);
             } else {
