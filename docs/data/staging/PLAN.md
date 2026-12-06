@@ -893,3 +893,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RP-07b | 1965 era: Scotland 1965-66 squads, the 11 Div One clubs RP-07 did not reach (List of X F.C. players membership, RP-04b method) | running | `ws/R-RP-07b` 2026-12-06 |
 | RP-19a | 1965 era (T2): Italy Serie A + Spain Primera 1965-66 tables + results | running | `ws/R-RP-19a` 2026-12-06 |
 | RP-10 | 1965 era: Argentina Primera B 1965 + 1966 clubs, tables, results | running | `ws/R-RP-10` 2026-12-06 |
+| RP-19b | 1965 era (T2): France D1 + D2 1965-66 tables/results + D2 club pool (W65-09 swap) | todo (next; dev loop 6 Dec) | |
+| RP-19c | 1965 era (T2): Netherlands Eredivisie + Eerste Divisie, Portugal I + II Divisao 1965-66 tables/results + second-tier club pools (W65-09) | todo (after RP-19b) | |
+| POOL-LATAM | 1965-66 second-tier club pools for LATAM AI leagues (Uruguay, Chile, Peru, Colombia, Paraguay, Ecuador, Bolivia, Venezuela; not Brazil: no national league), W65-09 | todo (after RP-19c) | |
+| POOL-FRG | West Germany Regionalliga 1965-66 (5 regions + promotion round) | waits: needs a regional-pool card (dev loop) | |
