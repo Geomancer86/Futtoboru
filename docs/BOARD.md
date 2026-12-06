@@ -9,10 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ER65-02 (D73, ERA_RULES): new era parameters 1946-66 | WORKSTATION | `ws/ER65-02` | 2026-12-06 |
 | ECO-02 (D73, ECONOMY_1965): exchange_rates.json + FxRates | WORKSTATION | `ws/ECO-02` | 2026-12-06 |
 | C2-03 (D73, COMPETITIONS_V2): England pyramid data 1888-1939 | WORKSTATION | `ws/C2-03` | 2026-12-06 |
 | TRF-04 (D73, TRANSFERS_ABROAD): multi-season engagements | WORKSTATION | `ws/TRF-04` | 2026-12-06 |
-| ER65-01b (D73): goal-nets scope + remaining unscoped era reads | WORKSTATION | `ws/ER65-01b` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
