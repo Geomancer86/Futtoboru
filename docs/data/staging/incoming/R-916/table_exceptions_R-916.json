@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1975-76",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "cd-laguna-torreon",
+      "union-de-curtidores"
+    ],
+    "reason": "The 38 round lines of each club (re-read once, every line the same) compute Laguna GA 47 and Union de Curtidores GF 53; the printed Group 4 row of Laguna is GA 46 and the printed Group 2 row of U. de Curtidores GF 52 (W/D/L and points equal). The one match both share, round 16 Union de Curtidores 3-5 Laguna, prints scorers matching 3 and 5 goals, so the one-goal difference sits in the printed tables or in another line; no row changed. The staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex76.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "aviacion-santiago",
+      "ovalle-chile"
+    ],
+    "reason": "The 34 round lines of each club (re-read once, every line the same) compute Aviacion GF 45 and Ovalle GA 51; the printed table rows are Aviacion GF 46 and Ovalle GA 52 (the one shared line pair is round 15 Ovalle 2-2 Aviacion and round 32 Aviacion 0-3 Ovalle). No row changed; the staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "green-cross-temuco"
+    ],
+    "reason": "The 34 round lines (re-read once) compute Green Cross 9 won, 12 drawn, 13 lost (46-62, 30 points); the printed row is 10-10-14 with the same goals and points. Row kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "ovalle-chile",
+      "santiago-morning"
+    ],
+    "reason": "The 34 lines of each club (re-read once) compute Ovalle 9-9-16 (42-51, 27) and Santiago Morning 6-15-13 (37-50, 27); the printed rows are Ovalle 6-15-13 (42-52) and Santiago Morning 9-9-16 (37-50): the W/D/L of the two clubs are swapped in the printed table (Ovalle's goals against differ by one, see the Aviacion entry). Rows kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  }
+]
