@@ -1,0 +1,35 @@
+[
+  {
+    "id": "atletico-riobamba-ecuador",
+    "name": "Atletico Riobamba",
+    "fullName": "Atletico Riobamba",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ],
+    "notes": "R-915: printed \"Atlet. Riobamba\" in the 1973 Serie A (first stage and Cuadrangular del No Descenso, relegated). Riobamba given as the city in the RSSSF table; not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "guayaquil-sport-ecuador",
+    "name": "Guayaquil Sport",
+    "fullName": "Guayaquil Sport",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ],
+    "notes": "R-915: printed \"Guayaquil Sport\" in the 1973 Serie A (first stage and Cuadrangular del No Descenso, relegated). Not merged with guayaquil-sc-guayaquil (the 1920s amateur \"Guayaquil SC\") on the name; no founding date or ground printed."
+  },
+  {
+    "id": "carmen-mora-ecuador",
+    "name": "Carmen Mora",
+    "fullName": "Carmen Mora",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1975"
+    ],
+    "notes": "R-915: printed \"Carmen Mora\" in the 1975 Serie A first stage (12th, relegated after the first stage). No city, founding date or ground printed in the extract."
+  }
+]
