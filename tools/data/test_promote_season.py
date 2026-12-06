@@ -2,6 +2,8 @@
 import hashlib
 import json
 import sys
+
+import pytest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -293,3 +295,31 @@ def test_default_squad_target_is_11_and_the_pack_manifest_is_the_source(tmp_path
     assert pseason._pack_squad_target(root, "1893") == 16 and pseason._pack_squad_target(root, "1888-89") == 11
     shipped = json.loads((validate.DEFAULT_ROOT / "season-1893" / "pack.json").read_text(encoding="utf-8"))
     assert gen_fill.squad_target(shipped) == 16
+
+
+def _fillers(people: dict, ids) -> list:
+    return [pid for pid in ids if people.get(pid, {}).get("generated")
+            and str(people[pid].get("notes", "")).startswith(("Generated filler for ", "Generated man for "))]
+
+
+@pytest.mark.parametrize("season", ["1893", "1889-90"])
+def test_re_promoting_a_shipped_season_keeps_its_filler_ids(tmp_path, season):
+    """FIX-FILLER-IDS: staging holds only the season's real men; a fresh promotion reuses the shipped pack's fillers
+    (same ids, same records) instead of minting new -g<n> men, so ids.json does not churn and saves still find them."""
+    shipped_dir = validate.DEFAULT_ROOT / f"season-{season}"
+    shipped_people = {p["id"]: p for p in json.loads((shipped_dir / "people.json").read_text(encoding="utf-8"))}
+    shipped_sq = json.loads((shipped_dir / "seasons" / season / "squads.json").read_text(encoding="utf-8"))
+    shipped = {sq["club"]: _fillers(shipped_people, sq["players"]) for sq in shipped_sq}
+    assert sum(map(len, shipped.values())) > 0
+    out = tmp_path / "out"
+    res = pseason.promote_season(season, pseason.DEFAULT_STAGING, validate.DEFAULT_ROOT, out)
+    assert res.blockers == []
+    people = {p["id"]: p for p in json.loads((out / "core" / "people.json").read_text(encoding="utf-8"))}
+    promoted = {sq["club"]: sq["players"] for sq in
+                json.loads((out / "core" / "seasons" / season / "squads.json").read_text(encoding="utf-8"))}
+    for club, ids in shipped.items():
+        got = _fillers(people, promoted.get(club, []))  # the shipped fillers, slot by slot; no new id while one is left
+        assert got == ids[:len(got)], f"{club}: filler ids changed"
+        if season == "1893":  # pack squadTarget 16 = what promote tops up to: every shipped filler comes back
+            assert got == ids, f"{club}: filler ids changed"
+        assert all(people[pid] == shipped_people[pid] for pid in got)
