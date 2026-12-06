@@ -21,3 +21,7 @@ Sources read (free, one at a time): en Wikipedia "1891-92 Irish League" (table, 
 ## 6. Squads with no loaded club record
 - All eight (broxburn-shamrock, clyde, falkirk, kilmarnock, llanberis, montrose, mossend-swifts, old-etonians) already have a sourced record in staging `clubs.json` (founded, country; grounds exist for clyde, falkirk, kilmarnock, montrose, mossend-swifts; none printed for the period for broxburn-shamrock, llanberis, old-etonians). So no new clubs.json in this batch, nothing duplicated.
 - What is missing is only a record in a loaded pack folder: clyde is in `season-1892-93`, falkirk in `season-1905-06`, kilmarnock in `season-1898-99`; broxburn-shamrock, llanberis, montrose, mossend-swifts and old-etonians are in no pack folder. There is no `season-1891-92` pack folder on this branch (PACK-91 builds it), so the PACK-91 promotion must carry these eight records from staging. No squad should be dropped: every one is a sourced partial squad ("not a full squad").
+
+## Fold (R-860, 2026-12-05)
+- `incoming/R-860/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
