@@ -741,6 +741,12 @@ SPECS = {
                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in the money of that day (PriceIndex
     # interpolates between records and rebases across redenominations with the Currencies ratio)
+    # TRF-16 (D73): a dated real move made by an AI buyer in Historical (person and club ids are data ids, not refs)
+    "transfer_anchor": {"id": ("str", True), "date": ("date", True), "dateCertainty": ("str", False),
+                        "person": ("str", True), "from": ("str", True), "to": ("str", True), "fee": ("num", False),
+                        "currency": ("ref:currency", False), "feeText": ("str", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
     "price_index": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
                     "date": ("date", True), "index": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
@@ -1105,6 +1111,7 @@ PACK_FILES = {
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),
+    "transfers/anchors.json": ("transfer_anchor", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
     "price_index.json": ("price_index", None),
@@ -2292,6 +2299,29 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
+def check_transfer_anchors(data, where: str, rep: Report):
+    """TRF-16: ids once; a source or `placeholder`; a man moves between two different clubs; a fee comes with its
+    currency and the text as printed (and none without a fee); the same man is not moved twice on one day."""
+    seen, days = set(), set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"anchor `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("from") is not None and r.get("from") == r.get("to"):
+            rep.error(w, "a move is between two different clubs")
+        if (r.get("fee") is not None) != (r.get("currency") is not None):
+            rep.error(w, "`fee` and `currency` come together")
+        if r.get("fee") is not None and not r.get("feeText"):
+            rep.error(w, "a fee carries `feeText`, the figure as printed in the source")
+        if is_num(r.get("fee")) and r["fee"] <= 0:
+            rep.error(f"{w}.fee", "must be above 0")
+        key = (r.get("person"), r.get("date"))
+        if key in days:
+            rep.error(w, f"{r.get('person')} moves twice on {r.get('date')}")
+        days.add(key)
+
+
 def check_league_distributions(data, where: str, rep: Report):
     """ECO-13: ids once; kind `pools` (1959 on) or `tv` (1964 on); one record per body, kind and season; a total above
     zero; members above zero when given; a source or `placeholder`."""
@@ -2794,6 +2824,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
+               "transfers/anchors.json": check_transfer_anchors,
                "finances/league_distributions.json": check_league_distributions,
                "finances/admission.json": check_admission,
                "finances/gate_shares.json": check_gate_shares,
