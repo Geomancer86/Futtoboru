@@ -1,0 +1,70 @@
+{
+  "id": "1977",
+  "name": "1977 Season",
+  "description": "Staged pack for the 1977 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1977-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile77.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile77.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile77.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile77.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1977",
+      "competition": "chilean-primera-division",
+      "name": "1977 Chilean Primera Division",
+      "participants": [
+        "union-espanola",
+        "everton-vina-del-mar",
+        "palestino",
+        "colo-colo",
+        "universidad-de-chile",
+        "club-de-deportes-lota-schwager",
+        "deportes-concepcion",
+        "aviacion-santiago",
+        "audax-italiano",
+        "cd-ohiggins",
+        "huachipato-talcahuano",
+        "green-cross-temuco",
+        "club-de-deportes-nublense",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "ovalle-chile",
+        "santiago-morning",
+        "cd-antofagasta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile77.html"
+      ],
+      "notes": "R-916: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no dates printed (round in each row note). Union Espanola champions (51 points). The printed table equals the rows for 14 clubs; Aviacion (goals for 45 computed, 46 printed), Green Cross (W/D/L) and Ovalle with Santiago Morning (the printed W/D/L of the two are swapped between them) differ: exception filed, rows re-read once. Ovalle and Santiago Morning level on 27: relegation play-off Santiago Morning 1-0 Ovalle. Liguilla Pre-Libertadores (Everton, Palestino, Colo Colo, Universidad de Chile; Palestino winners) and the promotion/relegation Liguilla (Santiago Wanderers, Santiago Morning, Malleco Unido, Cobreloa; Cobreloa promoted, Santiago Wanderers relegated, Santiago Morning stay) are in the playoff file. Relegated as printed: Santiago Wanderers, Ovalle, Antofagasta; promoted as printed: Coquimbo Unido, Rangers, Cobreloa. The Second Division and Copa Chile are not staged."
+    }
+  ]
+}
