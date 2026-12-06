@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "sport-club-corinthians-paulista",
+      "sao-paulo-futebol-clube",
+      "portuguesa-sao-paulo",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "associacao-ferroviaria-de-esportes",
+      "guarani-campinas",
+      "associacao-esportiva-guaratingueta",
+      "esporte-clube-noroeste",
+      "xv-de-novembro-piracicaba",
+      "associacao-prudentina-de-esportes-atleticos",
+      "ec-taubate"
+    ],
+    "reason": "RSSSF sp1962 (read through the fetch tool, twice) prints a final table that does not equal its own 240 match rows for these 12 clubs (e.g. Santos printed 24-5-1, 105-28, 54 points; the rows give 23-5-2, 102-31, 51). pt Wikipedia prints a second, different table (Santos 23-5-2 102-31 51, matching the rows; Sao Paulo 19-5-6 66-36 43, matching the rows; but Corinthians, Portuguesa, Ferroviaria, Guarani, XV de Piracicaba, Prudentina, Esportiva, Taubate, Noroeste, Botafogo still differ from the rows). The league_table file keeps the RSSSF table as printed; neither table is chosen. Every row was read twice for the clubs in doubt (Botafogo, Taubate, Prudentina, Esportiva, XV) and agreed; the cause is not found (a misread row in the summary is possible).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1962.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1962"
+    ]
+  }
+]
