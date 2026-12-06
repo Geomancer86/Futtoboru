@@ -414,6 +414,19 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
       ],
       "notes": "R-902: 13 clubs, first stage of 24 rounds, then Grupo 1 (top six, title) and Grupo 2 (seven, relegation) with first-stage points carried. The page prints results only as grids with no dates or rounds (home = row); the grids were read once through the fetch tool and about 9 of 13 clubs disagreed with the printed first-stage table, a second full read was declined by the tool, so no grid match is staged. The staged table is the page's two final group tables as printed (1-6, 7-13); the page prints identical Patria and 9 de Octubre lines (36 9 13 14 41 54) with 28 and 31 points. Barcelona champions (4th title), Emelec runners-up. Promotion playoff (Aucas v Politecnico, 22 and 27 January 1971, 1-2 and 1-1) in the playoff csv: Politecnico promoted, Aucas relegated. Points 2-1-0."
+    },
+    {
+      "id": "bolivian-national-championship-1970",
+      "competition": "bolivian-national-championship",
+      "name": "1970 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "chaco-petrolero",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Chaco Petrolero, runner-up The Strongest (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
     }
   ]
 }

@@ -13,7 +13,8 @@
     "peru",
     "uruguay",
     "colombia",
-    "ecuador"
+    "ecuador",
+    "bolivia"
   ],
   "countryCalendars": [
     {
@@ -166,6 +167,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1972, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -341,6 +367,32 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972"
       ],
       "notes": "R-908: Primera etapa (8 clubs) and Segunda etapa (8 clubs; LDU Portoviejo and Deportivo Quito promoted from Serie B in mid-season, Universidad Catolica and Olmedo out), each a 14-match round robin printed as a home/away grid (the Fecha blocks print empty): 112 matches staged, home = row. Table = sum of the two printed stage tables. Primera etapa grid equals its printed table for all 8 clubs; Segunda etapa grid differs for El Nacional and LDU Quito (exception filed). Barcelona beat Emelec 1-0 in the desempate for second place; triangular final (6 matches, grid): Emelec champions (5 pts), El Nacional runners-up (4), Barcelona (3). Pichincha promotion games (Univ. Catolica v LDU Quito, dated Jan 1973) staged; the series with clubs outside the league (Aucas, Guayaquil Sport, Everest, America de Ambato, San Antonio, Atletico Riobamba) are not staged."
+    },
+    {
+      "id": "la-paz-football-association-championship-1972",
+      "competition": "la-paz-football-association-championship",
+      "name": "1972 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "litoral-la-paz",
+        "municipal-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-914: champion Litoral, runner-up Municipal (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\", three columns season/champion/runner-up). No table, participants or results printed."
+    },
+    {
+      "id": "bolivian-national-championship-1972",
+      "competition": "bolivian-national-championship",
+      "name": "1972 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "jorge-wilstermann-cochabamba",
+        "oriente-petrolero"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Wilstermann, runner-up Oriente Petrolero (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
     }
   ]
 }

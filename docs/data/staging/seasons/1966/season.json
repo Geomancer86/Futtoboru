@@ -470,6 +470,37 @@
         "https://www.rsssf.org/tablesp/para66.html"
       ],
       "notes": "R-901: 9 clubs, 18 rounds of 4 matches (72 rows), one club rests each round; dates blank (the printed date block of each round is in the row note, year not printed). Cerro Porteno champions. No relegation (suspended for the season) and no promotion (Segunda champion Resistencia lacked a ground meeting the criteria). The Torneo de Honor and the Copa Republica match on the page are not staged. Table equals rows for every club."
+    },
+    {
+      "id": "guayaquil-professional-championship-1966",
+      "competition": "guayaquil-professional-championship",
+      "name": "1966 Campeonato de Futbol del Guayas",
+      "participants": [
+        "emelec",
+        "barcelona-sc",
+        "espanol-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil",
+        "9-de-octubre-guayaquil",
+        "everest-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966"
+      ],
+      "notes": "R-914: 7 clubs, one stage of 14 fechas (42 rows). Emelec champions (15 points), Barcelona second (14). Printed table disagrees with the rows for Patria (GF 11 GA 19 DG +2 printed; rows 9 and 11; exception filed)."
+    },
+    {
+      "id": "bolivian-national-championship-1966",
+      "competition": "bolivian-national-championship",
+      "name": "1966 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "bolivar-la-paz",
+        "31-de-octubre-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Bolivar, runner-up 31 de Octubre (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
     }
   ]
 }

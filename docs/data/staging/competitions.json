@@ -704,5 +704,16 @@
       "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957"
     ],
     "notes": "R-891. First national Ecuadorian championship (es Wikipedia: \"I Campeonato de Futbol de Primera Division de Ecuador 1957\", linked to Serie A): a small round-robin of the best clubs of the Guayas (Copa de Guayaquil) and Pichincha (AFNA) regional championships, run by the Federacion Deportiva Nacional del Ecuador. Played 1957 and 1960; the 1958 and 1959 editions were cancelled (infobox \"Desierto\"). Name is a series label."
+  },
+  {
+    "id": "bolivian-national-championship",
+    "name": "Bolivian National Championship",
+    "longName": "Campeonato Nacional de Futbol (Copa Simon Bolivar, 1960-1976)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol",
+      "https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_(Bolivia)"
+    ],
+    "notes": "R-914. National championship of the departmental-association champions, played 1960-1976 (es Wikipedia \"Copa Simon Bolivar\": associations of the departmental capitals; mid-October to near year end; known as Copa Simon Bolivar in the 1970s; stopped when the Liga de Futbol Profesional Boliviano began in 1977). Staged 1966-1975 as champion and runner-up only (the page prints no tables or results)."
   }
 ]

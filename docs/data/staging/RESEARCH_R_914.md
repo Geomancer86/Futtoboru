@@ -14,3 +14,8 @@ Sources: es Wikipedia "Campeonato de Futbol del Guayas 1966/1967"; "Campeonato B
 
 Files: 2 results CSVs, 2 league tables, competitions.json (1), clubs.json (1), seasons 1966-1975 (all existing content kept), table_exceptions_R-914.json (4 records).
 Not done: Bolivian national tables/results (none printed on es Wikipedia; RSSSF bolcuphist not fetched, outside the page set); the last 246000 characters of the Campeonato Boliviano page.
+
+## Fold (R-914, 2026-12-06)
+- `incoming/R-914/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -10,7 +10,8 @@
     "chile",
     "peru",
     "uruguay",
-    "brazil"
+    "brazil",
+    "bolivia"
   ],
   "countryCalendars": [
     {
@@ -113,6 +114,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1975, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -251,6 +277,32 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1975"
       ],
       "notes": "R-913: 19 clubs, 276 rows (1 Mar to 10 Aug 1975): 1st turno (single round robin, 171), 2nd turno 1st phase (group A vs group B only, 90) and 2nd phase (six clubs, 15). The two finals (Sao Paulo 1-0 Portuguesa 14 Aug; Portuguesa 1-0 Sao Paulo 17 Aug, extra time 0-0, penalties 3-0 for Sao Paulo) are in the playoff file; Sao Paulo champions. RSSSF prints no combined table (its OVERALL CLASSIFICATION does not equal the sum of its tables, e.g. Santos 44 against 36 from the rows); the staged table is the sum of the rows of the three printed stage tables in the order of the pt Wikipedia final classification. Nine clubs differ from a printed stage-table line (exception)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1975",
+      "competition": "la-paz-football-association-championship",
+      "name": "1975 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "31-de-octubre-la-paz",
+        "always-ready-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-914: champion 31 de Octubre, runner-up Always Ready (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\", three columns season/champion/runner-up). No table, participants or results printed."
+    },
+    {
+      "id": "bolivian-national-championship-1975",
+      "competition": "bolivian-national-championship",
+      "name": "1975 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "guabira",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Guabira, runner-up Bolivar (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
     }
   ]
 }

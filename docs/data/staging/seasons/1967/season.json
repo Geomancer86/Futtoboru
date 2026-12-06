@@ -462,6 +462,37 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
       ],
       "notes": "R-902: 10 clubs (5 Costa, 5 Sierra), one stage of 18 rounds; the es Wikipedia results section is empty, so no league match is staged; the printed final table (El Nacional champions, first title, 26 points; Emelec runners-up) is staged and unchecked. Patria and Manta Sport played a relegation playoff (Manta Sport 2-1, Cuenca; in the playoff csv), Espanol relegated. Clubs of the provincial qualification tournaments (Pichincha, Guayas, Manabi, Tungurahua) are not participants here. Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1967",
+      "competition": "guayaquil-professional-championship",
+      "name": "1967 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "patria-guayaquil",
+        "espanol-guayaquil",
+        "9-de-octubre-guayaquil",
+        "ferroviarios-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1967"
+      ],
+      "notes": "R-914: 7 clubs, one stage of 14 fechas; 41 rows (the page prints Patria 3-1 9 de Octubre in both fecha 2 and fecha 9, same home side: the repeat is not staged). Barcelona champions (fifth title, 18 points), Emelec second; the page calls it the last edition of the tournament; top four to the national championship. Printed table disagrees with the rows for Patria, Espanol, 9 de Octubre and Ferroviarios (exception filed)."
+    },
+    {
+      "id": "bolivian-national-championship-1967",
+      "competition": "bolivian-national-championship",
+      "name": "1967 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "jorge-wilstermann-cochabamba",
+        "always-ready-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Wilstermann, runner-up Always Ready (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
     }
   ]
 }
