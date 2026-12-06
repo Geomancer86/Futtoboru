@@ -53,6 +53,8 @@ import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
@@ -775,33 +777,160 @@ public class NewCareerScreen implements Screen {
         shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
     }
 
+    /** LD-06: the league detail of the World step (the plan of the chosen countries' levels) */
+    private LeagueDetailPlan detailPlan;
+    private ShellChoice detailPresetChoice;
+    private Label detailPresetWhy;
+    private VisTable detailRows;
+
     /**
-     * LD-02 (D73): the league detail of the world, read-only until LD-06 adds the dial: the preset's word and why line,
-     * then the hand changes (Detail word + stars, D46) or "No changes by hand".
+     * LD-06 (D73, LEAGUE_DETAIL section 3.3): the league detail of the world: a preset dial (Historical world, Home only,
+     * Deep world, Custom) with its why line, then one row per loaded level of each chosen country (a detail picker in
+     * words + stars, D46, and a playable toggle where the detail allows it), the World size, the playable clubs and the
+     * checks in words. A hand change turns the dial to Custom.
      */
     private void buildLeagueDetailRow(Table content) {
         content.add(caption("league_detail_label")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
                 .row();
-        VisTable row = new VisTable();
-        row.setName("league-detail-row");
-        row.defaults().left();
-        Label preset = new WrapLabel(LeagueDetailWords.presetWord(choices.leagueDetail()), skin.textStyle);
-        preset.setName("league-detail-preset");
-        row.add(preset).left().row();
-        Label why = new WrapLabel(LeagueDetailWords.presetWhy(choices.leagueDetail()), skin.smallDimStyle);
-        why.setName("league-detail-why");
-        why.setWrap(true);
-        row.add(why).growX().row();
-        Label overrides = new WrapLabel(LeagueDetailWords.overridesText(choices.leagueDetailOverrides()),
-                skin.smallDimStyle);
-        overrides.setName("league-detail-overrides");
-        overrides.setWrap(true);
-        row.add(overrides).growX().padTop(UiTheme.space("xs")).row();
+        detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
+        List<String> ids = detailPlan.presetIds();
+        String[] labels = new String[ids.size()];
+        for (int i = 0; i < labels.length; i++) {
+            labels[i] = LeagueDetailWords.presetWord(ids.get(i));
+        }
+        detailPresetChoice = skin.segmented(labels, detailPlan.presetIndex(), this::pickLeagueDetailPreset);
+        detailPresetChoice.setName("league-detail-dial");
+        content.add(detailPresetChoice).left().row();
+        detailPresetWhy = new WrapLabel("", skin.smallDimStyle);
+        detailPresetWhy.setName("league-detail-why");
+        detailPresetWhy.setWrap(true);
+        shareWidth(content.add(detailPresetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        detailRows = new VisTable();
+        detailRows.setName("league-detail-row");
+        detailRows.top().left();
+        shareWidth(content.add(detailRows), UiTheme.size("newcareer.content.w")).left().padTop(UiTheme.space("xs"))
+                .row();
         Label hint = new WrapLabel(text("league_detail_hint"), skin.smallDimStyle);
         hint.setName("league-detail-hint");
         hint.setWrap(true);
-        row.add(hint).growX().padTop(UiTheme.space("xs")).row();
-        shareWidth(content.add(row), UiTheme.size("newcareer.content.w")).left().row();
+        shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        fillLeagueDetail();
+    }
+
+    /** LD-06: the level rows, totals and checks for the plan as it stands (the dial and why line follow it) */
+    private void fillLeagueDetail() {
+        if (detailRows == null || detailPlan == null) {
+            return;
+        }
+        detailPresetChoice.select(detailPlan.presetIndex());
+        String id = detailPlan.custom() ? LeagueDetailPlan.CUSTOM : choices.leagueDetail();
+        detailPresetWhy.setText(LeagueDetailWords.presetWhy(id));
+        detailRows.clearChildren();
+        detailRows.defaults().left();
+        String country = null;
+        for (LeagueDetailPlan.Row r : detailPlan.rows()) {
+            LeagueDetailPlan.Level l = r.level();
+            if (!l.country().equals(country)) {
+                country = l.country();
+                Label name = new WrapLabel(l.countryName(), skin.textStyle);
+                detailRows.add(name).colspan(3).left().padTop(UiTheme.space("xs")).row();
+            }
+            detailRows.add(levelRow(r)).colspan(3).growX().row();
+        }
+        if (detailPlan.rows().isEmpty()) {
+            detailRows.add(dimLine("league-detail-empty", text("league_detail_no_levels"))).colspan(3).growX().row();
+        }
+        detailRows.add(dimLine("league-detail-size",
+                LanguageModLoader.format("league_detail_size_line", detailPlan.worldSizeText()))).colspan(3).growX()
+                .padTop(UiTheme.space("xs")).row();
+        detailRows.add(dimLine("league-detail-clubs",
+                GameFormat.plural("league_detail_playable_clubs", detailPlan.playableClubs()))).colspan(3).growX()
+                .row();
+        List<String> problems = detailPlan.problemLines();
+        for (int i = 0; i < problems.size(); i++) {
+            Label check = new WrapLabel(problems.get(i), skin.smallAccentStyle);
+            check.setName(i == 0 ? "league-detail-check" : "league-detail-check-" + i);
+            check.setWrap(true);
+            detailRows.add(check).colspan(3).growX().minWidth(UiTheme.space("none")).row();
+        }
+    }
+
+    /** LD-06: one level: its divisions, the detail picker, the playable toggle, and the why line under them */
+    private VisTable levelRow(LeagueDetailPlan.Row r) {
+        LeagueDetailPlan.Level l = r.level();
+        String tag = l.country() + "-" + l.level();
+        VisTable row = new VisTable();
+        row.setName("detail-row-" + tag);
+        row.defaults().left();
+        Label name = new WrapLabel(LeagueDetailPlan.placeOf(l), skin.smallDimStyle);
+        name.setWrap(true);
+        row.add(name).growX().minWidth(UiTheme.space("none")).padRight(UiTheme.space("sm"));
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> detail = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        detail.setName("detail-" + tag);
+        String[] words = new String[Detail.values().length];
+        for (Detail d : Detail.values()) {
+            words[d.ordinal()] = LeagueDetailWords.detailWithStars(d);
+        }
+        detail.setItems(words);
+        detail.setSelectedIndex(r.value().detail().ordinal());
+        detail.addListener(changed(() -> pickLevelDetail(l.key(), Detail.values()[detail.getSelectedIndex()])));
+        row.add(detail).padRight(UiTheme.space("sm"));
+        final VisCheckBox playable = new VisCheckBox(text("league_detail_playable"));
+        playable.setName("playable-" + tag);
+        playable.setProgrammaticChangeEvents(false);
+        playable.setChecked(r.value().playable());
+        playable.setDisabled(!r.playableAllowed());
+        playable.addListener(changed(() -> pickLevelPlayable(l.key(), playable.isChecked())));
+        row.add(playable).row();
+        String why = text(r.value().detail().whyKey());
+        if (!r.value().playable()) {
+            why = why + ". " + text(r.playableAllowed() ? "league_detail_ai_why" : "league_detail_ai_only_why");
+        }
+        Label whyLine = new WrapLabel(why, skin.smallDimStyle);
+        whyLine.setName("detail-why-" + tag);
+        whyLine.setWrap(true);
+        row.add(whyLine).colspan(3).growX().minWidth(UiTheme.space("none")).row();
+        return row;
+    }
+
+    private Label dimLine(String name, String words) {
+        Label line = new WrapLabel(words, skin.smallDimStyle);
+        line.setName(name);
+        line.setWrap(true);
+        return line;
+    }
+
+    /** LD-06: a league-detail preset picked on the dial: its rows, no hand changes (Custom keeps the rows) */
+    void pickLeagueDetailPreset(int index) {
+        List<String> ids = detailPlan.presetIds();
+        if (index >= 0 && index < ids.size()) {
+            detailPlan.pickPreset(ids.get(index));
+        }
+        showLeagueDetail();
+    }
+
+    /** LD-06: a level's detail picked by hand: the dial turns to Custom */
+    void pickLevelDetail(String key, Detail detail) {
+        detailPlan.setDetail(key, detail);
+        showLeagueDetail();
+    }
+
+    /** LD-06: a level's playable toggle set by hand: the dial turns to Custom */
+    void pickLevelPlayable(String key, boolean playable) {
+        detailPlan.setPlayable(key, playable);
+        showLeagueDetail();
+    }
+
+    /** LD-06: the league detail as it stands (the plan the test reads) */
+    LeagueDetailPlan leagueDetailPlan() {
+        return detailPlan;
+    }
+
+    private void showLeagueDetail() {
+        fillLeagueDetail();
+        if (summary != null) {
+            fillSummary();
+        }
     }
 
     /** SET-PRESET: a preset picked on the dial sets the rows it governs (Custom keeps them) and shows its why line */
@@ -1839,6 +1968,10 @@ public class NewCareerScreen implements Screen {
     /** the cards and the summary follow the choices (no rebuild: typed text and focus stay) */
     private void refresh() {
         refreshCards();
+        if (detailRows != null && detailRows.getStage() != null) { // LD-06: a country ticked or not adds or drops its levels
+            detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
+            fillLeagueDetail();
+        }
         fillSummary();
     }
 
