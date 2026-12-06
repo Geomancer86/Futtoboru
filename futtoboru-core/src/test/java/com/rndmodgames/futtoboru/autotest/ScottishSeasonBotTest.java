@@ -86,6 +86,9 @@ class ScottishSeasonBotTest extends BaseTest {
                 + fixtures + ", to 30 Apr 1891 " + to1891 + (to1891.equals(ENGLAND_TO_1891) ? " (unchanged)"
                         : " (moved since the founding)"));
 
+        // England first: the proof that the Scots (their League, their cup) leave England's run as it was
+        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
+        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
         assertEquals(LocalDate.of(1890, 4, 30), founded[0], "founded on its day");
         League sl = Leagues.byDataId(g, "scottish-league");
         assertNotNull(sl);
@@ -196,8 +199,6 @@ class ScottishSeasonBotTest extends BaseTest {
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
 
-        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
-        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
         assertEquals(SCOTTISH_CUP_1891, scottishCup, "the seeded 1890-91 Scottish Cup (England to 30 Apr 1891: " + to1891 + ")");
     }
 
