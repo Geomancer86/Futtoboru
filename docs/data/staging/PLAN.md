@@ -877,3 +877,9 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-926 | Rio + Sao Paulo 1979, Chile 1980 | running | `ws/R-R-926` 2026-12-06 |
 | R-927 | Peru + Uruguay 1980 | merged (research) | Peru 1980 (grid 16/16 + cumulative Liguillas in results; La Palma printed -2; repechaje in _playoff), Uruguay 1980 table only |
 | R-928 | Peru + Uruguay 1981-1982 | running | `ws/R-R-928` 2026-12-06 |
+| RP-08 | 1965 era (RESEARCH_PLAN_1965): Argentina Primera 1966 tables + results (1965 = R-883) | todo (next free lane) | |
+| RP-01 | 1965 era: England Div 3-4 results 1965-66 (results_1965-66_third/fourth.csv) | todo | |
+| RP-06 | 1965 era: Scotland 1965-66 clubs, tables, results, cups | todo | |
+| RES-PACK-A | England 1894-95..1897-98 pack inputs (BOARD: season.json editions/calendar/cup format, history, squads, Southern League 1894, Test matches) | todo | |
+| R-ARG-GOLD | Argentine paper-peso/gold premium 1884-1940 + 1890s amateurismo marron evidence (BOARD, for ARG-PLAY-4) | todo | |
+| RP-02 | 1965 era: England Div 1 squads + evidence + positions (the 14 clubs R-809 did not reach) | todo | |
