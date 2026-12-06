@@ -157,6 +157,9 @@ public final class Bars {
         if (b == null || !b.inForce(day)) {
             return false;
         }
+        if (PersonBar.KIND_OUTLAW.equals(b.getKind()) && day != null && !day.isBefore(OutlawLeagues.AMNESTY)) {
+            return false; // TRF-14: the Pact of Lima amnesty lifted every outlaw bar
+        }
         return !b.is(PersonBar.KIND_PROFESSIONAL, PersonBar.BODY_SFA) || day == null || Registrations.scottishBan(day);
     }
 
