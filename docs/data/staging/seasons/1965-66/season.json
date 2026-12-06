@@ -1388,6 +1388,249 @@
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
       ],
       "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results."
+    },
+    {
+      "id": "romanian-divizia-a-1965-66",
+      "competition": "romanian-divizia-a",
+      "name": "1965-66 Romanian Divizia A",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965-66_romania.csv), no results.",
+      "participants": [
+        "petrolul-ploiesti",
+        "rapid-bucuresti",
+        "dinamo-bucuresti",
+        "fc-arges-pitesti",
+        "steagul-rosu-brasov-1965",
+        "fc-politehnica-iasi-1945",
+        "fc-universitatea-cluj",
+        "universitatea-craiova",
+        "fcv-farul-constanta",
+        "uta-arad",
+        "fc-politehnica-timisoara",
+        "steaua-bucuresti",
+        "fc-bihor-oradea",
+        "siderurgistul-galati-1965"
+      ]
+    },
+    {
+      "id": "bulgarian-a-group-1965-66",
+      "competition": "bulgarian-a-group",
+      "name": "1965-66 Bulgarian A Group",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_bulgaria.csv), no results.",
+      "participants": [
+        "cska-sofia",
+        "levski-sofia",
+        "slavia-sofia",
+        "spartak-sofia-1965",
+        "pfc-lokomotiv-plovdiv",
+        "pfc-beroe-stara-zagora",
+        "fc-dunav-ruse",
+        "lokomotiv-sofia",
+        "spartak-plovdiv-1965",
+        "botev-plovdiv",
+        "pfc-cherno-more-varna",
+        "pfc-marek-dupnitsa",
+        "fc-botev-vratsa",
+        "fc-chernomorets-burgas",
+        "fc-spartak-varna",
+        "spartak-pleven"
+      ]
+    },
+    {
+      "id": "east-german-oberliga-1965-66",
+      "competition": "east-german-oberliga",
+      "name": "1965-66 DDR-Oberliga",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965-66_east-germany.csv), no results.",
+      "participants": [
+        "fc-vorwaerts-frankfurt",
+        "carl-zeiss-jena",
+        "1-fc-lokomotive-leipzig",
+        "hansa-rostock-1965",
+        "sg-dynamo-dresden",
+        "fc-erzgebirge-aue",
+        "chemnitzer-fc",
+        "bsg-chemie-leipzig-1964",
+        "bfc-dynamo",
+        "fsv-zwickau",
+        "hallescher-fc",
+        "1-fc-lok-stendal",
+        "fc-rot-weiss-erfurt",
+        "magdeburg"
+      ]
+    },
+    {
+      "id": "yugoslav-prva-liga-1965-66",
+      "competition": "yugoslav-prva-liga",
+      "name": "1965-66 Yugoslav First League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_yugoslavia.csv), no results.",
+      "participants": [
+        "fk-vojvodina",
+        "dinamo-zagreb",
+        "fk-velez-mostar",
+        "hnk-rijeka",
+        "red-star-belgrade",
+        "ofk-belgrade",
+        "fk-radnicki-nis",
+        "nk-olimpija-ljubljana",
+        "fk-sarajevo",
+        "fk-vardar",
+        "partizan-belgrade",
+        "fk-zeljeznicar-sarajevo",
+        "hajduk-split",
+        "nk-zagreb",
+        "radnicki-beograd-1965",
+        "nk-tresnjevka-1965"
+      ]
+    },
+    {
+      "id": "greek-alpha-ethniki-1965-66",
+      "competition": "greek-alpha-ethniki",
+      "name": "1965-66 Greek Alpha Ethniki",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_greece.csv), no results.",
+      "participants": [
+        "olympiacos-fc",
+        "panathinaikos",
+        "aek-athens",
+        "panionios-gss",
+        "aris-thessaloniki",
+        "paok-thessaloniki",
+        "ethnikos-piraeus",
+        "sfk-pierikos",
+        "egaleo-city-fc",
+        "apollon-smyrnis",
+        "trikala-fc",
+        "iraklis-thessaloniki",
+        "proodeftiki",
+        "panserraikos-fc",
+        "panegialios-1965",
+        "niki-volos-fc"
+      ]
+    },
+    {
+      "id": "turkish-first-league-1965-66",
+      "competition": "turkish-first-league",
+      "name": "1965-66 Turkish First League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_turkey.csv), no results.",
+      "participants": [
+        "besiktas-jk",
+        "galatasaray-sk",
+        "genclerbirligi-sk",
+        "fenerbahce-sk",
+        "goztepe-sk",
+        "altay-sk",
+        "mke-ankaragucu",
+        "ferikoy-sk",
+        "turk-telekom-gsk",
+        "vefa-sk",
+        "ankara-demirspor-1965",
+        "izmirspor",
+        "hacettepe-spor-1965",
+        "istanbulspor",
+        "beypazari-sekerspor-1965",
+        "beykoz-1965"
+      ]
+    },
+    {
+      "id": "albanian-kategoria-e-pare-1965-66",
+      "competition": "albanian-kategoria-e-pare",
+      "name": "1965-66 Albanian Kategoria e Parë",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+      ],
+      "notes": "RP-24b: 12 clubs, final table only (league_table_1965-66_albania.csv), no results.",
+      "participants": [
+        "kf-tirana",
+        "fk-partizani-tirana",
+        "sk-dinamo-tirana",
+        "kf-vllaznia-shkoder",
+        "kf-elbasani",
+        "kf-teuta-durres",
+        "besa-1965",
+        "skenderbeu-1965",
+        "flamurtari-1965",
+        "tomori-1965",
+        "traktori-1965",
+        "erzeni-1965"
+      ]
+    },
+    {
+      "id": "cypriot-first-division-1965-66",
+      "competition": "cypriot-first-division",
+      "name": "1965-66 Cypriot First Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+      ],
+      "notes": "RP-24b: 11 clubs, final table only (league_table_1965-66_cyprus.csv), no results.",
+      "participants": [
+        "omonia-nicosia",
+        "olympiakos-nicosia-fc",
+        "nea-salamis-famagusta",
+        "anorthosis-famagusta",
+        "pezoporikos-larnaca-1965",
+        "apollon-limassol",
+        "apoel-nicosia",
+        "ael-limassol",
+        "alki-larnaca",
+        "epa-larnaca-1965",
+        "aris-limassol-fc"
+      ]
+    },
+    {
+      "id": "maltese-premier-league-1965-66",
+      "competition": "maltese-premier-league",
+      "name": "1965-66 Maltese Premier League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Maltese_Premier_League"
+      ],
+      "notes": "RP-24b: 6 clubs, final table only (league_table_1965-66_malta.csv), no results.",
+      "participants": [
+        "sliema-wanderers",
+        "floriana-fc",
+        "hibernians-fc",
+        "valletta-fc",
+        "hamrun-spartans-fc",
+        "birkirkara-fc"
+      ]
+    },
+    {
+      "id": "luxembourg-nationaldivision-1965-66",
+      "competition": "luxembourg-nationaldivision",
+      "name": "1965-66 Luxembourg National Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+      ],
+      "notes": "RP-24b: 12 clubs, final table only (league_table_1965-66_luxembourg.csv), no results.",
+      "participants": [
+        "fc-aris-bonnevoie",
+        "union-luxembourg",
+        "us-dudelange-1965",
+        "us-rumelange-1965",
+        "jeunesse-esch",
+        "fc-avenir-beggen",
+        "ca-spora-luxembourg",
+        "stade-dudelange-1965",
+        "cs-petange-1965",
+        "jeunesse-wasserbillig-1965",
+        "fa-red-boys-differdange-1965",
+        "alliance-dudelange-1965"
+      ]
     }
   ],
   "calendar": {

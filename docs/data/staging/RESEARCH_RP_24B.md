@@ -25,3 +25,8 @@ Notes:
 - Judgement calls staged as new ids, not merged: `pecsi-dozsa-1965` (staged `pecsi-mfc` says founded 1950 as Pécsi Dózsa but established by merger in 1973), `steagul-rosu-brasov-1965` (not `fc-brasov-1936`), `siderurgistul-galati-1965` (maybe an early name of `asc-otelul-galati`, not in its note), `pezoporikos-larnaca-1965` and `epa-larnaca-1965` (`aek-larnaca` is the 1994 merger), `us-dudelange-1965` and `alliance-dudelange-1965` (`f91-dudelange` is 1991), `cs-petange-1965` (`union-titus-petange` is 2015), `fa-red-boys-differdange-1965` (`fc-differdange-03` is 2003), `ankara-demirspor-1965` (not `adana-demirspor`), `flamurtari-1965` (the staged `kf-flamurtari` is Kosovo).
 - All 30 new ids end in `-1965`, carry a `sources` list and no city field (place in notes). Modern country on every club: Yugoslav clubs by city (`serbia`, `croatia`, `bosnia-and-herzegovina`, `slovenia`, `north-macedonia`), East German clubs `germany`. Albanian new clubs: country by league, city not printed.
 - Competitions: twelve new level-1 records with the manifest ids and countries (`east-germany`, `yugoslavia` as historical states). Editions in `seasons/1965/season.json` (Hungary, Iceland) and `seasons/1965-66/season.json` (ten others), both keeping all existing content; every country was already in their `countries` lists.
+
+## Fold (RP-24b, 2026-12-06)
+- `incoming/RP-24b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -865,6 +865,48 @@
         "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
       ],
       "notes": "RP-24a: 17 clubs, final table only (league_table_1965_soviet-union.csv), no results."
+    },
+    {
+      "id": "hungarian-nb-i-1965",
+      "competition": "hungarian-nb-i",
+      "name": "1965 Hungarian NB I",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965_hungary.csv), no results.",
+      "participants": [
+        "vasas-sc",
+        "ferencvarosi-tc",
+        "ujpest-fc",
+        "budapest-honved",
+        "gyori-eto-fc",
+        "tatabanyai-sc",
+        "pecsi-dozsa-1965",
+        "mtk-budapest",
+        "salgotarjani-btc",
+        "csepel-sc",
+        "ozdi-kohasz-se-1965",
+        "dorogi-fc",
+        "komloi-banyasz-sk-1965",
+        "szegedi-eac"
+      ]
+    },
+    {
+      "id": "icelandic-first-division-1965",
+      "competition": "icelandic-first-division",
+      "name": "1965 Icelandic First Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
+      ],
+      "notes": "RP-24b: 6 clubs, final table only (league_table_1965_iceland.csv), no results.",
+      "participants": [
+        "kr-reykjavik",
+        "ia-akranes",
+        "knattspyrnudeild-keflavik",
+        "iba-akureyri-1965",
+        "valur-reykjavik",
+        "fram-reykjavik"
+      ]
     }
   ],
   "countryTiers": {
