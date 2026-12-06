@@ -116,8 +116,9 @@ def test_1925_26_season_files_shape():
     d = _season_dir()
     sj = json.loads((d / "season.json").read_text(encoding="utf-8"))
     eds = {e["competition"]: e for e in sj["editions"]}
-    assert set(eds) == {"football-league", "football-league-second", "football-league-third-north",
-                        "football-league-third-south", "fa-cup"}
+    # the English five must be there; other countries' leagues of the season (e.g. R-846 Mexico) may share the file
+    assert {"football-league", "football-league-second", "football-league-third-north",
+            "football-league-third-south", "fa-cup"} <= set(eds)
     for comp, suffix in DIVS:
         assert eds[comp]["participants"] == [r["club_id"] for r in _rows(f"league_table_{S}{suffix}.csv")]
     cup = eds["fa-cup"]
