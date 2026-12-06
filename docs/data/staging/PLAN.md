@@ -817,3 +817,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-866 | 1891-92 evidence (apps/goals) for League clubs without a Wikipedia season table (G2 ratings 23.6%) | merged (research) | 1891-92 evidence: 25 League men (Everton season page, own-article season tables; 5 name+club ties with differing staged birth years flagged); G2 ratings 23.6% -> 33.9%; Preston, Wolves, Bolton have no free source |
 | R-867 | Rio + Sao Paulo 1941-1945 | running | `ws/R-R-867` 2026-12-05 |
 | R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | running | `ws/R-R-868` 2026-12-05 |
+| R-869 | Argentina + Uruguay 1946-1950 | running | `ws/R-R-869` 2026-12-05 |
