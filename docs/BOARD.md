@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
 | DEPTH-INDIV (individual training on TR-2) | WORKSTATION | `ws/DEPTH-INDIV` | 2026-12-05 |
 | DEPTH-PRESS (press relations + committee motions) | WORKSTATION | `ws/DEPTH-PRESS` | 2026-12-05 |
-| ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
+| ARG-PLAY-2 (Argentina: engine season windows on the calendar year) | WORKSTATION | `ws/ARG-PLAY-2` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -37,7 +37,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Countries:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ARG-PLAY-1 | **Argentina as a playable start** (producer 5 Dec: "soon"): design note + the one-off calendar-year season code (PACKS_ROADMAP §2 "New country"), then START-ARG 1893 at L2 from the real 1893 data on develop | Opus design, Sonnet build | latam-ai-leagues decision, research 1893-1930 |
+| ARG-PLAY-3..6 | Argentina playable, after ARG-PLAY-1 (merged; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in pesos or £ (producer question); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
 | SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**
