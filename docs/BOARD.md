@@ -11,8 +11,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CARRY-91 Season 4: a 1890-91 career carries on into 1891-92 | WORKSTATION | `ws/CARRY-91` | 2026-12-05 |
 | FIX-SOAK-LINFIELD (Windows Soak red #174-178) | WORKSTATION | `ws/FIX-SOAK-LINFIELD` | 2026-12-05 |
-| QOL-PREVIEW + QOL-DASH (small UI) | WORKSTATION | `ws/QOL-PREVIEW` | 2026-12-05 |
 | DEPTH-TICKETS (season tickets + charity cups) | WORKSTATION | `ws/DEPTH-TICKETS` | 2026-12-05 |
+| ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
 | GB-2 League management committee seat | WORKSTATION | `ws/GB-2` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
@@ -54,8 +54,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **QoL (QOL2 after-report open items, futtoboru-private ui-ux-inventory-2026-12-04/after.html):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| QOL-PREVIEW | Match Preview taller than the window: move Result only / Minute by minute / Watch up beside the venue card (or a split play button in the top bar) | inline (small UI) | after.html §PO items |
-| QOL-DASH | fixture line: the dash sticks to the home name with a wide gap before the away name; centre it in a shared widget (fix the class at the root) | inline (small UI) | after.html §Before and after |
 
 **Season 4 1891-92 G1/G2 gaps (from PACK-91, research PM: take as R-cards):** (1) 1891-92 wage bands + economy (copied from 1890-91); (2) FA Cup qualifying rounds Q1-Q4, opening day, first draw date; (3) Irish League 1891-92: 25 missing games, dates, final table; (4) Scottish League 1891-92 has 12 clubs, game AI league 11 (add clyde, leith-athletic); (5) Football Alliance squads (Newton Heath, Small Heath, Wednesday, Bootle, Walsall, Lincoln, Ardwick, Burton Swifts, Darwen, Birmingham St George's), ~39 placeholder birth years, positions + ratings; (6) staged squads with no loaded club (broxburn-shamrock, clyde, falkirk, kilmarnock, llanberis, montrose, mossend-swifts, old-etonians); (7) 1891-92 midweek day, Scotland/Ireland rollover date.
 
