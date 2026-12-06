@@ -27,3 +27,11 @@ Sources: RSSSF `tablesm/mex77.html`, `tablesm/mex78.html`, `tablesc/chile78.html
 - Seasons: new `seasons/1976-77`, `seasons/1977-78` (minimal, mexico, one edition each) and `seasons/1978` (chile, calendar as the 1977 chile entry, one edition; R-919 may create 1978 in parallel, the PM merges). `clubs.json`: 1 new. `table_exceptions_R-920.json`: empty list.
 - Season start dates of the Mexico seasons are the first printed match day with the label's year (as 1975-76 did); placeholders.
 - Not done: Mexico Segunda/Tercera Division, Copa Mexico, Chile Second Division and Copa Chile; pt/es Wikipedia cross-checks.
+
+## Fold (R-920, 2026-12-06)
+- `incoming/R-920/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1976-77/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977-78/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
