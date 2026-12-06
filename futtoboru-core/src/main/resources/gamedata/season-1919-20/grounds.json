@@ -314,18 +314,5 @@
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
     ],
     "notes": "START-89: generated ground for west-stanley 1919-20 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "white-hart-lane",
-    "name": "White Hart Lane",
-    "description": "Tottenham Hotspur's ground from 1899, on a former Charringtons nursery behind the White Hart pub, east of Tottenham High Road. Never officially named; first called the High Road Ground.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/White_Hart_Lane",
-      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
-    ],
-    "notes": "R-63: opening friendly v Notts County 4 Sep 1899 (4-1, about 5,000, 115 pounds); first competitive match v Queens Park Rangers five days later (1-0, 11,000). Lease required a guarantee of 1,000 spectators for first-team matches and 500 for reserves; groundsman John Over cleared the greenhouses. No 1899 capacity given. Coordinates 51.6033, -0.0658 (later stadium). | R-80: check: already staged with opening and coordinates; no pre-1914 capacity or record figures were read (not duplicated). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "opened": 1899,
-    "ownedByClub": false,
-    "capacity": 10000
   }
 ]

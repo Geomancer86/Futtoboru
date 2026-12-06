@@ -1,0 +1,29 @@
+{
+  "club": {
+    "bristol-rovers": {
+      "hook": "The Black Arabs of Eastville, who joined the Southern League as Bristol Rovers in 1899.",
+      "history": [
+        "Bristol Rovers were formed at a meeting at the Eastville Restaurant in September 1883 as the Black Arabs; they became Eastville Rovers in 1884. They moved through Purdown, Three Acres, Durdham Down and Ridgeway before reaching Eastville Stadium in 1897.",
+        "They joined the Southern League in 1899, by then known as Bristol Rovers, and finished tenth of fifteen in 1899-1900 and seventh in 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
+        "https://en.wikipedia.org/wiki/Eastville_Stadium",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "west-ham-united": {
+      "hook": "The Thames Ironworks works team that became West Ham United in 1900.",
+      "history": [
+        "Thames Ironworks F.C. was founded in 1895 as the works team of the Thames Ironworks and Shipbuilding Company, set up by the owner Arnold Hills and the foreman Dave Taylor. They won the London League in 1897 and played at the Memorial Grounds, which Hills paid for and opened on 22 June 1897.",
+        "In 1898 they turned professional and entered Southern League Division Two, won the London section in 1898-99 and were promoted. A test-match win over Fulham (5-1) kept them up in 1900.",
+        "In June 1900, after disputes over running and money, the club was disbanded and relaunched as West Ham United on 5 July 1900 under Syd King. They finished sixth in the Southern League in 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+        "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      ]
+    }
+  }
+}

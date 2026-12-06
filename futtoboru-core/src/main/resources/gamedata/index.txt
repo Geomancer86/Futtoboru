@@ -11,6 +11,7 @@ season-1896-97
 season-1897-98
 season-1898-99
 season-1899-1900
+season-1900-01
 season-1905-06
 season-1919-20
 season-1925-26

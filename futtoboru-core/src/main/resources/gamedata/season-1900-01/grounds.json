@@ -1,0 +1,26 @@
+[
+  {
+    "id": "green-lane-heaton-norris",
+    "name": "Green Lane, Heaton Norris",
+    "opened": 1889,
+    "description": "Stockport County's ground when they joined the Football League in 1900: a park on Green Lane, Heaton Norris, settled in 1889, with the nearby Nursery Inn as the club's base.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
+    ],
+    "notes": "R-70: the page gives no capacity, rent or opening match; Rovers had first played at the Heaton Norris Recreation Ground (year not given). The club left for Edgeley Park in 1902 (not staged; the Edgeley Park page was a 404). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "white-hart-lane",
+    "name": "White Hart Lane",
+    "description": "Tottenham Hotspur's ground from 1899, on a former Charringtons nursery behind the White Hart pub, east of Tottenham High Road. Never officially named; first called the High Road Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "R-63: opening friendly v Notts County 4 Sep 1899 (4-1, about 5,000, 115 pounds); first competitive match v Queens Park Rangers five days later (1-0, 11,000). Lease required a guarantee of 1,000 spectators for first-team matches and 500 for reserves; groundsman John Over cleared the greenhouses. No 1899 capacity given. Coordinates 51.6033, -0.0658 (later stadium). | R-80: check: already staged with opening and coordinates; no pre-1914 capacity or record figures were read (not duplicated). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1899,
+    "ownedByClub": false,
+    "capacity": 10000
+  }
+]

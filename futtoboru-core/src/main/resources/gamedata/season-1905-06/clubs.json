@@ -124,35 +124,6 @@
     "notes": "R-76: formed 24 June 1901 as Brighton & Hove United and quickly renamed Brighton & Hove Albion, taking the place of the defunct Brighton & Hove Rangers in the Southern League (table-only record brighton-united is a different club, to 1900). First at the Hove County Ground, then the Goldstone Ground from 1902 (first club match there 22 Feb 1902, permanent home from 1902-03). Division Two 1901-02 (third), 1902-03 (second on goal average to Fulham; won the 5-3 test at Watford, promoted), Division One 1903-10; champions 1909-10 (23-13-6, 69-28, 59 points) and as such won the 1910 FA Charity Shield against Aston Villa. Elected to the Football League only in 1920."
   },
   {
-    "id": "bristol-rovers",
-    "name": "Bristol Rovers",
-    "fullName": "Bristol Rovers Football Club",
-    "country": "england",
-    "founded": 1883,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-    ],
-    "notes": "R-63: formed at a meeting at the Eastville Restaurant in September 1883 as Black Arabs F.C.; Eastville Rovers from 1884; entered the Bristol and District League in 1892; joined the Southern League in 1899 as Bristol Rovers (exact rename date not given). Grounds: Purdown 1883-84, Three Acres 1884-91, Schoolmasters Cricket Ground 1891-92, Durdham Down 1892-94, Ridgeway 1894-97, Eastville Stadium from 1897. Tenth in 1899-1900, seventh in 1900-01."
-  },
-  {
-    "id": "burton-united",
-    "name": "Burton United",
-    "fullName": "Burton United Football Club",
-    "founded": 1901,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
-    ],
-    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place. R-86: second from bottom in 1904-05 and 1905-06 (19th of 20 in 1905-06, re-elected), 20th with 23 points in 1906-07 and failed re-election; applied for Port Vale's vacancy in 1907 but Oldham Athletic got it."
-  },
-  {
     "id": "chelsea",
     "name": "Chelsea",
     "fullName": "Chelsea Football Club",
@@ -432,21 +403,6 @@
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
     ],
     "notes": "R-63: table-only record. Division Two London 1898-99 (third, 14 wins in 22); Division Two champions 1899-1900 after beating Sheppey United 2-1 in the test match; Division One 1900-01 (14th, kept their place after a 0-0 test match)."
-  },
-  {
-    "id": "west-ham-united",
-    "name": "West Ham United",
-    "fullName": "West Ham United Football Club",
-    "country": "england",
-    "founded": 1895,
-    "origin": "works",
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
-      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/Boleyn_Ground"
-    ],
-    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01. | R-80: Memorial Grounds (memorial-grounds-west-ham) until 1904, then the Boleyn Ground (boleyn-ground-upton-park), taken over from Old Castle Swifts; from about 1912 rented Green Street House and grounds from the Roman Catholic Church (citation needed on the page)."
   },
   {
     "id": "worcester-city",

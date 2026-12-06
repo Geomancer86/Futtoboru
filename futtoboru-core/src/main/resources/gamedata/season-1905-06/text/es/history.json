@@ -54,18 +54,6 @@
         "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
       ]
     },
-    "bristol-rovers": {
-      "hook": "Los Black Arabs de Eastville, que entraron en la Southern League como Bristol Rovers en 1899.",
-      "history": [
-        "El Bristol Rovers se formó en una reunión en el Eastville Restaurant en septiembre de 1883 como Black Arabs; en 1884 pasó a llamarse Eastville Rovers. Pasó por Purdown, Three Acres, Durdham Down y Ridgeway hasta llegar al Eastville Stadium en 1897.",
-        "Entró en la Southern League en 1899, ya como Bristol Rovers, y acabó décimo de quince en 1899-1900 y séptimo en 1900-01."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
-        "https://en.wikipedia.org/wiki/Eastville_Stadium",
-        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-      ]
-    },
     "clapton-orient": {
       "hook": "Jugadores de críquet de 1881 que se hicieron Clapton Orient y, en 1905, el único club de la Southern League en la Football League.",
       "history": [
@@ -168,19 +156,6 @@
         "https://en.wikipedia.org/wiki/1902%E2%80%9303_German_football_championship",
         "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship",
         "https://en.wikipedia.org/wiki/1912%E2%80%9313_German_football_championship"
-      ]
-    },
-    "west-ham-united": {
-      "hook": "El equipo de la fundición Thames Ironworks, que en 1900 se convirtió en West Ham United.",
-      "history": [
-        "El Thames Ironworks F.C. se fundó en 1895 como equipo de la Thames Ironworks and Shipbuilding Company, impulsado por el dueño Arnold Hills y el capataz Dave Taylor. Ganó la London League en 1897 y jugó en el Memorial Grounds, que pagó Hills y se inauguró el 22 de junio de 1897.",
-        "En 1898 se hizo profesional y entró en la División Dos de la Southern League; ganó la sección de Londres en 1898-99 y ascendió. Un 5-1 al Fulham en el partido de permanencia lo salvó en 1900.",
-        "En junio de 1900, tras disputas por la gestión y el dinero, el club se disolvió y se refundó como West Ham United el 5 de julio de 1900 con Syd King. Acabó sexto en la Southern League en 1900-01."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
-        "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
-        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
       ]
     }
   }
