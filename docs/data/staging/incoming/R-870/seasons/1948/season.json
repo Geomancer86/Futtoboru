@@ -1,0 +1,87 @@
+{
+  "id": "1948",
+  "name": "1948 Season",
+  "description": "Staged pack for the 1948 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1948-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1948.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1948.htm",
+          "notes": "First match printed 1948-05-09 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1948.htm",
+          "notes": "Last match printed 1948-12-26 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1948.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1948",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1948 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio",
+        "olaria-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1948.htm"
+      ],
+      "notes": "R-870: 11 clubs, 110 rows (1 award, no goals; 1 match suspended and completed 3 days later, one row); Botafogo champions after the 12 Dec title match."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1948",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1948 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "juventus-sao-paulo",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
+      ],
+      "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions."
+    }
+  ]
+}
