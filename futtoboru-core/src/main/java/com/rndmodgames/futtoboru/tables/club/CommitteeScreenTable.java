@@ -129,6 +129,9 @@ public class CommitteeScreenTable extends VisTable {
         }
         add(why).colspan(2).top().left().growX().pad(gap).row();
 
+        // MGR-05: who decides each power at the club today, in words, with a why line
+        add(WhoDecidesPanel.card(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
+
         // FAN-01: the supporters' mood in words, with its causes (read only)
         VisTable supporters = Cards.card();
         Cards.section(supporters, LanguageModLoader.getValue("supporters_heading"), 1);

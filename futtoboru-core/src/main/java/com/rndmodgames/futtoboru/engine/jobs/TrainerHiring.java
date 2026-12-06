@@ -216,7 +216,11 @@ public final class TrainerHiring {
         int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
         // FIX-STOKE-2's means cap is the players' professional bill: a trainer is staff (paid as ExpenseCalculator's
         // staff wages are), so the vote is on the committee's band alone, not on the club's means
-        Committee.WageDecision vote = Committee.approveStaffWage(game, club, Shortlists.pounds(ask)); // FIX-RED6
+        // MGR-05: where the top post holds the staff power he engages the man alone, no vote (player and AI alike)
+        Committee.WageDecision vote = com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(game, club,
+                com.rndmodgames.futtoboru.engine.club.ClubPowers.STAFF)
+                        ? new Committee.WageDecision(true, false, 0, 0, Committee.bandWeekly(club))
+                        : Committee.approveStaffWage(game, club, Shortlists.pounds(ask)); // FIX-RED6
         if (!vote.approved()) {
             s.getVoted().add(personId);
             return new Outcome(Result.VOTED_DOWN, vote);
