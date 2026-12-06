@@ -198,4 +198,26 @@ class StartingTermsTests extends BaseTest {
         assertEquals(0, books.compareTo(StartingTerms.engagingMeans(null, c, 1889, may)));
         assertTrue(books.compareTo(new BigDecimal("6")) < 0, "a loss and a debt: less than last year's 6: " + books);
     }
+    /** FIX-LINDEBT: a club outside the leagues plans on the gates it took; with none yet, on the ground's capacity rule */
+    @Test
+    void aClubOutsideTheLeaguesPlansOnItsOwnGates() {
+        ClubEconomy economy = fourPence();
+        java.time.LocalDate day = java.time.LocalDate.of(1890, 11, 3);
+        Club c = club(0, 2000, 40);
+        assertEquals(0, StartingTerms.weeklyMeans(c, 2000, economy, StartingTerms.OPEN_HOME_GAMES)
+                .compareTo(StartingTerms.openMeansOf(c, economy, day)), "no gates yet: the capacity rule");
+        for (int i = 0; i < 5; i++) { // five poor home gates in the last year
+            com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+            m.setHomeClubId(c.getId());
+            m.setIsPlayed(true);
+            m.setMatchDateTime(day.minusDays(10L * (i + 1)).atStartOfDay());
+            m.setMatchRevenue(new BigDecimal("1.50"));
+            c.getPlayedMatches().add(m);
+        }
+        BigDecimal real = StartingTerms.openMeansOf(c, economy, day);
+        assertTrue(real.compareTo(StartingTerms.openMeansOf(club(0, 2000, 40), economy, day)) < 0,
+                "poor real gates plan less than the 75% capacity rule: " + real);
+        assertEquals(0, StartingTerms.meansOf(new BigDecimal("1.5"), 5, economy, StartingTerms.yearlyCharges(c))
+                .compareTo(real), "the means are the year's real gates");
+    }
 }

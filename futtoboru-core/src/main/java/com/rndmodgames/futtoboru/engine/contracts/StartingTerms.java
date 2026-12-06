@@ -219,10 +219,61 @@ public final class StartingTerms {
      */
     public static BigDecimal engagingMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
         // ECO-11: in the club's own money, as its terms and wage bill are (the ground's means are reckoned in pounds)
-        BigDecimal ground = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, meansOf(g, club, season));
+        BigDecimal groundMeans = meansOf(g, club, season);
+        if (groundMeans == null) {
+            groundMeans = openMeans(g, club, season, day); // FIX-LINDEBT: a club outside both leagues had no limit at all
+        }
+        BigDecimal ground = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, groundMeans);
         BigDecimal books = ClubBooks.means(club, day);
         BigDecimal means = ground == null ? books : books == null ? ground : ground.min(books);
         return WageRelief.withGrant(means, club, season); // MEANS-01 rule 3: the committee's grant for wages
+    }
+
+    /** FIX-LINDEBT: the home games a club outside the leagues is planned on until it has gates of its own (placeholder, D30) */
+    static final int OPEN_HOME_GAMES = 10;
+
+    /**
+     * FIX-LINDEBT (D31): what a club outside the Football League and the Alliance (Linfield, the Scots, the amateurs)
+     * may spend on its men a playing week. {@link #meansOf} gives such a club no means, so nothing limited its wages
+     * and Linfield drifted deeper every year on gates of about 250 pounds. The plan reads the gates it really took:
+     * its home gates of the last {@link ClubBooks#YEAR_DAYS} days (any kind of match) once it has
+     * {@link WageRelief#MIN_GATES}; before that, the capacity rule ({@link #MEAN_FILL} of the ground) on
+     * {@link #OPEN_HOME_GAMES} games, since a fresh club has no crowds to read. Same {@link #meansOf} arithmetic
+     * (subscriptions, the ground's rent and the trainer off the top, {@link #WAGE_SHARE} of the rest). Any such club,
+     * the player's and the AI's alike; null without a ground.
+     */
+    static BigDecimal openMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
+        if (g == null || club == null || club.getStadium() == null || club.getStadium().getCapacity() == null
+                || g.getMainAuthority() == null) {
+            return null;
+        }
+        ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
+                ContractManager.standingOf(g, club, season));
+        return economy == null ? null : openMeansOf(club, economy, day);
+    }
+
+    /** {@link #openMeans} on a given economy */
+    static BigDecimal openMeansOf(Club club, ClubEconomy economy, java.time.LocalDate day) {
+        BigDecimal total = BigDecimal.ZERO;
+        int games = 0;
+        if (club.getId() != null && club.getPlayedMatches() != null && day != null) {
+            java.time.LocalDate from = day.minusDays(ClubBooks.YEAR_DAYS);
+            for (com.rndmodgames.futtoboru.data.Match m : club.getPlayedMatches()) {
+                if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && club.getId().equals(m.getHomeClubId())
+                        && m.getMatchRevenue() != null && m.getMatchRevenue().signum() > 0
+                        && m.getMatchDateTime() != null && !m.getMatchDateTime().toLocalDate().isBefore(from)
+                        && !m.getMatchDateTime().toLocalDate().isAfter(day)) {
+                    total = total.add(m.getMatchRevenue());
+                    games++;
+                }
+            }
+        }
+        if (games >= WageRelief.MIN_GATES) {
+            return meansOf(total.divide(BigDecimal.valueOf(games), 4, RoundingMode.HALF_UP), games, economy,
+                    yearlyCharges(club));
+        }
+        int capacity = club.getStadium().getCapacity();
+        return weeklyMeans(club, capacity, economy, OPEN_HOME_GAMES);
     }
 
     /**
