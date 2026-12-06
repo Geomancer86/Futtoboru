@@ -1,0 +1,40 @@
+{
+  "id": "1947-48",
+  "name": "1947-48 Season",
+  "description": "Staged pack for the 1947-48 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1947-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex48.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1947-48",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1947-48 Liga Mayor",
+      "participants": [
+        "club-leon",
+        "cd-oro-guadalajara",
+        "atlas-guadalajara",
+        "puebla-fc",
+        "ado-orizaba",
+        "san-sebastian-leon-mexico",
+        "real-club-espana-mexico-city",
+        "tampico-mexico",
+        "cd-veracruz",
+        "club-america-mexico-city",
+        "cd-guadalajara",
+        "moctezuma-orizaba",
+        "marte-mexico-city",
+        "atlante-mexico-city",
+        "asturias-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex48.html"
+      ],
+      "notes": "R-875: Liga Mayor 1947-48: 15 clubs, 28 matches each, 210 matches staged; table equals the rows for every club. Leon and Oro tied on 36 points; Leon won the playoff (0-0 aet on Jun 27, then 2-0 on Jun 29; staged in the playoff file). One match (Round 19 Veracruz v America) printed as postponed and played Apr 18, kept with its own date. Round dates apply only to rounds printing one date. Copa Mexico and Campeon de Campeones not staged."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "1948-49",
+  "name": "1948-49 Season",
+  "description": "Staged pack for the 1948-49 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1948-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex49.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1948-49",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1948-49 Liga Mayor",
+      "participants": [
+        "club-leon",
+        "atlas-guadalajara",
+        "cd-guadalajara",
+        "puebla-fc",
+        "asturias-mexico-city",
+        "ado-orizaba",
+        "san-sebastian-leon-mexico",
+        "moctezuma-orizaba",
+        "real-club-espana-mexico-city",
+        "cd-veracruz",
+        "marte-mexico-city",
+        "cd-oro-guadalajara",
+        "club-america-mexico-city",
+        "atlante-mexico-city",
+        "tampico-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex49.html"
+      ],
+      "notes": "R-875: Liga Mayor 1948-49: 15 clubs, 28 matches each, 210 matches staged; table equals the rows for every club. Leon champions (printed). Two matches printed as suspended/postponed and played later (Round 2 A.D.O. v Veracruz, Round 15 Leon v Asturias) staged once with their own dates. Rounds 19 and 20 are printed irregularly on the page (Round 19 one match; Marte and Atlante twice in Round 20), staged as printed. League paused Jan 9-Feb 13 1949 (visit of Vasco da Gama). A.D.O. announced its retirement on 6 Sep 1949. Copa Mexico and Campeon de Campeones not staged."
+    }
+  ]
+}
