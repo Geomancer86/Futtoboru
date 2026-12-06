@@ -11,5 +11,18 @@
     "sources": [
       "https://www.rsssf.org/tablesp/para65.html"
     ]
+  },
+  {
+    "season": "1965-66",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "cd-guadalajara",
+      "necaxa-mexico-city"
+    ],
+    "reason": "RSSSF Liga Mayor 1965-66 final table prints Guadalajara GF-GA 47-33 and Necaxa 35-42; the 240 staged rows give Guadalajara 47-34 and Necaxa 35-40 (every other column and club equals). Each club's 30 lines were read a second time and equal the staged rows; no row was changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex66.html"
+    ]
   }
 ]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "nuevo-leon-mexico",
+    "name": "Nuevo Leon",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex66.html",
+      "https://www.rsssf.org/tablesm/mex67.html"
+    ],
+    "notes": "R-897: printed \"Nuevo Leon\" (city bracket Monterrey in the 1966-67 table); promoted to the Liga Mayor after 1965-66 (RSSSF mex66 prints Nuevo Leon promoted) and 6th in 1966-67. Not merged with monterrey-mexico-1956 (a separate club in the same table). Founding date and ground not printed."
+  }
+]
