@@ -150,14 +150,30 @@ public final class IntervalWords {
     /** CAREER-08: the hook with each club's secretary's dressing-room shift on its captain's shares */
     public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
             java.util.function.ToDoubleFunction<Club> shift) {
+        return hook(playerClubId, said, calls, null, shift);
+    }
+
+    /**
+     * SUB-07: the hook with the secretary's tactical substitution for his side ({@code sub}; null: the trainer's plan,
+     * as every AI side's, {@code InstantSubstitutes.Plan}).
+     */
+    public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
+            InstantSubstitutes.Order sub, java.util.function.ToDoubleFunction<Club> shift) {
         return state -> {
             CaptainsBooks.AtInterval home = bookAt(state, true, shift);
             CaptainsBooks.AtInterval away = bookAt(state, false, shift);
             return new IntervalDecisions(wordFor(state, true, playerClubId, said, home),
                     wordFor(state, false, playerClubId, said, away),
                     callsFor(state, true, playerClubId, calls, home.hurtCall()),
-                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic());
+                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic(),
+                    mine(state, true, playerClubId) ? sub : null, mine(state, false, playerClubId) ? sub : null);
         };
+    }
+
+    /** SUB-07: true when the side is the secretary's club. */
+    private static boolean mine(HalfTime state, boolean home, Long playerClubId) {
+        Club club = home ? state.fixture().home() : state.fixture().away();
+        return playerClubId != null && club != null && playerClubId.equals(club.getId());
     }
 
     /**

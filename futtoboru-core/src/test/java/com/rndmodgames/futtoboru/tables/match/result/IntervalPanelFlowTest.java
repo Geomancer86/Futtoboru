@@ -411,6 +411,82 @@ class IntervalPanelFlowTest extends BaseTest {
         }
     }
 
+    /** SUB-07: where the rules allow a substitute for any reason, the panel offers a tactical change, and it acts */
+    @Test
+    void aTacticalSubstituteIsOfferedUnderTheAnyRule() {
+        com.rndmodgames.futtoboru.engine.era.EraTestOverride.load(
+                com.rndmodgames.futtoboru.engine.era.EraTestOverride.withSubstitutes(1, "ANY"));
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                world();
+                java.time.LocalDateTime day = java.time.LocalDateTime.of(1966, 9, 3, 15, 0);
+                world.game.setGameDate(day);
+                match.setMatchDateTime(day);
+                Stage stage = stage(size[0], size[1]);
+                try {
+                    MatchResultScreenTable screen = playToInterval(stage, new ArrayList<>());
+                    screen.advanceTicker(MinuteTicker.SECONDS);
+                    settle(stage);
+                    assertTrue(screen.atInterval());
+                    Actor panel = screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME);
+                    String shown = text(panel);
+                    assertTrue(screen.tactical().open(), "a tactical change is open: " + shown);
+                    com.kotcrab.vis.ui.widget.VisSelectBox<?> off =
+                            screen.findActor(MatchResultScreenTable.TACTICAL_OFF_NAME);
+                    assertNotNull(off, "the choice of who goes off: " + shown);
+                    assertFalse(shown.contains("sub_") || shown.contains("interval_"), "no raw key: " + shown);
+                    assertTrue(shown.contains(LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey)), shown);
+                    inside(stage, panel);
+                    assertNull(screen.tacticalOrder(), "the trainer's way until a man is picked");
+
+                    // the secretary takes off the first man listed after the trainer / keep choices
+                    off.setSelectedIndex(2);
+                    Long offId = screen.tactical().field().get(0);
+                    assertNotNull(screen.tacticalOrder());
+                    assertEquals(offId, screen.tacticalOrder().offId());
+                    VisTextButton silent = screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT");
+                    silent.setChecked(true);
+                    settle(stage);
+                    assertTrue(home.getPlayedMatches().contains(match), "recorded");
+                    assertTrue(match.getSubstitutions().stream().anyMatch(s -> s.getClubId().equals(home.getId())
+                            && s.getMinute() == GoalMinutes.HALF && s.getOffId().equals(offId)
+                            && s.getReason() == com.rndmodgames.futtoboru.data.Substitution.Reason.TACTICAL),
+                            "he came off at the change of ends: " + match.getSubstitutions());
+                } finally {
+                    stage.dispose();
+                    GameOptions.reset();
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.engine.era.EraTestOverride.clear();
+        }
+    }
+
+    /** SUB-07: under the 1965-66 injury rule there is no tactical choice */
+    @Test
+    void noTacticalChoiceUnderTheInjuryRule() {
+        com.rndmodgames.futtoboru.engine.era.EraTestOverride.load(
+                com.rndmodgames.futtoboru.engine.era.EraTestOverride.withSubstitutes(1, "INJURY"));
+        try {
+            java.time.LocalDateTime day = java.time.LocalDateTime.of(1965, 9, 4, 15, 0);
+            world.game.setGameDate(day);
+            match.setMatchDateTime(day);
+            Stage stage = stage();
+            try {
+                MatchResultScreenTable screen = playToInterval(stage, new ArrayList<>());
+                screen.advanceTicker(MinuteTicker.SECONDS);
+                settle(stage);
+                assertTrue(screen.atInterval());
+                assertNull(screen.findActor(MatchResultScreenTable.TACTICAL_OFF_NAME));
+                assertFalse(screen.tactical().open());
+            } finally {
+                stage.dispose();
+            }
+        } finally {
+            com.rndmodgames.futtoboru.engine.era.EraTestOverride.clear();
+        }
+    }
+
     @Test
     void aSkipFollowsTheTrainer() {
         Stage stage = stage();

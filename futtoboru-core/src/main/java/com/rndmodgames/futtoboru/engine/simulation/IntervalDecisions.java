@@ -17,10 +17,14 @@ import com.rndmodgames.futtoboru.data.IntervalWord;
  * @param awayCalls the away side's
  * @param homeTactic TAC-05: the tactic the home captain's book puts in force for the second half, null: unchanged
  * @param awayTactic TAC-05: the away side's
+ * @param homeSub    SUB-07: the secretary's tactical substitution for the home side (null: the trainer's plan,
+ *                   {@code Order.KEEP}: no change); acts only where the rule of the day is {@code ANY}
+ * @param awaySub    SUB-07: the away side's
  */
 public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
         Map<Long, HurtCall> awayCalls, com.rndmodgames.futtoboru.data.Tactic homeTactic,
-        com.rndmodgames.futtoboru.data.Tactic awayTactic) {
+        com.rndmodgames.futtoboru.data.Tactic awayTactic, InstantSubstitutes.Order homeSub,
+        InstantSubstitutes.Order awaySub) {
 
     /** Nothing decided at the interval. */
     public static final IntervalDecisions NONE = new IntervalDecisions(null, null);
@@ -28,6 +32,13 @@ public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Ma
     public IntervalDecisions {
         homeCalls = homeCalls == null ? Map.of() : Map.copyOf(homeCalls);
         awayCalls = awayCalls == null ? Map.of() : Map.copyOf(awayCalls);
+    }
+
+    /** TAC-05: the words, calls and tactics, no tactical substitution ordered. */
+    public IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
+            Map<Long, HurtCall> awayCalls, com.rndmodgames.futtoboru.data.Tactic homeTactic,
+            com.rndmodgames.futtoboru.data.Tactic awayTactic) {
+        this(homeWord, awayWord, homeCalls, awayCalls, homeTactic, awayTactic, null, null);
     }
 
     /** MATCH-03: the words and the hurt men's calls, no tactic changed. */

@@ -663,13 +663,36 @@ public class FuttoboruGameEngine {
      */
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        giveIntervalOrders(word, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)} with the
+     * secretary's tactical substitution ({@code sub}; null: the trainer's plan; refused unless the rule is ANY).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
         }
         atInterval = null;
-        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls);
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls));
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls
+                + ", substitution: " + sub);
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+    }
+
+    /**
+     * SUB-07: the player's tactical choice at the change of ends, his side {@code lead} goals up; {@code
+     * TacticalAt.NONE} when no match waits or the rule of the day is not ANY.
+     */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt intervalTactical(int lead) {
+        if (atInterval == null) {
+            return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        }
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAt(atInterval.prepared.fixture(),
+                intervalHome(), lead);
     }
 
     /**
