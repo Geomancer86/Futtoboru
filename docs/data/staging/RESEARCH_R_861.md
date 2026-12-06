@@ -13,3 +13,10 @@ Read, nothing to write: Peter Bullough (Q2 1865, same year), Wilmot Turner (1865
 
 ## Squads
 No squad additions: the clubs under 11 (Walsall 1, Bootle 3, Burton Swifts 3, Birmingham St George's 5, Sheffield Wednesday 5, Lincoln 7) have no 1891-92 page and no line-up source was found (searches returned league tables only). thecityground.com prints a Nottingham Forest 1891-92 list but its columns are unlabelled and cover the FA Cup only: not used. Ardwick's page names more men (Joe Davies, Charlie Parry, John McVicker, Jack Angus) but the club already has 13: not added.
+
+## Fold (R-861, 2026-12-05)
+- `incoming/R-861/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-861.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-861.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

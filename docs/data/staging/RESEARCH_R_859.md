@@ -26,3 +26,7 @@ Files: `seasons/1891-92/season.json` (the existing staged file with the edits be
 - https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (also read, no figures: Ardwick, Newton Heath LYR, Sheffield United, Everton season pages)
 - https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92
 - https://bluecorrespondent.co.uk/1891-92/september1891.html (also August 1891 and April 1892 pages)
+
+## Fold (R-859, 2026-12-05)
+- `incoming/R-859/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
