@@ -20,3 +20,8 @@ Notes: Alex Lochhead (Everton Mar-Nov 1891 per article) and Arthur Lowder (Wolve
 - tom-perry-1871: article has WBA 1901-03 only
 - tom-mcculloch-1865, allan-elleman-1866, jimmy-douglas-1859, james-mcnee-1865: no article found (404 or wrong person)
 - Previously skipped in R-862 and not retried: jimmy-cowan, lewis-campbell, w-harper, jim-burleigh, rowland-pennington, samuel-mills, john-leach, john-mclellan, james-tattersall, joe-barr
+
+## Fold (R-865, 2026-12-05)
+- `incoming/R-865/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-865.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
