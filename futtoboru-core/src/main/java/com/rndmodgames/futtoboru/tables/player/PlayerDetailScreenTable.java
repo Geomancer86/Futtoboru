@@ -256,7 +256,16 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(retired)).left();
             infoTable.row();
         }
-        
+        // TRF-03: a bar on the man says who laid it, since when and why
+        java.util.List<String> bars = PlayerDetailData.barLines(currentPlayer, futtoboru.getSession().getGame().getGameDate());
+        if (!bars.isEmpty()) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("trf03_bars_label"))).left().width(UiTheme.size("col.label"));
+            WrapLabel barsLabel = new WrapLabel(String.join("\n", bars));
+            barsLabel.setColor(UiTheme.color("state.injured"));
+            infoTable.add(barsLabel).left().growX();
+            infoTable.row();
+        }
+
         // G-02: fit, or the injury with the days left and the day he is back
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fitness"))).left().width(UiTheme.size("col.label"));
         com.rndmodgames.futtoboru.engine.injuries.Availability.Status fitness =

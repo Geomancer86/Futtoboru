@@ -31,7 +31,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * decides by a seeded draw on {@code fork("scotpro:answer:<id>")}: he refuses for fear of the ban ({@link #FEAR}, more
  * for a known man with caps to lose), or his club makes its under-the-counter counter-offer (a "job" found,
  * {@link #JOB_PENCE}) that keeps him {@link #KEEP_IF_COUNTERED} of the time, or he comes: he signs professional forms
- * and the SFA bars him (no Scottish club, no Scotland cap: {@link Player#isSfaBanned()}). The press has its say in the
+ * and the SFA bars him (no Scottish club, no Scotland cap: {@link Bars#sfaBarred(Player)}). The press has its say in the
  * outcome letter.
  * <p>
  * D31: English AI clubs do the same on Mondays ({@link #AI_A_WEEK}, a man its means allow); Scottish AI clubs counter
@@ -135,7 +135,7 @@ public final class ScotchProfessors {
                 continue;
             }
             for (Player p : scot.getPlayers()) {
-                if (p != null && p.getId() != null && !p.isSfaBanned() && openFor(game, p) == null) {
+                if (p != null && p.getId() != null && !Bars.sfaBarred(p) && openFor(game, p) == null) {
                     out.add(new Target(p, scot, hearsay(club, p, root)));
                 }
             }
@@ -212,7 +212,7 @@ public final class ScotchProfessors {
         if (!isEnglishClub(club)) {
             return NOT_ENGLISH;
         }
-        if (!isScottishClub(scot) || p == null || p.isSfaBanned() || !scot.getPlayers().contains(p)) {
+        if (!isScottishClub(scot) || p == null || Bars.sfaBarred(p) || !scot.getPlayers().contains(p)) {
             return NOT_SCOT;
         }
         if (openFor(game, p) != null || openCount(game, club) >= OPEN_PER_CLUB) {
@@ -502,7 +502,7 @@ public final class ScotchProfessors {
             c.setWeeklyWage(Shortlists.pounds(a.getOfferedPence()));
             c.setSummerWage(BigDecimal.ZERO);
         }
-        p.setSfaBanned(true);
+        Bars.barBySfa(p, now.toLocalDate()); // TRF-03: a dated SFA bar on the man
     }
 
     /** @return the man of an approach wherever he is now, or null */
@@ -512,6 +512,6 @@ public final class ScotchProfessors {
 
     /** @return true when a Scottish club may not engage him (SFA ban in force) */
     public static boolean barred(Club club, Player p, LocalDate day) {
-        return p != null && p.isSfaBanned() && isScottishClub(club) && Registrations.scottishBan(day);
+        return p != null && Bars.sfaBarred(p, day) && isScottishClub(club) && Registrations.scottishBan(day);
     }
 }
