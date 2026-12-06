@@ -156,6 +156,18 @@
    "confidence": "medium",
    "idMatch": "new",
    "note": "Club list page prints the position next to his club years 1959-1967"
+  },
+  {
+   "person": "alan-kelly-1936",
+   "nameAsPrinted": "Alan Kelly",
+   "club": "preston-north-end",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1958-1973"
   }
  ]
 }

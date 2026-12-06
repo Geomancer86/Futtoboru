@@ -394,5 +394,149 @@
    "https://en.wikipedia.org/wiki/Keith_Peacock"
   ],
   "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1962-1979). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "ernie-hannigan-1943",
+  "firstName": "Ernie",
+  "lastName": "Hannigan",
+  "born": "1943-01-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Hannigan"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at preston-north-end in 1965-66 by the club years printed on List_of_Preston_North_End_F.C._players (1964-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "ian-gibson-1943",
+  "firstName": "Ian",
+  "lastName": "Gibson",
+  "born": "1943-03-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Gibson_(footballer,_born_1943)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1962-1966). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bryan-orritt-1937",
+  "firstName": "Bryan",
+  "lastName": "Orritt",
+  "born": "1937-02-22",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryan_Orritt"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1962-1966). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "frank-spraggon-1945",
+  "firstName": "Frank",
+  "lastName": "Spraggon",
+  "born": "1945-10-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Spraggon"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1962-1975). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "arthur-horsfield-1946",
+  "firstName": "Arthur",
+  "lastName": "Horsfield",
+  "born": "1946-07-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Horsfield"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1963-1969). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "richard-rooks-1940",
+  "firstName": "Richard",
+  "lastName": "Rooks",
+  "born": "1940-05-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Richard_Rooks"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1965-1969). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "derrick-downing-1945",
+  "firstName": "Derrick",
+  "lastName": "Downing",
+  "born": "1945-11-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derrick_Downing"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1965-1972). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "eric-mcmordie-1946",
+  "firstName": "Eric",
+  "lastName": "McMordie",
+  "born": "1946-08-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_McMordie"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1965-1974). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "gordon-jones-1943",
+  "firstName": "Gordon",
+  "lastName": "Jones",
+  "born": "1943-03-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gordon_Jones_(footballer,_born_1943)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1960-1973). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bill-gates-1944",
+  "firstName": "Bill",
+  "lastName": "Gates",
+  "born": "1944-05-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Gates_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1961-1974). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "billy-horner-1942",
+  "firstName": "Billy",
+  "lastName": "Horner",
+  "born": "1942-09-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Horner"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1960-1969). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bob-appleby-1940",
+  "firstName": "Bob",
+  "lastName": "Appleby",
+  "born": "1940-01-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Appleby_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1959-1967). Country is the nation of his club (nationality not read)."
  }
 ]
