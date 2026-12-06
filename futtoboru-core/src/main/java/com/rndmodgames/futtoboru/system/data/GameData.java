@@ -160,6 +160,8 @@ public class GameData {
         ENUMS.put("occupation_category", new TreeSet<>(Arrays.asList("TEXTILE", "RAILWAY", "MINING", "CONSTRUCTION",
                 "FACTORY", "TRANSPORT", "EDUCATION", "SKILLED_TRADE", "AGRICULTURE", "SERVICE", "OTHER")));
         ENUMS.put("competition_type", new TreeSet<>(Arrays.asList("LEAGUE", "CUP")));
+        // W65-01: AM Aug-May, SJ Sep-Jun, CY calendar year
+        ENUMS.put("country_calendar", new TreeSet<>(Arrays.asList("AM", "SJ", "CY")));
         // E-01: the 2-3-5 slots (data/Position) and where a squad entry's position comes from
         Set<String> positions = new TreeSet<>();
         for (com.rndmodgames.futtoboru.data.Position p : com.rndmodgames.futtoboru.data.Position.values()) {
@@ -293,7 +295,12 @@ public class GameData {
                 // FIX-ARG-MATCHDAY: countries of one group play friendlies with each other (FriendlyReach)
                 "friendlyReach", "str",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
-                "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num");
+                "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
+                // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
+                "from", "date", "until", "date", "successors", "refs:country", "nameHistory", "list:country_name",
+                "calendar", "enum:country_calendar");
+        // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
+        spec("country_name", "from", "date!", "until", "date", "name", "str!");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
@@ -1112,6 +1119,16 @@ public class GameData {
     /** H-05: the nicknames of a club or a person (all of them; filter on {@link HistoryName#isPeriod()}). */
     public List<HistoryName> nicknames(DataRecord record) {
         return names(record, "nicknames");
+    }
+
+    /** W65-01: a country's names by date (its {@code nameHistory}), oldest first as in the file. */
+    public List<CountryName> countryNames(DataRecord country) {
+        List<CountryName> out = new ArrayList<>();
+        JsonValue v = country == null ? null : country.json.get("nameHistory");
+        for (JsonValue x = v == null || !v.isArray() ? null : v.child; x != null; x = x.next) {
+            out.add(new CountryName(x.getString("from", ""), x.getString("until", null), x.getString("name", "")));
+        }
+        return out;
     }
 
     /** H-05: the names a club carried (a name by season), oldest first as in the file. */
@@ -2233,6 +2250,9 @@ public class GameData {
         case "place_population":
             checkPlace(specName, v, where);
             break;
+        case "country":
+            checkCountryDates(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -2272,6 +2292,65 @@ public class GameData {
      * PLACE-01: a place, and each of its population figures, has a source or the {@code placeholder} confidence (D30);
      * the years run strictly forwards; a population is more than 0; lat/lon inside the globe (same as validate.py).
      */
+    private static String dated(JsonValue v) {
+        return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /** W65-01: a dated state runs forwards, never succeeds itself, and its names by date are in order (validate.py). */
+    private void checkCountryDates(JsonValue v, String where) {
+        String start = dated(v.get("from"));
+        String end = dated(v.get("until"));
+        if (start != null && end != null && start.compareTo(end) > 0) {
+            report.error(where, "`from` " + start + " is after `until` " + end);
+        }
+        JsonValue succ = v.get("successors");
+        String id = v.getString("id", null);
+        if (succ != null && succ.isArray()) {
+            Set<String> seen = new TreeSet<>();
+            Set<String> twice = new TreeSet<>();
+            for (JsonValue x = succ.child; x != null; x = x.next) {
+                String s = x.isString() ? x.asString() : String.valueOf(x);
+                if (id != null && id.equalsIgnoreCase(s)) {
+                    report.error(where + ".successors", "a country can't succeed itself");
+                }
+                if (!seen.add(s)) {
+                    twice.add(s);
+                }
+            }
+            if (!twice.isEmpty()) {
+                report.error(where + ".successors", "named twice: " + String.join(", ", twice));
+            }
+        }
+        String last = null;
+        JsonValue names = v.get("nameHistory");
+        int i = 0;
+        for (JsonValue n = names != null && names.isArray() ? names.child : null; n != null; n = n.next, i++) {
+            String f = n.isObject() ? dated(n.get("from")) : null;
+            if (f == null) {
+                continue;
+            }
+            String w = where + ".nameHistory[" + i + "]";
+            if (last != null && f.compareTo(last) <= 0) {
+                report.error(w + ".from", f + " is not after the name before (" + last + "): names run oldest first");
+            }
+            last = f;
+            String u = dated(n.get("until"));
+            if (u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (start != null && f.compareTo(start) < 0) {
+                report.error(w + ".from", f + " is before the country's `from` " + start);
+            }
+            if (end != null && f.compareTo(end) > 0) {
+                report.error(w + ".from", f + " is after the country's `until` " + end);
+            }
+            String name = n.getString("name", null);
+            if (name != null && name.trim().isEmpty()) {
+                report.error(w + ".name", "empty");
+            }
+        }
+    }
+
     private void checkPlace(String specName, JsonValue v, String where) {
         if (!hasSourceOrPlaceholder(v)) {
             report.error(where, "needs a source, or confidence `placeholder` (D30)");
