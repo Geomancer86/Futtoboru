@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | QOL-DESK (delegate GB-2 questions, reporter letters, tabled motions) | WORKSTATION | `ws/QOL-DESK` | 2026-12-05 |
 | GB-3 FA council seat (Association route) | WORKSTATION | `ws/GB-3` | 2026-12-05 |
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
-| ARG-PLAY-2 (Argentina: engine season windows on the calendar year) | WORKSTATION | `ws/ARG-PLAY-2` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -37,7 +36,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Countries:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ARG-PLAY-3..6 | Argentina playable, after ARG-PLAY-1 (merged; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in **pesos moneda nacional (m$n)** (WS PM research 5 Dec, producer to confirm: amateur 1893-1930 = no player contracts, club money in paper pesos; 1931 professional contracts + fees in pesos, e.g. Ferreyra 1932 35,000 pesos; dollar-denominated contracts only in the modern high-inflation era; model the paper/gold premium as an era fact: volatile 1890-99, fixed 2.27 paper per gold 1899-1914 and 1927-29; £ only as an optional comparison line); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
+| ARG-PLAY-2b..6 | Argentina playable, after ARG-PLAY-1/2 (merged; **2b** SeasonCalendar.startYearOf/playedSeasonOf ~30 call sites still on England's April turn (AuthorityManager, AnnualMeeting, TestMatches, ClubBooks keys, loadSeasons band keys) + southern-hemisphere climate (frost, winter upkeep) + ClubKits labels; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in **pesos moneda nacional (m$n)** (WS PM research 5 Dec, producer to confirm: amateur 1893-1930 = no player contracts, club money in paper pesos; 1931 professional contracts + fees in pesos, e.g. Ferreyra 1932 35,000 pesos; dollar-denominated contracts only in the modern high-inflation era; model the paper/gold premium as an era fact: volatile 1890-99, fixed 2.27 paper per gold 1899-1914 and 1927-29; £ only as an optional comparison line); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
 | SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**

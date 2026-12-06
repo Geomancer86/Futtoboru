@@ -1664,3 +1664,4 @@
 - 2026-12-05 · DONE · ELECT-92 · merged (1892 expansion campaign player + AI; brief had asked Historical to force the real lists, reverted before merge: D17, game vote decides in every mode; numbers D30; League1892CareerBotTest slow, watch Jenkins). Season 4 release notes updated
 
 - 2026-12-05 · DONE · ES-ELECT92 · merged (usted register). FIX-RED479/479b (other WS session) fixed tu-register strings from ES-LEVERS/SCOT-PRO, thanks. CLAIM · PROMO-91 (promote R-859..861 into season-1891-92)
+- 2026-12-05 · DONE · ARG-PLAY-2 · merged 0c3ee74f (36 windows via SeasonWindow + SeasonWindowGuardTest; merge fix: TabledMotions/ExpansionCampaign guard hits; guard + register + touched tests green on merged tree) · leftovers -> ARG-PLAY-2b: SeasonCalendar.startYearOf/playedSeasonOf ~30 call sites (AuthorityManager, AnnualMeeting, TestMatches, ClubBooks keys, loadSeasons band keys 1893->1892); southern-hemisphere climate; ClubKits labels
