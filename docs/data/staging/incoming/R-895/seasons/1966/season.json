@@ -1,0 +1,122 @@
+{
+  "id": "1966",
+  "name": "1966 Season",
+  "description": "Staged pack for the 1966 season (calendar-year season): the Chilean Primera Division and the Peruvian Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1966-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile66.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+  ],
+  "countries": [
+    "chile",
+    "peru"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile66.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile66.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile66.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-13",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966",
+          "notes": "First match date 13 August 1966 as given in the page's header (Saturday); the season ran to 19 February 1967. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1966",
+      "competition": "chilean-primera-division",
+      "name": "1966 Chilean Primera Division",
+      "participants": [
+        "universidad-catolica",
+        "colo-colo",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "palestino",
+        "magallanes",
+        "deportes-la-serena",
+        "green-cross-temuco",
+        "cd-ohiggins",
+        "union-la-calera",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "union-san-felipe",
+        "union-espanola",
+        "san-luis-quillota",
+        "santiago-morning",
+        "club-deportivo-ferrobadminton"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile66.html"
+      ],
+      "notes": "R-895. "
+    },
+    {
+      "id": "peruvian-primera-division-1966",
+      "competition": "peruvian-primera-division",
+      "name": "1966 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "universitario-de-deportes",
+        "sport-boys",
+        "alianza-lima",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "club-atletico-grau",
+        "defensor-lima",
+        "melgar-1966-peru",
+        "defensor-arica-lima",
+        "mariscal-sucre-fc",
+        "deportivo-municipal-lima",
+        "alfonso-ugarte-peru",
+        "octavio-espinosa-peru",
+        "carlos-concha-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+      ],
+      "notes": "R-895. First Descentralizado: 14 clubs including provincial clubs; 2-1-0 points; single home-and-away round robin, no round or date per match on the page."
+    }
+  ]
+}

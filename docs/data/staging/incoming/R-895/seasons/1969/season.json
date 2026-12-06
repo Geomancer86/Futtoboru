@@ -1,0 +1,70 @@
+{
+  "id": "1969",
+  "name": "1969 Season",
+  "description": "Staged pack for the 1969 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1969-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile69.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile69.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1969",
+      "competition": "chilean-primera-division",
+      "name": "1969 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "union-espanola",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "deportes-la-serena",
+        "cd-ohiggins",
+        "cd-antofagasta",
+        "magallanes",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "green-cross-temuco",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "palestino",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-morning"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile69.html"
+      ],
+      "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase (Metropolitano, Provincial) is not. Printed points include first-phase bonus points (5 to 1 for the top five of each first-phase table). The six-club final stage is in the playoff file."
+    }
+  ]
+}

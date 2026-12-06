@@ -1,0 +1,35 @@
+[
+  {
+    "id": "melgar-1966-peru",
+    "name": "Melgar",
+    "fullName": "Melgar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Melgar\" in the 1966 Peruvian Primera Division (8th, relegated to the Copa Peru 1967), one of four invited provincial clubs. The page prints no city or founding date; not merged with foot-ball-club-melgar (Arequipa) on name alone: review whether it is the same club."
+  },
+  {
+    "id": "alfonso-ugarte-peru",
+    "name": "Alfonso Ugarte",
+    "fullName": "Alfonso Ugarte",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Alfonso Ugarte\" in the 1966 Peruvian Primera Division (12th, relegated to the Copa Peru 1967), an invited provincial club. City and founding date not printed on the page read; no existing record to match."
+  },
+  {
+    "id": "octavio-espinosa-peru",
+    "name": "Octavio Espinosa",
+    "fullName": "Octavio Espinosa",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Octavio Espinosa\" in the 1966 Peruvian Primera Division (13th, relegated to the Copa Peru 1967), an invited provincial club. City and founding date not printed on the page read; no existing record to match."
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "id": "1968",
+  "name": "1968 Season",
+  "description": "Staged pack for the 1968 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1968-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile68.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile68.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile68.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile68.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1968",
+      "competition": "chilean-primera-division",
+      "name": "1968 Chilean Primera Division",
+      "participants": [
+        "santiago-wanderers",
+        "universidad-catolica",
+        "universidad-de-chile",
+        "palestino",
+        "huachipato-talcahuano",
+        "audax-italiano",
+        "green-cross-temuco",
+        "deportes-concepcion",
+        "santiago-morning",
+        "everton-vina-del-mar"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile68.html"
+      ],
+      "notes": "R-895. Only the final stage (Torneo Nacional, 10 clubs, 90 matches) is staged; the Metropolitano, Provincial, Promocional, Serie A/B stages of the 18 first-division clubs are not (see RESEARCH.md)."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "1967",
+  "name": "1967 Season",
+  "description": "Staged pack for the 1967 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1967-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile67.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile67.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile67.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile67.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1967, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1967",
+      "competition": "chilean-primera-division",
+      "name": "1967 Chilean Primera Division",
+      "participants": [
+        "universidad-de-chile",
+        "universidad-catolica",
+        "colo-colo",
+        "union-espanola",
+        "magallanes",
+        "huachipato-talcahuano",
+        "deportes-la-serena",
+        "union-san-felipe",
+        "santiago-morning",
+        "audax-italiano",
+        "cd-ohiggins",
+        "palestino",
+        "santiago-wanderers",
+        "everton-vina-del-mar",
+        "green-cross-temuco",
+        "rangers-talca",
+        "union-la-calera",
+        "san-luis-quillota"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile67.html"
+      ],
+      "notes": "R-895. "
+    }
+  ]
+}
