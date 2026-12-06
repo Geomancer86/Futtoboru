@@ -375,7 +375,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // ECO-13: the League's pools (1959-60 on) and TV (1964-65 on) money, equal shares to every member club
         int distSeason = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
-                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
+                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)); // C2-15
         List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
                 com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
                         edition != null && edition.getStartDate() != null ? edition.getStartDate()
@@ -448,7 +449,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
         if (currentGame.getGameDate() != null) {
             com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
-                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)) + 1, 9, 1));
         }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {

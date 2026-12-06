@@ -290,8 +290,10 @@ public final class AnnualMeeting {
             return made;
         }
         ReElection vote = season.getReElection();
-        int year = season.getStartDate() != null ? season.getStartDate().getYear() : SeasonCalendar.startYearOf(now.toLocalDate());
-        LocalDateTime from = seasonStart(game, year);
+        String country = Leagues.calendarCountry(league); // C2-15: the league's own calendar, never the career's
+        int year = season.getStartDate() != null ? season.getStartDate().getYear()
+                : SeasonCalendar.startYearOf(now.toLocalDate(), country);
+        LocalDateTime from = seasonStart(game, year, country);
         List<LeagueStandingRow> table = season.getFinalStandings();
 
         Map<Long, Club> clubs = new LinkedHashMap<>();
@@ -553,10 +555,10 @@ public final class AnnualMeeting {
     }
 
     /** The day the club's books for the season begin: the last 1 May rollover, or the game's start in its first season. */
-    static LocalDateTime seasonStart(SaveGame game, int year) {
+    static LocalDateTime seasonStart(SaveGame game, int year, String country) {
         LocalDateTime gameStart = game.getGameStartDate();
-        if (gameStart == null || year > SeasonCalendar.startYearOf(gameStart.toLocalDate())) {
-            return ContractCalendar.nextSeasonStart(year - 1);
+        if (gameStart == null || year > SeasonCalendar.startYearOf(gameStart.toLocalDate(), country)) {
+            return ContractCalendar.nextSeasonStart(country, year - 1);
         }
         return gameStart;
     }
