@@ -5,7 +5,8 @@
   "start": "1965-01-01T04:00:00",
   "sources": [
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
-    "https://www.rsssf.org/tablesa/arg65.html"
+    "https://www.rsssf.org/tablesa/arg65.html",
+    "https://en.wikipedia.org/wiki/1965_in_association_football"
   ],
   "countries": [
     "uruguay",
@@ -16,7 +17,15 @@
     "colombia",
     "bolivia",
     "venezuela",
-    "ecuador"
+    "ecuador",
+    "sweden",
+    "norway",
+    "denmark",
+    "finland",
+    "iceland",
+    "soviet-union",
+    "hungary",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -243,6 +252,108 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "sweden",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "norway",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "denmark",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "finland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "iceland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "soviet-union",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "hungary",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
     }
   ],
   "editions": [
@@ -599,5 +710,24 @@
       ],
       "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (played, won, drawn, lost, points; no goals). Mariscal Sucre champions and promoted; Atletico Chalaco relegated to the Liga del Callao. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
     }
-  ]
+  ],
+  "countryTiers": {
+    "argentina": "T1",
+    "sweden": "T3",
+    "norway": "T3",
+    "denmark": "T3",
+    "finland": "T3",
+    "iceland": "T3",
+    "soviet-union": "T3",
+    "hungary": "T3",
+    "brazil": "T3",
+    "uruguay": "T3",
+    "chile": "T3",
+    "paraguay": "T3",
+    "peru": "T3",
+    "colombia": "T3",
+    "ecuador": "T3",
+    "bolivia": "T3",
+    "venezuela": "T3"
+  }
 }

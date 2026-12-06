@@ -16,7 +16,43 @@
     "spain",
     "france",
     "netherlands",
-    "portugal"
+    "portugal",
+    "argentina",
+    "west-germany",
+    "wales",
+    "ireland",
+    "republic-of-ireland",
+    "belgium",
+    "austria",
+    "switzerland",
+    "sweden",
+    "norway",
+    "denmark",
+    "finland",
+    "iceland",
+    "soviet-union",
+    "poland",
+    "czechoslovakia",
+    "hungary",
+    "romania",
+    "bulgaria",
+    "east-germany",
+    "albania",
+    "yugoslavia",
+    "greece",
+    "turkey",
+    "cyprus",
+    "malta",
+    "luxembourg",
+    "brazil",
+    "uruguay",
+    "chile",
+    "paraguay",
+    "peru",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "editions": [
     {
@@ -918,6 +954,262 @@
         ],
         "notes": "RP-19b: dates not printed on the pages read."
       }
+    },
+    {
+      "country": "england",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "scotland",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "italy",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "spain",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "west-germany",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "france",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "netherlands",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "portugal",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "wales",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "ireland",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "republic-of-ireland",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "belgium",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "austria",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "switzerland",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "sweden",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "norway",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "denmark",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "finland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "iceland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "soviet-union",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "poland",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "czechoslovakia",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "hungary",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "romania",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "bulgaria",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "east-germany",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "albania",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "yugoslavia",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "greece",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "turkey",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "cyprus",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "malta",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "luxembourg",
+      "notes": "W65-11 shell: calendar SJ (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "mexico",
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
     }
-  ]
+  ],
+  "countryTiers": {
+    "england": "T1",
+    "scotland": "T1",
+    "argentina": "T1",
+    "italy": "T2",
+    "spain": "T2",
+    "west-germany": "T2",
+    "france": "T2",
+    "netherlands": "T2",
+    "portugal": "T2",
+    "wales": "T3",
+    "ireland": "T3",
+    "republic-of-ireland": "T3",
+    "belgium": "T3",
+    "austria": "T3",
+    "switzerland": "T3",
+    "sweden": "T3",
+    "norway": "T3",
+    "denmark": "T3",
+    "finland": "T3",
+    "iceland": "T3",
+    "soviet-union": "T3",
+    "poland": "T3",
+    "czechoslovakia": "T3",
+    "hungary": "T3",
+    "romania": "T3",
+    "bulgaria": "T3",
+    "east-germany": "T3",
+    "albania": "T3",
+    "yugoslavia": "T3",
+    "greece": "T3",
+    "turkey": "T3",
+    "cyprus": "T3",
+    "malta": "T3",
+    "luxembourg": "T3",
+    "brazil": "T3",
+    "uruguay": "T3",
+    "chile": "T3",
+    "paraguay": "T3",
+    "peru": "T3",
+    "colombia": "T3",
+    "ecuador": "T3",
+    "bolivia": "T3",
+    "venezuela": "T3",
+    "mexico": "T3"
+  }
 }
