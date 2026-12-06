@@ -1637,3 +1637,4 @@
 - 2026-12-05 · NOTE · D69 · producer: no feature freeze (D57 12/20 Dec freezes + 9 Dec lever wait void); CLAUDE.md, ROADMAP D69, BOARD Ready queue refilled (FIX-SOAK-LINFIELD, CARRY-92/93, RES-PACK-A, PACK-94..97, ARG-PLAY-1, SCOT-PLAY-1, GB-2, DEPTH-*, QOL-INBOX/PREVIEW/DASH)
 - 2026-12-05 · CLAIM · FIX-SOAK-LINFIELD, QOL-INBOX, QOL-PREVIEW+QOL-DASH, GB-2 · WS PM (D69 queue)
 - 2026-12-05 · DONE · QOL-INBOX · merged 91d6a1a9 (other clubs' results in a weekly Back numbers digest, Settings > Gameplay toggle default on; own results/draws/mandatory stay letters; MessageManager EOL normalised, 1 real line)
+- 2026-12-05 · CLAIM · DEPTH-TICKETS · WS PM (D69 queue)
