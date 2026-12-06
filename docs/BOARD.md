@@ -9,10 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ECO-09 (D73, ECONOMY_1965): redenomination and Decimal Day era events | WORKSTATION | `ws/ECO-09` | 2026-12-06 |
+| ECO-14 (D73, ECONOMY_1965): floodlights as a ground upgrade | WORKSTATION | `ws/ECO-14` | 2026-12-06 |
+| TRF-12 (D73, TRANSFERS_ABROAD): residency and quotas | WORKSTATION | `ws/TRF-12` | 2026-12-06 |
 | C2-10 (D73, COMPETITIONS_V2): tie resolver | WORKSTATION | `ws/C2-10` | 2026-12-06 |
 | MGR-01 (D73, MANAGER_CAREER): ladder.json (rungs, powers, posts per country) + loader + validator | WORKSTATION | `ws/MGR-01` | 2026-12-06 |
-| TRF-10 (D73, TRANSFERS_ABROAD): the three gates (exit/clearance/entry) | WORKSTATION | `ws/TRF-10` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
