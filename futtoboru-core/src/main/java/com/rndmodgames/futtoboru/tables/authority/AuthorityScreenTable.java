@@ -214,7 +214,8 @@ public class AuthorityScreenTable extends VisTable {
         t.setName(BODY_ROW_PREFIX + body);
         VisLabel name = wrapped(new WrapLabel(bodyText(BODY_KEY, body)));
         name.setColor(UiTheme.color("text.heading"));
-        t.add(name).width(UiTheme.size("col.wide")).left().top();
+        name.setAlignment(com.badlogic.gdx.utils.Align.topLeft); // ARG-PLAYTEST: a long name (the AAFL) wraps flush left
+        t.add(name).width(UiTheme.size("col.wide")).left().top().padRight(UiTheme.space("md"));
         VisLabel role = new WrapLabel(bodyText(ROLE_KEY, body));
         role.setWrap(true);
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
