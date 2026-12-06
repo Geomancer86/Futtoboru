@@ -11,13 +11,14 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 
-/** W65-05: the foreign-leagues manifest loads, Argentina is its only entry, and the loader reads more than one. */
+/** W65-05: the foreign-leagues manifest loads, Argentina is its first entry (W65-07 adds the others), and the loader reads more than one. */
 class ForeignLeagueManifestTests {
 
     @Test
-    void gameManifestHoldsArgentinaOnly() {
+    void gameManifestStartsWithArgentina() {
         List<ForeignLeagueManifest.Entry> all = ForeignLeagueManifest.entries();
-        assertEquals(1, all.size());
+        assertEquals(12, all.size(), "Argentina and the eleven leagues of W65-07");
+        assertEquals(ForeignLeagues.ARGENTINA, all.get(0).id());
         ForeignLeagueManifest.Entry arg = ForeignLeagueManifest.entry(ForeignLeagues.ARGENTINA);
         assertNotNull(arg);
         assertEquals("argentina", arg.country());

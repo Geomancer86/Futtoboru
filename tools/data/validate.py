@@ -3885,7 +3885,65 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
         n_ph = sum(1 for p in people.values() if p.get("confidence") == "placeholder")
         if n_ph:
             rep.warn(f"season {sid}", f"{n_ph} people are placeholders")
+    check_foreign_manifest(root.parent / "foreign" / "leagues.json", s, rep)
     return rep
+
+
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes"}
+
+
+def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
+    """W65-07: foreign/leagues.json (WORLD_1965 5.3): unique ids, a known country, a calendar code, a detail word,
+    its CSV beside it whose first season is the entry's firstYear."""
+    if not path.exists():
+        return
+    where = "foreign/leagues.json"
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        rep.error(where, f"not JSON: {e}")
+        return
+    if not isinstance(entries, list):
+        rep.error(where, "must be a list of leagues")
+        return
+    seen = set()
+    for i, e in enumerate(entries):
+        if not isinstance(e, dict):
+            rep.error(f"{where}[{i}]", "a league must be an object")
+            continue
+        w = f"{where} `{e.get('id')}`"
+        for k in sorted(set(e) - FOREIGN_FIELDS):
+            rep.error(w, f"unknown field `{k}`")
+        for k in ("id", "country", "resource"):
+            if not isinstance(e.get(k), str) or not e.get(k):
+                rep.error(w, f"`{k}` must be a non-empty string")
+        if e.get("id") in seen:
+            rep.error(w, "duplicate id")
+        seen.add(e.get("id"))
+        country = e.get("country")
+        if isinstance(country, str) and s.ids.get("country") and country.lower() not in s.ids["country"]:
+            rep.error(w, f"unknown country `{country}`")
+        if e.get("calendar", "CY") not in COUNTRY_CALENDARS:
+            rep.error(w, f"calendar must be one of {sorted(COUNTRY_CALENDARS)}")
+        if "detail" in e and detail_word(e["detail"]) is None:
+            rep.error(w, f"unknown detail `{e['detail']}`")
+        if not is_int(e.get("firstYear")):
+            rep.error(w, "`firstYear` must be a whole year")
+        data = e.get("data")
+        if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
+            rep.error(w, "`data` must be a non-empty list of file names")
+        res = e.get("resource")
+        if isinstance(res, str) and res:
+            csv_path = path.parent.parent / res
+            if not csv_path.exists():
+                rep.error(w, f"no resource {res} (python tools/data/build_foreign.py)")
+            elif is_int(e.get("firstYear")):
+                years = [int(l.split(",")[1]) for l in csv_path.read_text(encoding="utf-8").splitlines()
+                         if l[:2] in ("m,", "p,", "t,")]
+                if not years:
+                    rep.error(w, f"{res} has no season")
+                elif min(years) != e["firstYear"]:
+                    rep.error(w, f"firstYear {e['firstYear']} but {res} starts in {min(years)}")
 
 
 def resolve(kind: str, rid: str, aliases, ids, depth: int = 0):

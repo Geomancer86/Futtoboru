@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""ARG-AI-2: regenerate futtoboru-core/src/main/resources/foreign/argentina.csv from the researched Argentine seasons.
+"""ARG-AI-2, W65-07: regenerate every CSV of futtoboru-core/src/main/resources/foreign/leagues.json from the researched seasons.
 
-Reads docs/data/results_<YYYY>_argentina.csv (league), results_<YYYY>_argentina_playoff.csv (play-offs) and
-league_table_<YYYY>_argentina.csv (printed final tables); club names from the core and staging clubs.json.
-Rows without goals or without a single date are not in the in-season table and are left out. Every researched season replaces a simulated
-one; ForeignLeagues derives its last real year from the file. Usage: python tools/data/build_foreign.py [--check]
+For each manifest entry, reads docs/data/results_<YEAR>_<data>.csv (league), results_<YEAR>_<data>_playoff.csv
+(play-offs) and league_table_<YEAR>_<data>.csv (printed final tables), where <data> is each name of the entry's builder
+field `data` (default: its country) in order and <YEAR> is 1902 or 1902-03 (an AM season is keyed by its start year).
+For one year the first <data> with anything usable wins (Rio's and Sao Paulo's rival bodies: one league a year).
+Club names come from the core and staging clubs.json (clubs of the entry's country).
+Rows without goals or without a single date are not in the in-season table and are left out; a printed table is kept only
+when every positioned row has all its numbers (a positions-only table is not a table the game can show), and a row
+printed without a position is left out. Every researched season replaces a simulated one; ForeignLeagues derives its
+last real year from the file. Argentina's CSV is byte-identical to the ARG-AI-2 builder's.
+Usage: python tools/data/build_foreign.py [--check]
 """
 import csv
 import glob
@@ -15,8 +21,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "docs" / "data"
-OUT = ROOT / "futtoboru-core" / "src" / "main" / "resources" / "foreign" / "argentina.csv"
-GAMEDATA = ROOT / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
+RESOURCES = ROOT / "futtoboru-core" / "src" / "main" / "resources"
+MANIFEST = RESOURCES / "foreign" / "leagues.json"
+OUT = RESOURCES / "foreign" / "argentina.csv"
+GAMEDATA = RESOURCES / "gamedata"
+ARGENTINA = "argentine-primera-division"
+NUMBERS = ("played", "won", "drawn", "lost", "gf", "ga", "points")
 
 
 def read_csv(path):
@@ -24,15 +34,19 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
-def club_names():
-    """-> (id -> name, id -> [(from, to or None, name)] from nameHistory)."""
+def manifest(path=MANIFEST):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def club_names(country="argentina"):
+    """-> (id -> name, id -> [(from, to or None, name)] from nameHistory) of one country's clubs."""
     names, history = {}, {}
     files = sorted(GAMEDATA.glob("**/clubs.json")) + [DATA / "staging" / "clubs.json"]
     for p in files:
         if not p.exists():
             continue
         for c in json.loads(p.read_text(encoding="utf-8")):
-            if c.get("country") == "argentina":
+            if c.get("country") == country:
                 if c["id"] not in names:
                     names[c["id"]] = c["name"]
                     history[c["id"]] = [(h["from"], h.get("to"), h["name"]) for h in c.get("nameHistory", [])
@@ -40,53 +54,95 @@ def club_names():
     return names, history
 
 
-def years():
-    ys = set()
-    for p in glob.glob(str(DATA / "results_*_argentina.csv")):
-        m = re.search(r"results_(\d{4})_argentina\.csv$", p)
-        if m:
-            ys.add(int(m.group(1)))
-    return sorted(ys)
-
-
 def played(r):
     return all(r[k].strip() != "" for k in ("date", "home_goals", "away_goals"))
 
 
-def build(data=DATA, names=None, history=None):
-    if names is None:
-        names, history = club_names()
-    history = history or {}
-    ys = []
-    for p in glob.glob(str(data / "results_*_argentina.csv")):
-        m = re.search(r"results_(\d{4})_argentina\.csv$", p)
-        if m:
-            ys.append(int(m.group(1)))
-    ys.sort()
+def dated(r):
+    return re.fullmatch(r"\d{4}-\d\d-\d\d", r["date"].strip()) is not None
+
+
+def season_files(data, key):
+    """-> {start year: year label} of the result and table files of one <data> name."""
+    out = {}
+    for kind in ("results", "league_table"):
+        for p in glob.glob(str(data / f"{kind}_*_{key}.csv")):
+            m = re.search(rf"{kind}_((\d{{4}})(-\d{{2}})?)_{re.escape(key)}\.csv$", p)
+            if m:
+                out.setdefault(int(m.group(2)), m.group(1))
+    return out
+
+
+def table_rows(path):
+    """The printed table's rows, or [] when a positioned row lacks a number."""
+    rows = [r for r in read_csv(path) if r["pos"].strip().isdigit()]
+    if any(r[k].strip() == "" for r in rows for k in NUMBERS):
+        return []
+    return rows
+
+
+def season_lines(data, key, label, y, legacy):
+    """-> (body lines, club ids used) of one season of one <data> name."""
     body, used = [], set()
-    for y in ys:
-        for r in read_csv(data / f"results_{y}_argentina.csv"):
-            if played(r):
+    res = data / f"results_{label}_{key}.csv"
+    if res.exists():
+        for r in read_csv(res):
+            if played(r) and (legacy or dated(r)):
                 body.append(f"m,{y},{r['date']},{r['home_id']},{r['away_id']},{r['home_goals']},{r['away_goals']}")
                 used.update((r["home_id"], r["away_id"]))
-        po = data / f"results_{y}_argentina_playoff.csv"
-        if po.exists():
-            for r in read_csv(po):
-                if played(r):
-                    body.append(f"p,{y},{r['date']},{r['home_id']},{r['away_id']},{r['home_goals']},{r['away_goals']}")
-                    used.update((r["home_id"], r["away_id"]))
-        lt = data / f"league_table_{y}_argentina.csv"
-        if lt.exists():
-            for r in read_csv(lt):
-                body.append(",".join(["t", str(y), r["pos"], r["club_id"], r["played"], r["won"], r["drawn"],
-                                      r["lost"], r["gf"], r["ga"], r["points"]]))
-                used.add(r["club_id"])
+    po = data / f"results_{label}_{key}_playoff.csv"
+    if po.exists():
+        for r in read_csv(po):
+            if played(r) and (legacy or dated(r)):
+                body.append(f"p,{y},{r['date']},{r['home_id']},{r['away_id']},{r['home_goals']},{r['away_goals']}")
+                used.update((r["home_id"], r["away_id"]))
+    lt = data / f"league_table_{label}_{key}.csv"
+    if lt.exists():
+        for r in (read_csv(lt) if legacy else table_rows(lt)):
+            body.append(",".join(["t", str(y), r["pos"], r["club_id"], r["played"], r["won"], r["drawn"],
+                                  r["lost"], r["gf"], r["ga"], r["points"]]))
+            used.add(r["club_id"])
+    return body, used
+
+
+def build_league(entry, data=DATA, names=None, history=None):
+    """-> the CSV text of one manifest entry."""
+    keys = entry.get("data") or [entry["country"]]
+    legacy = entry["id"] == ARGENTINA  # ARG-AI-2: years of the result files only, tables as printed
+    if names is None:
+        names, history = club_names(entry["country"])
+    history = history or {}
+    files = {k: season_files(data, k) for k in keys}
+    if legacy:
+        files = {k: {y: lab for y, lab in v.items() if (data / f"results_{lab}_{k}.csv").exists()}
+                 for k, v in files.items()}
+    years = sorted({y for v in files.values() for y in v})
+    body, used, ys, from_keys = [], set(), [], []
+    for y in years:
+        for k in keys:
+            if y in files[k]:
+                lines, u = season_lines(data, k, files[k][y], y, legacy)
+                if lines:
+                    body += lines
+                    used |= u
+                    ys.append(y)
+                    if k not in from_keys:
+                        from_keys.append(k)
+                    break
+    if not ys:
+        raise SystemExit(f"{entry['id']}: no usable season in docs/data for {keys}")
     missing = sorted(i for i in used if i not in names)
     if missing:
-        raise SystemExit(f"no club name in clubs.json for: {missing}")
+        raise SystemExit(f"{entry['id']}: no club name in clubs.json for: {missing}")
+    if legacy:
+        first = (f"# ARG-AI: the real Argentine Primera Division {ys[0]}-{ys[-1]} (RSSSF, es/en Wikipedia; sources in "
+                 "docs/data/*_argentina.csv). GENERATED by tools/data/build_foreign.py: do not edit.")
+    else:
+        first = (f"# W65-07: the real seasons of {entry['id']} {ys[0]}-{ys[-1]} (sources in "
+                 + ", ".join(f"docs/data/*_{k}.csv" for k in from_keys)
+                 + "). GENERATED by tools/data/build_foreign.py: do not edit.")
     head = [
-        f"# ARG-AI: the real Argentine Primera Division {ys[0]}-{ys[-1]} (RSSSF, es/en Wikipedia; sources in docs/data/*_argentina.csv). "
-        "GENERATED by tools/data/build_foreign.py: do not edit.",
+        first,
         "# m,season,date,home,away,hg,ag = league match | p = play-off match | t,season,pos,club,P,W,D,L,GF,GA,Pts = printed final table | n,club,name | y,club,from,to,name = the name in force from..to (inclusive, to blank = on)",
     ]
     names_in_force = []  # y,club,from,to,name: the name in force from..to (inclusive) when it differs from n
@@ -98,16 +154,29 @@ def build(data=DATA, names=None, history=None):
     return "\n".join(lines) + "\n"
 
 
+def first_year(text):
+    """-> the first season of a built CSV."""
+    return min(int(l.split(",")[1]) for l in text.splitlines() if l[:2] in ("m,", "p,", "t,"))
+
+
+def build(data=DATA, names=None, history=None):
+    """ARG-AI-2: Argentina's CSV (kept for its tests)."""
+    return build_league({"id": ARGENTINA, "country": "argentina"}, data, names, history)
+
+
 def main():
-    text = build()
-    if "--check" in sys.argv:
-        if OUT.read_text(encoding="utf-8") != text:
-            print("argentina.csv is out of date: run python tools/data/build_foreign.py")
-            return 1
-        return 0
-    OUT.write_text(text, encoding="utf-8", newline="\n")
-    print(f"wrote {OUT} ({len(text.splitlines())} lines)")
-    return 0
+    stale = 0
+    for e in manifest():
+        out = RESOURCES / e["resource"]
+        text = build_league(e)
+        if "--check" in sys.argv:
+            if not out.exists() or out.read_text(encoding="utf-8") != text:
+                print(f"{e['resource']} is out of date: run python tools/data/build_foreign.py")
+                stale = 1
+            continue
+        out.write_text(text, encoding="utf-8", newline="\n")
+        print(f"wrote {out} ({len(text.splitlines())} lines, from {first_year(text)})")
+    return stale
 
 
 if __name__ == "__main__":
