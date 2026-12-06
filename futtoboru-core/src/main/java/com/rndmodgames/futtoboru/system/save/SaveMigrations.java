@@ -42,6 +42,9 @@ public final class SaveMigrations {
         // CAREER-02: v6 -> v7 adds the optional Person.fameLog; the fame backfill runs after the load (SaveCodec)
         STEPS.put(6, UnaryOperator.identity());
         STEPS.put(7, SaveMigrations::addBodies);
+        // ECO-05: v8 -> v9 tags each club with its book money and turns an Argentine club's books into pesos once
+        STEPS.put(8, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrate(root,
+                DatabaseLoader.getInstance().getGameData()));
     }
 
     private SaveMigrations() {

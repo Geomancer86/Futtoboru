@@ -828,6 +828,10 @@ public final class NewCareerBuilder {
             Log.error(Log.UI_MENU, TAG, "ERROR creating the welcome letter:", e);
         }
 
+        // ECO-05 (D31): every club, the player's and the AI's, keeps its books in its country's money on the day
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(currentGame.getAllClubs(),
+                currentGame.getGameDate());
+
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
     }
