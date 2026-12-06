@@ -11,7 +11,9 @@
   "countries": [
     "england",
     "mexico",
-    "scotland"
+    "scotland",
+    "italy",
+    "spain"
   ],
   "editions": [
     {
@@ -518,6 +520,137 @@
         "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
       ],
       "notes": "RP-16a: Manchester United 2-2 Liverpool, Old Trafford, 14 August 1965, 48,502; shield shared as printed. One match in charityshield_1965.csv."
+    },
+    {
+      "id": "serie-a-1965-66",
+      "competition": "serie-a",
+      "name": "1965-66 Serie A",
+      "participants": [
+        "internazionale-milano",
+        "bologna-fc-1909",
+        "ssc-napoli",
+        "acf-fiorentina",
+        "juventus",
+        "vicenza-calcio",
+        "ac-milan",
+        "as-roma",
+        "brescia-calcio",
+        "torino-fc",
+        "cagliari-calcio",
+        "calcio-foggia-1920",
+        "lazio",
+        "atalanta-bc",
+        "spal-ferrara",
+        "uc-sampdoria",
+        "catania-fc",
+        "varese-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A",
+        "https://www.rsssf.org/tablesi/ital66.html"
+      ],
+      "notes": "RP-19a: 18 clubs, 306 matches (results_1965-66_italy.csv, dated from RSSSF matchday pages; Wikipedia grid agrees); every club's table row reproduces from the results."
+    },
+    {
+      "id": "serie-b-1965-66",
+      "competition": "serie-b",
+      "name": "1965-66 Serie B",
+      "participants": [
+        "venezia-1965",
+        "lecco-1965",
+        "mantova-1911",
+        "reggina-1914",
+        "genoa-cfc",
+        "verona-1965",
+        "us-livorno",
+        "messina-1965",
+        "calcio-padova",
+        "us-catanzaro-1929",
+        "potenza-1965",
+        "novara-calcio",
+        "modena-fc",
+        "us-alessandria",
+        "palermo-fc",
+        "ac-reggiana-1919",
+        "pisa-sc",
+        "pro-patria-1965",
+        "ac-monza",
+        "trani-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+      ],
+      "notes": "RP-19a: 20 clubs, final table only (league_table_1965-66_italy-b.csv), no results; the page prints no city."
+    },
+    {
+      "id": "la-liga-1965-66",
+      "competition": "la-liga",
+      "name": "1965-66 La Liga",
+      "participants": [
+        "athletic-club-de-madrid",
+        "madrid-fc",
+        "fc-barcelona",
+        "real-zaragoza",
+        "athletic-club",
+        "elche-cf",
+        "pontevedra-1965",
+        "sevilla-fc",
+        "valencia-cf",
+        "ud-las-palmas",
+        "cordoba-cf",
+        "rcd-espanyol",
+        "malaga-cf",
+        "ce-sabadell",
+        "rcd-mallorca",
+        "real-betis"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_La_Liga"
+      ],
+      "notes": "RP-19a: 16 clubs, 240 matches (results_1965-66_spain.csv); the Wikipedia grid prints no match dates (season span 4 September 1965 to 3 April 1966); every club's table row reproduces from the results."
+    },
+    {
+      "id": "segunda-division-1965-66",
+      "competition": "segunda-division",
+      "name": "1965-66 Segunda División",
+      "participants": [
+        "deportivo-la-coruna",
+        "rc-celta-de-vigo",
+        "real-gijon-1965",
+        "real-oviedo",
+        "burgos-cf-i-1965",
+        "indauchu-1965",
+        "condal-1965",
+        "real-santander-1965",
+        "ca-osasuna",
+        "real-sociedad",
+        "lerida-1965",
+        "badalona-1965",
+        "langreo-1965",
+        "cd-europa",
+        "hospitalet-1965",
+        "baracaldo-1965",
+        "hercules-cf",
+        "granada-cf",
+        "algeciras-1965",
+        "real-valladolid",
+        "levante-ud",
+        "mestalla-1965",
+        "calvo-sotelo-1965",
+        "cd-tenerife",
+        "rayo-vallecano",
+        "real-murcia",
+        "recreativo-de-huelva",
+        "cadiz-cf",
+        "constancia-1965",
+        "ad-ceuta-fc",
+        "melilla-1965",
+        "badajoz-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+      ],
+      "notes": "RP-19a: two groups of 16 (North: Deportivo La Coruña ... Baracaldo; South: Hércules ... Badajoz), final tables only (league_table_1965-66_spain-b.csv, groups marked in the note), no results."
     }
   ],
   "calendar": {
