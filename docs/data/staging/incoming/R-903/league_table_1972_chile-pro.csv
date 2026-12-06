@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1972,1,colo-colo,34,23,6,5,90,37,52,champion (printed),https://www.rsssf.org/tablesc/chile72.html
+1972,2,union-espanola,34,20,9,5,48,20,49,table prints 34 played; the rows hold 33 because the first-half Union Espanola v Union San Felipe line is not printed (the round 17 line printed as Universidad Catolica 2-0 Union San Felipe is a repeat of round 25 and is not staged),https://www.rsssf.org/tablesc/chile72.html
+1972,3,universidad-de-chile,34,19,8,7,72,38,46,,https://www.rsssf.org/tablesc/chile72.html
+1972,4,deportes-concepcion,34,16,11,7,48,31,43,,https://www.rsssf.org/tablesc/chile72.html
+1972,5,green-cross-temuco,34,15,13,6,55,43,43,,https://www.rsssf.org/tablesc/chile72.html
+1972,6,deportes-la-serena,34,14,11,9,52,41,39,,https://www.rsssf.org/tablesc/chile72.html
+1972,7,universidad-catolica,34,14,11,9,42,41,39,,https://www.rsssf.org/tablesc/chile72.html
+1972,8,magallanes,34,13,11,10,62,54,37,,https://www.rsssf.org/tablesc/chile72.html
+1972,9,huachipato-talcahuano,34,13,11,10,40,32,37,,https://www.rsssf.org/tablesc/chile72.html
+1972,10,deportes-naval,34,12,7,15,45,52,31,,https://www.rsssf.org/tablesc/chile72.html
+1972,11,club-de-deportes-lota-schwager,34,9,12,13,40,52,30,,https://www.rsssf.org/tablesc/chile72.html
+1972,12,cd-ohiggins,34,8,10,16,45,54,26,,https://www.rsssf.org/tablesc/chile72.html
+1972,13,union-la-calera,34,8,8,18,45,62,24,,https://www.rsssf.org/tablesc/chile72.html
+1972,14,santiago-wanderers,34,8,8,18,36,59,24,,https://www.rsssf.org/tablesc/chile72.html
+1972,15,cd-antofagasta,34,10,4,20,42,66,24,,https://www.rsssf.org/tablesc/chile72.html
+1972,16,rangers-talca,34,8,8,18,32,62,24,,https://www.rsssf.org/tablesc/chile72.html
+1972,17,union-san-felipe,34,9,5,20,44,64,23,table prints 34 played; the rows hold 33 (see Union Espanola: the round 17 line printed as Universidad Catolica 2-0 Union San Felipe is not staged),https://www.rsssf.org/tablesc/chile72.html
+1972,18,everton-vina-del-mar,34,7,7,20,36,66,21,relegated (printed),https://www.rsssf.org/tablesc/chile72.html
