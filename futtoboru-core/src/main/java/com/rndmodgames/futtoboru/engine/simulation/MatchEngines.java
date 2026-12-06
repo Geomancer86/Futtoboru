@@ -68,6 +68,14 @@ public final class MatchEngines {
         if (MatchEngine.ECS.equals(idFor(game))) {
             return new EcsMatchEngineAdapter();
         }
+        return instantFor(game);
+    }
+
+    /**
+     * The instant result for {@code game}, with the MATCH-02 interval hook ({@link #forGame} on an instant world; LD-04:
+     * a quick league's AI matches on any world).
+     */
+    public static MatchEngine instantFor(SaveGame game) {
         com.rndmodgames.futtoboru.data.Club mine = game != null ? game.getCurrentClub() : null;
         return new InstantMatchEngine(IntervalWords.hook(mine != null ? mine.getId() : null, null,
                 java.util.Map.of(), MatchSimulator.roomShift(game)));

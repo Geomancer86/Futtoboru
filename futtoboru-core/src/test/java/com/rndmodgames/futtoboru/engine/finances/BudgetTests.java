@@ -137,7 +137,7 @@ class BudgetTests extends BaseTest {
         club.setClubBalance(new BigDecimal("-20.00"));
         ClubExpenses w2 = week("5.00", "1.00", "1.00");
         count(budgets, club, w2, WEEK1.plusWeeks(1));
-        // FIN-OD re-pin: Bank Rate 3% + 1 point on 15 Sep 1888 = 4% a year on the 20.00, a week's worth (0.0154)
+        // ECO-16b re-pin: sourced Bank Rate 4% (13 Sep 1888) + 1 point = 5% a year on the 20.00, a week's worth (0.0192)
         assertEquals(0, new BigDecimal("0.02").compareTo(w2.getInterestExpenses()));
         assertEquals(0, new BigDecimal("7.02").compareTo(w2.getTotalExpenses()));
         assertEquals(0, new BigDecimal("0.02").compareTo(club.getBudget().getActualInterest()));
@@ -166,10 +166,11 @@ class BudgetTests extends BaseTest {
         assertEquals("FINANCE_DEBT_3", debtLetters(game).get(debtLetters(game).size() - 1).getMessageType());
         assertEquals(3, debtLetters(game).size());
         assertTrue(changes.contains(club.getId() + ":2>3"), changes.toString());
-        // FIN-OD: past the limit the guarantors were called at once; the Bank's rise of 4 October 1888 was written
+        // FIN-OD: past the limit the guarantors were called at once; ECO-16b re-pin: the sourced rises of 13 September
+        // and 4 October 1888 (R-411) were each written
         assertTrue(club.getBudget().isGuarantorsCalled());
         assertEquals(1, letters(game, BudgetManager.MESSAGE_GUARANTORS).size());
-        assertEquals(1, letters(game, BudgetManager.MESSAGE_BANK_RATE).size());
+        assertEquals(2, letters(game, BudgetManager.MESSAGE_BANK_RATE).size());
 
         // back in credit: out of debt, concern gone, a later overdraft warns again
         club.setClubBalance(new BigDecimal("50.00"));

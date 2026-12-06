@@ -375,7 +375,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // ECO-13: the League's pools (1959-60 on) and TV (1964-65 on) money, equal shares to every member club
         int distSeason = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
-                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
+                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)); // C2-15
         List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
                 com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
                         edition != null && edition.getStartDate() != null ? edition.getStartDate()
@@ -448,7 +449,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
         if (currentGame.getGameDate() != null) {
             com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
-                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)) + 1, 9, 1));
         }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {
@@ -2642,13 +2644,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
-            // PROMO-91: an AI-only founded league takes the season's sourced members (Clyde, Leith Athletic in 1891-92)
-            com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
-                    league, startYear, currentDate, Futtoboru.randomOf(game));
         } else {
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
         }
+        // PROMO-91 / FIX-LEAGUE-ENTRY: an AI-only data-founded league (Scottish, Irish, Southern) takes the season's sourced
+        // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
+        com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
+                league, startYear, currentDate, Futtoboru.randomOf(game));
+        // LD-10: a club promoted or relegated into a level of other detail changes with it (all Full: nothing)
+        com.rndmodgames.futtoboru.engine.foreign.DetailCrossing.atRollover(currentGame, league, startYear,
+                Futtoboru.randomOf(game), currentDate.toLocalDate());
         
         // The League's clubs now (G-08: after the re-election vote, if there was one), not a copy of the last season
         if (league.getLeagueClubs() != null) {

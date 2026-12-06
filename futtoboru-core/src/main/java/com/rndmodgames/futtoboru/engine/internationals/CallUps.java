@@ -139,12 +139,14 @@ public final class CallUps {
                 }
             }
         }
+        List<Club> pool = null;
         for (Fixture f : fixtures) {
             if (f.date().isBefore(day) || f.date().isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
                 continue;
             }
-            List<Pick> picks = new ArrayList<>(choose(clubs, f, f.home()));
-            picks.addAll(choose(clubs, f, f.away()));
+            pool = pool != null ? pool : withMen(game, clubs);
+            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home()));
+            picks.addAll(choose(pool, f, f.away()));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 if (messages != null && pick.club() == game.getCurrentClub()) {
@@ -166,6 +168,20 @@ public final class CallUps {
             }
         }
         return picked;
+    }
+
+    /**
+     * LD-12 (LEAGUE_DETAIL 3.6): the clubs selectors may draw men from: those whose level holds men (Squads or more);
+     * a club of a Scores, Names or Off level has no squad to call up, so the pool holds only men who exist.
+     */
+    static List<Club> withMen(SaveGame game, List<Club> clubs) {
+        List<Club> out = new ArrayList<>();
+        for (Club c : clubs) {
+            if (com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
+                out.add(c);
+            }
+        }
+        return out;
     }
 
     /**

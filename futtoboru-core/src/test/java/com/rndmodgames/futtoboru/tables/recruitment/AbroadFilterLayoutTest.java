@@ -82,6 +82,10 @@ class AbroadFilterLayoutTest extends ScreenHarness {
             river.addPlayerContract(c);
         }
         save.getAllClubs().add(river);
+        // LD-12: Argentina's league holds men in this world (Squads); at its Historical Scores the list is empty
+        com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordLeagueDetail(save,
+                com.rndmodgames.futtoboru.system.newgame.DetailPresets.TIERS,
+                java.util.Map.of("argentina", com.rndmodgames.futtoboru.system.newgame.Detail.SQUADS));
         AbroadCard.reset();
     }
 

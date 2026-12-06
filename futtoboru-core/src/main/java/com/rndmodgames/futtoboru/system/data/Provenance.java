@@ -85,11 +85,17 @@ public final class Provenance {
 
     /** @return the {@code bank_rate} record of the change made on {@code day} (ISO date), or null */
     public static DataRecord bankRate(GameData data, String day) {
+        return bankRate(data, null, day);
+    }
+
+    /** ECO-16: the record of {@code country}'s own series dated {@code day} (null country: the Bank of England's) */
+    public static DataRecord bankRate(GameData data, String country, String day) {
         if (data == null || day == null) {
             return null;
         }
         for (DataRecord r : data.records("bank_rate", null)) {
-            if (day.equals(r.str("date"))) {
+            String of = r.str("country", null);
+            if (day.equals(r.str("date")) && java.util.Objects.equals(country, of == null || of.isBlank() ? null : of)) {
                 return r;
             }
         }

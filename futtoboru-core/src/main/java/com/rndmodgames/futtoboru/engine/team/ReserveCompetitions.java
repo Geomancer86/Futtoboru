@@ -28,7 +28,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -48,6 +48,8 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 public final class ReserveCompetitions {
 
     static final String PATH = "reserves/editions.json";
+    /** C2-15: the reserve competitions are England's: their season is England's year, never the career's */
+    static final String COUNTRY = "england";
     /** the suffix of a participant that is a club's second eleven */
     public static final String RESERVES = ":reserves";
     /** placeholder (D30): points for a win (a draw is one) */
@@ -130,7 +132,7 @@ public final class ReserveCompetitions {
 
     /** @return the season name ("1891-92") a day belongs to */
     public static String seasonOf(LocalDate day) {
-        return ContractCalendar.seasonName(ContractCalendar.seasonOf(day));
+        return ContractCalendar.seasonName(COUNTRY, ContractCalendar.seasonOf(COUNTRY, day));
     }
 
     /** @return the editions running on {@code day} that have at least one club's second eleven in this game */

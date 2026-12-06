@@ -69,7 +69,8 @@ public class ClubInfoScreenTable extends VisTable {
         // the club: its facts, its money, its staff (R-09: the secretary, who is the player, and the trainer)
         VisTable clubCard = Cards.card();
         Cards.section(clubCard, LanguageModLoader.getValue("club_information"), 2);
-        ClubFacts.clubFacts(clubCard, club);
+        ClubFacts.clubFacts(clubCard, club,
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
             Cards.section(clubCard, LanguageModLoader.getValue("club_finances"), 2);
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),

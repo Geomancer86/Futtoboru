@@ -275,6 +275,11 @@ public final class ContractCalendar {
         return seasonName(calendarYear, season);
     }
 
+    /** C2-15: the same in a country (data id; null = the career's calendar) */
+    public static String seasonName(String country, int season) {
+        return seasonName(calendarOf(country), season);
+    }
+
     /** FIX-CAL-COUNTRY: the same for a club's engagements */
     public static String seasonName(Club club, int season) {
         return seasonName(calendarOf(countryOf(club)), season);

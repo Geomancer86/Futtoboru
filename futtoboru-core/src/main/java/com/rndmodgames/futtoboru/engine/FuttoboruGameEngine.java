@@ -1661,6 +1661,8 @@ public class FuttoboruGameEngine {
         final List<Match> matchesToReschedule = new ArrayList<>();
         final Set<Match> simulatedToday = new HashSet<>();
         final List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+        /** LD-04: AI matches of a quick league on an ECS day, played on the instant result in finishDay. */
+        final List<Match> quick = new ArrayList<>();
         /** PERF-2: the player's match computed as the day's first task, recorded first; null when none. */
         PlayerMatch player;
         int matchesFound;
@@ -1823,6 +1825,10 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
+                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                    continue;
+                }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
                 if (p != null) {
                     day.prepared.add(p);
@@ -1864,6 +1870,19 @@ public class FuttoboruGameEngine {
                 simulatedToday.add(match);
                 day.matchesSimulated++;
                 Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
+            }
+        }
+        // LD-04: a quick league's AI matches on the instant result (scores, scorers, table; no event log), same seed
+        if (!day.quick.isEmpty()) {
+            MatchSimulator quick = new MatchSimulator(gameInstance, Futtoboru.randomOf(gameInstance),
+                    com.rndmodgames.futtoboru.engine.simulation.MatchEngines.instantFor(gameInstance.getCurrentGame()));
+            for (Match match : day.quick) {
+                if (resultRecorder().play(match, quick)) {
+                    simulatedToday.add(match);
+                    day.matchesSimulated++;
+                } else {
+                    Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate quick match " + match.getId());
+                }
             }
         }
         int matchesSimulated = day.matchesSimulated;

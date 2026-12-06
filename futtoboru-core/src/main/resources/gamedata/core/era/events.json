@@ -2199,6 +2199,57 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "afa-1948-players-strike",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-11-01",
+    "effective": "1948-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1948-players-strike",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.1-6.2) placeholder (D30, verify the days): the union Futbolistas Argentinos Agremiados strikes for a minimum wage, freedom of contract and recognition; the clubs finish the 1948 season with juniors. The press line of engine/recruitment/OutlawLeagues: while the strike runs (STRIKE_FROM 1948-11-01 to STRIKE_TO 1949-06-01, placeholders) a man of an Argentine club weighs an approach from abroad as more welcome (ForeignAnswer)."
+  },
+  {
+    "id": "dimayor-1949-el-dorado",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.dimayor-1949-el-dorado",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 2.2 and 6.2) placeholder (D30, verify the day): the DiMayor league plays outside FIFA (El Dorado); the day follows the market row market-colombia-1949 (outsideFifa, transfers/markets.json). OutlawLeagues: a Colombian club signs a man from a FIFA body with no fee (no clearance), and the man is barred by FIFA as an outlaw (a person bar read by TransferGates' clearance gate); AI clubs alike (D31)."
+  },
+  {
     "id": "league-1950-ninety-two-clubs",
     "kind": "authority",
     "authority": "football-league",
@@ -2280,6 +2331,32 @@
     "notes": "ER65-03 placeholder (D30): the white ball allowed in English football from 1951 (gap analysis; the cited page does not give the year, verify). Words only: reports and the match view's ball colour."
   },
   {
+    "id": "fifa-1951-pact-of-lima",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-10-01",
+    "effective": "1951-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1951-pact-of-lima",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima lets the Colombian clubs keep their foreign men until an amnesty returns them by the end of 1954 (fifa-1954-lima-amnesty). News only."
+  },
+  {
     "id": "league-1953-maximum-wage-fifteen",
     "kind": "authority",
     "authority": "football-league",
@@ -2309,6 +2386,32 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fifa-1954-lima-amnesty",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-10-15",
+    "effective": "1954-10-15",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1954-lima-amnesty",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima amnesty; OutlawLeagues.AMNESTY lifts every outlaw bar on this day (Bars.standing treats them as lifted from it). Colombia's market row returns inside FIFA on 1955-01-01 (market-colombia-1955)."
   },
   {
     "id": "press-1955-valve-ball",

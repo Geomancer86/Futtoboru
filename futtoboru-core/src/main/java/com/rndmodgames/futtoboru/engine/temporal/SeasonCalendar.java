@@ -181,6 +181,27 @@ public final class SeasonCalendar {
                 : year;
     }
 
+    /**
+     * C2-15 (D73): {@link #playedSeasonOf(LocalDate)} in a country (data id; null or one without a calendar of its
+     * own = England's), whatever the career's calendar: competitions ask this with their own country, so England and
+     * Argentina keep their own seasons in one career.
+     */
+    public static int playedSeasonOf(LocalDate date, String countryDataId) {
+        int year = startYearOf(date, countryDataId);
+        return date.isBefore(CalendarRules.forSeasonOrFirst(year - 1, countryDataId).rolloverDay(year - 1))
+                ? year - 1 : year;
+    }
+
+    /**
+     * C2-15: the data season (a season record's key year) a day belongs to for a country (data id), whatever the
+     * career's calendar: the calendar year for a country whose calendar is inverted (Argentina), else England's
+     * reckoning (a northern record, "1891-92", keys 1891 for Scotland too; PACK-91).
+     */
+    public static int dataSeasonOf(LocalDate date, String countryDataId) {
+        return CalendarRules.forSeasonOrFirst(date.getYear(), countryDataId).isInverted() ? date.getYear()
+                : defaultStartYearOf(date);
+    }
+
     /** The same season with the cup methods on the calendar of one cup competition (data id; null = the first) */
     public SeasonCalendar withCup(String competitionDataId) {
         return new SeasonCalendar(startYear, rules, rules.cup(competitionDataId), country);

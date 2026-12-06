@@ -101,6 +101,7 @@
     "training/tuning.json",
     "training/weeks.json",
     "transfers/markets.json",
+    "transfers/anchors.json",
     "travel/tuning.json"
   ]
 }

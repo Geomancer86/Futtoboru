@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * <li>Line-ups ({@link #lineUp}): a used substitute reads "Peacock for Charlton 43'", a named man who did not come on
  * "Sub: Peacock (12)" (the number from the era's {@code kit.substituteNumber}, left out when it is 0).</li>
  * <li>The report ({@link #reportLines}): "Charlton could not continue after 43 minutes and Peacock came on in his
- * place"; the keeper's case and a change for any reason have their own sentence; a man whose substitute the
+ * place"; the keeper's case and a change for any reason have their own sentence, and a keeper replaced by an outfield
+ * substitute names the man who went in goal (SUB-05d: "Smith went in goal; Jones came on for Rose 43'"); a man whose substitute the
  * foreigners-per-sheet limit refused has one too (FIX-UI65), and so has a tactical order given at the interval and not
  * carried out (FIX-SUBORDER).</li>
  * </ul>
@@ -81,8 +82,11 @@ public final class SubstituteWords {
         Long clubId = home ? match.getHomeClubId() : match.getAwayClubId();
         Club club = game != null && clubId != null ? game.getClubById(clubId) : null;
         for (Substitution s : made(match, clubId)) {
-            String key = s.getReason() == Substitution.Reason.KEEPER ? "match_sub_keeper" : "match_sub_on";
-            lines.add(fill(text.apply(key), name(club, s.getOnId()), name(club, s.getOffId()), minute(s)));
+            // SUB-05d: a keeper replaced by an outfield substitute says who went in goal
+            String key = s.getKeeperId() != null ? "match_sub_keeper_gloves"
+                    : s.getReason() == Substitution.Reason.KEEPER ? "match_sub_keeper" : "match_sub_on";
+            lines.add(fill(text.apply(key), name(club, s.getOnId()), name(club, s.getOffId()), minute(s),
+                    name(club, s.getKeeperId())));
         }
         int number = number(match, game);
         for (Long id : unused(match, home)) {
@@ -103,11 +107,12 @@ public final class SubstituteWords {
                 continue;
             }
             Club club = game != null && s.getClubId() != null ? game.getClubById(s.getClubId()) : null;
-            String key = s.getReason() == Substitution.Reason.KEEPER ? "match_sub_report_keeper"
-                    : s.getReason() == Substitution.Reason.TACTICAL ? "match_sub_report_tactical"
-                            : "match_sub_report_injury";
+            String key = s.getKeeperId() != null ? "match_sub_report_keeper_gloves" // SUB-05d: who went in goal
+                    : s.getReason() == Substitution.Reason.KEEPER ? "match_sub_report_keeper"
+                            : s.getReason() == Substitution.Reason.TACTICAL ? "match_sub_report_tactical"
+                                    : "match_sub_report_injury";
             lines.add(fill(text.apply(key), name(club, s.getOnId()), name(club, s.getOffId()), minute(s),
-                    club != null ? String.valueOf(club.getName()) : "?"));
+                    club != null ? String.valueOf(club.getName()) : "?", name(club, s.getKeeperId())));
         }
         // FIX-UI65: a man whose substitute the foreigners-per-sheet limit refused at the interval (FIX-QUOTA2) stayed on
         for (Long personId : match.getSubsRefused()) {

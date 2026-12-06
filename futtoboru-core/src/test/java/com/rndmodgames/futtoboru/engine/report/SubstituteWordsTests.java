@@ -35,12 +35,14 @@ public class SubstituteWordsTests {
 
     private static Function<String, String> text() {
         Properties p = new Properties();
-        try (java.io.Reader r = java.nio.file.Files.newBufferedReader(java.nio.file.Paths.get(
-                "src/main/resources/mods/language/fragments/en_uk/SUB-06.properties"),
-                java.nio.charset.StandardCharsets.UTF_8)) {
-            p.load(r);
-        } catch (java.io.IOException e) {
-            throw new java.io.UncheckedIOException(e);
+        for (String lane : new String[] { "SUB-06", "SUB-05d" }) {
+            try (java.io.Reader r = java.nio.file.Files.newBufferedReader(java.nio.file.Paths.get(
+                    "src/main/resources/mods/language/fragments/en_uk/" + lane + ".properties"),
+                    java.nio.charset.StandardCharsets.UTF_8)) {
+                p.load(r);
+            } catch (java.io.IOException e) {
+                throw new java.io.UncheckedIOException(e);
+            }
         }
         return k -> p.containsKey(k) ? p.getProperty(k) : com.rndmodgames.localization.LanguageModLoader.getValue(k);
     }
@@ -143,6 +145,37 @@ public class SubstituteWordsTests {
         assertEquals("Rose could not continue after 11 minutes and Peacock came on in his place for Charlton Athletic.",
                 report.get(0));
         assertTrue(report.get(1).contains("Bolton Wanderers sent on Hill"), report.get(1));
+    }
+
+    /** SUB-05d: a keeper replaced by an outfield substitute: the line-up and the report say who went in goal. */
+    @Test
+    void theOutfieldManWhoWentInGoalIsNamed() {
+        Club bolton = bolton();
+        Club charlton = charlton();
+        Match m = peacockMatch(bolton, charlton);
+        // Bolton's keeper No101 hurt at 43', No109 takes the gloves, Hill (112, outfield) plays No109's place
+        m.addSubstitution(new Substitution(bolton.getId(), 43, 101L, 112L, Substitution.Reason.INJURY, 109L));
+        SaveGame g = game(bolton, charlton);
+        assertEquals(List.of("No109 went in goal; Hill came on for No101 43'"),
+                SubstituteWords.lineUp(g, m, true, TEXT));
+        List<String> report = SubstituteWords.reportLines(g, m, TEXT);
+        assertEquals(2, report.size());
+        assertEquals("With their keeper No101 hurt after 43 minutes, No109 went in goal for Bolton Wanderers and Hill "
+                + "came on in his place.", report.get(1));
+        assertEquals(List.of("Peacock for Rose 11'"), SubstituteWords.lineUp(g, m, false, TEXT), "the other side's "
+                + "change reads as before");
+    }
+
+    /** SUB-05d: a change with nobody going in goal reads as before. */
+    @Test
+    void aNormalChangeIsUnchanged() {
+        Club bolton = bolton();
+        Club charlton = charlton();
+        Match m = peacockMatch(bolton, charlton);
+        SaveGame g = game(bolton, charlton);
+        assertEquals(List.of("Peacock for Rose 11'"), SubstituteWords.lineUp(g, m, false, TEXT));
+        assertEquals(List.of("Rose could not continue after 11 minutes and Peacock came on in his place for Charlton "
+                + "Athletic."), SubstituteWords.reportLines(g, m, TEXT));
     }
 
     @Test

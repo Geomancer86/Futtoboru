@@ -307,7 +307,7 @@ public final class TestMatches {
         if (auto > 0) {
             if (first.getTestMatches() == null && !first.getFinalStandings().isEmpty()
                     && !other.getFinalStandings().isEmpty()) {
-                TestMatchSeries moved = automatic(first, other, auto, now);
+                TestMatchSeries moved = automatic(fl, first, other, auto, now);
                 first.setTestMatches(moved);
                 applyAutomatic(game, fl, second, moved);
             }
@@ -339,7 +339,7 @@ public final class TestMatches {
     TestMatchSeries arrange(SaveGame game, League fl, League second, CompetitionEdition first,
             CompetitionEdition other, int n, LocalDateTime now) {
         TestMatchSeries series = new TestMatchSeries(first.getStartDate() != null ? first.getStartDate().getYear()
-                : SeasonCalendar.startYearOf(now.toLocalDate()));
+                : yearOf(fl, now));
         List<LeagueStandingRow> top = other.getFinalStandings();
         List<LeagueStandingRow> bottom = first.getFinalStandings();
         Set<Long> playing = new HashSet<>();
@@ -386,6 +386,11 @@ public final class TestMatches {
         return series;
     }
 
+    /** C2-15: the League's season of {@code now} on its own country's calendar (England's), never the career's */
+    static int yearOf(League fl, LocalDateTime now) {
+        return SeasonCalendar.startYearOf(now.toLocalDate(), Leagues.calendarCountry(fl));
+    }
+
     /** Each undecided tie: its latest match played decides it, or a draw is replayed (capped). */
     void follow(SaveGame game, League fl, League second, TestMatchSeries series, LocalDateTime now) {
         Club own = game.getCurrentClub();
@@ -409,7 +414,7 @@ public final class TestMatches {
             int away = last.getAwayGoals();
             // C2-08: the link's tie words decide through C2-10's resolver (side A: the First Division club)
             TieResolver.Decision d = PyramidSeason.decide(mechanism(TEST_MATCHES, series.getYear() != null
-                    ? series.getYear() : SeasonCalendar.startYearOf(now.toLocalDate())),
+                    ? series.getYear() : yearOf(fl, now)),
                     new PyramidSeason.Tie<>(tie.getFirstClubId(), tie.getSecondClubId()), played(game, tie), true,
                     series.getYear() != null ? series.getYear() : 0, FALLBACK_TIE);
             if (d.kind == TieResolver.Kind.DECIDED && !"UPPER_STAYS".equals(d.how)) {
@@ -495,9 +500,9 @@ public final class TestMatches {
      * RULE-DIV: automatic promotion and relegation: the First Division's bottom n change places with the Second's top
      * n, no match played. Kept as a series of decided ties (marked automatic) so the meetings and the report see it.
      */
-    TestMatchSeries automatic(CompetitionEdition first, CompetitionEdition other, int n, LocalDateTime now) {
+    TestMatchSeries automatic(League fl, CompetitionEdition first, CompetitionEdition other, int n, LocalDateTime now) {
         TestMatchSeries series = new TestMatchSeries(first.getStartDate() != null ? first.getStartDate().getYear()
-                : SeasonCalendar.startYearOf(now.toLocalDate()));
+                : yearOf(fl, now));
         series.setAutomatic(true);
         List<LeagueStandingRow> top = other.getFinalStandings();
         List<LeagueStandingRow> bottom = first.getFinalStandings();

@@ -96,6 +96,27 @@ class LeagueRollCallTests extends BaseTest {
         assertFalse(irish.contains("clarence") || irish.contains("milford"), "Clarence and Milford gone");
     }
 
+    /** FIX-LEAGUE-ENTRY: the Southern League (England's calendar) takes its 1895-96 edition: 10 + 9, New Brompton up */
+    @Test
+    void theSouthernLeagueTakesItsSourcedEditionAtTheRollover() {
+        SaveGame save = world();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        League one = league(save, db, "southern-league", "england", "chatham-town", "clapton", "ilford", "luton-town",
+                "millwall-athletic", "reading", "royal-ordnance-factories", "southampton", "swindon-town");
+        League two = league(save, db, "southern-league-second", "england", "bromley", "chesham-town", "maidenhead",
+                "new-brompton", "old-st-stephens", "sheppey-united", "uxbridge");
+        LocalDateTime june = LocalDateTime.of(1895, 6, 1, 0, 0);
+        assertEquals(10, LeagueRollCall.members(db, one, 1895).size());
+        assertEquals(9, LeagueRollCall.members(db, two, 1895).size());
+        LeagueRollCall.apply(save, db, one, 1895, june, DatabaseLoader.getRandom());
+        LeagueRollCall.apply(save, db, two, 1895, june, DatabaseLoader.getRandom());
+        assertEquals(10, one.getLeagueClubs().size(), "Division One: " + ids(one));
+        assertEquals(9, two.getLeagueClubs().size(), "Division Two: " + ids(two));
+        assertTrue(ids(one).contains("new-brompton") && !ids(two).contains("new-brompton"), "New Brompton moves up");
+        assertTrue(ids(two).contains("wolverton-lnwr") && ids(two).contains("guildford"), "newcomers in Division Two");
+        assertEquals(0, Leagues.inTwoLeagues(save).size(), "the one-league rule holds");
+    }
+
     @Test
     void thePlayersLeagueAndASeasonWithoutAnEditionAreLeftAlone() {
         SaveGame save = world();
@@ -127,5 +148,8 @@ class LeagueRollCallTests extends BaseTest {
         List<String> withPlayer = new ArrayList<>(members);
         withPlayer.add(save.getCurrentClub().getDataId());
         assertTrue(LeagueRollCall.playersLeague(save, ireland, withPlayer), "the player's club is a member: skipped");
+        List<String> kept = new ArrayList<>(members);
+        kept.add(save.getCurrentClub().getDataId());
+        assertFalse(LeagueRollCall.playersLeague(save, own, kept), "the player's club is listed and kept: the roll call runs");
     }
 }

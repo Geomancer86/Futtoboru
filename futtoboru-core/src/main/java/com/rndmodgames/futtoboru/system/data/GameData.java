@@ -479,7 +479,12 @@ public class GameData {
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
                 "rivals", "refs:club", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
-                "place", "ref:place");
+                "place", "ref:place",
+                // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
+                "aiOnly", "bool", "stars", "refs:person",
+                // W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous
+                "stateHistory", "list:club_state");
+        spec("club_state", "from", "date", "until", "date", "country", "ref:country!");
         // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
         spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",
                 "ref:country!", "aliases", "strs", "population", "list:place_population", "lat", "num", "lon", "num",
@@ -512,6 +517,8 @@ public class GameData {
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
                 "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar",
                 "countryCalendars", "list:calendar",
+                // W65-11 (WORLD_1965 Q8): the world pack decides each country's tier (country id -> T1..T4)
+                "countryTiers", "countrytiers",
                 // START-89b: men released at the start season's retained lists, free on day one
                 "freeAgents", "refs:person",
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
@@ -726,8 +733,9 @@ public class GameData {
                 "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
-        spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
+        spec("bank_rate", "id", "str!", "country", "ref:country", "date", "date!", "rate", "num!", "reason", "str",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -746,6 +754,11 @@ public class GameData {
         // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
         spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // TRF-16: a dated real move an AI buyer makes in Historical (HistoricalAnchors); ids are data ids, not refs: the
+        // men and clubs may live in a pack or staging only, and an anchor whose man or club is absent is skipped
+        spec("transfer_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "person", "str!", "from", "str!",
+                "to", "str!", "fee", "num", "currency", "ref:currency", "feeText", "str", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
         spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
@@ -831,6 +844,7 @@ public class GameData {
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
+        PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
@@ -2281,6 +2295,21 @@ public class GameData {
                                 "tier must be a whole number " + FAN_TIER_MIN + "-" + FAN_TIER_MAX);
                     }
                 }
+            } else if (type.equals("countrytiers")) {
+                // W65-11 (WORLD_1965 Q8): an object country id -> T1..T4; the keys are checked against the countries
+                if (!v.isObject()) {
+                    expect(false, v, where, "an object of country id -> tier");
+                    break;
+                }
+                int i = 0;
+                for (JsonValue x = v.child; x != null; x = x.next, i++) {
+                    if (!x.isString() || !x.asString().matches("T[1-4]")) {
+                        report.error(where + "." + x.name, "tier must be T1, T2, T3 or T4");
+                    }
+                    if (rec != null) {
+                        rec.refs.add(new DataRecord.Ref(field, "country", x.name, i, where + "." + x.name));
+                    }
+                }
             } else if (type.equals("seasontexts")) {
                 if (!v.isObject()) {
                     expect(false, v, where, "an object of season id -> text");
@@ -2405,6 +2434,9 @@ public class GameData {
         case "country":
             checkCountryDates(v, where);
             break;
+        case "club":
+            checkClubStates(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -2446,6 +2478,33 @@ public class GameData {
      */
     private static String dated(JsonValue v) {
         return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /**
+     * W65-15: a club's {@code stateHistory} spells run oldest first without overlap, each {@code until} not before its
+     * {@code from} (dates compare as text, as a country's; same as validate.py check_club_states).
+     */
+    private void checkClubStates(JsonValue v, String where) {
+        JsonValue spans = v.get("stateHistory");
+        String lastUntil = null;
+        boolean open = false;
+        int i = 0;
+        for (JsonValue s = spans != null && spans.isArray() ? spans.child : null; s != null; s = s.next, i++) {
+            if (!s.isObject()) {
+                continue;
+            }
+            String w = where + ".stateHistory[" + i + "]";
+            String f = dated(s.get("from"));
+            String u = dated(s.get("until"));
+            if (f != null && u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (i > 0 && (open || f == null || lastUntil != null && f.compareTo(lastUntil) <= 0)) {
+                report.error(w + ".from", "overlaps the spell before: spells run oldest first");
+            }
+            open = u == null;
+            lastUntil = u;
+        }
     }
 
     /** W65-01: a dated state runs forwards, never succeeds itself, and its names by date are in order (validate.py). */
