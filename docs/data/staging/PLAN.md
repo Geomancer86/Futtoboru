@@ -853,3 +853,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-902 | Colombia + Ecuador 1967-1970 | merged (research, part) | Colombia 1967 (364/364 equal), 1968 (sum of Apertura+Finalizacion tables; one unprinted match; finals in _playoff), 1969-70 tables only (grids without fechas not staged); Ecuador national 1967-70 (1968 grid rows; 1967/69/70 tables only; 4 page-own exceptions); Guayaquil 1967-70 unchecked |
 | R-903 | Mexico 1968-69..1969-70, Chile 1971-1972 | running | `ws/R-R-903` 2026-12-06 |
 | R-904 | Rio + Sao Paulo 1971-1972 (state leagues; national Brasileiro only as a new competition) | running | `ws/R-R-904` 2026-12-06 |
+| R-905 | Peru + Uruguay 1971-1972 | running | `ws/R-R-905` 2026-12-06 |
