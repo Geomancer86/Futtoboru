@@ -107,6 +107,10 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.era.Delegate.MSG_BRIEF.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.Delegate.answered(game, m); // W-13: every motion answered
         }
+        if (com.rndmodgames.futtoboru.engine.era.Committee.MSG_INVITE.equals(type)
+                || com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.era.Committee.answered(game, m); // GB-2: stood / answered
+        }
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken
         }
