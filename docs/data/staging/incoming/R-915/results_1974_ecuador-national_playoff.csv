@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,ldu-quito,deportivo-cuenca,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974;semi-final first leg, 24 de noviembre (year not printed in the extract)"
+,deportivo-cuenca,ldu-quito,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974;semi-final second leg, 1 de diciembre (year not printed in the extract)"
+,ldu-quito,el-nacional-quito,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974;final first leg, 8 de diciembre, Olimpico Atahualpa (year not printed in the extract)"
+,el-nacional-quito,ldu-quito,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974;final second leg, 15 de diciembre, Olimpico Atahualpa (year not printed in the extract)"

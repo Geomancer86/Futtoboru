@@ -1,0 +1,59 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "cd-universidad-catolica-ecuador",
+      "liga-deportiva-universitaria-de-portoviejo",
+      "america-de-quito",
+      "emelec",
+      "atletico-riobamba-ecuador"
+    ],
+    "reason": "First-stage grid (132 cells, read twice; two reads differ in one cell, LDU Portoviejo v Univ. Catolica, staged 3-0 as the second read; RSSSF prints a different first-stage table for America and Atletico Riobamba): computed rows Univ. Catolica 9-9-4 GF 24 GA 24, LDU Portoviejo 9-8-5 GF 39 GA 24, America 9-5-8 GF 30 GA 24, Emelec GA 28, Atletico Riobamba 3-8-11 GF 21 GA 44; printed rows Univ. Catolica 10-8-4 GF 25, LDU Portoviejo GF 38, America 9-3-10 GF 29 (21 points), Emelec GA 27, Atletico Riobamba 4-7-11 GF 20 GA 43. Cells re-read once; no row changed to fit the table; staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "emelec",
+      "america-de-quito"
+    ],
+    "reason": "Octagonal grid (56 cells, re-read once, identical): computed El Nacional 7-4-3 GF 28 GA 13, Emelec 6-4-4 GF 22 GA 18, America 3-5-6 GF 9 GA 20; printed El Nacional 6-6-2 GF 27 GA 13, Emelec 7-3-4 GF 24 GA 18, America 2-6-6 GF 9 GA 21. Staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "macara",
+      "guayaquil-sport-ecuador"
+    ],
+    "reason": "Cuadrangular del No Descenso grid (24 cells, re-read once, identical; layout read as two blocks of four columns, home = row): computed Macara 4-5-3 (13 points) and Guayaquil Sport 2-5-5 (9 points) with goals equal; printed Macara 4-4-4 (12 points) and Guayaquil Sport 3-4-5 (10 points). Staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1974",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "once-caldas",
+      "deportivo-pereira"
+    ],
+    "reason": "Torneo Apertura fecha lists (182 matches; Caldas v Millonarios and America v Caldas staged with the results-matrix score 1-2 and 2-1, which agree with the printed Apertura table for Millonarios and America; the fecha lists print 0-1 and 2-0): computed Medellin 12-7-7 GA 21 vs printed 11-8-7 GA 22; Caldas 7-6-13 GF 31 GA 42 vs printed 8-5-13 GF 31 GA 41; Pereira 7-5-14 GF 21 GA 28 vs printed GF 14 GA 21 (W/D/L equal). Matches of the four clubs involved re-read once. Staged table rows are the printed Reclasificacion rows (Finalizacion matches not staged).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974"
+    ]
+  }
+]

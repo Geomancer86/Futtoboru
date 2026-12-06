@@ -1,0 +1,6 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1974-01-06,el-nacional-quito,barcelona-sc,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973;semi-final first leg
+1974-01-13,barcelona-sc,el-nacional-quito,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973;semi-final second leg
+1974-01-20,el-nacional-quito,barcelona-sc,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973;semi-final third match (the page prints three matches; aggregate printed 7-4 for El Nacional)
+1974-01-27,el-nacional-quito,cd-universidad-catolica-ecuador,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973;final first leg, Olimpico Atahualpa"
+1974-02-03,cd-universidad-catolica-ecuador,el-nacional-quito,3,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973;final second leg, Olimpico Atahualpa"

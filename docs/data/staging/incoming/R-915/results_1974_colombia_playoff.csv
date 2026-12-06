@@ -1,0 +1,33 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,atletico-nacional,deportivo-cali,3,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Apertura desempate, 11 de julio, Medellin (year not printed in the extract)"
+,deportivo-cali,atletico-nacional,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Apertura desempate, 14 de julio, Cali (year not printed in the extract)"
+1974-11-24,america-de-cali,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 1
+1974-11-24,junior-barranquilla,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 1
+1974-11-24,deportivo-pereira,deportivo-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 1
+1974-11-27,millonarios,america-de-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 2
+1974-11-27,atletico-nacional,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 2
+1974-11-27,deportivo-cali,junior-barranquilla,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 2
+1974-12-01,junior-barranquilla,atletico-nacional,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 3
+1974-12-01,millonarios,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 3
+1974-12-01,america-de-cali,deportivo-pereira,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 3
+1974-12-04,atletico-nacional,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 4
+1974-12-04,deportivo-pereira,junior-barranquilla,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 4
+1974-12-04,america-de-cali,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 4
+1974-12-06,junior-barranquilla,america-de-cali,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 5
+1974-12-06,millonarios,deportivo-pereira,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 5
+1974-12-06,deportivo-cali,atletico-nacional,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 5
+1974-12-08,millonarios,junior-barranquilla,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 6
+1974-12-08,atletico-nacional,america-de-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 6
+1974-12-08,deportivo-cali,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 6
+1974-12-11,junior-barranquilla,deportivo-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 7
+1974-12-11,america-de-cali,millonarios,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 7
+1974-12-11,deportivo-pereira,atletico-nacional,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 7
+1974-12-15,deportivo-cali,millonarios,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 8
+1974-12-15,atletico-nacional,junior-barranquilla,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 8
+1974-12-15,deportivo-pereira,america-de-cali,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 8
+1974-12-19,junior-barranquilla,deportivo-pereira,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 9
+1974-12-19,millonarios,atletico-nacional,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 9
+1974-12-19,deportivo-cali,america-de-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 9
+1974-12-22,deportivo-pereira,millonarios,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 10
+1974-12-22,america-de-cali,junior-barranquilla,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 10
+1974-12-22,atletico-nacional,deportivo-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1974;Hexagonal final fecha 10
