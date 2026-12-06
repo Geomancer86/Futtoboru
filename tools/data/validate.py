@@ -173,6 +173,23 @@ LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  
 ERA_GROUPS = ("rules", "ball", "kit", "league")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
 
+# LD-01 (D73, docs/design/LEAGUE_DETAIL.md 3.1): the six league-detail words (Detail.java), top to bottom, and the old
+# names a data file may still hold (WORLD_1965 manifest L0/L1/L2, COMPETITIONS_V2 `digest`)
+DETAIL_WORDS = ("full", "quick", "squads", "scores", "names", "off")
+DETAIL_ALIASES = {"l2": "full", "l1": "squads", "l0": "scores", "digest": "scores"}
+DETAIL_PLAYABLE = ("full", "quick")
+DETAIL_SCOPES = ("start", "T1", "T2", "T3", "T4")
+DETAIL_LEVELS = ("all", "top", "lower", "feeders")
+
+
+def detail_word(value):
+    """LD-01: the detail word of a manifest `detail` value (a word or an old name, any case); None when unknown."""
+    if not isinstance(value, str):
+        return None
+    key = value.strip().lower()
+    return key if key in DETAIL_WORDS else DETAIL_ALIASES.get(key)
+
+
 # field spec: name -> (type, required). Types: str, int, num, bool, date, datetime, strs, nums, attrs,
 # monthday (MM-DD), monthdays, ref:<kind>, refs:<kind>, refs?:<kind> (an id in no loaded pack is a warning:
 # FOUND-DIV3, a founder only a later pack holds, in a core-only tree), enum:<name>, enums:<name> (a list), list:<record spec
@@ -193,7 +210,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
-         "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
+         "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
+         "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -606,6 +624,14 @@ SPECS = {
                        "description": ("str", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-11: one language-use number (placeholder, D30)
+    # LD-01 (D73, LEAGUE_DETAIL 3.2): a league-detail preset (D72 tiers -> detail + playable; country rows win)
+    "detail_preset": {"id": ("str", True), "textKey": ("str", True), "default": ("bool", False),
+                      "rules": ("list:detail_rule", True), "countries": ("list:detail_country", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    "detail_rule": {"scope": ("enum:detail_scope", True), "levels": ("enum:detail_levels", True),
+                    "detail": ("enum:league_detail", True), "playable": ("bool", True), "notes": ("str", False)},
+    "detail_country": {"country": ("ref:country", True), "level": ("int", False), "detail": ("enum:league_detail", True),
+                       "playable": ("bool", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -675,6 +701,7 @@ PACK_FILES = {
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
     "club/stature.json": ("stature_tuning", None),
+    "detail/presets.json": ("detail_preset", None),
     "cups/charity_cups.json": ("charity_cup", None),
     "cups/charity_tuning.json": ("charity_tuning", None),
     "training/tuning.json": ("training_tuning", None),
@@ -1376,6 +1403,48 @@ def check_stature_tuning(data, where: str, rep: Report):
 CHARITY_TUNING_GROUPS = ("dates", "entry", "effects", "tickets")
 
 
+def check_detail_presets(data, where: str, rep: Report):
+    """LD-01: ids once, exactly one default; playable needs `quick` or `full`; every tier T1-T4 has a rule; a scope +
+    levels pair and a country + level pair once each in a preset."""
+    ids = Counter()
+    defaults = 0
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        ids[r.get("id")] += 1
+        defaults += r.get("default") is True
+        seen, tiers = set(), set()
+        for i, x in enumerate(r.get("rules") or []):
+            if not isinstance(x, dict):
+                continue
+            xw = f"{w}.rules[{i}]"
+            if x.get("playable") is True and x.get("detail") in DETAIL_WORDS and x["detail"] not in DETAIL_PLAYABLE:
+                rep.error(xw, f"playable needs `quick` or `full`, not `{x['detail']}`")
+            key = f"{x.get('scope')}/{x.get('levels')}"
+            if key in seen:
+                rep.error(xw, f"`{key}` is set twice")
+            seen.add(key)
+            tiers.add(x.get("scope"))
+        missing = [t for t in ("T1", "T2", "T3", "T4") if t not in tiers]
+        if missing:
+            rep.error(f"{w}.rules", "no rule for " + ", ".join(missing))
+        seen = set()
+        for i, x in enumerate(r.get("countries") or []):
+            if not isinstance(x, dict):
+                continue
+            xw = f"{w}.countries[{i}]"
+            if x.get("playable") is True and x.get("detail") in DETAIL_WORDS and x["detail"] not in DETAIL_PLAYABLE:
+                rep.error(xw, f"playable needs `quick` or `full`, not `{x['detail']}`")
+            key = f"{x.get('country')}/{x.get('level', 'all')}"
+            if key in seen:
+                rep.error(xw, f"`{key}` is set twice")
+            seen.add(key)
+    for i, n in ids.items():
+        if n > 1:
+            rep.error(where, f"preset `{i}` is listed {n} times")
+    if isinstance(data, list) and data and defaults != 1:
+        rep.error(where, f"exactly one preset is the default, found {defaults}")
+
+
 def check_charity_tuning(data, where: str, rep: Report):
     """CHARITY-01: as check_vice_tuning, for the charity cup and season-ticket groups."""
     check_vice_tuning(data, where, rep, CHARITY_TUNING_GROUPS)
@@ -1732,6 +1801,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
+               "detail/presets.json": check_detail_presets,
                "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,

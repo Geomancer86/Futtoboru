@@ -223,6 +223,15 @@ public class GameData {
         ENUMS.put("cup_round", new TreeSet<>(Arrays.asList("quarter-final", "semi-final", "final")));
         ENUMS.put("neutral_gate", new TreeSet<>(Arrays.asList("association", "shared", "home")));
         ENUMS.put("later_draws", new TreeSet<>(Arrays.asList("open-draw", "bracket")));
+        // LD-01 (LEAGUE_DETAIL 3.1-3.2): the six detail words, a preset rule's scope (a D72 tier or the start country)
+        // and which levels of that scope's pyramids it sets (`all`, the top flight, the levels below it, name-only feeders)
+        Set<String> details = new TreeSet<>();
+        for (com.rndmodgames.futtoboru.system.newgame.Detail d : com.rndmodgames.futtoboru.system.newgame.Detail.values()) {
+            details.add(d.id());
+        }
+        ENUMS.put("league_detail", details);
+        ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
+        ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
     }
 
     /** H-05: the fan-love scale of a squad entry. */
@@ -520,6 +529,15 @@ public class GameData {
                 "sources", "strs!", "notes", "str",
                 // CAREER-04a: the standing-policy share of the delegated-learning row (optional)
                 "policyEasy", "num", "policyNormal", "num", "policyHard", "num");
+        // LD-01 (D73, LEAGUE_DETAIL 3.2): a league-detail preset, D72 tiers -> the two dials (detail, playable), with
+        // per-country rows that win over the tier rules; nothing in play reads it yet
+        spec("detail_preset", "id", "str!", "textKey", "str!", "default", "bool", "rules", "list:detail_rule!",
+                "countries", "list:detail_country", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("detail_rule", "scope", "enum:detail_scope!", "levels", "enum:detail_levels!", "detail",
+                "enum:league_detail!", "playable", "bool!", "notes", "str");
+        spec("detail_country", "country", "ref:country!", "level", "int", "detail", "enum:league_detail!", "playable",
+                "bool!", "notes", "str");
         // CAREER-11: one language-use number (placeholder, D30)
         spec("language_use", "id", "str!", "name", "str!", "value", "num!", "unit", "str!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -627,6 +645,7 @@ public class GameData {
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
+        PACK_FILES.put("detail/presets.json", new String[] { "detail_preset", null });
         PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
         PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
         PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
@@ -2533,6 +2552,10 @@ public class GameData {
             checkSourced(v, where);
             checkFanRule(v, where);
             return;
+        case "detail_preset":
+            checkSourced(v, where);
+            checkDetailPreset(v, where);
+            return;
         case "institution":
         case "match_official":
             checkLinkSources(v, where);
@@ -2818,6 +2841,48 @@ public class GameData {
         JsonValue s = v.get("strength");
         if (s != null && s.isLong() && (s.asLong() < 0 || s.asLong() > 3)) {
             report.error(where + ".strength", s.asLong() + " is outside 0-3");
+        }
+    }
+
+    /**
+     * LD-01, same as validate.py check_detail_presets (the one-default check across records stays in validate.py
+     * and DetailPresets): playable needs Quick or Full; every tier T1-T4 has a rule; a scope + levels pair and a
+     * country + level pair once each.
+     */
+    private void checkDetailPreset(JsonValue v, String where) {
+        Set<String> tiers = new TreeSet<>(Arrays.asList("T1", "T2", "T3", "T4"));
+        Set<String> seen = new HashSet<>();
+        JsonValue rules = v.get("rules");
+        int i = 0;
+        for (JsonValue r = rules == null || !rules.isArray() ? null : rules.child; r != null; r = r.next, i++) {
+            checkDetailPlayable(r, where + ".rules[" + i + "]");
+            String key = r.getString("scope", "") + "/" + r.getString("levels", "");
+            if (!seen.add(key)) {
+                report.error(where + ".rules[" + i + "]", "`" + key + "` is set twice");
+            }
+            tiers.remove(r.getString("scope", ""));
+        }
+        if (!tiers.isEmpty()) {
+            report.error(where + ".rules", "no rule for " + String.join(", ", tiers));
+        }
+        seen.clear();
+        JsonValue countries = v.get("countries");
+        i = 0;
+        for (JsonValue c = countries == null || !countries.isArray() ? null : countries.child; c != null; c = c.next, i++) {
+            checkDetailPlayable(c, where + ".countries[" + i + "]");
+            String key = c.getString("country", "") + "/" + (c.has("level") ? c.get("level").toString() : "all");
+            if (!seen.add(key)) {
+                report.error(where + ".countries[" + i + "]", "`" + key + "` is set twice");
+            }
+        }
+    }
+
+    private void checkDetailPlayable(JsonValue r, String where) {
+        com.rndmodgames.futtoboru.system.newgame.Detail d = com.rndmodgames.futtoboru.system.newgame.Detail
+                .parse(r.getString("detail", null));
+        JsonValue p = r.get("playable");
+        if (d != null && p != null && p.isBoolean() && p.asBoolean() && !d.canBePlayable()) {
+            report.error(where, "playable needs `quick` or `full`, not `" + d.id() + "`");
         }
     }
 
