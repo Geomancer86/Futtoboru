@@ -21,6 +21,11 @@ public class AiSquadMan implements Serializable {
     /** rating percentile 0-1 (the RAT-E4 scale of {@code RatingProfile}) */
     private double r;
     private boolean generated;
+    /**
+     * LD-08/LD-09: the runtime id of his live person record while his club runs at Quick/Full, or while he stays live
+     * on a downgrade (tied to the player); null at Squads. Optional.
+     */
+    private Long liveId;
 
     public AiSquadMan() {
     }
@@ -68,9 +73,17 @@ public class AiSquadMan implements Serializable {
         return generated;
     }
 
+    public Long getLiveId() {
+        return liveId;
+    }
+
+    public void setLiveId(Long liveId) {
+        this.liveId = liveId;
+    }
+
     @Override
     public String toString() {
         return (personId == null ? "" : personId + " ") + firstName + " " + lastName + " " + born + " " + position
-                + " " + r + (generated ? " generated" : "");
+                + " " + r + (generated ? " generated" : "") + (liveId == null ? "" : " live " + liveId);
     }
 }

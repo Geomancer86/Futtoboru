@@ -20,6 +20,13 @@ public class AiSquad implements Serializable {
     private String league;
     private String season;
     private List<AiSquadMan> men = new ArrayList<>();
+    /** LD-08: the club's wealth band id ({@code engine.foreign.WealthBand}), null until first read; optional */
+    private String wealthBand;
+    /**
+     * LD-09: true when the league went down to Scores and only the men tied to the player stayed (the rest went to
+     * the dormant pool); a rise fills the squad again, dormant men first. Optional.
+     */
+    private boolean compacted;
 
     public AiSquad() {
     }
@@ -50,8 +57,24 @@ public class AiSquad implements Serializable {
         return men;
     }
 
+    public String getWealthBand() {
+        return wealthBand;
+    }
+
+    public void setWealthBand(String wealthBand) {
+        this.wealthBand = wealthBand;
+    }
+
+    public boolean isCompacted() {
+        return compacted;
+    }
+
+    public void setCompacted(boolean compacted) {
+        this.compacted = compacted;
+    }
+
     @Override
     public String toString() {
-        return clubId + " " + league + " " + season + " " + men;
+        return clubId + " " + league + " " + season + " " + men + (compacted ? " compacted" : "");
     }
 }
