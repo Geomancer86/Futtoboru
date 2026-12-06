@@ -59,6 +59,8 @@ public class TrainerSearch implements Serializable {
     private Long poachedFrom;
     /** TRN-02: the club the outgoing man leaves this one for (reason {@link #REASON_LEFT}) */
     private Long leftFor;
+    /** MGR-09: the post searched for ({@code Profession} data id); null = the trainer (TRN-01, old saves) */
+    private String post;
 
     public TrainerSearch() {
     }
@@ -68,6 +70,16 @@ public class TrainerSearch implements Serializable {
         this.opened = opened;
         this.closes = closes;
         this.status = OPEN;
+    }
+
+    /** @return the post searched for: its profession data id ({@code trainer} when none is stored) */
+    public String getPost() {
+        return post != null ? post : com.rndmodgames.futtoboru.data.Profession.TRAINER;
+    }
+
+    /** MGR-09: a search for another post than the trainer's */
+    public void setPost(String post) {
+        this.post = com.rndmodgames.futtoboru.data.Profession.TRAINER.equals(post) ? null : post;
     }
 
     public Long getClub() {

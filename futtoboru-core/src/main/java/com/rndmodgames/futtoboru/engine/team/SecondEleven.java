@@ -31,7 +31,8 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -569,7 +570,7 @@ public final class SecondEleven {
         double edge = (n == 0 ? par : sum / n) - par;
         int gf = goals(rng.fork("for"), LOCAL_GOALS + LOCAL_EDGE * edge);
         int ga = goals(rng.fork("against"), LOCAL_GOALS - LOCAL_EDGE * edge);
-        after(club, sheet, gf, ga, null, home, day, root, rules, terms);
+        after(game, club, sheet, gf, ga, null, home, day, root, rules, terms);
         last(club).setOpponentName(side);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, club, home, side, day, root);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.localStandout(game, club, home, side, day, root);
@@ -590,8 +591,8 @@ public final class SecondEleven {
         MatchWeather weather = MatchWeather.of(root, day, MatchWeather.groundOf(home));
         MatchFixture fixture = new MatchFixture(key, home, away, kickOff, weather, false, homeSheet, awaySheet);
         MatchOutcome outcome = new InstantMatchEngine().play(fixture, root.fork(key));
-        after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, root, rules, terms);
-        after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, root, rules, terms);
+        after(game, home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, root, rules, terms);
+        after(game, away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, root, rules, terms);
         // RES-01b: a man on trial plays in his club's second eleven
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, home, true, away.getName(), day,
                 root);
@@ -622,7 +623,7 @@ public final class SecondEleven {
         club.setMonthExpenditure(club.getMonthExpenditure().add(amount));
     }
 
-    private static void after(Club club, TeamSheet sheet, int goalsFor, int goalsAgainst, Club opponent, boolean home,
+    private static void after(SaveGame game, Club club, TeamSheet sheet, int goalsFor, int goalsAgainst, Club opponent, boolean home,
             LocalDate day, RandomSource root, TrainingRules rules, Terms terms) {
         Map<Long, Player> squad = TeamSheets.squadById(club);
         // RES-02: every man gets his mark (before the game counts for his match fitness: a rusty man plays below it)
@@ -634,10 +635,11 @@ public final class SecondEleven {
         if (rules != null) {
             Training.afterSheet(club, sheet, rules, day);
         }
+        double lift = liftOf(game, club);
         for (Long id : sheet.selectedIds()) {
             Player p = squad.get(id);
             if (p != null) {
-                Spirits.shift(p, SPIRITS_LIFT);
+                Spirits.shift(p, lift);
                 p.setFitAgainOn(null); // he has had his minutes
                 MatchFitness.played(p, day);
             }
@@ -662,6 +664,11 @@ public final class SecondEleven {
         while (results.size() > KEEP_RESULTS) {
             results.remove(0);
         }
+    }
+
+    /** MGR-09: the spirits a man takes from a game in the club's second eleven: more with an assistant manager */
+    public static double liftOf(SaveGame game, Club club) {
+        return SPIRITS_LIFT * com.rndmodgames.futtoboru.engine.jobs.StaffPosts.reserveFactor(game, club);
     }
 
     /** The club's reserve results from {@code from} to {@code to} (both included), oldest first. */
