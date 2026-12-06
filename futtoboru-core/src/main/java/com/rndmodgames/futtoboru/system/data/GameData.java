@@ -163,6 +163,8 @@ public class GameData {
         for (com.rndmodgames.futtoboru.data.Position p : com.rndmodgames.futtoboru.data.Position.values()) {
             positions.add(p.getDataId());
         }
+        // POS-91: the source names the line only ("a forward"): squadPositions gives him a free forward slot
+        positions.add(GameData.LINE_FORWARD);
         ENUMS.put("position", positions);
         // H-05: what kind of body a club grew out of (same list as tools/data/validate.py)
         ENUMS.put("club_origin", new TreeSet<>(Arrays.asList("church", "cricket", "works", "school", "old-boys",
@@ -845,16 +847,43 @@ public class GameData {
      */
     public Map<String, com.rndmodgames.futtoboru.data.Position> squadPositions(DataRecord squad) {
         Map<String, com.rndmodgames.futtoboru.data.Position> out = new LinkedHashMap<>();
+        List<String> lineForwards = new ArrayList<>();
+        Map<com.rndmodgames.futtoboru.data.Position, Integer> held = new java.util.EnumMap<>(
+                com.rndmodgames.futtoboru.data.Position.class);
         for (Map.Entry<String, JsonValue> e : squadTable(squad, "positions").entrySet()) {
             String person = resolve(PERSON, e.getKey());
-            com.rndmodgames.futtoboru.data.Position p = com.rndmodgames.futtoboru.data.Position
-                    .fromDataId(e.getValue().getString("position", null));
+            String id = e.getValue().getString("position", null);
+            com.rndmodgames.futtoboru.data.Position p = com.rndmodgames.futtoboru.data.Position.fromDataId(id);
             if (person != null && p != null) {
                 out.put(person, p);
+                held.merge(p, 1, Integer::sum);
+            } else if (person != null && LINE_FORWARD.equals(id)) {
+                out.put(person, null); // keeps the squad's order; the slot is given below
+                lineForwards.add(person);
             }
+        }
+        // POS-91: a man the source names only "a forward" takes the least-held forward slot of his squad (centre first,
+        // then the insides, then the wings), in the squad's order: deterministic, and the 2-3-5 stays filled
+        for (String person : lineForwards) {
+            com.rndmodgames.futtoboru.data.Position best = null;
+            for (com.rndmodgames.futtoboru.data.Position slot : FORWARD_FILL_ORDER) {
+                if (best == null || held.getOrDefault(slot, 0) < held.getOrDefault(best, 0)) {
+                    best = slot;
+                }
+            }
+            out.put(person, best);
+            held.merge(best, 1, Integer::sum);
         }
         return out;
     }
+
+    /** POS-91: the data value of a position that names the forward line only (no slot) */
+    public static final String LINE_FORWARD = "forward";
+
+    private static final com.rndmodgames.futtoboru.data.Position[] FORWARD_FILL_ORDER = {
+            com.rndmodgames.futtoboru.data.Position.CENTRE_FORWARD, com.rndmodgames.futtoboru.data.Position.INSIDE_RIGHT,
+            com.rndmodgames.futtoboru.data.Position.INSIDE_LEFT, com.rndmodgames.futtoboru.data.Position.RIGHT_WING,
+            com.rndmodgames.futtoboru.data.Position.LEFT_WING };
 
     /** RAT-01: a squad's sourced ratings (tier 1-5 and role notes) by canonical person id; a man without one has none. */
     public Map<String, SquadRating> squadRatings(DataRecord squad) {
@@ -1890,7 +1919,10 @@ public class GameData {
         default:
             if (type.startsWith("enum:")) {
                 Set<String> allowed = ENUMS.get(type.substring(5));
-                expect(v.isString() && allowed.contains(v.asString()), v, where, "one of " + allowed);
+                // POS-91: a position may name its source page directly (an http(s) link)
+                boolean url = "position_source".equals(type.substring(5)) && v.isString()
+                        && v.asString().matches("https?://\\S+");
+                expect(url || v.isString() && allowed.contains(v.asString()), v, where, "one of " + allowed);
             } else if (type.startsWith("enums:")) {
                 Set<String> allowed = ENUMS.get(type.substring(6));
                 if (!isListOfStrings(v)) {

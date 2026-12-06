@@ -359,3 +359,55 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
         held = {c["id"] for c in json.loads((validate.DEFAULT_ROOT / later / "clubs.json").read_text(encoding="utf-8"))}
         assert "burton-swifts" not in held, f"{later} handed the club over to the 1891-92 pack"
     assert not (validate.DEFAULT_ROOT / "season-1892-93" / "seasons" / "1891-92").exists()
+
+
+def test_a_squad_position_may_be_the_forward_line_with_a_link_source():
+    """POS-91: `forward` (line only) and an http(s) link are accepted; an unknown slot or a bare text is not."""
+    rep = validate.Report()
+    validate.check_record({"position": "forward", "source": "https://en.wikipedia.org/wiki/X"}, "squad_position",
+                          "ok", rep, [])
+    assert rep.errors == []
+    validate.check_record({"position": "striker", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
+                          "bad", rep, [])
+    assert len(rep.errors) == 2, rep.errors
+
+
+def test_apply_evidence_fills_placeholders_at_the_named_club_only(tmp_path):
+    prop = tmp_path / "proposed"
+    prop.mkdir()
+    url = "https://en.wikipedia.org/wiki/A"
+    (prop / "positions_R-1.json").write_text(json.dumps({"rows": [
+        {"person": "a", "club": "c1", "season": "1891-92", "position": "forward", "source": url},
+        {"person": "b", "club": "c2", "season": "1891-92", "position": "goalkeeper", "source": url},  # other club
+        {"person": "s", "club": "c1", "season": "1891-92", "position": "goalkeeper", "source": url},  # sourced kept
+        {"person": "joe-lofthouse-1864", "club": "c1", "season": "1891-92", "position": "forward", "source": url}]}),
+        encoding="utf-8")
+    (prop / "ratings_RAT-E1.json").write_text(json.dumps({"rows": [
+        {"person": "a", "club": "c1", "season": "1891-92", "R": 0.6, "confidence": 0.8, "roles": [],
+         "evidence": ["R-9:a", url], "method": "M"}]}), encoding="utf-8")
+    (prop / "evidence_R-702.json").write_text(json.dumps([
+        {"person": "a", "club": "c1", "season": "1891-92", "leagueApps": 20, "leagueGoals": 5, "caps": None,
+         "captain": False}]), encoding="utf-8")
+    squads = [{"club": "c1", "players": ["a", "b", "s", "joe-lofthouse-1864"], "positions": {
+        "a": {"position": "centre-forward", "source": "placeholder"},
+        "b": {"position": "half-back", "source": "placeholder"},
+        "s": {"position": "full-back", "source": "wp-player"}}}]
+    n = bsp.apply_evidence(squads, "1891-92", tmp_path)
+    assert n == {"positions": 1, "ratings": 1, "held": 1}
+    pos = squads[0]["positions"]
+    assert pos["a"] == {"position": "forward", "source": url}
+    assert pos["b"]["source"] == "placeholder" and pos["s"]["source"] == "wp-player"
+    assert "joe-lofthouse-1864" not in pos, "a flagged birth-year tie stays staged"
+    r = squads[0]["ratings"]["a"]
+    assert r["R"] == 0.6 and r["confidence"] == 0.8 and r["evidence"] == {"leagueApps": 20, "leagueGoals": 5}
+    assert url in r["source"]
+    assert bsp.carries_evidence(squads) and not bsp.carries_evidence([{"positions": {"x": {"source": "placeholder"}}}])
+
+
+def test_the_1891_pack_carries_sourced_positions_and_evidence_ratings():
+    squads = json.loads((FOLLOW_91 / "seasons/1891-92/squads.json").read_text(encoding="utf-8"))
+    linked = [v for sq in squads for v in sq["positions"].values() if v["source"].startswith("https://")]
+    rated = [v for sq in squads for v in (sq.get("ratings") or {}).values() if "R" in v]
+    assert len(linked) >= 180 and len(rated) >= 100, (len(linked), len(rated))
+    held = set(bsp.HELD["1891-92"])
+    assert not any(pid in held for sq in squads for pid in (sq.get("ratings") or {})), "POS-91: ties stay staged"
