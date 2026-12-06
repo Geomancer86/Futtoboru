@@ -14,6 +14,7 @@ import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
@@ -75,7 +76,7 @@ public final class SeasonCalendar {
     /** MC-03: the season a date belongs to in a country */
     public static int startYearOf(LocalDate date, String countryDataId) {
         if (!CalendarRules.hasOwn(countryDataId)) {
-            return startYearOf(date);
+            return defaultStartYearOf(date);
         }
         return CalendarRules.forSeason(date.getYear(), countryDataId).seasonOf(date);
     }
@@ -108,12 +109,59 @@ public final class SeasonCalendar {
         return forDate(date.toLocalDate());
     }
 
+    /**
+     * The calendar of the season a date belongs to under the career's season calendar (ARG-PLAY-2b: the start
+     * season's country when it plays a calendar year, {@link ContractCalendar#country()}; else England's)
+     */
     public static SeasonCalendar forDate(LocalDate date) {
-        return forSeason(startYearOf(date));
+        return forSeason(startYearOf(date), activeCountry());
     }
 
-    /** The season a date belongs to: from April on the season starting that year, else the year before */
+    /**
+     * ARG-PLAY-2b: the calendar of the cups' season a date belongs to: the data seasons' own calendar (their
+     * {@code calendar} block, which declares the cups), on England's reckoning whatever the career's calendar
+     */
+    public static SeasonCalendar forCupDate(LocalDate date) {
+        return forSeason(defaultStartYearOf(date));
+    }
+
+    public static SeasonCalendar forCupDate(LocalDateTime date) {
+        return forCupDate(date.toLocalDate());
+    }
+
+    /**
+     * ARG-PLAY-2b: the day the season starting in {@code startYear} rolls over on the career's calendar (1 May 1889
+     * for England's 1888-89; 1 January 1894 for Argentina's 1893, and 1 January 1893 for the year before it)
+     */
+    public static LocalDate rolloverOf(int startYear) {
+        return CalendarRules.forSeasonOrFirst(startYear, activeCountry()).rolloverDay(startYear);
+    }
+
+    /**
+     * ARG-PLAY-2b: the country (data id) whose calendar a question without a country follows: the start season's
+     * when the career runs on its calendar year, else null (England)
+     */
+    public static String activeCountry() {
+        return ContractCalendar.country();
+    }
+
+    /**
+     * The season a date belongs to under the career's season calendar: England's (from April on the season starting
+     * that year, else the year before); ARG-PLAY-2b: the calendar year on an Argentine 1893 start
+     */
     public static int startYearOf(LocalDate date) {
+        String country = activeCountry();
+        if (CalendarRules.hasOwn(country)) {
+            return startYearOf(date, country);
+        }
+        return ContractCalendar.isCalendarYear() ? date.getYear() : defaultStartYearOf(date);
+    }
+
+    /**
+     * ARG-PLAY-2b: the season a date belongs to on England's reckoning whatever the career's calendar (the data keys
+     * of a northern season record): from April on the season starting that year, else the year before
+     */
+    public static int defaultStartYearOf(LocalDate date) {
         return date.getMonthValue() >= CalendarRules.SEASON_TURNS.getValue() ? date.getYear() : date.getYear() - 1;
     }
 
@@ -121,10 +169,16 @@ public final class SeasonCalendar {
      * FIX-FYEAR: the season a dated event is played and counted in: the calendar turns on 1 April (the new season is
      * prepared from then) but the season before still runs to its rollover (1 May in England, from the calendar), so
      * an April League match, offence or decision belongs to the season it closes, not the one being prepared.
+     * ARG-PLAY-2b: on the career's calendar (a calendar year rolls over on 1 January: the year itself).
      */
     public static int playedSeasonOf(LocalDate date) {
         int year = startYearOf(date);
-        return date.isBefore(CalendarRules.forSeason(year - 1).rolloverDay(year - 1)) ? year - 1 : year;
+        String country = activeCountry();
+        if (ContractCalendar.isCalendarYear() && !CalendarRules.hasOwn(country)) {
+            return year;
+        }
+        return date.isBefore(CalendarRules.forSeasonOrFirst(year - 1, country).rolloverDay(year - 1)) ? year - 1
+                : year;
     }
 
     /** The same season with the cup methods on the calendar of one cup competition (data id; null = the first) */

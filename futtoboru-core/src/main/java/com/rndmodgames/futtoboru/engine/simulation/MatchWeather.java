@@ -1,10 +1,10 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
 import java.time.LocalDate;
-import java.time.Month;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.temporal.Climate;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 
@@ -88,10 +88,8 @@ public record MatchWeather(Surface surface, double wetness, Wind wind, boolean w
         RandomSource w = root.fork("wind:" + date + ":" + ground);
         double r = w.nextDouble();
         boolean across = w.nextDouble() < WIND_ACROSS_SHARE;
-        Month m = date.getMonth();
-        boolean winter = m == Month.NOVEMBER || m == Month.DECEMBER || m == Month.JANUARY || m == Month.FEBRUARY
-                || m == Month.MARCH;
-        double[] cut = winter ? WINTER_WIND : OTHER_WIND;
+        // ARG-PLAY-2b: the windy half of the career's hemisphere (Climate: November to March in the north)
+        double[] cut = Climate.isWindyHalf(date) ? WINTER_WIND : OTHER_WIND;
         Wind wind = r < cut[0] ? Wind.CALM : r < cut[1] ? Wind.BREEZE : r < cut[2] ? Wind.STRONG : Wind.GALE;
         return turfOf(root, date, ground).withWind(wind, across);
     }
@@ -99,9 +97,7 @@ public record MatchWeather(Surface surface, double wetness, Wind wind, boolean w
     /** The surface and wetness alone (E-17a's draw, the same stream as before MATCH-04). */
     private static MatchWeather turfOf(RandomSource root, LocalDate date, String ground) {
         double r = root.fork("weather:" + date + ":" + ground).nextDouble();
-        Month m = date.getMonth();
-        boolean winter = m == Month.DECEMBER || m == Month.JANUARY || m == Month.FEBRUARY;
-        if (winter) {
+        if (Climate.isDeepWinter(date)) { // ARG-PLAY-2b: June to August in the south
             if (r < 0.10) {
                 return new MatchWeather(Surface.FROZEN, PitchConditions.DRY);
             }

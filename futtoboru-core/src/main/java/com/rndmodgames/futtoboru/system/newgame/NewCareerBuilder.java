@@ -776,10 +776,10 @@ public final class NewCareerBuilder {
         if (option == null || option.startDate() == null) {
             return null;
         }
-        int year = SeasonCalendar.startYearOf(option.startDate().toLocalDate());
+        int year = SeasonCalendar.defaultStartYearOf(option.startDate().toLocalDate());
         for (SeasonOption o : all) {
             if (o != option && o.startDate() != null
-                    && SeasonCalendar.startYearOf(o.startDate().toLocalDate()) == year - 1) {
+                    && SeasonCalendar.defaultStartYearOf(o.startDate().toLocalDate()) == year - 1) {
                 return o;
             }
         }
@@ -830,9 +830,9 @@ public final class NewCareerBuilder {
         }
         SaveGame played = loaded.getGame();
         LocalDateTime targetStart = target.getStartDate();
-        int year = SeasonCalendar.startYearOf(targetStart.toLocalDate());
+        int year = SeasonCalendar.defaultStartYearOf(targetStart.toLocalDate());
         if (played.getGameDate() == null || played.getGameStartDate() == null
-                || SeasonCalendar.startYearOf(played.getGameStartDate().toLocalDate()) != year - 1
+                || SeasonCalendar.defaultStartYearOf(played.getGameStartDate().toLocalDate()) != year - 1
                 || !played.getGameDate().toLocalDate().isBefore(SeasonCalendar.forSeason(year - 1).rolloverDay())) {
             throw new CarryOnException(CARRY_ERROR_SEASON, Season.label(year - 1),
                     name + " is not a " + Season.label(year - 1) + " career");

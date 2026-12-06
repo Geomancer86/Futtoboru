@@ -149,9 +149,9 @@ public final class Postponements {
         return new Ground(weather, hard);
     }
 
+    /** ARG-PLAY-2b: the deep winter of the career's hemisphere ({@link Climate}: June to August in Argentina) */
     private static boolean isWinter(LocalDate d) {
-        java.time.Month m = d.getMonth();
-        return m == java.time.Month.DECEMBER || m == java.time.Month.JANUARY || m == java.time.Month.FEBRUARY;
+        return Climate.isDeepWinter(d);
     }
 
     /** The verdict for a known weather, drawing from {@code rng}. */

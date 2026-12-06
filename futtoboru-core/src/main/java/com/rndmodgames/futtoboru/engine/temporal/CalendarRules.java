@@ -256,6 +256,19 @@ public final class CalendarRules {
         return e != null ? e.getValue() : forSeason(startYear);
     }
 
+    /**
+     * ARG-PLAY-2b: the same, but a season before the country's first calendar takes that first calendar (the season
+     * before Argentina's 1893 rolls over on 1 January 1893 too), never England's; a country with none = England's.
+     */
+    public static CalendarRules forSeasonOrFirst(int startYear, String countryDataId) {
+        NavigableMap<Integer, CalendarRules> own = countryDataId == null ? null : byCountry.get(countryDataId);
+        if (own == null || own.isEmpty()) {
+            return forSeason(startYear);
+        }
+        Map.Entry<Integer, CalendarRules> e = own.floorEntry(startYear);
+        return e != null ? e.getValue() : own.firstEntry().getValue();
+    }
+
     /** MC-03: true when the game data gives this country a calendar of its own */
     public static boolean hasOwn(String countryDataId) {
         return countryDataId != null && byCountry.containsKey(countryDataId);

@@ -96,7 +96,7 @@ public class CarryOverSavePicker implements Screen {
 
     private String toLabel() {
         return target != null && target.getStartDate() != null
-                ? Season.label(SeasonCalendar.startYearOf(target.getStartDate().toLocalDate()))
+                ? Season.label(SeasonCalendar.defaultStartYearOf(target.getStartDate().toLocalDate()))
                 : Season.label(fromYear + 1);
     }
 

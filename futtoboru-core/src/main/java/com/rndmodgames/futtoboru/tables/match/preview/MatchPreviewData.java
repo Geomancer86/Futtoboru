@@ -250,13 +250,12 @@ public final class MatchPreviewData {
         return out;
     }
 
-    /** "1888-89" for a date (the season starts in July). */
+    /** "1888-89" for a date (the season starts in July); ARG-PLAY-2b: "1893" on a calendar-year career. */
     public static String seasonOf(LocalDate date) {
         if (date == null) {
             return null;
         }
-        int start = SeasonWindow.yearOf(date, java.time.Month.JULY);
-        return com.rndmodgames.futtoboru.data.Season.label(start); // "1899-00": two digits, no machine locale
+        return SeasonWindow.label(date, java.time.Month.JULY); // "1899-00": two digits, no machine locale
     }
 
     /** Asset path of the club's kit sheet for the date's season, or null for a club without a data id. */

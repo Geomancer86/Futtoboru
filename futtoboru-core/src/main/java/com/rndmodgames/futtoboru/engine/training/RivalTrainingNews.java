@@ -82,10 +82,12 @@ public final class RivalTrainingNews {
         return named;
     }
 
-    /** @return the line about the club from its profile ("this winter" from November to February) */
+    /** @return the line about the club from its profile ("this winter" from November to February in the north) */
     public static String line(Club club, LocalDate day) {
         String profile = club.getTraining() != null ? club.getTraining().getProfile() : null;
-        String season = day.getMonthValue() >= 11 || day.getMonthValue() <= 2 ? "_winter" : "";
+        // ARG-PLAY-2b: the winter of the club's hemisphere (Climate: May to August in Argentina)
+        String season = com.rndmodgames.futtoboru.engine.temporal.Climate.isColdMonths(day,
+                com.rndmodgames.futtoboru.engine.temporal.Climate.countryOf(club)) ? "_winter" : "";
         String key = "msg_training_rival_" + (profile != null ? profile : TrainingProfiles.CAREFUL) + season;
         String name = club.getShortName() != null && !club.getShortName().isBlank() ? club.getShortName()
                 : club.getName();
