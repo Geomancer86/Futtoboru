@@ -43,6 +43,6 @@ public final class LeagueGate {
     }
 
     private static boolean isOtherLeague(SaveGame game, League league) {
-        return league != null && !Leagues.isFootballLeague(game, league);
+        return league != null && !Leagues.isTopOf(game, league, Leagues.ENGLAND_FL);
     }
 }

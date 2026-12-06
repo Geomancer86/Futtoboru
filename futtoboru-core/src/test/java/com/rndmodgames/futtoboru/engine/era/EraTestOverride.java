@@ -36,6 +36,20 @@ public final class EraTestOverride {
         return profile("test-sub-03", max, reason, "1965-06-01", "1965-08-22");
     }
 
+    /**
+     * TRF-06: from {@code effective} (ISO date) on, the Football League (and its family) has the transfer deadline
+     * {@code monthDay} (MM-DD); no other competition does.
+     */
+    public static void transferDeadline(String monthDay, String effective) {
+        String base = read("gamedata/core/era/baseline.json");
+        String events = read("gamedata/core/era/events.json");
+        String extra = "[{\"id\":\"test-trf-06\",\"kind\":\"authority\",\"authority\":\"football-league\","
+                + "\"announced\":\"" + effective + "\",\"effective\":\"" + effective + "\",\"scope\":"
+                + "{\"competitions\":[\"football-league\"]},\"effects\":[{\"param\":\"league.transferDeadline\","
+                + "\"op\":\"set\",\"value\":\"" + monthDay + "\"}],\"message\":{\"key\":\"era.test-trf-06\"}}]";
+        EraRules.testLoaded = EraProfile.parse(base, List.of(events, extra));
+    }
+
     /** Back to the shipped era data. */
     public static void clear() {
         EraRules.testLoaded = null;

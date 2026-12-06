@@ -49,7 +49,7 @@ public final class AllianceFines {
             return false;
         }
         League league = Leagues.ofMatchCompetition(game, m.getCompetitionId());
-        return league != null && !Leagues.isFootballLeague(game, league);
+        return league != null && !Leagues.isTopOf(game, league, Leagues.ENGLAND_FL);
     }
 
     /** @return the club's own Alliance fixture on {@code day} (it is one of its two clubs), or null */

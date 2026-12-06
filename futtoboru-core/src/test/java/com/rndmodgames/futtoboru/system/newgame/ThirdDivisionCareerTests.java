@@ -138,7 +138,7 @@ class ThirdDivisionCareerTests extends BaseTest {
         assertEquals(2, Leagues.levelOf(game, second));
         assertNotNull(scots, "Scotland selected");
         assertEquals(1, scots.getLevel(), "the Scottish League keeps the top of its own pyramid");
-        assertNull(Leagues.dataLevel("scottish-league"), "and takes no level from the English pyramid's rule");
+        assertNull(Leagues.pyramidLevel("scottish-league"), "and takes no level from the English pyramid's rule");
 
         runTo(app, game, LocalDateTime.of(1926, 6, 20, 0, 0));
 

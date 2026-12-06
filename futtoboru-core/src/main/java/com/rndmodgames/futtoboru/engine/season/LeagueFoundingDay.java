@@ -166,7 +166,9 @@ public final class LeagueFoundingDay {
         league.setId(save.getIdAllocator().nextId());
         league.setName(data.getName());
         league.setDataId(f.competitionDataId());
-        Integer dataLevel = Leagues.dataLevel(f.competitionDataId()); // FOUND-DIV3: the Third Division is level 3
+        // FOUND-DIV3 / C2-05a: the division's level and pyramid from pyramids.json (the Third Division level 3)
+        Integer dataLevel = Leagues.pyramidLevel(f.competitionDataId());
+        league.setPyramidId(Leagues.pyramidOfDivision(f.competitionDataId()));
         league.setLevel(dataLevel != null ? dataLevel : 1);
         // C2-06: the competition's dated `table` block; 2-1-0 and goal average (placeholder) without one
         league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(now.toLocalDate(),
@@ -441,7 +443,8 @@ public final class LeagueFoundingDay {
         String was = league.getName();
         league.setName(data.getName());
         league.setDataId(f.competitionDataId());
-        Integer dataLevel = Leagues.dataLevel(f.competitionDataId());
+        league.setPyramidId(Leagues.pyramidOfDivision(f.competitionDataId())); // C2-05a
+        Integer dataLevel = Leagues.pyramidLevel(f.competitionDataId());
         if (dataLevel != null) {
             league.setLevel(dataLevel);
         }

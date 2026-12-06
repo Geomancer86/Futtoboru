@@ -15,16 +15,18 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
  * ALL-01a: the game's leagues by their stable data id, and the one-league rule. The world may hold more than one
- * league (the Football Alliance from 1889); every check that means "in the Football League" asks here by id
- * ({@link #FOOTBALL_LEAGUE}), never "in any league", and a club joins a league only through {@link #join}, which
- * takes it out of any other league first: a club is in at most one league at a time.
+ * league (the Football Alliance from 1889) and more than one pyramid (C2-05a, D73: {@code pyramids.json}); a question
+ * that means "in the Football League" asks by pyramid ({@link #inPyramid}, {@link #topOf}, {@link #levelOf}), never
+ * "in any league", and a club joins a league only through {@link #join}, which takes it out of any other league first:
+ * a club is in at most one league at a time.
  * <p>
  * A league without a data id (a save made before ALL-01a, a test world) is matched to its competition by name; when no
- * league of the game declares the Football League, the main authority's first league is it (old saves, D15 rules).
+ * league of the game declares the Football League, the main authority's first league is its top ({@link #topOf}, old
+ * saves, D15 rules).
  */
 public final class Leagues {
 
-    /** The data id of the Football League's competition record. */
+    /** The data id of the Football League's competition record (a data id only: era scope, lookups by id). */
     public static final String FOOTBALL_LEAGUE = "football-league";
 
     private Leagues() {
@@ -130,22 +132,149 @@ public final class Leagues {
         return null;
     }
 
+    // ------------------------------------------------------------------------------------------ pyramids (C2-05a)
+
+    /** C2-05a (D73): the data id of England's Football League pyramid ({@code pyramids.json}). */
+    public static final String ENGLAND_FL = "england-fl";
+
     /**
-     * @return the Football League: the league with its id, else the first league when that one declares no other id
-     *         (an old save or a test world); null before it is founded
+     * C2-05a: the pyramid a league with no data id belongs to (a save made before ALL-01a, a test world held one
+     * league: England's).
      */
-    public static League footballLeague(SaveGame game) {
-        League byId = byDataId(game, FOOTBALL_LEAGUE);
-        if (byId != null) {
-            return byId;
+    static final String LEGACY_PYRAMID = ENGLAND_FL;
+
+    /**
+     * C2-05a: the top division of a pyramid in the game: the league that declares one of its level-1 divisions, else
+     * (the legacy pyramid only) the first league when that one declares no id (an old save or a test world); null
+     * before it is founded.
+     */
+    public static League topOf(SaveGame game, String pyramidId) {
+        for (String top : Pyramids.tops(pyramidId)) {
+            League l = byDataId(game, top);
+            if (l != null) {
+                return l;
+            }
+        }
+        if (!LEGACY_PYRAMID.equals(pyramidId)) {
+            return null;
         }
         List<League> leagues = all(game);
         return !leagues.isEmpty() && declaredIdOf(game, leagues.get(0)) == null ? leagues.get(0) : null;
     }
 
+    /** C2-05a: true when the league is the top division of the pyramid ({@link #topOf}) */
+    public static boolean isTopOf(SaveGame game, League league, String pyramidId) {
+        return league != null && league == topOf(game, pyramidId);
+    }
+
+    /** C2-05a: true when the pyramid's top division has its clubs (it is formed) */
+    public static boolean formed(SaveGame game, String pyramidId) {
+        League top = topOf(game, pyramidId);
+        return top != null && top.getLeagueClubs() != null && !top.getLeagueClubs().isEmpty();
+    }
+
+    /**
+     * C2-05a: the id of the pyramid the league is a division of: its own {@link League#getPyramidId}, else the
+     * pyramid that lists its data id, else (a league with no data id that is the legacy pyramid's top) that one; null
+     * for a league outside every pyramid (the Alliance, the Scottish League).
+     */
+    public static String pyramidOf(SaveGame game, League league) {
+        if (league == null) {
+            return null;
+        }
+        if (league.getPyramidId() != null) {
+            return league.getPyramidId();
+        }
+        String id = declaredIdOf(game, league);
+        if (id != null) {
+            return Pyramids.ofDivision(id);
+        }
+        return league == topOf(game, LEGACY_PYRAMID) ? LEGACY_PYRAMID : null;
+    }
+
+    /** C2-05a: the pyramid's id for a league created with this data id (stored as {@link League#getPyramidId}) */
+    public static String pyramidOfDivision(String dataId) {
+        return Pyramids.ofDivision(dataId);
+    }
+
+    /** C2-05a: the level a division's data id has in its pyramid (1 = top), or null outside every pyramid */
+    public static Integer pyramidLevel(String dataId) {
+        return Pyramids.levelOf(Pyramids.ofDivision(dataId), dataId);
+    }
+
+    /** C2-05a: every league of the game with no stored pyramid gets the one its data id says (an older save). */
+    public static void fillPyramids(SaveGame game) {
+        for (League l : all(game)) {
+            if (l.getPyramidId() == null) {
+                l.setPyramidId(pyramidOf(game, l));
+            }
+        }
+    }
+
+    /** C2-05a: true when the club plays in a division of the pyramid (any level) */
+    public static boolean inPyramid(SaveGame game, Club club, String pyramidId) {
+        return pyramidId != null && pyramidId.equals(pyramidOf(game, of(game, club)));
+    }
+
+    /**
+     * C2-05a (F3): the league's level in its own pyramid (the top 1, England's Second Division 2, the Third Division
+     * sections 3); a league outside every pyramid keeps its own level (the Alliance 2 until the Second Division forms,
+     * then 3; the Scottish League 1), else the level its data id has in a pyramid (an old save), else 2.
+     */
+    public static int levelOf(SaveGame game, League league) {
+        if (league == null) {
+            return 1;
+        }
+        String pyramid = pyramidOf(game, league);
+        if (pyramid != null) {
+            if (league == topOf(game, pyramid)) {
+                return 1;
+            }
+            Integer level = Pyramids.levelOf(pyramid, declaredIdOf(game, league));
+            if (level != null) {
+                return level;
+            }
+        }
+        if (league.getLevel() != null) {
+            return league.getLevel();
+        }
+        Integer data = pyramidLevel(dataIdOf(game, league)); // FIX-DIV3: a save made before levels came from data
+        return data != null ? data : 2;
+    }
+
+    /**
+     * C2-05a (F4): may a club playing in {@code from} (null: in no league) apply to {@code to}? Only from a lower
+     * level of the same pyramid, or from a league its pyramid names as a feeder (the Alliance), or from none; never
+     * across pyramids (an Argentine club does not outrank an English one). Two leagues outside every pyramid (a test
+     * world) compare their own levels.
+     */
+    public static boolean mayApplyFrom(SaveGame game, League from, League to) {
+        if (from == null) {
+            return true;
+        }
+        if (from == to) {
+            return false;
+        }
+        String target = pyramidOf(game, to);
+        String own = pyramidOf(game, from);
+        boolean comparable = target == null ? own == null
+                : target.equals(own) || (own == null && Pyramids.isFeeder(target, declaredIdOf(game, from)));
+        return comparable && levelOf(game, from) > levelOf(game, to);
+    }
+
+    // ------------------------------------------------------------------------------------------ F1/F5 (UI until C2-05b)
+
+    /**
+     * @return the Football League: the top of {@link #ENGLAND_FL} ({@link #topOf}). C2-05a: engine code asks
+     *         {@link #topOf}; this stays for UI/tables code until C2-05b.
+     */
+    public static League footballLeague(SaveGame game) {
+        return topOf(game, ENGLAND_FL);
+    }
+
     /** @return true when the league is the Football League ({@link #footballLeague}) */
     public static boolean isFootballLeague(SaveGame game, League league) {
-        return league != null && league == footballLeague(game);
+        return isTopOf(game, league, ENGLAND_FL);
     }
 
     /** @return true when the league lists the club (by id) */
@@ -181,83 +310,41 @@ public final class Leagues {
         return null;
     }
 
-    /** @return true when the club is a member of the Football League (by id, not "any league") */
+    /** @return true when the club is a member of the Football League (by id, not "any league"); UI until C2-05b */
     public static boolean inFootballLeague(SaveGame game, Club club) {
         return lists(footballLeague(game), club);
     }
 
     /**
-     * CARRY-92: true when the league is a division of the Football League: the League itself (its First Division), the
-     * Second Division formed at the 1892 meeting ({@link SecondDivision#DATA_ID}), or a later division whose record
-     * the data gives the League's authority ({@link #dataLevel}: the Third Division sections). The Alliance and the
-     * other authorities' leagues are not.
+     * CARRY-92: true when the league is a division of the Football League (C2-05a: of the {@link #ENGLAND_FL}
+     * pyramid: the League, the Second Division, the Third Division sections). UI until C2-05b.
      */
     public static boolean isFootballLeagueDivision(SaveGame game, League league) {
-        if (league == null) {
-            return false;
-        }
-        if (isFootballLeague(game, league)) {
-            return true;
-        }
-        String id = declaredIdOf(game, league);
-        return SecondDivision.DATA_ID.equals(id) || dataLevel(id) != null;
+        return ENGLAND_FL.equals(pyramidOf(game, league));
     }
 
-    /** CARRY-92: true when the club plays in a division of the Football League ({@link #isFootballLeagueDivision}). */
+    /** CARRY-92: true when the club plays in a division of the Football League; UI until C2-05b. */
     public static boolean inFootballLeagueDivision(SaveGame game, Club club) {
-        return isFootballLeagueDivision(game, of(game, club));
+        return inPyramid(game, club, ENGLAND_FL);
     }
 
     /**
-     * ALL-01e: the league below the Football League the club plays in (the Alliance), or null for a League club or a
-     * club in no league.
+     * ALL-01e: the league the club plays in when it is not its pyramid's top division of {@code pyramidId} (the
+     * Alliance, the Second Division), or null for a club of that top division or a club in no league.
      */
-    public static League otherLeagueOf(SaveGame game, Club club) {
+    public static League otherLeagueOf(SaveGame game, Club club, String pyramidId) {
         League l = of(game, club);
-        return l != null && !isFootballLeague(game, l) ? l : null;
+        return l != null && !isTopOf(game, l, pyramidId) ? l : null;
     }
 
-    /**
-     * LG-1892d: the league's level: 1 for the Football League (its First Division), else its own level (the Second
-     * Division 2, the Alliance 2 until the Second Division forms, then 3), 2 when it declares none.
-     */
-    public static int levelOf(SaveGame game, League league) {
-        if (league == null || isFootballLeague(game, league)) {
-            return 1;
-        }
-        if (league.getLevel() != null) {
-            return league.getLevel();
-        }
-        Integer data = dataLevel(dataIdOf(game, league)); // FIX-DIV3: a save made before levels came from data
-        return data != null ? data : 2;
+    /** ALL-01e: {@link #otherLeagueOf(SaveGame, Club, String)} of England's pyramid; UI until C2-05b. */
+    public static League otherLeagueOf(SaveGame game, Club club) {
+        return otherLeagueOf(game, club, ENGLAND_FL);
     }
 
-    /**
-     * FIX-DIV3: the level a Football League competition's record declares ({@code level}, authority
-     * {@code football-league}: the Third Division sections 3), or null. Other authorities' leagues (the Scottish
-     * League's level 1 is the top of its own pyramid) give null, so who may apply to which league stays as it was.
-     */
-    public static Integer dataLevel(String dataId) {
-        DatabaseLoader db = DatabaseLoader.getInstance();
-        if (db == null || dataId == null || FOOTBALL_LEAGUE.equals(dataId)
-                || !FOOTBALL_LEAGUE.equals(db.getCompetitionAuthority(dataId)) || db.getGameData() == null) {
-            return null;
-        }
-        return db.getGameData().competitionLevel(dataId);
-    }
-
-    /**
-     * LG-1892d: may a club playing in {@code from} (null: in no league) apply to {@code to}? Only from a league
-     * below it (an Alliance club to the Second Division or the League), or from none.
-     */
-    public static boolean mayApplyFrom(SaveGame game, League from, League to) {
-        return from == null || (from != to && levelOf(game, from) > levelOf(game, to));
-    }
-
-    /** @return true when the Football League has its clubs (it is formed) */
+    /** @return true when the Football League has its clubs (it is formed); UI until C2-05b */
     public static boolean footballLeagueFormed(SaveGame game) {
-        League fl = footballLeague(game);
-        return fl != null && fl.getLeagueClubs() != null && !fl.getLeagueClubs().isEmpty();
+        return formed(game, ENGLAND_FL);
     }
 
     // ------------------------------------------------------------------------------------------ the one-league rule
@@ -385,7 +472,7 @@ public final class Leagues {
      */
     public static League ofMatchCompetition(SaveGame game, Long competitionId) {
         if (competitionId == null) {
-            return footballLeague(game);
+            return topOf(game, LEGACY_PYRAMID);
         }
         for (League l : all(game)) {
             if (competitionId.equals(competitionIdOf(game, l)) || competitionId.equals(l.getId())) {
@@ -405,7 +492,7 @@ public final class Leagues {
         }
         Club own = game != null ? game.getCurrentClub() : null;
         League ownLeague = of(game, own);
-        return ownLeague != null ? ownLeague == league : isFootballLeague(game, league);
+        return ownLeague != null ? ownLeague == league : isTopOf(game, league, ENGLAND_FL);
     }
 
     // ------------------------------------------------------------------------------------------ prizes
