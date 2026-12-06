@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90080,
+  "next": 90096,
   "ids": {
     "continent": {},
     "country": {},
@@ -93,7 +93,23 @@
       "amos-brown-1865": 90074,
       "leonard-harris-1869": 90075,
       "paul-jones-1867": 90076,
-      "james-james-1872": 90077
+      "james-james-1872": 90077,
+      "lawrence-shaw-1872": 90080,
+      "nathaniel-clark-1865": 90081,
+      "herbert-morris-1869": 90082,
+      "owen-ward-1866": 90083,
+      "arthur-clarke-1870": 90084,
+      "christopher-hughes-1867": 90085,
+      "israel-smith-1870": 90086,
+      "harry-harrison-1870": 90087,
+      "rees-hill-1868": 90088,
+      "nathaniel-thomas-1867": 90089,
+      "andrew-cook-1865": 90090,
+      "jonah-phillips-1871": 90091,
+      "frank-clark-1866": 90092,
+      "noah-turner-1869": 90093,
+      "arthur-thompson-1871": 90094,
+      "horace-baker-1866": 90095
     },
     "region": {},
     "season": {

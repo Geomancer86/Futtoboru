@@ -68,7 +68,13 @@ def line_n(count: dict, ln: str) -> int:
     return sum(count[s] for s in ORDER if SLOT_LINE[s] == ln)
 
 
+# ARG-PLAY-6: the 1891-93 Argentine league was British-run (English, Scottish, Welsh, Irish members; RSSSF arg1891), so its
+# clubs draw on the English pool until research stages a sourced Anglo-Argentine one.
+POOL_ALIAS = {"argentina": "england"}
+
+
 def name_pool(country: str):
+    country = POOL_ALIAS.get(country, country)
     for r in load(CORE / "names.json") or []:
         if r.get("country") == country:
             return r["firstNames"], r["lastNames"]
