@@ -389,6 +389,7 @@ public class DatabaseLoader {
         if (current != null) {
             current.loaded = false;
         }
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland(); // ARG-PLAY-1: the next build sets it
     }
 
     /**
@@ -790,7 +791,34 @@ public class DatabaseLoader {
         });
         com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
+        useContractYear(data);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
+    }
+
+    /**
+     * ARG-PLAY-1 (D43): the engagements' year of the career this database is built for: the calendar year when the
+     * start season's first country plays a calendar-year season (Argentina 1893), the close season the months
+     * outside its league; else England's (1 May to 30 April). Set for every build, so a later England build resets it.
+     */
+    static void useContractYear(GameData data) {
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland();
+        DataRecord season = data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
+        List<String> countries = season == null ? List.of() : season.refs("countries");
+        String country = countries.isEmpty() ? null : countries.get(0);
+        if (!com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)) {
+            return;
+        }
+        java.time.LocalDate start = LocalDateTime.parse(season.str("start")).toLocalDate();
+        int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(start, country);
+        if (!com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeason(year, country).isInverted()) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar cal =
+                com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forSeason(year, country);
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useCalendarYear(cal.leagueOpening().getMonth(),
+                cal.leagueClosing().getMonth());
+        Log.info(Log.DATA_LOADING, "Engagements on the calendar year (" + country + ", league "
+                + cal.leagueOpening().getMonth() + "-" + cal.leagueClosing().getMonth() + ")");
     }
 
     private String first(List<String> ids) {
@@ -1495,8 +1523,11 @@ public class DatabaseLoader {
                 playerRng.fork("attributes"));
 
         // The season's engagement (ids from the data range: they are made at load)
+        // ARG-PLAY-1: on the calendar year the engagement is the start day's year (1893 ends 31 December 1893)
+        int contractSeason = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear()
+                && start != null ? start.getYear() : startYear;
         PlayerContract contract = PlayerContractGenerator.generateSeasonContract(player, club, seasonStartDate,
-                startYear, band, dataIds, playerRng.fork("contract"));
+                contractSeason, band, dataIds, playerRng.fork("contract"));
         if (contract != null) {
             club.addPlayerContract(contract);
         }
