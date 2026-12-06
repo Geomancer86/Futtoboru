@@ -27,3 +27,8 @@ Sources: es Wikipedia "Campeonato colombiano 1966", "Campeonato Ecuatoriano de F
 - Colombia 1967 (table read: Deportivo Cali champions 73 pts, Millonarios runners-up; fechas not staged), 1968, 1969, 1970 (Apertura/Finalizacion).
 - Ecuador national 1967-1970; Guayaquil league 1966 onward (if still a separate top competition).
 - Bolivia national Copa Simon Bolivar: not checked past character 100000 of the La Paz page.
+
+## Fold (R-900, 2026-12-06)
+- `incoming/R-900/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

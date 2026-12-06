@@ -86009,5 +86009,25 @@
       "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
     ],
     "notes": "R-898: printed \"Deportivo Sima\" in the 1970 Peruvian Primera Division (12th in the first stage, 13th and relegated; promoted for 1970 per the page). RSSSF (Copa Presidente de la Republica 1970 page, not the league) prints \"Deportivo SIMA (Callao)\"; no founding date read. No existing record to match."
+  },
+  {
+    "id": "31-de-octubre-la-paz",
+    "name": "31 de Octubre",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-900: runner-up of the 1966 Campeonato Profesional Paceno (es Wikipedia, Competiciones oficiales del futbol paceno). Founding date, city detail and ground not printed."
+  },
+  {
+    "id": "valencia-fc-venezuela",
+    "name": "Valencia F.C.",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-900: Venezuelan Primera Division runner-up 1969, third place 1970 (Anexo: Historial de la Primera Division de Venezuela). Not the Spanish Valencia CF. Founding date, city and ground not printed."
   }
 ]
