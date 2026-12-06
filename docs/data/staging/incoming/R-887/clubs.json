@@ -1,0 +1,14 @@
+[
+  {
+    "id": "associacao-esportiva-guaratingueta",
+    "name": "Esportiva",
+    "fullName": "Associação Esportiva Guaratinguetá",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1961.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1961"
+    ],
+    "notes": "R-887: printed \"Esportiva\" in the 1961 Campeonato Paulista (10th); the pt Wikipedia 1961 page links the table entry to Associação Esportiva Guaratinguetá (city Guaratinguetá). Founding date and ground not printed. Not merged with guaratingueta-futebol or any other club on name alone."
+  }
+]
