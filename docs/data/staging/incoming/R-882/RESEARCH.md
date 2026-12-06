@@ -1,4 +1,4 @@
-# R-882: Sao Paulo 1959-1960, Chile 1956-1957 (continues R-877, R-878)
+# R-882: Sao Paulo 1959-1960, Chile 1956-1958 (continues R-877, R-878)
 
 Every page was read through the fetch tool's summary (a small model), so a score may be misread. Every table was checked against the rows by script; each difference is an exception, not a correction.
 
@@ -9,10 +9,11 @@ Source: RSSSF Brasil sp1959, sp1960 (rows and tables); pt Wikipedia 1959 and 196
 - **New clubs:** `nacional-atletico-clube-sao-paulo` (pt Wikipedia 1959 link "Nacional Atletico Clube (Sao Paulo)"), `corinthians-presidente-prudente` (pt Wikipedia 1960: "Corinthians de Presidente Prudente"). No other merge on name alone.
 
 ## Chile (`chile-pro` files)
-Source: RSSSF chile56, chile57. No dates printed; each row's note carries its round. Points 2-1-0.
+Source: RSSSF chile56, chile57, chile58. No dates printed; each row's note carries its round. Points 2-1-0.
 - **1956:** 14 clubs, 26 rounds, 182 rows; table equals the rows for all 14. Colo Colo champions. The page marks Santiago Morning "Relegated" and also says no team was relegated as the league was extended to ten clubs in 1957 (as printed). Second Division: Universidad Catolica beat La Serena 3-2 in the final play-off and was promoted (not staged).
 - **1957:** 14 clubs, 182 rows. Audax Italiano champions. San Luis (Quillota) is printed with 17 points for 12-6-8 (30 by the rule): the page prints [-13] for an ineligible player; the row note says "deducted"; exception filed. Three-club relegation group (Univ. Catolica 1-0 Ferrobadminton, Ferrobadminton 1-0 O'Higgins, O'Higgins 4-2 Univ. Catolica) is in `results_1957_chile-pro_playoff.csv`; the page says the resulting relegation of Univ. Catolica was revoked and San Luis went down. The Second Division final play-off La Serena 1-0 Santiago Morning is not staged.
+- **1958:** 14 clubs, 182 rows; table equals the rows for all 14. Santiago Wanderers champions (34 points; Colo Colo and La Serena 33). Green Cross relegated on the 1956-58 average; Ferrobadminton not relegated (the page's rule: it competed in the first championship, 1933; noted as the page's statement). La Serena = existing `deportes-la-serena`.
 - **New club:** `san-luis-quillota`. Other ids existing (Rangers = `rangers-talca`, Ferrobadminton = `club-deportivo-ferrobadminton`).
 
 ## Left over (time limit)
-Chile 1958 (table and 75 rows read, not staged), 1959, 1960; Peru 1956 to 1960.
+Chile 1959, 1960; Peru 1956 to 1960.
