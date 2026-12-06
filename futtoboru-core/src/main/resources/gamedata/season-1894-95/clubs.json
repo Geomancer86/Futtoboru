@@ -1,0 +1,255 @@
+[
+  {
+    "id": "barnsley",
+    "name": "Barnsley",
+    "fullName": "Barnsley Football Club",
+    "founded": 1887,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnsley_F.C."
+    ],
+    "notes": "R-65 minimal record: Wikipedia gives founding 1887 (as Barnsley St Peter's, per the club's history; not checked on a page this batch), Oakwell from 1888, Football League Second Division from 1898 (election part of the four-club expansion, see league-1898-second-division-new-clubs). Votes and date not found."
+  },
+  {
+    "id": "bathgate",
+    "name": "Bathgate",
+    "fullName": "Bathgate Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Two"
+    ],
+    "notes": "R-105: table-only record. Division Two 1921-25 (5th 1921-22; 3rd 1923-24, 44 points). Founding year and ground not read."
+  },
+  {
+    "id": "bromley",
+    "name": "Bromley",
+    "fullName": "Bromley F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Bromley_F.C."
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 (fifth in 1894-95); left after 1895-96 (ninth of ten). | R-591: The 1937-38 and 1938-39 pages link Bromley F.C. (Bromley, Kent): \"established in 1892\"; founder member of Southern League Division Two in 1894, left after finishing bottom in 1895-96 for the London League (so the 1894-96 table-only record is the same article); first reached the FA Cup first round in 1937-38 (beat King's Lynn 4-0, lost 1-4 at Scarborough in round two), 1938-39 lost 1-8 at Lincoln City in round two. No name history or dissolution printed. Name-only reuse settled: one club.",
+    "founded": 1892
+  },
+  {
+    "id": "chesham-town",
+    "name": "Chesham Town",
+    "fullName": "Chesham Town F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Chesham_F.C."
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 as Chesham; renamed Chesham Town at the end of 1898-99; Division Two to 1900-01.",
+    "founded": 1879
+  },
+  {
+    "id": "chesterfield-town",
+    "name": "Chesterfield Town",
+    "fullName": "Chesterfield Town Football Club",
+    "founded": 1867,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire. R-329: the club page read (see RESEARCH.md): the present Chesterfield FC is described by its infobox as dated 24 April 1919 (council-formed Chesterfield Municipal, Chesterfield FC from December 1920), so it is staged as its own id `chesterfield-fc` and not as a rename of this 1884 Chesterfield Town."
+  },
+  {
+    "id": "fairfield-droylsden",
+    "name": "Fairfield",
+    "country": "england",
+    "founded": 1886,
+    "nicknames": [
+      {
+        "name": "The Reds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fairfield_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fairfield_F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "R-427: Fairfield, a suburb of Droylsden, Greater Manchester (the Wikipedia article 'Fairfield F.C.'; the Lancashire League member list on Wikipedia links its 'Fairfield' to a different title, Fairfield Athletic F.C., so the page of the Droylsden club was read separately and this record rests on the 1892-93 season text: elected to the Lancashire League in 1892, had to seek re-election in 1892-93, rival Gorton Villa tried to have it replaced, the members kept Fairfield). Earliest record of the association club is the 1886-87 season; earlier rugby sides used the name and are not counted. Ground: Gransmoor Road (infobox); 1892 moved to an enclosed ground behind the Gransmoor Hotel, with plans for a 20,000 stadium. Colours: red shirts. No name change printed. RSSSF 1892-93: 10th, 16 pts (34-53)."
+  },
+  {
+    "id": "ilford",
+    "name": "Ilford",
+    "fullName": "Ilford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Ilford_F.C."
+    ],
+    "notes": "R-63: table-only record. Founder member of Division One 1894; fourth of nine in 1894-95; in 1895-96 lost all 18 (10 goals for, 81 against), failed the test match v Wolverton LNWR (0-2) and left the league. | R-578: The original Ilford club (1881; ended 1979 on merging with Leytonstone; the name was revived as a separate club in 1987). Article: 1925-26 first FA Cup first round (beat London Caledonians 2-1), lost 1-0 at Clapton in round 2. R-578 (PM fold): dissolved 1979 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1881
+  },
+  {
+    "id": "maidenhead",
+    "name": "Maidenhead",
+    "fullName": "Maidenhead F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894; bottom of Division Two in 1898-99, 1899-1900 and 1900-01."
+  },
+  {
+    "id": "millwall-athletic",
+    "name": "Millwall Athletic",
+    "fullName": "Millwall Athletic Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910. | R-80: North Greenwich 1901-10, then The Den (the-den-1910) from 1910 to 1993."
+  },
+  {
+    "id": "new-brompton",
+    "name": "New Brompton",
+    "fullName": "New Brompton Football Club",
+    "country": "england",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "R-63: forerunner of Gillingham F.C., formed 18 May 1893 (June in the Priestfield page); first match 2 Sep 1893 (5-1 loss to Woolwich Arsenal reserves, about 2,000). Founder member of the Southern League 1894 in Division Two; won it in 1894-95 (11-0-1, 57-10) and beat Swindon Town 5-1 in the test match for Division One. Renamed Gillingham in 1912 (ratified 1913). Priestfield (Athletic Ground) opened 2 Sep 1893.",
+    "nameHistory": [
+      {
+        "name": "New Brompton",
+        "from": 1893,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      },
+      {
+        "name": "Gillingham",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "old-st-stephens",
+    "name": "Old St Stephen's",
+    "fullName": "Old St Stephen's F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 (third in 1894-95); in the division to 1897-98 (ninth)."
+  },
+  {
+    "id": "royal-ordnance-factories",
+    "name": "Royal Ordnance Factories",
+    "fullName": "Royal Ordnance Factories F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Woolwich works side. Founder member of Division One 1894 (seventh of nine in 1894-95, won the test match 3-1 v Old St Stephen's); ninth of ten in 1895-96 (lost the test match 2-4 to Sheppey United but kept its place); resigned after seven matches of 1896-97 (record expunged)."
+  },
+  {
+    "id": "sheppey-united",
+    "name": "Sheppey United",
+    "fullName": "Sheppey United F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 (second in 1894-95, 1895-96); promoted 1896; Division One 1896-97 to 1898-99 (stayed up by a test-match draw with Thames Ironworks in 1899) and 1899-1900 (last, relegated by 1-2 v Watford); Division Two 1900-01 (third), then resigned to the Kent League."
+  },
+  {
+    "id": "southampton",
+    "name": "Southampton",
+    "fullName": "Southampton Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southampton_F.C.",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "R-63: founded 21 Nov 1885 as St Mary's Young Men's Association F.C. by members of St Mary's church; St Mary's F.C. from 1887-88; entered the Southern League in 1894 as Southampton St Mary's; 'St Mary's' dropped three years later after the 1896-97 title when the club became a limited company (no exact date). Antelope Ground 1887-1896, County Cricket Ground 1896-98 (rent 200 pounds a year), The Dell from 3 Sep 1898 (4-1 v Brighton United). Southern League champions 1896-97, 1897-98, 1898-99 and 1900-01 (final tables read; the Wikipedia club page is inconsistent about the count). FA Cup finalists 1900 (lost 4-0 to Bury) as a Southern League club."
+  },
+  {
+    "id": "southport-central",
+    "name": "Southport Central",
+    "fullName": "Southport Central Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html",
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read.",
+    "nameHistory": [
+      {
+        "name": "Southport Central",
+        "from": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport Vulcan",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport",
+        "from": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swindon-town",
+    "name": "Swindon Town",
+    "fullName": "Swindon Town Football Club",
+    "country": "england",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Founded 1879 by the Rev William Pitt of Liddington as Swindon AFC; Spartans the next year; Swindon Town from 1883. The Robins. Pitches near Okus Quarry, Lansdown Road, then near The Croft (11 years), the County Ground cricket site from 1893 and permanently 1896. Professional 1894, Southern League 1894."
+  },
+  {
+    "id": "uxbridge",
+    "name": "Uxbridge",
+    "fullName": "Uxbridge F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Founder member of Division Two 1894; stayed to 1898-99 (11th), then left the league."
+  }
+]

@@ -111,7 +111,10 @@ class SeasonPackLoadTests extends BaseTest {
         assertTrue(shipped.contains("\nargentine-first-league:\n"), "the 1891 record is listed, with no edition");
         // C2-03 moved football-league-second into core (D68), so both games list it now
         assertEquals(shipped.replace("\nargentine-primera-division:\n", "\n")
-                .replace("\nargentine-first-league:\n", "\n"), withPack,
+                .replace("\nargentine-first-league:\n", "\n")
+                // PACK-94: the season-1894-95 pack's Southern League and test-match records (no edition in 1888-89)
+                .replace("\nsouthern-league:\n", "\n").replace("\nsouthern-league-second:\n", "\n")
+                .replace("\nfootball-league-test-matches:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
