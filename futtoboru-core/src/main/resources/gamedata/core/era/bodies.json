@@ -586,6 +586,60 @@
         "https://en.wikipedia.org/wiki/Scottish_Football_League"
       ],
       "notes": "GBH-03 (D68): founded 30 April 1890 by the eleven founders of competitions.json `scottish-league` (sourced). No yearly meeting yet (no `meets`; the June re-election meeting is research, R-730). Seats, majority and powers are D30 placeholders."
+    },
+    {
+      "id": "aafl",
+      "name": "Argentine Association Football League",
+      "from": "1893-02-21",
+      "kind": "league",
+      "country": "argentina",
+      "authority": "argentine-association-football-league",
+      "parents": [],
+      "memberClubs": "argentine-primera-division",
+      "seats": 5,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1893-02-21",
+          "note": "the league championship (placeholder)"
+        },
+        {
+          "power": "eligibility",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3 (D71 Q4): strict amateurism until 1931 (authorities.json amateurUntil): members only, no professionals"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3: no wages, no transfer fees, no retain and transfer under amateurism; inquiries into men paid under the table"
+        },
+        {
+          "power": "discipline",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3: fines, points and bans after an inquiry (placeholder)"
+        }
+      ],
+      "offices": [
+        {
+          "id": "committee",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1893-02-21",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+      ],
+      "notes": "ARG-PLAY-3 (D71 Q4): the Argentine league as a body, founded on its authorities.json date (21 February 1893, Alexander Watson Hutton). It ran the game itself, with no national association above it (FIFA from 1912, not stored). No yearly meeting yet (no `meets`). Seats, majority and powers are D30 placeholders; the amateur rule is the authority's `amateurUntil`."
     }
   ]
 }

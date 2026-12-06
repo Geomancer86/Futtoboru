@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -190,7 +190,8 @@ public final class WeeklyPaper {
                 "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
-                "scotpro2_paper_signed", "scotpro2_paper_kept"));
+                "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
+                "marron_paper_verdict_points", "marron_paper_verdict_ban"));
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -742,6 +743,7 @@ public final class WeeklyPaper {
             }
         }
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
+        lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
         if (lines.isEmpty()) {
             return;
         }
@@ -781,6 +783,46 @@ public final class WeeklyPaper {
             ScotchApproach a = picked.get(i);
             out.add(t(ScotchApproach.SIGNED.equals(a.getStatus()) ? "scotpro2_paper_signed" : "scotpro2_paper_kept",
                     playerName(a.getPlayer()), clubName(a.getScotClub()), clubName(a.getClub())));
+        }
+        return out;
+    }
+
+    /**
+     * ARG-PLAY-3 (D71 Q4): "amateurismo marron" in the paper: a hint at a man paid under the table in the week the case
+     * was settled (a lure's answer, a keep's payment; drawn with the case, sometimes a false rumour), and the amateur
+     * body's verdicts of the week. Any club, the player's too (the paper does not spare him). Earliest first, then
+     * lowest id, at most {@link com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron#PAPER_LINES}.
+     */
+    static List<String> marronLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).marronLines(monday.minusDays(7));
+    }
+
+    private List<String> marronLines(LocalDate from) {
+        record Line(LocalDateTime when, long id, String text) {
+        }
+        List<Line> picked = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable c : game.getUnderTheTable()) {
+            if (c == null || c.getId() == null || playerName(c.getPlayer()) == null
+                    || game.getClubById(c.getClub()) == null) {
+                continue;
+            }
+            Club payer = game.getClubById(c.getClub());
+            String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, payer);
+            LocalDateTime settled = c.isLure() ? c.getDue() : c.getMade();
+            if (c.isHinted() && !c.isOpen() && inWeek(settled, from)) {
+                picked.add(new Line(settled, c.getId(), t("marron_paper_hint", playerName(c.getPlayer()),
+                        clubName(c.getClub()), body != null ? body : "")));
+            }
+            if (c.getVerdict() != null && inWeek(c.getInquiry(), from)) {
+                picked.add(new Line(c.getInquiry(), c.getId(), t("marron_paper_verdict_" + c.getVerdict(),
+                        body != null ? body : "", clubName(c.getClub()), playerName(c.getPlayer()))));
+            }
+        }
+        picked.sort(Comparator.comparing(Line::when).thenComparingLong(Line::id));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size()
+                && i < com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.PAPER_LINES; i++) {
+            out.add(picked.get(i).text());
         }
         return out;
     }

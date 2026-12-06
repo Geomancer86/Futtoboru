@@ -276,7 +276,9 @@ SPECS = {
                   # PROMO-BODIES: end date, the dates the parent held it, confidence and notes
                   "dissolved": ("datetime", False), "parentFrom": ("datetime", False),
                   "parentUntil": ("datetime", False), "confidence": ("enum:confidence", False),
-                  "notes": ("str", False)},
+                  "notes": ("str", False),
+                  # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
+                  "amateurUntil": ("datetime", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),

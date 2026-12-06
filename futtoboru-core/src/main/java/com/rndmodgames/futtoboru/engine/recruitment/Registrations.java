@@ -71,6 +71,14 @@ public final class Registrations {
         return rule(RegistrationRule.Kind.REGISTRATION, day, true) != null;
     }
 
+    /**
+     * ARG-PLAY-3 (D71 Q4): the same for one club: never while its governing body is strictly amateur
+     * ({@code Amateurism}: the AAFL to 1931), whatever the FA's rule of the day.
+     */
+    public static boolean professionalsAllowed(SaveGame game, Club club, LocalDate day) {
+        return professionalsAllowed(day) && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
+    }
+
     /** @return true while the SFA bars men paid to play in England (before 1893) */
     public static boolean scottishBan(LocalDate day) {
         return rule(RegistrationRule.Kind.SCOTTISH_PROFESSIONAL_BAN, day, true) != null;

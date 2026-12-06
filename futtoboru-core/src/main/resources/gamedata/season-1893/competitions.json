@@ -4,6 +4,8 @@
     "name": "Argentine Primera Division",
     "longName": "The Argentine Association Football League championship",
     "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1893.html",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"

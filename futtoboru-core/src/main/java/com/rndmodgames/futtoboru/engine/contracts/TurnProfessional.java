@@ -51,6 +51,8 @@ public final class TurnProfessional {
     public static final String NOT_AMATEUR = "turnpro_not_amateur";
     public static final String NO_PROFESSIONALS = "turnpro_no_professionals";
     public static final String TOO_SOON = "turnpro_too_soon";
+    /** ARG-PLAY-3 (D71 Q4): the club's governing body is strictly amateur */
+    public static final String AMATEUR_BODY = "turnpro_amateur_body";
     public static final String IN_RETAINED_LIST = "turnpro_retained";
     /** a gentleman amateur refuses pay on principle (AMATEUR-PRO-2) */
     public static final String GENTLEMAN = "turnpro_gentleman";
@@ -102,6 +104,9 @@ public final class TurnProfessional {
         }
         if (!Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
+        }
+        if (!Registrations.professionalsAllowed(game, club, day)) {
+            return AMATEUR_BODY; // ARG-PLAY-3 (D71 Q4): a strictly amateur body: members only
         }
         if (Signings.gentleman(game, p)) {
             return GENTLEMAN;
