@@ -80,6 +80,8 @@ public class Match implements Serializable {
      */
     private java.util.List<Long> homeOutIds;
     private java.util.List<Long> awayOutIds;
+    /** SUB-01: the substitutions made in the match, both sides, in order (optional; null = none, as every old save). */
+    private java.util.List<Substitution> substitutions;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -548,6 +550,27 @@ public class Match implements Serializable {
 
     public void setAwaySheet(TeamSheet awaySheet) {
         this.awaySheet = awaySheet;
+    }
+
+    /**
+     * SUB-01: the substitutions made in the match (both sides, {@link Substitution#getClubId()} tells which), in the
+     * order they were made, a read-only view; empty for every match so far (no era before 1965 names a substitute).
+     * Never null; engines add through {@link #addSubstitution}.
+     */
+    public java.util.List<Substitution> getSubstitutions() {
+        return substitutions != null ? java.util.Collections.unmodifiableList(substitutions)
+                : java.util.Collections.emptyList();
+    }
+
+    /** SUB-01: records a substitution (the list is created on the first, so a match with none saves nothing new). */
+    public void addSubstitution(Substitution substitution) {
+        if (substitution == null) {
+            return;
+        }
+        if (substitutions == null) {
+            substitutions = new java.util.ArrayList<>();
+        }
+        substitutions.add(substitution);
     }
 
     /** G-03: the minute of each home goal, ascending (empty when unknown). Never null. */

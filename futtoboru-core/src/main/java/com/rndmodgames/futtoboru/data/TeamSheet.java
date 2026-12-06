@@ -28,6 +28,10 @@ import java.util.List;
  * </ul>
  * The sheet holds ids only (no game objects), so it is plain state in the save (an optional field: saves without
  * it load, and the sheet is picked again).
+ *
+ * <p>SUB-01 (D73): the sheet also names a <b>bench</b> ({@link #getBench()}), men who are not in the eleven, sized at
+ * kick-off by the era parameter {@code rules.substitutesNamed} of the match's date and competition and frozen with the
+ * eleven. Every era with no named substitutes (all play before 1965) has an empty bench; old saves load with one.
  */
 public class TeamSheet implements Serializable {
 
@@ -62,6 +66,11 @@ public class TeamSheet implements Serializable {
      * {@link #standingOrder} stands for ({@link CaptainsBook#fromStandingOrder}), empty for most sheets.
      */
     private CaptainsBook captainsBook;
+    /**
+     * SUB-01: the men named as substitutes, in order (optional; null = none, as every sheet before SUB-01 and every
+     * era without named substitutes). Never holds a man of the eleven.
+     */
+    private List<Long> bench;
 
     public TeamSheet() {
     }
@@ -96,6 +105,7 @@ public class TeamSheet implements Serializable {
         c.selectionMode = selectionMode;
         c.tactic = tactic != null ? tactic.copy() : null;
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
+        c.bench = bench != null ? new ArrayList<>(bench) : null;
         return c;
     }
 
@@ -124,6 +134,9 @@ public class TeamSheet implements Serializable {
         int other = slotOf(playerId);
         if (other == slot) {
             return;
+        }
+        if (bench != null && bench.remove(playerId) && bench.isEmpty()) {
+            bench = null; // SUB-01: a man of the bench put in the eleven leaves the bench
         }
         if (other >= 0) {
             ids.set(other, previous);
@@ -238,6 +251,39 @@ public class TeamSheet implements Serializable {
             playerIds = fixed;
         }
         return playerIds;
+    }
+
+    // ------------------------------------------------------------------------------------------------- bench
+
+    /** SUB-01: the men named on the bench, in order, a copy; empty when none are named (never null). */
+    public List<Long> getBench() {
+        return bench != null ? new ArrayList<>(bench) : new ArrayList<>();
+    }
+
+    /**
+     * SUB-01: names the bench: nulls, repeats and men of the eleven are left out; an empty list (or null) clears it.
+     * The size is the caller's (the era's {@code rules.substitutesNamed}, applied at kick-off).
+     */
+    public void setBench(List<Long> ids) {
+        List<Long> named = new ArrayList<>();
+        if (ids != null) {
+            for (Long id : ids) {
+                if (id != null && !named.contains(id) && !isSelected(id)) {
+                    named.add(id);
+                }
+            }
+        }
+        bench = named.isEmpty() ? null : named;
+    }
+
+    /** SUB-01: true when {@code playerId} is named on the bench. */
+    public boolean isOnBench(Long playerId) {
+        return playerId != null && bench != null && bench.contains(playerId);
+    }
+
+    /** SUB-01: how many men are named on the bench. */
+    public int benchCount() {
+        return bench != null ? bench.size() : 0;
     }
 
     // ------------------------------------------------------------------------------------------- the rest
