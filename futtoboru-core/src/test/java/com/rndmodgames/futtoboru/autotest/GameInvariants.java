@@ -580,7 +580,10 @@ public final class GameInvariants {
             }
             String key = r.getPlayer() + ":" + r.getSeason();
             com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
-            if (before != null && !before.getClub().equals(r.getClub()) && consentNeeded(r)) {
+            // SCOT-PLAY-2: registrations with clubs of two associations (a Scot's with his SFA club, then the FA
+            // professional forms of a Scotch professor) are two registers: no FA consent joins them
+            if (before != null && !before.getClub().equals(r.getClub()) && consentNeeded(r)
+                    && sameCountry(game.getClubById(before.getClub()), game.getClubById(r.getClub()))) {
                 check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
                         + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
                         + r.getSeason() + " (" + before + ", " + r + ")");
@@ -594,6 +597,15 @@ public final class GameInvariants {
      * on the day he signed: the 1885/1888 rules apply to professionals, so an amateur released in mid-season (SQD-01,
      * MOR-02) may sign for another club as an amateur without it, as amateurs did.
      */
+    /** SCOT-PLAY-2: true when both clubs register with the same association (same country; unknown counts as same) */
+    private static boolean sameCountry(Club a, Club b) {
+        if (a == null || b == null || a.getCountry() == null || b.getCountry() == null
+                || a.getCountry().getDataId() == null) {
+            return true;
+        }
+        return a.getCountry().getDataId().equals(b.getCountry().getDataId());
+    }
+
     private static boolean consentNeeded(com.rndmodgames.futtoboru.data.recruitment.Registration r) {
         java.time.LocalDate day = r.getSigned() != null ? r.getSigned().toLocalDate()
                 : r.getApproval() != null ? r.getApproval().toLocalDate() : null;
