@@ -13,3 +13,8 @@ Sources: es Wikipedia "Campeonato colombiano 1949" and "1950" (the 1948 page was
 | Venezuela 1946-1950 | 2 named each | none | none | none | champion and runner-up in notes, no CSV |
 
 Notes: 3 new Colombian clubs (deportivo-barranquilla, huracan-medellin, sporting-colombia) and 1 Bolivian (union-maestranza-viacha); Deportivo Barranquilla is not merged with barranquilla-futbol-club or Junior. "Huracan" (1949) and "Huracan de Medellin" (1950 round 1) staged as one club. Seasons 1946-1948 gain the `ecuador`, `bolivia`, `venezuela` countries with placeholder calendars copied from 1945; every existing edition, country and calendar kept. No page printed the same club on both sides of a match. Santa Cruz departmental champions (Florida 1946, Alianza 1947, Florida 1948, Alianza 1949, Estudiantes 1950) are printed on RSSSF without runners-up and not staged.
+
+## Fold (R-876, 2026-12-06)
+- `incoming/R-876/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

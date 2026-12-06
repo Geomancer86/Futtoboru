@@ -12,7 +12,10 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "ecuador",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -140,6 +143,81 @@
         "notes": "No match dates printed."
       },
       "notes": "Calendar-year season: label 1946, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -276,6 +354,48 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1946"
       ],
       "notes": "R-872: 8 clubs, 21 rounds: 56 matches of the first 14 rounds and 28 of rounds 15-21 as printed in two matrices (es Wikipedia), no round or date per match; table equals the rows for every club. Points 2 for a win, 1 for a draw (the printed points fit this). Universitario champions; Centro Iqueno relegated."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1946",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1946 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "norteamerica-guayaquil",
+        "panama-guayaquil-amateur"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-876: six clubs, home-and-away (es Wikipedia list page; the 1946 season page is a red link and returns 404). Champions Emelec, runners-up 9 de Octubre, third Norteamerica, fourth Panama; the other two clubs are not named. No table, dates or matches printed."
+    },
+    {
+      "id": "la-paz-football-association-championship-1946",
+      "competition": "la-paz-football-association-championship",
+      "name": "1946 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "the-strongest",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-876: champion The Strongest, runner-up Bolivar (RSSSF boldeptchamp and es Wikipedia list \"Competiciones oficiales del futbol paceno\", which agree). No year page found; no table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1946",
+      "competition": "venezuelan-primera-division",
+      "name": "1946 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-espanol-venezuela",
+        "centro-atletico-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-876: champion Deportivo Espanol, runner-up Centro Atletico (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1946 season page is a red link). Participants, table and results not printed."
     }
   ]
 }
