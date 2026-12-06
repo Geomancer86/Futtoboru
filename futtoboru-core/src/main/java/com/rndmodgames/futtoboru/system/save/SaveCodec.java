@@ -538,6 +538,8 @@ public final class SaveCodec {
                 if (parsed.fileVersion < KNOWLEDGE_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
                 }
+                // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
+                com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
