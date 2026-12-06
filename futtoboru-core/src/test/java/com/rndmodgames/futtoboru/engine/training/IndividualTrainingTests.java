@@ -201,6 +201,8 @@ class IndividualTrainingTests extends BaseTest {
                 "ball-practice", "ball-practice", "rest"), "normal"), true, monday.atStartOfDay());
         Player man = fitMen(mine).get(0);
         LocalDate tue = monday.plusDays(1);
+        man.setTemperament(50.0); // DEPTH-INDIV: a man of 27 and average temper takes the trainer's push as given
+        man.getPerson().setBirthDate(tue.minusYears(27).atStartOfDay());
         TrainingDrift team = Training.driftFor(game, mine, man, tue, rules);
         IndividualTraining.set(mine, man, IndividualTraining.EXTRA_SPRINTS, 0, monday.atStartOfDay());
         TrainingDrift own = Training.driftFor(game, mine, man, tue, rules);
@@ -210,7 +212,8 @@ class IndividualTrainingTests extends BaseTest {
         // the trainer's skill scales the gain: a better trainer, a bigger push
         double scaleNow = Training.trainerScale(game, mine, TrainingRules.PHYSICAL, rules);
         double add = own.share() - team.share();
-        assertEquals(rules.intensity("normal").trainedShare() * scaleNow * IndividualTraining.driftMul(), add, 1e-9);
+        assertEquals(rules.intensity("normal").trainedShare() * scaleNow * IndividualTraining.driftMul()
+                * IndividualTraining.manGain(man, tue), add, 1e-9); // DEPTH-INDIV: x his age and temper
         // rest: no drift at all
         IndividualTraining.set(mine, man, IndividualTraining.REST, 0, monday.atStartOfDay());
         assertNull(Training.driftFor(game, mine, man, tue, rules), "a rested man trains nothing");

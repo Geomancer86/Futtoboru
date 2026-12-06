@@ -38,6 +38,7 @@ public final class IndividualWorkPanel {
     private static final String FOCUS = "training_ind_focus_";
     private static final String LEGS = "training_grid_legs_";
     private static final String RISK = "training_grid_risk_";
+    private static final String PROGRESS = "training_ind_progress_";
 
     private IndividualWorkPanel() {
     }
@@ -107,6 +108,15 @@ public final class IndividualWorkPanel {
                 TrainingGrids.stars(6 - fc.riskBand(), skill), null, false)).left();
         out.add(verdicts).left();
         out.row();
+        IndividualWork w = IndividualTraining.workOf(club, p);
+        if (fc.kind().extra() && w != null && w.getBase() != null) { // DEPTH-INDIV: how far he has come since it began
+            Actor progress = PerceptionCard.verdict(
+                    LanguageModLoader.format("training_ind_progress", text(PROGRESS + IndividualTraining.progressBand(p, w))),
+                    IndividualTraining.progressStars(game, club, p, w), null, false);
+            progress.setName("indProgress_" + p.getId());
+            out.add(progress).left();
+            out.row();
+        }
         VisLabel why = Cards.dim(why(fc));
         why.setName("indWhy_" + p.getId());
         why.setWrap(true);
