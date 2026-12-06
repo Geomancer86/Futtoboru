@@ -29,11 +29,11 @@ final class CompetitionsV2Checks {
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
             "pyramid_move", "competition_format", "competition_entry", "table_block", "stage_block", "qualification",
-            "qualification_edge", "entry_exempt", "tie_block"));
+            "qualification_edge", "entry_exempt", "tie_block", "division_formation", "division_lapse"));
 
     private static final String[] POSITIVE = { "count", "perGroup", "pairs", "groupSize", "qualify", "seasons",
             "minSeasons", "chairs", "targetSize", "level", "lower", "upper", "groups", "perAssociation",
-            "qualifyingRounds", "properClubs" };
+            "qualifyingRounds", "properClubs", "minimumClubs" };
 
     /** Move kind -> the fields it needs (any one of each group). */
     private static final Map<String, String[][]> MOVE_NEEDS = new LinkedHashMap<>();
@@ -74,6 +74,7 @@ final class CompetitionsV2Checks {
                 "INVITATION", "NOMINEE", "PYRAMID", "STAGE"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
+        enums.put("formed_by", set("data", "vote", "replaces")); // C2-09
     }
 
     private static Set<String> set(String... values) {
