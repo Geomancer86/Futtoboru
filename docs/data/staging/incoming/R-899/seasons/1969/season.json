@@ -1,0 +1,146 @@
+{
+  "id": "1969",
+  "name": "1969 Season",
+  "description": "Staged pack for the 1969 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1969-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile69.html"
+  ],
+  "countries": [
+    "chile",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile69.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1969.htm",
+          "notes": "First match printed 1969-01-26 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1969.htm",
+          "notes": "Last match printed 1969-07-27 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1969",
+      "competition": "chilean-primera-division",
+      "name": "1969 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "union-espanola",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "deportes-la-serena",
+        "cd-ohiggins",
+        "cd-antofagasta",
+        "magallanes",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "green-cross-temuco",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "palestino",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-morning"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile69.html"
+      ],
+      "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase (Metropolitano, Provincial) is not. Printed points include first-phase bonus points (5 to 1 for the top five of each first-phase table). The six-club final stage is in the playoff file."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1969",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1969 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "bangu-athletic-club",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1969"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (8 Mar to 22 Jun 1969). 1st turno for all 12, 2nd turno for the top 8; Fluminense champions (3-2 v Flamengo on 15 Jun, printed again as a title match: staged once). Aggregate table equals the rows for all 12; pt Wikipedia prints the same final table."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1969",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1969 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "america-fc-sao-jose-do-rio-preto",
+        "guarani-campinas",
+        "portuguesa-santista-santos",
+        "xv-de-novembro-piracicaba",
+        "juventus-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "paulista-futebol-clube-1969"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+      ],
+      "notes": "R-899: 14 clubs, 182 rows (26 Jan to 27 Jul 1969), two turnos printed as Group A and B tables of seven clubs that each list 26 games (staged as one table). Turno Final of four clubs (Santos, Palmeiras, Sao Paulo, Corinthians; Santos champions) in the play-off file: 5 rows, the sixth (Corinthians 1-3 Santos, 8 Jun) is printed in the league list too and staged once there. No club relegated (printed). The printed table differs from the rows for 7 clubs (exception filed). Paulista is a new club id (printed without a city). pt Wikipedia not read."
+    }
+  ]
+}

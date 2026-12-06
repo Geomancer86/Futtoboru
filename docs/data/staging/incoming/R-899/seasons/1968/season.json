@@ -1,0 +1,138 @@
+{
+  "id": "1968",
+  "name": "1968 Season",
+  "description": "Staged pack for the 1968 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1968-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile68.html"
+  ],
+  "countries": [
+    "chile",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile68.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile68.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile68.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1968.htm",
+          "notes": "First match printed 1968-01-28 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1968.htm",
+          "notes": "Last match printed 1968-07-03 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1968.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1968.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1968, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1968",
+      "competition": "chilean-primera-division",
+      "name": "1968 Chilean Primera Division",
+      "participants": [
+        "santiago-wanderers",
+        "universidad-catolica",
+        "universidad-de-chile",
+        "palestino",
+        "huachipato-talcahuano",
+        "audax-italiano",
+        "green-cross-temuco",
+        "deportes-concepcion",
+        "santiago-morning",
+        "everton-vina-del-mar"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile68.html"
+      ],
+      "notes": "R-895. Only the final stage (Torneo Nacional, 10 clubs, 90 matches) is staged; the Metropolitano, Provincial, Promocional, Serie A/B stages of the 18 first-division clubs are not (see RESEARCH.md)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1968",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1968 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "portuguesa-rio",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1968.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1968"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (9 Mar to 9 Jun 1968). 1st turno for all 12 (two groups of 6 in the pt Wikipedia table), 2nd turno for the top 8; Botafogo champions. Aggregate table equals the rows for all 12."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1968",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1968 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "associacao-ferroviaria-de-esportes",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "esporte-clube-sao-bento",
+        "xv-de-novembro-piracicaba",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "guarani-campinas",
+        "portuguesa-santista-santos",
+        "palestra-italia-sao-paulo",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "comercial-futebol-clube-ribeirao-preto"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1968.htm"
+      ],
+      "notes": "R-899: 14 clubs, 182 rows (28 Jan to 3 Jul 1968), two turnos. Santos champions, Comercial relegated (printed). Guarani v Palmeiras (29 Jun, printed 1-1) is a points award to Palmeiras (Guarani fielded an ineligible player): row without goals. The printed table differs from the rows for 6 clubs (Ferroviaria, Portuguesa, XV de Novembro, Palmeiras, Juventus, Comercial; exception filed). pt Wikipedia not read."
+    }
+  ]
+}
