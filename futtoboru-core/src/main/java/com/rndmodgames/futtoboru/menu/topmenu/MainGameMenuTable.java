@@ -380,8 +380,8 @@ public class MainGameMenuTable extends VisTable {
         names.add(titleLabel).minWidth(UiTheme.size("col.short")).growX().row();
         ownerLabel = null;
         if (club != null && owner != null) {
-            ownerLabel = new WrapLabel(ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save,
-                    club)), skin.smallDimStyle);
+            ownerLabel = new WrapLabel(ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shownFor(save,
+                    club, save.getOwner())), skin.smallDimStyle);
             ownerLabel.setName("topbar-owner");
             ownerLabel.setEllipsis(true);
             names.add(ownerLabel).minWidth(UiTheme.size("col.short")).growX().row();
@@ -403,7 +403,8 @@ public class MainGameMenuTable extends VisTable {
         com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
         String owner = save != null ? fullName(save.getOwner()) : null;
         if (ownerLabel != null && club != null && owner != null) {
-            String line = ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save, club));
+            String line = ownerLine(owner,
+                    com.rndmodgames.futtoboru.engine.club.RoleTitles.shownFor(save, club, save.getOwner()));
             if (!line.contentEquals(ownerLabel.getText())) {
                 ownerLabel.setText(line);
             }

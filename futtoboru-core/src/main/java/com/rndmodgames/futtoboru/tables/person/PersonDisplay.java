@@ -56,7 +56,7 @@ public final class PersonDisplay {
             Club club = person == owner ? game.getCurrentClub()
                     : person.getCurrentClubId() != null ? game.getClubById(person.getCurrentClubId()) : null;
             if (club != null && (person == owner || StaffRoles.topPostOf(game, club) == person)) {
-                return RoleTitles.shown(game, club);
+                return RoleTitles.shownFor(game, club, person); // MGR-07b: his own post under a man over him
             }
         }
         return postName(person, owner);

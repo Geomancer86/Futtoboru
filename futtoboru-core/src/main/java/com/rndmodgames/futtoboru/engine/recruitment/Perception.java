@@ -586,7 +586,7 @@ public final class Perception {
      */
     static List<String> present(SaveGame game, Club club, boolean home, TeamSheet own) {
         List<String> there = new ArrayList<>();
-        Person secretary = StaffRoles.topPostOf(game, club);
+        Person secretary = StaffRoles.secretaryOf(game, club);
         if (secretary != null && secretary.getId() != null) {
             there.add(Observers.personKey(secretary));
         }

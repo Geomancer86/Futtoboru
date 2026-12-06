@@ -306,7 +306,9 @@ public final class TrainerHiring {
     private static void step(SaveGame game, Club club, TrainerSearch s, LocalDateTime today, RandomSource root) {
         if (root != null && !s.isApplicantsIn() && s.getApplicantsDue() != null && !today.isBefore(s.getApplicantsDue())) {
             drawApplicants(game, club, s, today, root);
-            if (club == game.getCurrentClub()) {
+            // MGR-07b: where the man appointed over the player holds the staff power, he chooses (as an AI club's)
+            if (club == game.getCurrentClub() && !com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(game,
+                    club, com.rndmodgames.futtoboru.engine.club.ClubPowers.STAFF)) {
                 letter(game, club, s, today);
             } else {
                 aiChoose(game, club, s, today);

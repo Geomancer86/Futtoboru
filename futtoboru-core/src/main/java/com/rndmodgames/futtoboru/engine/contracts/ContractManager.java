@@ -816,18 +816,21 @@ public class ContractManager {
             }
             LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
             settled.add(club);
-            if (!managed) {
+            // MGR-07b: the man appointed over the player holds the list: he settles it as an AI club's top post does
+            boolean overHim = managed && com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(g, club,
+                    com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
+            if (!managed || overHim) {
                 for (PlayerContract c : ending) {
-                    c.clearRetainedList(); // a manager who left the club: his marks no longer count
+                    c.clearRetainedList(); // a manager who left the club (or holds no list): his marks no longer count
                 }
             }
             // MGR-05: where the top post holds the retained list, the committee does not settle it: his list stands
-            boolean ownList = managed && com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(g, club,
-                    com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
+            boolean ownList = managed && !overHim && com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(g,
+                    club, com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
             // RET-02e: the men the secretary left undecided are the committee's to settle (named so in the summary)
             Set<PlayerContract> byCommittee = Collections.newSetFromMap(new IdentityHashMap<>());
             for (PlayerContract c : ending) {
-                if (c.getRetain() == null && !ownList) {
+                if (c.getRetain() == null && !ownList && !overHim) {
                     byCommittee.add(c);
                 }
             }
@@ -837,13 +840,14 @@ public class ContractManager {
                 // MGR-05: no committee vote; the men he left undecided follow his own trainer's advice
                 advice = RetainedAdvice.forClub(g, random(), club, season, day);
                 FollowAdvice.apply(advice, true, bandOf(club, next), day);
-            } else if (managed) {
+            } else if (managed && !overHim) {
                 advice = RetainedAdvice.forClub(g, random(), club, season, day);
                 committeeDecides(club, ending, season, day);
             } else {
-                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence)
+                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence); MGR-07b:
+                // so does the man appointed over the player (his own club's men are not "elsewhere" in his letter)
                 AiRetainedList.Decision decision = AiRetainedList.decide(g, random(), club, ending, season, day);
-                for (AiRetainedList.Choice choice : decision.letGo()) {
+                for (AiRetainedList.Choice choice : overHim ? List.<AiRetainedList.Choice>of() : decision.letGo()) {
                     summary.elsewhere.add(choice);
                     summary.elsewhereClub.put(choice, club.getName());
                 }
@@ -851,7 +855,7 @@ public class ContractManager {
             // TRF-05: after Eastham the same rule binds every club (D31): terms no worse, an AI club lists young men
             boolean eastham = Eastham.atRollover(g, club, season);
             if (eastham) {
-                if (!managed) {
+                if (!managed || overHim) {
                     Eastham.aiLists(club, ending, day);
                 }
                 for (PlayerContract c : ending) {

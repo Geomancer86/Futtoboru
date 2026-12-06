@@ -87,6 +87,16 @@ public final class TeamSheets {
     }
 
     /**
+     * MGR-07b: true when the player's own sheet is the one his club plays: his club, unless the top post holds
+     * selection on the day and that post is the man appointed over him (he refused it): then that man picks the side
+     * as an AI club's top post does.
+     */
+    public static boolean playerPicks(Club club, SaveGame game, LocalDateTime day) {
+        return isManaged(club, game) && !com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(game, club,
+                CommitteeSelection.POWER, day != null ? day.toLocalDate() : null);
+    }
+
+    /**
      * The club's standing sheet, made on first use (the committee's best sheet, no dice) and pruned of men who are
      * no longer in the squad.
      */
@@ -183,7 +193,7 @@ public final class TeamSheets {
         if (frozen != null) {
             return frozen;
         }
-        if (isManaged(club, game)) {
+        if (playerPicks(club, game, dayOf(match, game))) {
             return standing(club);
         }
         return aiPick(match, club, game, root);
@@ -327,7 +337,7 @@ public final class TeamSheets {
      */
     private static TeamSheet beforeCommittee(Match match, Club club, SaveGame game, RandomSource root, boolean store) {
         TeamSheet frozen;
-        if (isManaged(club, game)) {
+        if (playerPicks(club, game, dayOf(match, game))) {
             frozen = standing(club).copy();
             // RES-01: the men on the player's second-eleven sheet that day are not the first eleven's
             LocalDateTime on = match.getMatchDateTime() != null ? match.getMatchDateTime()
