@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ECO-07 (D73, ECONOMY_1965): price_index.json + TodayValue | WORKSTATION | `ws/ECO-07` | 2026-12-06 |
 | FIX-LDSTART (D31): LeagueDetail start country = the player's chosen country (Scottish start) | WORKSTATION | `ws/FIX-LDSTART` | 2026-12-06 |
 | ECO-06 (D73, ECONOMY_1965): ledgers in book currency end to end (Argentine clubs, AI too) | WORKSTATION | `ws/ECO-06` | 2026-12-06 |
 | LD-05 (D73, LEAGUE_DETAIL): playable gate (start clubs, applications, job offers) | WORKSTATION | `ws/LD-05` | 2026-12-06 |
