@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,independiente-medellin,22,16,4,2,69,31,36,first-stage leader; qualified for the Hexagonal A,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,2,boca-juniors-de-cali,22,12,5,5,43,26,29,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,3,deportes-quindio,22,10,4,8,34,30,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,4,deportivo-pereira,22,9,6,7,42,51,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,5,cucuta-deportivo,22,7,8,7,37,38,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,6,union-magdalena,22,7,7,8,32,32,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,7,santa-fe,22,7,7,8,52,52,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,8,deportes-tolima,22,7,6,9,41,47,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,9,america-de-cali,22,8,3,11,39,46,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,10,atletico-nacional,22,6,5,11,31,41,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,11,atletico-bucaramanga,22,6,4,12,28,37,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957
+1957,12,millonarios,22,4,7,11,25,42,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957

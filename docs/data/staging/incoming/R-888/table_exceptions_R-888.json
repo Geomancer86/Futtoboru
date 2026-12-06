@@ -1,0 +1,67 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "libertad-barranquilla",
+      "atletico-nacional"
+    ],
+    "reason": "The printed table gives Libertad 44 goals for (rows 43) and Atletico Nacional 57 goals against (rows 56); every other column equals the rows for both. The 156 rows were taken from the fecha lists; the lines of both clubs were re-read verbatim (Libertad 3-2 Nacional in fecha 7, Nacional 7-5 Libertad in fecha 20) and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1956"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "cucuta-deportivo",
+      "america-de-cali"
+    ],
+    "reason": "The printed table gives Cucuta 63 goals for (rows 62) and America de Cali 99 goals against (rows 98); every other column equals the rows for both. The lines of both clubs were re-read verbatim (their four meetings: Cucuta 1-0 America, America 0-1 Cucuta, Cucuta 2-0 America, America 1-1 Cucuta) and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1958"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio",
+      "deportes-tolima"
+    ],
+    "reason": "The fecha 17 Quindio v Tolima match is printed 1-0 W.O. (Tolima arrived at 5:30 PM for a 3:30 PM kick-off, the referee had already given the result); the row has no goals. The printed table counts it as a 1-0 Quindio win: Quindio 44 played, 13 W, 60 GF, 40 points (rows without it: 43, 12, 59, 38) and Tolima 44 played, 18 L, 95 GA (rows: 43, 17, 94). Otherwise both clubs equal the rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "santa-fe",
+      "atletico-bucaramanga"
+    ],
+    "reason": "The printed table gives Santa Fe 15 W, 15 L, 78 GF, 68 GA, 42 points (rows 14 W, 16 L, 76 GF, 70 GA, 40 points) and Atletico Bucaramanga 14 W, 19 L, 67 GF, 78 GA, 39 points (rows 15 W, 18 L, 69 GF, 76 GA, 41 points); D equals the rows. The difference fits the fecha 32 line printed Bucaramanga 2-0 Santa Fe being counted as a Santa Fe win 2-0; no cause is stated. The four meetings (Santa Fe 2-0, Bucaramanga 0-2 Santa Fe, Bucaramanga 2-0 Santa Fe, Santa Fe 4-2) and all Santa Fe lines were re-read verbatim and equal the rows. Santa Fe v Nacional (fecha 40) and Santa Fe v Pereira (fecha 44) were not played. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio",
+      "union-magdalena"
+    ],
+    "reason": "The printed table gives Quindio 14 W, 15 L, 64 GF, 71 GA, 43 points (rows 15 W, 14 L, 65 GF, 70 GA, 45 points) and Union Magdalena 10 W, 22 L, 57 GF, 83 GA, 32 points (rows 9 W, 23 L, 56 GF, 84 GA, 30 points). The difference fits one Quindio win over Union Magdalena counted as a Magdalena win with one more goal for Magdalena (fecha 44 printed Union Magdalena 4-5 Quindio, fecha 33 Quindio 0-1 Union Magdalena); no cause is stated. All Quindio lines were re-read verbatim and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
+    ]
+  }
+]

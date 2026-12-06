@@ -1,0 +1,82 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1957-09-14,independiente-medellin,cucuta-deportivo,7,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 1 (cancelled)
+1957-09-14,deportivo-pereira,deportes-quindio,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 1 (cancelled)
+1957-09-21,santa-fe,independiente-medellin,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 2 (cancelled)
+1957-09-21,union-magdalena,boca-juniors-de-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 2 (cancelled)
+1957-09-21,deportes-quindio,deportes-tolima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 2 (cancelled)
+1957-09-21,cucuta-deportivo,deportivo-pereira,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 2 (cancelled)
+1957-09-28,santa-fe,union-magdalena,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 3 (cancelled)
+1957-09-28,independiente-medellin,deportivo-pereira,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Octogonal fecha 3 (cancelled)
+1957-10-06,union-magdalena,independiente-medellin,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 1
+1957-10-06,atletico-nacional,deportes-quindio,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 1
+1957-10-06,deportivo-pereira,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 1
+1957-10-13,independiente-medellin,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 2
+1957-10-13,deportes-tolima,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 2
+1957-10-13,deportes-quindio,deportivo-pereira,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 2
+1957-10-20,union-magdalena,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 3
+1957-10-20,independiente-medellin,deportes-tolima,3,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 3
+1957-10-20,deportivo-pereira,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 3
+1957-10-27,atletico-nacional,union-magdalena,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 4
+1957-10-27,deportivo-pereira,independiente-medellin,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 4
+1957-10-27,deportes-tolima,deportes-quindio,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 4
+1957-11-01,deportes-quindio,independiente-medellin,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 5
+1957-11-01,union-magdalena,deportivo-pereira,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 5
+1957-11-01,atletico-nacional,deportes-tolima,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 5
+1957-11-03,independiente-medellin,union-magdalena,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 6
+1957-11-03,deportes-quindio,atletico-nacional,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 6
+1957-11-03,deportes-tolima,deportivo-pereira,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 6
+1957-11-10,atletico-nacional,independiente-medellin,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 7
+1957-11-10,union-magdalena,deportes-tolima,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 7
+1957-11-10,deportivo-pereira,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 7
+1957-11-17,deportes-quindio,union-magdalena,4,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 8
+1957-11-17,deportes-tolima,independiente-medellin,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 8
+1957-11-17,atletico-nacional,deportivo-pereira,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 8
+1957-11-24,union-magdalena,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 9
+1957-11-24,independiente-medellin,deportivo-pereira,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 9
+1957-11-24,deportes-quindio,deportes-tolima,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 9
+1957-11-30,independiente-medellin,deportes-quindio,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 10
+1957-11-30,deportivo-pereira,union-magdalena,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 10
+1957-11-30,deportes-tolima,atletico-nacional,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal A fecha 10
+1957-10-06,cucuta-deportivo,america-de-cali,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 1
+1957-10-06,millonarios,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 1
+1957-10-06,boca-juniors-de-cali,santa-fe,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 1
+1957-10-13,america-de-cali,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 2
+1957-10-13,santa-fe,cucuta-deportivo,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 2
+1957-10-13,atletico-bucaramanga,boca-juniors-de-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 2
+1957-10-20,cucuta-deportivo,atletico-bucaramanga,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 3
+1957-10-20,america-de-cali,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 3
+1957-10-20,millonarios,boca-juniors-de-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 3
+1957-10-27,atletico-bucaramanga,america-de-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 4
+1957-10-27,boca-juniors-de-cali,cucuta-deportivo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 4
+1957-10-27,millonarios,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 4
+1957-11-01,america-de-cali,boca-juniors-de-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 5
+1957-11-01,cucuta-deportivo,millonarios,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 5
+1957-11-01,santa-fe,atletico-bucaramanga,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 5
+1957-11-03,america-de-cali,cucuta-deportivo,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 6
+1957-11-03,atletico-bucaramanga,millonarios,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 6
+1957-11-03,santa-fe,boca-juniors-de-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 6
+1957-11-10,millonarios,america-de-cali,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 7
+1957-11-10,cucuta-deportivo,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 7
+1957-11-10,boca-juniors-de-cali,atletico-bucaramanga,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 7
+1957-11-17,atletico-bucaramanga,cucuta-deportivo,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 8
+1957-11-17,santa-fe,america-de-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 8
+1957-11-17,boca-juniors-de-cali,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 8
+1957-11-24,america-de-cali,atletico-bucaramanga,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 9
+1957-11-24,cucuta-deportivo,boca-juniors-de-cali,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 9
+1957-11-24,santa-fe,millonarios,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 9
+1957-11-30,boca-juniors-de-cali,america-de-cali,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 10
+1957-11-30,millonarios,cucuta-deportivo,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 10
+1957-11-30,atletico-bucaramanga,santa-fe,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Hexagonal B fecha 10
+1957-12-08,deportivo-pereira,deportes-tolima,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1957-12-22,deportes-tolima,deportivo-pereira,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1958-01-12,deportivo-pereira,independiente-medellin,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1958-01-15,independiente-medellin,deportivo-pereira,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1958-02-19,deportes-tolima,independiente-medellin,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1958-02-02,independiente-medellin,deportes-tolima,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Desempate Hexagonal A (as printed order)
+1958-02-16,cucuta-deportivo,deportes-tolima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Final Hexagonales; Cúcuta
+1958-02-23,deportes-tolima,cucuta-deportivo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Final Hexagonales; Ibagué
+1958-03-15,cucuta-deportivo,deportes-tolima,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Final Hexagonales; played in Medellín, Cúcuta declared winner by coin toss"
+1958-03-19,cucuta-deportivo,independiente-medellin,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Final (1st leg); Cúcuta
+1958-03-23,independiente-medellin,cucuta-deportivo,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Final (2nd leg); Medellín
+1958-04-09,cucuta-deportivo,deportes-tolima,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Runner-up decider (1st leg); Cúcuta
+1958-04-13,deportes-tolima,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1957;Runner-up decider (2nd leg); Ibagué

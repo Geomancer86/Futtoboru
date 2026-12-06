@@ -1,0 +1,46 @@
+[
+  {
+    "id": "libertad-barranquilla",
+    "name": "Libertad de Barranquilla",
+    "fullName": "Libertad de Barranquilla",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1956"
+    ],
+    "notes": "R-888: printed \"Libertad de Barranquilla\" (debut in the 1956 Colombian Primera Division). Founding date and ground not printed. Not merged with junior-barranquilla, deportivo-barranquilla or sporting-barranquilla."
+  },
+  {
+    "id": "banco-obrero-caracas",
+    "name": "Banco Obrero",
+    "fullName": "Banco Obrero",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-888: Venezuelan champion 1956 and third place 1957 (Anexo: Historial de la Primera Division de Venezuela). Founding date and ground not printed; the city Caracas is not printed in that row (the id carries it as the capital's league, not a sourced fact)."
+  },
+  {
+    "id": "deportivo-portugues-venezuela",
+    "name": "Deportivo Portugues",
+    "fullName": "Deportivo Portugues",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-888: Venezuelan champion 1958 and 1960, runner-up 1959 (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed."
+  },
+  {
+    "id": "municipal-la-paz",
+    "name": "Municipal",
+    "fullName": "Municipal",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-888: runner-up of the Campeonato Profesional Paceno 1956 and 1957, champion 1958 and 1960 (es Wikipedia, Competiciones oficiales del futbol paceno). Founding date and ground not printed. Not merged with any other La Paz club on name alone."
+  }
+]
