@@ -203,7 +203,10 @@ public final class CupEntry {
         List<Club> eligible = new ArrayList<>();
         Set<Long> seen = new HashSet<>();
         for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
+            // LD-12 (LEAGUE_DETAIL 3.6): a club whose level holds no squads (Scores, Names, Off) is skipped; the
+            // qualification edges that would name it fall back to the next eligible club
+            if (eligible(c) && seen.add(c.getId())
+                    && com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c) && (national ? NationalCups.member(cup, c)
                     : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
                 eligible.add(c);
             }

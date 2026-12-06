@@ -27,9 +27,11 @@ import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -718,7 +720,8 @@ public final class Poaching {
             return out;
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
-            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)) {
+            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)
+                    || !LeagueDetail.hasMen(game, club)) { // LD-12: a Scores/Names level lists nobody
                 continue;
             }
             for (Player p : club.getPlayers()) {
@@ -734,6 +737,43 @@ public final class Poaching {
         out.sort(Comparator.comparingDouble((AbroadMan m) -> -judges.ability(m.man()))
                 .thenComparing(m -> m.man().getId()));
         return out.size() > limit ? new ArrayList<>(out.subList(0, limit)) : out;
+    }
+
+    /** LD-12: the language key of the Abroad list's line for a league abroad with no men in this world */
+    public static final String ABROAD_NO_MEN = "ld12_abroad_no_men";
+
+    /**
+     * LD-12 (LEAGUE_DETAIL 3.6): why the Abroad list holds nobody from some leagues: one line per league abroad whose
+     * detail holds no men (Scores, Names or Off): the manifest leagues shown as background scores, then the leagues
+     * (else countries) of clubs abroad skipped for their level; in that order, each name once.
+     */
+    public static List<String> abroadNoMen(SaveGame game, Club mine) {
+        java.util.Set<String> where = new java.util.LinkedHashSet<>();
+        if (game == null || mine == null) {
+            return List.of();
+        }
+        for (String id : com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game)) {
+            where.add(LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.entry(id).textKey()));
+        }
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)
+                    || LeagueDetail.hasMen(game, club)) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.data.League league = Leagues.of(game, club);
+            String name = league != null && league.getName() != null ? league.getName()
+                    : club.getCountry() != null && club.getCountry().getCommonName() != null
+                            ? club.getCountry().getCommonName() : club.getName();
+            if (name != null) {
+                where.add(name);
+            }
+        }
+        List<String> out = new ArrayList<>();
+        for (String w : where) {
+            out.add(LanguageModLoader.format(ABROAD_NO_MEN, w));
+        }
+        return out;
     }
 
     /**

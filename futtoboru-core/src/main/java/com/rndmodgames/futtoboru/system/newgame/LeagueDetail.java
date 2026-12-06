@@ -129,6 +129,21 @@ public final class LeagueDetail {
         return of(game, club).playable();
     }
 
+    /**
+     * LD-12 (section 3.6): true when the club's level holds men (Squads or more), so systems that read men (the
+     * Abroad list, national-side pools, cup entry) may use its squad; a Scores, Names or Off level has none to read.
+     * A null club holds none; a club with no country and no league is not gated (true), as before LD-12.
+     */
+    public static boolean hasMen(SaveGame game, Club club) {
+        if (club == null) {
+            return false;
+        }
+        if (club.getCountry() == null && Leagues.of(game, club) == null) {
+            return true;
+        }
+        return of(game, club).runs();
+    }
+
     /** LD-05: the language key of the "why" line of a club the player may not hold */
     public static final String WHY_AI_ONLY = "league_detail_ai_only_why";
 
