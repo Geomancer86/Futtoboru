@@ -351,7 +351,15 @@
         "divisions": [
           "scottish-league"
         ],
-        "notes": "One division from 1890-91 in the game; the Second Division of 1893-94 is not in the data yet (C2-18)."
+        "notes": "One division from 1890-91 in the game; the Second Division is in the data from 1965-66 (C2-18b); the earlier second tiers (1893-1915, 1921-39, the B Division) are not yet."
+      },
+      {
+        "from": "1965-66",
+        "level": 2,
+        "divisions": [
+          "scottish-league-second"
+        ],
+        "notes": "C2-18b: the Second Division (19 clubs in 1965-66)."
       }
     ],
     "links": [
@@ -372,7 +380,32 @@
           "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
           "https://en.wikipedia.org/wiki/Scottish_Football_League"
         ],
-        "confidence": "placeholder"
+        "confidence": "placeholder",
+        "until": "1964-65",
+        "notes": "C2-18b: ends where the data's two-division pyramid starts (1965-66: automatic moves)."
+      },
+      {
+        "from": "1965-66",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18b: the Second Division's top two up, the First's bottom two down (1965-66: Ayr United and Airdrieonians up, Greenock Morton and Hamilton Academical down; rules_RP-18). No vote at the foot of the Second Division is modelled (verify)."
       }
     ],
     "sources": [

@@ -163,5 +163,41 @@
     ],
     "confidence": "medium",
     "notes": "C2-18a: champions v cup winners (1965: Manchester United v Liverpool). A double winner's opponent is the cup's runner-up (placeholder, D30: 1961 Tottenham played an FA XI)."
+  },
+  {
+    "to": "scottish-league-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the First Division's clubs"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 2,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the Second Division's clubs"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18b: Scottish League clubs only (closed), every club of both divisions (37 in 1965-66)."
   }
 ]

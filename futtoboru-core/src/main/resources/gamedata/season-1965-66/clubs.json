@@ -1,5 +1,17 @@
 [
   {
+    "id": "albion-rovers",
+    "name": "Albion Rovers",
+    "fullName": "Albion Rovers Football Club",
+    "country": "scotland",
+    "founded": 1882,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+    ],
+    "notes": "R-77: formed in October 1882 (no day) by merging the Coatbridge sides Albion FC and Rovers FC; Meadow Park from 1882, Cliftonhill only from 25 Dec 1919 (a match with St Mirren). Nickname The Wee Rovers; original colours blue. After losing six local cup finals in nine years won the Larkhall and Airdrie Charity Cups. Joined the Scottish League Second Division in 1903; Scottish Qualifying Cup winners 1913-14 (3-0 v Dundee Hibernian at Tynecastle)."
+  },
+  {
     "id": "aldershot",
     "name": "Aldershot",
     "fullName": "Aldershot Football Club",
@@ -56,6 +68,25 @@
     "founded": 1908
   },
   {
+    "id": "berwick-rangers",
+    "name": "Berwick Rangers",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Berwick Rangers, as printed in the CSV sources (rows: scottishcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "brechin-city",
+    "name": "Brechin City",
+    "fullName": "Brechin City Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three"
+    ],
+    "notes": "R-105: table-only record. Division Three 1923-26 (last in 1923-24 with 14 points). Founding year and ground not read."
+  },
+  {
     "id": "burton-albion-1965",
     "name": "Burton Albion",
     "country": "england",
@@ -95,6 +126,18 @@
     "notes": "C2-18R: Corinthian-Casuals, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as corinthians (founded 1882) is the amateur side, Casuals merged 1939; not merged, unverified). City not read. confidence placeholder."
   },
   {
+    "id": "cowdenbeath",
+    "name": "Cowdenbeath",
+    "fullName": "Cowdenbeath Football Club",
+    "founded": 1881,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+    ],
+    "notes": "R-66: official founding 1881 (a club historian argues 1882, a merger of Cowdenbeath Rangers and Raith Rovers). North End Park from 1888; Central Park from 1917. Admitted to Scottish League Division Two in 1905; Division Two winners 1913-14 and 1914-15 but not promoted. Nicknames The Blue Brazil, The Miners."
+  },
+  {
     "id": "crook-town-1965",
     "name": "Crook Town",
     "country": "england",
@@ -111,6 +154,50 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: Dartford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as dartford (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "dundee-united",
+    "name": "Dundee United",
+    "fullName": "Dundee United Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924–25_Scottish_Division_Two"
+    ],
+    "notes": "R-105: table-only record. Division Two 1923-25, champions 1924-25 (50 points, promoted). The club of Tannadice (see ground record dundee-hibernian/tannadice-park staged R-77): the page read does not state the Dundee Hibernian renaming (1923). Founding year and ground not read."
+  },
+  {
+    "id": "dunfermline-athletic",
+    "name": "Dunfermline Athletic",
+    "fullName": "Dunfermline Athletic Football Club",
+    "founded": 1885,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+    ],
+    "notes": "R-66: founded 2 June 1885 after a membership dispute split members from Dunfermline Cricket Club. East End Park from the start (the first pitch slightly west of the present one). Maroon shirts 1885-1901, blue 1901-09, black and white stripes from 1909; turned professional 1899; joined Division Two of the Scottish League for 1912-13. Nickname The Pars."
+  },
+  {
+    "id": "east-fife",
+    "name": "East Fife",
+    "fullName": "East Fife Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921–22_Scottish_Division_Two"
+    ],
+    "notes": "R-105: table-only record. Division Two 1921-25 (10th 1921-22). Founding year and ground not read."
+  },
+  {
+    "id": "elgin-city-fc",
+    "name": "Elgin City",
+    "fullName": "Elgin City Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+    ],
+    "founded": 1893,
+    "notes": "R-348: Elgin, Moray; present club formed 10 August 1893 by merging Rovers (formed 1887) and Vale of Lossie (founded 1888); the page also prints earlier Elgin City sides of October 1879 and 1884-1887. Ground Borough Briggs, capacity 4,520 (478 seated), played there since 1921 when it replaced Cooper Park, opening not printed. Highland League 14 titles (1931-32 to 1989-90), a 1992-93 title later stripped; Highland League Cup five times; Scottish Qualifying Cup (North) seven times; North of Scotland Cup 18 times; reached the Scottish Cup quarter-finals in 1968, the furthest a Highland League club has gone; granted league status in 2000 as printed; lost the 2016 League Two promotion play-off 5-1 on aggregate to Clyde. Page read to 100,000 of 101,527 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   },
   {
     "id": "fleetwood-1965",
@@ -131,6 +218,36 @@
     "notes": "RP-16a: Folkestone Town, printed in the 1965-66 FA Cup third round (Folkestone Town 1-5 Crewe Alexandra). Not merged with any staged club on the name alone; no town or founding year read. confidence placeholder."
   },
   {
+    "id": "forfar-athletic",
+    "name": "Forfar Athletic",
+    "fullName": "Forfar Athletic Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924–25_Scottish_Division_Two",
+      "https://en.wikipedia.org/wiki/1925–26_Scottish_Division_Three"
+    ],
+    "notes": "R-105: table-only record. Division Two 1921-25; relegated 1925 (last, 27 points); 3rd of the stopped 1925-26 Division Three and the only club promoted, elected to Division Two for 1926-27. Founding year and ground not read."
+  },
+  {
+    "id": "fraserburgh-1965",
+    "name": "Fraserburgh",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Fraserburgh, printed in the 1965-66 Scottish Cup second preliminary round (Ayr United 1-0 Fraserburgh). Not merged with the staged `fraserburgh` (a 1921-22 placeholder) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gala-fairydean-rovers",
+    "name": "Gala Fairydean Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "https://www.londonhearts.com/scores/a1960/montrose1966.htm"
+    ],
+    "notes": "RP-06: printed `Gala Fairydean` on Wikipedia and `Gala Fairydean Rovers` on londonhearts.com in the 1965-66 Scottish Cup preliminary rounds (Gala Fairydean 6-1 Selkirk; Gala Fairydean 4-5 Montrose). Not merged with the staged `gala-fairydean` (printed in 1919-20 and 1921-22 cup ties) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
     "id": "gateshead-1965",
     "name": "Gateshead",
     "country": "england",
@@ -138,6 +255,15 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: Gateshead, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as gateshead-ner (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "glasgow-university-1965",
+    "name": "Glasgow University",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Glasgow University, printed in the 1965-66 Scottish Cup second preliminary round (Glasgow University 1-2 Dumbarton). Not merged with the staged `glasgow-university` (1888-89 pages) on the name alone; no founding year read. confidence placeholder."
   },
   {
     "id": "grantham-1965",
@@ -195,6 +321,18 @@
       "https://en.wikipedia.org/wiki/Hereford_United_F.C."
     ],
     "notes": "R-329: founded 1924 by the merger of St Martins and RAOC (Rotherwas); Edgar Street throughout (infobox capacity 5,250; no opening year). Football League 1972 by election after the FA Cup run of that year; Third Division champions 1975-76; Welsh Cup winners 1989-90; Conference runners-up 2003-04 to 2005-06; relegated from League Two in 2011-12; expelled from the Conference on 10 June 2014 over financial irregularities; wound up in the High Court in December 2014 (infobox date 19 December 2014, debts around £1.3 million); a successor club, Hereford F.C., was formed. Page read to 100,000 of 112,214 characters."
+  },
+  {
+    "id": "inverness-caledonian",
+    "name": "Inverness Caledonian",
+    "fullName": "Inverness Caledonian Football Club",
+    "founded": 1885,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
+    ],
+    "notes": "R-66: the original club (not the 1994 Caledonian Thistle). Founded 1885, Telford Street Park beside the Caledonian Canal; founder member of the Highland League in 1893; first of its 18 titles 1895-96. Merged with Inverness Thistle in 1994."
   },
   {
     "id": "ipswich-town",
@@ -285,6 +423,15 @@
     "notes": "R-211: founded 27 October 1893 as Headington Football Club by the local doctor Robert Hitchings and the Reverend John Scott-Tucker, vicar of St Andrew's Church (Wikipedia Oxford United page); the club of the 1985-86 League Cup winners and Second Division champions of 1984-85 in this batch. Acquired the Manor Ground on London Road in 1925, played there until its final league match on 1 May 2001, then moved to the Kassam Stadium; no ground record staged. Later name changes not read."
   },
   {
+    "id": "peebles-rovers-1965",
+    "name": "Peebles Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Peebles Rovers, printed in the 1965-66 Scottish Cup first preliminary round (Dumbarton 2-2 Peebles Rovers, replay Peebles Rovers 2-3 Dumbarton). Not merged with the staged `peebles-rovers` (a 1923-26 Division Three table record) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
     "id": "peterborough-united",
     "name": "Peterborough United",
     "fullName": "Peterborough United Football Club",
@@ -306,6 +453,17 @@
     "notes": "R-329: formed 17 May 1934 (infobox) at the Angel Hotel, Peterborough, to replace Peterborough & Fletton United, which went bankrupt in October 1932 and had folded two years earlier; not the staged `peterborough-city`. London Road, capacity 13,512 (no opening year; record attendance 30,096 v Swansea Town in the FA Cup, 20 February 1965). Midland League winners (five in a row; the page gives 1955-59 and 1956-60); elected to the Football League for 1960-61 and won the Fourth Division that season; Fourth Division again 1973-74; play-off winners 1992, 2000 and 2011; Championship in 2008-09 and 2021-22; EFL Trophy 2014, 2023-24 and 2024-25. Page read to 100,000 of 165,110 characters."
   },
   {
+    "id": "queen-of-the-south",
+    "name": "Queen of the South",
+    "fullName": "Queen of the South Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three",
+      "https://en.wikipedia.org/wiki/1924–25_Scottish_Division_Three"
+    ],
+    "notes": "R-105: table-only record. Dumfries club: Division Three 3rd in 1923-24 (38 points) and runner-up in 1924-25 (40, promoted). Founding year and ground not read."
+  },
+  {
     "id": "romford-1965",
     "name": "Romford",
     "country": "england",
@@ -313,6 +471,18 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: Romford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as romford / romford-1932, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "ross-county",
+    "name": "Ross County",
+    "fullName": "Ross County Football Club",
+    "country": "scotland",
+    "founded": 1929,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ross_County_F.C."
+    ],
+    "notes": "R-259: formed in 1929 and based in Dingwall; Victoria Park, capacity 6,541 as printed in the infobox. After a vote on 11 January 1994 County were allocated one of two vacancies in the new Division Three for 1994-95. Honours listed in the 2002-06 window: Scottish Challenge Cup runners-up 2004-05 (no date, opponent or score on the page read). Ross County finished 8th of 10 in the 2002-03 First Division, 6th in 2003-04, 6th in 2004-05 and 4th in 2005-06 (from the staged tables). The page text was read only to character 100000."
   },
   {
     "id": "scarborough-1965",
@@ -361,6 +531,15 @@
     ]
   },
   {
+    "id": "selkirk-1965",
+    "name": "Selkirk",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Selkirk, printed in the 1965-66 Scottish Cup first preliminary round (Gala Fairydean 6-1 Selkirk). Not merged with the staged `selkirk` (printed on 1891-92 pages) on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
     "id": "south-liverpool-1965",
     "name": "South Liverpool",
     "country": "england",
@@ -377,6 +556,51 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: South Shields, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as south-shields (founded unknown), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "st-johnstone",
+    "name": "St Johnstone",
+    "fullName": "St Johnstone Football Club",
+    "country": "scotland",
+    "founded": 1884,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+    ],
+    "notes": "R-77: formed by members of a local cricket club kicking a ball about on the South Inch in autumn 1884 (widely dated 1884), formalised at an early-1885 meeting led by John Colborn; first match February 1885. Home the Recreation Grounds beside the South Inch until the move to Muirton Park in 1924 (neither staged). Scottish Cup debut 1886-87 (3-3 then a 7-1 replay loss to Erin Rovers). Elected to Division Two for 1911-12 in place of Port Glasgow Athletic, fifth in the first season (10 wins, 8 defeats); Scottish Consolation Cup winners 1910-11 and 1913-14. Nickname The Saints."
+  },
+  {
+    "id": "stirling-albion-fc",
+    "name": "Stirling Albion",
+    "fullName": "Stirling Albion Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+    ],
+    "founded": 1945,
+    "notes": "R-348: Stirling; founded 1945 after the town's previous club King's Park failed to survive the war; 'Albion' chosen at a fans' meeting in 1945. Ground Forthbank Stadium, capacity 3,808 (2,508 seated), opened 1993; Annfield Stadium 1945-1992 (record 26,400 v Celtic, Scottish Cup, 1959). Scottish second tier champions 1952-53, 1957-58, 1960-61, 1964-65; third tier 1946-47, 1976-77, 1990-91, 1995-96, 2009-10; fourth tier 2022-23; first British team to play in Japan 1966; record 20-0 Scottish Cup win over Selkirk 1984; 100% fans' trust owned from 2010; beat Rangers 2012; League One play-off win 2014. Page read to 100,000 of 108,202 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stranraer-fc",
+    "name": "Stranraer",
+    "fullName": "Stranraer Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stranraer_F.C."
+    ],
+    "founded": 1870,
+    "nicknames": [
+      {
+        "name": "The Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stranraer_F.C."
+        ]
+      }
+    ],
+    "notes": "R-356: Stranraer, Dumfries and Galloway; founded 1870; earlier names not printed. Stair Park, capacity 4,178 (1,830 seated), opened 1907. Nickname The Blues; colours not printed. Scottish Second Division winners 1993-94 and 1997-98, Third Division 2003-04, Challenge Cup 1996, Qualifying Cup 1937-38; 5th of 10 in Scottish League Two 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   },
   {
     "id": "torquay-united",

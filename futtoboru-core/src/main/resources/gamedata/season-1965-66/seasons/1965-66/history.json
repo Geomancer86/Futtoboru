@@ -220,5 +220,120 @@
       "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
     ],
     "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-league-table-1965-66-scottish-first",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "celtic",
+      "rangers",
+      "kilmarnock",
+      "dunfermline-athletic",
+      "dundee-united",
+      "hibernian",
+      "heart-of-midlothian",
+      "aberdeen",
+      "dundee",
+      "falkirk",
+      "clyde",
+      "partick-thistle",
+      "motherwell",
+      "st-johnstone",
+      "stirling-albion-fc",
+      "st-mirren",
+      "greenock-morton",
+      "hamilton-academical"
+    ],
+    "summary": "Final 1965-66 Scottish Division One table (position, club, points): 1 celtic 57; 2 rangers 55; 3 kilmarnock 45; 4 dunfermline-athletic 44; 5 dundee-united 43; 6 hibernian 38; 7 heart-of-midlothian 38; 8 aberdeen 36; 9 dundee 34; 10 falkirk 31; 11 clyde 30; 12 partick-thistle 30; 13 motherwell 28; 14 st-johnstone 26; 15 stirling-albion-fc 26; 16 st-mirren 22; 17 greenock-morton 21; 18 hamilton-academical 8.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
+      "https://www.rsssf.org/tabless/scot66.html"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_scottish-first.csv."
+  },
+  {
+    "id": "history-league-table-1965-66-scottish-second",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "ayr-united",
+      "airdrieonians",
+      "queen-of-the-south",
+      "east-fife",
+      "raith-rovers",
+      "arbroath",
+      "albion-rovers",
+      "alloa-athletic",
+      "montrose",
+      "cowdenbeath",
+      "berwick-rangers",
+      "dumbarton",
+      "queens-park",
+      "third-lanark",
+      "stranraer-fc",
+      "brechin-city",
+      "east-stirlingshire",
+      "stenhousemuir",
+      "forfar-athletic"
+    ],
+    "summary": "Final 1965-66 Scottish Division Two table (position, club, points): 1 ayr-united 53; 2 airdrieonians 50; 3 queen-of-the-south 47; 4 east-fife 44; 5 raith-rovers 43; 6 arbroath 43; 7 albion-rovers 43; 8 alloa-athletic 38; 9 montrose 37; 10 cowdenbeath 37; 11 berwick-rangers 35; 12 dumbarton 35; 13 queens-park 33; 14 third-lanark 32; 15 stranraer-fc 28; 16 brechin-city 27; 17 east-stirlingshire 23; 18 stenhousemuir 19; 19 forfar-athletic 17.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tabless/scot66.html",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_scottish-second.csv."
+  },
+  {
+    "id": "history-scottish-promotion-relegation-1966",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "celtic",
+      "greenock-morton",
+      "hamilton-academical",
+      "ayr-united",
+      "airdrieonians"
+    ],
+    "summary": "End of the 1965-66 Scottish League (as marked on the printed tables): Division One 1 Celtic (champions); Division One 17 Greenock Morton (relegated); Division One 18 Hamilton Academical (relegated); Division Two 1 Ayr United (champions; promoted); Division Two 2 Airdrieonians (promoted).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot66.html"
+    ],
+    "notes": "Reference only (D17). Two up, two down (rules_RP-18)."
+  },
+  {
+    "id": "history-scottish-cup-final-1965-66",
+    "kind": "other",
+    "date": "1966-04-27",
+    "clubs": [
+      "rangers",
+      "celtic"
+    ],
+    "summary": "1965-66 Scottish Cup final: Rangers 0-0 Celtic, Hampden Park, Sat 23 April 1966, attendance 126,552; replay Rangers 1-0 Celtic, Hampden Park, Wed 27 April 1966, attendance 98,202, as printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/scottishcup_1965-66.csv."
+  },
+  {
+    "id": "history-scottish-league-cup-final-1965-66",
+    "kind": "other",
+    "date": "1965-10-23",
+    "clubs": [
+      "celtic",
+      "rangers"
+    ],
+    "summary": "1965-66 Scottish League Cup final: Celtic 2-1 Rangers, Hampden Park, Sat 23 October 1965, attendance 107,609. Nine sections (14 August to 4 September), a supplementary round (Ayr United 3-1 Third Lanark on aggregate), two-legged quarter-finals and one-match semi-finals (Celtic beat Hibernian 4-0 in a replay after 2-2; Rangers 6-4 Kilmarnock).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+    ],
+    "notes": "Reference only (D17). Every match in docs/data/leaguecup_1965-66.csv."
   }
 ]
