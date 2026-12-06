@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-UXWALK (D31): UxWalkerTest 15 findings (Authorities name column, committee records card), Candidates star column spill, OfficialsHistoryLayoutTest empty pre-1893 seasons | WORKSTATION | `ws/FIX-UXWALK` | 2026-12-06 |
 | MGR-10 (D73, MANAGER_CAREER): New Game at a later start chooses the rung by date | WORKSTATION | `ws/MGR-10` | 2026-12-06 |
 | MGR-06 (D73, MANAGER_CAREER): committee selection on the eve of the match | WORKSTATION | `ws/MGR-06` | 2026-12-06 |
 | C2-08 (D73, COMPETITIONS_V2): test matches + playoff links | WORKSTATION | `ws/C2-08` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
-| FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
