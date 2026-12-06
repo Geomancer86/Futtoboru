@@ -1,0 +1,183 @@
+package com.rndmodgames.futtoboru.engine.cup;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.temporal.CalendarRules;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * SCO-CUP: a national cup played on its own country's calendar (the Scottish Cup on Scotland's), beside the FA Cup on
+ * England's. Such a cup is open to its country's clubs only (each club enters its own country's cup), joins a game
+ * with them (the Scottish clubs of 30 April 1890) and runs its seasons on that country's calendar
+ * ({@code season.json countryCalendars}, its {@code cups}). The FA Cup is not one: its country has no calendar of its
+ * own, so every rule here leaves it exactly as it was.
+ */
+public final class NationalCups {
+
+    private NationalCups() {
+    }
+
+    /** The data id of the cup's country, or null */
+    public static String countryOf(Competition cup) {
+        if (cup == null || cup.getCountryId() == null) {
+            return null;
+        }
+        Country c = DatabaseLoader.getInstance().getCountryById(cup.getCountryId());
+        return c != null ? c.getDataId() : null;
+    }
+
+    /** True for a cup on its own country's calendar (the Scottish Cup); false for the FA Cup and the charity cups */
+    public static boolean ownCalendar(Competition cup) {
+        if (cup == null || cup.getDataId() == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                || CharityCups.isCharity(cup)) {
+            return false;
+        }
+        String country = countryOf(cup);
+        return CalendarRules.hasOwn(country) && CalendarRules.countryListsCup(country, cup.getDataId());
+    }
+
+    /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's */
+    public static int seasonOf(Competition cup, LocalDate date) {
+        return ownCalendar(cup) ? SeasonCalendar.startYearOf(date, countryOf(cup))
+                : SeasonCalendar.defaultStartYearOf(date);
+    }
+
+    /** The cup's calendar of the season starting in {@code startYear} */
+    public static SeasonCalendar calendar(Competition cup, int startYear) {
+        String id = cup != null ? cup.getDataId() : null;
+        return ownCalendar(cup) ? SeasonCalendar.forSeason(startYear, countryOf(cup)).withCup(id)
+                : SeasonCalendar.forSeason(startYear).withCup(id);
+    }
+
+    /** The cup's calendar of the season a date belongs to (the FA Cup: {@link SeasonCalendar#forCupDate}) */
+    public static SeasonCalendar calendarOf(Competition cup, LocalDate date) {
+        if (!ownCalendar(cup)) {
+            return SeasonCalendar.forCupDate(date).withCup(cup != null ? cup.getDataId() : null);
+        }
+        return calendar(cup, seasonOf(cup, date));
+    }
+
+    /**
+     * The calendar a cup match's replay and next round are read from: its cup's own country calendar for a cup on
+     * one, else {@link SeasonCalendar#forCupDate} as before (the season's first cup, the FA Cup)
+     */
+    public static SeasonCalendar calendarOfMatch(SaveGame game, com.rndmodgames.futtoboru.data.Match match,
+            LocalDate date) {
+        Competition cup = null;
+        if (game != null && game.getAllCups() != null && match != null && match.getCompetitionId() != null) {
+            for (Competition c : game.getAllCups()) {
+                if (c != null && match.getCompetitionId().equals(c.getId())) {
+                    cup = c;
+                    break;
+                }
+            }
+        }
+        return ownCalendar(cup) ? calendarOf(cup, date) : SeasonCalendar.forCupDate(date);
+    }
+
+    /** The season label of a start year for the cup ("1890-91") */
+    public static String label(Competition cup, int startYear) {
+        return calendar(cup, startYear).label();
+    }
+
+    /** True when the club may enter the cup: a cup on its own calendar takes its own country's clubs only */
+    public static boolean member(Competition cup, Club club) {
+        if (!ownCalendar(cup)) {
+            return true;
+        }
+        String country = countryOf(cup);
+        return club != null && club.getCountry() != null && country != null
+                && country.equals(club.getCountry().getDataId());
+    }
+
+    /** The top league of the cup's country in the game (its last table tops up the exempt clubs), or null */
+    public static League leagueOf(SaveGame game, Competition cup) {
+        String country = countryOf(cup);
+        League best = null;
+        for (League l : Leagues.all(game)) {
+            if (l != null && country != null && country.equals(l.getCountryDataId())
+                    && (best == null || Leagues.levelOf(game, l) < Leagues.levelOf(game, best))) {
+                best = l;
+            }
+        }
+        return best;
+    }
+
+    /** The countries (runtime ids) whose own cup is in the game: their clubs enter that cup, not another country's */
+    public static java.util.Set<Long> countriesWithOwnCup(SaveGame game) {
+        java.util.Set<Long> out = new java.util.HashSet<>();
+        if (game != null && game.getAllCups() != null) {
+            for (Competition c : game.getAllCups()) {
+                if (c != null && c.getCountryId() != null && ownCalendar(c)) {
+                    out.add(c.getCountryId());
+                }
+            }
+        }
+        return out;
+    }
+
+    /** True when the game has at least {@code n} clubs that may enter the cup */
+    public static boolean hasMembers(SaveGame game, Competition cup, int n) {
+        int found = 0;
+        for (Club c : game.getAllClubs()) {
+            if (member(cup, c) && CupEntry.eligible(c) && ++found >= n) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * The cups on their own country's calendar that the game lacks and whose country now has clubs in the world join
+     * it (the Scottish Cup on 30 April 1890, with Scotland's clubs; at once in a later start or an older save). Their
+     * seasons are then opened by rule on their calendar. Nothing is drawn or numbered here.
+     */
+    public static List<Competition> join(SaveGame game, DatabaseLoader db) {
+        List<Competition> out = new ArrayList<>();
+        if (game == null || db == null || game.getAllCups() == null || game.getAllClubs() == null) {
+            return out;
+        }
+        for (Competition data : db.getCompetitions()) {
+            if (!ownCalendar(data) || inGame(game, data)) {
+                continue;
+            }
+            String country = countryOf(data);
+            boolean clubs = false;
+            for (Club c : game.getAllClubs()) {
+                if (c != null && c.getCountry() != null && country.equals(c.getCountry().getDataId())) {
+                    clubs = true;
+                    break;
+                }
+            }
+            if (clubs) {
+                Competition cup = data.copyForGame();
+                cup.getEditions().removeIf(e -> !db.isPlayEdition(e)); // the real editions stay reference (D17)
+                game.getAllCups().add(cup);
+                out.add(cup);
+                Log.info(Log.ENGINE_AUTHORITY, "NationalCups", cup.getName() + " joins the game with " + country
+                        + "'s clubs");
+            }
+        }
+        return out;
+    }
+
+    private static boolean inGame(SaveGame game, Competition data) {
+        for (Competition c : game.getAllCups()) {
+            if (c != null && ((c.getId() != null && c.getId().equals(data.getId()))
+                    || (c.getDataId() != null && c.getDataId().equals(data.getDataId())))) {
+                return true;
+            }
+        }
+        return false;
+    }
+}

@@ -439,8 +439,8 @@ public class CupBracketManager {
         java.time.LocalDateTime currentDate = currentGame.getGameDate();
         java.time.LocalDateTime tieDate = originalMatch.getMatchDateTime() != null
                 ? originalMatch.getMatchDateTime() : currentDate;
-        java.time.LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(tieDate)
-                .nextCupDateAfter(tieDate.toLocalDate());
+        java.time.LocalDateTime nextRound = NationalCups.calendarOfMatch(currentGame, originalMatch,
+                tieDate.toLocalDate()).nextCupDateAfter(tieDate.toLocalDate()); // SCO-CUP: the cup's own calendar
         java.time.LocalDate before = nextRound != null ? nextRound.toLocalDate() : null;
         // the edition's own next round, when its dates are not the era calendar's (a replay on that day left the next
         // round's tie unplayed on its day, waiting for the replay's winner)

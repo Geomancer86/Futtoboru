@@ -83,6 +83,9 @@ public final class LeagueFoundingDay {
                 out.add(league);
             }
         }
+        // SCO-CUP: a country's own cup (the Scottish Cup) joins the game once its clubs are in the world; an older
+        // save that has them already gets it the same way
+        com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database());
         return out;
     }
 
@@ -111,6 +114,7 @@ public final class LeagueFoundingDay {
                 out.add(league);
             }
         }
+        com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database()); // SCO-CUP
         return out;
     }
 

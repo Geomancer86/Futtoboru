@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1958,
+  "next": 1959,
   "ids": {
     "continent": {
       "africa": 38,
@@ -316,7 +316,8 @@
       "scottish-league": 1245,
       "football-league-third": 1764,
       "football-league-third-north": 1765,
-      "football-league-third-south": 1766
+      "football-league-third-south": 1766,
+      "scottish-cup": 1958
     },
     "club": {
       "preston-north-end": 1,
