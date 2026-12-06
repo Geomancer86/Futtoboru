@@ -17,7 +17,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
 | SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
-| FIX-ENTERS89 (D31): 1889-90 start: 11 league-less Scots (kilmarnock, mossend-swifts, montrose, hurlford, greenock-morton, raith-rovers, ayr, linthouse, royal-albert, moffat, dykebar) have no club record, so never enter on 30 Apr 1890 | BOOK3PRO | `b3/FIX-ENTERS89` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
