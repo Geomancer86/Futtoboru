@@ -471,6 +471,14 @@ public final class Committee {
         return false;
     }
 
+    /**
+     * QOL-DESK: the middle answer of a question (of three, the second), the one a delegate or the committee gives in
+     * the secretary's place.
+     */
+    public static Option middle(Question q) {
+        return q == null || q.options().isEmpty() ? null : q.options().get((q.options().size() - 1) / 2);
+    }
+
     /** The question a letter carries (action data "questionId|season|clubId"), or null. */
     public static Asked ofLetter(SaveGame game, Message letter) {
         if (game == null || letter == null || !MSG_QUESTION.equals(letter.getMessageType())

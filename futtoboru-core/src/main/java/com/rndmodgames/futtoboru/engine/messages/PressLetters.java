@@ -158,6 +158,24 @@ public final class PressLetters {
         return true;
     }
 
+    /**
+     * QOL-DESK: the desk's answer to the open reporter's letter (a delegate, or the committee while the secretary is on
+     * holiday): refuse comment. When this week's statement is already given the paper gets nothing new, and the letter
+     * is closed as refused all the same (not left to lapse).
+     *
+     * @return true when the letter was open and is now closed
+     */
+    public static boolean refuseComment(SaveGame game, Club club, LocalDateTime now, PressRules rules, Press press) {
+        PressBook book = club != null && club.getCommittee() != null ? club.getCommittee().getPress() : null;
+        if (book == null || !book.isReporterOpen()) {
+            return false;
+        }
+        if (!answer(game, club, PressRelations.NO_COMMENT, now, rules, press)) {
+            book.setReporterAnswer(PressRelations.NO_COMMENT);
+        }
+        return true;
+    }
+
     /** The letter lapsed: the paper prints that the club declined to comment (when this week allows a statement). */
     static void lapse(SaveGame game, Club club, LocalDateTime now, PressRules rules, Press press) {
         PressBook book = club.getCommittee().getPress();

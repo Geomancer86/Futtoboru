@@ -26,7 +26,8 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
  * committee man; the player keeps the team sheet, signings and terms, money, the committee and the annual meeting.</li>
  * <li>{@link #EVERY_LETTER}: nothing is handed on (the behaviour before the preset).</li>
  * <li>{@link #FOOTBALL}: the trainer reads the trial letters and the committee runs the club's business (friendlies,
- * petitions, discipline, the trainer's post); the player keeps his men's terms and the eleven.</li>
+ * petitions, discipline, the trainer's post, and QOL-DESK: the committee's tabled motions, the reporter's letters and
+ * the League committee's questions); the player keeps his men's terms and the eleven.</li>
  * </ul>
  */
 public enum DeskPreset {
@@ -41,7 +42,10 @@ public enum DeskPreset {
             "friendly-invitation", DelegationPolicy.ROLE_COMMITTEE,
             "supporters-petition", DelegationPolicy.ROLE_COMMITTEE,
             "discipline", DelegationPolicy.ROLE_COMMITTEE,
-            "trainer-applicants", DelegationPolicy.ROLE_COMMITTEE));
+            "trainer-applicants", DelegationPolicy.ROLE_COMMITTEE,
+            "tabled-motion", DelegationPolicy.ROLE_COMMITTEE,
+            "press-reporter", DelegationPolicy.ROLE_COMMITTEE,
+            "committee-question", DelegationPolicy.ROLE_COMMITTEE));
 
     /** the desk preset of a new career (D57 Q-G2) */
     public static final DeskPreset DEFAULT = SECRETARY;

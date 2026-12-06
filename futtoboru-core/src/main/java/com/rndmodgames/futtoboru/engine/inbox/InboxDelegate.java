@@ -86,7 +86,7 @@ public final class InboxDelegate {
 
     private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer(),
             new DisciplineScorer(), new PetitionScorer(), new UnrestScorer(), new TrainerApplicantScorer(),
-            new ContractScorer());
+            new ContractScorer(), new DeskAnswerScorer());
 
     private InboxDelegate() {
     }

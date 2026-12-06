@@ -177,6 +177,16 @@ public final class TabledMotions {
         return n[0] > n[1] ? Stance.SUPPORT : Stance.OPPOSE;
     }
 
+    /**
+     * QOL-DESK: the confidence move a stance would bring on the motion as tabled (the members' votes plus his voice,
+     * nothing drawn), so a delegate can rate each answer in words + stars before the room votes.
+     */
+    public static int expectedMove(Club club, String kind, Stance stance) {
+        boolean amended = stance == Stance.AMEND;
+        int[] n = count(club, kind, amended, stance);
+        return confidenceMove(stance, n[0] > n[1]);
+    }
+
     /** @return the confidence move of a stance once the vote is known */
     static int confidenceMove(Stance stance, boolean passed) {
         switch (stance) {
