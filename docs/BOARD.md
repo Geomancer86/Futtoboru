@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| C2-05a (D73, COMPETITIONS_V2): pyramid levels, engine half | WORKSTATION | `ws/C2-05a` | 2026-12-06 |
 | ER65-05 (D73, ERA_RULES): Scotland, Italy, UEFA, World Cup era events | WORKSTATION | `ws/ER65-05` | 2026-12-06 |
 | FIX-PARITY (D31): find the merge that moved CompetitionParityTests results (1919-20 runner-up), fix or re-pin | WORKSTATION | `ws/FIX-PARITY` | 2026-12-06 |
 | LD-03 (D73, LEAGUE_DETAIL): LeagueDetail resolver (preset -> override) | WORKSTATION | `ws/LD-03` | 2026-12-06 |
