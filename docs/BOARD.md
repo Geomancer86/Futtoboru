@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| C2-03 (D73, COMPETITIONS_V2): England pyramid data 1888-1939 | WORKSTATION | `ws/C2-03` | 2026-12-06 |
 | TRF-04 (D73, TRANSFERS_ABROAD): multi-season engagements | WORKSTATION | `ws/TRF-04` | 2026-12-06 |
 | W65-04 (D73, WORLD_1965): national associations as era bodies (members, parent links) | WORKSTATION | `ws/W65-04` | 2026-12-06 |
 | ER65-01b (D73): goal-nets scope + remaining unscoped era reads | WORKSTATION | `ws/ER65-01b` | 2026-12-06 |
