@@ -154,7 +154,147 @@ class SaveSizeProbeTests extends BaseTest {
                         + matchLogs(raw));
             }
         }
+        if (pruning && !ecs) {
+            measureSaving(game);
+        }
         return sizes;
+    }
+
+    /**
+     * SAVE-ENCODE: the heap and time of saving the last world, the way before (compact text parsed back into a tree,
+     * the tree pretty-printed, the text gzipped into bytes) and now (compact JSON streamed into the file's gzip).
+     * "live" is the heap still in use after a full GC at the fullest moment (above the world itself), "pools" the
+     * heap pools' peak with garbage, "allocated" what the thread allocated. Info only (D55).
+     */
+    static void measureSaving(SaveGame game) {
+        LocalDateTime at = LocalDateTime.of(2000, 1, 1, 0, 0);
+        java.io.File file;
+        try {
+            file = java.nio.file.Files.createTempFile("save-encode", ".fsave").toFile();
+        } catch (java.io.IOException e) {
+            throw new java.io.UncheckedIOException(e);
+        }
+        file.deleteOnExit();
+        SaveCodec.encodeCompact(game, "probe", at); // prunes the live game once, so both ways write the same world
+        Runnable before = () -> {
+            String compact = SaveCodec.encodeCompact(game, "probe", at);
+            JsonValue tree = new JsonReader().parse(compact);
+            Heap.sample();
+            String pretty = tree.prettyPrint(OutputType.json, 100);
+            Heap.sample(); // the compact text, the tree and the pretty text at once, as encode held them
+            tree = null;
+            compact = null;
+            byte[] bytes = SaveLoadSystem.saveBytes(pretty);
+            Heap.sample();
+            Heap.keep(pretty.length() + bytes.length);
+        };
+        Runnable now = () -> {
+            try {
+                SaveLoadSystem.writeSaveFile(file, out -> SaveCodec.encodeTo(game, "probe", at, new Heap.Sampling(out)));
+            } catch (java.io.IOException e) {
+                throw new java.io.UncheckedIOException(e);
+            }
+        };
+        long t0 = System.nanoTime();
+        Heap.SAMPLING = false;
+        before.run();
+        long t1 = System.nanoTime();
+        now.run();
+        long t2 = System.nanoTime();
+        System.out.println("SAVE-ENCODE save time at " + game.getGameDate().toLocalDate() + ": before "
+                + (t1 - t0) / 1_000_000 + " ms, now " + (t2 - t1) / 1_000_000 + " ms; file now " + mb(file.length())
+                + " MB");
+        System.out.println("SAVE-ENCODE heap before: " + Heap.measure(before));
+        System.out.println("SAVE-ENCODE heap now: " + Heap.measure(now));
+    }
+
+    /** SAVE-ENCODE: heap readings for {@link #measureSaving}. */
+    static final class Heap {
+        static volatile boolean SAMPLING;
+        static long base;
+        static long maxLive;
+        static long kept;
+
+        static long usedAfterGc() {
+            System.gc();
+            System.gc();
+            java.lang.management.MemoryUsage u = java.lang.management.ManagementFactory.getMemoryMXBean().getHeapMemoryUsage();
+            return u.getUsed();
+        }
+
+        static void sample() {
+            if (SAMPLING) {
+                maxLive = Math.max(maxLive, usedAfterGc() - base);
+            }
+        }
+
+        static void keep(long n) {
+            kept += n;
+        }
+
+        static String measure(Runnable save) {
+            List<java.lang.management.MemoryPoolMXBean> pools = java.lang.management.ManagementFactory.getMemoryPoolMXBeans()
+                    .stream().filter(p -> p.getType() == java.lang.management.MemoryType.HEAP).toList();
+            com.sun.management.ThreadMXBean threads = (com.sun.management.ThreadMXBean) java.lang.management.ManagementFactory
+                    .getThreadMXBean();
+            // live: GC at the fullest moments
+            base = usedAfterGc();
+            maxLive = 0;
+            SAMPLING = true;
+            save.run();
+            SAMPLING = false;
+            long live = maxLive;
+            // pools and allocation: one plain run
+            usedAfterGc();
+            pools.forEach(java.lang.management.MemoryPoolMXBean::resetPeakUsage);
+            long allocatedBefore = threads.getCurrentThreadAllocatedBytes();
+            save.run();
+            long allocated = threads.getCurrentThreadAllocatedBytes() - allocatedBefore;
+            long peak = pools.stream().mapToLong(p -> p.getPeakUsage().getUsed()).sum();
+            return "live " + mb(live) + " MB above the world (" + mb(base) + " MB), pools peak " + mb(peak)
+                    + " MB, allocated " + mb(allocated) + " MB";
+        }
+
+        /** Samples the live heap every 8 M characters the save streams. */
+        static final class Sampling extends java.io.FilterWriter {
+            private long chars;
+
+            Sampling(java.io.Writer out) {
+                super(out);
+            }
+
+            private void count(int n) {
+                long before = chars;
+                chars += n;
+                if (before >> 23 != chars >> 23) {
+                    sample();
+                }
+            }
+
+            @Override
+            public void write(int c) throws java.io.IOException {
+                super.write(c);
+                count(1);
+            }
+
+            @Override
+            public void write(char[] cbuf, int off, int len) throws java.io.IOException {
+                super.write(cbuf, off, len);
+                count(len);
+            }
+
+            @Override
+            public void write(String str, int off, int len) throws java.io.IOException {
+                super.write(str, off, len);
+                count(len);
+            }
+
+            @Override
+            public void flush() throws java.io.IOException {
+                sample();
+                super.flush();
+            }
+        }
     }
 
     /** FIX-SAVESIZE: the season the game date is played in (1888 for 1888-89, turning on 1 May). */

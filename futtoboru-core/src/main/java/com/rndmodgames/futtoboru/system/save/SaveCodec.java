@@ -157,10 +157,33 @@ public final class SaveCodec {
     // ------------------------------------------------------------------------------------------------ writing
 
     /**
+     * The save as pretty-printed standard JSON, for tests and for reading a save by eye; the same text the save wrote
+     * before SAVE-ENCODE. The game itself saves through {@link #encodeTo} (compact, straight into the file).
+     *
      * @param saveName the name the player gave the save (shown in the load list)
      * @return the save as pretty-printed standard JSON
      */
     public static String encode(SaveGame game, String saveName, LocalDateTime savedAt) {
+        StringWriter out = new StringWriter();
+        encodeTo(game, saveName, savedAt, new PrettyJsonWriter(out)); // SAVE-ENCODE: printed as it streams, no tree
+        return out.toString();
+    }
+
+    /** SAVE-ENCODE: @return the save as compact standard JSON (one line; loads as the pretty text does) */
+    public static String encodeCompact(SaveGame game, String saveName, LocalDateTime savedAt) {
+        StringWriter out = new StringWriter();
+        encodeTo(game, saveName, savedAt, out);
+        return out.toString();
+    }
+
+    /**
+     * SAVE-ENCODE: writes the save as compact standard JSON into {@code out} as it goes (the save file streams it
+     * straight into its gzip), never holding the whole text or a parsed tree of it. The caller closes {@code out};
+     * it is flushed. An I/O failure of {@code out} comes out as an {@link java.io.UncheckedIOException}.
+     *
+     * @param saveName the name the player gave the save (shown in the load list)
+     */
+    public static void encodeTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out) {
         // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
@@ -173,7 +196,6 @@ public final class SaveCodec {
         Json json = w.json;
 
         // pass 2: the file
-        StringWriter out = new StringWriter();
         json.setWriter(out);
         json.writeObjectStart();
         json.writeValue(SAVE_VERSION_FIELD, SAVE_VERSION);
@@ -206,9 +228,12 @@ public final class SaveCodec {
             json.writeArrayEnd();
         }
         json.writeObjectEnd();
-        JsonValue tree = new JsonReader().parse(out.toString());
         // ECO-06 + ECO-11: the books and the contract terms are in each club's money in memory and in the save alike
-        return tree.prettyPrint(OutputType.json, 100);
+        try {
+            out.flush();
+        } catch (java.io.IOException e) {
+            throw new java.io.UncheckedIOException(e);
+        }
     }
 
     /** Pass 1 of {@link #encode}: every game object reachable from the game, found by writing to nowhere. */
