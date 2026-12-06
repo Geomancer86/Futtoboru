@@ -55,6 +55,25 @@
         "tontine-park": { "town": "Renton", "lat": 55.97, "lon": -4.59 },
         "west-march": { "town": "Paisley", "lat": 55.85, "lon": -4.43 },
         "cathkin-park-old": { "town": "Glasgow", "lat": 55.83, "lon": -4.25 },
-        "millburn-park": { "town": "Alexandria", "lat": 55.98, "lon": -4.58 }
+        "millburn-park": { "town": "Alexandria", "lat": 55.98, "lon": -4.58 },
+        "bank-park": { "town": "Leith", "lat": 55.97, "lon": -3.17 },
+        "hibernian-ground": { "town": "Edinburgh", "lat": 55.96, "lon": -3.17 },
+        "rugby-park-1877": { "town": "Kilmarnock", "lat": 55.61, "lon": -4.50 },
+        "mossend-park": { "town": "West Calder", "lat": 55.85, "lon": -3.57 },
+        "hampden-park-1884": { "town": "Glasgow", "lat": 55.83, "lon": -4.25 },
+        "partick-thistle-ground": { "town": "Partick", "lat": 55.87, "lon": -4.31 },
+        "merchiston-park": { "town": "Falkirk", "lat": 56.00, "lon": -3.78 },
+        "kilbirnie-ground": { "town": "Kilbirnie", "lat": 55.75, "lon": -4.69 },
+        "links-park-1887": { "town": "Montrose", "lat": 56.71, "lon": -2.47 },
+        "hurlford-ground": { "town": "Hurlford", "lat": 55.60, "lon": -4.46 },
+        "greenock-morton-ground": { "town": "Greenock", "lat": 55.95, "lon": -4.76 },
+        "motherwell-ground": { "town": "Motherwell", "lat": 55.79, "lon": -3.99 },
+        "raith-rovers-ground": { "town": "Kirkcaldy", "lat": 56.11, "lon": -3.16 },
+        "somerset-park": { "town": "Ayr", "lat": 55.47, "lon": -4.62 },
+        "alloa-athletic-ground": { "town": "Alloa", "lat": 56.12, "lon": -3.79 },
+        "langlands-park": { "town": "Govan", "lat": 55.86, "lon": -4.32 },
+        "raploch-park": { "town": "Larkhall", "lat": 55.74, "lon": -3.97 },
+        "well-village-cricket-field": { "town": "Moffat", "lat": 55.33, "lon": -3.44 },
+        "thistle-park-paisley": { "town": "Paisley", "lat": 55.85, "lon": -4.43 }
     }
 }

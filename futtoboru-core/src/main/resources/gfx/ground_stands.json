@@ -454,6 +454,158 @@
             "near":  { "open": "ropes", "openShare": 0.28 },
             "left":  { "open": "bank", "openShare": 0.2 },
             "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "bank-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "hibernian-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "rugby-park-1877": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "mossend-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "hampden-park-1884": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "partick-thistle-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "merchiston-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "kilbirnie-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "links-park-1887": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "hurlford-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "greenock-morton-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "motherwell-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "raith-rovers-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "somerset-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "alloa-athletic-ground": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "langlands-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "raploch-park": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "well-village-cricket-field": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "thistle-park-paisley": {
+            "status": "placeholder",
+            "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
         }
     }
 }
