@@ -166,6 +166,11 @@ OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see che
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
 OFFICIAL_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
 PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
+# TRF-02: a country's transfer market (same lists as GameData)
+TRANSFER_SYSTEMS = {"FREE", "RETAIN_1893", "RETAIN_1963", "PASE", "LIFE_CONTRACT", "STATE"}
+AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
+FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
+FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
@@ -219,7 +224,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
          "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS,
-         "country_calendar": COUNTRY_CALENDARS}
+         "country_calendar": COUNTRY_CALENDARS, "transfer_system": TRANSFER_SYSTEMS,
+         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -295,10 +301,15 @@ SPECS = {
                 # ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country (currencies.json ids); the
                 # currencyPerPound fields above stay read for old data until ECO-04/05 move the engine
                 "currencies": ("list:country_currency", False),
+                # W65-03 (D73, WORLD_1965 §4.2): dated spells in FIFA and the confederations (authorities.json ids)
+                "memberships": ("list:country_membership", False),
                 # W65-02: where a historical state's dates come from
                 "confidence": ("enum:confidence", False), "sources": ("strs", False), "notes": ("str", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
+    # W65-03: one spell of the country's association in a governing body (from..until inclusive; no until = still in)
+    "country_membership": {"body": ("str", True), "from": ("date", True), "until": ("date", False),
+                           "confidence": ("enum:confidence", False), "sources": ("strs", True), "notes": ("str", False)},
     "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),
                          "notes": ("str", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
@@ -632,6 +643,17 @@ SPECS = {
     "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
                      "premium": ("num", True), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
+    # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
+    # point at era parameters read for `eraCompetition`
+    "transfer_market": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                        "system": ("enum:transfer_system", True), "amateur": ("enum:amateur_status", False),
+                        "eraCompetition": ("str", False), "retainParam": ("str", False),
+                        "feeCapParam": ("str", False), "wageCapParam": ("str", False), "feeWeeks": ("num", True),
+                        "feeSpan": ("num", True), "deadline": ("str", False),
+                        "foreignImport": ("enum:foreign_import", True), "foreignYears": ("int", False),
+                        "foreignQuota": ("int", False), "foreignCounts": ("enums:foreign_count", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
     # cents, 1 for whole lire) and display style; a redenomination converts `ratio` old units into one of `to` on its
     # day (`to` its own id with ratio 1 = a display switch only, Decimal Day 1971)
@@ -817,6 +839,7 @@ PACK_FILES = {
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/gold_premium.json": ("gold_premium", None),
+    "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
@@ -1225,6 +1248,57 @@ def check_country_dates(rec: dict, where: str, rep: Report):
             rep.error(f"{w}.from", f"{f} is after the country's `until` {end}")
         if isinstance(n.get("name"), str) and not n["name"].strip():
             rep.error(f"{w}.name", "empty")
+    check_country_memberships(rec, where, rep)
+
+
+def check_country_memberships(rec: dict, where: str, rep: Report):
+    """W65-03: a country's spells in one body run oldest first and never overlap (a partial `until` covers its whole
+    year or month), each `until` is not before its `from`, and every spell lies inside the state's own dates. That the
+    body is an authorities.json id founded by then is checked across files (`check_membership_bodies`)."""
+    start, end = rec.get("from"), rec.get("until")
+    last: dict = {}  # body -> the previous spell's until ("" = still open)
+    for i, m in enumerate(rec.get("memberships") or []):
+        if not isinstance(m, dict) or not _dated(m.get("from")):
+            continue
+        b, f, u, w = m.get("body"), m["from"], m.get("until"), f"{where}.memberships[{i}]"
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if b in last:
+            prev = last[b]
+            if prev == "" or f <= prev or f.startswith(prev):
+                rep.error(f"{w}.from", f"{f} overlaps the spell before in `{b}` (until {prev or 'open'}): "
+                                       "spells run oldest first")
+        last[b] = u if _dated(u) else ""
+        if _dated(start) and f < start:
+            rep.error(f"{w}.from", f"{f} is before the country's `from` {start}")
+        if _dated(end) and (not _dated(u) or u > end):
+            rep.error(f"{w}.until", f"runs past the country's `until` {end}")
+
+
+def check_membership_bodies(countries, authorities, rep: Report):
+    """W65-03: every membership `body` is an authorities.json id, and no spell starts before the body was founded."""
+    founded = {a["id"]: str(a.get("founded", ""))[:10] for a in authorities
+               if isinstance(a, dict) and isinstance(a.get("id"), str)}
+    for recs, where in countries:
+        for i, c in enumerate(recs):
+            for j, m in enumerate((c.get("memberships") or []) if isinstance(c, dict) else []):
+                if not isinstance(m, dict) or not isinstance(m.get("body"), str):
+                    continue
+                w = f"{where}[{i}].memberships[{j}]"
+                if m["body"] not in founded:
+                    rep.error(f"{w}.body", f"`{m['body']}` is not in authorities.json")
+                elif _dated(m.get("from")) and _dated(founded[m["body"]]) \
+                        and m["from"] < founded[m["body"]][:len(m["from"])]:
+                    rep.error(f"{w}.from", f"{m['from']} is before `{m['body']}` was founded ({founded[m['body']]})")
+
+
+def membership_on(rec: dict, body: str, day: str) -> bool:
+    """W65-03: true when the country's association was in `body` on `day` (same rule as Java Bodies.memberOn)."""
+    for m in rec.get("memberships") or []:
+        f, u = m.get("from"), m.get("until")
+        if m.get("body") == body and f <= day and (u is None or day <= u or day.startswith(u)):
+            return True
+    return False
 
 
 def country_name_on(rec: dict, day: str) -> str:
@@ -1867,6 +1941,65 @@ def check_gold_premium(data, where: str, rep: Report):
             last[country] = day
         if is_num(r.get("premium")) and not 1 <= r["premium"] <= 10:
             rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
+
+
+TRANSFER_POINTERS = ("retainParam", "feeCapParam", "wageCapParam")
+DEADLINE_RE = re.compile(r"\d\d-\d\d")
+
+
+def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
+    """TRF-02: ids once; each country's rows in date order, each day once; `england` (the default market) present; a
+    positive fee scale; years with RESIDENCY and a quota with QUOTA only; a strictly amateur body is FREE; a pointer
+    needs `eraCompetition` and names a `league.*` parameter of era/baseline.json (retain a flag, caps numbers); a
+    deadline MM-DD; a source or `placeholder` (same per-record checks in GameData)."""
+    params = {}
+    for base, _bw in era_baselines or []:
+        for group, values in ((base or {}).get("parameters") or {}).items():
+            if isinstance(values, dict):
+                for name, v in values.items():
+                    params[f"{group}.{name}"] = v
+    seen, last, countries = set(), {}, set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"market `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        country, day = r.get("country"), r.get("from")
+        countries.add(country)
+        if isinstance(day, str):
+            before = last.get(country)
+            if before is not None and day <= before:
+                rep.error(f"{w}.from", f"{day} is not after the row before it ({before})")
+            last[country] = day
+        if is_num(r.get("feeWeeks")) and r["feeWeeks"] <= 0:
+            rep.error(f"{w}.feeWeeks", "must be positive")
+        if is_num(r.get("feeSpan")) and r["feeSpan"] < 0:
+            rep.error(f"{w}.feeSpan", "must not be negative")
+        imp = r.get("foreignImport")
+        if (imp == "RESIDENCY") != ("foreignYears" in r):
+            rep.error(f"{w}.foreignYears", "is given with RESIDENCY, and only then")
+        if (imp == "QUOTA") != ("foreignQuota" in r):
+            rep.error(f"{w}.foreignQuota", "is given with QUOTA, and only then")
+        if r.get("amateur") == "STRICT" and r.get("system") != "FREE":
+            rep.error(f"{w}.system", "a strictly amateur body holds no one: FREE")
+        pointers = [f for f in TRANSFER_POINTERS if f in r]
+        if pointers and "eraCompetition" not in r:
+            rep.error(f"{w}.eraCompetition", "an era parameter pointer needs the competition it is read for")
+        for f in pointers:
+            name = r[f]
+            if not isinstance(name, str) or not name.startswith("league."):
+                rep.error(f"{w}.{f}", "must name a `league.*` era parameter")
+            elif params and name not in params:
+                rep.error(f"{w}.{f}", f"unknown era parameter `{name}` (not in era/baseline.json)")
+            elif params:
+                flag = isinstance(params[name], bool)
+                if (f == "retainParam") != flag:
+                    rep.error(f"{w}.{f}", f"`{name}` is a {'flag' if flag else 'number'}: wrong pointer for {f}")
+        deadline = r.get("deadline")
+        if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
+            rep.error(f"{w}.deadline", "must be MM-DD")
+    if data and "england" not in countries:
+        rep.error(where, "`england` (the default market) has no row")
 
 
 def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
@@ -3727,6 +3860,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_events: list[tuple[object, str]] = []
     era_bodies: list[tuple[object, str]] = []
     authority_ids: set = set()
+    authority_rows: list = []
+    country_files: list[tuple[list, str]] = []
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
@@ -3900,10 +4035,15 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 pyramid_files.append((data, where))
             if spec_name == "authority":
                 authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
+                authority_rows.extend(data)
+            if spec_name == "country":  # W65-03: memberships name authorities (cross-file)
+                country_files.append((data, where))
             if spec_name == "contract_band":
                 check_contract_bands(data, where, rep)
             if spec_name == "economy":
                 check_economies(data, where, rep)
+            if spec_name == "transfer_market":
+                check_transfer_markets(data, where, rep, era_baselines)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
         for sid in manifest.get("seasons", []):
@@ -3920,6 +4060,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_membership_bodies(country_files, authority_rows, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)

@@ -1,0 +1,107 @@
+"""TRF-02 (D73, TRANSFERS_ABROAD 2.1): transfers/markets.json, a country's transfer market by date.
+Run: python -m pytest tools/data/test_transfer_markets.py"""
+import copy
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import validate  # noqa: E402
+
+ROOT = validate.DEFAULT_ROOT
+WHERE = "core/transfers/markets.json"
+
+
+def load(name: str):
+    return json.loads((ROOT / "core" / name).read_text(encoding="utf-8"))
+
+
+def baselines():
+    return [(load("era/baseline.json"), "core/era/baseline.json")]
+
+
+def errors(rows):
+    rep = validate.Report()
+    for i, r in enumerate(rows):
+        validate.check_record(r, "transfer_market", f"{WHERE}[{i}]", rep, [])
+    validate.check_transfer_markets(rows, WHERE, rep, baselines())
+    return "\n".join(rep.errors)
+
+
+def shipped():
+    return load("transfers/markets.json")
+
+
+def by_id(rows):
+    return {r["id"]: r for r in rows}
+
+
+def test_shipped_file_is_listed_and_clean():
+    assert "transfers/markets.json" in load("pack.json")["files"]
+    assert errors(shipped()) == ""
+    rows = by_id(shipped())
+    england = rows["market-england-1888"]
+    # England's market points at the era parameters TransferFees and WageCap read before TRF-02
+    assert england["retainParam"] == "league.retainAndTransfer"
+    assert england["feeCapParam"] == "league.transferFeeCap"
+    assert england["wageCapParam"] == "league.maxWagePerWeek"
+    assert england["eraCompetition"] == "football-league"
+    assert (england["feeWeeks"], england["feeSpan"]) == (20, 0.5)
+    assert rows["market-argentina-1888"]["amateur"] == "STRICT"
+    assert rows["market-argentina-1931"]["system"] == "PASE"
+
+
+def test_malformed_rows_are_rejected():
+    rows = shipped()
+    cases = []
+
+    bad = copy.deepcopy(rows)
+    bad[1]["from"] = "1880-01-01"  # England's second row before its first
+    cases.append((bad, "is not after the row before it"))
+
+    bad = copy.deepcopy(rows)
+    bad[0]["wageCapParam"] = "league.noSuchCap"
+    cases.append((bad, "unknown era parameter"))
+
+    bad = copy.deepcopy(rows)
+    bad[0]["retainParam"] = "league.transferFeeCap"  # a number, not a flag
+    cases.append((bad, "wrong pointer"))
+
+    bad = copy.deepcopy(rows)
+    del bad[0]["eraCompetition"]
+    cases.append((bad, "needs the competition"))
+
+    bad = copy.deepcopy(rows)
+    del bad[1]["foreignYears"]
+    cases.append((bad, "is given with RESIDENCY"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-italy-1966"]["foreignQuota"] = 3  # CLOSED takes no quota
+    cases.append((bad, "is given with QUOTA"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-argentina-1888"]["system"] = "PASE"
+    cases.append((bad, "strictly amateur body holds no one"))
+
+    bad = copy.deepcopy(rows)
+    bad[0]["feeWeeks"] = 0
+    cases.append((bad, "must be positive"))
+
+    bad = copy.deepcopy(rows)
+    bad[0]["deadline"] = "31 March"
+    cases.append((bad, "must be MM-DD"))
+
+    bad = copy.deepcopy(rows)
+    bad[0]["foreignImport"] = "SOMETIMES"
+    cases.append((bad, "foreignImport"))
+
+    bad = copy.deepcopy(rows)
+    bad[2]["id"] = bad[0]["id"]
+    cases.append((bad, "is listed twice"))
+
+    bad = [r for r in copy.deepcopy(rows) if r["country"] != "england"]
+    cases.append((bad, "the default market"))
+
+    for data, expected in cases:
+        assert expected in errors(data), expected
