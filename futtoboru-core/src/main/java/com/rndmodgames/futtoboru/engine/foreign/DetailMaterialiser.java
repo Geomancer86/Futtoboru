@@ -7,8 +7,11 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashSet;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.BiPredicate;
 import java.util.function.Function;
 
@@ -17,7 +20,11 @@ import com.rndmodgames.futtoboru.data.AiSquadMan;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.DetailUpgrade;
+import com.rndmodgames.futtoboru.data.DormantMan;
 import com.rndmodgames.futtoboru.data.FinancialSnapshot;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.data.recruitment.WatchTrip;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
@@ -54,6 +61,10 @@ import com.rndmodgames.futtoboru.system.newgame.Detail;
  * records with contracts, its books open from its {@link WealthBand}, its open staff posts (MGR-09
  * {@link StaffPosts}) are filled with generated men and it gets a ground when it has none. Everything made is
  * labelled generated (D65) on the club's {@link DetailUpgrade} row, made once per club.
+ *
+ * <p>LD-09 (section 3.4 "Downgrade", Q4): {@link #lowerLeague} compacts a league down (Full to Squads to Scores),
+ * reversing the LD-08 row: men tied to the player ({@link #keptBy}: signed, sold or watched) stay live, the others
+ * fold back into the squad and, below Squads, go to the dormant pool; a later rise draws them back before generating.
  */
 public final class DetailMaterialiser {
 
@@ -108,11 +119,276 @@ public final class DetailMaterialiser {
         return materialise(game, root, data, clubLeague, season, clubId, names);
     }
 
-    /** the one path: the saved squad, else made by {@link AiSquads} and saved */
+    /**
+     * The one path: the saved squad, else made by {@link AiSquads} and saved. LD-09: a squad compacted on a downgrade
+     * (only the men tied to the player left), or a club with men in the dormant pool, is filled again: the kept men,
+     * then the club's dormant men drawn back, then the open places of {@link AiSquads#TEMPLATE} from the squad the
+     * seeded fork would have made.
+     */
     static AiSquad materialise(SaveGame game, RandomSource root, GameData data, String league, String season,
             String clubId, AiSquads.Names names) {
         List<AiSquads.Star> stars = data == null ? List.of() : AiSquads.starsOf(data, clubId);
-        return AiSquads.ensure(game, root, league, season, clubId, stars, names);
+        AiSquad saved = AiSquads.find(game, clubId);
+        if (saved != null && !saved.isCompacted()) {
+            return saved;
+        }
+        int room = AiSquads.SQUAD_SIZE - (saved == null ? 0 : saved.getMen().size());
+        List<AiSquadMan> back = drawBack(game, clubId, room);
+        if (saved == null && back.isEmpty()) {
+            return AiSquads.ensure(game, root, league, season, clubId, stars, names);
+        }
+        AiSquad squad = saved != null ? saved : new AiSquad(clubId, league, season);
+        squad.getMen().addAll(back);
+        List<Position> open = new ArrayList<>(List.of(AiSquads.TEMPLATE));
+        Set<String> sourced = new HashSet<>();
+        for (AiSquadMan m : squad.getMen()) {
+            open.remove(m.getPosition());
+            if (m.getPersonId() != null) {
+                sourced.add(m.getPersonId());
+            }
+        }
+        for (AiSquadMan m : AiSquads.generate(root, league, season, clubId, stars, names).getMen()) {
+            if (squad.getMen().size() >= AiSquads.SQUAD_SIZE) {
+                break;
+            }
+            if ((m.getPersonId() == null || !sourced.contains(m.getPersonId())) && open.remove(m.getPosition())) {
+                squad.getMen().add(m);
+            }
+        }
+        squad.setCompacted(false);
+        if (saved == null) {
+            game.getAiSquads().add(squad);
+        }
+        return squad;
+    }
+
+    /** the club's men in the dormant pool, in pool order, at most {@code room}; taken out of the pool */
+    private static List<AiSquadMan> drawBack(SaveGame game, String clubId, int room) {
+        List<AiSquadMan> out = new ArrayList<>();
+        Iterator<DormantMan> it = game.getDormantMen().iterator();
+        while (it.hasNext() && out.size() < room) {
+            DormantMan d = it.next();
+            if (clubId.equals(d.getClubId()) && d.getMan() != null) {
+                out.add(d.getMan());
+                it.remove();
+            }
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------- LD-09: compact a league down
+
+    /**
+     * LD-09 (LEAGUE_DETAIL section 3.4 "Downgrade", Q4): whether a man is tied to the player, so he stays live when
+     * his league is compacted. {@code liveId} is his runtime person id (null for a man who only lives in a squad),
+     * {@code personId} his data id (null for a generated man).
+     */
+    @FunctionalInterface
+    public interface KeptMen {
+        boolean kept(Long liveId, String personId);
+    }
+
+    /** nobody is kept (a world with no player's club, or a test) */
+    public static final KeptMen NOBODY = (liveId, personId) -> false;
+
+    /**
+     * The kept-men rule read from the game: men the player's club has signed (at the club now, or it was the club he
+     * left), sold (his previous club is the player's) or watched (on its shortlist list in any status, or a watching
+     * trip sent for him). A man who is only in a squad (no live record) cannot have been any of those.
+     */
+    public static KeptMen keptBy(SaveGame game, Long playerClubId) {
+        if (playerClubId == null) {
+            return NOBODY;
+        }
+        Set<Long> ids = new HashSet<>();
+        for (ShortlistEntry e : game.getShortlist()) {
+            if (playerClubId.equals(e.getClub()) && e.getPlayer() != null) {
+                ids.add(e.getPlayer());
+            }
+        }
+        for (WatchTrip t : game.getWatchTrips()) {
+            if (playerClubId.equals(t.getClub()) && t.getPlayer() != null) {
+                ids.add(t.getPlayer());
+            }
+        }
+        for (Person p : game.getAllPersons()) {
+            if (p.getId() != null && (playerClubId.equals(p.getCurrentClubId())
+                    || playerClubId.equals(p.getPreviousClubId()))) {
+                ids.add(p.getId());
+            }
+        }
+        return (liveId, personId) -> liveId != null && ids.contains(liveId);
+    }
+
+    /** what a compaction did: men folded back from records into squads, men kept live, men sent to the dormant pool */
+    public record Compaction(int folded, int kept, int dormant) {
+    }
+
+    /** @return true when a league moving from {@code from} to {@code to} leaves Quick/Full */
+    public static boolean crossesDownFromFull(Detail from, Detail to) {
+        return from != null && to != null && from.canBePlayable() && !to.canBePlayable();
+    }
+
+    /** @return true when a league moving from {@code from} to {@code to} drops below Squads */
+    public static boolean crossesDown(Detail from, Detail to) {
+        return from != null && to != null && hasSquads(from) && !hasSquads(to);
+    }
+
+    /**
+     * A league's detail fell: one step at a time on the same day, the reverse of the rises.
+     * <ul>
+     * <li><b>Quick/Full to Squads:</b> each raised club's generated men fold back into its saved squad (men, ratings
+     * and ages kept as the squad holds them); their records and engagements go, unless the man is kept (he stays a
+     * live record at the club and in the squad). A man who left the club leaves its squad; a man tied to the player
+     * who joined the club joins its squad. Generated staff and a generated ground go, the last balance is kept as a
+     * history row and the books fold into the squad's wealth band; the {@link DetailUpgrade} row is removed, so a
+     * later rise labels what it makes afresh.</li>
+     * <li><b>Squads to Scores:</b> each club's men go to the dormant pool ({@link SaveGame#getDormantMen()}), except
+     * the kept men, who stay in a compacted squad of their club; a later rise draws the dormant men back first.</li>
+     * </ul>
+     *
+     * @param world the day and the professions, for the Full step; may be null when the league leaves Squads only
+     */
+    public static Compaction lowerLeague(SaveGame game, String league, String season, Detail from, Detail to,
+            List<Club> clubs, KeptMen kept, FullWorld world) {
+        KeptMen rule = kept == null ? NOBODY : kept;
+        int folded = 0;
+        int keptLive = 0;
+        int dormant = 0;
+        if (crossesDownFromFull(from, to)) {
+            for (Club club : clubs) {
+                int[] n = foldClub(game, club, rule, world);
+                folded += n[0];
+                keptLive += n[1];
+            }
+        }
+        if (crossesDown(from, to)) {
+            keptLive = 0;
+            for (Club club : clubs) {
+                AiSquad squad = AiSquads.find(game, club.getDataId());
+                if (squad == null) {
+                    continue;
+                }
+                List<AiSquadMan> stay = new ArrayList<>();
+                for (AiSquadMan m : squad.getMen()) {
+                    if (rule.kept(m.getLiveId(), m.getPersonId())) {
+                        stay.add(m);
+                    } else {
+                        m.setLiveId(null);
+                        game.getDormantMen().add(new DormantMan(league, season, club.getDataId(), m));
+                        dormant++;
+                    }
+                }
+                keptLive += stay.size();
+                if (stay.isEmpty()) {
+                    game.getAiSquads().remove(squad);
+                } else {
+                    squad.getMen().clear();
+                    squad.getMen().addAll(stay);
+                    squad.setCompacted(true);
+                }
+            }
+        }
+        return new Compaction(folded, keptLive, dormant);
+    }
+
+    /** Full to Squads for one club; @return {folded, kept} */
+    private static int[] foldClub(SaveGame game, Club club, KeptMen rule, FullWorld world) {
+        DetailUpgrade row = upgradeOf(game, club.getDataId());
+        AiSquad squad = AiSquads.find(game, club.getDataId());
+        if (row == null || squad == null) {
+            return new int[] { 0, 0 };
+        }
+        int folded = 0;
+        int keptLive = 0;
+        List<Long> ids = row.getGeneratedMen();
+        List<AiSquadMan> stay = new ArrayList<>();
+        Set<Long> seen = new HashSet<>();
+        List<AiSquadMan> men = squad.getMen();
+        for (int i = 0; i < men.size(); i++) {
+            AiSquadMan m = men.get(i);
+            Long id = m.getLiveId() != null ? m.getLiveId() : (i < ids.size() ? ids.get(i) : null);
+            Person p = id == null ? null : personOf(game, id);
+            if (p == null || !club.getId().equals(p.getCurrentClubId())) {
+                continue; // he left the club (or has no record): he leaves its squad
+            }
+            seen.add(id);
+            if (rule.kept(id, m.getPersonId())) {
+                m.setLiveId(id);
+                keptLive++;
+            } else {
+                dropRecord(game, club, p);
+                m.setLiveId(null);
+                folded++;
+            }
+            stay.add(m);
+        }
+        // a man tied to the player who joined the club (sold to it) joins its squad, live
+        for (Player pl : new ArrayList<>(club.getPlayers())) {
+            Long id = pl.getId();
+            if (id != null && !seen.contains(id) && !ids.contains(id) && rule.kept(id, null)) {
+                Person p = pl.getPerson() != null ? pl.getPerson() : personOf(game, id);
+                if (p == null) {
+                    continue;
+                }
+                AiSquadMan joined = new AiSquadMan(p.getDataId(), p.getName(), p.getLastname(),
+                        p.getBirthDate() == null ? null : p.getBirthDate().toLocalDate().toString(), pl.getPosition(),
+                        AiSquads.LEVEL, p.getDataId() == null);
+                joined.setLiveId(id);
+                stay.add(joined);
+                keptLive++;
+            }
+        }
+        men.clear();
+        men.addAll(stay);
+
+        // generated staff go
+        if (world != null && world.professions() != null) {
+            for (String post : StaffPosts.POSTS) {
+                Profession prof = world.professions().apply(post);
+                if (prof == null || prof.getId() == null) {
+                    continue;
+                }
+                Long staffId = club.getStaffId(prof.getId());
+                if (staffId != null && row.getGeneratedStaff().contains(staffId)) {
+                    club.setStaffId(prof.getId(), null);
+                    game.getTrainerWages().remove(TrainerHiring.wageKey(club, post));
+                    Person man = personOf(game, staffId);
+                    if (man != null) {
+                        game.getAllPersons().remove(man);
+                    }
+                }
+            }
+        }
+        if (row.isGeneratedGround()) {
+            club.setStadium(null);
+        }
+        // the books fold into the band; the last balance stays as a history row
+        squad.setWealthBand(row.getWealthBand());
+        if (world != null && world.day() != null && club.getClubBalance() != null) {
+            club.addFinancialSnapshot(
+                    new FinancialSnapshot(club.getId(), world.day().atStartOfDay(), club.getClubBalance()));
+        }
+        game.getDetailUpgrades().remove(row);
+        return new int[] { folded, keptLive };
+    }
+
+    /** a man's records and engagements go: he lives on in his club's squad */
+    private static void dropRecord(SaveGame game, Club club, Person p) {
+        Long id = p.getId();
+        club.getPlayers().removeIf(pl -> id.equals(pl.getId()));
+        game.getAllPlayers().removeIf(pl -> id.equals(pl.getId()));
+        club.getPlayerContracts().removeIf(k -> id.equals(k.getPlayerId()));
+        game.getAllPersons().remove(p);
+    }
+
+    private static Person personOf(SaveGame game, Long id) {
+        for (Person p : game.getAllPersons()) {
+            if (id.equals(p.getId())) {
+                return p;
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------- LD-08: Squads to Full
@@ -229,6 +505,13 @@ public final class DetailMaterialiser {
         int n = 0;
         for (AiSquadMan m : squad.getMen()) {
             RandomSource manRng = rng.fork("man:" + n++);
+            Person live = m.getLiveId() == null ? null : personOf(game, m.getLiveId());
+            if (live != null && club.getId().equals(live.getCurrentClubId())) {
+                // LD-09: a man kept live through a downgrade keeps his record and engagement
+                row.getGeneratedMen().add(live.getId());
+                continue;
+            }
+            m.setLiveId(null);
             Person person = new Person();
             person.setName(m.getFirstName());
             person.setLastname(m.getLastName());
