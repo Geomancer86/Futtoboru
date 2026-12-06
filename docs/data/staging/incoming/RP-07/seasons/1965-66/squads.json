@@ -1,0 +1,114 @@
+[
+ {
+  "club": "celtic",
+  "players": [
+   "stevie-chalmers-1935",
+   "john-clark-1941",
+   "john-cushley-1943",
+   "charlie-gallagher-1940",
+   "tommy-gemmell-1943",
+   "john-hughes-1943",
+   "jimmy-johnstone-1944",
+   "bobby-lennox-1943",
+   "joe-mcbride-1938",
+   "billy-mcneill-1940",
+   "bobby-murdoch-1944",
+   "ronnie-simpson-1930",
+   "ian-young-1943"
+  ],
+  "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-CELFC815/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged."
+ },
+ {
+  "club": "heart-of-midlothian",
+  "players": [
+   "alan-anderson-1939",
+   "jim-cruickshank-1941",
+   "john-cumming-1930",
+   "danny-ferguson-1939",
+   "donald-ford-1944",
+   "johnny-hamilton-1935",
+   "billy-higgins-1940",
+   "david-holt-1936",
+   "george-miller-1939",
+   "willie-polland-1934",
+   "chris-shevlane-1942",
+   "tommy-traynor-1943",
+   "willie-wallace-1940"
+  ],
+  "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HEAMI331/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged."
+ },
+ {
+  "club": "kilmarnock",
+  "players": [
+   "frank-beattie-1933",
+   "bobby-ferguson-1945",
+   "ronnie-hamilton-1945",
+   "andy-king-1942",
+   "jim-mcfadzean-1938",
+   "jackie-mcinally-1936",
+   "tommy-mclean-1947",
+   "david-sneddon-1936",
+   "matthew-watson-1936",
+   "bertie-black-1934"
+  ],
+  "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-KILFC936/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged."
+ },
+ {
+  "club": "dunfermline-athletic",
+  "players": [
+   "tommy-callaghan-1945",
+   "willie-callaghan-1943",
+   "alex-edwards-1946",
+   "alex-ferguson-1941",
+   "jim-fleming-1942",
+   "eric-martin-1946",
+   "james-mclean-1938",
+   "bert-paton-1942",
+   "george-peebles-1936",
+   "hugh-robertson-1939",
+   "alex-smith-1940",
+   "jimmy-thomson-1937",
+   "pat-wilson-1946"
+  ],
+  "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-DUNAT514/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged."
+ },
+ {
+  "club": "hibernian",
+  "players": [
+   "john-baxter-1936",
+   "peter-cormack-1946",
+   "joe-davis-1941",
+   "neil-martin-1940",
+   "john-mcnamee-1941",
+   "jimmy-orourke-1946",
+   "pat-quinn-1936",
+   "jim-scott-1940",
+   "billy-simpson-1945",
+   "pat-stanton-1944",
+   "eric-stevenson-1942",
+   "willie-wilson-1941"
+  ],
+  "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HIBFC385/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged."
+ },
+ {
+  "club": "aberdeen",
+  "players": [
+   "bobby-clark-1945",
+   "ally-shewan-1940",
+   "harry-melrose-1935"
+  ],
+  "notes": "RP-07: the men of the club season page squad table https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season whose own Wikipedia article prints a full birth date matching; other men of the table have no checked birth and are not staged (see RESEARCH.md)."
+ },
+ {
+  "club": "dundee",
+  "players": [
+   "charlie-cooke-1942",
+   "andy-penman-1943",
+   "alan-cousin-1938",
+   "doug-houston-1943",
+   "steve-murray-1944",
+   "alex-stuart-1940"
+  ],
+  "notes": "RP-07: the men of the club season page squad table https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_F.C._season whose own Wikipedia article prints a full birth date matching; other men of the table have no checked birth and are not staged (see RESEARCH.md)."
+ }
+]
