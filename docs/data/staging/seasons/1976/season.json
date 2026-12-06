@@ -12,7 +12,8 @@
     "uruguay",
     "chile",
     "brazil",
-    "ecuador"
+    "ecuador",
+    "colombia"
   ],
   "countryCalendars": [
     {
@@ -137,6 +138,31 @@
         "sources": [
           "https://www.rsssf.org/tablese/ecua76.html",
           "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976",
+          "notes": "No match date printed (the page holds results matrices only); placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976",
+          "notes": "No close date printed (the hexagonal has no dates); placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -302,6 +328,31 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
       ],
       "notes": "R-918: first stage (10 clubs, 90 matches), second stage (10 clubs, 90 matches), Cuadrangular final (4 clubs, 12 matches) and a two-leg runners-up decider (Dep. Cuenca 2-0 and Emelec 0-0, Cuenca runners-up), all from RSSSF round lists (es Wikipedia prints the fecha blocks empty; stage tables agree with RSSSF); 194 matches. No dates printed. El Nacional champions (14 points with bonus 6). Table = sum of the three printed stage tables, points as printed (the Cuadrangular Pts include bonus points). The two sources differ on which clubs were relegated, so no relegation is staged."
+    },
+    {
+      "id": "colombian-primera-division-1976",
+      "competition": "colombian-primera-division",
+      "name": "1976 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "junior-barranquilla",
+        "deportivo-cali",
+        "atletico-nacional",
+        "once-caldas",
+        "santa-fe",
+        "atletico-bucaramanga",
+        "deportes-quindio",
+        "union-magdalena",
+        "independiente-medellin",
+        "deportivo-pereira",
+        "cucuta-deportivo",
+        "america-de-cali",
+        "deportes-tolima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+      ],
+      "notes": "R-921: Torneo Apertura (182 matches from the 14 x 14 matrix, 13 per club each way; reproduces all 14 printed rows; the printed Quindio row shows PJ 24, a misprint), Torneo Finalizacion (147 matches from the combined matrix with cells holding two scores staged as two rows; reproduces 13 of 14 printed group rows, Tolima's printed W/L differ), Apertura tiebreak (2 matches, Junior-Millonarios 4-1 and Millonarios-Junior 4-1, Junior won by televised draw) and the Hexagonal final (30 matches from the matrix, reproduces all 6 printed rows) in the playoff file. No dates printed on the matrices. Table = the printed Reclasificacion (47 matches), equal to the sum of the matrices for all 14 clubs. Atletico Nacional champions (14 points), Deportivo Cali second. No relegation printed."
     }
   ]
 }

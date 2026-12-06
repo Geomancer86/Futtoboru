@@ -17,3 +17,8 @@ Sources: es Wikipedia `Campeonato_colombiano_1976`, `Campeonato_colombiano_1977`
 
 ## Not done
 - Colombia 1977 Finalizacion and hexagonal matches (reliability bar); dates for the 1976 matrices; Colombia 1976 and 1977 promotion/relegation; Ecuador 1977 Serie B.
+
+## Fold (R-921, 2026-12-06)
+- `incoming/R-921/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

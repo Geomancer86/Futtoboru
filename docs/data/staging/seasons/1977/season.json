@@ -10,7 +10,9 @@
     "chile",
     "peru",
     "uruguay",
-    "brazil"
+    "brazil",
+    "colombia",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -109,6 +111,57 @@
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1977.htm",
           "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977",
+          "notes": "The Apertura start is not printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977",
+          "notes": "Last Hexagonal final match printed 18 December 1977 (within the year); confidence unverified (read through the fetch tool). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua77.html",
+          "notes": "No match date printed (RSSSF and es Wikipedia list rounds without dates); placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua77.html",
+          "notes": "No close date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablese/ecua77.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -250,6 +303,55 @@
         "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
       ],
       "notes": "R-919: 19 clubs, 369 rows (5 Feb to 2 Oct 1977): 1st and 2nd stage first phases (four groups, every club plays every other once, 171 each) and the 3rd stage (eight clubs, 27 matches played, Palmeiras v Botafogo n/p); the semifinals and finals of both stages and the Final (Corinthians v Ponte Preta 1-0, 1-2, 1-0) are in the playoff file. Printed wins by 3 or more goals count 3 points (bonus). The printed tables differ from the printed match lists for 5 clubs (exception). Corinthians champions; no relegation."
+    },
+    {
+      "id": "colombian-primera-division-1977",
+      "competition": "colombian-primera-division",
+      "name": "1977 Colombian Primera Division",
+      "participants": [
+        "junior-barranquilla",
+        "deportivo-cali",
+        "millonarios",
+        "atletico-nacional",
+        "santa-fe",
+        "america-de-cali",
+        "once-caldas",
+        "deportes-quindio",
+        "independiente-medellin",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportivo-pereira",
+        "deportes-tolima",
+        "cucuta-deportivo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+      ],
+      "notes": "R-921: only the Torneo Apertura is staged (182 matches from the 14 x 14 matrix, reproduces 12 of 14 printed rows; Bucaramanga GA and Once Caldas GF differ). The Torneo Finalizacion matrix (reproduces 7 of 14 printed group rows) and the Hexagonal final fecha list (30 dated matches 13 November to 18 December 1977, reproduces 3 of 6 printed rows) are not staged. The page prints no Reclasificacion: table = sum of the printed Apertura table and the two printed Finalizacion group tables (47 matches). Junior de Barranquilla champions (15 points), Deportivo Cali runners-up. No relegation printed."
+    },
+    {
+      "id": "ecuadorian-national-championship-1977",
+      "competition": "ecuadorian-national-championship",
+      "name": "1977 Ecuadorian Serie A",
+      "participants": [
+        "el-nacional-quito",
+        "ldu-quito",
+        "barcelona-sc",
+        "cd-universidad-catolica-ecuador",
+        "emelec",
+        "deportivo-cuenca",
+        "liga-deportiva-universitaria-de-portoviejo",
+        "carmen-mora-ecuador",
+        "manta-sport-club",
+        "aucas",
+        "liga-deportiva-universitaria-de-cuenca",
+        "america-de-quito"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/ecua77.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977"
+      ],
+      "notes": "R-921: Primera etapa (10 clubs, 90 matches), Segunda etapa (10 clubs, 90 matches; Manta Sport and LDU Cuenca promoted from Serie B replace Aucas and America de Quito, LDU Portoviejo and Carmen Mora stay) and Hexagonal final (6 clubs, 30 matches), all from RSSSF round lists (es Wikipedia prints the fecha blocks empty; every stage table equals the sum of its RSSSF matches for all clubs and equals the es Wikipedia tables; the RSSSF hexagonal table prints El Nacional GA as 0 where es Wikipedia and the matches give 4). 210 matches, no dates printed. Table = sum of the three printed stage tables, points as printed (the Hexagonal PT includes bonus points 3/2/1 carried from the stages). El Nacional champions (18 points), LDU Quito runners-up. Aucas and America de Quito relegated after the Primera etapa, Carmen Mora and LDU Cuenca after the Segunda etapa (both sources)."
     }
   ]
 }

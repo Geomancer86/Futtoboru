@@ -86366,5 +86366,17 @@
       "https://www.rsssf.org/tablesm/mex78.html"
     ],
     "notes": "R-920: printed \"Tampico\" in Group 3 of the 1977-78 Primera Division (2nd in the group, 35 points, championship play-offs: won the quarter-final against America on penalties, lost the semi-final to U.N.A.M. 2-1, 0-4; home ground Estadio Tamaulipas as printed in the play-off lines). Not merged with the 1940s-50s tampico-mexico (Liga Mayor 1945-46 to 1949-50) on the name alone; the page does not link them. No founding date printed."
+  },
+  {
+    "id": "liga-deportiva-universitaria-de-cuenca",
+    "name": "LDU (Cuenca)",
+    "fullName": "Liga Deportiva Universitaria de Cuenca",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977",
+      "https://www.rsssf.org/tablese/ecua77.html"
+    ],
+    "notes": "R-921: printed 'LDU (Cuenca)' (es Wikipedia) and 'LDU de Cuenca' (RSSSF) in the Segunda etapa of the 1977 Serie A (promoted as a Serie B first-stage winner, last with 7 points, relegated). Not merged with deportivo-cuenca, club-deportivo-cuenca-juniors or ldu-quito. Founding date, ground and colours not printed. Source: the pages named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified."
   }
 ]
