@@ -916,21 +916,20 @@ public class FinancesScreenTable extends VisTable {
         }
         displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_interest"), b.getActualInterest());
         if (today != null) {
+            // ECO-16: the club borrows at its own country's series (Argentina's banks), the Bank of England's elsewhere
             com.rndmodgames.futtoboru.engine.finances.BankRate.Change now = com.rndmodgames.futtoboru.engine.finances
-                    .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.series(), today);
+                    .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.forClub(club), today);
             if (now != null) {
-                VisLabel rate = Cards.tinted(LanguageModLoader.format("finances_bank_rate_line",
-                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(now.rate()),
-                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(today))),
-                        "text.primary");
+                VisLabel rate = Cards.tinted(BudgetManager.bankRateLine(club, today), "text.primary");
                 rate.setName("finance-bank-rate");
                 com.rndmodgames.futtoboru.system.data.GameData data = gameData(); // FILLER-MARK: Bank Rate and margin
                 com.rndmodgames.futtoboru.ui.UiTooltips.tipText(rate, com.rndmodgames.futtoboru.system.data.Provenance.weakest(
-                        com.rndmodgames.futtoboru.system.data.Provenance.bankRate(data, now.day().toString()),
+                        com.rndmodgames.futtoboru.system.data.Provenance.bankRate(data,
+                                com.rndmodgames.futtoboru.engine.finances.BankRate.ownSeriesOf(club), now.day().toString()),
                         data == null ? null : data.get(com.rndmodgames.futtoboru.system.data.GameData.FINANCE_RULE,
                                 com.rndmodgames.futtoboru.engine.finances.FinanceRules.OVERDRAFT_MARGIN)));
                 d.add(rate).colspan(2).left().padTop(UiTheme.space("xxs")).row();
-                VisLabel why = Cards.prose(BudgetManager.bankRateWhy(today), "text.secondary");
+                VisLabel why = Cards.prose(BudgetManager.bankRateWhy(club, today), "text.secondary");
                 why.setName("finance-bank-why");
                 d.add(why).colspan(2).left().growX().row();
             }

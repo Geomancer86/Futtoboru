@@ -114,7 +114,9 @@ class OverdraftTests extends BaseTest {
         assertEquals(0, d("6").compareTo(BankRate.on(RATES, LocalDate.of(1890, 11, 7))), "the Baring crisis");
         assertEquals(0, d("5").compareTo(BankRate.on(RATES, LocalDate.of(1890, 12, 4))));
         assertEquals(0, d("3").compareTo(BankRate.on(RATES, LocalDate.of(1887, 6, 1))), "before the series: its first");
-        assertEquals(0, d("2").compareTo(BankRate.on(RATES, LocalDate.of(1899, 1, 1))), "after it: its last");
+        // ECO-16 re-pin: the series now runs to 1971 (1899 reads 4 per cent); after its end its last change holds
+        assertEquals(0, d("4").compareTo(BankRate.on(RATES, LocalDate.of(1899, 1, 1))), "the continued series");
+        assertEquals(0, d("5").compareTo(BankRate.on(RATES, LocalDate.of(1980, 1, 1))), "after it: its last");
         assertEquals(0, d("7").compareTo(Overdraft.annualRate(RATES, RULES, LocalDate.of(1890, 11, 20))),
                 "Bank Rate plus one point");
         assertEquals("finances_bank_why_baring", Overdraft.whyKey(RATES, LocalDate.of(1890, 11, 20)));
