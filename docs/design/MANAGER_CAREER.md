@@ -141,7 +141,7 @@ budget). The holder of `staff` makes the choice: the committee in 1888, the mana
 ## 5. AI clubs and the world settings (D31, WORLD_SETTINGS)
 
 - Every club has a `rung` on each date, from the data: a sourced club date if there is one, otherwise the country's
-  first date plus a seeded per-club delay (`fork("mgr:rung:<club>")`; placeholder: bigger clubs earlier, mean lag
+  first date plus a seeded per-club delay (`fork("mgr:rung:<club>")`; placeholder: bigger grounds earlier (FIX-STARTPOST: the ground, which the New Game card can read, not the stature), mean lag
   ~10 years, *placeholder*). Historical: sourced dates are exact; Living: they are pulled forward or back a little
   (seeded); Sandbox: free.
 - When an AI club reaches the `manager` rung, its secretary may take the title (the secretary-manager lineage) or the

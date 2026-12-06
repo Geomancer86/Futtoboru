@@ -20,7 +20,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 
 /**
  * MGR-03b (D73): a club latches the highest rung it has reached ({@link TopPost#latch}) and {@link ClubRoles#rungOf}
- * never reads lower once it is set, though a fallen stature would move its seeded date later.
+ * never reads lower once it is set, though a smaller ground would move its seeded date later.
  */
 class TopPostTests {
 
@@ -28,6 +28,10 @@ class TopPostTests {
             .parse(new GameData.ClasspathSource("gamedata").read("core/roles/ladder.json")).child));
 
     private static Club club(String id, Double stature) {
+        return club(id, stature, null);
+    }
+
+    private static Club club(String id, Double stature, Integer ground) {
         Club c = new Club(id);
         c.setId((long) id.hashCode());
         c.setDataId(id);
@@ -35,6 +39,11 @@ class TopPostTests {
         k.setDataId("england");
         c.setCountry(k);
         c.setStature(stature);
+        if (ground != null) {
+            com.rndmodgames.futtoboru.data.Stadium s = new com.rndmodgames.futtoboru.data.Stadium();
+            s.setCapacity(ground);
+            c.setStadium(s);
+        }
         return c;
     }
 
@@ -43,11 +52,11 @@ class TopPostTests {
     }
 
     @Test
-    void aLatchedClubNeverStepsBackWhenItsStatureFalls() {
+    void aLatchedClubNeverStepsBackWhenItsGroundShrinks() {
         ClubRoles r = roles();
-        Club great = club("aston-villa", 95.0);
+        Club great = club("aston-villa", 50.0, 30000);
         LocalDate reached = r.rungFrom(great, "secretary-manager");
-        Club fallen = club("aston-villa", 5.0);
+        Club fallen = club("aston-villa", 50.0, 1000);
         assertTrue(r.rungFrom(fallen, "secretary-manager").isAfter(reached),
                 "a small club of the same seed reaches the rung later: " + r.rungFrom(fallen, "secretary-manager"));
         assertEquals("secretary", r.rungOf(fallen, reached), "unlatched, the fallen club reads the lower rung");
@@ -58,7 +67,7 @@ class TopPostTests {
         assertEquals("secretary-manager", TopPost.latch(r, great, reached));
         assertEquals("secretary-manager", great.getRung());
 
-        great.setStature(5.0); // the stature falls: the dates now read later, the latch holds
+        great.getStadium().setCapacity(1000); // the ground shrinks: the dates now read later, the latch holds
         assertEquals("secretary-manager", r.rungOf(great, reached));
         assertEquals("secretary-manager", TopPost.latch(r, great, reached.plusDays(1)));
         assertEquals("secretary-manager", great.getRung(), "never steps back");
