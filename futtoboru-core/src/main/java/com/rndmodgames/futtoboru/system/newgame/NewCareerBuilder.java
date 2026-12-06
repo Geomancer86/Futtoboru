@@ -702,6 +702,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
+        WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides()); // LD-02
         DifficultyOptions.record(currentGame, choices.difficulty(), choices.customMods()); // DIFF-01: Normal leaves no mark
         RpgPicks.applyAtStart(currentGame, choices.rpgPicks()); // DIFF-04: Custom only, nothing on any other level
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)

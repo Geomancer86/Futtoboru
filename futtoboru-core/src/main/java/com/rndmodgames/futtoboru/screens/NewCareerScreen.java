@@ -53,6 +53,7 @@ import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -679,6 +680,7 @@ public class NewCareerScreen implements Screen {
         presetWhy.setName("preset-why");
         presetWhy.setWrap(true);
         shareWidth(content.add(presetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        buildLeagueDetailRow(content);
         // W-01 (D63): the world setting, fixed for the career; a preset sets it, a hand pick turns the dial to Custom
         content.add(caption("world_mode")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         WorldMode[] modes3 = WorldMode.values();
@@ -771,6 +773,35 @@ public class NewCareerScreen implements Screen {
         Label seedHint = new WrapLabel(text("newcareer_seed_hint"), skin.smallDimStyle);
         seedHint.setWrap(true);
         shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+    }
+
+    /**
+     * LD-02 (D73): the league detail of the world, read-only until LD-06 adds the dial: the preset's word and why line,
+     * then the hand changes (Detail word + stars, D46) or "No changes by hand".
+     */
+    private void buildLeagueDetailRow(Table content) {
+        content.add(caption("league_detail_label")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
+                .row();
+        VisTable row = new VisTable();
+        row.setName("league-detail-row");
+        row.defaults().left();
+        Label preset = new WrapLabel(LeagueDetailWords.presetWord(choices.leagueDetail()), skin.textStyle);
+        preset.setName("league-detail-preset");
+        row.add(preset).left().row();
+        Label why = new WrapLabel(LeagueDetailWords.presetWhy(choices.leagueDetail()), skin.smallDimStyle);
+        why.setName("league-detail-why");
+        why.setWrap(true);
+        row.add(why).growX().row();
+        Label overrides = new WrapLabel(LeagueDetailWords.overridesText(choices.leagueDetailOverrides()),
+                skin.smallDimStyle);
+        overrides.setName("league-detail-overrides");
+        overrides.setWrap(true);
+        row.add(overrides).growX().padTop(UiTheme.space("xs")).row();
+        Label hint = new WrapLabel(text("league_detail_hint"), skin.smallDimStyle);
+        hint.setName("league-detail-hint");
+        hint.setWrap(true);
+        row.add(hint).growX().padTop(UiTheme.space("xs")).row();
+        shareWidth(content.add(row), UiTheme.size("newcareer.content.w")).left().row();
     }
 
     /** SET-PRESET: a preset picked on the dial sets the rows it governs (Custom keeps them) and shows its why line */
@@ -1537,6 +1568,13 @@ public class NewCareerScreen implements Screen {
             }
             Label badge = new WrapLabel(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
             badge.setName("world-mode-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
+        // LD-02: a league detail other than the historical world (or any hand change) is badged
+        if (choices.leagueDetailNonDefault()) {
+            summaryRow("league_detail_label", LeagueDetailWords.presetWord(choices.leagueDetail()));
+            Label badge = new WrapLabel(text("newcareer_sum_badge_league_detail"), skin.smallAccentStyle);
+            badge.setName("league-detail-badge");
             summary.add(badge).colspan(2).left().row();
         }
         // DIFF-01: a level other than Normal is badged
