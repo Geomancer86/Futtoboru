@@ -508,6 +508,14 @@ History screen ("Officials of the season") and on the page of a man who is also 
   `linesman` only from the `ifab-1891-referee-linesmen` effective day (warning, read from era/events.json).
   Every count is a floor: the source transcribes Everton's matches and the FA Cup finals only.
 
+## World bodies and memberships (W65-03, D73)
+FIFA (1904) and the confederations (`conmebol`, `afc`, `uefa`, `caf`, `concacaf`, `ofc`) are `authorities.json`
+records (level 1, sourced founding day). A country row may carry `memberships`: `{body, from, until?, confidence?,
+sources, notes?}`, one per spell (the British associations: three FIFA spells). `body` is an authorities.json id; a
+spell never starts before the body's founding day, spells in one body run oldest first without overlap (a partial
+`until` covers its year or month), and they lie inside the country's own `from`/`until`. Lookup:
+`engine/era/Bodies.memberOn(country, body, day)`; nothing in gameplay reads it yet (CONT-xx will).
+
 ## Competitions v2: pyramids, format blocks, qualification (C2-01, D73)
 Schema only ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); the core files ship empty and nothing in the game
 reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key

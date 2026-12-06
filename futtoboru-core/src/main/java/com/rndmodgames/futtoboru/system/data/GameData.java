@@ -307,10 +307,16 @@ public class GameData {
                 // ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country; the currencyPerPound fields stay
                 // read for old data until ECO-04/05 move the engine (rules in CurrencyChecks)
                 "currencies", "list:country_currency",
+                // W65-03 (D73, WORLD_1965 §4.2): dated spells in FIFA and the confederations (engine/world/Bodies)
+                "memberships", "list:country_membership",
                 // W65-02: where a historical state's dates come from
                 "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
+        // W65-03: one spell of the country's association in a body (an authorities.json id; validate.py checks the
+        // link, the founding day and that spells don't overlap)
+        spec("country_membership", "body", "str!", "from", "date!", "until", "date", "confidence", "enum:confidence",
+                "sources", "strs!", "notes", "str");
         spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");
         // ECO-01: a money; a redenomination converts `ratio` old units into one of `to` on its day (same as validate.py)
         spec("currency", "id", "str!", "name", "str!", "symbol", "str!", "code", "str", "minorUnits", "int!",
