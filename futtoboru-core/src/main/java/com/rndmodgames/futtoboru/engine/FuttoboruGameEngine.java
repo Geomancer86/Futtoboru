@@ -1175,6 +1175,9 @@ public class FuttoboruGameEngine {
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
         step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
                 newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // TRF-17: the weeks after the maximum wage is abolished (Jan 1961), men ask for new terms (AI clubs by their means)
+        step("wage.rush", () -> com.rndmodgames.futtoboru.engine.contracts.WageRush.daily(gameInstance.getCurrentGame(),
+                newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));

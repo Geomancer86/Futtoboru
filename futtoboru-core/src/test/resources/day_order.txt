@@ -74,6 +74,7 @@ constitution
 drink.rumours
 fa-commission
 unrest
+wage.rush
 supporters.petitions
 messages.deliver
 messages.paper
