@@ -9,6 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ER65-01 (D72/D73, ERA_RULES_1946_1966): scoped era reads (country + competition family), MatchInjuries scoped | WORKSTATION | `ws/ER65-01` | 2026-12-06 |
+| TRF-01 (D73, TRANSFERS_ABROAD): 1961 maximum wage abolished + 1946-58 steps as placeholders | WORKSTATION | `ws/TRF-01` | 2026-12-06 |
+| C2-01 (D73, COMPETITIONS_V2): pyramids/format/qualification schema + loader + validator, no behaviour | WORKSTATION | `ws/C2-01` | 2026-12-06 |
+| LD-01 (D73, LEAGUE_DETAIL): Detail vocabulary + presets.json + validator | WORKSTATION | `ws/LD-01` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | SCOT-PLAY-1 (WS ready, after PACK-89): playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | BOOK3PRO | `b3/SCOT-PLAY-1` | 2026-12-06 |
@@ -21,6 +25,17 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|---|
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
+**1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
+| Card | What | Model | Needs / source |
+|---|---|---|---|
+| W65-01 | countries v2 schema (from/until/successors/nameHistory/calendar) | Sonnet | WORLD_1965 |
+| W65-05 | foreign/leagues.json manifest, Argentina migrated byte-identical | Sonnet | WORLD_1965 |
+| ECO-01 | currencies.json + loader + dated currencies on countries | Sonnet | ECONOMY_1965 |
+| C2-02 | competitions parity harness 1888-1900, 1919-26 (slow tier) | Sonnet | COMPETITIONS_V2 |
+| W65-03 | FIFA + confederations as bodies | Sonnet | WORLD_1965 |
+| TRF-02, TRF-04 | market params by country/league; multi-season engagements | Sonnet | TRANSFERS_ABROAD |
+| RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
+
 **Fix first (red):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
