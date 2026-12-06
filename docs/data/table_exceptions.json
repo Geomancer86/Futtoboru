@@ -6281,5 +6281,17 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "guarani-campinas"
+    ],
+    "reason": "R-917: the printed second-stage table gives Guarani 13 points = 12 earned + 1 bonus point (printed); the staged table sums the printed stage tables, so its points are one above 2W+D from the rows.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1976.htm"
+    ]
   }
 ]
