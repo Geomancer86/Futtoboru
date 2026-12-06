@@ -656,7 +656,9 @@ SPECS = {
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
-    "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+    # ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's year and money (absent = 1888 pounds); ratios carry neither
+    "finance_rule": {"id": ("str", True), "value": ("num", True), "baseYear": ("int", False),
+                     "currency": ("ref:currency", False), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),

@@ -112,9 +112,12 @@ public class ExpenseCalculator {
         // little: no paid trainer or groundsman) and takes its members' subscriptions (economy.json)
         ClubEconomy economy = ClubEconomies.of(game != null ? game.getCurrentGame() : null, club,
                 gameDate.toLocalDate());
-        // CRAM-INFLATION: running costs drift with the season's price level (1.0 unless the world has inflation)
+        // CRAM-INFLATION, ECO-08: running costs are figures of their base year (rules.json `baseYear`/`currency`, 1888
+        // pounds by default), carried to the season's price level by the index ratio (1.0 in 1888-89 or without a mode)
+        FinanceRules.Base costBase = FinanceRules.base(FinanceRules.ADMIN_MIN);
         BigDecimal level = com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
-                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate());
+                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate(), costBase.baseYear(),
+                costBase.currency());
         BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(level);
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
@@ -170,10 +173,13 @@ public class ExpenseCalculator {
         expenses.setSubscriptions(economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
+        // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it
+        // drifts from the career start only (a 1965 start's wages do not take the jump from the 1888 base year)
         expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
                 calculatePlayerWages(club, gameDate).add(com.rndmodgames.futtoboru.engine.recruitment.Loans
                         .wageAdjustment(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())),
-                level)); // CRAM-POLISH: wages follow the price level; TRF-07: a loan's wage share
+                com.rndmodgames.futtoboru.system.newgame.Inflation.drift(
+                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate()))); // TRF-07: a loan's wage share
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match

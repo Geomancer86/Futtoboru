@@ -56,15 +56,15 @@ class PriceLineTest {
     @Test
     void historicalRisesALittle() {
         String line = PriceLine.seasonEnd(game(Inflation.HISTORICAL), SEASON_END, text());
-        assertEquals("Prices have risen a little this year: what cost £100 in 1888 will cost £102 next season, and "
-                + "wages, rent and the gate follow.", line);
+        assertEquals("Prices have risen a little this year: what cost £100 in 1888 will cost £100 5s next season, and "
+                + "wages and rent follow.", line);
     }
 
     @Test
     void reducedRisesAVeryLittle() {
         String line = PriceLine.seasonEnd(game(Inflation.REDUCED), SEASON_END, text());
         assertTrue(line.startsWith("Prices have risen a very little this year"), line);
-        assertTrue(line.contains("will cost £101 next season"), line);
+        assertTrue(line.contains("will cost £100 2s 5d next season"), line);
     }
 
     @Test
@@ -78,15 +78,15 @@ class PriceLineTest {
 
     @Test
     void theSecondSeasonCompoundsTheSameDrift() {
-        // the end of 1889-90: two seasons of 2% on the start level, the same factor the costs use
+        // the end of 1889-90: the UK index from 1888 (100) to 1890 (100.5), the drift the costs use
         String line = PriceLine.seasonEnd(game(Inflation.HISTORICAL), LocalDate.of(1890, 4, 19), text());
-        assertTrue(line.contains("will cost £104 0s 10d next season"), line);
+        assertTrue(line.contains("will cost £100 10s next season"), line);
     }
 
     @Test
     void theFinancesLineReadsTodaysLevelSinceTheStart() {
         LocalDate secondSeason = LocalDate.of(1889, 10, 5);
-        assertEquals("Prices since 1888: what cost £100 then costs £102 now.",
+        assertEquals("Prices since 1888: what cost £100 then costs £100 5s now.",
                 PriceLine.since(game(Inflation.HISTORICAL), secondSeason, text()));
         assertEquals("Prices since 1888: what cost £100 then costs £100 now.",
                 PriceLine.since(game(Inflation.HISTORICAL), LocalDate.of(1888, 10, 6), text()),
