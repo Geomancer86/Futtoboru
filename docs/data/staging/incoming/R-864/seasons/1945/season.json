@@ -1,0 +1,116 @@
+{
+  "id": "1945",
+  "name": "1945 Season",
+  "description": "Staged pack for the 1945 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1945-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru45.html",
+    "https://www.rsssf.org/tablesa/arg45.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru45.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru45.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru45.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg45.html",
+          "notes": "First match printed 1945-04-22. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg45.html",
+          "notes": "Last match printed within 1945: 1945-12-02. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg45.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1945",
+      "competition": "uruguayan-primera-division",
+      "name": "1945 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "rampla-juniors-montevideo",
+        "liverpool-montevideo",
+        "sportivo-miramar-montevideo",
+        "montevideo-wanderers-uruguay",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru45.html"
+      ],
+      "notes": "R-864: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Sud America relegated. Table equals the rows for every club. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1945",
+      "competition": "argentine-primera-division",
+      "name": "1945 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "club-atletico-huracan",
+        "estudiantes-la-plata",
+        "platense",
+        "newells-old-boys",
+        "velez-sarsfield",
+        "racing-club-avellaneda",
+        "club-atletico-atlanta",
+        "rosario-central",
+        "club-atletico-lanus",
+        "ferro-carril-oeste",
+        "chacarita-juniors",
+        "gimnasia-y-esgrima-la-plata"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg45.html"
+      ],
+      "notes": "R-864: 240 rows, champions River Plate, 16 clubs, 30 rounds; Gimnasia y Esgrima relegated. Three matches were suspended and continued later (final scores kept, see row notes). Table (arghist) equals the rows for every club."
+    }
+  ]
+}

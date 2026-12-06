@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1941",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "sud-america-montevideo",
+      "liverpool-montevideo"
+    ],
+    "reason": "Round 18 prints \"Sud America 1-0 Sud America\" (re-read verbatim: the same name on both sides), so that match has no row. Without it Sud America has 19 played, 6 W, 31 GF and Liverpool 19 played, 8 L, 41 GA against the printed 20/7/32 and 20/9/42; adding a 1-0 win of Sud America over Liverpool would make every column equal. The opponent is not printed, so no row is credited; table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru41.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1943",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "racing-club-montevideo",
+      "rampla-juniors-montevideo"
+    ],
+    "reason": "Round 13 prints Racing twice: \"Racing 6-2 Montevideo Wanderers\" and \"Nacional 2-1 Racing\" (re-read verbatim), and Rampla Juniors not at all. Both rows are kept as printed. With them Racing has 19 played, 10 L, 29 GF, 48 GA and Rampla 17 played, 9 L, 27 GF, 28 GA against the printed played/L/GF/GA of 18/9/28/46 (Racing) and 18/10/28/30 (Rampla); reading the second row as Nacional 2-1 Rampla Juniors makes every column of both clubs equal (Nacional unchanged). Row and table kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru43.html"
+    ]
+  }
+]

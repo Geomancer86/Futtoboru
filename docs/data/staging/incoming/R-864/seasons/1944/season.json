@@ -1,0 +1,116 @@
+{
+  "id": "1944",
+  "name": "1944 Season",
+  "description": "Staged pack for the 1944 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1944-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru44.html",
+    "https://www.rsssf.org/tablesa/arg44.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru44.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru44.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru44.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg44.html",
+          "notes": "First match printed 1944-04-16. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg44.html",
+          "notes": "Last match printed within 1944: 1944-11-26. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg44.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1944",
+      "competition": "uruguayan-primera-division",
+      "name": "1944 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "central-football-club-montevideo",
+        "sud-america-montevideo",
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "sportivo-miramar-montevideo",
+        "racing-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru44.html"
+      ],
+      "notes": "R-864: 10 clubs, 18 rounds, 90 matches, undated; Penarol and Nacional level on 27, Penarol won the playoff (0-0 aet on 10 Dec, 3-2 on 17 Dec 1944, _playoff file); Racing relegated. Table equals the rows for every club. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1944",
+      "competition": "argentine-primera-division",
+      "name": "1944 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "boca-juniors",
+        "river-plate-buenos-aires",
+        "estudiantes-la-plata",
+        "san-lorenzo-de-almagro",
+        "club-atletico-independiente",
+        "racing-club-avellaneda",
+        "club-atletico-huracan",
+        "club-atletico-atlanta",
+        "newells-old-boys",
+        "velez-sarsfield",
+        "rosario-central",
+        "platense",
+        "ferro-carril-oeste",
+        "club-atletico-lanus",
+        "chacarita-juniors",
+        "banfield-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg44.html"
+      ],
+      "notes": "R-864: 240 rows, champions Boca Juniors, 16 clubs, 30 rounds; Banfield relegated. Table (arghist) equals the rows for every club."
+    }
+  ]
+}
