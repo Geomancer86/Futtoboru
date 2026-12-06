@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "deportivo-cali",
+      "santa-fe",
+      "deportes-caldas-manizales",
+      "independiente-medellin",
+      "universidad-nacional-bogota",
+      "atletico-municipal-medellin",
+      "boca-juniors-de-cali",
+      "once-deportivo-de-manizales",
+      "america-de-cali",
+      "deportivo-barranquilla",
+      "deportivo-pereira"
+    ],
+    "reason": "The printed table and the 182 staged rows differ for 12 clubs (Bucaramanga and Huracan agree). Millonarios gf 99 v 98, Deportivo Cali gf 89 v 83 and ga 41 v 40, Santa Fe gf 102 v 101, Deportes Caldas gf 69 v 68, Independiente Medellin gf 58 v 57, Universidad Nacional gf 46 v 45 and ga 42 v 40, Atletico Municipal gf 40 v 39, Once Deportivo gf 40 v 39, Pereira gf 44 v 43, Barranquilla ga 49 v 40; Boca Juniors de Cali 9 W 12 L v rows 8 W 13 L (gf 45 v 41) and America de Cali 7 W 15 L v rows 8 W 14 L (gf 53 v 52, ga 67 v 60). The page footnote says the table counts the goals actually scored in the games Barranquilla did not play (walkovers, staged without goals) and an award to Millonarios after a protest; the printed (x:y) awards give no goals. Rows read twice (Boca Juniors, America, Barranquilla games re-read once); kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "boca-juniors-de-cali",
+      "cucuta-deportivo",
+      "santa-fe",
+      "junior-barranquilla",
+      "america-de-cali",
+      "sporting-colombia",
+      "universidad-nacional-bogota",
+      "deportivo-pereira",
+      "huracan-medellin",
+      "atletico-municipal-medellin"
+    ],
+    "reason": "The printed table and the 240 staged rows differ for 11 clubs (Deportes Caldas, Millonarios, Deportivo Cali, Bucaramanga and Once Deportivo agree). The page's own notes explain two cases only: Junior v Universidad Nacional (played 2-2, awarded 0-1 to Universidad Nacional, staged without goals) and an Independiente Medellin v Atletico Municipal walkover in the results matrix that the round lists do not carry (they print 1-1 and 1-2). Largest gaps: Deportivo Pereira table 7 W 9 D 14 L, 62-79 v rows 5 W 9 D 16 L, 55-80; Boca Juniors de Cali table 12 W 9 D, 79-60 v rows 11 W 10 D, 73-60; Atletico Municipal table 6 W 4 D, 55-79 v rows 4 W 6 D, 52-79; Junior table 12 W 7 D 11 L, 52-57 v rows 13 W 8 D 9 L, 53-50 (the award not counted in the rows); Santa Fe table ga 59 v rows 55. Rows kept as the round lists print them, table as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "guayaquil-amateur-championship",
+    "clubs": [
+      "barcelona-guayaquil-amateur",
+      "emelec",
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "The printed table and the 30 rows disagree for three clubs: Barcelona table 7 W 0 D 3 L, 37-22, 14 points v rows 6 W 1 D 3 L, 35-23; Emelec table 6 W 1 D 3 L, 41-29, 13 points v rows 6 W 2 D 2 L, 40-27; Panama table 4 W 4 D 2 L, 24-21, 12 points v rows 4 W 2 D 4 L, 24-22 (Norte America, Huancavilca and LDU agree). The table GF column sums to 174 and GA to 171, the rows to 171 goals each way (infobox 173). Rows read once and the table once; kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "guayaquil-amateur-championship",
+    "clubs": [
+      "emelec",
+      "norteamerica-guayaquil",
+      "9-de-octubre-guayaquil",
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "The printed table and the 30 rows disagree for four clubs: Emelec table 5 W 3 D 2 L, 27-19 v rows 4 W 4 D 2 L, 26-19; Norte America table 4 W 4 D 2 L, 35-25 v rows 3 W 4 D 3 L, 35-28; 9 de Octubre table 5 W 0 D 5 L, 25-25 v rows 5 W 1 D 4 L, 25-23; Panama table 4 W 1 D 5 L, 27-33 v rows 4 W 2 D 4 L, 27-23 (Barcelona and Huancavilca agree). The table GF column sums to 166 and GA to 174 against 165 goals in the rows and in the infobox. Kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950"
+    ]
+  }
+]
