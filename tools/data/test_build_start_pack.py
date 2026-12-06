@@ -82,12 +82,12 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
 
 
 def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_history():
-    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1896-97..1897-98 as history (1894-95 and 1895-96 are follow-on packs since PACK-94/95)
+    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1897-98 as history (1894-95..1896-97 are follow-on packs since PACK-94/95/96)
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1898-99"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1898-99"]
-    assert manifest["seasons"] == ["1896-97", "1897-98", "1898-99"]
+    assert manifest["seasons"] == ["1897-98", "1898-99"]
     rec = json.loads((pack / "seasons/1898-99/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 18 and sizes["football-league-second"] == 18

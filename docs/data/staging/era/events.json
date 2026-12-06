@@ -7468,7 +7468,7 @@
   },
   {
     "id": "press-1897-fa-cup-final-villa-everton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1897-04-10",
     "effective": "1897-04-10",
@@ -9741,7 +9741,7 @@
   },
   {
     "id": "ifab-1896-penalty-forward-and-charging-from-behind",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1896-06-01",
     "effective": "1896-09-01",
@@ -9760,7 +9760,7 @@
   },
   {
     "id": "ifab-1896-no-goal-direct-from-free-kick",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1896-06-01",
     "effective": "1896-09-01",

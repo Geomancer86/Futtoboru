@@ -1,0 +1,133 @@
+[
+  {
+    "id": "dartford",
+    "name": "Dartford",
+    "fullName": "Dartford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Dartford_F.C."
+    ],
+    "notes": "R-63: table-only record. Elected from the Kent League to Division Two for 1896-97 and champions with 83 goals; lost the test match 0-2 to Wolverton LNWR; left to the Kent League after 1897-98 and returned in 1899-1900 (seventh). | R-584: 1927-28 page links Dartford F.C. (Dartford, Kent): formed 1888 by members of the Dartford Working Men's Club; withdrew from the Southern League in 1992 and the limited company continued the club. Kept.",
+    "founded": 1888
+  },
+  {
+    "id": "first-coldstream-guards",
+    "name": "1st Coldstream Guards",
+    "fullName": "1st Battalion Coldstream Guards",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Army side elected to Division Two for 1896-97 (bottom of 13); left after the season."
+  },
+  {
+    "id": "freemantle",
+    "name": "Freemantle",
+    "fullName": "Freemantle F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Southampton club elected to Division Two for 1896-97 (third); beat Northfleet 3-0 in the test match, then withdrew. Played in Division Two South-West 1898-99 (third of six)."
+  },
+  {
+    "id": "glossop-north-end",
+    "name": "Glossop North End",
+    "fullName": "Glossop North End Association Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glossop_North_End_A.F.C.",
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "notes": "R-65 minimal record: elected to the Football League Second Division in 1898 for 1898-99 with the help of chairman and benefactor Samuel Hill-Wood; played at North Road from 1898 (first League match 3 Sep 1898, 4-1 v Blackburn Rovers). Founding year and earlier league not read this batch."
+  },
+  {
+    "id": "gravesend-united",
+    "name": "Gravesend United",
+    "fullName": "Gravesend United F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (fifth); stayed to 1900-01 (13th) then dropped to the Kent League."
+  },
+  {
+    "id": "northfleet",
+    "name": "Northfleet",
+    "fullName": "Northfleet F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Northfleet_United_F.C."
+    ],
+    "notes": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (ninth, saved from the drop when Freemantle withdrew); 11th in 1897-98, lost the test mini-league and left the league after the season. | R-578: The 1925-26 FA Cup page prints Northfleet United (link Northfleet_United_F.C.); the article prints the establishment in 1903 of Northfleet United F.C. (its infobox gives 1890 for the wider lineage), merged in 1946 with Gravesend United as Gravesend & Northfleet; proper rounds of the FA Cup seven straight seasons 1925-26 to 1931-32. Kept as the 1903 club. | R-584: Merged: staged northfleet-united (R-577 placeholder) is the same club by page (every season page links Northfleet United to Northfleet United F.C., the article R-578 tied to this id: established 1903); its CSV rows (1926-27, 1927-28, 1930-31, 1931-32) repointed here and the record deleted. Printed names Northfleet and Northfleet United both appear on the pages.",
+    "founded": 1903
+  },
+  {
+    "id": "retb-chatham",
+    "name": "RETB Chatham",
+    "fullName": "Royal Engineers Training Battalion, Chatham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Army side elected from the Kent League to Division Two for 1896-97 (runners-up, lost the test match 1-2 to Sheppey United); bottom of Division Two in 1897-98 and left for the Kent League."
+  },
+  {
+    "id": "southall",
+    "name": "Southall",
+    "fullName": "Southall F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southall_F.C."
+    ],
+    "notes": "R-63: table-only record. Elected to Division Two for 1896-97; seventh that year, sixth in 1898-99, tenth in 1899-1900, ninth in 1900-01. | R-578: Southall (London Borough of Ealing); founded 1871 per the article; reached the first round proper in 1925-26 (one of five first-round appearances listed).",
+    "founded": 1871
+  },
+  {
+    "id": "warmley",
+    "name": "Warmley",
+    "fullName": "Warmley F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Bristol-area club in Division Two 1896-97; second in 1897-98 with a 108-15 goal record and promoted; resigned from Division One in 1898-99 after 17 matches (record expunged)."
+  },
+  {
+    "id": "west-herts",
+    "name": "West Herts",
+    "fullName": "West Herts F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Watford_F.C."
+    ],
+    "notes": "R-63: table-only record. Elected to Division Two for 1896-97 (tenth); third in 1897-98. | R-439: same club as `watford-rovers`: the staged Watford F.C. page says Watford Rovers became the football section of the West Hertfordshire Club and Ground in 1891 and took the name West Herts in 1893, so the West Herts of the 1893-97 FA Cup and the 1896-98 Southern League is Watford Rovers under its 1893 name. Kept as its own id (table and cup rows reference it), not deleted; use `watford-rovers` as the club of record."
+  },
+  {
+    "id": "wycombe-wanderers",
+    "name": "Wycombe Wanderers",
+    "fullName": "Wycombe Wanderers F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Wycombe_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-63: table-only record. Elected to Division Two for 1896-97 (fifth); in Division Two until at least 1900-01 (eighth). | R-587: 1932-33 page prints Wycombe Wanderers and links Wycombe Wanderers F.C.; the 1896-97 Southern League page links the same article, which prints Southern League Division Two 1896-1908, no name change, Amateur Cup winners April 1931, first round proper first reached November 1932 (lost to Gillingham in a replay) and no dissolution. Staged wycombe-wanderers-1932 (R-583) merged here and deleted. Founded 1887 (Steam Engine pub, High Wycombe, furniture workers).",
+    "founded": 1887
+  }
+]
