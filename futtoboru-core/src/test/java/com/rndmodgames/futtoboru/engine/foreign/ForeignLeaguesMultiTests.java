@@ -44,7 +44,7 @@ class ForeignLeaguesMultiTests {
     void eachLeagueHasItsOwnSeasonsAndNames() {
         assertEquals(List.of(ForeignLeagues.ARGENTINA, DUMMY), ForeignLeagues.leagues());
         assertEquals(1900, ForeignLeagues.lastRealYear(DUMMY));
-        assertEquals(1950, ForeignLeagues.lastRealYear(ForeignLeagues.ARGENTINA));
+        assertEquals(1966, ForeignLeagues.lastRealYear(ForeignLeagues.ARGENTINA));
         Season d = ForeignLeagues.season(DUMMY, SEED, 1900);
         assertFalse(d.generated());
         assertEquals("dummy-a", d.champion());
@@ -57,11 +57,11 @@ class ForeignLeaguesMultiTests {
 
     @Test
     void generatedSeasonsAreKeyedAndForkedByLeague() {
-        assertEquals("foreign:argentine-primera-division:1951", ForeignLeagues.forkName(ForeignLeagues.ARGENTINA, 1951),
+        assertEquals("foreign:argentine-primera-division:1967", ForeignLeagues.forkName(ForeignLeagues.ARGENTINA, 1967),
                 "Argentina's fork name never changes");
         assertEquals("foreign:dummy-primera:1901", ForeignLeagues.forkName(DUMMY, 1901));
         Season d = ForeignLeagues.season(DUMMY, SEED, 1901);
-        Season a = ForeignLeagues.season(ForeignLeagues.ARGENTINA, SEED, 1951);
+        Season a = ForeignLeagues.season(ForeignLeagues.ARGENTINA, SEED, 1967);
         assertTrue(d.generated() && a.generated());
         assertEquals(List.of("dummy-a", "dummy-d", "dummy-c", "dummy-b"), d.clubs(), "members of its own season before");
         assertFalse(a.clubs().contains("dummy-a"));
@@ -69,7 +69,7 @@ class ForeignLeaguesMultiTests {
         // the same seed and year in two leagues are two seasons; Argentina's is the one its old overload returns
         Season a1901 = ForeignLeagues.season(ForeignLeagues.ARGENTINA, SEED, 1901);
         assertNotEquals(a1901, d);
-        assertEquals(a, ForeignLeagues.season(SEED, 1951));
+        assertEquals(a, ForeignLeagues.season(SEED, 1967));
         assertEquals(d.results(), ForeignLeagues.season(DUMMY, SEED, 1901).results(), "seeded");
     }
 

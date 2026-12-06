@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1967,1,el-nacional-quito,18,12,2,4,34,17,26,champions (1st title); Copa Libertadores 1968,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,2,emelec,18,9,6,3,26,16,24,runners-up; Copa Libertadores 1968,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,3,barcelona-sc,18,7,5,6,21,21,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,4,america-de-quito,18,8,3,7,19,19,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,5,ldu-quito,18,8,2,8,29,23,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,6,politecnico-ecuador,18,5,6,7,20,24,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,7,macara,18,5,6,7,19,25,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,8,patria-guayaquil,18,4,7,7,16,20,15,lost the relegation playoff,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,9,manta-sport-club,18,5,5,8,22,28,15,"relegation playoff v Patria, won 2-1",SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967
+1967,10,espanol-guayaquil,18,4,4,10,15,28,12,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967

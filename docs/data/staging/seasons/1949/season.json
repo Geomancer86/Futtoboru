@@ -10,7 +10,14 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -88,6 +95,181 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1949, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile49.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile49.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile49.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949",
+          "notes": "First round dated 1 May 1949 (the page text says the start was 25 April); weekday is the calendar day of that date."
+        },
+        "closes": {
+          "onOrBefore": "12-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949",
+          "notes": "Title decider second leg 4 December 1949; weekday is the calendar day of that date."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+        ],
+        "notes": "No midweek day or no-match day printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-26",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949",
+          "notes": "First match 26 August 1949 per the infobox; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949",
+          "notes": "Last date 18 December 1949 per the infobox; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -176,7 +358,7 @@
         "sport-club-corinthians-paulista",
         "portuguesa-santista-santos",
         "xv-de-novembro-piracicaba",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "juventus-sao-paulo",
         "sao-paulo-railway-fc-sao-paulo",
         "comercial-fc-sao-paulo"
@@ -184,7 +366,141 @@
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
       ],
-      "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated."
+      "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1949",
+      "competition": "chilean-primera-division",
+      "name": "1949 Primera Division (Chile)",
+      "participants": [
+        "universidad-catolica",
+        "santiago-wanderers",
+        "audax-italiano",
+        "santiago-morning",
+        "union-espanola",
+        "universidad-de-chile",
+        "everton-vina-del-mar",
+        "magallanes",
+        "colo-colo",
+        "green-cross-santiago",
+        "iberia-santiago",
+        "badminton-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile49.html"
+      ],
+      "notes": "R-872: 12 clubs, 22 rounds, 132 matches staged, no dates. Universidad Catolica champions; table equals the rows for every club."
+    },
+    {
+      "id": "peruvian-primera-division-1949",
+      "competition": "peruvian-primera-division",
+      "name": "1949 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "alianza-lima",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "centro-iqueno-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949"
+      ],
+      "notes": "R-872: 8 clubs, 84 matches from two matrices; Sucre GF 47 and Sporting Tabaco GA 29 differ from the rows (49 and 31): exception filed. Points 2-1-0 as printed. Universitario champions."
+    },
+    {
+      "id": "colombian-primera-division-1949",
+      "competition": "colombian-primera-division",
+      "name": "1949 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "deportivo-cali",
+        "santa-fe",
+        "deportes-caldas-manizales",
+        "independiente-medellin",
+        "universidad-nacional-bogota",
+        "atletico-municipal-medellin",
+        "boca-juniors-de-cali",
+        "once-deportivo-de-manizales",
+        "america-de-cali",
+        "atletico-bucaramanga",
+        "huracan-medellin",
+        "deportivo-barranquilla",
+        "deportivo-pereira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+      ],
+      "notes": "R-876: 14 clubs, double round-robin of 26 rounds, 182 league rows, first round 1 May 1949 (the text says 25 April; round 1 is dated 1 May), then a two-leg title decider because Millonarios and Deportivo Cali finished level on 44 points: Cali 0-1 Millonarios (20 Nov) and Millonarios 3-2 Cali (4 Dec), Millonarios champions on aggregate 4-2 (first title). Dates are staged only where the page prints one for the match or the round; rounds 14-26 and rounds printed with a range are undated. Deportivo Barranquilla withdrew: six of its late matches are printed (0:1)/(1:0) awards, staged without goals (no side credited beyond the printed award), and Millonarios v America de Cali (round 22) is an award after a protest over an ineligible line-up. The table counts the goals actually scored in the awarded games (page footnote), so 12 clubs disagree with the rows (exception filed). The page prints 'Huracan' only (in the 1950 page 'Huracan de Medellin'): staged as huracan-medellin. Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1949",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1949 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "norteamerica-guayaquil",
+        "barcelona-guayaquil-amateur",
+        "emelec",
+        "panama-guayaquil-amateur",
+        "huancavilca-guayaquil",
+        "ldu-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-876: six clubs, home-and-away, 10 rounds of 3 matches, 26 August to 18 December 1949 (infobox, no match dates printed); Norte America champions (3rd title), Barcelona runners-up, LDU (Guayaquil) relegated to Serie B. LDU is printed \"LDU (G)\" in the rows and \"LDU\" in the table, staged as ldu-guayaquil. 30 rows; the table goals-for column sums to 174 and goals-against to 171 against 171 goals in the rows (infobox 173): clubs disagree, exception filed. Points 2-1-0 as printed."
+    },
+    {
+      "id": "la-paz-football-association-championship-1949",
+      "competition": "la-paz-football-association-championship",
+      "name": "1949 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "litoral-la-paz",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-876: champion Litoral, runner-up Bolivar (RSSSF boldeptchamp and es Wikipedia list \"Competiciones oficiales del futbol paceno\", which agree). No year page found; no table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1949",
+      "competition": "venezuelan-primera-division",
+      "name": "1949 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "dos-caminos-sport-club-caracas",
+        "universidad-central-de-venezuela-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-876: champion Dos Caminos, runner-up Universidad Central (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1949 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1949",
+      "competition": "paraguayan-primera-division",
+      "name": "1949 Paraguayan Primera Division",
+      "participants": [
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "cerro-porteno",
+        "presidente-hayes-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "asuncion-fbc"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 11 clubs, points-only (20 played each). Guarani first on 27; Asuncion FBC last on 7 and printed \"Relegated\". No results staged."
     }
   ]
 }

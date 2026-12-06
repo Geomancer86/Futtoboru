@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1963-12-19,atletico-tembetary-paraguay,sportivo-luqueno,4,4,,"SRC:https://www.rsssf.org/tablesp/para63.html;playoff against 11th place, first leg; printed date [Dec 19]; year not printed (derived from the season); at Olimpia"
+1963-12-23,sportivo-luqueno,atletico-tembetary-paraguay,2,2,,"SRC:https://www.rsssf.org/tablesp/para63.html;playoff against 11th place, second leg; printed date [Dec 23]; year not printed (derived from the season); at Olimpia"
+1964-01-12,sportivo-luqueno,atletico-tembetary-paraguay,3,1,,"SRC:https://www.rsssf.org/tablesp/para63.html;playoff against 11th place, deciding match; printed date [Jan 12, 1964]; at Olimpia"

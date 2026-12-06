@@ -1,0 +1,37 @@
+# R-913: Rio de Janeiro and Sao Paulo state leagues 1975, Chile 1976 (continues R-910)
+
+Sources: RSSSF Brasil `tablesr/rj1975.htm`, `tablessz/sp1975.htm`, pt Wikipedia `Campeonato_Paulista_de_Futebol_de_1975` (cross-check: tables, final classification, club links); RSSSF `tablesc/chile76.html`. Pages were read through the fetch tool's summary (a small model) in blocks of 45 to 60 matches (Brazil) or 6 rounds (Chile); rows were checked by script against every printed table. Each club that differed was re-read verbatim once. No row was changed to fit a table. Competitions `campeonato-carioca-lfrj` (`_rio-lfrj`), `campeonato-paulista-lpf-pro` (`_sao-paulo-lpf`), `chilean-primera-division` (`_chile-pro`); the national Campeonato Brasileiro, the Chile Second Division and Copa Chile are not staged. pt Wikipedia was NOT read for Rio 1975 or Chile 1976 (SP: tables and final only; the last 15 000 characters of the page were not read). No Wikidata.
+
+| League, season | Clubs | Rows (+ playoff) | Clean before / after re-read | Exceptions (clubs) |
+|---|---|---|---|---|
+| Rio 1975 | 12 | 166 | 12/12 -> 12/12 | 0 |
+| SP 1975 | 19 | 276 (+2 finals) | 10/19 -> 10/19 | 1 entry (9 clubs) |
+| Chile 1976 | 18 | 306 (+15 play-offs) | 14/18 -> 14/18 | 1 entry (4 clubs) |
+
+## Rio 1975 (dates print without a year: 1975)
+- Stages: 1st turno (Taca Guanabara, 12 clubs, 20 Feb to 21 Apr), 2nd turno (Taca Augusto Pereira da Motta, 66, 1 May to 18 Jun), 3rd turno (Taca Danilo Leal Carneiro, top 8, 28, 5 Jul to 3 Aug), tie-break matches Fluminense 1-0 America (27 Apr, 1st turno) and Vasco 1-0 Flamengo (7 Aug, 3rd turno), Final Phase (Fluminense 4-1 Vasco 10 Aug, Vasco 2-0 Botafogo 14 Aug, Botafogo 1-0 Fluminense 17 Aug, Maracana, 100.703 paying printed; Fluminense champions on goal difference). Botafogo 2-0 Fluminense 15 Jun (Maracana, 55.978) decided the 2nd turno.
+- The page prints 20/Feb Vasco 3-1 Bangu with an Obs (the Federacao Carioca technical department challenged the match report because Jair Pereira of Vasco lacked legal qualifications to play) and later 21/Apr "Vasco 0-WO Bangu [rmatch; awarded 1-0]". The 1st turno table counts the replay as a 1-0 win for Vasco and not the 20/Feb score (Vasco 24-11, Bangu 9-12). Staged: 20/Feb with its printed score and "not counted in the printed table" in the note; 21/Apr without goals (award), printed line in the note, and in the staged table counted as 1-0.
+- The printed final classification (PP final phase, TPG, games) counts every stage and both tie-break matches (games and TPG equal the rows for all 12), so all 166 rows are in the results file with the stage in each note. The page prints no W/D/L/GF/GA for it: those are sums of the rows; the points are the printed TPG. Fluminense 46, Botafogo 47, Vasco 48 (printed order: the three Final Phase clubs first, by Final Phase result); Olaria and Campo Grande level on 10 (printed order). All three turno tables and the Final Phase table equal the rows.
+- The page prints "Vasco 0-WO" only once; no other match without a score. Club ids as in R-910.
+
+## Sao Paulo 1975
+- 19 clubs; 1st turno single round robin (171, 1 Mar to 25 May), 2nd turno 1st phase (group A, 10 clubs, against group B, 9 clubs only: 90, 28 May to 20 Jul; dates print "Mai"), 2nd phase (Santos, Portuguesa, Sao Paulo, America, Corinthians, Palmeiras; 15, 26 Jul to 10 Aug). The 06/Jul Saad 1-2 Palmeiras line is printed with "[match played in Sao Paulo]" and before a 05/Jul line (as printed, noted). The goal columns of the printed tables are headed "GA GF" but work only as GF then GA.
+- Nine clubs differ from a printed stage-table line (Portuguesa, Marilia, Ponte Preta, America, XV de Piracicaba, Comercial, Botafogo, Juventus, Sao Bento): one exception entry, details in it. Their lines were re-read verbatim once and equal the staged rows. pt Wikipedia prints the same stage tables (Botafogo as W0 D2 L7, 6-19). Ten clubs equal all tables.
+- RSSSF prints an OVERALL CLASSIFICATION (points only) that is not the sum of its tables (Santos 44 against 36); not used. The pt Wikipedia final classification (which counts the finals) also prints a combined table; the staged table is the sum of the rows of the three printed stage tables (finals excluded, so Sao Paulo 57 and Portuguesa 45 against 59 and 47 there), in the printed order of the pt Wikipedia classification.
+- Finals (playoff file, RSSSF first-listed club as home): Sao Paulo 1-0 Portuguesa (14 Aug), Portuguesa 1-0 Sao Paulo (17 Aug; printed "extra-time: 0-0; penalty shoots: 0-3": Sao Paulo won the shoot-out 3-0). pt Wikipedia prints the home order reversed (Morumbi). Sao Paulo champions.
+- Ids: all existing from R-910 or earlier (Ferroviaria = `associacao-ferroviaria-de-esportes`, Marilia = `marilia-atletico-clube`, Portuguesa Santista = `portuguesa-santista-santos`, XV = `xv-de-novembro-piracicaba`, Paulista = `paulista-futebol-clube` because the pt Wikipedia table links "Paulista Futebol Clube"). Comercial = `comercial-futebol-clube-ribeirao-preto` (the pt Wikipedia final classification links Ribeirao Preto; its first table links "Comercial Futebol Clube (Sao Paulo)": the page is inconsistent, RSSSF prints no city). The page prints "Saad" only; `saad-sao-paulo-lpf` as in R-910. RSSSF notes Saad, invited in 1974 and 1975, was returned to the 2nd level.
+
+## Chile 1976 (no dates, round in each row note, 2-1-0, no bonus points printed)
+- 34 rounds of 9, 306 rows; each ordered pair once, each round 18 distinct clubs. Everton and Union Espanola level on 53: championship play-off in Santiago 0-0, replay Union Espanola 1-3 Everton (Everton champions; home side not printed, first-listed as home). Four clubs differ from the printed table by one or two goals (Green Cross, Santiago Wanderers, Lota Schwager, Naval; W/D/L and points equal): one exception entry; their 34 lines each were re-read verbatim once and equal the rows.
+- Playoff file: championship play-off (2), Liguilla Pre-Libertadores (Universidad de Chile, Palestino, Union Espanola, Colo Colo: 6 matches and a 2-2 play-off, Universidad de Chile on goal difference) and the promotion/relegation Liguilla (Huachipato, Audax Italiano, Trasandino, Rangers; 6 matches): Huachipato stays, Audax Italiano promoted, Rangers relegated (with Naval and La Serena; Nublense and O'Higgins also promoted). Note the printed First Division table marks Huachipato and Rangers "Relegation Playoff"; Union San Felipe's relegation was revoked when the league went to 18 clubs. Table order is the printed one (Ovalle/Antofagasta level on 30, Lota/Santiago Morning level on 27).
+- New clubs: `ovalle-chile`, `trasandino-los-andes` (the page prints both with city). Universidad Catolica = existing `universidad-catolica` (Chile 1971-73 ids), Audax Italiano = `audax-italiano`.
+
+## Files and exceptions
+- `seasons/1975/season.json` (existing Chile content kept; brazil added with a Brazil calendar, 2 new editions) and new `seasons/1976/season.json` (chile, one edition, Chile placeholder calendar).
+- `clubs.json`: 2 new. `table_exceptions_R-913.json`: 2 entries, kind conflict (9 + 4 clubs).
+- Left over: pt Wikipedia cross-checks (Rio 1975, Chile 1976); Chile Second Division and Copa Chile; SP preliminary-phase details if any.
+
+## Fold (R-913, 2026-12-06)
+- `incoming/R-913/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

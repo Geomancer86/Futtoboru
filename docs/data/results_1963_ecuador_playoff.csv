@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,everest-guayaquil,barcelona-sc,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 1; no date printed
+,9-de-octubre-guayaquil,patria-guayaquil,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 1; no date printed
+,barcelona-sc,9-de-octubre-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 2; no date printed
+,emelec,patria-guayaquil,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 2; no date printed
+,patria-guayaquil,barcelona-sc,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 3; no date printed
+,emelec,everest-guayaquil,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 3; no date printed
+,emelec,9-de-octubre-guayaquil,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 4; no date printed
+,patria-guayaquil,everest-guayaquil,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 4; no date printed
+,barcelona-sc,emelec,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 5; no date printed
+,everest-guayaquil,9-de-octubre-guayaquil,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963;pentagonal finalfecha 5; no date printed

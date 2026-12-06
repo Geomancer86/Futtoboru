@@ -10,7 +10,14 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -88,6 +95,181 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1950, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile50.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile50.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile50.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1950, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-22",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950",
+          "notes": "First round dated 22 and 23 July 1950 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950",
+          "notes": "Last round dated 2 and 3 December 1950 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1950, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950",
+          "notes": "Span start 26 February 1950 as printed; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950",
+          "notes": "Span end 24 September 1950 as printed; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1950, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-26",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950",
+          "notes": "First match 26 July 1950 per the page; weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-28",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950",
+          "notes": "Last date 28 November 1950 per the page; weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1950, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -179,12 +361,150 @@
         "xv-de-novembro-piracicaba",
         "portuguesa-santista-santos",
         "sao-paulo-railway-fc-sao-paulo",
-        "hespanha-sao-paulo"
+        "jabaquara-atletico-clube-santos"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1950.htm"
       ],
-      "notes": "R-870: 12 clubs (Guarani added), 22 rounds, 132 rows (1 without a printed home score; the last 36 dated Jan 1951); Palmeiras champions; Jabaquara avoided relegation on appeal (page footnote)."
+      "notes": "R-870: 12 clubs (Guarani added), 22 rounds, 132 rows (1 without a printed home score; the last 36 dated Jan 1951); Palmeiras champions; Jabaquara avoided relegation on appeal (page footnote). PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1950",
+      "competition": "chilean-primera-division",
+      "name": "1950 Primera Division (Chile)",
+      "participants": [
+        "everton-vina-del-mar",
+        "union-espanola",
+        "colo-colo",
+        "santiago-wanderers",
+        "audax-italiano",
+        "santiago-morning",
+        "club-deportivo-ferrobadminton",
+        "magallanes",
+        "green-cross-santiago",
+        "universidad-de-chile",
+        "universidad-catolica",
+        "iberia-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile50.html"
+      ],
+      "notes": "R-872: 12 clubs, 22 rounds, 132 matches staged, no dates; Everton and Union Espanola level on 30 points, playoff Everton 1-0 on 14 Jan 1951 (_playoff file). Badminton and Ferroviarios merged into Ferrobadminton (existing club id)."
+    },
+    {
+      "id": "peruvian-primera-division-1950",
+      "competition": "peruvian-primera-division",
+      "name": "1950 Peruvian Primera Division",
+      "participants": [
+        "deportivo-municipal-lima",
+        "sport-boys",
+        "sporting-tabaco-lima",
+        "alianza-lima",
+        "universitario-de-deportes",
+        "atletico-chalaco",
+        "centro-iqueno-lima",
+        "ciclista-lima",
+        "sucre-fbc-lima",
+        "jorge-chavez-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950"
+      ],
+      "notes": "R-872: 10 clubs, 18 rounds, 90 matches from the round lists (es Wikipedia prints two dates per round, so no match date is staged). Round 4 Deportivo Municipal v Universitario printed W.O. (no score, no credited side): row without goals, exception filed. Points 2-1-0 as printed. Deportivo Municipal champions."
+    },
+    {
+      "id": "colombian-primera-division-1950",
+      "competition": "colombian-primera-division",
+      "name": "1950 Colombian Primera Division",
+      "participants": [
+        "deportes-caldas-manizales",
+        "millonarios",
+        "deportivo-cali",
+        "independiente-medellin",
+        "boca-juniors-de-cali",
+        "cucuta-deportivo",
+        "atletico-bucaramanga",
+        "santa-fe",
+        "junior-barranquilla",
+        "america-de-cali",
+        "sporting-colombia",
+        "universidad-nacional-bogota",
+        "deportivo-pereira",
+        "huracan-medellin",
+        "atletico-municipal-medellin",
+        "once-deportivo-de-manizales"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+      ],
+      "notes": "R-876: 16 clubs, double round-robin of 30 rounds (240 rows), 26 February to 24 September 1950 (only the span is printed, so no match date is staged). Deportes Caldas champions (first title), Millonarios runners-up, no play-off. Junior v Universidad Nacional (round 1) was played 2-2 and awarded 0-1 to Universidad Nacional after a protest: staged without goals. The results matrix shows a walkover for Independiente Medellin at home to Atletico Municipal that the round lists do not carry (they print 1-1 and 1-2): rows kept as the round lists print them. 11 clubs disagree between the printed table and the rows (exception filed). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1950",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1950 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "barcelona-guayaquil-amateur",
+        "emelec",
+        "norteamerica-guayaquil",
+        "9-de-octubre-guayaquil",
+        "panama-guayaquil-amateur",
+        "huancavilca-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-876: six clubs, home-and-away, 10 rounds of 3 matches, 26 July to 28 November 1950 (no match dates printed); Barcelona champions (1st title), Emelec runners-up, Norte America third. Last amateur season: es Wikipedia says the amateur era ended in 1950 with the professional Campeonato de Guayaquil from 1951 (not staged here). The printed table and the 30 rows disagree for Emelec, Norte America, 9 de Octubre and Panama (the table GF sums to 166 and GA to 174 against 165 goals in the rows and the infobox): exception filed. \"Huacavilca\" in round 3 is a misprint of Huancavilca. Points 2-1-0 as printed."
+    },
+    {
+      "id": "la-paz-football-association-championship-1950",
+      "competition": "la-paz-football-association-championship",
+      "name": "1950 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "litoral-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-876: champion Bolivar, runner-up Litoral (RSSSF boldeptchamp and es Wikipedia list \"Competiciones oficiales del futbol paceno\", which agree). No year page found; no table, participants or results printed. es Wikipedia lists 1950 under \"Campeonato Profesional Paceno (1950-1976)\", the first professional La Paz season; RSSSF keeps it in the same departmental list, so the same competition id is used."
+    },
+    {
+      "id": "venezuelan-primera-division-1950",
+      "competition": "venezuelan-primera-division",
+      "name": "1950 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "union-sport-club-caracas",
+        "la-salle-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-876: champion Union S.C., runner-up La Salle (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1950 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1950",
+      "competition": "paraguayan-primera-division",
+      "name": "1950 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "sportivo-luqueno",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "sportivo-san-lorenzo",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 11 clubs, points-only (no played column printed). Cerro Porteno first on 28; Atlantida last on 12, printed \"Relegated\"; the page notes \"1 points less than expected should all clubs have played the full programme of 20 matches\". No results staged."
     }
   ]
 }

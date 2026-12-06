@@ -122,6 +122,63 @@
         "notes": "Qualifying rounds: 5 = a preliminary round (Sat 5 Oct 1895) and four qualifying rounds (12 Oct, 2 Nov, 23 Nov, 14 Dec 1895), from the Wikipedia page. Round 1 proper (16 ties, 32 clubs) was played 1 Feb 1896, then later rounds, SF (21 Mar, replay 28 Mar) and the final (Sat 18 Apr 1896, Crystal Palace, 48,836, The Wednesday 2-1 Wolverhampton Wanderers)."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page. The real entry is reference (D17)."
+    },
+    {
+      "id": "southern-league-1895-96",
+      "competition": "southern-league",
+      "name": "1895-96 Southern League Division One",
+      "participants": [
+        "millwall-athletic",
+        "luton-town",
+        "southampton",
+        "reading",
+        "chatham-town",
+        "new-brompton",
+        "swindon-town",
+        "clapton",
+        "royal-ordnance-factories",
+        "ilford"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      ],
+      "notes": "Division One members from the printed 1895-96 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "southern-league-second-1895-96",
+      "competition": "southern-league-second",
+      "name": "1895-96 Southern League Division Two",
+      "participants": [
+        "wolverton-lnwr",
+        "sheppey-united",
+        "first-scots-guards",
+        "uxbridge",
+        "old-st-stephens",
+        "guildford",
+        "maidenhead",
+        "chesham-town",
+        "bromley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      ],
+      "notes": "Division Two members from the printed 1895-96 table (R-407). Windsor & Eton were elected and resigned after one match (record expunged): not listed as a member. RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "football-league-test-matches-1895-96",
+      "competition": "football-league-test-matches",
+      "name": "1895-96 Football League test matches",
+      "participants": [
+        "liverpool",
+        "small-heath",
+        "west-bromwich-albion",
+        "ardwick"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_League_test_matches",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League"
+      ],
+      "notes": "Mini-league of four, 8 matches 18-27 April 1896: Liverpool and West Bromwich Albion to the First Division, Small Heath and Manchester City (`ardwick`) in the Second. No venues or attendances printed."
     }
   ],
   "calendar": {
@@ -186,5 +243,6 @@
       }
     ],
     "notes": "R-406: the calendar rules of 1895-96 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

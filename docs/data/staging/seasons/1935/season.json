@@ -336,7 +336,7 @@
         "santos-futebol-clube",
         "palestra-italia-sao-paulo",
         "sport-club-corinthians-paulista",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "portuguesa-santista-santos",
         "paulista-sp",
         "juventus-sao-paulo"
@@ -344,7 +344,7 @@
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
       ],
-      "notes": "R-849: 7 clubs in the printed table, 42 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table santos-futebol-clube. Rows or table differences are filed in table_exceptions."
+      "notes": "R-849: 7 clubs in the printed table, 42 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table santos-futebol-clube. Rows or table differences are filed in table_exceptions. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia Paulista 1935 and 1939 link Hespanha to Jabaquara, R-877)."
     },
     {
       "id": "paraguayan-primera-division-1935",

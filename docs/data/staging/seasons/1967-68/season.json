@@ -1,0 +1,41 @@
+{
+  "id": "1967-68",
+  "name": "1967-68 Season",
+  "description": "Staged pack for the 1967-68 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1967-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex68.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1967-68",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1967-68 Liga Mayor",
+      "participants": [
+        "deportivo-toluca",
+        "pumas-unam",
+        "cd-veracruz",
+        "necaxa-mexico-city",
+        "club-leon",
+        "cd-guadalajara",
+        "cruz-azul",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "deportivo-irapuato",
+        "cf-pachuca",
+        "nuevo-leon-mexico",
+        "monterrey-mexico-1956",
+        "cd-oro-guadalajara",
+        "atletico-morelia"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex68.html"
+      ],
+      "notes": "R-899: Liga Mayor 1967-68: 16 clubs (Pachuca promoted), 30 rounds, 240 matches staged (6 Jul 1967 to 28 Jan 1968); match dates blank except two matches dated by their own printed line (Monterrey v Leon suspended by rain 26 Aug, continued 27 Aug; Monterrey v Nuevo Leon postponed by storm 23 Sep, played 24 Sep), each printed first without a score and staged once. Toluca champions, Morelia relegated, Laguna promoted (printed, not a participant). Table equals the rows for every club. Copa Presidente Gustavo Diaz Ordaz not staged."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1968-69,1,cruz-azul,30,18,8,4,49,26,44,champion (printed),SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,2,cd-guadalajara,30,14,10,6,45,30,38,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,3,deportivo-toluca,30,13,8,9,43,30,34,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,4,pumas-unam,30,13,8,9,50,42,34,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,5,club-america-mexico-city,30,14,6,10,38,36,34,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,6,atlas-guadalajara,30,13,8,9,41,39,34,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,7,club-leon,30,13,5,12,54,50,31,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,8,atlante-mexico-city,30,12,7,11,43,44,31,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,9,necaxa-mexico-city,30,10,9,11,38,31,29,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,10,cf-pachuca,30,11,6,13,49,51,28,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,11,monterrey-mexico-1956,30,10,8,12,37,46,28,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,12,cd-veracruz,30,8,11,11,29,35,27,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,13,cd-laguna-torreon,30,7,9,14,34,45,23,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,14,deportivo-irapuato,30,7,9,14,38,52,23,,SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,15,nuevo-leon-mexico,30,7,7,16,33,44,21,"relegated (printed): lost the relegation play-off to Oro (1-1 aet, 2-2 aet, 0-1)",SRC:https://www.rsssf.org/tablesm/mex69.html
+1968-69,16,cd-oro-guadalajara,30,7,7,16,34,54,21,"level on 21 points with Nuevo Leon; relegation play-off Oro 1-1, 2-2, 1-0 Nuevo Leon (Oro stayed up) in the playoff file",SRC:https://www.rsssf.org/tablesm/mex69.html

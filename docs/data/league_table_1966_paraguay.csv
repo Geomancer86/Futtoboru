@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1966,1,cerro-porteno,16,10,4,2,33,16,24,champions,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,2,guarani-asuncion,16,10,3,3,27,14,23,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,3,olimpia-asuncion,16,9,4,3,20,13,22,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,4,libertad-asuncion,16,6,6,4,20,16,18,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,5,nacional-asuncion,16,7,3,6,30,21,17,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,6,sol-de-america-asuncion,16,5,5,6,18,18,15,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,7,river-plate-asuncion,16,3,6,7,14,24,12,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,8,club-rubio-nu,16,2,3,11,13,32,7,,SRC:https://www.rsssf.org/tablesp/para66.html
+1966,9,san-lorenzo-paraguay,16,2,2,12,12,33,6,,SRC:https://www.rsssf.org/tablesp/para66.html
