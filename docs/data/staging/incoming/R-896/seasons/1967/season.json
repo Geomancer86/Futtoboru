@@ -1,0 +1,93 @@
+{
+  "id": "1967",
+  "name": "1967 Season",
+  "description": "Staged pack for the 1967 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1967-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1967.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
+          "notes": "First match printed 1967-07-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
+          "notes": "Last match printed 1967-12-19 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1967.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1967, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1967",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1967 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "olaria-rio",
+        "campo-grande-atletico-clube",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "portuguesa-rio",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1967.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1967"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (23 Aug to 17 Dec 1967). 1st turno for all 12, 2nd turno for the top 8; Botafogo champions (2-1 v Bangu on 17 Dec, printed again as a title match: staged once). Aggregate table equals the rows for all 12 (pt Wikipedia stage tables summed)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1967",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1967 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "america-fc-sao-jose-do-rio-preto",
+        "guarani-campinas",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "comercial-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "portuguesa-santista-santos",
+        "juventus-sao-paulo",
+        "associacao-prudentina-de-esportes-atleticos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1967.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1967"
+      ],
+      "notes": "R-896: 14 clubs, 182 rows (2 Jul to 19 Dec 1967) plus the 21 Dec tie-break (Santos 2-1 Sao Paulo, level on 41 points) in the play-off file. Santos champions, Prudentina relegated. Juventus v America (10 Dec) is a walkover award (printed 1-0, no goals staged). The printed table differs from the rows for 5 clubs (exception filed)."
+    }
+  ]
+}
