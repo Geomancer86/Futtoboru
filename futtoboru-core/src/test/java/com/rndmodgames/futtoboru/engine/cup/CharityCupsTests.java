@@ -316,6 +316,14 @@ class CharityCupsTests extends BaseTest {
         assertEquals(0, balance.subtract(cost).compareTo(home.getClubBalance()), "the home club pays its costs");
         CharityCups.afterMatch(world.game, null, messages, tie, home, away);
         assertEquals(0, balance.subtract(cost).compareTo(home.getClubBalance()), "once");
+        // FIX-ECOSEASON (D31): the cost has its record in the books, once
+        BigDecimal booked = BigDecimal.ZERO;
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : home.getExpensesHistory()) {
+            if (e.getMatchdayExpenses() != null) {
+                booked = booked.add(e.getMatchdayExpenses());
+            }
+        }
+        assertEquals(0, cost.compareTo(booked), "the costs are booked as a match-day record");
         assertEquals(0, cost.compareTo(rec.getExpenses()));
         // an ordinary match: nothing taken for charity
         Match league = world.leagueMatch(world.club(0), world.club(1));
