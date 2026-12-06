@@ -169,6 +169,44 @@ class CommitteeScreenPressTest extends BaseTest {
         }
     }
 
+    /** ARG-PLAY-5: a club in Buenos Aires picks among The Standard and the Herald only, The Standard first */
+    @Test
+    void anArgentineClubsPressCardListsTheBuenosAiresPapers() {
+        com.rndmodgames.futtoboru.data.Country argentina = new com.rndmodgames.futtoboru.data.Country();
+        argentina.setDataId("argentina");
+        argentina.setCommonName("Argentina");
+        mine.setCountry(argentina);
+        Stage stage = stage();
+        try {
+            CommitteeScreenTable screen = screen(stage);
+            java.util.List<String> papers = new java.util.ArrayList<>();
+            String[] selected = new String[1];
+            boxes(screen, papers, selected);
+            assertEquals(java.util.List.of("The Standard", "The Buenos Aires Herald"), papers);
+            assertEquals("The Standard", selected[0]);
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    private static void boxes(Actor actor, java.util.List<String> items, String[] selected) {
+        if (actor instanceof com.kotcrab.vis.ui.widget.VisSelectBox<?> box) {
+            java.util.List<String> names = new java.util.ArrayList<>();
+            for (Object o : box.getItems()) {
+                names.add(String.valueOf(o));
+            }
+            if (names.contains("The Standard")) {
+                items.addAll(names);
+                selected[0] = String.valueOf(box.getSelected());
+            }
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                boxes(child, items, selected);
+            }
+        }
+    }
+
     @Test
     void aStatementMovesThePaperAndThenTheWeekIsUsed() {
         Stage stage = stage();

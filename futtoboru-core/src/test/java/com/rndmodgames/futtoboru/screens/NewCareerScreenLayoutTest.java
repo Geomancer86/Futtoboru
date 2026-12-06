@@ -251,6 +251,16 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertEquals(9, grid.getChildren().size, where + ": a card per start season"); // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93
+                // ARG-PLAY-5: the Argentine card reads as Buenos Aires in the 1890s (the AAFL, British clubs, amateur)
+                Group ar = screen.stage().getRoot().findActor("season:1893");
+                com.badlogic.gdx.scenes.scene2d.ui.Label about = ar.findActor("season-description");
+                String line = about.getText().toString();
+                assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("newcareer_season_desc_1893"), line, where);
+                assertTrue(line.contains("Argentine Association Football League") && line.contains("amateur"), where + ": " + line);
+                Group en = screen.stage().getRoot().findActor("season:1888-89");
+                com.badlogic.gdx.scenes.scene2d.ui.Label enAbout = en.findActor("season-description");
+                assertEquals(screen.seasonOptions().get(0).description(), enAbout.getText().toString(),
+                        where + ": England's cards keep their data line");
             }
             screen.pickSeasonAt(1);
             assertEquals("1889-90", screen.choices().season().getDataId());

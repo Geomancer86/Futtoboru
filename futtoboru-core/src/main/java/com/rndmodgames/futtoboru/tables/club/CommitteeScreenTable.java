@@ -230,7 +230,7 @@ public class CommitteeScreenTable extends VisTable {
         VisTable card = Cards.card();
         Cards.section(card, LanguageModLoader.getValue("press_heading"), 2);
         card.add(Cards.prose(LanguageModLoader.getValue("press_intro"), "text.secondary")).colspan(2).left().width(wide).row();
-        List<com.rndmodgames.futtoboru.engine.messages.Press.Paper> papers = press.all();
+        List<com.rndmodgames.futtoboru.engine.messages.Press.Paper> papers = com.rndmodgames.futtoboru.engine.messages.WeeklyPaper.pressOf(club, press).all(); // ARG-PLAY-5
         if (papers.size() > 1) {
             com.kotcrab.vis.ui.widget.VisSelectBox<String> box = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
             String[] names = new String[papers.size()];
