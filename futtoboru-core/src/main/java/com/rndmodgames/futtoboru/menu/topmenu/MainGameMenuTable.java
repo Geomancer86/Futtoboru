@@ -430,13 +430,36 @@ public class MainGameMenuTable extends VisTable {
         if (next == null) {
             fixture = LanguageModLoader.getValue("topbar_no_fixture");
         } else {
-            String opponent = next.opponent() != null ? next.opponent() : LanguageModLoader.getValue("dashboard_opponent_tbd");
+            String opponent = next.opponent() != null ? barName(next.opponent())
+                    : LanguageModLoader.getValue("dashboard_opponent_tbd");
             fixture = LanguageModLoader.format("topbar_next_fixture",
                     com.rndmodgames.localization.GameFormat.date(next.date(), "topbar_date_pattern"), opponent,
                     LanguageModLoader.getValue(next.home() ? "topbar_home" : "topbar_away"));
         }
         fixtureLabel.setText(fixture);
         fixtureLabel.setColor(UiTheme.color(next != null && next.daysUntil() <= 1 ? "state.warning" : "text.secondary"));
+    }
+
+    /** FIX-ARG-MATCHDAY: the longest opponent name the next-fixture fact shows whole */
+    static final int FIXTURE_NAME_MAX = 20;
+
+    /**
+     * FIX-ARG-MATCHDAY: the opponent as the top bar's fact names it: whole up to {@link #FIXTURE_NAME_MAX} letters,
+     * else cut at a word and ended with "...". "Buenos Aires English High School" pushed Match Preview off the bar on
+     * match day (into the "..." menu, where the season tour never looks), so the run stood still.
+     */
+    static String barName(String name) {
+        if (name == null || name.length() <= FIXTURE_NAME_MAX) {
+            return name;
+        }
+        int cut = FIXTURE_NAME_MAX;
+        if (name.charAt(cut) != ' ') {
+            int space = name.lastIndexOf(' ', cut);
+            if (space > FIXTURE_NAME_MAX / 2) {
+                cut = space;
+            }
+        }
+        return name.substring(0, cut).trim() + "...";
     }
 
     /** the person's first and last name, or null */

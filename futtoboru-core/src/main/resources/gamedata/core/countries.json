@@ -38,7 +38,8 @@
     "currencySymbol": "$",
     "currencyCode": "m$n",
     "currencyPerPound": 11.45,
-    "goldPerPound": 5.04
+    "goldPerPound": 5.04,
+    "friendlyReach": "river-plate"
   },
   {
     "id": "armenia",
@@ -278,7 +279,8 @@
   {
     "id": "england",
     "name": "England",
-    "continent": "europe"
+    "continent": "europe",
+    "friendlyReach": "british-isles"
   },
   {
     "id": "equatorial-guinea",
@@ -415,7 +417,8 @@
   {
     "id": "ireland",
     "name": "Ireland",
-    "continent": "europe"
+    "continent": "europe",
+    "friendlyReach": "british-isles"
   },
   {
     "id": "israel",
@@ -792,7 +795,8 @@
   {
     "id": "scotland",
     "name": "Scotland",
-    "continent": "europe"
+    "continent": "europe",
+    "friendlyReach": "british-isles"
   },
   {
     "id": "senegal",
@@ -974,7 +978,8 @@
     "id": "uruguay",
     "name": "Uruguay",
     "continent": "south-america",
-    "southernHemisphere": true
+    "southernHemisphere": true,
+    "friendlyReach": "river-plate"
   },
   {
     "id": "uzbekistan",
@@ -1004,7 +1009,8 @@
   {
     "id": "wales",
     "name": "Wales",
-    "continent": "europe"
+    "continent": "europe",
+    "friendlyReach": "british-isles"
   },
   {
     "id": "yemen",

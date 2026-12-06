@@ -370,7 +370,16 @@ public class FuttoboruGameEngine {
             boolean matchDay = scheduler.checkClubMatchDay(currentClub);
             
             if (matchDay) {
-                return MATCH_PREVIEW_ACTION;
+                // FIX-ARG-MATCHDAY: "match day" only with a match the preview and the result can open; otherwise
+                // Continue (the day goes on) and a warning, never a bar with nothing to press
+                Match open = nextPlayerMatch();
+                if (open != null && currentGame.getClubById(open.getHomeClubId()) != null
+                        && currentGame.getClubById(open.getAwayClubId()) != null
+                        && resultRecorder().isPlayable(open)) {
+                    return MATCH_PREVIEW_ACTION;
+                }
+                Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "Match day without a match to open ("
+                        + (open == null ? "none" : "match " + open.getId()) + "): Continue instead");
             }
         }
 

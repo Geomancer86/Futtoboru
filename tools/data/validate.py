@@ -256,6 +256,8 @@ SPECS = {
     "country": {"id": ("str", True), "name": ("str", True), "formalName": ("str", False),
                 "continent": ("ref:continent", True), "selectableByDefault": ("bool", False),
                 "southernHemisphere": ("bool", False),
+                # FIX-ARG-MATCHDAY: clubs of countries in one group are within reach of a friendly (FriendlyReach)
+                "friendlyReach": ("str", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),

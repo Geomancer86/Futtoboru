@@ -277,6 +277,8 @@ public class GameData {
         spec("continent", "id", "str!", "name", "str!");
         spec("country", "id", "str!", "name", "str!", "formalName", "str", "continent", "ref:continent!",
                 "selectableByDefault", "bool", "southernHemisphere", "bool",
+                // FIX-ARG-MATCHDAY: countries of one group play friendlies with each other (FriendlyReach)
+                "friendlyReach", "str",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");

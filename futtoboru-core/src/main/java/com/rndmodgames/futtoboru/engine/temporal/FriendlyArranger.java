@@ -101,7 +101,7 @@ public class FriendlyArranger {
         return app.getCurrentGame();
     }
 
-    /** Clubs that can play a friendly with {@code own}: a ground and eleven men, sorted by name. */
+    /** Clubs that can play a friendly with {@code own}: a ground, eleven men and within reach ({@link FriendlyReach}), sorted by name. */
     public List<Club> possibleOpponents(Club own) {
         List<Club> clubs = new ArrayList<>();
         if (game() == null || own == null) {
@@ -115,6 +115,9 @@ public class FriendlyArranger {
                     || club.getPlayers() == null || club.getPlayers().size() < 11) {
                 continue;
             }
+            if (!FriendlyReach.withinReach(own, club)) {
+                continue; // FIX-ARG-MATCHDAY: no Saturday friendly across the ocean
+            }
             clubs.add(club);
         }
         clubs.sort(Comparator.comparing(c -> c.getName() != null ? c.getName() : ""));
@@ -125,6 +128,9 @@ public class FriendlyArranger {
     public Reason check(Club own, Club opponent, LocalDate date) {
         if (own == null || opponent == null || opponent.getId() == null || opponent.getId().equals(own.getId())) {
             return Reason.NO_OPPONENT;
+        }
+        if (!FriendlyReach.withinReach(own, opponent)) {
+            return Reason.TRAVEL; // FIX-ARG-MATCHDAY
         }
         LocalDate today = game().getGameDate().toLocalDate();
         if (date == null || date.isBefore(today.plusDays(MIN_NOTICE_DAYS))) {
@@ -490,14 +496,21 @@ public class FriendlyArranger {
         }
         while (seekers.size() >= 2) {
             Club own = seekers.remove(0);
-            int pick = 0;
+            // a club of its own country first, else the first within reach (FIX-ARG-MATCHDAY); none: it sits out
+            int pick = -1;
             for (int i = 0; i < seekers.size(); i++) {
-                Club other = seekers.get(i);
-                if (own.getCountry() != null && other.getCountry() != null
-                        && java.util.Objects.equals(own.getCountry().getDataId(), other.getCountry().getDataId())) {
+                if (FriendlyReach.sameCountry(own, seekers.get(i))) {
                     pick = i;
                     break;
                 }
+            }
+            for (int i = 0; pick < 0 && i < seekers.size(); i++) {
+                if (FriendlyReach.withinReach(own, seekers.get(i))) {
+                    pick = i;
+                }
+            }
+            if (pick < 0) {
+                continue;
             }
             Club opponent = seekers.remove(pick);
             boolean atHome = random.nextBoolean();
@@ -545,7 +558,13 @@ public class FriendlyArranger {
         if (motive == null || !seekers.remove(player)) {
             return;
         }
-        Club opponent = FriendlyMotive.bestOpponent(g, player, seekers, day, motive);
+        List<Club> reachable = new ArrayList<>();
+        for (Club c : seekers) {
+            if (FriendlyReach.withinReach(player, c)) {
+                reachable.add(c); // FIX-ARG-MATCHDAY
+            }
+        }
+        Club opponent = FriendlyMotive.bestOpponent(g, player, reachable, day, motive);
         if (opponent == null) {
             return;
         }
@@ -634,12 +653,21 @@ public class FriendlyArranger {
             }
             while (free.size() >= 2) {
                 Club own = free.remove(0);
-                int pick = 0;
+                // FIX-ARG-MATCHDAY: a club within reach, one not met yet when it can be helped; none: it sits out
+                int pick = -1;
                 for (int i = 0; i < free.size(); i++) {
-                    if (!met.contains(own.getId() + "|" + free.get(i).getId())) {
-                        pick = i;
-                        break;
+                    if (FriendlyReach.withinReach(own, free.get(i))) {
+                        if (pick < 0) {
+                            pick = i;
+                        }
+                        if (!met.contains(own.getId() + "|" + free.get(i).getId())) {
+                            pick = i;
+                            break;
+                        }
                     }
+                }
+                if (pick < 0) {
+                    continue;
                 }
                 Club opponent = free.remove(pick);
                 met.add(own.getId() + "|" + opponent.getId());
@@ -685,7 +713,17 @@ public class FriendlyArranger {
         if (random.nextDouble() >= chance) {
             return;
         }
-        Club from = seekers.remove(0);
+        Club from = null;
+        for (Club c : seekers) {
+            if (FriendlyReach.withinReach(c, player)) {
+                from = c; // FIX-ARG-MATCHDAY: the first seeker within reach writes
+                break;
+            }
+        }
+        if (from == null) {
+            return;
+        }
+        seekers.remove(from);
         boolean atHome = random.nextBoolean();
         // E-05 S9 (D31): the AI host may invite the manager's club to a night under the lamps (it then plays at home)
         GameData data = DatabaseLoader.getInstance().getGameData();
