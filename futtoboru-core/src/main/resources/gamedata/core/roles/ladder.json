@@ -1,0 +1,804 @@
+[
+  {
+    "id": "ladder",
+    "rungs": [
+      {
+        "id": "secretary",
+        "rank": 1,
+        "name": "Secretary",
+        "powers": [
+          {
+            "power": "select",
+            "holder": "committee",
+            "proposer": "top-post",
+            "notes": "the committee picks, often with the captain; he proposes (MANAGER_CAREER 3.1)"
+          },
+          {
+            "power": "tactics",
+            "holder": "captain",
+            "notes": "captain + committee"
+          },
+          {
+            "power": "train",
+            "holder": "trainer"
+          },
+          {
+            "power": "sign",
+            "holder": "committee",
+            "proposer": "top-post",
+            "notes": "today: he signs inside the band, the committee votes above it (Committee.approveWage)"
+          },
+          {
+            "power": "fee",
+            "holder": "committee"
+          },
+          {
+            "power": "staff",
+            "holder": "committee",
+            "notes": "the committee engages the trainer (TRN-01)"
+          },
+          {
+            "power": "retained-list",
+            "holder": "committee"
+          },
+          {
+            "power": "ground",
+            "holder": "committee"
+          },
+          {
+            "power": "appoint",
+            "holder": "committee"
+          }
+        ],
+        "notes": "hon. and paid secretary in one rung (MANAGER_CAREER 2.1, 3)"
+      },
+      {
+        "id": "secretary-manager",
+        "rank": 2,
+        "name": "Secretary-manager",
+        "powers": [
+          {
+            "power": "select",
+            "holder": "committee",
+            "or": "top-post",
+            "notes": "club by club: the committee or him (MGR-02 decides)"
+          },
+          {
+            "power": "tactics",
+            "holder": "top-post",
+            "notes": "the captain on the pitch"
+          },
+          {
+            "power": "train",
+            "holder": "trainer"
+          },
+          {
+            "power": "sign",
+            "holder": "top-post",
+            "notes": "alone inside the committee's band"
+          },
+          {
+            "power": "fee",
+            "holder": "committee"
+          },
+          {
+            "power": "staff",
+            "holder": "committee",
+            "proposer": "top-post",
+            "notes": "he proposes, the committee votes the wage"
+          },
+          {
+            "power": "retained-list",
+            "holder": "committee",
+            "proposer": "top-post"
+          },
+          {
+            "power": "ground",
+            "holder": "committee"
+          },
+          {
+            "power": "appoint",
+            "holder": "committee"
+          }
+        ]
+      },
+      {
+        "id": "manager",
+        "rank": 3,
+        "name": "Manager",
+        "powers": [
+          {
+            "power": "select",
+            "holder": "top-post",
+            "notes": "directors may still interfere in early clubs"
+          },
+          {
+            "power": "tactics",
+            "holder": "top-post"
+          },
+          {
+            "power": "train",
+            "holder": "top-post",
+            "notes": "trainer, later coach and physio, under him"
+          },
+          {
+            "power": "sign",
+            "holder": "top-post",
+            "notes": "alone inside the band"
+          },
+          {
+            "power": "fee",
+            "holder": "committee",
+            "notes": "the board votes; the chairman can block a fee over a limit (MGR-04/05)"
+          },
+          {
+            "power": "staff",
+            "holder": "top-post",
+            "notes": "inside a staff budget"
+          },
+          {
+            "power": "retained-list",
+            "holder": "top-post"
+          },
+          {
+            "power": "ground",
+            "holder": "committee",
+            "notes": "he can only ask"
+          },
+          {
+            "power": "appoint",
+            "holder": "chairman",
+            "notes": "the board, led by its chairman, appoints and dismisses him"
+          }
+        ]
+      }
+    ],
+    "posts": [
+      {
+        "id": "trainer",
+        "name": "Trainer",
+        "notes": "fitness, condition, injuries (exists: TRN-01/02)"
+      },
+      {
+        "id": "coach",
+        "name": "Coach",
+        "coveredBy": "trainer",
+        "notes": "technique, tactics familiarity"
+      },
+      {
+        "id": "assistant-manager",
+        "name": "Assistant manager",
+        "notes": "runs the reserves, deputises"
+      },
+      {
+        "id": "physio",
+        "name": "Physio",
+        "coveredBy": "trainer",
+        "notes": "injury recovery; the trainer before its date, worse"
+      },
+      {
+        "id": "scout",
+        "name": "Scout",
+        "notes": "recruitment pools and hearsay spread"
+      },
+      {
+        "id": "chief-scout",
+        "name": "Chief scout",
+        "coveredBy": "scout"
+      },
+      {
+        "id": "youth-coach",
+        "name": "Youth coach",
+        "notes": "youth intake (later card)"
+      }
+    ],
+    "countries": [
+      {
+        "country": "england",
+        "rungs": [
+          {
+            "of": "secretary",
+            "from": "1863-10-26",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "clubs' honorary secretaries from the FA's founding (verify)"
+          },
+          {
+            "of": "secretary-manager",
+            "from": "1884",
+            "confidence": "medium",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Harry_Lockett",
+              "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C."
+            ],
+            "notes": "Harry Lockett, Stoke's secretary-manager from 1884 (docs/data/history/clubs/stoke.md); Addenbrooke at Wolves from Aug 1885"
+          },
+          {
+            "of": "manager",
+            "from": "1921",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "one-man selection: Chapman at Huddersfield (verify, R-MGR-1)"
+          }
+        ],
+        "posts": [
+          {
+            "of": "trainer",
+            "from": "1880",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "professional trainers at clubs in the 1880s (verify)"
+          },
+          {
+            "of": "scout",
+            "from": "1890",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "part-time scouts (verify, R-MGR-6)"
+          },
+          {
+            "of": "coach",
+            "from": "1934",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "the FA coaching scheme; British clubs 1930s-50s (verify, R-MGR-6)"
+          },
+          {
+            "of": "chief-scout",
+            "from": "1946",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "chief scouts and networks after 1945 (verify, R-MGR-6)"
+          },
+          {
+            "of": "physio",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "qualified physiotherapists at clubs 1950s-60s; the trainer before (verify)"
+          },
+          {
+            "of": "youth-coach",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "junior sides 1950s (verify)"
+          },
+          {
+            "of": "assistant-manager",
+            "from": "1955",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "1950s-60s (verify)"
+          }
+        ],
+        "labels": [
+          {
+            "of": "secretary",
+            "label": "Secretary"
+          },
+          {
+            "of": "secretary-manager",
+            "label": "Secretary-manager"
+          },
+          {
+            "of": "manager",
+            "label": "Manager"
+          },
+          {
+            "of": "trainer",
+            "label": "Trainer"
+          },
+          {
+            "of": "coach",
+            "label": "Coach"
+          },
+          {
+            "of": "assistant-manager",
+            "label": "Assistant manager"
+          },
+          {
+            "of": "physio",
+            "label": "Physio"
+          },
+          {
+            "of": "scout",
+            "label": "Scout"
+          },
+          {
+            "of": "chief-scout",
+            "label": "Chief scout"
+          },
+          {
+            "of": "youth-coach",
+            "label": "Youth coach"
+          }
+        ]
+      },
+      {
+        "country": "scotland",
+        "rungs": [
+          {
+            "of": "secretary",
+            "from": "1873-03-13",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "from the SFA's founding (verify)"
+          },
+          {
+            "of": "secretary-manager",
+            "from": "1897",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "Willie Maley at Celtic (verify, R-MGR-2)"
+          },
+          {
+            "of": "manager",
+            "from": "1920",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "Bill Struth at Rangers (verify, R-MGR-2)"
+          }
+        ],
+        "posts": [
+          {
+            "of": "trainer",
+            "from": "1880",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "professional trainers at clubs in the 1880s (verify)"
+          },
+          {
+            "of": "scout",
+            "from": "1890",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "part-time scouts (verify, R-MGR-6)"
+          },
+          {
+            "of": "coach",
+            "from": "1934",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "the FA coaching scheme; British clubs 1930s-50s (verify, R-MGR-6)"
+          },
+          {
+            "of": "chief-scout",
+            "from": "1946",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "chief scouts and networks after 1945 (verify, R-MGR-6)"
+          },
+          {
+            "of": "physio",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "qualified physiotherapists at clubs 1950s-60s; the trainer before (verify)"
+          },
+          {
+            "of": "youth-coach",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "junior sides 1950s (verify)"
+          },
+          {
+            "of": "assistant-manager",
+            "from": "1955",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "1950s-60s (verify)"
+          }
+        ],
+        "labels": [
+          {
+            "of": "secretary",
+            "label": "Secretary"
+          },
+          {
+            "of": "secretary-manager",
+            "label": "Secretary-manager"
+          },
+          {
+            "of": "manager",
+            "label": "Manager"
+          },
+          {
+            "of": "trainer",
+            "label": "Trainer"
+          },
+          {
+            "of": "coach",
+            "label": "Coach"
+          },
+          {
+            "of": "assistant-manager",
+            "label": "Assistant manager"
+          },
+          {
+            "of": "physio",
+            "label": "Physio"
+          },
+          {
+            "of": "scout",
+            "label": "Scout"
+          },
+          {
+            "of": "chief-scout",
+            "label": "Chief scout"
+          },
+          {
+            "of": "youth-coach",
+            "label": "Youth coach"
+          }
+        ]
+      },
+      {
+        "country": "wales",
+        "rungs": [
+          {
+            "of": "secretary",
+            "from": "1876-02-02",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "from the FAW's founding (verify)"
+          },
+          {
+            "of": "secretary-manager",
+            "from": "1899",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Welsh club researched yet (R-MGR-1)"
+          },
+          {
+            "of": "manager",
+            "from": "1925",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Welsh club researched yet (R-MGR-1)"
+          }
+        ],
+        "posts": [
+          {
+            "of": "trainer",
+            "from": "1880",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "professional trainers at clubs in the 1880s (verify)"
+          },
+          {
+            "of": "scout",
+            "from": "1895",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "part-time scouts (verify, R-MGR-6)"
+          },
+          {
+            "of": "coach",
+            "from": "1934",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "the FA coaching scheme; British clubs 1930s-50s (verify, R-MGR-6)"
+          },
+          {
+            "of": "chief-scout",
+            "from": "1946",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "chief scouts and networks after 1945 (verify, R-MGR-6)"
+          },
+          {
+            "of": "physio",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "qualified physiotherapists at clubs 1950s-60s; the trainer before (verify)"
+          },
+          {
+            "of": "youth-coach",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "junior sides 1950s (verify)"
+          },
+          {
+            "of": "assistant-manager",
+            "from": "1955",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "1950s-60s (verify)"
+          }
+        ],
+        "labels": [
+          {
+            "of": "secretary",
+            "label": "Secretary"
+          },
+          {
+            "of": "secretary-manager",
+            "label": "Secretary-manager"
+          },
+          {
+            "of": "manager",
+            "label": "Manager"
+          },
+          {
+            "of": "trainer",
+            "label": "Trainer"
+          },
+          {
+            "of": "coach",
+            "label": "Coach"
+          },
+          {
+            "of": "assistant-manager",
+            "label": "Assistant manager"
+          },
+          {
+            "of": "physio",
+            "label": "Physio"
+          },
+          {
+            "of": "scout",
+            "label": "Scout"
+          },
+          {
+            "of": "chief-scout",
+            "label": "Chief scout"
+          },
+          {
+            "of": "youth-coach",
+            "label": "Youth coach"
+          }
+        ]
+      },
+      {
+        "country": "ireland",
+        "rungs": [
+          {
+            "of": "secretary",
+            "from": "1880-11-18",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "from the IFA's founding (verify)"
+          },
+          {
+            "of": "secretary-manager",
+            "from": "1899",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Irish club researched yet (R-MGR-1)"
+          },
+          {
+            "of": "manager",
+            "from": "1925",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "no Irish club researched yet (R-MGR-1)"
+          }
+        ],
+        "posts": [
+          {
+            "of": "trainer",
+            "from": "1880",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "professional trainers at clubs in the 1880s (verify)"
+          },
+          {
+            "of": "scout",
+            "from": "1895",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "part-time scouts (verify, R-MGR-6)"
+          },
+          {
+            "of": "coach",
+            "from": "1934",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "the FA coaching scheme; British clubs 1930s-50s (verify, R-MGR-6)"
+          },
+          {
+            "of": "chief-scout",
+            "from": "1946",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "chief scouts and networks after 1945 (verify, R-MGR-6)"
+          },
+          {
+            "of": "physio",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "qualified physiotherapists at clubs 1950s-60s; the trainer before (verify)"
+          },
+          {
+            "of": "youth-coach",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "junior sides 1950s (verify)"
+          },
+          {
+            "of": "assistant-manager",
+            "from": "1955",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "1950s-60s (verify)"
+          }
+        ],
+        "labels": [
+          {
+            "of": "secretary",
+            "label": "Secretary"
+          },
+          {
+            "of": "secretary-manager",
+            "label": "Secretary-manager"
+          },
+          {
+            "of": "manager",
+            "label": "Manager"
+          },
+          {
+            "of": "trainer",
+            "label": "Trainer"
+          },
+          {
+            "of": "coach",
+            "label": "Coach"
+          },
+          {
+            "of": "assistant-manager",
+            "label": "Assistant manager"
+          },
+          {
+            "of": "physio",
+            "label": "Physio"
+          },
+          {
+            "of": "scout",
+            "label": "Scout"
+          },
+          {
+            "of": "chief-scout",
+            "label": "Chief scout"
+          },
+          {
+            "of": "youth-coach",
+            "label": "Youth coach"
+          }
+        ]
+      },
+      {
+        "country": "argentina",
+        "rungs": [
+          {
+            "of": "secretary",
+            "from": "1891",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "member clubs of the first league; the subcomision de futbol or the captain picks the side (verify, R-MGR-5)"
+          },
+          {
+            "of": "manager",
+            "from": "1931",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "the comision directiva hires an entrenador with professionalism (verify, R-MGR-5); no secretary-manager rung"
+          }
+        ],
+        "posts": [
+          {
+            "of": "trainer",
+            "from": "1891",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "preparador fisico (verify, R-MGR-5)"
+          },
+          {
+            "of": "scout",
+            "from": "1931",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "verify, R-MGR-5"
+          },
+          {
+            "of": "coach",
+            "from": "1931",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "verify, R-MGR-5"
+          },
+          {
+            "of": "physio",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "kinesiologo (verify, R-MGR-5)"
+          },
+          {
+            "of": "chief-scout",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "verify, R-MGR-5"
+          },
+          {
+            "of": "youth-coach",
+            "from": "1950",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "verify, R-MGR-5"
+          },
+          {
+            "of": "assistant-manager",
+            "from": "1955",
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "verify, R-MGR-5"
+          }
+        ],
+        "labels": [
+          {
+            "of": "secretary",
+            "label": "Secretary",
+            "native": "secretario"
+          },
+          {
+            "of": "manager",
+            "label": "Coach",
+            "native": "entrenador"
+          },
+          {
+            "of": "manager",
+            "label": "Technical director",
+            "native": "director técnico",
+            "from": "1950"
+          },
+          {
+            "of": "trainer",
+            "label": "Physical trainer",
+            "native": "preparador físico"
+          },
+          {
+            "of": "coach",
+            "label": "Coach",
+            "native": "entrenador"
+          },
+          {
+            "of": "assistant-manager",
+            "label": "Assistant coach",
+            "native": "ayudante de campo"
+          },
+          {
+            "of": "physio",
+            "label": "Physio",
+            "native": "kinesiólogo"
+          },
+          {
+            "of": "scout",
+            "label": "Scout",
+            "native": "observador"
+          },
+          {
+            "of": "chief-scout",
+            "label": "Chief scout",
+            "native": "jefe de observadores"
+          },
+          {
+            "of": "youth-coach",
+            "label": "Youth coach",
+            "native": "entrenador de inferiores"
+          }
+        ],
+        "notes": "English UI by default (D71 Q7), the Spanish term shown in italics; the DT title date is a placeholder (R-MGR-5)"
+      }
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "MGR-01 (D73, MANAGER_CAREER 2-5): the role ladder, its powers by rung, staff posts and on-screen labels by country. Rung `from` = the first date any club of the country may hold the rung (MGR-02 adds each club's date). Nothing reads it yet."
+  }
+]

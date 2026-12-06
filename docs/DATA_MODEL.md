@@ -585,6 +585,21 @@ opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (
 TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no limit) and `playerShare` (0-1, the
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 
+## Role ladder (MGR-01, D73)
+`roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by
+`system/data/Ladder` (`Ladder.of(gameData)`: `rungAt(country, date)`, `label`/`nativeLabel`, `holder(rung, power)`,
+`postOpen`). Nothing in the game reads it yet (MGR-02 does). Checks are the same in `validate.py` and `Ladder.check`.
+- `rungs`: `id` (`secretary`, `secretary-manager`, `manager`), `rank`, `name`, `powers` = one entry for each of
+  `select`, `tactics`, `train`, `sign`, `fee`, `staff`, `retained-list`, `ground`, `appoint`, with `holder` (`committee`,
+  `chairman`, `top-post`, `captain`, `trainer`, `coach`), optional `or` (the club-by-club alternative) and `proposer`.
+- `posts`: `id` (`trainer`, `coach`, `assistant-manager`, `physio`, `scout`, `chief-scout`, `youth-coach`), `name`,
+  `coveredBy` (does its work before its date).
+- `countries`: `country`, `rungs` and `posts` = dated steps (`of`, `from` yyyy[-mm[-dd]], `confidence`, `sources`;
+  only `placeholder`/`estimate` may be unsourced), `labels` (`of`, `label`, `native` = the local term in italics,
+  optional `from`). A country needs the `secretary` rung, its rungs in rank order by date, and an undated label for
+  each rung it holds. A rung's `from` is the first date any club of the country may hold it. Later packs replace a
+  country, rung or post by id.
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files

@@ -870,6 +870,106 @@ SPECS.update({
                            "perAssociation": ("int", False), "stage": ("str", False), "count": ("int", False),
                            "clubs": ("refs:club", False), "notes": ("str", False)},
 })
+
+# MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
+# GameData (Ladder.check). Data only: nothing in the game reads it yet (MGR-02 does).
+LADDER_RUNGS = ("secretary", "secretary-manager", "manager")          # in rank order
+LADDER_POSTS = {"trainer", "coach", "assistant-manager", "physio", "scout", "chief-scout", "youth-coach"}
+LADDER_POWERS = {"select", "tactics", "train", "sign", "fee", "staff", "retained-list", "ground", "appoint"}
+POWER_HOLDERS = {"committee", "chairman", "top-post", "captain", "trainer", "coach"}
+ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "ladder_power": LADDER_POWERS,
+              "power_holder": POWER_HOLDERS})
+LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
+SPECS.update({
+    "role_ladder": {"id": ("str", True), "rungs": ("list:ladder_rung", False), "posts": ("list:ladder_post", False),
+                    "countries": ("list:ladder_country", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "ladder_rung": {"id": ("enum:ladder_rung", True), "rank": ("int", True), "name": ("str", True),
+                    "powers": ("list:ladder_power", True), "notes": ("str", False)},
+    "ladder_power": {"power": ("enum:ladder_power", True), "holder": ("enum:power_holder", True),
+                     "or": ("enum:power_holder", False), "proposer": ("enum:power_holder", False),
+                     "notes": ("str", False)},
+    "ladder_post": {"id": ("enum:ladder_post", True), "name": ("str", True), "coveredBy": ("enum:ladder_post", False),
+                    "notes": ("str", False)},
+    "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
+                       "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
+                       "notes": ("str", False)},
+    "ladder_step": {"of": ("str", True), "from": ("date", True), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "ladder_label": {"of": ("str", True), "label": ("str", True), "native": ("str", False), "from": ("date", False),
+                     "notes": ("str", False)},
+})
+
+
+def check_role_ladder(rec: dict, spec_name: str, where: str, rep: Report):
+    """MGR-01: what the field specs of the role ladder can't say (same checks in GameData, Ladder.check)."""
+    def items(field):
+        return [(i, x) for i, x in enumerate(rec.get(field) or []) if isinstance(x, dict)] \
+            if isinstance(rec.get(field), list) else []
+
+    if spec_name == "role_ladder":
+        seen_rungs, seen_ranks, seen_posts, seen_countries = set(), set(), set(), set()
+        for i, r in items("rungs"):
+            if r.get("id") in seen_rungs:
+                rep.error(f"{where}.rungs[{i}]", f"rung `{r.get('id')}` listed twice")
+            if r.get("rank") in seen_ranks:
+                rep.error(f"{where}.rungs[{i}]", f"rank {r.get('rank')} listed twice")
+            seen_rungs.add(r.get("id"))
+            seen_ranks.add(r.get("rank"))
+        for i, p in items("posts"):
+            if p.get("id") in seen_posts:
+                rep.error(f"{where}.posts[{i}]", f"post `{p.get('id')}` listed twice")
+            seen_posts.add(p.get("id"))
+            if p.get("coveredBy") == p.get("id"):
+                rep.error(f"{where}.posts[{i}]", f"post `{p.get('id')}` covers itself")
+        for i, c in items("countries"):
+            if c.get("country") in seen_countries:
+                rep.error(f"{where}.countries[{i}]", f"country `{c.get('country')}` listed twice")
+            seen_countries.add(c.get("country"))
+        if isinstance(rec.get("sources"), list) and not rec["sources"] and rec.get("confidence") not in UNSOURCED_OK:
+            rep.error(f"{where}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+    elif spec_name == "ladder_rung":
+        if is_int(rec.get("rank")) and rec["rank"] < 1:
+            rep.error(f"{where}.rank", f"{rec['rank']} must be 1 or more")
+        powers = [p.get("power") for _, p in items("powers")]
+        for p in sorted(LADDER_POWERS):
+            n = powers.count(p)
+            if n == 0:
+                rep.error(f"{where}.powers", f"rung `{rec.get('id')}` has no holder for power `{p}`")
+            elif n > 1:
+                rep.error(f"{where}.powers", f"power `{p}` listed {n} times")
+    elif spec_name == "ladder_country":
+        steps = {}
+        for field, allowed in (("rungs", set(LADDER_RUNGS)), ("posts", LADDER_POSTS)):
+            for i, s in items(field):
+                w = f"{where}.{field}[{i}]"
+                of = s.get("of")
+                if of not in allowed:
+                    rep.error(f"{w}.of", f"`{of}` is not one of {sorted(allowed)}")
+                elif of in steps:
+                    rep.error(f"{w}.of", f"`{of}` listed twice")
+                else:
+                    steps[of] = s.get("from")
+                if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                    rep.error(f"{w}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+        if "secretary" not in steps:
+            rep.error(f"{where}.rungs", "needs the `secretary` rung (the base of the ladder)")
+        held = [r for r in LADDER_RUNGS if r in steps]
+        for lower, upper in zip(held, held[1:]):
+            if date_key(steps[upper]) < date_key(steps[lower]):
+                rep.error(f"{where}.rungs", f"`{upper}` ({steps[upper]}) comes before `{lower}` ({steps[lower]})")
+        labelled = set()
+        for i, lab in items("labels"):
+            of = lab.get("of")
+            if of not in set(LADDER_RUNGS) | LADDER_POSTS:
+                rep.error(f"{where}.labels[{i}].of", f"`{of}` is not a rung or a post")
+            key = (of, lab.get("from"))
+            if key in labelled:
+                rep.error(f"{where}.labels[{i}]", f"`{of}` labelled twice from the same date")
+            labelled.add(key)
+        for r in held:
+            if not any(of == r and frm is None for of, frm in labelled):
+                rep.error(f"{where}.labels", f"rung `{r}` has no undated label")
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),
@@ -920,6 +1020,8 @@ PACK_FILES = {
     "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
     # C2-01 (D73): data only, nothing reads them yet
     "pyramids.json": ("pyramid", "pyramid"), "qualification.json": ("qualification", None),
+    # MGR-01 (D73): data only, nothing reads it yet
+    "roles/ladder.json": ("role_ladder", None),
 }
 # a pack file that is gone for good, and where its records went (same list in GameData)
 RETIRED_FILES = {
@@ -1388,6 +1490,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             check_country_dates(rec, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
+    elif spec_name in LADDER_SPECS:
+        check_role_ladder(rec, spec_name, where, rep)
     elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
     elif spec_name == "official_season":
