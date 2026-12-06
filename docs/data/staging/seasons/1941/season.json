@@ -13,7 +13,10 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -166,6 +169,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -322,6 +400,62 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-868: 11 clubs, points table only as printed (20 played each, no W/D/L/goals, no champion label: Cerro Porteno first on 34, Olimpia 33). Atletico Corrales relegated. No results printed except the two Cerro Porteno v Olimpia matches (1-2, 2-1; no dates, not staged)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1941",
+      "competition": "la-paz-football-association-championship",
+      "name": "1941 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "atletico-ilimani-la-paz",
+        "the-strongest",
+        "san-carlos-la-paz",
+        "ferroviario-la-paz",
+        "san-jose-la-paz",
+        "atletico-la-paz",
+        "liceo-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol41.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-871: 8 clubs in two series of 4 (Serie A: Bolivar, Atletico Ilimani, The Strongest, San Carlos; Serie B: Ferroviario, San Jose, Atletico La Paz, Liceo La Paz), 3 matches each, started 21 Sep 1941; RSSSF bol41 (based on es Wikipedia, column headings not printed). The series winners met in a championship playoff on 18 Jan 1942: Bolivar 4-1 Ferroviario (results_1941_bolivia_playoff.csv); RSSSF boldeptchamp and es Wikipedia list Bolivar champions, Ferroviario runners-up. Serie B: San Jose and Atletico La Paz print only played and points. No other matches printed. The table CSV holds both series (positions 1-4 each, series in the note)."
+    },
+    {
+      "id": "venezuelan-primera-division-1941",
+      "competition": "venezuelan-primera-division",
+      "name": "1941 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "litoral-osp-la-guaira",
+        "dos-caminos-sport-club-caracas",
+        "deportivo-espanol-venezuela",
+        "union-sport-club-caracas",
+        "loyola-sport-club-caracas",
+        "deportivo-venezuela-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)"
+      ],
+      "notes": "R-871: 21st edition, amateur era, 6 clubs. Litoral OSP champions (first title; also won the Copa Venezuela in 1941), Dos Caminos runners-up, defending champions Union Sport Club; Deportivo Espanol (the only colony club) led early and was passed by Litoral and Dos Caminos in the last matches. No table or results printed."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1941",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1941 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "panama-guayaquil-amateur",
+        "9-de-octubre-guayaquil",
+        "italia-guayaquil",
+        "guayaquil-sc-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-871: 6 clubs, single round-robin of 5 rounds, 16 Nov-14 Dec 1941 (infobox); Panama champions on goal difference (both on 8 points), 9 de Octubre runners-up, Italia third, Guayaquil Sport fourth; no relegation (the infobox names Barcelona promoted). The page prints \"Guayaquil Sport\" in the table and rows; staged as guayaquil-sc-guayaquil, the club the same page family prints as \"Guayaquil SC\" (1943 champion list). 15 rows, no dates printed; the table differs from the rows for 3 clubs (exception filed). The infobox says 87 goals, the scores add up to 87."
     }
   ]
 }

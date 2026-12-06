@@ -13,7 +13,10 @@
     "brazil",
     "chile",
     "peru",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -166,6 +169,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -321,6 +399,44 @@
         "https://www.rsssf.org/tablesp/parahist.html"
       ],
       "notes": "R-868: points table only as printed: nine clubs staged (Cerro Porteno first on 26). The tenth entry prints only 'Atletico' on 7 points (club not resolved between Atlantida and Atletico Corrales, not staged). Guarani gained 2 points from a protest after the end of the championship; Libertad won the second-place playoff 5-2 v Guarani. No champion label printed."
+    },
+    {
+      "id": "la-paz-football-association-championship-1944",
+      "competition": "la-paz-football-association-championship",
+      "name": "1944 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "ferroviario-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-871: champion Ferroviario, runner-up The Strongest (RSSSF boldeptchamp and es Wikipedia list). No year page found; no table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1944",
+      "competition": "venezuelan-primera-division",
+      "name": "1944 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "dos-caminos-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-871: champion Dos Caminos Sport Club (named in the prose of the es Wikipedia article on the Venezuelan Primera Division; the 1944 season page returns 404). Runner-up, participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1944",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1944 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "patria-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-871: champion Patria, 10 participants (list of champions on es Wikipedia \"Campeonato Amateur de Guayaquil\"; the 1944 season page is a red link). Runner-up, participants, table and results not printed."
     }
   ]
 }

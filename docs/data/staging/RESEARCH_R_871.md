@@ -18,3 +18,8 @@ Sources: RSSSF `tablesb/bol41.html`, `tablesb/bol42.html`, `tablesb/boldeptchamp
 | Ecuador 1945 | 12 | full | 66 (66) | 11/12 (exception: Espanol) | no dates |
 
 Notes: "Guayaquil Sport" (1941-43 pages) is staged as the existing guayaquil-sc-guayaquil because the page family's champions list prints the same 1943 champion as "Guayaquil SC"; "LDU(G)" in the 1945 rows is ldu-guayaquil. Norte America, Panama, Barcelona, Espanol, Italia, 9 de Octubre, Patria reuse the Guayaquil ids from R-845/R-858 (same printed name, same league); Emelec is the existing club. 7 new clubs: estrella-guayaquil, california-guayaquil, huancavilca-guayaquil, atletico-ilimani-la-paz, san-carlos-la-paz, san-jose-la-paz (not the Oruro club), liceo-la-paz. No page printed the same club on both sides of a match. Cups, Serie B and lower categories, and scorers are not staged.
+
+## Fold (R-871, 2026-12-06)
+- `incoming/R-871/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
