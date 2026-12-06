@@ -300,6 +300,19 @@
     "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923."
   },
   {
+    "id": "argentine-first-league",
+    "name": "Argentine Association Football League",
+    "longName": "The championship of the first Argentine Association Football League (1891)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league-1891",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season."
+  },
+  {
     "id": "argentine-primera-division",
     "name": "Argentine Primera Division",
     "longName": "The Argentine Association Football League championship",
@@ -308,7 +321,17 @@
       "https://www.rsssf.org/tablesa/arg1893.html",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'."
+    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'. ARG-PLAY-7: founded 21 February 1893 (es Wikipedia infobox) by its five founders, the members of its 1893 season: a career that started in Argentina before then (1891) sees the league founded on its day (LeagueFoundingDay); an 1893 start opens it by its edition.",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "founded": "1893-02-21T00:00:00",
+    "founders": [
+      "lomas-athletic",
+      "flores-athletic",
+      "quilmes-club",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ]
   },
   {
     "id": "football-league-fourth",

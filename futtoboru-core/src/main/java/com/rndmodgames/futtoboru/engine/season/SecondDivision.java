@@ -251,7 +251,7 @@ public final class SecondDivision {
     }
 
     /** The league lapses: every club leaves it (friendlies and the cup), no meeting, no more seasons. */
-    static void lapse(SaveGame game, League league, int year) {
+    public static void lapse(SaveGame game, League league, int year) {
         if (league.getLeagueClubs() != null) {
             for (Club c : new ArrayList<>(league.getLeagueClubs())) {
                 Leagues.leave(league, c);

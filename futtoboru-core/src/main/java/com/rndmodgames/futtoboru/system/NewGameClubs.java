@@ -82,6 +82,9 @@ public final class NewGameClubs {
                 }
                 int added = 0;
                 for (Club club : clubs) {
+                    if (DatabaseLoader.getInstance().entersWithItsLeague(club.getDataId())) {
+                        continue; // ARG-PLAY-7: an 1893 founder in an 1891 start enters on its league's day
+                    }
                     if (game.addClub(club)) {
                         added++;
                     }
@@ -114,6 +117,13 @@ public final class NewGameClubs {
     static boolean foundedLater(SaveGame game, Competition comp) {
         if (comp.getDataId() == null || game.getGameStartDate() == null) {
             return false;
+        }
+        if (comp.getEditions() != null) { // ARG-PLAY-7: the start season opens it by its edition (Argentina 1893)
+            for (CompetitionEdition e : comp.getEditions()) {
+                if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                    return false;
+                }
+            }
         }
         for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : DatabaseLoader.getInstance().getFoundedLeagues()) {
             if (f.competitionDataId().equals(comp.getDataId()) && f.founded().isAfter(game.getGameStartDate())) {

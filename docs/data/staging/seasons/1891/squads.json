@@ -47,5 +47,17 @@
       "frederick-archer-1865"
     ],
     "notes": "Only the league's top scorer is named."
+  },
+  {
+    "club": "buenos-aires-football-club",
+    "ground": "flores-old-ground",
+    "players": [],
+    "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season)."
+  },
+  {
+    "club": "belgrano-football-club",
+    "ground": "highfield-belgrano",
+    "players": [],
+    "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season)."
   }
 ]

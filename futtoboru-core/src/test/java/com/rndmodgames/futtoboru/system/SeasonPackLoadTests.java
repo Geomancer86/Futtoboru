@@ -58,8 +58,8 @@ class SeasonPackLoadTests extends BaseTest {
         assertEquals("1888-89", data.squadOf("preston-north-end").season(), "a club's squad is its start-season one");
         GameData shipped = GameData.loadDefault();
         // START-89 (producer 4 Dec, D-2 B for 1889-90): the season-1889-90 pack adds its start season after core's
-        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893"), shipped.getStartSeasons(),
-                "core + the season-1889-90, season-1892-93, season-1893-94, season-1898-99, season-1905-06, season-1919-20, season-1925-26 and season-1893 startSeasons (PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93)");
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893", "1891"), shipped.getStartSeasons(),
+                "core + the season-1889-90, season-1892-93, season-1893-94, season-1898-99, season-1905-06, season-1919-20, season-1925-26, season-1893 and season-1891 startSeasons (PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7)");
         assertEquals("1888-89", shipped.startSeason(), "the default start season stays 1888-89");
     }
 
@@ -107,7 +107,10 @@ class SeasonPackLoadTests extends BaseTest {
         assertTrue(shipped.contains("\nfootball-league-second:\n"), "the record is listed, with no edition");
         // PACK-AR93: likewise the season-1893 pack's Argentine league record (no edition in an 1888-89 game)
         assertTrue(shipped.contains("\nargentine-primera-division:\n"), "the Argentine record is listed, with no edition");
-        assertEquals(shipped.replace("\nfootball-league-second:\n", "\n").replace("\nargentine-primera-division:\n", "\n"), withPack,
+        // ARG-PLAY-7: and the season-1891 pack's 1891 league record
+        assertTrue(shipped.contains("\nargentine-first-league:\n"), "the 1891 record is listed, with no edition");
+        assertEquals(shipped.replace("\nfootball-league-second:\n", "\n").replace("\nargentine-primera-division:\n", "\n")
+                .replace("\nargentine-first-league:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 

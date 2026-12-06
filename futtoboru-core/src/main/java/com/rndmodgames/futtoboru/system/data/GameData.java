@@ -810,7 +810,8 @@ public class GameData {
         }
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
-                    && !playsCountry(season, c.ref("country"))) { // FOUND-DIV3: see playsCountry
+                    && !playsCountry(season, c.ref("country")) // FOUND-DIV3: see playsCountry
+                    && !calendarYearCountry(c.ref("country"))) { // ARG-PLAY-7: founded only in its own careers
                 java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
                 entering.addAll(c.refs("leaguelessClubs")); // PACK-89
                 for (String club : entering) {
@@ -821,6 +822,23 @@ public class GameData {
             }
         }
         return out;
+    }
+
+    /**
+     * ARG-PLAY-7: true when a data season of the country is a calendar-year season (its id a plain year, "1893",
+     * DATA_MODEL MC-03): a league it founds is founded only in a career on its calendar (DatabaseLoader
+     * foundsInThisCareer), so its founders are never later clubs of another country's start.
+     */
+    public boolean calendarYearCountry(String country) {
+        if (country == null) {
+            return false;
+        }
+        for (DataRecord s : all(SEASON)) {
+            if (s.id().matches("\\d{4}") && s.refs("countries").contains(country)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**

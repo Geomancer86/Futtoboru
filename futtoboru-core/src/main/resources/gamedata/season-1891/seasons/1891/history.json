@@ -1,0 +1,58 @@
+[
+  {
+    "id": "history-argentine-association-football-league-founded-1891",
+    "kind": "other",
+    "date": "1891-03-07",
+    "clubs": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ],
+    "summary": "The first Argentine Association Football League is founded at Buenos Aires on 7 March 1891, its president F. L. Wooley, Alec Lamont of St. Andrew's on its board; it aims at a regular championship, a governing body and a code of rules.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Staged era event press-1891-argentine-association-football-league-founded (R-16). Reference only (D17)."
+  },
+  {
+    "id": "history-league-table-1891",
+    "kind": "other",
+    "date": "1891",
+    "clubs": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ],
+    "summary": "Final 1891 table (en Wikipedia; club, points): St. Andrew's 13 (goals 32:11), Old Caledonians 13 (23:12), Buenos Aires and Rosario Railway 6, Buenos Aires F.C. 5, Belgrano F.C. 3. St. Andrew's and Old Caledonians joint champions; St. Andrew's won the playoff of 13 September 1891 at Flores Old Ground 3-1 after extra time. Top scorer F. Archer (Railway), 7.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-16. Points 2 a win and 1 a draw are inferred from the table, not stated. Reference only (D17)."
+  },
+  {
+    "id": "history-argentine-league-dissolved-1891",
+    "kind": "other",
+    "date": "1891-09",
+    "clubs": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ],
+    "summary": "The 1891 association dissolves after its one championship: no league is played in 1892, and a new Argentine Association Football League is founded by Alexander Watson Hutton on 21 February 1893.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Staged era event press-1891-argentine-league-dissolved (month placeholder). Reference only (D17)."
+  }
+]
