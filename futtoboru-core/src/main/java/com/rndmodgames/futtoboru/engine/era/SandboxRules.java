@@ -91,6 +91,18 @@ public final class SandboxRules {
         private final Map<String, Pick> map = new LinkedHashMap<>();
         private boolean ignoreFloors;
         private boolean hazards;
+        private final List<SandboxScope.Rule> scoped = new ArrayList<>();
+        private final Map<String, Integer> links = new LinkedHashMap<>();
+
+        /** LD-13: the scoped rows (world / body / country) of the rule book, in the order written; editable */
+        public List<SandboxScope.Rule> scoped() {
+            return scoped;
+        }
+
+        /** LD-13: the link counts the player set, by {@link SandboxScope#linkKey}; editable */
+        public Map<String, Integer> links() {
+            return links;
+        }
 
         public Picks put(String id, Pick pick) {
             map.put(id, pick);
@@ -178,6 +190,8 @@ public final class SandboxRules {
         }
         picks.ignoreFloors(ignoreFloors(game));
         picks.hazards("true".equals(game.getWorld().get(Hazards.SANDBOX_KEY)));
+        picks.scoped().addAll(SandboxScope.rules(game)); // LD-13
+        picks.links().putAll(SandboxScope.linkCounts(game));
         String text = game.getWorld().get(RULES_KEY);
         if (text != null) {
             for (String part : text.split(";")) {
@@ -287,6 +301,7 @@ public final class SandboxRules {
         } else {
             game.getWorld().remove(Hazards.SANDBOX_KEY);
         }
+        SandboxScope.store(game, picks.scoped(), picks.links()); // LD-13: read from the next match / rollover
         return changed.size();
     }
 
@@ -330,6 +345,7 @@ public final class SandboxRules {
                 out.add(label(e, p));
             }
         }
+        out.addAll(SandboxScope.labels(game)); // LD-13
         return out;
     }
 
@@ -345,7 +361,7 @@ public final class SandboxRules {
         }
         String text = world.get(RULES_KEY);
         String floors = "true".equals(world.get(FLOORS_KEY)) ? LanguageModLoader.getValue("sandbox_tag_floors") : "";
-        int n = text == null || text.isBlank() ? 0 : text.split(";").length;
+        int n = (text == null || text.isBlank() ? 0 : text.split(";").length) + SandboxScope.count(world);
         if (n == 0) {
             return LanguageModLoader.getValue("sandbox_tag") + floors;
         }

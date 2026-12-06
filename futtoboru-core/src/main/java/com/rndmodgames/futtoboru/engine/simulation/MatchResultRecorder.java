@@ -326,7 +326,10 @@ public class MatchResultRecorder {
         int awayScore = match.getAwayGoals();
 
         League league = findLeagueForMatch(match, homeClub, awayClub);
-        CompetitionRules rules = league != null ? league.getRulesOrDefault() : CompetitionRules.createDefaultRules();
+        // LD-13: a Sandbox row for the league's country or body comes first
+        CompetitionRules rules = league != null
+                ? com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(game(), league)
+                : CompetitionRules.createDefaultRules();
 
         homeClub.setMatchesPlayed(homeClub.getMatchesPlayed() + 1);
         awayClub.setMatchesPlayed(awayClub.getMatchesPlayed() + 1);

@@ -9,6 +9,8 @@ import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.rndmodgames.futtoboru.engine.era.SandboxRules;
+import com.rndmodgames.futtoboru.engine.era.SandboxScope;
+import com.rndmodgames.futtoboru.tables.authority.RuleBookPanel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -36,6 +38,39 @@ class SandboxRuleBookLayoutTest extends SaveScreenHarness {
             assertTrue(page.contains("Never"), "the choices are words");
             assertSound("Authorities, Sandbox rule book " + size[0]);
         }
+    }
+
+    /**
+     * LD-13: the rule book's scope column (Rule, Scope, Where, Value) and the pyramid-link rows fit 1280x720 and
+     * 960x540; Add then Save writes a country-scoped rule into the save, shown in words on the page.
+     */
+    @Test
+    void theScopeColumnAndLinkRowsFitAndAddARule() {
+        WorldOptions.recordWorldMode(game, WorldMode.SANDBOX);
+        SandboxRules.seed(game, new SandboxRules.Picks());
+        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+            openScreen(size[0], size[1]);
+            open(GameScreenId.AUTHORITY);
+            for (String name : new String[] { RuleBookPanel.SCOPE_TABLE, RuleBookPanel.SCOPE_KIND,
+                    RuleBookPanel.SCOPE_WHERE, RuleBookPanel.SCOPE_ADD, RuleBookPanel.LINK_TABLE }) {
+                assertNotNull(stage().getRoot().findActor(name), name);
+            }
+            String page = text(stage().getRoot());
+            for (String words : new String[] { "Rules by scope", "Scope", "Where", "Promotion and relegation",
+                    "automatic places" }) {
+                assertTrue(page.contains(words), words);
+            }
+            assertFits("rule book with the scope column " + size[0]);
+        }
+        pressAndFrame(stage().getRoot().findActor(RuleBookPanel.SCOPE_ADD));
+        assertNotNull(stage().getRoot().findActor(RuleBookPanel.SCOPE_REMOVE + 0), "the new row");
+        pressAndFrame(stage().getRoot().findActor(RuleBookPanel.SAVE));
+        String scoped = game.getWorld().get(SandboxScope.SCOPED_KEY);
+        assertNotNull(scoped, "saved");
+        assertTrue(scoped.startsWith("league.pointsWin@country:") && scoped.endsWith("=3"), scoped);
+        open(GameScreenId.AUTHORITY);
+        assertTrue(text(stage().getRoot()).contains("Points for a win: 3 (Country: "), "in words");
+        assertFits("rule book with a scoped row 960");
     }
 
     @Test
