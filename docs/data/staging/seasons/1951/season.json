@@ -1,0 +1,117 @@
+{
+  "id": "1951",
+  "name": "1951 Season",
+  "description": "Staged pack for the 1951 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1951-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru51.html",
+    "https://www.rsssf.org/tablesa/arg51.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru51.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "First match printed 1951-04-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "Last match printed within 1951: 1951-12-05 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg51.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1951",
+      "competition": "uruguayan-primera-division",
+      "name": "1951 Uruguayan Primera Division",
+      "participants": [
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru51.html"
+      ],
+      "notes": "R-873: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Montevideo Wanderers relegated. Table differs from the rows for Nacional and Danubio (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1951",
+      "competition": "argentine-primera-division",
+      "name": "1951 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "quilmes-cricket-club",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg51.html"
+      ],
+      "notes": "R-873: 17 clubs, 34 rounds, 272 rows + a two-leg championship playoff (Racing Club v Banfield, 1 and 5 Dec, Racing champions); Quilmes and Gimnasia y Esgrima relegated. Table (arghist) equals the rows for every club (Racing printed without a position)."
+    }
+  ]
+}
