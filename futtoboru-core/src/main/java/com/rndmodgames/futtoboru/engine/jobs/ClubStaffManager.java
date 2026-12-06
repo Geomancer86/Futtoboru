@@ -232,6 +232,12 @@ public class ClubStaffManager {
         return candidate;
     }
 
+    /** MGR-11 (D73): BUG-10's standing test on his name as the club hears it (discounted by distance abroad) */
+    private boolean lacksStandingAt(Person person, Club club, Integer min) {
+        return min != null && min > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, person, club) < min;
+    }
+
     /**
      * JOB-02: the man {@link #appointCandidate} would appoint, not yet hired (a generated man is already among the
      * game's persons, out of work), so the club can weigh him against other clubs' secretaries who apply
@@ -255,8 +261,10 @@ public class ClubStaffManager {
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
                     && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())
-                    && !JobManager.lacksStanding(person, min)
-                    && (rung == null || com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(person, rung))) {
+                    && !lacksStandingAt(person, club, min)
+                    && (rung == null || com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(person, rung))
+                    && (rung == null || com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame,
+                            person, club))) { // MGR-11 (D73): the foreign-coach era rule, as for the player
                 pool.add(person); // G-05: never the man this club's committee dismissed; BUG-10: a man of its standing
             }
         }

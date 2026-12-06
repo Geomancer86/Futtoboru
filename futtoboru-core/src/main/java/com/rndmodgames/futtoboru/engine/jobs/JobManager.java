@@ -669,8 +669,9 @@ public class JobManager {
      * @return Match percentage (0-100)
      */
     private Integer calculateMatchPercentage(Person applicant, JobOpening jobOpening) {
-        // v1.0: Simple calculation based on reputation
-        Integer applicantRep = applicant.getReputation();
+        // v1.0: Simple calculation based on reputation; MGR-11 (D73): as the club hears it, discounted by distance
+        Integer applicantRep = com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant,
+                currentGame.getClubById(jobOpening.getClubId()));
         Integer minRep = minStandingFor(currentGame, applicant, jobOpening.getMinReputation()); // DIFF-02
 
         if (minRep == null || minRep <= 0 || applicantRep >= minRep) {
@@ -736,13 +737,17 @@ public class JobManager {
         boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, applicant.getId());
         // BUG-10: a club wants a man of its standing
         Integer askedStanding = minStandingFor(currentGame, applicant, jobOpening.getMinReputation());
-        boolean shortOfStanding = lacksStanding(applicant, askedStanding);
+        // MGR-11 (D73): his name as the club hears it, discounted by distance; a foreign man where the era bars one
+        boolean shortOfStanding = askedStanding != null && askedStanding > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club) < askedStanding;
+        boolean foreignBarred = club != null
+                && !com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame, applicant, club);
         // MGR-08 (D73): a top post two rungs above his last one wants a name (PostAdvert.STEP_UP_STANDING)
         Profession post = DatabaseLoader.getInstance().getProfessionById(jobOpening.getProfessionId());
         boolean outOfReach = club != null && RoleTitles.isTopPost(post)
                 && !PostAdvert.mayApply(currentGame, applicant, club);
         // v1.0: Simple logic - make offer if match percentage >= 70%
-        if (!dismissedHere && !shortOfStanding && !outOfReach && matchPercentage != null && matchPercentage >= 70
+        if (!dismissedHere && !shortOfStanding && !outOfReach && !foreignBarred && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
             application.setStatus(ApplicationStatus.OFFER_RECEIVED);
         } else {
@@ -753,7 +758,9 @@ public class JobManager {
                     + (dismissedHere ? ", dismissed here" : "") + ")");
             if (club != null && applicant == currentGame.getOwner()) {
                 // WHY-AUDIT: every turning-down of the player's letter says why
-                if (outOfReach && !dismissedHere && !shortOfStanding) {
+                if (foreignBarred && !dismissedHere) {
+                    sendRefusal(applicant, club, "mgr11_refused_foreign", askedStanding);
+                } else if (outOfReach && !dismissedHere && !shortOfStanding) {
                     sendRefusal(applicant, club, "mgr08_refused_rung", PostAdvert.STEP_UP_STANDING);
                 } else {
                     sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
@@ -780,8 +787,12 @@ public class JobManager {
         String why = "job_refused_standing".equals(reasonKey)
                 ? com.rndmodgames.futtoboru.system.newgame.DifficultyDial.why(currentGame,
                         com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME) : ""; // DIFF-02
+        // MGR-11 (D73): a standing refusal names his name as this club hears it (discounted by distance abroad)
+        int standing = "job_refused_standing".equals(reasonKey)
+                ? com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club)
+                : applicant.getReputation();
         message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
-                applicant.getReputation(), asked) + (why.isEmpty() ? "" : "\n\n" + why));
+                standing, asked) +(why.isEmpty() ? "" : "\n\n" + why));
         message.setIsRead(false);
         message.setIsDeleted(false);
         if (currentGame.getAllMessages() == null) {
