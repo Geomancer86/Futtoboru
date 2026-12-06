@@ -76,6 +76,8 @@ class EraScopeTests {
         assertFalse(EraRules.at(DAY, (String) null).appliedEvents().contains(ITALY_ONLY),
                 "no competition, no country: no country-scoped rule");
         assertFalse(EraRules.at(DAY, "football-league-second").appliedEvents().contains(ITALY_ONLY),
+                "an English division (season pack record)");
+        assertFalse(EraRules.at(DAY, "no-such-competition").appliedEvents().contains(ITALY_ONLY),
                 "an id without a record: no country-scoped rule");
         assertTrue(EraRules.at(DAY, "italy", null).appliedEvents().contains(ITALY_ONLY), "an Italian read");
         assertEquals(10, EraRules.at(DAY, "italy", null).getInt("rules.restartDistanceYd"));
@@ -86,14 +88,37 @@ class EraScopeTests {
     @Test
     void theLeagueFamilyReachesTheThirdDivisions() throws IOException {
         EraRules.testLoaded = withScopedEvents();
-        for (String id : List.of("football-league", "football-league-third", "football-league-third-north",
-                "football-league-third-south")) {
+        for (String id : List.of("football-league", "football-league-second", "football-league-third",
+                "football-league-third-north", "football-league-third-south")) {
             assertTrue(EraRules.at(DAY, id).appliedEvents().contains(LEAGUE_ONLY), id);
             assertEquals("TEST", EraRules.at(DAY, id).getString("rules.penaltyArea"), id);
         }
         for (String id : List.of("fa-cup", "scottish-league", "scottish-cup")) {
             assertFalse(EraRules.at(DAY, id).appliedEvents().contains(LEAGUE_ONLY), id);
         }
+    }
+
+    @Test
+    void theSecondDivisionRecordIsEnglishAndInTheLeagueFamily() {
+        assertArrayEquals(new String[] { "england", "football-league" },
+                EraRules.competitionScope("football-league-second"));
+    }
+
+    /** ER65-01b: nets in League, Second Division and FA Cup matches from 1891-92 (as before the scoped read). */
+    @Test
+    void goalNetsReachTheLeagueAndTheFaCup() {
+        LocalDate before = LocalDate.of(1891, 8, 31);
+        LocalDate after = LocalDate.of(1891, 9, 1);
+        for (String id : java.util.Arrays.asList("football-league", "fa-cup", "football-league-second",
+                "scottish-league", "scottish-cup", null)) {
+            assertFalse(EraRules.goalNets(before, id), "none before 1891-92: " + id);
+            assertTrue(EraRules.goalNets(after, id), "nets from 1891-92: " + id);
+            assertTrue(EraRules.goalNets(LocalDate.of(1893, 1, 7), id), "nets in 1892-93: " + id);
+        }
+        assertTrue(EraRules.refereeOnField(after, "fa-cup"));
+        assertFalse(EraRules.refereeOnField(before, "football-league"));
+        assertTrue(com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
+                .forEra(EraRules.at(after, "fa-cup"), 110, 70).nets(), "the ECS pitch of a cup tie");
     }
 
     @Test
@@ -118,7 +143,8 @@ class EraScopeTests {
     void noMatchPathCallsTheUnscopedRead() throws IOException {
         Path root = Paths.get("src/main/java/com/rndmodgames/futtoboru");
         List<String> offenders = new ArrayList<>();
-        for (String dir : List.of("engine/simulation", "engine/injuries", "match")) {
+        for (String dir : List.of("engine/simulation", "engine/injuries", "engine/report", "engine/officials",
+                "engine/messages", "match")) {
             Path d = root.resolve(dir);
             if (!Files.isDirectory(d)) {
                 continue;
@@ -136,9 +162,21 @@ class EraScopeTests {
         assertTrue(offenders.isEmpty(), "unscoped EraRules.at(date) in match code: " + offenders);
     }
 
-    /** True when the source calls {@code EraRules.at(...)} with one argument (no top-level comma). */
+    /** The era reads that take a competition: a one-argument call of any of them is unscoped (ER65-01b). */
+    private static final List<String> SCOPED_READS = List.of("EraRules.at(", "era().at(", "EraRules.goalNets(",
+            "EraRules.refereeOnField(");
+
+    /** True when the source calls one of {@link #SCOPED_READS} with one argument (no top-level comma). */
     static boolean hasUnscopedCall(String src) {
-        String needle = "EraRules.at(";
+        for (String needle : SCOPED_READS) {
+            if (hasUnscopedCall(src, needle)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static boolean hasUnscopedCall(String src, String needle) {
         for (int i = src.indexOf(needle); i >= 0; i = src.indexOf(needle, i + 1)) {
             int depth = 1;
             boolean comma = false;
@@ -166,5 +204,10 @@ class EraScopeTests {
         assertTrue(hasUnscopedCall("x = EraRules.at(m.getDate().toLocalDate());"));
         assertFalse(hasUnscopedCall("x = EraRules.at(date, competition);"));
         assertFalse(hasUnscopedCall("x = EraRules.at(f(a, b), c);"));
+        assertTrue(hasUnscopedCall("p = PitchParams.forEra(era().at(date), l, w);"));
+        assertFalse(hasUnscopedCall("r = era().at(date, null, competition);"));
+        assertTrue(hasUnscopedCall("n = EraRules.goalNets(day);"));
+        assertTrue(hasUnscopedCall("n = EraRules.refereeOnField(f.date());"));
+        assertFalse(hasUnscopedCall("n = EraRules.refereeOnField(f.date(), f.competitionId());"));
     }
 }

@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -97,7 +98,8 @@ class Carry91RolloverTests extends BaseTest {
         assertEquals(start, db.getStartSeason(), "the database's start season");
         GameData data = db.getGameData();
         assertNotNull(data.get(GameData.SEASON, "1891-92"), start + ": the follow-on pack is loaded");
-        assertFalse(data.isStartSeason("1890-91"), "1890-91 is reached by carrying on, not a New Game start");
+        // SCOT-PLAY-1 made 1890-91 a start season (the Scottish start); this career still carries into it
+        assertNotEquals("1890-91", db.getStartSeason(), "1890-91 is reached by carrying on, not a New Game start");
         int before = ContractCalendar.seasonOf(LAST_DAY);
         int after = ContractCalendar.seasonOf(ROLLOVER);
         assertEquals(1890, before, "30 April 1891 is 1890-91");

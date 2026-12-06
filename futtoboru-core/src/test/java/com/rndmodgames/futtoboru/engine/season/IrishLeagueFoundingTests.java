@@ -60,7 +60,7 @@ class IrishLeagueFoundingTests extends BaseTest {
         newGame();
         GameData data = DatabaseLoader.getInstance().getGameData();
         assertNotNull(data.get(GameData.SEASON, "1890-91"), "1890-91 is loaded");
-        assertFalse(data.isStartSeason("1890-91"), "a follow-on season is not offered at New Game");
+        // SCOT-PLAY-1 made 1890-91 a start season (the Scottish start); the pack still gives the season its rules
         assertEquals(LocalDate.of(1890, 9, 6), SeasonCalendar.forSeason(1890, "england").leagueOpening(),
                 "the real first League Saturday of 1890-91");
         BigDecimal top1890 = leagueTop(1890);

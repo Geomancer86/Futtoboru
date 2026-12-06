@@ -209,22 +209,7 @@ public class MatchSimulator {
 
     /** E-19d: data id of the match's competition (null: a friendly, or a competition made without one). */
     static String competitionDataId(SaveGame game, Match match) {
-        Long id = match.getCompetitionId();
-        if (id == null || game == null) {
-            return null;
-        }
-        for (List<com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(game.getAllLeagues(),
-                game.getAllCups())) {
-            if (list == null) {
-                continue;
-            }
-            for (com.rndmodgames.futtoboru.data.Competition c : list) {
-                if (c != null && id.equals(c.getId())) {
-                    return c.getDataId();
-                }
-            }
-        }
-        return null;
+        return com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match);
     }
 
     /**
