@@ -64,6 +64,8 @@ public final class CharityCups {
     static final int DEBT_LEVEL = 2;
     /** The weeks after the first round an AI club's fixtures are counted for congestion. */
     static final int CONGESTION_DAYS = 28;
+    /** How far past a round's base day the draw looks for a day all its clubs are free (FIX-DEVREDS). */
+    static final int MAX_SEARCH_DAYS = 366;
 
     private CharityCups() {
     }
@@ -381,8 +383,11 @@ public final class CharityCups {
             if (previous != null && base.isBefore(previous.plusDays(3))) {
                 base = previous.plusDays(3);
             }
+            // FIX-DEVREDS (D31): the search used to stop after 21 days and then book the round on its base day anyway,
+            // a double booking for every club busy there. It now runs on to the first day all the clubs are free (the
+            // summer is empty, so a day is always found well within a year).
             LocalDate pick = null;
-            for (int offset = 0; offset < 21 && pick == null; offset++) {
+            for (int offset = 0; offset < MAX_SEARCH_DAYS && pick == null; offset++) {
                 LocalDate d = base.plusDays(offset);
                 if (d.getDayOfWeek() != DayOfWeek.SUNDAY && allFree(game, clubs, d)) {
                     pick = d;
@@ -390,6 +395,8 @@ public final class CharityCups {
             }
             if (pick == null) {
                 pick = base;
+                Log.warn(Log.ENGINE_CUP, "CharityCups", "no free day for a round within " + MAX_SEARCH_DAYS
+                        + " days of " + base + ": booked on it");
             }
             out.add(pick.atTime(SeasonCalendar.KICK_OFF));
             previous = pick;
