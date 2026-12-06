@@ -153,6 +153,11 @@ public class PlayerContract implements Serializable {
     /** RET-02f: the club whose terms he has, when another club's approach was why he declined (null otherwise) */
     private String refusalClub;
 
+    /** TRF-04: the last season of a multi-season engagement (null = ends with {@link #season}; a save made before has none) */
+    private Integer lastSeason;
+    /** TRF-04: the years the retained-list terms run (null = 1; the secretary's choice where the rule allows more) */
+    private Integer offeredYears;
+
     // ========================================
     // CONSTRUCTORS
     // ========================================
@@ -757,6 +762,7 @@ public class PlayerContract implements Serializable {
     /** Clears the retained-list marks (a new engagement starts without them) */
     public void clearRetainedList() {
         retain = null;
+        offeredYears = null;
         offeredWage = null;
         offeredSummerWage = null;
         offerSentDate = null;
@@ -765,6 +771,36 @@ public class PlayerContract implements Serializable {
         refusalReason = null;
         refusalShillings = null;
         refusalClub = null;
+    }
+
+    /** TRF-04: the season his engagement ends with (the one it is for, unless it runs on) */
+    public int expirySeason() {
+        int own = season != null ? season : 0;
+        return lastSeason != null && lastSeason > own ? lastSeason : own;
+    }
+
+    /** TRF-04: true when he is engaged beyond the season it is for (no retain or release decision at its end) */
+    public boolean runsOn() {
+        return lastSeason != null && season != null && lastSeason > season;
+    }
+
+    /** TRF-04: the last season of the engagement, or null when it ends with its own season */
+    public Integer getLastSeason() {
+        return lastSeason;
+    }
+
+    public void setLastSeason(Integer lastSeason) {
+        this.lastSeason = lastSeason;
+    }
+
+    /** TRF-04: the years of the terms offered at the retained list (1 when none was chosen) */
+    public int getOfferedYears() {
+        return offeredYears != null && offeredYears > 1 ? offeredYears : 1;
+    }
+
+    /** TRF-04: 1 is stored as nothing, so a one-season career saves exactly as before */
+    public void setOfferedYears(int years) {
+        this.offeredYears = years > 1 ? years : null;
     }
 
     public boolean isOpenToOffers() {

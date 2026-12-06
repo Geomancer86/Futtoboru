@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.recruitment.Trials;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -398,6 +399,41 @@ class RecruitmentScreensLayoutTest extends ScreenHarness {
                 stage.dispose();
             }
         }
+    }
+
+    /** TRF-04: from 1946-47 the terms form offers the term (1 to 3 seasons) with its why line; before, nothing */
+    @Test
+    void theSigningFormOffersTheTermFrom1946AndFits() {
+        Player man = firstMan();
+        java.time.LocalDateTime oct1950 = java.time.LocalDateTime.of(1950, 10, 7, 12, 0);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                Offer draft = Signings.draft(save, mine, man, oct1950);
+                Signings.setKind(draft, true);
+                com.kotcrab.vis.ui.widget.VisTable form = SigningForm.form(save, mine, man, draft, null, oct1950,
+                        Futtoboru.randomOf(application), r -> { }, () -> { }, () -> { });
+                place(stage, size, form);
+                String where = where("signing form 1950", size);
+                assertFits(stage, form, where);
+                assertEveryButtonListens(form, where);
+                assertNotNull(form.findActor("years"), where + ": the term line");
+                assertNotNull(form.findActor("years-less"), where);
+                assertNotNull(form.findActor("years-more"), where);
+                assertEquals(LanguageModLoader.getValue("contract_years_why"),
+                        ((com.badlogic.gdx.scenes.scene2d.ui.Label) form.findActor("years-why")).getText().toString(), where);
+                press((VisTextButton) form.findActor("years-more"));
+                assertEquals(2, draft.getYears(), where + ": one press, two seasons");
+            } finally {
+                stage.dispose();
+            }
+        }
+        java.time.LocalDateTime oct1901 = java.time.LocalDateTime.of(1901, 10, 7, 12, 0);
+        Offer early = Signings.draft(save, mine, man, oct1901);
+        Signings.setKind(early, true);
+        com.kotcrab.vis.ui.widget.VisTable form = SigningForm.form(save, mine, man, early, null, oct1901,
+                Futtoboru.randomOf(application), r -> { }, () -> { }, () -> { });
+        assertNull(form.findActor("years"), "one-season engagements in 1901: no term line");
     }
 
     /** NEG-UX: the form shows his ask against the offer (word + stars), a suggested wage, help, and fits */

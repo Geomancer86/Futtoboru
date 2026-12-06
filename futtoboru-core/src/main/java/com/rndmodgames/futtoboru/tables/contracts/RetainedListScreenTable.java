@@ -174,6 +174,8 @@ public class RetainedListScreenTable extends VisTable {
         UiFit.open(scroll);
         this.add(scroll).grow().row();
 
+        addUnderContract(season); // TRF-04: the men whose engagement runs on need no decision
+
         this.add(termsPanel(manager, season)).left().row();
 
         int ready = counts.ready();
@@ -270,6 +272,11 @@ public class RetainedListScreenTable extends VisTable {
             rows.row();
         }
         content.add(rows).left().top();
+        VisTable running = underContract(season);
+        if (running != null) {
+            content.row();
+            content.add(running).left().padTop(UiTheme.space("sm")).row(); // TRF-04
+        }
         UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
@@ -612,6 +619,7 @@ public class RetainedListScreenTable extends VisTable {
             });
             stepper.add(summer).padLeft(UiTheme.space("sm"));
             panel.add(stepper).left().colspan(2).row();
+            addYearsRow(panel, manager, p, c, season); // TRF-04
         } else {
             VisLabel why = new WrapLabel(text(lockedKey(state, c)));
             why.setName("terms-why");
@@ -643,6 +651,76 @@ public class RetainedListScreenTable extends VisTable {
             panel.add(likely).left().colspan(2).row();
         }
         return panel;
+    }
+
+    /**
+     * TRF-04: where the era allows engagements of more than a season, the term offered with a shorter / longer press and
+     * the why line ("longer terms hold him, but bind the wage").
+     */
+    private void addYearsRow(VisTable panel, ContractManager manager, Player p, PlayerContract c, int season) {
+        if (c.isAmateur() || com.rndmodgames.futtoboru.engine.contracts.ContractYears.maxYears(season + 1) <= 1) {
+            return;
+        }
+        VisTable row = new VisTable(true);
+        VisLabel years = new WrapLabel(LanguageModLoader.format("retained_terms_years",
+                com.rndmodgames.futtoboru.engine.contracts.ContractYears.yearsWord(c.getOfferedYears())));
+        years.setName("terms-years");
+        row.add(years).left();
+        VisTextButton shorter = new VisTextButton(text("contract_years_shorter"));
+        shorter.setName("years-less");
+        shorter.addListener(termsChange(() -> manager.changeOfferedYears(currentClub, c, -1), p, c));
+        row.add(shorter);
+        VisTextButton longer = new VisTextButton(text("contract_years_longer"));
+        longer.setName("years-more");
+        longer.addListener(termsChange(() -> manager.changeOfferedYears(currentClub, c, 1), p, c));
+        row.add(longer);
+        panel.add(row).left().colspan(2).row();
+        VisLabel why = new WrapLabel(text(com.rndmodgames.futtoboru.engine.contracts.ContractYears.WHY_KEY));
+        why.setName("years-why");
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.secondary"));
+        panel.add(why).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+    }
+
+    private void addUnderContract(int season) {
+        VisTable card = underContract(season);
+        if (card != null) {
+            this.add(card).left().row();
+        }
+    }
+
+    /**
+     * TRF-04: "Under contract": the club's men whose engagement runs past this season, with the seasons left; they are
+     * not on the retained list and need no decision. Null when there are none (always before 1946).
+     */
+    VisTable underContract(int season) {
+        List<PlayerContract> running = new java.util.ArrayList<>();
+        for (PlayerContract c : currentClub.getPlayerContracts()) {
+            if (c != null && Integer.valueOf(season).equals(c.getSeason()) && c.runsOn()) {
+                running.add(c);
+            }
+        }
+        if (running.isEmpty()) {
+            return null;
+        }
+        VisTable card = Cards.card();
+        card.setName("under-contract");
+        card.add(PerceptionCard.strong(text("retained_running_title"))).left().row();
+        for (PlayerContract c : running) {
+            Player p = ContractManager.playerOf(currentClub, c);
+            if (p == null) {
+                continue;
+            }
+            VisTable line = new VisTable(true);
+            line.add(nameLink(p)).left().width(UiTheme.size("col.label"));
+            VisLabel left = new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.ContractYears.leftLine(c, season,
+                    ContractCalendar.seasonName(currentClub, c.expirySeason())));
+            left.setName("years-left");
+            left.setWrap(true);
+            line.add(left).left().width(UiTheme.size("text.wrap.narrow"));
+            card.add(line).left().row();
+        }
+        return card;
     }
 
     /** "3s a week more than he has now; the wage bill for 1889-90 stands at £14 2s a week." */

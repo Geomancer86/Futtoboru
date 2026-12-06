@@ -1989,6 +1989,32 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "contract-1946-multi-season",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-06-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.contractMaxYears",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.contract-1946-multi-season"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-04 (D73): from the first post-war season engagements may run one to three seasons, in every country. Placeholder (D30) until research sources the term limits per country and league (TRANSFERS_ABROAD section 4: option year where sourced, verify). Baseline 1: one season, as before."
+  },
+  {
     "id": "league-1947-maximum-wage-twelve",
     "kind": "authority",
     "authority": "football-league",

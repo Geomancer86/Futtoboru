@@ -286,6 +286,88 @@ class RetainedListScreenLayoutTest extends BaseTest {
         }
     }
 
+    // ------------------------------------------------------------------------------------ TRF-04: multi-season terms
+
+    /** 1950-51: three men are engaged to 1952-53 (they need no decision); the rest end this season */
+    private void multiSeason1950() {
+        world.game.setContractsSeason(1950);
+        for (PlayerContract c : mine.getPlayerContracts()) {
+            c.setSeason(1950);
+            c.setEndDate(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(1950));
+        }
+        for (int i = 0; i < 3; i++) {
+            mine.getPlayerContracts().get(i).setLastSeason(1952);
+        }
+    }
+
+    @Test
+    void theOpenListShowsTheMenUnderContractTheYearsStepperAndItsWhyLineAndFits() {
+        multiSeason1950();
+        world.game.setGameDate(LocalDateTime.of(1951, 4, 20, 12, 0));
+        world.engine.getContractManager().offerAsking(mine, world.engine.getContractManager().endingContracts(mine).get(0));
+        for (float[] size : SIZES) {
+            for (PlayerContract c : mine.getPlayerContracts()) {
+                c.setOfferedYears(1); // each size starts from a one-season offer
+            }
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "1950 open " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                assertNotNull(screen.findActor("under-contract"), where + ": the men under contract");
+                assertEquals(3, named(screen, "years-left").size(), where + ": years left on each of the three");
+                assertTrue(labelText(screen, "years-left").contains("3 years left"), where);
+                assertNotNull(screen.findActor("years-less"), where);
+                assertNotNull(screen.findActor("years-more"), where);
+                assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("contract_years_why"),
+                        labelText(screen, "years-why"), where);
+                assertTrue(labelText(screen, "terms-years").contains("1 year"), where);
+                ((VisTextButton) screen.findActor("years-more")).toggle();
+                settle(stage);
+                assertTrue(labelText(screen, "terms-years").contains("2 years"), where + ": one press, two years");
+                assertTrue(text(screen).contains(", 2 years"), where + ": the row sentence names the term");
+                assertFits(stage, screen, where + " after a press");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void theClosedRegisterListsTheMenUnderContractAndFits() {
+        multiSeason1950();
+        world.game.setGameDate(LocalDateTime.of(1951, 3, 1, 12, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "1950 closed " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertNotNull(screen.findActor("under-contract"), where);
+                assertEquals(3, named(screen, "years-left").size(), where);
+                assertNull(screen.findActor("years-more"), where + ": no control on the register");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void beforeTheRuleTheListHasNoTermControlsAndNoUnderContractCard() {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        world.engine.getContractManager().offerAsking(mine, world.engine.getContractManager().endingContracts(mine).get(0));
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            assertNull(screen.findActor("under-contract"));
+            assertNull(screen.findActor("years-more"));
+            assertNull(screen.findActor("terms-years"));
+        } finally {
+            stage.dispose();
+        }
+    }
+
     // ------------------------------------------------------------------------------------ RET-02d: every press
 
     /** The names of every control the open list may draw; a new unnamed or unknown control fails the sweep */

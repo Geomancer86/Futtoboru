@@ -49,6 +49,8 @@ public class Offer implements Serializable {
     private Integer askedPence;
     /** the offers this club made him so far, this one included */
     private int round = 1;
+    /** TRF-04: the seasons the engagement runs (null = 1; only where the era rule allows more) */
+    private Integer years;
 
     public Offer() {
     }
@@ -205,6 +207,16 @@ public class Offer implements Serializable {
 
     public void setAskedPence(Integer askedPence) {
         this.askedPence = askedPence;
+    }
+
+    /** TRF-04: the seasons the terms run (1 when none was chosen) */
+    public int getYears() {
+        return years != null && years > 1 ? years : 1;
+    }
+
+    /** TRF-04: 1 is stored as nothing, so an offer of one season saves exactly as before */
+    public void setYears(int years) {
+        this.years = years > 1 ? years : null;
     }
 
     public int getRound() {

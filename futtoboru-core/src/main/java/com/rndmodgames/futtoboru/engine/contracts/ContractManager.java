@@ -307,7 +307,7 @@ public class ContractManager {
         }
         int running = runningSeason(g, club);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && Integer.valueOf(running).equals(c.getSeason())) {
+            if (c != null && Integer.valueOf(running).equals(c.getSeason()) && !c.runsOn()) { // TRF-04
                 out.add(c);
             }
         }
@@ -705,7 +705,11 @@ public class ContractManager {
         for (Club club : clubs) {
             boolean managed = mine != null && mine.getId() != null && mine.getId().equals(club.getId());
             List<PlayerContract> ending = endingOf(club, season);
-            if (ending.isEmpty()) {
+            // TRF-04: the men whose engagement runs on are kept without a decision (none before 1946)
+            int carried = carryOn(g, club, season, ContractCalendar.nextSeasonStart(club, season),
+                    ContractCalendar.seasonEnd(club, season + 1));
+            stayed += carried;
+            if (ending.isEmpty() && carried == 0) {
                 continue;
             }
             LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
@@ -753,7 +757,10 @@ public class ContractManager {
                 dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
-                    PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
+                    // TRF-04: the secretary's term where he decided the man; the club's rule for the committee and the AI
+                    int years = managed && !byCommittee.contains(c) ? c.getOfferedYears()
+                            : ContractYears.aiYears(p, day, next);
+                    PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next), years);
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
@@ -869,7 +876,7 @@ public class ContractManager {
         }
         LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && (Integer.valueOf(season).equals(c.getSeason())
+            if (c != null && ((Integer.valueOf(season).equals(c.getSeason()) && !c.runsOn()) // TRF-04: a longer term runs on
                     || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
                 ending.add(c);
             }
@@ -899,6 +906,62 @@ public class ContractManager {
         }
     }
 
+    /**
+     * TRF-04: the club's engagements that run on past {@code season} go on into the next one as they are: the same
+     * wage and summer pay (no cap cut: a man keeps what he signed), the retained-list marks cleared, his last season
+     * kept. No retain or release decision and no answer.
+     *
+     * @return how many men were carried on
+     */
+    int carryOn(SaveGame g, Club club, int season, LocalDateTime start, LocalDateTime end) {
+        int carried = 0;
+        List<PlayerContract> contracts = club.getPlayerContracts();
+        for (int i = 0; i < contracts.size(); i++) {
+            PlayerContract c = contracts.get(i);
+            if (c == null || !Integer.valueOf(season).equals(c.getSeason()) || !c.runsOn()) {
+                continue;
+            }
+            PlayerContract next = new PlayerContract();
+            next.setId(g.getIdAllocator().nextId());
+            next.setPlayerId(c.getPlayerId());
+            next.setClubId(c.getClubId());
+            next.setContractType(c.getContractType());
+            next.setSeason(season + 1);
+            next.setLastSeason(c.getLastSeason());
+            next.setStartDate(start);
+            next.setEndDate(end);
+            next.setContractLengthMonths(12);
+            next.setWeeklyWage(c.getWeeklyWage());
+            next.setSummerWage(c.getSummerWage());
+            next.setWeeklyExpenses(c.getWeeklyExpenses());
+            next.setJobFound(c.getJobFound());
+            next.setJobWage(c.getJobWage());
+            next.setIsActive(true);
+            contracts.set(i, next);
+            carried++;
+        }
+        return carried;
+    }
+
+    /**
+     * TRF-04: lengthens or shortens the term offered at the retained list by {@code delta} seasons, within the rule
+     * for next season (never below 1). A changed offer is a draft again, as a changed wage is.
+     */
+    public void changeOfferedYears(Club club, PlayerContract c, int delta) {
+        if (c == null || c.getRetain() != PlayerContract.Retain.RETAINED || c.isAmateur()
+                || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
+            return;
+        }
+        int next = runningSeason(game(), club) + 1;
+        int years = ContractYears.clamp(c.getOfferedYears() + delta, next);
+        if (years == c.getOfferedYears()) {
+            return;
+        }
+        c.setOfferedYears(years);
+        c.setAnswer(null);
+        c.setOfferSentDate(null);
+    }
+
     /** The accepted terms as a new one-season engagement (same man, club and type). */
     PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
         return renew(old, band, season, start, ContractCalendar.seasonEnd(season));
@@ -906,7 +969,14 @@ public class ContractManager {
 
     /** FIX-CAL-COUNTRY: the same, ending on the club's country's season end */
     PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start, LocalDateTime end) {
+        return renew(old, band, season, start, end, 1);
+    }
+
+    /** TRF-04: the same for {@code years} seasons (cut to the rule of the season; 1 = a one-season engagement) */
+    PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start, LocalDateTime end,
+            int years) {
         PlayerContract c = new PlayerContract();
+        c.setLastSeason(ContractYears.lastSeason(season, years));
         c.setId(game().getIdAllocator().nextId());
         c.setPlayerId(old.getPlayerId());
         c.setClubId(old.getClubId());
@@ -1371,6 +1441,7 @@ public class ContractManager {
         c.setEndDate(ContractCalendar.seasonEnd(club, season));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(c.getStartDate(), c.getEndDate())));
         if (professional) {
+            c.setLastSeason(ContractYears.lastSeason(season, ContractYears.aiYears(p, start.toLocalDate(), season))); // TRF-04
             c.setContractType(ContractType.PROFESSIONAL);
             BigDecimal wage = ContractTerms.askingWage(p, band, start.toLocalDate());
             if (room != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
@@ -1597,11 +1668,13 @@ public class ContractManager {
         if (c.isAmateur()) {
             return LanguageModLoader.format("contracts_terms_amateur", Money.format(c.getWeeklyExpenses()));
         }
+        String until = c.runsOn() ? LanguageModLoader.format("contract_until_suffix",
+                ContractCalendar.seasonName(c.expirySeason())) : ""; // TRF-04
         if (c.hasSummerPay()) {
             return LanguageModLoader.format("contracts_terms_summer", Money.format(c.getWeeklyWage()),
-                    Money.format(c.getSummerWage()));
+                    Money.format(c.getSummerWage())) + until;
         }
-        return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage()));
+        return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage())) + until;
     }
 
     /** RET-02f: the sentence of each reason with no sum or club in it */
@@ -1678,9 +1751,11 @@ public class ContractManager {
         }
         BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
         BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
-        return summer != null && summer.signum() > 0
+        String years = c.getOfferedYears() > 1 ? LanguageModLoader.format("contract_years_suffix", c.getOfferedYears())
+                : ""; // TRF-04
+        return (summer != null && summer.signum() > 0
                 ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
-                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+                : LanguageModLoader.format("contracts_terms", Money.format(wage))) + years;
     }
 
     /** RET-02e: the full name the letters and the list use for a man */

@@ -450,6 +450,15 @@ public class PlayerDetailScreenTable extends VisTable {
                         contract.getSeason()))).left();
                 contractTable.row();
             }
+            if (contract.runsOn()) { // TRF-04: a multi-season engagement says where it ends and the years left
+                contractTable.add(Cards.dim(LanguageModLoader.getValue("player_contract_runs_to"))).left().width(UiTheme.size("col.label"));
+                VisLabel runs = new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.ContractYears.leftLine(contract,
+                        contract.getSeason(), com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(
+                                contract.expirySeason())));
+                runs.setName("contract-runs-to");
+                contractTable.add(runs).left();
+                contractTable.row();
+            }
 
             if (contract.isAmateur()) {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));

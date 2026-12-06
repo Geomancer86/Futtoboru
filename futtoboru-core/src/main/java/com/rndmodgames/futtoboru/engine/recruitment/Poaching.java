@@ -603,6 +603,9 @@ public final class Poaching {
         c.setEndDate(ContractCalendar.seasonEnd(to, c.getSeason()));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         c.setContractType(ContractType.PROFESSIONAL);
+        if (old != null && old.runsOn()) { // TRF-04: a man moved mid-engagement brings the seasons he had left
+            c.setLastSeason(c.getSeason() + (old.expirySeason() - old.getSeason()));
+        }
         c.setWeeklyWage(a != null ? Shortlists.pounds(a.getOfferedPence())
                 : old != null ? old.getWeeklyWage() : BigDecimal.ZERO);
         c.setSummerWage(old != null ? old.getSummerWage() : BigDecimal.ZERO);

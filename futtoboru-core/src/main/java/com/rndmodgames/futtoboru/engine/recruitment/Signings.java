@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractYears;
 import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.TurnProfessional;
@@ -253,6 +254,13 @@ public final class Signings {
         o.setExpensesPence(Math.max(0, o.getExpensesPence() + pence));
     }
 
+    /** TRF-04: lengthens or shortens the term by {@code delta} seasons within the era rule of {@code season} (a paid offer). */
+    public static void stepYears(Offer o, int delta, int season) {
+        if (o.isPaid()) {
+            o.setYears(ContractYears.clamp(o.getYears() + delta, season));
+        }
+    }
+
     public static void stepSigningOn(Offer o, int shillings) {
         o.setSigningOnPence(Math.max(0, o.getSigningOnPence() + shillings * 12));
     }
@@ -353,6 +361,7 @@ public final class Signings {
         offer.setId(game.getIdAllocator().nextId());
         offer.setRound(last != null ? last.getRound() + 1 : 1);
         offer.setMade(now);
+        offer.setYears(offer.isPaid() ? ContractYears.clamp(offer.getYears(), CandidatePools.poolSeason(game, day)) : 1);
         if (!offer.isPaid()) {
             offer.setWeeklyPence(0);
             offer.setSummerPence(0);
@@ -498,6 +507,9 @@ public final class Signings {
         double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
         double r = worth / wanted * talks;
+        if (o.getYears() > 1) {
+            r += ContractYears.ACCEPT_PER_YEAR * (o.getYears() - 1); // TRF-04: a longer term weighs for him (placeholder)
+        }
         if (r >= 1 - 0.1 * u) {
             return new Answer(Offer.ACCEPTED, null, null);
         }
@@ -592,6 +604,7 @@ public final class Signings {
             c.setWeeklyWage(WageCap.clamp(Shortlists.pounds(o.getWeeklyPence()), cap));
             c.setSummerWage(WageCap.clamp(Shortlists.pounds(o.getSummerPence()), cap));
             c.setSigningBonus(Shortlists.pounds(o.getSigningOnPence()));
+            c.setLastSeason(ContractYears.lastSeason(c.getSeason(), o.getYears())); // TRF-04
             c.setJobFound(o.getJob());
             c.setJobWage(Shortlists.pounds(o.getJobPence()));
         } else {
@@ -744,6 +757,7 @@ public final class Signings {
             Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
             if (pro) {
                 o.setWeeklyPence(s * 12);
+                o.setYears(ContractYears.aiYears(best, day, season)); // TRF-04 (D31): the club's rule, no draw
                 if (rng.nextDouble() < band.getSummerPayShare()) {
                     o.setSummerPence(pence(ContractTerms.summerFor(Shortlists.pounds(s * 12), band)));
                 }
@@ -997,6 +1011,9 @@ public final class Signings {
         }
         if (o.getSigningOnPence() > 0) {
             b.append(LanguageModLoader.format("signing_terms_signing_on", money(o.getSigningOnPence())));
+        }
+        if (o.getYears() > 1) {
+            b.append(LanguageModLoader.format("contract_years_suffix", o.getYears())); // TRF-04
         }
         return b.toString();
     }

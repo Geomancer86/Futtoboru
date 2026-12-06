@@ -71,6 +71,7 @@
       "reElectionBottom": 4,
       "secondDivisionReElection": 4,
       "maxWagePerWeek": 0,
+      "contractMaxYears": 1,
       "retainAndTransfer": false,
       "transferFeeCap": 0,
       "suspended": false,

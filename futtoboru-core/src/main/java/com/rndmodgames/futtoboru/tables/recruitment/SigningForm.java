@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.contracts.ContractYears;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -135,6 +136,28 @@ public final class SigningForm {
             t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP), refresh)).left()
                     .colspan(2).row();
             help(t, "rec_read_help_signing_on");
+            // TRF-04: the term, where the era's rule allows more than a season
+            int termSeason = com.rndmodgames.futtoboru.engine.recruitment.CandidatePools.poolSeason(save,
+                    today.toLocalDate());
+            if (ContractYears.maxYears(termSeason) > 1) {
+                VisLabel years = new WrapLabel(LanguageModLoader.format("signing_form_years",
+                        ContractYears.yearsWord(draft.getYears())));
+                years.setName("years");
+                t.add(years).left();
+                VisTextButton shorter = button(text("contract_years_shorter"),
+                        () -> Signings.stepYears(draft, -1, termSeason), refresh);
+                shorter.setName("years-less");
+                t.add(shorter).left();
+                VisTextButton longer = button(text("contract_years_longer"),
+                        () -> Signings.stepYears(draft, 1, termSeason), refresh);
+                longer.setName("years-more");
+                t.add(longer).left().colspan(2).row();
+                VisLabel why = new WrapLabel(text(ContractYears.WHY_KEY));
+                why.setName("years-why");
+                why.setWrap(true);
+                why.setColor(UiTheme.color("text.secondary"));
+                t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            }
         } else {
             t.add(new WrapLabel(LanguageModLoader.format("signing_form_expenses", money(draft.getExpensesPence()))))
                     .left();
@@ -466,6 +489,7 @@ public final class SigningForm {
         o.setJobPence(d.getJobPence());
         o.setSigningOnPence(d.getSigningOnPence());
         o.setGoBetween(d.getGoBetween()); // CAREER-11
+        o.setYears(d.getYears()); // TRF-04
         return o;
     }
 

@@ -42,6 +42,7 @@ class SeasonWindowGuardTest {
             Map.entry(P + "engine/temporal/SeasonCalendar.java", "the league/cup calendar read from the data"),
             Map.entry(P + "history/HistoryProvider.java", "a season label's end date, both calendars handled"),
             // England-only historical events
+            Map.entry(P + "engine/contracts/ContractYears.java", "the era rule read at 1 September, as WageCap reads its"),
             Map.entry(P + "engine/contracts/WageCap.java", "the Football League's maximum wage, an England-only rule"),
             Map.entry(P + "engine/grounds/LimitedCompanies.java", "English company law: directors elected in June"),
             Map.entry(P + "engine/grounds/GroundMoves.java", "an English landowner's lease renews at midsummer (15 June)"),

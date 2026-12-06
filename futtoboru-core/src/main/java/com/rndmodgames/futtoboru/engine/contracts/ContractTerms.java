@@ -258,7 +258,8 @@ public final class ContractTerms {
             String worst = REFUSED_ELSEWHERE;
             double low = -CAUSE_EPS;
             for (Map.Entry<String, Double> e : terms.entrySet()) {
-                if (!TERM_HAND.equals(e.getKey()) && !TERM_ROOM.equals(e.getKey()) && e.getValue() < low) {
+                if (!TERM_HAND.equals(e.getKey()) && !TERM_ROOM.equals(e.getKey())
+                        && !TERM_YEARS.equals(e.getKey()) && e.getValue() < low) {
                     low = e.getValue();
                     worst = e.getKey();
                 }
@@ -273,6 +274,8 @@ public final class ContractTerms {
     public static final String TERM_HAND = "hand";
     /** CAREER-08: the term of his men's view of the secretary (never a cause either) */
     public static final String TERM_ROOM = "room";
+    /** TRF-04: the term of a longer engagement offered (never a cause either) */
+    public static final String TERM_YEARS = "years";
 
     /**
      * The chance he accepts under {@code standing} ({@link Standing#NEUTRAL}: treatment moves nothing): see
@@ -406,7 +409,7 @@ public final class ContractTerms {
         Odds base = odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
                 standingOf(g, club, p, day));
         Person secretary = StaffRoles.secretaryOf(g, club);
-        return withRoom(withHand(base, secretary), secretary);
+        return withYears(withRoom(withHand(base, secretary), secretary), c);
     }
 
     /**
@@ -437,6 +440,23 @@ public final class ContractTerms {
         Map<String, Double> terms = new LinkedHashMap<>(base.terms());
         terms.put(TERM_ROOM, room);
         double chance = Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, base.chance() + room));
+        return new Odds(chance, terms, base.courtedBy());
+    }
+
+    /**
+     * TRF-04: a longer term offered at the retained list makes him likelier to accept, per extra year
+     * ({@link ContractYears#ACCEPT_PER_YEAR}, placeholder, D30). A one-season term adds nothing: the odds come back as
+     * they were. Never a cause of a refusal.
+     */
+    public static Odds withYears(Odds base, PlayerContract c) {
+        int years = c != null ? c.getOfferedYears() : 1;
+        if (years <= 1) {
+            return base;
+        }
+        double bonus = ContractYears.ACCEPT_PER_YEAR * (years - 1);
+        Map<String, Double> terms = new LinkedHashMap<>(base.terms());
+        terms.put(TERM_YEARS, bonus);
+        double chance = Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, base.chance() + bonus));
         return new Odds(chance, terms, base.courtedBy());
     }
 

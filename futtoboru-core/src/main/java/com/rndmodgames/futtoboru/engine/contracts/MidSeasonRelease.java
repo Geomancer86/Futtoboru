@@ -55,7 +55,15 @@ public final class MidSeasonRelease {
         BigDecimal wage = ContractCalendar.isCloseSeason(today) && c.hasSummerPay() ? c.getSummerWage() : c.getWeeklyWage();
         int daysLeft = today.lengthOfMonth() - today.getDayOfMonth() + 1;
         int weeks = Math.max(1, (daysLeft + DAYS_A_WEEK - 1) / DAYS_A_WEEK);
-        return wage.multiply(BigDecimal.valueOf(weeks)).multiply(PENCE_A_POUND).setScale(0, RoundingMode.HALF_UP).intValue();
+        BigDecimal pay = wage.multiply(BigDecimal.valueOf(weeks));
+        // TRF-04 (placeholder, D30): a longer engagement binds the wage: the seasons still to run are paid in full
+        int running = c.getSeason() != null ? c.getSeason() : c.expirySeason();
+        if (c.runsOn() && c.expirySeason() > running) {
+            BigDecimal season = c.getWeeklyWage().multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
+                    .add(c.getSummerWage().multiply(BigDecimal.valueOf(ContractCalendar.SUMMER_WEEKS)));
+            pay = pay.add(season.multiply(BigDecimal.valueOf(c.expirySeason() - running)));
+        }
+        return pay.multiply(PENCE_A_POUND).setScale(0, RoundingMode.HALF_UP).intValue();
     }
 
     /** @return the bundle key saying why he cannot be released now, or null when he can (money is asked separately) */

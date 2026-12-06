@@ -195,6 +195,8 @@ public final class RetainedTerms {
             if (Integer.valueOf(runningSeason).equals(c.getSeason())) {
                 if (c.getRetain() == PlayerContract.Retain.RETAINED) {
                     total = total.add(nz(offeredWage(c))).add(nz(c.getWeeklyExpenses()));
+                } else if (c.runsOn()) { // TRF-04: engaged beyond this season: he stays at his terms
+                    total = total.add(nz(c.getWeeklyWage())).add(nz(c.getWeeklyExpenses()));
                 }
             } else {
                 total = total.add(nz(c.getWeeklyWage())).add(nz(c.getWeeklyExpenses()));
