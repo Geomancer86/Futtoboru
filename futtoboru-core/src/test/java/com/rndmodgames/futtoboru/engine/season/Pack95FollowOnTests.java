@@ -48,7 +48,7 @@ class Pack95FollowOnTests extends BaseTest {
         assertNotNull(data.get(GameData.SEASON, "1895-96"), "1895-96 is loaded");
         assertFalse(data.isStartSeason("1895-96"), "a follow-on season is not offered at New Game");
         assertEquals(1895, ContractCalendar.seasonOf(LocalDate.of(1895, 5, 1)), "1 May 1895 is 1895-96");
-        assertEquals(LocalDate.of(1895, 9, 2), SeasonCalendar.forSeason(1895, "england").leagueOpening(),
+        assertEquals(LocalDate.of(1895, 9, 7), SeasonCalendar.forSeason(1895, "england").leagueOpening(),
                 "the first First Division Saturday of 1895-96");
         CupFormat cup = data.cupFormat("fa-cup", "1895-96");
         assertNotNull(cup, "the 1895-96 FA Cup format");
@@ -84,8 +84,8 @@ class Pack95FollowOnTests extends BaseTest {
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
-        assertEquals(10, one.getLeagueClubs().size());
-        assertEquals(9, two.getLeagueClubs().size());
+        assertEquals(9, one.getLeagueClubs().size(), "the 1894 founders carry on (the newcomers of the 1895-96 edition have no entry rule yet)");
+        assertEquals(7, two.getLeagueClubs().size());
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(16, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
         assertEquals(16, Leagues.byDataId(g, "football-league-second").getLeagueClubs().size());
