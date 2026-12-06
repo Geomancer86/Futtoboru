@@ -1,0 +1,13 @@
+[
+  {
+    "id": "litoral-cochabamba",
+    "name": "Litoral",
+    "fullName": "Litoral (Cochabamba)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+    ],
+    "notes": "R-914: printed \"Litoral Cochabamba\", runner-up of the 1968 Campeonato Nacional (Copa Simon Bolivar), es Wikipedia \"Campeonato Boliviano de Futbol\". Founding date and ground not printed. Not merged with litoral-la-paz (a La Paz club)."
+  }
+]

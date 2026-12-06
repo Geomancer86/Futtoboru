@@ -1,0 +1,432 @@
+{
+  "id": "1970",
+  "name": "1970 Season",
+  "description": "Staged pack for the 1970 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1970-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile70.html"
+  ],
+  "countries": [
+    "chile",
+    "brazil",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "uruguay",
+    "colombia",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile70.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile70.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile70.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-27",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+          "notes": "First match printed 1970-06-27 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+          "notes": "Last match printed 1970-09-20 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1970.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-20",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+          "notes": "Season start 20 June 1970 as printed on the page (Saturday); ended 10 January 1971."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1970",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1970",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1970"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970",
+          "notes": "No fecha date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970",
+          "notes": "No date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1970, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1970",
+      "competition": "chilean-primera-division",
+      "name": "1970 Chilean Primera Division",
+      "participants": [
+        "universidad-catolica",
+        "club-de-deportes-lota-schwager",
+        "deportes-concepcion",
+        "universidad-de-chile",
+        "cd-ohiggins",
+        "huachipato-talcahuano",
+        "audax-italiano",
+        "cd-antofagasta",
+        "union-la-calera",
+        "union-espanola",
+        "everton-vina-del-mar",
+        "colo-colo",
+        "green-cross-temuco",
+        "magallanes",
+        "deportes-la-serena",
+        "rangers-talca",
+        "santiago-wanderers",
+        "palestino"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile70.html"
+      ],
+      "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase is not. Printed points include first-phase bonus points. The eight-club final stage, the championship play-off and the relegation play-off are in the playoff file."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1970",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1970 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo",
+        "olaria-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1970"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (27 Jun to 20 Sep 1970). 1st turno for all 12, 2nd turno for the top 8; Vasco champions (2-1 v Botafogo on 17 Sep, printed again as a title match: staged once). Aggregate table equals the rows except Madureira (GA) and Campo Grande (GF, GA): the printed 2nd turno lines of both disagree with the printed match lines (exception filed)."
+    },
+    {
+      "id": "peruvian-primera-division-1970",
+      "competition": "peruvian-primera-division",
+      "name": "1970 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "universitario-de-deportes",
+        "defensor-arica-lima",
+        "juan-aurich",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "octavio-espinosa-peru",
+        "sport-boys",
+        "alianza-lima",
+        "porvenir-miraflores-lima",
+        "atletico-torino",
+        "carlos-a-mannucci",
+        "deportivo-sima-peru",
+        "club-atletico-grau"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
+      ],
+      "notes": "R-898. Descentralizado 1970, 20 June 1970 to 10 January 1971, 14 clubs. First stage: two rounds of 26 matches; the first round scored 2-1-0 and the second round and the liguillas 4-2-0 (4 per win, 2 per draw), so the printed points fit no single system (Universitario first stage 16 won 7 drawn 56). Then the top seven played the Liguilla Final and the bottom seven the Liguilla Descenso (6 more matches each, 32 played in the printed final tables). The page prints no match result of the league at all (tables only; 224 matches and 578 goals stated), so there are no result rows and no table check. The staged table is the two printed final liguilla tables joined (positions 1-7 Liguilla Final, 8-14 Liguilla Descenso). First-stage table as printed (pos, pts): 1 Universitario 56, 2 Defensor Arica 53, 3 Sporting Cristal 49, 4 Juan Aurich 45, 5 Deportivo Municipal 44, 6 Octavio Espinosa 39, 7 Defensor Lima 37, 8 Sport Boys 36, 9 Alianza Lima 34, 10 Porvenir Miraflores 33, 11 Carlos Mannucci 32, 12 Deportivo Sima 32, 13 Atletico Grau 28, 14 Atletico Torino 28. Sporting Cristal champions (71 against 70), Universitario second; both to the Copa Libertadores 1971; Deportivo Sima and Atletico Grau relegated (Sima 40 and Grau 40, listed as printed). The RSSSF page peru70.html holds only the Copa Presidente de la Republica 1970 (a cup, not staged). Atletico Torino = existing atletico-torino and Carlos Mannucci = carlos-a-mannucci, matched by name; Deportivo Sima is a new club record."
+    },
+    {
+      "id": "la-paz-football-association-championship-1970",
+      "competition": "la-paz-football-association-championship",
+      "name": "1970 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "the-strongest",
+        "chaco-petrolero"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-900: champion The Strongest, runner-up Chaco Petrolero (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\", three columns season/champion/runner-up). No table, participants or results printed; the page text was read to character 100000 of 132508 and prints no Copa Simon Bolivar table in that part."
+    },
+    {
+      "id": "venezuelan-primera-division-1970",
+      "competition": "venezuelan-primera-division",
+      "name": "1970 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-galicia",
+        "deportivo-italia-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-900: champion Deportivo Galicia (3rd title), runner-up Deportivo Italia, third place Valencia F.C., 8 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1970",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1970 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "ponte-preta-campinas",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "esporte-clube-sao-bento",
+        "botafogo-futebol-clube-ribeirao-preto"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1970.htm"
+      ],
+      "notes": "R-899: 10 clubs (the five qualifiers of an 11-club preliminary competition and five others; the preliminary table is printed without matches and not staged), 90 rows (28 Jun to 13 Sep 1970), two turnos. Sao Paulo champions; no club relegated (printed). The printed table differs from the rows for Sao Bento and Botafogo (exception filed). pt Wikipedia not read."
+    },
+    {
+      "id": "uruguayan-primera-division-1970",
+      "competition": "uruguayan-primera-division",
+      "name": "1970 Uruguayan Primera Division",
+      "participants": [
+        "bella-vista-montevideo",
+        "cerro-montevideo",
+        "club-huracan-buceo",
+        "curcc",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "river-plate-fc-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1970"
+      ],
+      "notes": "R-901: 11 clubs. Fase regular 22 rounds of 5 matches (110 rows, one club rests each round, 20 played each), undated (es Wikipedia). Nacional champions, Penarol second (Copa Libertadores 1971). Huracan Buceo (Segunda champion 1969) promoted. The printed main table is the Fase regular; the later groups are in the playoff file: Ronda de Campeonato (top six, 15 matches) and Ronda de Descenso (the other five, 10 matches), both equal to their printed group tables. Of the Ronda de Ascenso y Descenso (Defensor, Central, Progreso, Rampla Juniors; Defensor first, Rampla Juniors 4th) only Defensor 5-0 Rampla Juniors is staged; the other five matches involve Central and Progreso, who are not season participants, and are not staged. Table equals rows for every club."
+    },
+    {
+      "id": "colombian-primera-division-1970",
+      "competition": "colombian-primera-division",
+      "name": "1970 Colombian Primera Division",
+      "participants": [
+        "santa-fe",
+        "deportivo-cali",
+        "cucuta-deportivo",
+        "millonarios",
+        "junior-barranquilla",
+        "once-caldas",
+        "independiente-medellin",
+        "union-magdalena",
+        "america-de-cali",
+        "atletico-nacional",
+        "deportes-quindio",
+        "deportes-tolima",
+        "atletico-bucaramanga",
+        "deportivo-pereira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970"
+      ],
+      "notes": "R-902: 14 clubs, two tournaments of 26 matches each (Apertura, Finalizacion); es Wikipedia prints league results only as home-and-away grids with no fecha or dates, so no league match is staged. The staged league table is the club-by-club sum of the two printed tournament tables (no printed aggregate; points 2-1-0; order by points then goal difference, not a printed order), unchecked against rows. The page's own Finalizacion table is not ordered by points (Bucaramanga 20 below Junior 23, Tolima 22 below Bucaramanga) and its goals for (467) and against (477) do not sum equal. Cuadrangular final (Deportivo Cali champions 7 points, Junior 7, Santa Fe 7, Cucuta 3; 12 matches from the results grid, home = row, no dates) in the playoff csv; Cali top on goal difference."
+    },
+    {
+      "id": "ecuadorian-national-championship-1970",
+      "competition": "ecuadorian-national-championship",
+      "name": "1970 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "america-de-quito",
+        "ldu-quito",
+        "el-nacional-quito",
+        "deportivo-quito",
+        "cd-universidad-catolica-ecuador",
+        "aucas",
+        "macara",
+        "liga-deportiva-universitaria-de-portoviejo",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "everest-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
+      ],
+      "notes": "R-902: 13 clubs, first stage of 24 rounds, then Grupo 1 (top six, title) and Grupo 2 (seven, relegation) with first-stage points carried. The page prints results only as grids with no dates or rounds (home = row); the grids were read once through the fetch tool and about 9 of 13 clubs disagreed with the printed first-stage table, a second full read was declined by the tool, so no grid match is staged. The staged table is the page's two final group tables as printed (1-6, 7-13); the page prints identical Patria and 9 de Octubre lines (36 9 13 14 41 54) with 28 and 31 points. Barcelona champions (4th title), Emelec runners-up. Promotion playoff (Aucas v Politecnico, 22 and 27 January 1971, 1-2 and 1-1) in the playoff csv: Politecnico promoted, Aucas relegated. Points 2-1-0."
+    },
+    {
+      "id": "bolivian-national-championship-1970",
+      "competition": "bolivian-national-championship",
+      "name": "1970 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "chaco-petrolero",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion Chaco Petrolero, runner-up The Strongest (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
+    }
+  ]
+}
