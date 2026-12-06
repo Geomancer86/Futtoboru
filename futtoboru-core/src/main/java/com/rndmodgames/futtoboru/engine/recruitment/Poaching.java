@@ -670,6 +670,7 @@ public final class Poaching {
         c.setIsActive(true);
         // TRF-04: the era's term for him at his new club (one season before the multi-season era)
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, to, p, now.toLocalDate());
+        Residency.arrive(p, from, to, now.toLocalDate()); // TRF-12: a move abroad starts his residency clock
         to.getPlayers().add(p);
         to.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, to);
