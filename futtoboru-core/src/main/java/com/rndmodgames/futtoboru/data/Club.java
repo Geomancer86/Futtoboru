@@ -159,6 +159,17 @@ public class Club implements Serializable {
      */
     private String rung;
 
+    /** MGR-07 (D73, MANAGER_CAREER §6.1-2): the top post's last step up the ladder and its answer; optional */
+    private RungHandover handover;
+
+    public RungHandover getHandover() {
+        return handover;
+    }
+
+    public void setHandover(RungHandover handover) {
+        this.handover = handover;
+    }
+
     public String getRung() {
         return rung;
     }

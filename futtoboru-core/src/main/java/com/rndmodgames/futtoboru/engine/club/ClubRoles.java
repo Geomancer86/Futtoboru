@@ -46,6 +46,8 @@ public final class ClubRoles {
     public static final String SANDBOX_RUNG_KEY = "rung:";
     /** the base rung */
     public static final String BASE = "secretary";
+    /** the top rung (MGR-07: a manager's club engages a secretary for the paperwork) */
+    public static final String MANAGER = "manager";
 
     private final Ladder ladder;
     private final WorldMode mode;
@@ -57,6 +59,11 @@ public final class ClubRoles {
         this.mode = mode != null ? mode : WorldMode.DEFAULT;
         this.world = world != null ? world : Collections.<String, String>emptyMap();
         this.root = root;
+    }
+
+    /** @return true for the {@code manager} rung */
+    public static boolean isManager(String rung) {
+        return MANAGER.equals(rung);
     }
 
     /** @return the ladder these roles read (MGR-03: the rung's dated label) */
