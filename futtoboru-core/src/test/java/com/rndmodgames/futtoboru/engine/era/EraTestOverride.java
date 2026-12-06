@@ -9,8 +9,9 @@ import java.util.List;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 
 /**
- * SUB-02, test only: puts an era with named substitutes in force for tests outside this package (no shipped era has
- * them yet). The shipped core baseline and events plus one test event; {@link #clear()} restores the shipped data.
+ * Test only (SUB-02, SUB-03): puts an era with named substitutes in force for tests outside this package (no shipped
+ * era has them yet) through the package-private {@code EraRules.testLoaded} hook. The shipped core baseline and events
+ * plus one test event; {@link #clear()} restores the shipped data.
  */
 public final class EraTestOverride {
 
@@ -18,23 +19,37 @@ public final class EraTestOverride {
     }
 
     /**
-     * From {@code effective} (ISO date) on, {@code named} men are named and may come on under {@code reason}
+     * SUB-02: from {@code effective} (ISO date) on, {@code named} men are named and may come on under {@code reason}
      * ({@code INJURY}, {@code GOALKEEPER_INJURY}, {@code ANY}).
      */
     public static void substitutes(int named, String reason, String effective) {
-        String base = read("gamedata/core/era/baseline.json");
-        String events = read("gamedata/core/era/events.json");
-        String extra = "[{\"id\":\"test-sub-02\",\"kind\":\"rule\",\"authority\":\"test\",\"announced\":\"" + effective
-                + "\",\"effective\":\"" + effective + "\",\"effects\":[{\"param\":\"rules.substitutesNamed\","
-                + "\"op\":\"set\",\"value\":" + named + "},{\"param\":\"rules.maxSubstitutes\",\"op\":\"set\","
-                + "\"value\":" + named + "},{\"param\":\"rules.substituteReason\",\"op\":\"set\",\"value\":\"" + reason
-                + "\"}],\"message\":{\"key\":\"era.test-sub-02\"}}]";
-        EraRules.testLoaded = EraProfile.parse(base, List.of(events, extra));
+        EraRules.testLoaded = profile("test-sub-02", named, reason, effective, effective);
+    }
+
+    /** SUB-03: load a profile built by {@link #withSubstitutes}. */
+    public static void load(EraProfile profile) {
+        EraRules.testLoaded = profile;
+    }
+
+    /** SUB-03: the shipped era plus substitutes from 1965-08-01: {@code max} named and allowed, replaced for {@code reason}. */
+    public static EraProfile withSubstitutes(int max, String reason) {
+        return profile("test-sub-03", max, reason, "1965-06-01", "1965-08-01");
     }
 
     /** Back to the shipped era data. */
     public static void clear() {
         EraRules.testLoaded = null;
+    }
+
+    private static EraProfile profile(String id, int named, String reason, String announced, String effective) {
+        String base = read("gamedata/core/era/baseline.json");
+        String events = read("gamedata/core/era/events.json");
+        String extra = "[{\"id\":\"" + id + "\",\"kind\":\"rule\",\"authority\":\"test\",\"announced\":\"" + announced
+                + "\",\"effective\":\"" + effective + "\",\"effects\":[{\"param\":\"rules.substitutesNamed\","
+                + "\"op\":\"set\",\"value\":" + named + "},{\"param\":\"rules.maxSubstitutes\",\"op\":\"set\","
+                + "\"value\":" + named + "},{\"param\":\"rules.substituteReason\",\"op\":\"set\",\"value\":\"" + reason
+                + "\"}],\"message\":{\"key\":\"era." + id + "\"}}]";
+        return EraProfile.parse(base, List.of(events, extra));
     }
 
     private static String read(String path) {
