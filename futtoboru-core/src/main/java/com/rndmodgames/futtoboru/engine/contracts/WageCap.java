@@ -9,7 +9,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.finances.Money;
-import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -26,6 +26,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Existing engagements above the cap when it starts: every engagement is for one season and ends on 1 May, before
  * the cap's 1 September start, so each man keeps his terms to expiry and his renewal is cut (D30 placeholder: ACT-01
  * sources no transitional rule).
+ * <p>
+ * TRF-02 (D73): the parameter and the competition it is read for come from England's market row
+ * ({@code transfers/markets.json}, {@code wageCapParam}), the same era parameter as before, so the caps are unchanged.
  */
 public final class WageCap {
 
@@ -48,11 +51,17 @@ public final class WageCap {
     }
 
     private static BigDecimal resolve(EraProfile profile, int season) {
-        EraProfile.Resolved r = profile.at(LocalDate.of(season, 9, 1), null, Leagues.FOOTBALL_LEAGUE);
-        if (!r.has(PARAM)) {
+        LocalDate day = LocalDate.of(season, 9, 1);
+        TransferMarkets.Market market = TransferMarkets.england(day);
+        String param = market.wageCapParam();
+        if (param == null) {
             return NONE;
         }
-        double pounds = r.getDouble(PARAM);
+        EraProfile.Resolved r = profile.at(day, null, market.eraCompetition());
+        if (!r.has(param)) {
+            return NONE;
+        }
+        double pounds = r.getDouble(param);
         return pounds > 0 ? ContractBand.ofShillings((int) Math.round(pounds * 20)) : NONE;
     }
 

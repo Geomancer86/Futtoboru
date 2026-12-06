@@ -166,6 +166,11 @@ OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see che
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
 OFFICIAL_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
 PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
+# TRF-02: a country's transfer market (same lists as GameData)
+TRANSFER_SYSTEMS = {"FREE", "RETAIN_1893", "RETAIN_1963", "PASE", "LIFE_CONTRACT", "STATE"}
+AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
+FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
+FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
@@ -219,7 +224,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
          "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS,
-         "country_calendar": COUNTRY_CALENDARS}
+         "country_calendar": COUNTRY_CALENDARS, "transfer_system": TRANSFER_SYSTEMS,
+         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -637,6 +643,17 @@ SPECS = {
     "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
                      "premium": ("num", True), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
+    # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
+    # point at era parameters read for `eraCompetition`
+    "transfer_market": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                        "system": ("enum:transfer_system", True), "amateur": ("enum:amateur_status", False),
+                        "eraCompetition": ("str", False), "retainParam": ("str", False),
+                        "feeCapParam": ("str", False), "wageCapParam": ("str", False), "feeWeeks": ("num", True),
+                        "feeSpan": ("num", True), "deadline": ("str", False),
+                        "foreignImport": ("enum:foreign_import", True), "foreignYears": ("int", False),
+                        "foreignQuota": ("int", False), "foreignCounts": ("enums:foreign_count", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
     # cents, 1 for whole lire) and display style; a redenomination converts `ratio` old units into one of `to` on its
     # day (`to` its own id with ratio 1 = a display switch only, Decimal Day 1971)
@@ -822,6 +839,7 @@ PACK_FILES = {
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/gold_premium.json": ("gold_premium", None),
+    "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
@@ -1923,6 +1941,65 @@ def check_gold_premium(data, where: str, rep: Report):
             last[country] = day
         if is_num(r.get("premium")) and not 1 <= r["premium"] <= 10:
             rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
+
+
+TRANSFER_POINTERS = ("retainParam", "feeCapParam", "wageCapParam")
+DEADLINE_RE = re.compile(r"\d\d-\d\d")
+
+
+def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
+    """TRF-02: ids once; each country's rows in date order, each day once; `england` (the default market) present; a
+    positive fee scale; years with RESIDENCY and a quota with QUOTA only; a strictly amateur body is FREE; a pointer
+    needs `eraCompetition` and names a `league.*` parameter of era/baseline.json (retain a flag, caps numbers); a
+    deadline MM-DD; a source or `placeholder` (same per-record checks in GameData)."""
+    params = {}
+    for base, _bw in era_baselines or []:
+        for group, values in ((base or {}).get("parameters") or {}).items():
+            if isinstance(values, dict):
+                for name, v in values.items():
+                    params[f"{group}.{name}"] = v
+    seen, last, countries = set(), {}, set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"market `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        country, day = r.get("country"), r.get("from")
+        countries.add(country)
+        if isinstance(day, str):
+            before = last.get(country)
+            if before is not None and day <= before:
+                rep.error(f"{w}.from", f"{day} is not after the row before it ({before})")
+            last[country] = day
+        if is_num(r.get("feeWeeks")) and r["feeWeeks"] <= 0:
+            rep.error(f"{w}.feeWeeks", "must be positive")
+        if is_num(r.get("feeSpan")) and r["feeSpan"] < 0:
+            rep.error(f"{w}.feeSpan", "must not be negative")
+        imp = r.get("foreignImport")
+        if (imp == "RESIDENCY") != ("foreignYears" in r):
+            rep.error(f"{w}.foreignYears", "is given with RESIDENCY, and only then")
+        if (imp == "QUOTA") != ("foreignQuota" in r):
+            rep.error(f"{w}.foreignQuota", "is given with QUOTA, and only then")
+        if r.get("amateur") == "STRICT" and r.get("system") != "FREE":
+            rep.error(f"{w}.system", "a strictly amateur body holds no one: FREE")
+        pointers = [f for f in TRANSFER_POINTERS if f in r]
+        if pointers and "eraCompetition" not in r:
+            rep.error(f"{w}.eraCompetition", "an era parameter pointer needs the competition it is read for")
+        for f in pointers:
+            name = r[f]
+            if not isinstance(name, str) or not name.startswith("league."):
+                rep.error(f"{w}.{f}", "must name a `league.*` era parameter")
+            elif params and name not in params:
+                rep.error(f"{w}.{f}", f"unknown era parameter `{name}` (not in era/baseline.json)")
+            elif params:
+                flag = isinstance(params[name], bool)
+                if (f == "retainParam") != flag:
+                    rep.error(f"{w}.{f}", f"`{name}` is a {'flag' if flag else 'number'}: wrong pointer for {f}")
+        deadline = r.get("deadline")
+        if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
+            rep.error(f"{w}.deadline", "must be MM-DD")
+    if data and "england" not in countries:
+        rep.error(where, "`england` (the default market) has no row")
 
 
 def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
@@ -3965,6 +4042,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 check_contract_bands(data, where, rep)
             if spec_name == "economy":
                 check_economies(data, where, rep)
+            if spec_name == "transfer_market":
+                check_transfer_markets(data, where, rep, era_baselines)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
         for sid in manifest.get("seasons", []):

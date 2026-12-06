@@ -201,6 +201,12 @@ public class GameData {
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
         // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
         ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
+        // TRF-02: a country's transfer market (same lists as tools/data/validate.py)
+        ENUMS.put("transfer_system", new TreeSet<>(Arrays.asList("FREE", "RETAIN_1893", "RETAIN_1963", "PASE",
+                "LIFE_CONTRACT", "STATE")));
+        ENUMS.put("amateur_status", new TreeSet<>(Arrays.asList("NONE", "STRICT", "STATE")));
+        ENUMS.put("foreign_import", new TreeSet<>(Arrays.asList("OPEN", "RESIDENCY", "QUOTA", "CLOSED")));
+        ENUMS.put("foreign_count", new TreeSet<>(Arrays.asList("citizen", "oriundo", "colonial", "home-nations")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // REF-02 (same lists as tools/data/validate.py)
         ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
@@ -652,6 +658,12 @@ public class GameData {
         // ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (GoldPremium)
         spec("gold_premium", "id", "str!", "country", "ref:country!", "date", "date!", "premium", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
+        spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
+                "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
+                "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
+                "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "foreignCounts",
+                "enums:foreign_count", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -722,6 +734,7 @@ public class GameData {
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/gold_premium.json", new String[] { "gold_premium", null });
+        PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
@@ -2712,6 +2725,10 @@ public class GameData {
                 report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
             }
             return;
+        case "transfer_market":
+            checkSourced(v, where);
+            checkTransferMarket(v, where);
+            return;
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
@@ -3068,6 +3085,38 @@ public class GameData {
         }
         if ("band".equals(rule) && x.asDouble() <= 0) {
             report.error(where + ".value", "must be positive");
+        }
+    }
+
+    /**
+     * TRF-02, same per-record checks as validate.py check_transfer_markets (the cross-record ones stay there): a
+     * positive fee scale; years with RESIDENCY and a quota with QUOTA only; a strictly amateur body holds no one; a
+     * pointer needs the competition it is read for; a deadline is MM-DD.
+     */
+    private void checkTransferMarket(JsonValue v, String where) {
+        if (v.has("feeWeeks") && v.get("feeWeeks").isNumber() && v.getDouble("feeWeeks") <= 0) {
+            report.error(where + ".feeWeeks", "must be positive");
+        }
+        if (v.has("feeSpan") && v.get("feeSpan").isNumber() && v.getDouble("feeSpan") < 0) {
+            report.error(where + ".feeSpan", "must not be negative");
+        }
+        String imp = v.getString("foreignImport", "");
+        if ("RESIDENCY".equals(imp) != v.has("foreignYears")) {
+            report.error(where + ".foreignYears", "is given with RESIDENCY, and only then");
+        }
+        if ("QUOTA".equals(imp) != v.has("foreignQuota")) {
+            report.error(where + ".foreignQuota", "is given with QUOTA, and only then");
+        }
+        if ("STRICT".equals(v.getString("amateur", "")) && !"FREE".equals(v.getString("system", ""))) {
+            report.error(where + ".system", "a strictly amateur body holds no one: FREE");
+        }
+        boolean pointer = v.has("retainParam") || v.has("feeCapParam") || v.has("wageCapParam");
+        if (pointer && !v.has("eraCompetition")) {
+            report.error(where + ".eraCompetition", "an era parameter pointer needs the competition it is read for");
+        }
+        String deadline = v.getString("deadline", null);
+        if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {
+            report.error(where + ".deadline", "must be MM-DD");
         }
     }
 
