@@ -39,7 +39,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Countries:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ARG-PLAY-3..6 | Argentina playable, after ARG-PLAY-1 (merged; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in pesos or £ (producer question); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
+| ARG-PLAY-3..6 | Argentina playable, after ARG-PLAY-1 (merged; plan docs/design/ARGENTINA_PLAYABLE.md): **3** AAFL governing body in authorities.json + amateur-league rules (no retain-and-transfer, no fees); **4** money in **pesos moneda nacional (m$n)** (WS PM research 5 Dec, producer to confirm: amateur 1893-1930 = no player contracts, club money in paper pesos; 1931 professional contracts + fees in pesos, e.g. Ferreyra 1932 35,000 pesos; dollar-denominated contracts only in the modern high-inflation era; model the paper/gold premium as an era fact: volatile 1890-99, fixed 2.27 paper per gold 1899-1914 and 1927-29; £ only as an optional comparison line); **5** New Game card line + es_la default text; **6** pack manifest + gates to L2 (squads of 16+) | Sonnet | ARGENTINA_PLAYABLE.md gap list |
 | SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**
@@ -54,6 +54,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 
 **Season 4 1891-92 G1/G2 gaps (from PACK-91, research PM: take as R-cards):** (1) 1891-92 wage bands + economy (copied from 1890-91); (2) FA Cup qualifying rounds Q1-Q4, opening day, first draw date; (3) Irish League 1891-92: 25 missing games, dates, final table; (4) Scottish League 1891-92 has 12 clubs, game AI league 11 (add clyde, leith-athletic); (5) Football Alliance squads (Newton Heath, Small Heath, Wednesday, Bootle, Walsall, Lincoln, Ardwick, Burton Swifts, Darwen, Birmingham St George's), ~39 placeholder birth years, positions + ratings; (6) staged squads with no loaded club (broxburn-shamrock, clyde, falkirk, kilmarnock, llanberis, montrose, mossend-swifts, old-etonians); (7) 1891-92 midweek day, Scotland/Ireland rollover date.
+
+**Research card R-ARG-GOLD (research PM):** annual paper-peso/gold premium 1884-1940 (della Paolera & Ortiz dataset, Williams 1920 tables) + 1890s 'amateurismo marron' evidence (under-the-counter pay, jobs) for ARG-PLAY-4.
 
 **Producer 5 Dec: performance is not a goal** (slow New Game/Continue is fine): no speed or memory-trim lanes; fix only real freezes.
 

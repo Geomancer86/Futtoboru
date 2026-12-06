@@ -1654,3 +1654,4 @@
 - 2026-12-06 · FIX · S1 · DEV #477 red on the data checks only (Java 3709/0): test_r574_pack_ready expected exactly the English five in the 1925-26 season file, R-846 added Mexico's leagues; the test now requires the five and allows others (11 passed). S1 count: DEV #472-476 five green; Windows Soak #179 (TOSHIBA, 8e9ffc1d, incl. FIX-SOAK175/CLUBREF) green = soak 1 of 3.
 
 - 2026-12-05 · DONE · ES-LEVERS · merged (23 fragments x sp_sp/sp_la/en_us) · CLAIM · ES-OLD (~30 older fragments, ~400 keys)
+- 2026-12-05 · NOTE · ARG-PLAY-4 researched (producer asked): Argentine football money was always pesos m$n, never a hard currency, until modern dollar-indexed contracts; recommendation pesos m$n + gold-premium era fact; R-ARG-GOLD posted
