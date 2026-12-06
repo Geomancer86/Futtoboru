@@ -78,6 +78,16 @@ public final class AmateurExpenses {
         }
     }
 
+    /** @return the bundle key of the policy's words ("true travel only") */
+    public static String nameKey(String policy) {
+        return GENEROUS.equals(policy) ? "scotplay2_policy_generous" : "scotplay2_policy_strict";
+    }
+
+    /** @return the bundle key of what the policy does to the men ("the men grumble and England tempts them more") */
+    public static String whyKey(String policy) {
+        return GENEROUS.equals(policy) ? "scotplay2_policy_why_generous" : "scotplay2_policy_why_strict";
+    }
+
     /** @return the pence a man gets a week under the policy */
     public static int pencePerMan(String policy) {
         return GENEROUS.equals(policy) ? GENEROUS_PENCE : STRICT_PENCE;

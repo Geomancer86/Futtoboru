@@ -314,7 +314,7 @@ public final class ScotchProfessors {
         return LanguageModLoader.format(key, Integer.toString(rank), Integer.toString(scot.getPlayers().size()),
                 Signings.money(offered), body != null ? body : "SFA", Signings.money(JOB_PENCE), standing,
                 Signings.money(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy)),
-                LanguageModLoader.getValue("scotplay2_policy_why_" + policy));
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
     }
 
     /** the band edges of the words on the attribute scale (as the team sheet cuts a man's rating in a place) */

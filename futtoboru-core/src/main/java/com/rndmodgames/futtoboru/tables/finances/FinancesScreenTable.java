@@ -401,30 +401,32 @@ public class FinancesScreenTable extends VisTable {
         card.setName(MEN_EXPENSES_NAME);
         Cards.section(card, LanguageModLoader.getValue("scotplay2_expenses_heading"), 2);
         VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
-                LanguageModLoader.getValue("scotplay2_policy_" + policy), Money.format(pence(perMan)),
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)), Money.format(pence(perMan)),
                 GameFormat.integer(men), Money.format(week), body != null ? body : "SFA")
-                + " " + LanguageModLoader.getValue("scotplay2_policy_why_" + policy));
+                + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
         why.setWrap(true);
         why.setColor(UiTheme.color("text.secondary"));
         why.setName(MEN_EXPENSES_WHY);
         card.add(why).left().growX().colspan(2).row();
         VisTable buttons = new VisTable(true);
         buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.STRICT, policy,
-                MEN_EXPENSES_STRICT, "scotplay2_expenses_strict")).left();
+                MEN_EXPENSES_STRICT, "scotplay2_expenses_strict",
+                "scotplay2_expenses_strict_tip")).left();
         buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.GENEROUS, policy,
-                MEN_EXPENSES_GENEROUS, "scotplay2_expenses_generous")).left();
+                MEN_EXPENSES_GENEROUS, "scotplay2_expenses_generous",
+                "scotplay2_expenses_generous_tip")).left();
         card.add(buttons).left().colspan(2).row();
         return card;
     }
 
     private com.kotcrab.vis.ui.widget.VisTextButton policyButton(Club club, String policy, String current, String name,
-            String key) {
+            String key, String tipKey) {
         int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
         com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(
                 LanguageModLoader.format(key, Money.format(pence(perMan))));
         button.setName(name);
         button.setDisabled(policy.equals(current));
-        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, key + "_tip");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
         button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
