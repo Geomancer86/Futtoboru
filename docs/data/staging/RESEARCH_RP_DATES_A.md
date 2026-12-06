@@ -25,3 +25,7 @@ Questionable, left blank: R3 Chesterfield v Stoke City 2-2, the Stoke page summa
 No Wikipedia page (HTTP 404): Blackburn Rovers, Burnley, Fulham, Leeds United, Leicester City, Newcastle United, Nottingham Forest, Sheffield United, Sheffield Wednesday, Sunderland, Tottenham Hotspur, West Bromwich Albion; also Coventry City, Ipswich Town, Peterborough United (League Cup). Page exists but prints no fixture list: Blackpool, West Ham United. 11v11.com returned 403 and englandfootballonline.com a connection reset, so both count as dead; StatsCrew not tried. Cup rows of lower-division clubs have no season pages found, so most R1, R3, R4, R5 first matches stay blank.
 
 The 183 blank Div 1 rows are the fixtures between two clubs both without a usable page (plus fixtures where the dated page disagreed with the CSV).
+
+
+## PM at fold (2026-12-06)
+Dates resting on the Northampton Town page alone were blanked: that page came back with years printed as 2021/2022, so its day/month reading is not trusted unless a second club page prints the same date. Northampton dates confirmed by another club page are kept.
