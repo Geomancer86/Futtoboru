@@ -83,7 +83,7 @@ class PromotedBodiesTests {
             assertTrue(dataIds.add(x.getDataId()), x.getDataId());
             assertNotNull(x.getSourceUrl(), x.getDataId());
         }
-        assertEquals(31, ids.size());
+        assertEquals(33, ids.size()); // ARG-PLAY-3: + AAFL 1893 and the 1891 Argentine league
     }
 
     @Test

@@ -242,7 +242,7 @@ public class FinancesScreenTable extends VisTable {
                 : com.rndmodgames.futtoboru.engine.finances.CareerCurrency.poundLine(money,
                         currentGame.getGameDate().toLocalDate());
         if (line != null) {
-            VisLabel l = new VisLabel(line); // short, never wraps: a WrapLabel in a bare cell widened the column
+            com.rndmodgames.futtoboru.ui.WrapLabel l = new com.rndmodgames.futtoboru.ui.WrapLabel(line); // short: wrap stays off (a wrapped label in a bare cell widened the column)
             l.setColor(UiTheme.color("text.secondary"));
             l.setName(name);
             t.row();
