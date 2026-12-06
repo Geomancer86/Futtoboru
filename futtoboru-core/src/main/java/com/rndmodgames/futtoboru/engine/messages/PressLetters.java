@@ -96,8 +96,9 @@ public final class PressLetters {
         m.setMessageType(MSG_REPORTER);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("press_reporter_title", paper.name(),
-                com.rndmodgames.localization.GameFormat.mediumDate(now.toLocalDate())));
-        m.setPlainTextMessage(LanguageModLoader.format("press_reporter_body", paper.name(), club.getName()) + "\n"
+                com.rndmodgames.localization.GameFormat.mediumDate(now.toLocalDate()), paper.inText()));
+        m.setPlainTextMessage(LanguageModLoader.format("press_reporter_body", paper.name(), club.getName(),
+                paper.inText()) + "\n"
                 + LanguageModLoader.getValue(PressRelations.stanceKey(PressRelations.stance(club, paper.id(), rules))));
         m.setMessageTime(now);
         m.setIsRead(false);

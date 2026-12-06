@@ -44,6 +44,19 @@ public final class Press {
             return country != null && !country.isBlank();
         }
 
+        /**
+         * FIX-ARG-DOUBLE: the paper's name as it reads inside an English sentence. A name that carries its own article
+         * ("The Standard") has it in lower case ("the Standard"); a name without one gets "the" in front, so a letter
+         * never reads "from the The Standard".
+         */
+        public String inText() {
+            String n = name == null ? "" : name.strip();
+            if (n.regionMatches(true, 0, "the ", 0, 4)) {
+                return "the " + n.substring(4);
+            }
+            return n.isEmpty() ? n : "the " + n;
+        }
+
         /** @return true when the paper covers this pool region (the fallback covers none by name) */
         public boolean covers(String regionId) {
             return regionId != null && regions.contains(regionId);

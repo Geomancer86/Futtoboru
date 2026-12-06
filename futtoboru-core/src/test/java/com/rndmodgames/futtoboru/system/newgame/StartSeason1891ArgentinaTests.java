@@ -79,9 +79,20 @@ class StartSeason1891ArgentinaTests extends BaseTest {
     static int leagueMatches1893;
     static LocalDateTime reached;
     static boolean worldHadLomasBeforeFounding;
+    // FIX-ARG-DOUBLE: the 1893 league is founded once, plays once a day per club, and no league is left empty
+    static List<String> liveLeagues1893 = new ArrayList<>();
+    static List<String> doubled1893 = new ArrayList<>();
+    static int foundedLetters;
+    static final List<String> noClubsErrors = new ArrayList<>();
+    static final com.rndmodgames.futtoboru.system.Log.ErrorListener LISTENER = (category, tag, message, error) -> {
+        if (message != null && message.contains("has no clubs")) {
+            noClubsErrors.add(message);
+        }
+    };
 
     @BeforeAll
     static void start() {
+        com.rndmodgames.futtoboru.system.Log.addErrorListener(LISTENER);
         Futtoboru app = new Futtoboru(SEED);
         app.prepareNewGame();
         NewCareerBuilder builder = new NewCareerBuilder(app);
@@ -212,12 +223,18 @@ class StartSeason1891ArgentinaTests extends BaseTest {
         for (Message m : game.getAllMessages()) {
             if (m != null && LeagueFoundingDay.MSG_FOUNDED.equals(m.getMessageType()) && m.getMessageTime() != null) {
                 foundedLetterDay = m.getMessageTime().toLocalDate();
+                if (m.getTitle() != null && m.getTitle().contains("Argentine")) {
+                    foundedLetters++;
+                }
             }
         }
+        liveLeagues1893 = ArgentinaOneLeagueTests.argentineLeagues(game);
+        ArgentinaOneLeagueTests.leagueMatchesPerClubDay(game, doubled1893);
     }
 
     @AfterAll
     static void finish() {
+        com.rndmodgames.futtoboru.system.Log.removeErrorListener(LISTENER);
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
     }
@@ -296,5 +313,13 @@ class StartSeason1891ArgentinaTests extends BaseTest {
         assertNotNull(first1893, "1893 league fixtures");
         assertFalse(first1893.toLocalDate().isBefore(LocalDate.of(1893, 4, 23)), "not before 23 April: " + first1893);
         assertTrue(leagueMatches1893 > 0, "the 1893 season is being played by June");
+    }
+
+    @Test
+    void oneArgentineLeagueFromTheFoundingDayIntoJune1893() {
+        assertEquals(1, liveLeagues1893.size(), "Argentine leagues in play, June 1893: " + liveLeagues1893);
+        assertEquals(1, foundedLetters, "the 1893 league is founded once");
+        assertTrue(doubled1893.isEmpty(), "two league matches a day: " + doubled1893);
+        assertTrue(noClubsErrors.isEmpty(), "a league without clubs: " + noClubsErrors);
     }
 }
