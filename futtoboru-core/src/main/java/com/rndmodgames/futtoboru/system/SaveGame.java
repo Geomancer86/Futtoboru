@@ -338,6 +338,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -617,6 +619,18 @@ public class SaveGame implements Serializable {
 
     public void setDelegateRecords(List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords) {
         this.delegateRecords = delegateRecords;
+    }
+
+    /** W65-10: the saved squads of AI-only clubs (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.AiSquad> getAiSquads() {
+        if (aiSquads == null) {
+            aiSquads = new ArrayList<>();
+        }
+        return aiSquads;
+    }
+
+    public void setAiSquads(List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads) {
+        this.aiSquads = aiSquads;
     }
 
     /** @return the seed of the game's root random source, or null before the game is made current */

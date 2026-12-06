@@ -479,7 +479,9 @@ public class GameData {
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
                 "rivals", "refs:club", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
-                "place", "ref:place");
+                "place", "ref:place",
+                // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
+                "aiOnly", "bool", "stars", "refs:person");
         // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
         spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",
                 "ref:country!", "aliases", "strs", "population", "list:place_population", "lat", "num", "lon", "num",
