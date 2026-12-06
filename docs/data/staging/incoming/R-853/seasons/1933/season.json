@@ -1,0 +1,237 @@
+{
+  "id": "1933",
+  "name": "1933 Season",
+  "description": "Staged pack for the 1933 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89); the Argentine championships (rules and reference; start state stays 1888-89).",
+  "start": "1933-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru33.html",
+    "https://www.rsssf.org/tablesa/arg33.html",
+    "https://www.rsssf.org/tablesa/arg33a.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru33.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru33.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru33.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1933, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+          "notes": "First match printed 1933-04-30 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1933.htm",
+          "notes": "Last match printed 1933-12-03 within the year (latest of the editions; some matches fall in the next January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1933, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg33.html",
+          "notes": "First match printed 1933-03-12. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg33.html",
+          "notes": "Last match printed within 1933: 1933-11-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg33.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1933, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1933",
+      "competition": "uruguayan-primera-division",
+      "name": "1933 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "rampla-juniors-montevideo",
+        "montevideo-wanderers-uruguay",
+        "defensor-montevideo",
+        "sud-america-montevideo",
+        "ca-river-plate-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru33.html"
+      ],
+      "notes": "Ten clubs, 27 rounds (135 matches, 399 goals), Nacional and Penarol level on 46 points; Nacional won the playoff (0-0, 0-0, 3-2; May to November 1934, results_1933_uruguay_playoff.csv); no promotion or relegation. All 135 matches staged, undated (RSSSF uru33)."
+    },
+    {
+      "id": "campeonato-carioca-amea-1933",
+      "competition": "campeonato-carioca-amea",
+      "name": "1933 Campeonato Carioca (AMEA)",
+      "participants": [
+        "botafogo-football-club",
+        "olaria-rio",
+        "andarahy-rio",
+        "engenho-de-dentro-rio",
+        "confianca-rio",
+        "cocota-rio",
+        "mavilis-rio",
+        "portuguesa-rio",
+        "sport-club-brasil-rio",
+        "river-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+      ],
+      "notes": "R-849: 10 clubs in the printed table, 99 rows (13 without goals: walkovers, awards, void or annulled, see the row notes); first in the table botafogo-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-carioca-lcf-1933",
+      "competition": "campeonato-carioca-lcf",
+      "name": "1933 Campeonato Carioca (LCF)",
+      "participants": [
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "vasco-da-gama",
+        "bonsucesso-rio",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+      ],
+      "notes": "R-849: 6 clubs in the printed table, 30 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table bangu-athletic-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1933",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1933 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "esporte-clube-sirio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1933.htm"
+      ],
+      "notes": "R-849: 8 clubs in the printed table, 56 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "argentine-primera-division-1933",
+      "competition": "argentine-primera-division",
+      "name": "1933 Argentine Primera Division (Liga Argentina de Football, professional)",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "boca-juniors",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-independiente",
+        "velez-sarsfield",
+        "chacarita-juniors",
+        "platense",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "club-atletico-huracan",
+        "quilmes-cricket-club",
+        "argentinos-juniors",
+        "club-atletico-lanus",
+        "talleres-remedios-de-escalada",
+        "club-atletico-atlanta",
+        "club-atletico-tigre"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg33.html"
+      ],
+      "notes": "R-853: 18 clubs, 34 matches each; San Lorenzo champions. One abandoned match (Argentinos Juniors v Racing, 33 min) replayed from the start on 2 Nov (continuation row). The table's 'Relegated' marks on places 13-18 and the prose on four merging clubs (Atlanta-Argentinos Juniors, Union Talleres-Lanus) are kept as printed; the 1934 page shows the merged clubs."
+    },
+    {
+      "id": "argentine-aaaf-primera-division-amateur-1933",
+      "competition": "argentine-aaaf-primera-division-amateur",
+      "name": "1933 Argentine AAAF Primera Division (amateur)",
+      "participants": [
+        "sportivo-dock-sud",
+        "nueva-chicago",
+        "banfield-athletic-club",
+        "club-atletico-defensores-de-belgrano",
+        "sportivo-alsina",
+        "barracas-central",
+        "all-boys",
+        "club-atletico-liberal-argentino",
+        "club-almagro",
+        "club-atletico-temperley",
+        "sportivo-acassuso",
+        "excursionistas-buenos-aires",
+        "sportivo-buenos-aires",
+        "estudiantil-porteno",
+        "club-atletico-colegiales-argentina",
+        "palermo-buenos-aires",
+        "club-el-porvenir",
+        "argentino-de-quilmes",
+        "estudiantes-buenos-aires",
+        "sportivo-barracas"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg33a.html"
+      ],
+      "notes": "R-853: 20 clubs, single round robin (19 matches each, 190 rows), Sportivo Dock Sud champions. The page prints no dates between 11 Jun and 30 Jul and one stray 'Nov 12' heading between 8 Oct and 12 Oct (kept as printed). 'Palermo' = palermo-buenos-aires (the exact printed name; relation to sportivo-palermo-buenos-aires undecided). Withdrawals as awarded rows."
+    }
+  ]
+}
