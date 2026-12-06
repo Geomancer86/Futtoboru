@@ -202,9 +202,10 @@ public class GameData {
         // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
         ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
         // ECO-02: an exchange rate's pivot, regime and market (same lists as tools/data/validate.py)
-        ENUMS.put("fx_pivot", new TreeSet<>(Arrays.asList("gold", "usd", "gbp")));
+        // ECO-03: `gold-premium` = paper money per its country's gold coin (`gold-coin`), the GoldPremium series
+        ENUMS.put("fx_pivot", new TreeSet<>(Arrays.asList("gold", "usd", "gbp", "gold-coin")));
         ENUMS.put("fx_regime", new TreeSet<>(Arrays.asList("gold", "paper", "peg", "float", "controlled")));
-        ENUMS.put("fx_market", new TreeSet<>(Arrays.asList("official", "free")));
+        ENUMS.put("fx_market", new TreeSet<>(Arrays.asList("official", "free", "gold-premium")));
         // TRF-02: a country's transfer market (same lists as tools/data/validate.py)
         ENUMS.put("transfer_system", new TreeSet<>(Arrays.asList("FREE", "RETAIN_1893", "RETAIN_1963", "PASE",
                 "LIFE_CONTRACT", "STATE")));
@@ -659,9 +660,6 @@ public class GameData {
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        // ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (GoldPremium)
-        spec("gold_premium", "id", "str!", "country", "ref:country!", "date", "date!", "premium", "num!", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
         spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
                 "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
@@ -704,6 +702,9 @@ public class GameData {
 
     /** Pack-level file -> {record spec, id kind or null}. */
     static final Map<String, String[]> PACK_FILES = new HashMap<>();
+    /** A pack file gone for good and where its records went (same list in tools/data/validate.py). */
+    static final Map<String, String> RETIRED_FILES = Map.of("finances/gold_premium.json",
+            "ECO-03 moved its records to exchange_rates.json (market `gold-premium`)");
     /** Season file -> {record spec, id kind or null}. */
     static final Map<String, String[]> SEASON_FILES = new HashMap<>();
     static {
@@ -741,7 +742,6 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
-        PACK_FILES.put("finances/gold_premium.json", new String[] { "gold_premium", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
@@ -1644,6 +1644,10 @@ public class GameData {
                 }
             } else {
                 spec = PACK_FILES.get(f);
+                if (spec == null && RETIRED_FILES.containsKey(f)) {
+                    report.error(where, "retired data file: " + RETIRED_FILES.get(f));
+                    continue;
+                }
                 if (spec == null) {
                     report.error(where, "unknown data file");
                     continue;
@@ -2728,12 +2732,6 @@ public class GameData {
                 report.error(where, "a bank rate is from 0 to 20 per cent");
             }
             return;
-        case "gold_premium":
-            checkSourced(v, where);
-            if (v.has("premium") && (v.getDouble("premium", 0) < 1 || v.getDouble("premium", 0) > 10)) {
-                report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
-            }
-            return;
         case "exchange_rate": {
             checkSourced(v, where);
             int given = 0;
@@ -2750,6 +2748,17 @@ public class GameData {
             }
             if (v.has("pivot") && v.getString("pivot", "").equals(v.getString("currency", null))) {
                 report.error(where, "a money is not quoted against itself");
+            }
+            // ECO-03: the gold premium (was finances/gold_premium.json) is quoted against the country's gold coin
+            boolean premium = "gold-premium".equals(v.getString("market", null));
+            if (premium != "gold-coin".equals(v.getString("pivot", null))) {
+                report.error(where, "a `gold-premium` record is quoted against `gold-coin`, and only it");
+            }
+            if (premium && !v.has("perPivot")) {
+                report.error(where, "a gold premium gives `perPivot` (paper units per gold unit)");
+            }
+            if (premium && v.has("perPivot") && (v.getDouble("perPivot", 0) < 1 || v.getDouble("perPivot", 0) > 10)) {
+                report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
             }
             return;
         }

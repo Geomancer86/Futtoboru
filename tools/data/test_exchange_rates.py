@@ -75,3 +75,29 @@ def test_malformed_rates_are_rejected(pack):
     assert "belga" in out
     assert "no source" in out
     assert "listed twice" in out
+
+
+def test_gold_premium_moved_in_from_the_retired_file():
+    """ECO-03: the D71 gold premium lives here (market gold-premium, pivot gold-coin); its old file is gone."""
+    rows = [r for r in load(ROOT, "exchange_rates.json") if r.get("market") == "gold-premium"]
+    assert [(r["date"], r["perPivot"]) for r in rows][:3] == [("1890-01-01", 2.5), ("1891-01-01", 3.7), ("1892-01-01", 3.3)]
+    assert len(rows) == 12 and all(r["pivot"] == "gold-coin" and r["currency"] == "ars-mn" for r in rows)
+    assert "finances/gold_premium.json" not in load(ROOT, "pack.json")["files"]
+    assert not (ROOT / "core" / "finances" / "gold_premium.json").exists()
+
+
+def test_malformed_gold_premiums_and_the_retired_file_are_rejected(pack):
+    rows = load(pack, "exchange_rates.json")
+    r = by_id(rows)
+    r["gold-premium-argentina-1891-01-01"]["perPivot"] = 12        # out of 1..10
+    r["gold-premium-argentina-1892-01-01"]["pivot"] = "usd"        # a premium against the dollar
+    r["fx-gbp-1949-09-18"]["pivot"] = "gold-coin"                  # an official rate against a gold coin
+    save(pack, "exchange_rates.json", rows)
+    p = load(pack, "pack.json")
+    p["files"].append("finances/gold_premium.json")
+    save(pack, "pack.json", p)
+    (pack / "core" / "finances" / "gold_premium.json").write_text("[]", encoding="utf-8")
+    out = errors(pack)
+    assert "from 1 to 10 paper units" in out
+    assert out.count("quoted against `gold-coin`, and only it") == 2
+    assert "retired data file" in out

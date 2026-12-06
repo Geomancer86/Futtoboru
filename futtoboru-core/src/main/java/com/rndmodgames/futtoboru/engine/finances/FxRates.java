@@ -25,8 +25,11 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * itself a money is followed through its own record (m$n per US$ times US$ per gold unit), so moneys on different
  * pivots still meet. A money's record may be kept in the money before or after a redenomination: the seam is crossed
  * with ECO-01's {@link Currencies} ratio (493.7 old francs per US$ = 4.937 new francs). Official market only (Q2 A);
- * every number is a placeholder (D30) until RESEARCH_PLAN_1965 stages it. The engine still counts in pounds: nothing
- * reads this yet (ECO-03 makes {@code GoldPremium} a view on it, ECO-10 converts fees).
+ * every number is a placeholder (D30) until RESEARCH_PLAN_1965 stages it. The engine still counts in pounds.
+ * <p>
+ * ECO-03: records of another market are kept apart and never enter {@link Table#rate}; {@link Table#records(String,
+ * String)} serves them. Market {@value #GOLD_PREMIUM} (pivot {@value #GOLD_COIN}) is the paper money per gold coin
+ * that {@link GoldPremium} reads (Argentina's m$n per gold peso, D71; was {@code finances/gold_premium.json}).
  */
 public final class FxRates {
 
@@ -34,6 +37,10 @@ public final class FxRates {
     public static final String GOLD = "gold";
     /** The official market (the default of a record without {@code market}). */
     public static final String OFFICIAL = "official";
+    /** ECO-03: the market of a paper money quoted per its own country's gold coin (the gold premium). */
+    public static final String GOLD_PREMIUM = "gold-premium";
+    /** ECO-03: the pivot of a {@link #GOLD_PREMIUM} record, one gold coin of the money's country (a gold peso). */
+    public static final String GOLD_COIN = "gold-coin";
 
     /** From {@code day}, {@code num / den} units of {@code currency} buy one unit of {@code pivot}. */
     public record Rate(String currency, LocalDate day, String pivot, BigDecimal num, BigDecimal den, String regime) {
@@ -56,11 +63,37 @@ public final class FxRates {
     public static final class Table {
 
         private final Map<String, List<Rate>> byCurrency;
+        private final Map<String, Map<String, List<Rate>>> otherMarkets;
         private final Currencies.Table currencies;
 
-        Table(Map<String, List<Rate>> byCurrency, Currencies.Table currencies) {
+        Table(Map<String, List<Rate>> byCurrency, Map<String, Map<String, List<Rate>>> otherMarkets,
+                Currencies.Table currencies) {
             this.byCurrency = Collections.unmodifiableMap(byCurrency);
+            this.otherMarkets = Collections.unmodifiableMap(otherMarkets);
             this.currencies = currencies;
+        }
+
+        /**
+         * @return the records of {@code market} kept in {@code currency}, by day (empty for none); {@link #OFFICIAL}
+         *         gives {@link #records(String)}
+         */
+        public List<Rate> records(String currency, String market) {
+            List<Rate> r = currency == null ? null : market(market).get(currency);
+            return r == null ? List.of() : r;
+        }
+
+        /** @return every money with records of {@code market}, each by day (empty for none) */
+        public Map<String, List<Rate>> market(String market) {
+            if (market == null || OFFICIAL.equals(market)) {
+                return byCurrency;
+            }
+            Map<String, List<Rate>> m = otherMarkets.get(market);
+            return m == null ? Map.of() : m;
+        }
+
+        /** @return the moneys and country periods this table crosses with */
+        public Currencies.Table currencies() {
+            return currencies;
         }
 
         /** @return the official records kept in {@code currency} itself, by day (empty for none) */
@@ -170,16 +203,17 @@ public final class FxRates {
     /** The table of {@code data}; cached for the last data seen. */
     public static synchronized Table table(GameData data) {
         if (data == null) {
-            return new Table(Map.of(), Currencies.table(null));
+            return new Table(Map.of(), Map.of(), Currencies.table(null));
         }
         if (data != cachedFor) {
             Map<String, List<Rate>> by = new HashMap<>();
+            Map<String, Map<String, List<Rate>>> others = new HashMap<>();
             for (DataRecord r : data.records("exchange_rate", null)) {
                 String market = r.str("market", OFFICIAL);
                 String day = r.str("date", null);
                 String currency = r.str("currency", null);
                 String pivot = r.str("pivot", null);
-                if (!OFFICIAL.equals(market) || day == null || currency == null || pivot == null) {
+                if (market == null || day == null || day.length() != 10 || currency == null || pivot == null) {
                     continue;
                 }
                 BigDecimal num;
@@ -196,17 +230,25 @@ public final class FxRates {
                 if (num == null || den == null || num.signum() <= 0 || den.signum() <= 0) {
                     continue;
                 }
-                by.computeIfAbsent(currency, k -> new ArrayList<>())
+                Map<String, List<Rate>> into = OFFICIAL.equals(market) ? by
+                        : others.computeIfAbsent(market, k -> new HashMap<>());
+                into.computeIfAbsent(currency, k -> new ArrayList<>())
                         .add(new Rate(currency, LocalDate.parse(day), pivot, num, den, r.str("regime", null)));
             }
-            Map<String, List<Rate>> sorted = new LinkedHashMap<>();
-            by.forEach((k, v) -> {
-                v.sort(Comparator.comparing(Rate::day));
-                sorted.put(k, Collections.unmodifiableList(v));
-            });
-            cached = new Table(sorted, Currencies.table(data));
+            Map<String, Map<String, List<Rate>>> otherSorted = new HashMap<>();
+            others.forEach((m, v) -> otherSorted.put(m, Collections.unmodifiableMap(sortByDay(v))));
+            cached = new Table(sortByDay(by), otherSorted, Currencies.table(data));
             cachedFor = data;
         }
         return cached;
+    }
+
+    private static Map<String, List<Rate>> sortByDay(Map<String, List<Rate>> by) {
+        Map<String, List<Rate>> sorted = new LinkedHashMap<>();
+        by.forEach((k, v) -> {
+            v.sort(Comparator.comparing(Rate::day));
+            sorted.put(k, Collections.unmodifiableList(v));
+        });
+        return sorted;
     }
 }

@@ -173,9 +173,11 @@ FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
 FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # ECO-02 (ECONOMY_1965 §2.3): what a rate is quoted against, the money's regime, its market (same lists as GameData)
-FX_PIVOTS = {"gold", "usd", "gbp"}
+# ECO-03: `gold-premium` is a paper money per its own country's gold coin (`gold-coin`, Argentina's gold peso), the
+# series GoldPremium reads (was finances/gold_premium.json)
+FX_PIVOTS = {"gold", "usd", "gbp", "gold-coin"}
 FX_REGIMES = {"gold", "paper", "peg", "float", "controlled"}
-FX_MARKETS = {"official", "free"}
+FX_MARKETS = {"official", "free", "gold-premium"}
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -659,10 +661,6 @@ SPECS = {
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
-    # ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (imports cost premium x gold price)
-    "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
-                     "premium": ("num", True), "confidence": ("enum:data_confidence", True),
-                     "sources": ("strs", True), "notes": ("str", False)},
     # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
     # point at era parameters read for `eraCompetition`
     "transfer_market": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
@@ -865,7 +863,6 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
-    "finances/gold_premium.json": ("gold_premium", None),
     "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
@@ -896,6 +893,10 @@ PACK_FILES = {
     "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
     # C2-01 (D73): data only, nothing reads them yet
     "pyramids.json": ("pyramid", "pyramid"), "qualification.json": ("qualification", None),
+}
+# a pack file that is gone for good, and where its records went (same list in GameData)
+RETIRED_FILES = {
+    "finances/gold_premium.json": "ECO-03 moved its records to exchange_rates.json (market `gold-premium`)",
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -1953,24 +1954,6 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
-def check_gold_premium(data, where: str, rep: Report):
-    """ARG-PLAY-4: ids once; each country's days in order, each once; a premium from 1 to 10; a source or `placeholder`."""
-    seen, last = set(), {}
-    for r, w in recs(data, where):
-        check_sourced(r, w, rep)
-        if r.get("id") in seen:
-            rep.error(w, f"gold premium `{r.get('id')}` is listed twice")
-        seen.add(r.get("id"))
-        day, country = r.get("date"), r.get("country")
-        if isinstance(day, str):
-            before = last.get(country)
-            if before is not None and day <= before:
-                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
-            last[country] = day
-        if is_num(r.get("premium")) and not 1 <= r["premium"] <= 10:
-            rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
-
-
 TRANSFER_POINTERS = ("retainParam", "feeCapParam", "wageCapParam")
 DEADLINE_RE = re.compile(r"\d\d-\d\d")
 
@@ -2111,7 +2094,8 @@ def check_currencies(data, where: str, rep: Report):
 
 def check_exchange_rates(data, where: str, rep: Report):
     """ECO-02 (same checks in GameData): ids once; exactly one positive `perPivot` / `inPivot`; a money is never its
-    own pivot; each money's days in order per market, each once; a source or `placeholder`."""
+    own pivot; each money's days in order per market, each once; a source or `placeholder`. ECO-03: a `gold-premium`
+    record (and only one) is quoted against `gold-coin` with a `perPivot` from 1 to 10 paper units per gold unit."""
     seen, last = set(), {}
     for r, w in recs(data, where):
         check_sourced(r, w, rep)
@@ -2132,6 +2116,13 @@ def check_exchange_rates(data, where: str, rep: Report):
             if before is not None and day <= before:
                 rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
             last[key] = day
+        premium, coin = r.get("market") == "gold-premium", r.get("pivot") == "gold-coin"
+        if premium != coin:
+            rep.error(f"{w}.pivot", "a `gold-premium` record is quoted against `gold-coin`, and only it")
+        if premium and r.get("perPivot") is None:
+            rep.error(w, "a gold premium gives `perPivot` (paper units per gold unit)")
+        if premium and is_num(r.get("perPivot")) and not 1 <= r["perPivot"] <= 10:
+            rep.error(f"{w}.perPivot", "a gold premium is from 1 to 10 paper units per gold unit")
 
 
 def check_injuries(data, where: str, rep: Report):
@@ -2372,7 +2363,6 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
-               "finances/gold_premium.json": check_gold_premium,
                "currencies.json": check_currencies,
                "exchange_rates.json": check_exchange_rates,
                "recruitment/pools.json": check_pools,
@@ -4142,6 +4132,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     continue
             else:
                 spec = PACK_FILES.get(f)
+                if spec is None and f in RETIRED_FILES:
+                    rep.error(where, f"retired data file: {RETIRED_FILES[f]}")
+                    continue
                 if spec is None:
                     rep.error(where, "unknown data file")
                     continue
