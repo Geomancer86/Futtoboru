@@ -24,8 +24,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * "shamateurism". Dear, but the men are content ({@link #GENEROUS_SPIRITS}) and a man sought from England refuses more
  * often ({@link #GENEROUS_FEAR}).</li>
  * </ul>
- * The player's club chooses on the Finances screen (saved, strict until it chooses). D31: an AI Scottish club pays
- * generously while it has the means ({@link #AI_GENEROUS_MEANS} in hand), else strictly; no draw. Any other club pays
+ * The player's club chooses on the Finances screen (saved, strict until it chooses). D31: an AI Scottish club of a
+ * league (gates to pay from, men England wants) pays generously while it has the means ({@link #AI_GENEROUS_MEANS} in
+ * hand); a club outside any league, or short of money, keeps to true travel (Queen's Park's way); no draw. Any other club pays
  * nothing here, so English (and Argentine) careers are untouched. Every number is a placeholder (D30).
  */
 public final class AmateurExpenses {
@@ -45,8 +46,8 @@ public final class AmateurExpenses {
     /** the change to a sought man's chance of refusing England (placeholders) */
     static final double STRICT_FEAR = -0.05;
     static final double GENEROUS_FEAR = 0.15;
-    /** an AI club pays generously while it has this much in hand (pounds, placeholder) */
-    static final BigDecimal AI_GENEROUS_MEANS = new BigDecimal("100");
+    /** an AI league club pays generously while it has this much in hand (pounds, placeholder) */
+    static final BigDecimal AI_GENEROUS_MEANS = new BigDecimal("40");
 
     private AmateurExpenses() {
     }
@@ -66,7 +67,8 @@ public final class AmateurExpenses {
             return GENEROUS.equals(chosen) ? GENEROUS : STRICT;
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        return balance.compareTo(AI_GENEROUS_MEANS) >= 0 ? GENEROUS : STRICT;
+        boolean league = game != null && com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club) != null;
+        return league && balance.compareTo(AI_GENEROUS_MEANS) >= 0 ? GENEROUS : STRICT;
     }
 
     /** The player's choice for his club (any other value reads as strict). */
@@ -106,7 +108,7 @@ public final class AmateurExpenses {
         return BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 2, RoundingMode.HALF_UP);
     }
 
-    /** After the week is booked: the men paid feel the policy (strict grumbling, generous content). */
+    /** After the week is booked: the club's men feel the policy (strict grumbling, generous content). */
     public static void afterBooking(SaveGame game, Club club, BigDecimal paid) {
         if (club == null || paid == null || paid.signum() <= 0 || club.getPlayers() == null) {
             return;

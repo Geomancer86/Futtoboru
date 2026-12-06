@@ -136,7 +136,13 @@ class AmateurExpensesTests extends BaseTest {
     void aiScotsPayGenerouslyWhileTheyHaveTheMeans() {
         play(scot);
         aiScot.setClubBalance(new BigDecimal("500"));
-        assertEquals(AmateurExpenses.GENEROUS, AmateurExpenses.policyOf(game, aiScot), "a club in funds (D31)");
+        assertEquals(AmateurExpenses.STRICT, AmateurExpenses.policyOf(game, aiScot), "outside any league: true travel");
+        com.rndmodgames.futtoboru.data.League league = new com.rndmodgames.futtoboru.data.League();
+        league.setId(game.getIdAllocator().nextId());
+        league.setLeagueClubs(new ArrayList<>(List.of(aiScot)));
+        aiScot.setCurrentLeague(league);
+        assertTrue(Amateurism.strict(game, aiScot, OCT_1890), "a league club is still under the SFA");
+        assertEquals(AmateurExpenses.GENEROUS, AmateurExpenses.policyOf(game, aiScot), "a league club in funds (D31)");
         aiScot.setClubBalance(new BigDecimal("20"));
         assertEquals(AmateurExpenses.STRICT, AmateurExpenses.policyOf(game, aiScot), "a poor club keeps to travel");
         AmateurExpenses.choose(game, aiScot, AmateurExpenses.GENEROUS); // a stored choice is the human's only
