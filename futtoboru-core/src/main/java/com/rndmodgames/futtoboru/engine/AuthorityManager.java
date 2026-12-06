@@ -2498,7 +2498,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     lapseDissolved(league, currentDate);
                     continue;
                 }
-                if (needsNextSeasonGeneration(league, currentDate)) {
+                if (needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)) {
                     generateNextSeason(league, currentDate);
                 }
             }
@@ -2528,7 +2528,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (!league.isLapsed() && !reElection.isPending(league) && !movesPending(league) // LG-1892f, FIX-DIV3
                 && !foundingDue(league) // FOUND-DIV3
                 && !dissolvedBy(league, currentDate) // ARG-PLAY-7: checkNewSeasonGeneration lapses it
-                && needsNextSeasonGeneration(league, currentDate)) {
+                && needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }
@@ -2605,6 +2605,15 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             return SeasonCalendar.forSeason(startYear).leagueOpening().atStartOfDay();
         }
         return LocalDateTime.of(startYear, 9, 1, 0, 0); // SEASON-WINDOW-OK: the England League before season packs
+    }
+
+    /**
+     * FIX-SOUTHERN-ROLL (D31): a data-founded league whose next edition would take a club out of a season still being
+     * played (Southern League Division One finishing before Division Two) is made once that season is over.
+     */
+    private boolean rollCallWaits(League league, LocalDateTime currentDate) {
+        return com.rndmodgames.futtoboru.engine.season.LeagueRollCall.waitsForAnotherSeason(currentGame,
+                DatabaseLoader.getInstance(), league, nextSeasonYear(league, currentDate), currentDate);
     }
 
     private boolean needsNextSeasonGeneration(League league, LocalDateTime currentDate) {
