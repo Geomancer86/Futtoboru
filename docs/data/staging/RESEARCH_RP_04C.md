@@ -20,3 +20,10 @@ Method as RP-04b (RESEARCH_RP_04B.md): Wikipedia "List of <Club> F.C. players" p
 - carlisle-united: no "List of Carlisle United F.C. players" page exists (404); the club article has only a Notable players section, not read.
 - clapton-orient (Leyton Orient): both list pages tried (List_of_Leyton_Orient_F.C._players and the 100+ appearance variant) 404.
 - Several lists were cut off at 100000 characters by the fetch tool (Bolton, Crystal Palace, Ipswich, Norwich, Preston, Middlesbrough, Cardiff, Plymouth, Charlton), so a few men with later table rows may be missing.
+
+## Fold (RP-04c, 2026-12-06)
+- `incoming/RP-04c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-04c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
