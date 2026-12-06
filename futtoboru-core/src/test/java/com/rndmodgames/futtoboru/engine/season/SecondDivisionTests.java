@@ -351,7 +351,7 @@ class SecondDivisionTests extends BaseTest {
                 letter.getPlainTextMessage());
         long own92 = own.getScheduledMatches().stream().filter(m -> m.getMatchType() == Match.LEAGUE_MATCH).count();
         assertEquals(22, own92, "22 Second Division fixtures");
-        assertEquals(league, Leagues.otherLeagueOf(world.game, own),
+        assertEquals(league, Leagues.otherLeagueOf(world.game, own, Leagues.ENGLAND_FL),
                 "below the League: the Alliance's wage band and gate factor (placeholder)");
     }
 

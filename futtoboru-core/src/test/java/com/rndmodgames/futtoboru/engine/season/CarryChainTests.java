@@ -94,10 +94,10 @@ class CarryChainTests extends BaseTest {
         Club sd = world.club(FIRST);
         Club ally = world.club(FIRST + SECOND);
         Club outsider = world.club(39);
-        assertTrue(Leagues.inFootballLeagueDivision(world.game, first));
-        assertTrue(Leagues.inFootballLeagueDivision(world.game, sd));
-        assertFalse(Leagues.inFootballLeagueDivision(world.game, ally));
-        assertFalse(Leagues.inFootballLeagueDivision(world.game, outsider));
+        assertTrue(Leagues.inPyramid(world.game, first, Leagues.ENGLAND_FL));
+        assertTrue(Leagues.inPyramid(world.game, sd, Leagues.ENGLAND_FL));
+        assertFalse(Leagues.inPyramid(world.game, ally, Leagues.ENGLAND_FL));
+        assertFalse(Leagues.inPyramid(world.game, outsider, Leagues.ENGLAND_FL));
 
         assertEquals(ContractBand.LEAGUE, ContractManager.standingOf(world.game, first, 1893));
         assertEquals(ContractBand.LEAGUE, ContractManager.standingOf(world.game, sd, 1893),
