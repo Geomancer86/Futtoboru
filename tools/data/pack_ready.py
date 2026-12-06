@@ -237,6 +237,8 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
             alt = POINTS.get(label)
             if alt and want[6] is not None and want[6] != got[6] and want[:6] == got[:6]                     and want[6] == alt[0] * got[1] + alt[1] * got[2] + alt[2] * got[3]:
                 got[6] = want[6]  # the league's printed points system (POINTS)
+            if want[6] is not None and want[:6] == got[:6] and want[6] < got[6] and _deducted(r.get("note") or ""):
+                got[6] = want[6]  # a printed deduction noted on the table row (Banfield 1941: 2 points a match)
             if want != got and r["club_id"] in pinned:
                 out["exception_notes"].append(f"{label} {season}: printed conflict kept, {r['club_id']} table {want} "
                                               f"vs results {got}")

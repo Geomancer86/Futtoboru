@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1944,1,boca-juniors,30,19,8,3,82,41,46,champions,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,2,river-plate-buenos-aires,30,17,10,3,68,43,44,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,3,estudiantes-la-plata,30,16,7,7,66,43,39,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,4,san-lorenzo-de-almagro,30,12,10,8,61,49,34,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,5,club-atletico-independiente,30,11,11,8,55,45,33,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,6,racing-club-avellaneda,30,13,6,11,56,55,32,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,7,club-atletico-huracan,30,13,5,12,80,72,31,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,8,club-atletico-atlanta,30,11,9,10,63,58,31,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,9,newells-old-boys,30,10,7,13,63,62,27,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,10,velez-sarsfield,30,10,7,13,45,49,27,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,11,rosario-central,30,9,9,12,50,56,27,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,12,platense,30,9,6,15,62,72,24,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,13,ferro-carril-oeste,30,7,9,14,44,67,23,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,14,club-atletico-lanus,30,7,8,15,38,65,22,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,15,chacarita-juniors,30,6,9,15,43,69,21,,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1944,16,banfield-athletic-club,30,4,11,15,47,77,19,relegated,SRC:https://www.rsssf.org/tablesa/arg44.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html

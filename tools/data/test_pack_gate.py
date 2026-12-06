@@ -392,3 +392,23 @@ def test_points_systems():
     assert pack_ready.table_problems([a, b]) != []
     c = dict(b, points="0", note="printed: lost 1 point for a walkover")
     assert pack_ready.table_problems([dict(a, points="3"), c]) == []
+
+
+def test_noted_deduction_in_results_comparison():
+    """A table row whose note prints a deduction may show fewer points than its results give (Argentina 1941)."""
+    import pack_ready
+    from pathlib import Path
+    import tempfile, csv
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d)
+        (root / "staging").mkdir()
+        with open(root / "results_1941_argentina.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f); w.writerow(["season", "date", "home_id", "home_goals", "away_goals", "away_id", "note"])
+            w.writerow(["1941", "", "a", "2", "0", "b", ""]); w.writerow(["1941", "", "b", "1", "0", "a", ""])
+        with open(root / "league_table_1941_argentina.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["season", "pos", "club_id", "played", "won", "drawn", "lost", "gf", "ga", "points", "note", "source"])
+            w.writerow(["1941", "1", "a", "2", "1", "0", "1", "2", "1", "2", "", ""])
+            w.writerow(["1941", "2", "b", "2", "1", "0", "1", "1", "2", "0", "2 points deducted for bribery", ""])
+        out = pack_ready.division_report(root, "1941", "_argentina", "argentine-primera-division", {})
+        assert out["mismatches"] == []

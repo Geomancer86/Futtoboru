@@ -1,0 +1,116 @@
+{
+  "id": "1943",
+  "name": "1943 Season",
+  "description": "Staged pack for the 1943 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1943-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru43.html",
+    "https://www.rsssf.org/tablesa/arg43.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru43.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru43.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru43.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1943, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg43.html",
+          "notes": "First match printed 1943-04-18. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg43.html",
+          "notes": "Last match printed within 1943: 1943-12-05. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg43.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1943, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1943",
+      "competition": "uruguayan-primera-division",
+      "name": "1943 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "sportivo-miramar-montevideo",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "liverpool-montevideo",
+        "central-football-club-montevideo",
+        "racing-club-montevideo",
+        "sud-america-montevideo",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru43.html"
+      ],
+      "notes": "R-864: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; Rampla Juniors relegated. Round 13 prints Racing twice (Racing 6-2 Wanderers and Nacional 2-1 Racing); both rows kept as printed, the table fits Nacional 2-1 Rampla Juniors for the second (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1943",
+      "competition": "argentine-primera-division",
+      "name": "1943 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "boca-juniors",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "club-atletico-huracan",
+        "estudiantes-la-plata",
+        "club-atletico-independiente",
+        "platense",
+        "racing-club-avellaneda",
+        "rosario-central",
+        "club-atletico-lanus",
+        "club-atletico-atlanta",
+        "newells-old-boys",
+        "chacarita-juniors",
+        "banfield-athletic-club",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg43.html"
+      ],
+      "notes": "R-864: 240 rows, champions Boca Juniors, 16 clubs, 30 rounds; Gimnasia y Esgrima relegated. Table (arghist) equals the rows for every club."
+    }
+  ]
+}
