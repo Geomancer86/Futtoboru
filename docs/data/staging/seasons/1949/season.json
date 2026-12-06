@@ -16,7 +16,8 @@
     "colombia",
     "ecuador",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -244,6 +245,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -453,6 +479,28 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-876: champion Dos Caminos, runner-up Universidad Central (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1949 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1949",
+      "competition": "paraguayan-primera-division",
+      "name": "1949 Paraguayan Primera Division",
+      "participants": [
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "cerro-porteno",
+        "presidente-hayes-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "asuncion-fbc"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 11 clubs, points-only (20 played each). Guarani first on 27; Asuncion FBC last on 7 and printed \"Relegated\". No results staged."
     }
   ]
 }

@@ -15,7 +15,8 @@
     "peru",
     "ecuador",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -218,6 +219,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -397,6 +423,27 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-876: champion Union S.C., runner-up Universidad Central (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1947 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1947",
+      "competition": "paraguayan-primera-division",
+      "name": "1947 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 10 clubs, points-only (18 played each). Olimpia first on 26; no champion label printed. No results staged."
     }
   ]
 }

@@ -16,7 +16,8 @@
     "colombia",
     "ecuador",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -244,6 +245,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1950, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -457,6 +483,28 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-876: champion Union S.C., runner-up La Salle (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1950 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1950",
+      "competition": "paraguayan-primera-division",
+      "name": "1950 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "sportivo-luqueno",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "sportivo-san-lorenzo",
+        "river-plate-asuncion",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 11 clubs, points-only (no played column printed). Cerro Porteno first on 28; Atlantida last on 12, printed \"Relegated\"; the page notes \"1 points less than expected should all clubs have played the full programme of 20 matches\". No results staged."
     }
   ]
 }

@@ -85397,5 +85397,16 @@
       "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
     ],
     "notes": "R-876: La Paz championship runner-up 1948 (RSSSF prints \"Union Maestranza de Viacha\", es Wikipedia \"Union Maestranza\"); nothing else read. Not merged with huracan-viacha or any La Paz club."
+  },
+  {
+    "id": "asuncion-fbc",
+    "name": "Asunción FBC",
+    "fullName": "Asunción FBC",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-875: printed \"Asunción FBC\" in the 1949 Paraguayan first-division table (relegated). Founding date and ground not printed. Not merged with any other Asunción club on name alone."
   }
 ]

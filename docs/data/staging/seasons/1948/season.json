@@ -15,7 +15,8 @@
     "peru",
     "ecuador",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "paraguay"
   ],
   "editions": [
     {
@@ -216,6 +217,27 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-876: champion Loyola S.C., runner-up Union S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1948 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1948",
+      "competition": "paraguayan-primera-division",
+      "name": "1948 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 10 clubs, points-only except Olimpia (12-4-2). Olimpia first on 28; ties on 15 and 14 printed. No results staged."
     }
   ],
   "countryCalendars": [
@@ -444,6 +466,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
     }
   ]
 }

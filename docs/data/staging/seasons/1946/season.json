@@ -15,7 +15,8 @@
     "peru",
     "ecuador",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -218,6 +219,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1946, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -396,6 +422,27 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-876: champion Deportivo Espanol, runner-up Centro Atletico (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1946 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1946",
+      "competition": "paraguayan-primera-division",
+      "name": "1946 Paraguayan Primera Division",
+      "participants": [
+        "nacional-asuncion",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "atlantida-sport-club-asuncion",
+        "presidente-hayes-asuncion",
+        "sportivo-luqueno",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 10 clubs, full columns printed; Nacional first on 28; Sol de America and Cerro Porteno tied on 24 (Sol won the second-place playoff, score not printed). The page notes a source listing Luqueno 3-3-12, which it calls wrong; printed 3-2-13 kept. The printed goals do not balance (GF 405, GA 391; the page notes a total goal difference of +14): filed as an exception. No results staged."
     }
   ]
 }
