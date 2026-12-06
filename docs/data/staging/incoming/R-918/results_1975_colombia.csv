@@ -1,0 +1,330 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1975-02-16,america-de-cali,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,santa-fe,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,junior-barranquilla,deportivo-pereira,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,once-caldas,union-magdalena,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,deportes-quindio,cucuta-deportivo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,independiente-medellin,millonarios,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-16,atletico-bucaramanga,deportivo-cali,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 1 (primera vuelta)
+1975-02-19,millonarios,once-caldas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,atletico-nacional,america-de-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,deportivo-cali,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,deportes-tolima,atletico-bucaramanga,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,deportivo-pereira,santa-fe,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,union-magdalena,junior-barranquilla,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-02-19,cucuta-deportivo,independiente-medellin,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 2 (primera vuelta)
+1975-03-02,independiente-medellin,deportivo-cali,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,once-caldas,cucuta-deportivo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,junior-barranquilla,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,deportes-tolima,atletico-nacional,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,santa-fe,union-magdalena,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,atletico-bucaramanga,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-02,america-de-cali,deportivo-pereira,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 3 (primera vuelta)
+1975-03-06,union-magdalena,america-de-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,millonarios,santa-fe,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,atletico-nacional,atletico-bucaramanga,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,cucuta-deportivo,junior-barranquilla,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,deportivo-cali,once-caldas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,deportivo-pereira,deportes-tolima,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-06,deportes-quindio,independiente-medellin,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 4 (primera vuelta)
+1975-03-16,once-caldas,deportes-quindio,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,deportes-tolima,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,junior-barranquilla,deportivo-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,atletico-bucaramanga,independiente-medellin,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,santa-fe,cucuta-deportivo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,atletico-nacional,deportivo-pereira,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-16,america-de-cali,millonarios,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 5 (primera vuelta)
+1975-03-19,union-magdalena,atletico-nacional,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,deportivo-cali,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,independiente-medellin,once-caldas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,deportivo-pereira,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,millonarios,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,cucuta-deportivo,america-de-cali,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-19,deportes-quindio,junior-barranquilla,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 6 (primera vuelta)
+1975-03-30,atletico-nacional,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,deportivo-pereira,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,deportes-tolima,cucuta-deportivo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,america-de-cali,deportivo-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,santa-fe,deportes-quindio,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,atletico-bucaramanga,once-caldas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-03-30,junior-barranquilla,independiente-medellin,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 7 (primera vuelta)
+1975-04-06,millonarios,deportivo-pereira,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,once-caldas,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,deportes-quindio,america-de-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,independiente-medellin,santa-fe,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,union-magdalena,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,cucuta-deportivo,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-06,deportivo-cali,deportes-tolima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 8 (primera vuelta)
+1975-04-10,america-de-cali,independiente-medellin,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,santa-fe,once-caldas,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,union-magdalena,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,deportivo-pereira,cucuta-deportivo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,atletico-nacional,deportivo-cali,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,deportes-tolima,deportes-quindio,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-10,atletico-bucaramanga,junior-barranquilla,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 9 (primera vuelta)
+1975-04-13,deportes-quindio,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,once-caldas,america-de-cali,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,millonarios,atletico-bucaramanga,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,junior-barranquilla,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,independiente-medellin,deportes-tolima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,cucuta-deportivo,union-magdalena,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-13,deportivo-cali,deportivo-pereira,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 10 (primera vuelta)
+1975-04-20,atletico-bucaramanga,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,america-de-cali,junior-barranquilla,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,millonarios,cucuta-deportivo,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,independiente-medellin,atletico-nacional,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,deportes-tolima,once-caldas,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,deportivo-pereira,deportes-quindio,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-20,union-magdalena,deportivo-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 11 (primera vuelta)
+1975-04-27,deportivo-cali,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,atletico-bucaramanga,cucuta-deportivo,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,independiente-medellin,deportivo-pereira,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,deportes-quindio,union-magdalena,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,once-caldas,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,santa-fe,america-de-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+1975-04-27,junior-barranquilla,deportes-tolima,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 12 (primera vuelta)
+,deportes-tolima,santa-fe,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,cucuta-deportivo,deportivo-cali,0,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank; away side printed ""Deportivo"" (only club of the 14 without another match in the fecha: Deportivo Cali)"
+,america-de-cali,atletico-bucaramanga,3,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,deportivo-pereira,once-caldas,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,millonarios,deportes-quindio,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,atletico-nacional,junior-barranquilla,0,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,union-magdalena,independiente-medellin,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 13 (primera vuelta); date printed ""mayo 04/1975"", the same as segunda vuelta fecha 1 (printed ""mayo 04/1975""), so date left blank"
+,deportes-tolima,america-de-cali,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,atletico-nacional,santa-fe,2,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,deportivo-pereira,junior-barranquilla,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,union-magdalena,once-caldas,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,cucuta-deportivo,deportes-quindio,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,millonarios,independiente-medellin,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+,deportivo-cali,atletico-bucaramanga,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 14 (printed as segunda vuelta fecha 1); date printed ""mayo 04/1975"", the same as primera vuelta fecha 13, so date left blank"
+1975-05-08,once-caldas,millonarios,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,america-de-cali,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,deportes-quindio,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,atletico-bucaramanga,deportes-tolima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,santa-fe,deportivo-pereira,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,junior-barranquilla,union-magdalena,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-08,independiente-medellin,cucuta-deportivo,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 15 (printed as segunda vuelta fecha 2)
+1975-05-11,deportivo-cali,independiente-medellin,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,cucuta-deportivo,once-caldas,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,millonarios,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,atletico-nacional,deportes-tolima,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,union-magdalena,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,deportes-quindio,atletico-bucaramanga,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-11,deportivo-pereira,america-de-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 16 (printed as segunda vuelta fecha 3)
+1975-05-16,america-de-cali,union-magdalena,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,santa-fe,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,atletico-bucaramanga,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,junior-barranquilla,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,once-caldas,deportivo-cali,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,deportes-tolima,deportivo-pereira,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-16,independiente-medellin,deportes-quindio,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 17 (printed as segunda vuelta fecha 4)
+1975-05-25,deportes-quindio,once-caldas,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,union-magdalena,deportes-tolima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,deportivo-cali,junior-barranquilla,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,independiente-medellin,atletico-bucaramanga,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,cucuta-deportivo,santa-fe,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,deportivo-pereira,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-25,millonarios,america-de-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 18 (printed as segunda vuelta fecha 5)
+1975-05-29,atletico-nacional,union-magdalena,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,santa-fe,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,once-caldas,independiente-medellin,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,atletico-bucaramanga,deportivo-pereira,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,deportes-tolima,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,america-de-cali,cucuta-deportivo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-05-29,junior-barranquilla,deportes-quindio,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 19 (printed as segunda vuelta fecha 6)
+1975-06-01,millonarios,atletico-nacional,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,union-magdalena,deportivo-pereira,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,cucuta-deportivo,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,deportivo-cali,america-de-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,deportes-quindio,santa-fe,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,once-caldas,atletico-bucaramanga,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-01,independiente-medellin,junior-barranquilla,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 20 (printed as segunda vuelta fecha 7)
+1975-06-08,deportivo-pereira,millonarios,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,junior-barranquilla,once-caldas,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,america-de-cali,deportes-quindio,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,santa-fe,independiente-medellin,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,atletico-bucaramanga,union-magdalena,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,atletico-nacional,cucuta-deportivo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-08,deportes-tolima,deportivo-cali,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 21 (printed as segunda vuelta fecha 8)
+1975-06-15,independiente-medellin,america-de-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,once-caldas,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,millonarios,union-magdalena,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,cucuta-deportivo,deportivo-pereira,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,deportivo-cali,atletico-nacional,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,deportes-quindio,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-15,junior-barranquilla,atletico-bucaramanga,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 22 (printed as segunda vuelta fecha 9)
+1975-06-22,atletico-nacional,deportes-quindio,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,america-de-cali,once-caldas,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,atletico-bucaramanga,millonarios,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,santa-fe,junior-barranquilla,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,deportes-tolima,independiente-medellin,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,union-magdalena,cucuta-deportivo,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-22,deportivo-pereira,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 23 (printed as segunda vuelta fecha 10)
+1975-06-26,santa-fe,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,junior-barranquilla,america-de-cali,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,cucuta-deportivo,millonarios,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,atletico-nacional,independiente-medellin,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,once-caldas,deportes-tolima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,deportes-quindio,deportivo-pereira,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-26,deportivo-cali,union-magdalena,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 24 (printed as segunda vuelta fecha 11)
+1975-06-29,millonarios,deportivo-cali,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,cucuta-deportivo,atletico-bucaramanga,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,deportivo-pereira,independiente-medellin,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,union-magdalena,deportes-quindio,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,atletico-nacional,once-caldas,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,america-de-cali,santa-fe,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+1975-06-29,deportes-tolima,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 25 (printed as segunda vuelta fecha 12)
+,santa-fe,deportes-tolima,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,deportivo-cali,cucuta-deportivo,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,atletico-bucaramanga,america-de-cali,3,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,once-caldas,deportivo-pereira,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,deportes-quindio,millonarios,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,junior-barranquilla,atletico-nacional,4,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+,independiente-medellin,union-magdalena,0,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Apertura fecha 26 (printed as segunda vuelta fecha 13); date printed ""junio 02/1975"", out of sequence after 29 June, so date left blank"
+1975-07-27,union-magdalena,independiente-medellin,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,santa-fe,millonarios,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,deportivo-cali,junior-barranquilla,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,atletico-nacional,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,once-caldas,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,deportes-quindio,america-de-cali,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-07-27,deportes-tolima,deportivo-pereira,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 1
+1975-08-03,millonarios,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,independiente-medellin,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,deportivo-pereira,union-magdalena,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,america-de-cali,once-caldas,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,atletico-bucaramanga,deportes-tolima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,cucuta-deportivo,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-03,junior-barranquilla,deportes-quindio,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 2
+1975-08-10,junior-barranquilla,millonarios,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,santa-fe,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,deportivo-cali,independiente-medellin,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,atletico-nacional,america-de-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,deportes-tolima,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,once-caldas,deportes-quindio,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-10,atletico-bucaramanga,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 3
+1975-08-14,union-magdalena,santa-fe,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,deportivo-pereira,deportivo-cali,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,independiente-medellin,junior-barranquilla,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,cucuta-deportivo,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,america-de-cali,deportes-tolima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,deportes-quindio,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-14,millonarios,once-caldas,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 4
+1975-08-17,junior-barranquilla,deportivo-pereira,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,millonarios,independiente-medellin,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,deportivo-cali,union-magdalena,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,atletico-bucaramanga,america-de-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,atletico-nacional,once-caldas,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,deportes-tolima,deportes-quindio,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-17,cucuta-deportivo,santa-fe,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 5
+1975-08-24,deportivo-pereira,millonarios,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,santa-fe,deportivo-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,union-magdalena,junior-barranquilla,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,deportes-quindio,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,america-de-cali,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,once-caldas,deportes-tolima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-24,atletico-nacional,independiente-medellin,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 6
+1975-08-31,junior-barranquilla,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,millonarios,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,independiente-medellin,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,atletico-bucaramanga,once-caldas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,cucuta-deportivo,deportes-quindio,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,deportes-tolima,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-08-31,deportivo-cali,america-de-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 7
+1975-09-04,santa-fe,deportes-quindio,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,independiente-medellin,deportes-tolima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,america-de-cali,deportivo-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,once-caldas,union-magdalena,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,atletico-bucaramanga,millonarios,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,deportivo-pereira,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-04,cucuta-deportivo,junior-barranquilla,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 8
+1975-09-07,junior-barranquilla,atletico-bucaramanga,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,atletico-nacional,independiente-medellin,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,deportes-tolima,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,deportivo-cali,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,millonarios,once-caldas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,deportes-quindio,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-07,union-magdalena,america-de-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 9
+1975-09-11,millonarios,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,cucuta-deportivo,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,atletico-bucaramanga,union-magdalena,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,independiente-medellin,america-de-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,deportivo-cali,deportes-quindio,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,junior-barranquilla,deportes-tolima,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-11,once-caldas,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 10
+1975-09-14,america-de-cali,millonarios,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,cucuta-deportivo,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,deportes-tolima,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,atletico-nacional,junior-barranquilla,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,deportes-quindio,independiente-medellin,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,santa-fe,atletico-bucaramanga,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-14,deportivo-pereira,once-caldas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 11
+1975-09-18,santa-fe,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,once-caldas,independiente-medellin,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,deportes-quindio,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,america-de-cali,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,atletico-nacional,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,atletico-bucaramanga,deportivo-pereira,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-18,union-magdalena,deportes-tolima,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 12
+1975-09-20,independiente-medellin,atletico-bucaramanga,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,deportivo-cali,once-caldas,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,america-de-cali,santa-fe,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,junior-barranquilla,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,deportes-tolima,deportivo-pereira,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,millonarios,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-20,union-magdalena,atletico-nacional,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 13
+1975-09-28,atletico-nacional,santa-fe,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,deportivo-pereira,america-de-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,deportes-quindio,union-magdalena,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,atletico-bucaramanga,deportivo-cali,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,once-caldas,junior-barranquilla,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,deportes-tolima,millonarios,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+1975-09-28,cucuta-deportivo,independiente-medellin,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 14
+,independiente-medellin,union-magdalena,3,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,millonarios,santa-fe,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,junior-barranquilla,deportivo-cali,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,atletico-bucaramanga,atletico-nacional,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,cucuta-deportivo,once-caldas,6,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,america-de-cali,deportes-quindio,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,deportivo-pereira,deportes-tolima,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 15; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,deportivo-cali,millonarios,4,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,santa-fe,independiente-medellin,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,union-magdalena,deportivo-pereira,0,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,once-caldas,america-de-cali,2,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,deportes-tolima,atletico-bucaramanga,3,4,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,atletico-nacional,cucuta-deportivo,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+,deportes-quindio,junior-barranquilla,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 16; date printed ""octubre 05/1975"" for both fecha 15 and fecha 16, so date left blank"
+1975-10-15,millonarios,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,deportivo-pereira,santa-fe,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,independiente-medellin,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,america-de-cali,atletico-nacional,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,cucuta-deportivo,deportes-tolima,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,deportes-quindio,once-caldas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-15,union-magdalena,atletico-bucaramanga,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 17
+1975-10-19,santa-fe,union-magdalena,4,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,deportivo-cali,deportivo-pereira,1,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,junior-barranquilla,independiente-medellin,3,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,atletico-bucaramanga,cucuta-deportivo,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,deportes-tolima,america-de-cali,2,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,atletico-nacional,deportes-quindio,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-19,once-caldas,millonarios,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 18 (heading printed ""Fecha 19"", dated 19 October; the page has no Fecha 18 and prints ""Fecha 19"" twice)"
+1975-10-26,deportivo-pereira,junior-barranquilla,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,independiente-medellin,millonarios,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,union-magdalena,deportivo-cali,2,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,america-de-cali,atletico-bucaramanga,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,once-caldas,atletico-nacional,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,deportes-quindio,deportes-tolima,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-10-26,santa-fe,cucuta-deportivo,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 19 (second heading printed ""Fecha 19"", dated 26 October)"
+1975-11-02,millonarios,deportivo-pereira,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,deportivo-cali,santa-fe,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,junior-barranquilla,union-magdalena,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,atletico-bucaramanga,deportes-quindio,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,cucuta-deportivo,america-de-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,deportes-tolima,once-caldas,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-02,independiente-medellin,atletico-nacional,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 20
+1975-11-09,santa-fe,junior-barranquilla,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,union-magdalena,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,deportivo-pereira,independiente-medellin,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,once-caldas,atletico-bucaramanga,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,deportes-quindio,cucuta-deportivo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,atletico-nacional,deportes-tolima,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
+1975-11-09,america-de-cali,deportivo-cali,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1975;Torneo Finalizacion fecha 21
