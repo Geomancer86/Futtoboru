@@ -84,7 +84,8 @@ public final class SaveCodec {
      * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
      * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04;
      * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
-     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
+     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05;
+     * 10: contract terms are written in each club's own money, ECO-11).
      */
     public static final int SAVE_VERSION = 10;
 

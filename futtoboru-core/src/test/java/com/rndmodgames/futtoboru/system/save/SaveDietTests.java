@@ -88,6 +88,42 @@ class SaveDietTests {
         assertEquals(game.getCurrentClub().getDataId(), back.getGame().getCurrentClub().getDataId());
     }
 
+    /**
+     * FIX-SAVESIZE: a save written before the bound, holding a man's history past the engine's year and the history
+     * of a man who left the world, loads with both trimmed; the squad man's year stays.
+     */
+    @Test
+    void anOversizedAttributeHistoryIsTrimmedOnLoad() throws Exception {
+        SaveGame game = SaveCodec.decode(fixtureText()).getGame();
+        Long squadMan = game.getCurrentClub().getPlayers().get(0).getPerson().getId();
+        java.time.LocalDateTime today = game.getGameDate();
+        game.getPlayerAttributeSnapshots().clear();
+        for (int week = 0; week < 3 * 52; week++) { // three years of weekly snapshots, as no save keeps
+            game.getPlayerAttributeSnapshots().add(snapshot(squadMan, today.minusDays(week * 7L)));
+            game.getPlayerAttributeSnapshots().add(snapshot(-77L, today.minusDays(week * 7L))); // gone from the world
+        }
+        String oversized = SavePruning.withoutPruning(() -> SaveCodec.encode(game, "Oversized",
+                java.time.LocalDateTime.of(2000, 1, 1, 0, 0)));
+
+        LoadResult r = SaveCodec.decode(oversized);
+
+        assertTrue(r.isLoaded(), r.toString());
+        List<com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot> left = r.getGame().getPlayerAttributeSnapshots();
+        assertTrue(left.stream().noneMatch(s -> s.getPlayerId() == -77L), "the gone man's history");
+        assertTrue(left.stream().allMatch(s -> !s.getSnapshotDate().isBefore(today.minusDays(
+                com.rndmodgames.futtoboru.data.AttributeTrackingConstants.MAX_SNAPSHOT_AGE_DAYS))), "past the year");
+        assertTrue(left.size() >= 15 && left.size() <= 20, "the squad man's year, thinned: " + left.size());
+    }
+
+    private static com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot snapshot(Long man, java.time.LocalDateTime when) {
+        com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot s = new com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot();
+        s.setPlayerId(man);
+        s.setSnapshotDate(when);
+        s.setSnapshotType("WEEKLY");
+        s.setSpeed(10f);
+        return s;
+    }
+
     @Test
     void anOldPlainJsonSaveStillListsAndLoads() throws Exception {
         String text = fixtureText(); // a v1 save as every version before SAVE-DIET wrote it: plain JSON text
