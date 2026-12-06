@@ -343,7 +343,7 @@ public final class LeagueDetail {
     }
 
     /** @return the start season's country tiers ({@code tiers} object of its season record); empty when none */
-    static Map<String, String> tiers(GameData data) {
+    public static Map<String, String> tiers(GameData data) {
         DataRecord season = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
         JsonValue t = season != null ? season.raw("tiers") : null;
         Map<String, String> out = new TreeMap<>();
