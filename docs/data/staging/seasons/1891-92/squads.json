@@ -826,7 +826,6 @@
     "club": "renton",
     "ground": "tontine-park",
     "players": [
-      "john-lindsay-1862",
       "andrew-hannah-1864",
       "archibald-mccall-1865",
       "daniel-gerard-devine-1865",
@@ -841,7 +840,7 @@
       "joseph-lindsay-1865",
       "robert-glen-1865-3"
     ],
-    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html. R-453: Wikipedia Robert Glen: Renton 1891-1893 (infobox), born Renton 16 Jan 1875. Source: https://en.wikipedia.org/wiki/Robert_Glen",
+    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html. R-453: Wikipedia Robert Glen: Renton 1891-1893 (infobox), born Renton 16 Jan 1875. Source: https://en.wikipedia.org/wiki/Robert_Glen PM 2026-12-05: john-lindsay-1862 removed; his own article places him at Accrington 1889-1892, back at Renton \"in 1892\" (https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)).",
     "moves": [
       {
         "person": "andrew-hannah-1864",
@@ -978,13 +977,6 @@
     "club": "oswestry",
     "players": [],
     "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892. | PREP-DEDUPE2: removed seth-powell-1862 (wrong listing for 1891-92: at West Bromwich Albion, \"remained with Albion for two years\"). Source: https://en.wikipedia.org/wiki/Seth_Powell"
-  },
-  {
-    "club": "belfast-ymca",
-    "players": [
-      "william-dalton-1864"
-    ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "bootle",

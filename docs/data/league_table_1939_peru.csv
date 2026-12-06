@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1939,1,universitario-de-deportes,14,9,3,2,32,14,35,"champions (third title, es Wikipedia)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,2,sucre-fbc-lima,14,6,6,2,24,21,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,3,deportivo-municipal-lima,14,7,3,4,32,22,31,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,4,sporting-tabaco-lima,14,5,4,5,27,26,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,5,ciclista-lima,14,6,2,6,21,24,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,6,atletico-chalaco,14,4,3,7,24,25,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,7,sport-boys,14,3,5,6,21,26,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1939,8,atletico-cordoba-lima,14,2,2,10,20,43,20,relegated (RSSSF),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html

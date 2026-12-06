@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1932-33,1,leones-op-mexico-city,8,4,4,0,22,14,12,series B leader; relegation playoff vs Asturias,SRC:https://www.rsssf.org/tablesm/mex33.html
+1932-33,2,germania-fv-mexico-city,8,3,4,1,24,19,10,,SRC:https://www.rsssf.org/tablesm/mex33.html
+1932-33,3,marte-mexico-city,8,3,3,2,19,14,9,,SRC:https://www.rsssf.org/tablesm/mex33.html
+1932-33,4,club-mexico-city-1910,8,2,2,4,22,27,6,,SRC:https://www.rsssf.org/tablesm/mex33.html
+1932-33,5,sporting-mexico-city,8,1,1,6,14,27,3,,SRC:https://www.rsssf.org/tablesm/mex33.html

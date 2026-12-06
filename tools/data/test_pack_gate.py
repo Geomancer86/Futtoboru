@@ -381,3 +381,14 @@ def test_foreign_squad_clubs_without_a_competition_are_out_of_scope(tmp_path):
 def test_history_only_is_an_allowed_season_field():
     import validate
     assert validate.SPECS["season"]["historyOnly"] == ("bool", False)
+
+
+def test_points_systems():
+    """Peru printed 3-2-1 points; a "lost N point" note is a sourced deduction (R-852 editions)."""
+    import pack_ready
+    a = dict(club_id="a", played="2", won="1", drawn="1", lost="0", gf="3", ga="1", points="5", note="")
+    b = dict(club_id="b", played="2", won="0", drawn="1", lost="1", gf="1", ga="3", points="3", note="")
+    assert pack_ready.table_problems([a, b], "peruvian-primera-division") == []
+    assert pack_ready.table_problems([a, b]) != []
+    c = dict(b, points="0", note="printed: lost 1 point for a walkover")
+    assert pack_ready.table_problems([dict(a, points="3"), c]) == []

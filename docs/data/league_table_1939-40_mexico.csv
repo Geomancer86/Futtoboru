@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1939-40,1,real-club-espana-mexico-city,15,10,2,3,46,31,22,champions,SRC:https://www.rsssf.org/tablesm/mex40.html
+1939-40,2,necaxa-mexico-city,15,8,1,6,32,28,17,,SRC:https://www.rsssf.org/tablesm/mex40.html
+1939-40,3,atlante-mexico-city,15,7,2,6,34,37,16,,SRC:https://www.rsssf.org/tablesm/mex40.html
+1939-40,4,club-america-mexico-city,14,4,4,6,33,33,12,,SRC:https://www.rsssf.org/tablesm/mex40.html
+1939-40,5,asturias-mexico-city,14,5,2,7,29,29,12,,SRC:https://www.rsssf.org/tablesm/mex40.html
+1939-40,6,marte-mexico-city,15,2,5,8,25,41,9,,SRC:https://www.rsssf.org/tablesm/mex40.html

@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1940,1,fluminense-football-club,24,17,4,3,62,31,38,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,2,clube-de-regatas-do-flamengo,24,17,3,4,72,30,37,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,3,vasco-da-gama,24,17,2,5,67,31,36,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,4,botafogo-football-club,24,12,6,6,60,46,30,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,5,madureira-esporte-clube,24,9,3,12,52,64,21,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,6,america-football-club-rio,24,9,2,13,45,45,20,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,7,bonsucesso-rio,24,5,4,15,34,69,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,8,sao-cristovao-rio,24,5,1,18,29,66,11,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm
+1940,9,bangu-athletic-club,24,4,1,19,35,74,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1940.htm

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1932,1,alianza-lima,7,7,0,0,26,2,21,champions (first teams and absolute),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,2,universitario-de-deportes,7,5,0,2,21,4,17,printed Federacion Universitaria = universitario-de-deportes,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,3,sporting-tabaco-lima,7,4,1,2,20,9,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,4,ciclista-lima,7,2,2,3,18,17,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,5,sport-progreso-lima,7,2,2,3,9,17,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,6,sportivo-union-lima,7,2,2,3,11,20,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,7,sportivo-tarapaca-ferrocarril-lima,7,0,3,4,9,17,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1932,8,circolo-sportivo-italiano-lima,7,1,0,6,2,30,9,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932;SRC:https://www.rsssf.org/tablesp/peruhist.html

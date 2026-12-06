@@ -3194,5 +3194,660 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg30.html"
     ]
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "ferro-carril-oeste",
+      "club-atletico-lanus",
+      "boca-juniors",
+      "estudiantes-la-plata",
+      "river-plate-buenos-aires",
+      "racing-club-avellaneda",
+      "club-atletico-tigre"
+    ],
+    "reason": "The rows give Ferro Carril Oeste GF 57 GA 72 and Lanus GF 41 GA 79 against the printed 60-74 and 43-82: the printed table computes the goals 2-3 of Lanus v Ferro (abandoned at 2-3 in 88, then awarded at the printed score), which is a row without goals here. W/D/L equal. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: boca-juniors, estudiantes-la-plata, river-plate-buenos-aires, racing-club-avellaneda, club-atletico-tigre.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "platense",
+      "club-atletico-lanus"
+    ],
+    "reason": "The rows give Platense 33 played, 13-3-17 and Lanus 33 played, 9-2-22; the printed table has 34 and 13-3-18 and 10-2-22. The printed table counts Lanus v Platense (abandoned at 1-1 in 49, then Platense withdrew; no award is printed) as a Lanus win without goals; the row has no result, so it is not credited to a side here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "social-y-sportivo-buenos-aires",
+      "barracas-central",
+      "estudiantil-porteno",
+      "sportivo-palermo-buenos-aires",
+      "sportivo-barracas",
+      "club-atletico-colegiales-argentina",
+      "club-atletico-defensores-de-belgrano",
+      "argentino-de-banfield",
+      "club-san-fernando"
+    ],
+    "reason": "The rows give Social y Sportivo Buenos Aires GF 22 GA 15 and Barracas Central GF 21 GA 22 against the printed 26-16 and 22-26: the table computes the goals 1-4 of Barracas Central v Social y Sportivo (abandoned at 1-4, awarded 23 Dec at the printed score), a row without goals here. W/D/L equal. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: estudiantil-porteno, sportivo-palermo-buenos-aires, sportivo-barracas, club-atletico-colegiales-argentina, club-atletico-defensores-de-belgrano, argentino-de-banfield, club-san-fernando.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "club-el-porvenir",
+      "excursionistas-buenos-aires"
+    ],
+    "reason": "The rows give El Porvenir GF 33 GA 17 and Excursionistas GF 33 GA 26 against the printed 34-20 and 36-27: the table computes the goals 3-1 of Excursionistas v El Porvenir (abandoned at 3-1 in 75, awarded 4 Nov at the printed score), a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1931",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "argentino-de-quilmes",
+      "atletico-estudiantes-buenos-aires"
+    ],
+    "reason": "The rows give Argentino de Quilmes GF 20 GA 22 and Atletico Estudiantes GF 18 GA 19 against the printed 24-24 and 20-23: the table computes the goals 4-2 of Argentino de Quilmes v Atletico Estudiantes (abandoned at 4-2 in 30, awarded 4 Nov at the printed score), a row without goals here. W/D/L equal.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "santiago-football-association-league",
+    "clubs": [
+      "colo-colo",
+      "liverpool-wanderers-santiago"
+    ],
+    "reason": "Division de Honor 1931. Liverpool Wanderers v Colo-Colo is a row without goals (an award: Liverpool Wanderers credited with a 1-0 win because Colo-Colo fielded an ineligible player; Colo-Colo had won 7-1 on the field); the printed table counts the 1-0: Colo-Colo GA 10 (rows 9), Liverpool Wanderers GF 12 (rows 11), W-D-L and points agree. The 1-1 of Audax Italiano v Liverpool Wanderers on 21 June 1931 is a void row (the replay, 4-1, is the counted match).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1931"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1932",
+    "competition": "santiago-football-association-league",
+    "clubs": [
+      "union-espanola"
+    ],
+    "reason": "Division de Honor 1932. The printed table gives Union Deportiva Espanola 12 played, 6-4-2, 50-34, 16 points; the 14 matrix rows give 14 played, 6-4-4 with 50 GF, 34 GA and 16 points (points, wins, draws and goals agree; played and losses are 2 short in the printed table, probably a typo in the page's table). The decisive Audax Italiano v Colo-Colo (abandoned at 35 minutes, printed 1-2, title shared) is a void row without goals and agrees with both clubs' 13 played.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "magallanes",
+      "badminton-santiago",
+      "morning-star-santiago"
+    ],
+    "reason": "1933 professional Primera Division. Two matches are rows without goals: Magallanes v Badminton (officially awarded 1-0 to Magallanes by regulation; the suspended 1-1 friendly was annulled) and Morning Star v Badminton of 29 October (score disputed: 1-0 Badminton in most sources including RSSSF, 'probably awarded by regulation'; Don Severo reports 2-1 Morning Star), so no goals and no credited side are taken from the table. The printed table counts both: Magallanes GF 23 (rows 22), Badminton played 7, 4-1-2, 23-12, 9 points (rows 6 played, 3-1-2, 22-11, 7 points), Morning Star played 7, 2-1-4, 12-18 (rows 6 played, 2-1-3, 12-17).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Anexo:Primera_Divisi%C3%B3n_de_Chile_1933_-_Resultados"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1934",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "audax-italiano",
+      "colo-colo",
+      "union-espanola",
+      "badminton-santiago"
+    ],
+    "reason": "1934 professional Primera Division. W-D-L and goals equal the 66 rows for every club; the printed points carry administrative adjustments RSSSF says are of unclear reason: Audax Italiano +1 and -2 (rows 20 points, printed 19), Colo-Colo +1 (16, printed 17), Union Espanola +2 (14, printed 16), Badminton -2 (15, printed 13). RSSSF suggests Union Espanola may have been awarded both points of its round-4 match v Audax Italiano (rows 1-3) and Audax Italiano and Colo-Colo two points each for their matches v Badminton (rounds 8 and 7); no row is changed. Morning Star: es Wikipedia prints 2 points, RSSSF read as 3 (2 kept, equals 0-2-9).",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago",
+      "colo-colo",
+      "union-espanola"
+    ],
+    "reason": "1935 professional Primera Division (6 clubs, 30 rows). W-D-L and goals equal the rows for every club; the printed points carry administrative adjustments of unknown reason (RSSSF): Audax Italiano -1 (rows 14 points, printed 13), Colo-Colo -1 (12, printed 11), Badminton +1 (11, printed 12), Union Espanola +1 (5, printed 6). RSSSF suggests Badminton and Union Espanola gained two points from their matches v Santiago and Santiago was awarded two points for its matches v Audax Italiano and Colo-Colo; no row is changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ]
+  },
+  {
+    "season": "1933-34",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "atlante-mexico-city",
+      "real-club-espana-mexico-city"
+    ],
+    "reason": "The Atlante v Espana match of 12 Nov 1933 was awarded to Atlante (page prints 'awarded 1-0'; the original 4-1 for Espana was replaced after Atlante's protest about a 18-minute late arrival). results_1933-34_mexico.csv keeps it without goals (decided on points), so Atlante's GF is 29 (printed 30) and Espana's GA 21 (printed 22); W/D/L as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex34.html"
+    ]
+  },
+  {
+    "season": "1931",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-frigorifico-callao",
+      "ciclista-lima"
+    ],
+    "reason": "The matchday-11 Alianza Frigorifico v Ciclista Lima match is printed only as 'W.O.' (credited side not printed), so it is staged without goals and unresolved; the printed table gives Frigorifico 7-0-4 (11 played) and Ciclista 2-1-8, the rows 6 wins/10 played and 7 losses/10 played. All other columns match.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931"
+    ]
+  },
+  {
+    "season": "1932",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-lima",
+      "sporting-tabaco-lima",
+      "ciclista-lima",
+      "sportivo-tarapaca-ferrocarril-lima"
+    ],
+    "reason": "The page's 28 scores sum to 117 goals against 116 in its table; the rows differ from the printed GF/GA: Alianza Lima GF 31 v 26, Sporting Tabaco GF 18 v 20 and GA 7 v 9, Ciclista Lima GF 16 v 18 and GA 15 v 17, Sportivo Tarapaca Ferrocarril GA 22 v 17. W/D/L match for all eight clubs (the page itself notes the discrepancy; a Federacion Universitaria v Ciclista Lima match is also said to have been replayed on 9 October).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932"
+    ]
+  },
+  {
+    "season": "1933",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "circolo-sportivo-italiano-lima",
+      "sport-progreso-lima",
+      "sportivo-tarapaca-ferrocarril-lima",
+      "sportivo-union-lima"
+    ],
+    "reason": "The printed table differs from the rows: Circolo Sportivo Italiano printed 3-1-5 GF 11 GA 14 (rows 2-3-4 counting the W.O. v Sport Progreso as a win, GF 10 GA 13), Sport Progreso GF 13 GA 21 (rows 12 and 20), Sportivo Tarapaca Ferrocarril GF 17 (rows 14), Sportivo Union GA 40 (rows 37). The W.O. is staged without goals (decided on points).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "universitario-de-deportes",
+      "sporting-tabaco-lima",
+      "ciclista-lima"
+    ],
+    "reason": "The printed table differs from the rows: Universitario printed 8-6-1-1 GF 14 GA 8 (rows: 7 scored/awarded matches, 4-2-1, GF 13 GA 7; the Universitario v Ciclista W.O. credited side is not printed), Ciclista Lima GF 6 GA 20 (rows 5 and 19), Sporting Tabaco printed 3-2-3 (rows 3-3-2: the printed 2-2 with Universitario would be a draw for both, the table gives Universitario one draw and Tabaco two). W.O. matches are staged without goals.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-lima",
+      "universitario-de-deportes"
+    ],
+    "reason": "Alianza Lima and Universitario finished level on 21; Alianza was first in the table (reserves bonus 0.25), the playoff of 7 July 1935 was won 2-1 by Universitario, recognised by the FPF as champions while Alianza disputes it (RSSSF peruhist: Universitario champions, Alianza runner-up). The table is staged in the printed order, Alianza first.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1932",
+    "competition": "venezuelan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "deportivo-venezuela-caracas",
+      "dos-caminos-sport-club-caracas"
+    ],
+    "reason": "The page's infobox names Dos Caminos Sport Club as runner-up, its participant list marks Deportivo Venezuela as subcampeon; the list order (staged as the placings) puts Deportivo Venezuela second and Dos Caminos third.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+    ]
+  },
+  {
+    "season": "1939",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "nacional-uruguay",
+      "racing-club-montevideo"
+    ],
+    "reason": "Round 13 Nacional v Racing is printed as awarded to Racing (originally 6-1; Nacional fielded an ineligible player), so its row has no goals. The printed table equals the other rows plus that 6-1 (Nacional GF 60 GA 17, Racing GF 28 GA 45; rows alone give Nacional 54-16, Racing 27-39); W/D/L and points equal the rows with the match counted as a Racing win. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru39.html",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1940",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "montevideo-wanderers-uruguay",
+      "curcc"
+    ],
+    "reason": "Round 12 prints Montevideo Wanderers 3-9 Penarol (re-read verbatim). With that row Wanderers have 9W 7L GA 31 and Penarol 11W 7L GF 63; the printed table gives Wanderers 10W 6L GA 22 and Penarol 10W 8L GF 54, which fits a 3-0 Wanderers win (a misprint of the score in the round list or the table). Row and table kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru40.html",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1932",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "sportivo-barracas",
+      "estudiantil-porteno",
+      "barracas-central",
+      "club-atletico-colegiales-argentina",
+      "club-atletico-defensores-de-belgrano",
+      "all-boys",
+      "club-almagro",
+      "club-el-porvenir",
+      "estudiantes-buenos-aires",
+      "banfield-athletic-club",
+      "excursionistas-buenos-aires",
+      "club-atletico-liberal-argentino",
+      "argentino-de-quilmes",
+      "club-atletico-temperley",
+      "sportivo-buenos-aires",
+      "sportivo-palermo-buenos-aires"
+    ],
+    "reason": "The rows give Sportivo Barracas GF 75 and Estudiantil Porteno GA 62 against the printed 74 and 61 (W/D/L equal): the two clubs met twice (3 Apr Sportivo Barracas 2-0 Estudiantil Porteno, 25 Sep Estudiantil Porteno 2-4 Sportivo Barracas) and both printed scores were re-read on the page; the printed table is one goal lower for both, so one of the two printed scores or the table is misprinted. The rows keep the printed scores. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: barracas-central, club-atletico-colegiales-argentina, club-atletico-defensores-de-belgrano, all-boys, club-almagro, club-el-porvenir, estudiantes-buenos-aires, banfield-athletic-club, excursionistas-buenos-aires, club-atletico-liberal-argentino, argentino-de-quilmes, club-atletico-temperley, sportivo-buenos-aires, sportivo-palermo-buenos-aires.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg32a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantes-la-plata",
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "kind": "conflict",
+    "reason": "The rows give Estudiantes de La Plata GF 69 and Gimnasia y Esgrima La Plata GA 85 against the printed 70 and 86 (W/D/L equal): the printed table computes the goals 0-1 of Gimnasia v Estudiantes (abandoned at 0:1 in 15, then awarded to Gimnasia, no date printed), which is a row without goals here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "racing-club-avellaneda",
+      "chacarita-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "The rows give Racing Club GF 82 GA 62 and Chacarita Juniors GF 61 GA 73 against the printed 83-64 and 63-74 (W/D/L equal): the printed table computes the goals 1-2 of Racing v Chacarita (abandoned at 1:2 in 83, printed 'Racing Club 1:2 Chacarita Juniors [awarded]', no date printed), which is a row without goals here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "argentinos-juniors",
+      "atlanta-argentinos-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "The printed table lists one 'Argentinos Juniors' row (39 played, 2-5-32, 38-113) for the whole season, merging the 25 rows of Atlanta-Argentinos Juniors (rounds 1 to 25) and the 14 rows of Argentinos Juniors (rounds 26 to 39; the page says the first replaced the second for administrative issues found in Atlanta). The rows keep the two printed names as two ids, so neither alone equals the printed row; together they do (W/D/L and goals).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1932",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "racing-club-avellaneda",
+      "boca-juniors",
+      "gimnasia-y-esgrima-la-plata",
+      "velez-sarsfield",
+      "club-atletico-huracan",
+      "platense",
+      "club-atletico-lanus",
+      "club-atletico-atlanta"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-atletico-independiente, racing-club-avellaneda, boca-juniors, gimnasia-y-esgrima-la-plata, velez-sarsfield, club-atletico-huracan, platense, club-atletico-lanus, club-atletico-atlanta.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "nueva-chicago",
+      "club-atletico-defensores-de-belgrano",
+      "barracas-central",
+      "club-atletico-liberal-argentino",
+      "club-atletico-temperley",
+      "sportivo-buenos-aires",
+      "estudiantil-porteno",
+      "palermo-buenos-aires",
+      "club-el-porvenir"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: nueva-chicago, club-atletico-defensores-de-belgrano, barracas-central, club-atletico-liberal-argentino, club-atletico-temperley, sportivo-buenos-aires, estudiantil-porteno, palermo-buenos-aires, club-el-porvenir.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1936",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "sport-club-corinthians-paulista",
+      "santos-futebol-clube",
+      "estudantes-sao-paulo",
+      "hespanha-sao-paulo",
+      "paulista-sp",
+      "lusitano-fc-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 121 rows (no cause on the page; the match list was read through a summarising tool, a misreading is possible but a second read of the Santos, Estudantes, Hespanha and Paulista lines gave the same rows): Palestra Italia GF 70 GA 15 v rows 67-14; Corinthians GF 70 GA 33 v rows 69-31; Santos 13-2-6 GF 70 GA 37 v rows 12-4-5 67-34; Estudantes 11-2-8 GF 50 GA 45 pts 24 v rows 11-3-7 49-42 pts 25; Hespanha 10-3-8 GF 52 pts 23 v rows 9-4-8 50 pts 22; Paulista GA 100 pts 7 v rows 99 pts 6; Lusitano pts 5 v rows 3 (1-1-19, 2 points a win). Albion played 11 games (no 2nd turno). The three final matches (25 Apr, 2 May, 9 May, year not printed, taken as 1937) are in the playoff file.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "estudantes-sao-paulo"
+    ],
+    "reason": "R-855: the page prints one table per turno; the 2nd-turno table (staged) is cumulative for the six finalists (14 games = 9 + 5) and carries the 1st-turno figures for the four eliminated clubs. Rows: 45 of the 1st turno + 15 of the 2nd (60). Differences, no cause on the page: Corinthians GA 14 v rows 12; Estudantes GF 33 v rows 31. The organiser is not named (staged as the professional LPF, assumed).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1938",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "botafogo-football-club",
+      "bonsucesso-rio"
+    ],
+    "reason": "R-855: the 29 Dec Bonsucesso v Botafogo match (printed 1-2, postponed from 13 Nov) is a row without goals: the page prints the points as awarded to Bonsucesso because Botafogo fielded the ineligible player Humberto. The printed table counts it with its goals: Bonsucesso 16 played 3-4-9 GF 29 GA 68 pts 10 (rows 15 played 2-4-9 28-66 pts 8), Botafogo 16 played 8-3-5 GF 44 GA 27 (rows 15 played 8-3-4 42-26). The 30 Dec Fluminense 2-2 America row is the title match (printed under that heading). Organiser not named (staged as the LFRJ, assumed).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1938.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1938",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "club-athletico-ypiranga-sao-paulo",
+      "lusitano-fc-sao-paulo",
+      "estudantes-sao-paulo"
+    ],
+    "reason": "R-855: the 13 Mar Estudantes-Juventus row (printed 2-1) is void: the page notes Estudantes abandoned the championship and merged with Sao Paulo and the printed table drops it, so the row has no goals. Table v rows (no cause on the page): Corinthians 7-3-0 pts 17 v rows 6-4-0 GA 10 pts 16 (the 27 Mar Corinthians 2-2 Luzitano row is the likely difference: the table reads as a win, 19-8); Ypiranga pts 7 printed v 8 for 4-0-6; Lusitano 2-0-8 GF 12 v rows 2-1-7 GF 14. The organiser is not named. Rows run to 25 Apr 1939.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1938.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1939",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "hespanha-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Sao Paulo GF 41 v rows 38; Hespanha GA 46 v rows 45; Ypiranga GF 27 v rows 29. A misreading of the list is possible (read through a summarising tool). Organiser not named. Rows run to 21 Jan 1940.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1940",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "comercial-fc-sao-paulo",
+      "juventus-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Portuguesa GF 46 GA 24 v rows 47-25; Comercial (SP) GF 25 v rows 27; Juventus GA 68 v rows 70. A misreading of the list is possible (read through a summarising tool). Organiser not named. Six rows are marked as also valid for the Rio-Sao Paulo Tournament.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+    ]
+  },
+  {
+    "season": "1936",
+    "competition": "argentine-copa-de-honor",
+    "clubs": [
+      "talleres-remedios-de-escalada",
+      "platense",
+      "club-atletico-atlanta",
+      "quilmes-cricket-club"
+    ],
+    "kind": "conflict",
+    "reason": "RSSSF prints four matches of Talleres (Remedios de Escalada), suspended for a month on 23 Jun, as awarded without a score (rounds 13 to 16: Talleres lp:wp Platense; Atlanta wp:lp Talleres; Talleres lp:wp Quilmes; Independiente wp:lp Talleres). results_1936_argentina-honor.csv keeps them without goals, so the computed played/won/lost lack them (Talleres 13 played, Platense, Atlanta and Quilmes 16 played, one win short each); with them added every W/D/L equals the printed table and the scored goals equal the printed GF/GA.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html"
+    ]
+  },
+  {
+    "season": "1936",
+    "competition": "argentine-copa-de-honor",
+    "clubs": [
+      "club-atletico-independiente",
+      "racing-club-avellaneda"
+    ],
+    "kind": "conflict",
+    "reason": "Independiente v Racing Club (5 Jul, round 14) was abandoned at 1:1 in 62 minutes and awarded to Independiente on 14 Jul (wp 1:1 lp as printed). The row keeps no goals; the printed table counts the 1-1 goals for both clubs and the award win/loss (Independiente 17 played, 9-4-4, 35-25; Racing 17 played, 8-2-7, 37-27). Independiente also lacks the awarded win v Talleres (see the entry above): the rows give Independiente 15 played, 7 wins, GF 34 GA 24 and Racing 16 played, 8-2-6, GF 36 GA 26.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html"
+    ]
+  },
+  {
+    "season": "1939",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "ferro-carril-oeste"
+    ],
+    "kind": "conflict",
+    "reason": "Boca Juniors v Ferro Carril Oeste (round 34) was abandoned at 1:0 in 33 minutes and awarded to Boca Juniors on 22 Dec (wp:lp). Both rows are kept without goals, so the computed played/won/lost are one short (Boca 33 played, 16 wins; Ferro 33 played, 22 lost); with the award added every W/D/L equals the printed table. RSSSF notes that the goal of the abandoned match was not added in the table, so GF/GA equal the scored rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg39.html"
+    ]
+  },
+  {
+    "season": "1940",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "club-atletico-independiente",
+      "club-atletico-huracan",
+      "gimnasia-y-esgrima-la-plata",
+      "newells-old-boys",
+      "banfield-athletic-club",
+      "rosario-central",
+      "ferro-carril-oeste",
+      "club-atletico-lanus",
+      "club-atletico-atlanta",
+      "velez-sarsfield",
+      "chacarita-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "RSSSF prints 12 matches as awarded (wp-lp / lp-wp) without a score because the club was suspended: Ferro Carril Oeste 1 (lost to Velez Sarsfield), Banfield 5 (lost to Newell's Old Boys, Velez Sarsfield, Huracan, Boca Juniors, Lanus), Chacarita Juniors 6 (lost to Boca Juniors, Lanus, Atlanta, Independiente, Gimnasia y Esgrima La Plata, Rosario Central). results_1940_argentina.csv keeps them without goals, so the computed played/won/lost of those 12 clubs lack them; with them added every club equals the printed played and W-D-L, and GF/GA of the scored rows equal the printed table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg40.html"
+    ]
+  },
+  {
+    "season": "1937",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago",
+      "magallanes",
+      "santiago-wanderers",
+      "union-espanola"
+    ],
+    "reason": "1937 professional Primera Division (7 clubs, 42 rows). RSSSF: six matches were awarded a win (and two points) to a team which had not won it; W-D-L and points include the awards while the original scores stayed valid for the goal records. The six award rows (Badminton-Wanderers 3-4 awarded to Badminton, Wanderers-Magallanes 2-1 to Magallanes, Wanderers-Union Espanola 2-1 to Union Espanola, Audax-Union Espanola 2-1 to Union Espanola, Badminton-Magallanes 6-6 to Magallanes, Union Espanola-Magallanes 1-1 to Magallanes) are staged without goals (decided on points, printed score in the note), so GF/GA of the five clubs involved are lower than printed: Magallanes 30-23 (printed 38-32), Union Espanola 19-16 (22-21), Audax Italiano 31-33 (33-34), Badminton 22-39 (31-49), Santiago Wanderers 9-32 (17-37). W-D-L and points equal the table with the credited wins; with the printed scores added back every column of the 7 clubs is exact.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile37.html"
+    ]
+  },
+  {
+    "season": "1940",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "atletico-chalaco",
+      "sport-boys"
+    ],
+    "reason": "1940 Primera Division. es Wikipedia (staged, with its 56 rows) and RSSSF print different lines for two clubs: Atletico Chalaco 6-3-5, 23-28, 29 points (es Wikipedia, equals the rows) v 5-3-6, 20-31, 27 (RSSSF); Sport Boys 6-1-7, 27-23, 27 (es Wikipedia) v 7-1-6, 30-23, 29 (RSSSF). Even in the staged table Sport Boys' goals against are printed 23 on both pages but the 14 rows give 26 (all other columns of both clubs equal the rows); the rows were copied as the page prints them, no row is changed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1936-37",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "real-club-espana-mexico-city"
+    ],
+    "reason": "R-858: the rows (20 matches, all scored) give Asturias GF 14 and Espana GA 15; the printed table has Asturias GF 16 and Espana GA 17 (W/D/L and every other club equal). Round 9 Asturias 1-0 Espana was re-read and is printed 1-0, so the page's own table and list differ by 2 goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex37.html"
+    ]
+  },
+  {
+    "season": "1938-39",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "club-america-mexico-city"
+    ],
+    "reason": "R-858: the round-3 America v Asturias match (abandoned at 88 minutes at 1-1 when America walked off, awarded 1-0 to Asturias) is staged without goals (decided on points); the printed table counts it as a 1-0 win and a played match. Printed Asturias 12 played 7-3-2 GF 32 GA 24 against rows 11 played 6-3-2 GF 31 GA 24; printed America 12 played 5-3-4 GF 31 GA 26 against rows 11 played 5-3-3 GF 31 GA 25. All other clubs equal their rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex39.html"
+    ]
+  },
+  {
+    "season": "1936",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "R-858: the printed table has Panama 6 played, 3-1-2, GA 10, 7 points; the 6 rows give 4-0-2 (4 wins, GF 24, GA 11). Every other club equals its rows. The page's infobox says 102 goals, the scores add up to 104 (the table's GF column also adds to 104, GA to 103).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936"
+    ]
+  },
+  {
+    "season": "1937",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "9-de-octubre-guayaquil",
+      "norteamerica-guayaquil",
+      "patria-guayaquil",
+      "espanol-guayaquil",
+      "panama-guayaquil-amateur",
+      "lde-g-guayaquil"
+    ],
+    "reason": "R-858: the page's round-2 row is printed 'Norteamerica 1-2 Norteamerica' (same club both sides), so that match is not staged. 9 de Octubre and Norte America show 5 matches in the rows and 6 in the table (9 de Octubre printed 4-1-1 GF 18 GA 7, rows 3-1-1 16-6; Norte America printed 2-1-3 GF 34 GA 15, rows 2-1-2 23-13: a missing 2-1 for 9 de Octubre would fit all but the printed 34, which the rows would make 24). Patria is printed 2-3-1 and Espanol 0-2-3 while the rows give 2-2-2 and 0-2-4 (goals equal: Patria 21-23, Espanol 9-28). Italia, Panama and LDE(G) equal their rows. The infobox says 122 goals, the scores add up to 124. PM 2026-12-05: panama-guayaquil-amateur and lde-g-guayaquil also differ; the computed table lacks the round-2 row the page prints with Norteamerica on both sides (not staged, R-858).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937"
+    ]
+  },
+  {
+    "season": "1938",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "italia-guayaquil",
+      "patria-guayaquil"
+    ],
+    "reason": "R-858: the page prints no round-3 Italia v Patria match (the infobox says 15 matches, 14 are listed), so Italia and Patria show 5 played in the table and 4 in the rows; the table gives Italia 2-1-2 GF 13 GA 12 (rows 2-1-1, 8-8) and Patria 3-0-2 GF 11 GA 17 (rows 2-0-2, 8-14). The missing match is not staged. Panama, Norte America, 9 de Octubre and LDE(G) equal their rows. The page's table GF adds to 76 and GA to 75.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938"
+    ]
+  },
+  {
+    "season": "1939",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "patria-guayaquil"
+    ],
+    "reason": "R-858: the printed table has Patria GA 5 (and +7); the 5 rows give GA 7 (+5). The page prints 5 goals against twice. Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1939"
+    ]
+  },
+  {
+    "season": "1938",
+    "competition": "la-paz-football-association-championship",
+    "kind": "conflict",
+    "clubs": [
+      "the-strongest",
+      "bolivar-la-paz"
+    ],
+    "reason": "R-858: champion conflict. RSSSF boldeptchamp prints two 1938 entries: champion Bolivar over Atletico Alianza and champion The Strongest over Bolivar; es Wikipedia (Competiciones oficiales del futbol paceno) lists 1937 Bolivar over Atletico Alianza and 1938 The Strongest over Bolivar. The edition keeps The Strongest champions, Bolivar runner-up; the first RSSSF pair is kept under 1937. The RSSSF bol38.html link returns 404, so no table or results.",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ]
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "id": "barrowfield-park",
-    "name": "Barrowfield Park",
-    "description": "Clyde's only ground 1877-98 (Shawfield from 1898), at Barrowfield near Bridgeton and Dalmarnock, with a grandstand, pavilion, tennis courts and a running and cycling track. Opening year and capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Clyde_F.C."
-    ],
-    "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
-  },
-  {
     "id": "blackpool-ground",
     "name": "Blackpool ground",
     "capacity": 3000,

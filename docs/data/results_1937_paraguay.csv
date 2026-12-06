@@ -1,0 +1,6 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1937-07-18,cerro-porteno,olimpia-asuncion,8,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;round 1 (RSSSF); date [Jul 18] has no year in RSSSF, taken from its section"
+,olimpia-asuncion,cerro-porteno,0,1,,SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; round and date '?' in RSSSF
+,olimpia-asuncion,atletico-corrales-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; round and date '?' in RSSSF
+,olimpia-asuncion,libertad-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; void: printed 'abd', abandoned at half-time at 0-0 (RSSSF)"
+,olimpia-asuncion,libertad-asuncion,0,0,,"SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; continuation: the last 45 minutes of the abandoned match, played after the last round (RSSSF); round and date '?' in RSSSF"

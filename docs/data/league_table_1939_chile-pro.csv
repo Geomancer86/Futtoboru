@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1939,1,colo-colo,24,17,4,3,90,44,38,champions,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,2,santiago-morning,24,14,2,8,84,63,30,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,3,audax-italiano,24,11,6,7,73,59,28,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,4,universidad-catolica,24,10,6,8,52,51,26,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,5,magallanes,24,9,8,7,67,70,26,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,6,badminton-santiago,24,9,4,11,61,63,22,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,7,universidad-de-chile,24,8,4,12,49,52,20,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,8,green-cross-santiago,24,8,3,13,68,85,19,,SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,9,santiago-national,17,2,4,11,25,54,8,eliminated after the second stage (RSSSF),SRC:https://www.rsssf.org/tablesc/chile39.html
+1939,10,metropolitano-santiago,9,0,1,8,14,42,1,eliminated after the first stage (RSSSF),SRC:https://www.rsssf.org/tablesc/chile39.html

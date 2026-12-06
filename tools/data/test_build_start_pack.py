@@ -340,7 +340,15 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["country"] == "scotland"
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
-    assert sizes == {"football-league": 14, "fa-cup": 32}
+    assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12}, "PROMO-91"
+    ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
+    assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
+    assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"
+    assert rec["calendar"]["cups"][0]["opens"]["confidence"] == "unverified", "PROMO-91: 3 Oct 1891 is sourced"
+    hist = json.loads((FOLLOW_91 / "seasons/1891-92/history.json").read_text(encoding="utf-8"))
+    assert "history-irish-league-table-1891-92" in {h["id"] for h in hist}, "PROMO-91: the printed Irish table"
+    own = {c["id"] for c in json.loads((FOLLOW_91 / "clubs.json").read_text(encoding="utf-8"))}
+    assert {"burton-swifts", "bury", "clyde"} <= own, "PROMO-91: a rebuild keeps what the pack held, adds Clyde"
     people = json.loads((FOLLOW_91 / "people.json").read_text(encoding="utf-8"))
     assert not any(p.get("generated") for p in people), "a follow-on season adds no generated men"
     squads = json.loads((FOLLOW_91 / "seasons/1891-92/squads.json").read_text(encoding="utf-8"))

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933,1,magallanes,7,6,0,1,23,8,12,"champions (playoff v Colo-Colo 2-1, 5 Nov 1933); first Primera Division title",SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,1,colo-colo,7,6,0,1,23,9,12,"level on points with Magallanes, lost the playoff",SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,3,badminton-santiago,7,4,1,2,23,12,9,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,4,union-espanola,7,2,2,3,10,13,6,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,5,audax-italiano,7,3,0,4,14,23,6,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,6,morning-star-santiago,7,2,1,4,12,18,5,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,7,green-cross-santiago,7,1,1,5,13,21,3,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933
+1933,8,santiago-national,7,1,1,5,10,24,3,,SRC:https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933

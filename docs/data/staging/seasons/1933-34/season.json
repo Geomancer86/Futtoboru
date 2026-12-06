@@ -5,10 +5,12 @@
   "start": "1933-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League",
-    "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex34.html"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +235,23 @@
         "notes": "Round 1 proper Sat 25 November 1933 (68 clubs, 34 ties); R2 9 December, R3 13 January 1934, R4 27 January, R5 17 February, R6 (quarter-finals) 3 March, SF 17 March, F 28 April 1934. Qualifying: extra preliminary Saturday 2 September 1933, preliminary 16 Sep, qualifying 1-4 on 30 Sep, 14 Oct, 28 Oct, 11 Nov (Wikipedia calendar)."
       },
       "notes": "Round 1 proper Sat 25 November 1933, R2 9 December, R3 13 January 1934, R4 27 January, R5 17 February, R6 (quarter-finals) 3 March, SF 17 March, F 28 April 1934. Qualifying rounds are not staged (no free per-tie source)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1933-34",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1933-34 Liga Mayor del Distrito Federal",
+      "participants": [
+        "asturias-mexico-city",
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "necaxa-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex34.html"
+      ],
+      "notes": "R-852: Six clubs (Liga Mayor del DF), 22 Oct 1933-3 Jun 1934, 10 matches per club in 16 rounds with byes (suspended 17 Dec 1933-8 Apr 1934); 30 rows (29 scored): the 12 Nov 1933 Atlante v Espana match was awarded 1-0 to Atlante after a protest (original 4-1 for Espana replaced), staged without goals (decided on points). Asturias, Espana and Atlante level on 13: playoff series (results_1933-34_mexico_playoff.csv: Asturias 5-4 Atlante, Atlante 1-2 Espana, Espana 2-1 Asturias; printed playoff table Espana 4 points, Asturias 2, Atlante 0): Espana champions. Copa Mexico (Asturias over Necaxa 3-0) not staged. The table differs from the rows for 2 clubs (table_exceptions). Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +313,6 @@
       }
     ],
     "notes": "R-583: league dates from four club season pages (the First Division and Manchester clubs' Second Division rows); cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

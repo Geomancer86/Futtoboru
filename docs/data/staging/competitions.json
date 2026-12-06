@@ -639,5 +639,50 @@
       "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
     ],
     "notes": "R-849. RSSSF Brasil prints one Paulista table for 1933 and 1934 without naming the organiser (staged here as the professional LPF, assumed) and for 1935 names the LPF (professional) and the APEA (amateur) separately; Palestra Italia champions 1933-34, Santos 1935."
+  },
+  {
+    "id": "argentine-aaaf-primera-division-amateur",
+    "name": "Argentine AAAF Primera Division (amateur)",
+    "longName": "The Asociacion Amateurs Argentina de Football championship, later Asociacion Argentina de Football (Amateurs y Profesionales), the amateur league beside the professional Liga Argentina",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "notes": "R-850. The amateur league of 1931 (RSSSF arg31a.html): the Copa Campeonato of the Asociacion Amateurs Argentina de Football (34 clubs) opened on 10 May 1931 and was abandoned (RSSSF heads it 'Abandoned Championship'; its 17 first-round matches are printed annulled); the Copa Campeonato of the Asociacion Argentina de Football (Amateurs y Profesionales) then ran with 16 clubs from 28 June. Name follows the amateur association; the professional league is argentine-primera-division."
+  },
+  {
+    "id": "chilean-primera-division",
+    "name": "Chilean Primera Division",
+    "longName": "Primera Division of the Liga Profesional de Football de Santiago (1933-35; Campeonato Oficial / Campeonato Nacional)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ],
+    "notes": "R-851. The professional league founded in 1933 when eight clubs left the Asociacion de Football de Santiago; the Federacion de Football de Chile recognised the Liga Profesional de Football de Santiago on 29 July 1933. Single round robin each year (8 clubs 1933, 12 in 1934, 6 in 1935). Name is a series label (es Wikipedia 'Primera Division de Chile'); the amateur AFS Division de Honor of the same years is not staged."
+  },
+  {
+    "id": "campeonato-carioca-lfrj",
+    "name": "Campeonato Carioca (LFRJ)",
+    "longName": "The Rio de Janeiro championship of the Liga de Futebol do Rio de Janeiro (1937-1940), the league formed when the LCF and the FMD made peace",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1938.htm"
+    ],
+    "notes": "R-855. RSSSF Brasil names the LFRJ for 1937 (and prints the unfinished FMD championship next to it: the FMD stopped because of the peace between the LCF and the FMD). 1938-1940 pages name no organiser; staged as the same league (assumed). Fluminense champions 1937, 1938 and 1940, Flamengo 1939."
+  },
+  {
+    "id": "argentine-copa-de-honor",
+    "name": "Argentine Copa de Honor Municipalidad de Buenos Aires",
+    "longName": "The Copa de Honor Municipalidad de la Ciudad de Buenos Aires, the first of the three cups of the 1936 Argentine season (Copa de Honor, Copa Campeonato, Copa de Oro)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html",
+      "https://www.rsssf.org/tablesa/arg36.html"
+    ],
+    "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
   }
 ]

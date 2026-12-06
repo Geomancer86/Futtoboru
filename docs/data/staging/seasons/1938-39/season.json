@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1938%E2%80%9339_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -284,6 +285,24 @@
         "notes": "Round 1 proper Sat 26 November 1938 (68 clubs, 34 ties); R2 10 December, R3 7 January 1939, R4 21 January, R5 11 February, R6 (quarter-finals) 4 March, SF 25 March, F 29 April 1939. Qualifying: extra preliminary Saturday 3 September 1938, preliminary 17 Sep, qualifying 1-4 on 1 Oct, 15 Oct, 29 Oct, 12 Nov (Wikipedia calendar)."
       },
       "notes": "Round 1 proper Sat 26 November 1938, R2 10 December, R3 7 January 1939, R4 21 January, R5 11 February, R6 (quarter-finals) 4 March, SF 25 March, F 29 April 1939. Qualifying rounds are not staged (no free per-tie source). Several third-round ties were played on other days (printed per tie in docs/data/facup_1938-39.csv)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1938-39",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1938-39 Liga Mayor del Distrito Federal",
+      "participants": [
+        "asturias-mexico-city",
+        "cd-euzkadi-mexico-city",
+        "club-america-mexico-city",
+        "necaxa-mexico-city",
+        "real-club-espana-mexico-city",
+        "marte-mexico-city",
+        "atlante-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex39.html"
+      ],
+      "notes": "R-858: Seven clubs (Euzkadi, the Basque selection, joined), 42 matches (12 each), 27 Nov 1938-21 May 1939. Asturias champions on 17 points. Round 3 America v Asturias was abandoned at 88 minutes at 1-1 when America walked off over refereeing and was awarded 1-0 to Asturias (decided on points). After the 15th-round Asturias-Necaxa 2-2 Necaxa fans set fires in the stands (much of the stadium destroyed). Copa Mexico 1938-39 (Asturias 4-1 Espana in the final) not staged. 42 rows (41 scored; 1 award without goals); the table checks 5 of 7 clubs (the award counts 1-0 in the table: table_exceptions). Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -345,5 +364,6 @@
       }
     ],
     "notes": "R-588: league dates from four club season pages (Arsenal and Aston Villa and Manchester United in the First Division, Manchester City in the Second); cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

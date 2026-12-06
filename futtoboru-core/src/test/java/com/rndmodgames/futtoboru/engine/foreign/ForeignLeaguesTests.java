@@ -60,9 +60,9 @@ class ForeignLeaguesTests {
     }
 
     @Test
-    void from1931TheSameClubsPlaySimulatedSeasonsBySeed() {
-        Season real = ForeignLeagues.season(SEED, 1930);
-        Season a = ForeignLeagues.season(SEED, 1931);
+    void from1941TheSameClubsPlaySimulatedSeasonsBySeed() {
+        Season real = ForeignLeagues.season(SEED, 1940);
+        Season a = ForeignLeagues.season(SEED, 1941);
         assertTrue(a.generated());
         assertEquals(real.clubs(), a.clubs());
         int n = a.clubs().size();
@@ -71,33 +71,34 @@ class ForeignLeaguesTests {
         for (Result r : a.results()) {
             assertTrue(pairs.add(r.home() + ">" + r.away()), "each ordered pair once");
             assertEquals(DayOfWeek.SUNDAY, r.date().getDayOfWeek());
-            assertTrue(r.date().getYear() >= 1931, "a long season may run into the next year");
+            assertTrue(r.date().getYear() >= 1941, "a long season may run into the next year");
         }
-        assertFalse(a.opening().isBefore(LocalDate.of(1931, 4, 1)));
+        assertFalse(a.opening().isBefore(LocalDate.of(1941, 4, 1)));
         // same seed, same season; another seed, another one
-        assertEquals(a.results(), ForeignLeagues.season(SEED, 1931).results());
+        assertEquals(a.results(), ForeignLeagues.season(SEED, 1941).results());
         boolean differs = false;
         for (long other = 1; other < 6 && !differs; other++) {
-            differs = !a.results().equals(ForeignLeagues.season(other, 1931).results());
+            differs = !a.results().equals(ForeignLeagues.season(other, 1941).results());
         }
         assertTrue(differs);
         // it keeps going
-        assertTrue(ForeignLeagues.season(SEED, 1932).generated());
-        assertEquals(a.clubs(), ForeignLeagues.season(SEED, 1932).clubs());
-        assertNotNull(ForeignLeagues.season(SEED, 1932).champion());
+        assertTrue(ForeignLeagues.season(SEED, 1942).generated());
+        assertEquals(a.clubs(), ForeignLeagues.season(SEED, 1942).clubs());
+        assertNotNull(ForeignLeagues.season(SEED, 1942).champion());
     }
 
     @Test
-    void theResearchedSeasons1901To1930AreRealAndAlumniWinThem() {
-        assertEquals(1930, ForeignLeagues.lastRealYear());
-        for (int y = 1901; y <= 1930; y++) {
+    void theResearchedSeasons1901To1940AreRealAndAlumniWinThem() {
+        // PROMO-91 re-pin: research staged Argentina 1931-1940 (R-850..R-858), so the real seasons now run to 1940
+        assertEquals(1940, ForeignLeagues.lastRealYear());
+        for (int y = 1901; y <= 1940; y++) {
             Season s = ForeignLeagues.season(SEED, y);
             assertFalse(s.generated(), "year " + y);
             assertFalse(s.results().isEmpty(), "year " + y);
         }
         assertEquals("buenos-aires-english-high-school", ForeignLeagues.season(SEED, 1901).champion());
         assertEquals("belgrano-athletic-club", ForeignLeagues.season(SEED, 1904).champion());
-        assertTrue(ForeignLeagues.season(SEED, 1931).generated());
+        assertTrue(ForeignLeagues.season(SEED, 1941).generated());
     }
 
     @Test
@@ -127,7 +128,7 @@ class ForeignLeaguesTests {
         List<String> last = ForeignLeagues.weekLines(SEED, end.minusDays(6), end.plusDays(1), text); // [from, to)
         assertTrue(last.get(last.size() - 1).startsWith("Lomas Athletic champions"), last.toString());
         // a simulated season's lines say so
-        Season sim = ForeignLeagues.season(SEED, 1931);
+        Season sim = ForeignLeagues.season(SEED, 1941);
         List<String> simWeek = ForeignLeagues.weekLines(SEED, sim.opening(), sim.opening().plusDays(1), text);
         assertFalse(simWeek.isEmpty());
         assertTrue(simWeek.get(0).endsWith("(simulated)"));

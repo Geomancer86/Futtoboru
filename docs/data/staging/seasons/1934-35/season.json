@@ -5,10 +5,12 @@
   "start": "1934-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League",
-    "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex35.html"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +235,23 @@
         "notes": "Round 1 proper Sat 28 November 1931 (68 clubs, 34 ties; the Burton Town v Wigan Borough tie was a walkover as printed), R2 12 December (17 ties), R3 9 January 1932 (64 clubs), R4 23 January, R5 13 February, R6 (quarter-finals) 27 February (the calendar table prints 27 March, the round page 27 February), SF 12 March, F 23 April 1932. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3 Oct, 17 Oct, 31 Oct and 13 Nov 1931."
       },
       "notes": "Dates and rounds as printed in docs/data/facup_1934-35.csv (141 rows); round 1 proper Sat 24 November 1934, final Sat 27 April 1935. Participants listed are the 64 clubs of round 3 proper."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1934-35",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1934-35 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "club-america-mexico-city",
+        "asturias-mexico-city",
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex35.html"
+      ],
+      "notes": "R-852: Six clubs, three rounds (15 matches each), 25 Nov 1934-30 Jun 1935 (seven weeks off for the Central American Games, 24 Mar-3 Apr, with Necaxa as the national team's base). Necaxa champions. 45 rows, all scored; the table checks the rows for all 6 clubs. Club Mexico (printed Mexico FC) dissolved before the next season. The Copa Mexico 1934-35 was not held; the Copa Alcalde Zamora (Atlante 4-0 Necaxa, Nov 1934) is a cup, not staged. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +313,6 @@
       }
     ],
     "notes": "R-585: dates from the Wikipedia League and FA Cup pages and the club season pages read."
-  }
+  },
+  "countryCalendars": []
 }

@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937,1,sport-boys,9,7,2,0,26,11,25,"champions (second title, es Wikipedia)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,2,alianza-lima,9,5,2,2,21,11,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,3,universitario-de-deportes,9,5,1,3,21,22,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,4,atletico-chalaco,9,4,2,3,16,18,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,5,deportivo-municipal-lima,9,3,3,3,15,8,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,6,sucre-fbc-lima,9,4,0,5,21,20,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,7,sporting-tabaco-lima,9,3,2,4,10,11,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,8,telmo-carbajo-lima,9,3,2,4,10,15,17,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,9,sportivo-melgar,9,3,1,5,21,27,16,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1937,10,sportivo-tarapaca-ferrocarril-lima,9,0,1,8,6,24,10,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937;SRC:https://www.rsssf.org/tablesp/peruhist.html

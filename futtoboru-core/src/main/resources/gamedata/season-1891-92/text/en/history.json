@@ -22,6 +22,40 @@
         "https://www.rsssf.org/tablese/englancashirehist.html"
       ]
     },
+    "clyde": {
+      "hook": "A Barrowfield members' club that said no to the first League.",
+      "history": [
+        "Clyde were founded in 1877 at Barrowfield, Glasgow, as a members' club with rowing and other sports. They declined the 1890 invitation to join the League.",
+        "They joined for 1891-92 and opened with a 10-3 win over Vale of Leven on 15 August 1891, finishing eighth."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clyde_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "lancashire-fusiliers": {
+      "hook": "An army battalion's team in the Irish League.",
+      "history": [
+        "The 1st Battalion Lancashire Fusiliers started a football team in 1889 in Glasgow and moved to Belfast in April 1891.",
+        "They took Clarence's place in the League for 1891-92 and finished second with 24 points before withdrawing."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lancashire_Fusiliers_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+      ]
+    },
+    "ligoniel": {
+      "hook": "The village club of the Belfast hills.",
+      "history": [
+        "Ligoniel were formed in 1881 in the village of Ligoniel on the edge of Belfast and wore red.",
+        "They were in the Irish League in 1891-92, finishing eighth with seven points."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ligoniel_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+      ]
+    },
     "luton-town": {
       "hook": "The first fully professional club of southern England, playing at Dallow Lane.",
       "history": [
@@ -41,6 +75,17 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
         "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+      ]
+    },
+    "milltown": {
+      "hook": "A Belfast side that lost 0-16 in the Irish Cup.",
+      "history": [
+        "Milltown were founded in 1886 and were in the Irish League in 1891-92 only, finishing seventh with eight points.",
+        "They lost 0-16 to Ulster in the Irish Cup that season and were left out when the League shrank to six clubs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Milltown_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
       ]
     },
     "newcastle-east-end": {
