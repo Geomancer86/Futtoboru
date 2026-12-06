@@ -46,13 +46,22 @@ class ScottishSeasonBotTest extends BaseTest {
     // already gives the first two (England's own run moved after the PACK-91 pin: its 1890 Alliance elects five, 7 -> 12
     // clubs, so 1890-91 has 132 + 132 + 56 Irish League fixtures); PACK-89 leaves them bit-identical. Only the reported
     // 1891 digest moves (develop 3a454d7bf: b9b9a374d0029b1e/1771): the league-less Scots join the AI friendlies
-    static final String ENGLAND_TO_FOUNDING = "f2555e3ddc76ddc0/1102";
+    // SCO-CUP re-pin (was f2555e3ddc76ddc0/1102): develop a9b868f21 alone, without SCO-CUP, already gives
+    // 27d3f122a5b955d0/1387 (run in a detached develop worktree with this test): England's run before May 1890 moved on
+    // develop after the PACK-89 pin (1102 -> 1387 English matches to 29 Apr 1890), not with the Scottish Cup, which
+    // leaves it bit-identical (it joins the game on 30 April 1890 and draws nothing before)
+    static final String ENGLAND_TO_FOUNDING = "27d3f122a5b955d0/1387";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "fb350ad15cb33c32/320";
+    // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
+    // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
+    static final String ENGLAND_FIXTURES_1890 = "e4279acf781f85a3/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "ca3b9ae18f857fb1/1776";
+    // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
+    // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
+    // friendlies and later results after the founding move; no FA Cup or League rule reads the Scottish Cup
+    static final String ENGLAND_TO_1891 = "41e47e89a9fb9bd5/2375";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
-    static final String SCOTTISH_CUP_1891 = "pin-me";
+    static final String SCOTTISH_CUP_1891 = "d67460c1f2bbc741/36";
 
     @AfterAll
     static void finish() {
@@ -87,8 +96,9 @@ class ScottishSeasonBotTest extends BaseTest {
                         : " (moved since the founding)"));
 
         // England first: the proof that the Scots (their League, their cup) leave England's run as it was
-        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
-        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
+        String digests = " (to founding " + toFounding + ", fixtures 1890-91 " + fixtures + ", to 1891 " + to1891 + ")";
+        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical" + digests);
+        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same" + digests);
         assertEquals(LocalDate.of(1890, 4, 30), founded[0], "founded on its day");
         League sl = Leagues.byDataId(g, "scottish-league");
         assertNotNull(sl);
