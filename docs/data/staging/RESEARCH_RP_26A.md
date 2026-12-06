@@ -43,3 +43,8 @@ Sources, one request at a time: Wikipedia "1965-66 European Cup" (three reads), 
 - Final: Independiente 1-0 Peñarol (9 April, La Doble Visera, Avellaneda, 45,000), Peñarol 3-1 Independiente (12 April, Centenario, Montevideo, 45,000; one Wikipedia table read as 1-3, its summary and RSSSF 3-1, staged 3-1), play-off Independiente 4-1 Peñarol (15 April, Estadio Nacional, Santiago, 40,000). Semi-final play-offs: Independiente v Boca 0-0 a.e.t. (5 April; Independiente through on goal difference), Peñarol 2-1 Santos (31 March, Buenos Aires).
 - Clubs: all reuse existing ids; Peñarol = `curcc` (same club, name from 1913), Independiente `club-atletico-independiente`, Santos `santos-futebol-clube`, Universitario `universitario-de-deportes`. No new club. The edition id `copa-libertadores-1965-66` follows the season-folder rule; it is a calendar-year 1965 competition (February-April 1965). Competition `copa-libertadores`.
 - Not staged: Copa Libertadores 1966 (out of the time box).
+
+## Fold (RP-26a, 2026-12-06)
+- `incoming/RP-26a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -41,3 +41,8 @@ Fold note: `seasons/1965/season.json` and `seasons/1966/season.json` are the ful
   Fuerza, Macabi, Pilar, Pirana, Victoriano Arenas (18; General Mitre shared with Primera C). Total new clubs: 32.
 
 Exceptions: none (`table_exceptions_RP-11.json` is `[]`); every printed row balances and goals for = goals against per table.
+
+## Fold (RP-11, 2026-12-06)
+- `incoming/RP-11/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

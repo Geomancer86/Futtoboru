@@ -45,3 +45,8 @@ No correction needed: Wikipedia prints 2 March 1966 for each of the four, RSSSF 
 
 ### Validation
 `python tools/data/staging.py validate --incoming RP-26b` last line: `1 errors, 110379 warnings`. The one error is `core/clubs.json[5241] bsg-chemie-leipzig-1964.country: unknown country east-germany` (this branch's core lacks the historical country ids that origin/develop registered); kept as instructed, the id is also in the club's notes. Clubs carrying a historical id that validation rejects here: `bsg-chemie-leipzig-1964` (east-germany) only. It validates once the branch has core ids.json from develop.
+
+## Fold (RP-26b, 2026-12-06)
+- `incoming/RP-26b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

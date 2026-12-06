@@ -28,3 +28,12 @@ Fetch tool, one request at a time, Wikipedia only (page text read through the to
 - Semi-finals: Strasbourg 3-1 Toulouse aet (Merschel 90, Farias 109, Szczepaniak 119; Soukhane 11), Nantes 3-0 Angers (Gondet 29, 74; Simon 71).
 - Clubs: 42 reuse staged ids (D1/D2 1965-66 editions and older records for Quevilly, Mulhouse, Chateauroux, Dunkerque whose records state the continuous club; Sedan: fr prints UA Sedan-Torcy, staged cs-sedan-ardennes; RC Paris = racing-club-de-france, whose record says it is also called RC Paris). 22 new ids with the -1965 suffix (placeholder): Cuiseaux, Mutzig, Miramas, Niort, Cambrai, AS Strasbourg (distinct from RC Strasbourg), Stade briochin, UCK Vannes, Decize, Mantes-la-Ville, Vichy, Agde, Olympique avignonnais (possibly the staged fc-avignon-1965, not merged), GFC Ajaccio (not Gazelec), Blois, Gueugnon, Chaumont, Cazeres, Aulnoye, Calais, Saint-Dizier, Beauvais-Marissel.
 - Gaps: all dates before the semi-finals; venues and attendances before the final; goalscorers except the semi-finals and final.
+
+
+## PM at fold (2026-12-06)
+Copa del Generalisimo 1966: the 63 leg/tiebreaker rows were dropped before folding. The page prints no host side and no date for them, so putting Team 1 in the home column would infer a side. Only the final (Santiago Bernabeu, 29 May 1966) is staged. Re-source the legs from a page that prints hosts.
+
+## Fold (RP-22a, 2026-12-06)
+- `incoming/RP-22a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

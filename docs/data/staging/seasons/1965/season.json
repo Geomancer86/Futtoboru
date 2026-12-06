@@ -598,6 +598,89 @@
         "https://www.rsssf.org/tablesp/peru2hist.html"
       ],
       "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (played, won, drawn, lost, points; no goals). Mariscal Sucre champions and promoted; Atletico Chalaco relegated to the Liga del Callao. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
+    },
+    {
+      "id": "argentine-primera-c-1965",
+      "competition": "argentine-primera-c",
+      "name": "1965 Argentine Primera C (Asociacion del Futbol Argentino)",
+      "participants": [
+        "club-almirante-brown",
+        "estudiantes-buenos-aires",
+        "club-atletico-colegiales-argentina",
+        "fenix-buenos-aires-1965",
+        "lujan-1965",
+        "liniers-1965",
+        "leandro-n-alem-1965",
+        "defensores-de-cambaceres-1965",
+        "arsenal-de-llavallol-1965",
+        "flandria-1965",
+        "deportivo-riestra",
+        "comunicaciones-buenos-aires-1965",
+        "sacachispas-1965",
+        "barracas-central",
+        "jj-urquiza-1965",
+        "brown-de-adrogue-1965",
+        "porteno-ac-1965",
+        "sportivo-palermo-villa-lynch-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)"
+      ],
+      "notes": "RP-11: 18 clubs, 34 fechas. Almirante Brown champions and promoted to Primera B (1966). Arsenal de Llavallol up from the Division Superior (Primera Aficionados) 1964; no relegation printed. The page also mentions a 'reducido' winner taking a second promotion, with a broken note marker and no club named (not inferred)."
+    },
+    {
+      "id": "argentine-primera-d-1965",
+      "competition": "argentine-primera-d",
+      "name": "1965 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+      "participants": [
+        "9-de-julio-merlo-1965",
+        "club-atletico-acassuso",
+        "atlas-buenos-aires-1965",
+        "central-argentino-san-martin-1965",
+        "centro-espanol-villa-sarmiento-1965",
+        "defensores-de-almagro-1965",
+        "defensores-de-corrientes-1965",
+        "deportivo-paraguayo-1965",
+        "club-atletico-ferrocarril-midland",
+        "general-lamadrid-1965",
+        "general-mitre-sarandi-1965",
+        "general-san-martin-avellaneda-1965",
+        "ituzaingo-1965",
+        "juventud-de-bernal-1965",
+        "juventud-unida-san-miguel-1965",
+        "la-paternal-1965",
+        "luz-y-fuerza-villa-udaondo-1965",
+        "macabi-buenos-aires-1965",
+        "pirana-buenos-aires-1965",
+        "club-tristan-suarez",
+        "victoriano-arenas-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965"
+      ],
+      "notes": "RP-11: 21 clubs in the first stage; the page prints only the final-stage Torneo Octogonal table (8 clubs, 7 fechas) and the title playoff: General Mitre 3-0 Centro Espanol (11 Dec 1965), Pirana 4-2 Centro Espanol (18 Dec), General Mitre 3-2 Pirana (23 Dec). General Mitre champions, promoted to Primera C. Atlas and Luz y Fuerza joined; Muniz and Pilar disaffiliated."
+    },
+    {
+      "id": "copa-libertadores-1965",
+      "competition": "copa-libertadores",
+      "name": "1965 Copa Libertadores",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-independiente",
+        "curcc",
+        "deportivo-galicia",
+        "deportivo-quito",
+        "guarani-asuncion",
+        "santos-futebol-clube",
+        "the-strongest",
+        "universidad-de-chile",
+        "universitario-de-deportes"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa65.html"
+      ],
+      "notes": "RP-26a: 10 clubs, 27 match rows in copalibertadores_1965.csv (group matches G1-G3, semi-finals SF-A/SF-B with play-offs -PO, final F and play-off F-PO). Independiente winners (4-1 in the play-off after 1-0, 1-3). The edition id follows the season-folder rule (<competition>-<season>); the competition itself was played February to April 1965, a calendar-year edition. Peñarol = curcc (same club, name from 1913). PM at fold: calendar-year competition, moved from season 1965-66 (copa-libertadores-1965-66)."
     }
   ]
 }
