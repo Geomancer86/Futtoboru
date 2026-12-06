@@ -168,6 +168,29 @@ public final class CommitteeDesk {
                 com.rndmodgames.futtoboru.engine.morale.UnrestRequests.settle(g, r, dice("unrest"), g.getGameDate(),
                         engine().getMessageManager());
             }
+        } else if (type.equals(com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED)) {
+            // QOL-DESK: the committee sides with the room on its own motion (the AI secretaries' stance)
+            Club of = com.rndmodgames.futtoboru.engine.committee.TabledMotions.ofLetter(g, m);
+            var open = of != null && of.getCommittee() != null ? of.getCommittee().getTabledOpen() : null;
+            if (open != null && !com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(g, m)) {
+                com.rndmodgames.futtoboru.engine.committee.TabledMotions.resolve(g, of,
+                        com.rndmodgames.futtoboru.engine.committee.TabledMotions.aiStance(of, open.getKind()),
+                        g.getGameDate(), engine().getMessageManager());
+            }
+        } else if (type.equals(com.rndmodgames.futtoboru.engine.messages.PressLetters.MSG_REPORTER)) {
+            // QOL-DESK: nobody speaks for the secretary to the paper: comment refused
+            Club of = com.rndmodgames.futtoboru.engine.messages.PressLetters.ofLetter(g, m);
+            com.rndmodgames.futtoboru.engine.messages.PressLetters.refuseComment(g, of, g.getGameDate(),
+                    com.rndmodgames.futtoboru.engine.messages.PressRules.current(),
+                    com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress());
+        } else if (type.equals(com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION)) {
+            // QOL-DESK: the League committee's question gets the middle answer
+            var asked = com.rndmodgames.futtoboru.engine.era.Committee.ofLetter(g, m);
+            var mid = asked != null ? com.rndmodgames.futtoboru.engine.era.Committee.middle(asked.question()) : null;
+            if (mid != null) {
+                com.rndmodgames.futtoboru.engine.era.Committee.answer(g, asked.season(), asked.question().id(),
+                        mid.id());
+            }
         } else if (type.equals(FriendlyArranger.MESSAGE_INVITATION) && m.getActionData() instanceof Number) {
             answerFixtureOffer(g, club, ((Number) m.getActionData()).longValue());
         }

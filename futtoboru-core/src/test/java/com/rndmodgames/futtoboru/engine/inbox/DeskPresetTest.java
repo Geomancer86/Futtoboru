@@ -88,7 +88,8 @@ class DeskPresetTest extends BaseTest {
         assertEquals(Map.of("recruitment", "committee", "friendly-invitation", "committee",
                 "supporters-petition", "committee"), DeskPreset.SECRETARY.delegated());
         assertEquals(Map.of("recruitment", "trainer", "friendly-invitation", "committee",
-                "supporters-petition", "committee", "discipline", "committee", "trainer-applicants", "committee"),
+                "supporters-petition", "committee", "discipline", "committee", "trainer-applicants", "committee",
+                "tabled-motion", "committee", "press-reporter", "committee", "committee-question", "committee"),
                 DeskPreset.FOOTBALL.delegated());
         // the player keeps his men's terms (unrest) under every preset; Every letter hands nothing on
         for (DeskPreset p : DeskPreset.values()) {
@@ -172,7 +173,8 @@ class DeskPresetTest extends BaseTest {
 
     /**
      * A sample League week on the player's desk: three trial letters, a friendly invitation, and the letters a preset
-     * never touches (a contract proposal, the committee's question, the annual meeting's canvass). Returns how many still await the player after the day's standing policies ran.
+     * never touches (a contract proposal, the annual meeting's canvass), and the League committee's question (only the
+     * Football preset hands it on, QOL-DESK). Returns how many still await the player after the day's standing policies ran.
      */
     private static int promptsOfAWeek(DeskPreset preset, int offset) {
         g.getDelegationPolicies().clear();
@@ -185,7 +187,7 @@ class DeskPresetTest extends BaseTest {
         Message invite = friendlyInvitation(anAiClub(), g.getGameDate().plusDays(14 + offset));
         week.add(invite);
         week.add(keptLetter(MessageCategory.JOB, "CONTRACT_PROPOSAL", MessagePriority.NORMAL));
-        week.add(keptLetter(MessageCategory.AUTHORITY, "COMMITTEE_QUESTION", MessagePriority.NORMAL));
+        week.add(committeeQuestion());
         week.add(keptLetter(MessageCategory.AUTHORITY, "AGM_CANVASS", MessagePriority.NORMAL));
         for (Message m : week) {
             ReplyMarks.mark(m, today.plusDays(7));
@@ -199,6 +201,22 @@ class DeskPresetTest extends BaseTest {
             g.getAllMessages().remove(m); // the next preset sees a clean desk
         }
         return left;
+    }
+
+    /**
+     * QOL-DESK: a real League committee question (the secretary seated, the question on the letter); a bare letter of
+     * that type reads as answered (no question on it), so it never asked anything of the week.
+     */
+    private static Message committeeQuestion() {
+        LocalDate d = g.getGameDate().toLocalDate();
+        int season = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+        g.getDelegateBook().put("office " + com.rndmodgames.futtoboru.engine.era.Committee.BODY + " "
+                + com.rndmodgames.futtoboru.engine.era.Committee.OFFICE, String.valueOf(season));
+        g.getDelegateBook().remove("answer " + season + " fixture");
+        Message m = keptLetter(MessageCategory.AUTHORITY, com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION,
+                MessagePriority.NORMAL);
+        m.setActionData("fixture|" + season + "|" + anAiClub().getId());
+        return m;
     }
 
     private static Message keptLetter(MessageCategory category, String type, MessagePriority priority) {
