@@ -410,7 +410,7 @@ public class GameData {
                 "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
-                "startSeasons", "strs", "files", "strs!", "level", "str", "sources", "strs", "notes", "str");
+                "startSeasons", "strs", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
         spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",

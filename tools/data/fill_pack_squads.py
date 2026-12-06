@@ -1,12 +1,12 @@
 """ARG-PLAY-6 (D65, D71): top up every squad of one season pack to N men with generated fillers, in place.
 
-    python tools/data/fill_pack_squads.py <pack-dir> <season> --to 16 [--seed S] [--dry-run]
+    python tools/data/fill_pack_squads.py <pack-dir> <season> [--to N] [--seed S] [--dry-run]
     then: python tools/data/assign_ids.py
 
 Reuses gen_fill (birth, rating, `generated: true`) and fill_squad (name pool, 2-3-5 slot rule). Deterministic: the same
 pack, season and seed give the same men; existing men (sourced or generated) are never touched and count toward N.
 Rule (the `source` of each new man): "Generated filler ... (D65, ARG-PLAY-6)". Staging keeps the real men only; the pack
-carries the fillers (promote_season tops up to 11 only, so re-promoting a pack needs this tool run again).
+carries the fillers (promote_season tops up to the same pack.json `squadTarget`, gen_fill.squad_target).
 """
 from __future__ import annotations
 
@@ -88,11 +88,12 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("pack", type=Path)
     ap.add_argument("season")
-    ap.add_argument("--to", type=int, default=16)
+    ap.add_argument("--to", type=int, default=None, help="men per squad (default: the pack.json squadTarget)")
     ap.add_argument("--seed", type=int, default=DEFAULT_SEED)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
-    for club, (had, added) in fill_pack(a.pack, a.season, a.to, a.seed, write=not a.dry_run).items():
+    to = a.to if a.to is not None else gen_fill.squad_target(_read(a.pack / "pack.json"))
+    for club, (had, added) in fill_pack(a.pack, a.season, to, a.seed, write=not a.dry_run).items():
         print(f"{club:40} {had:3} + {added} generated = {had + added}")
     return 0
 

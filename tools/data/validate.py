@@ -639,7 +639,7 @@ SPECS = {
     "pack": {"id": ("str", True), "name": ("str", True), "version": ("int", True), "dataVersion": ("int", True),
              "seasons": ("strs", True), "startSeasons": ("strs", False), "files": ("strs", True),
              # ARG-PLAY-6: the pack level reached (D61 L1..L3), the pack's own sources and a one-line note
-             "level": ("str", False), "sources": ("strs", False), "notes": ("str", False)},
+             "squadTarget": ("int", False), "level": ("str", False), "sources": ("strs", False), "notes": ("str", False)},
 }
 # pack-level file -> (record spec, id kind or None)
 PACK_FILES = {
