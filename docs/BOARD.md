@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-SOAK-LINFIELD (Windows Soak red #174-178) | WORKSTATION | `ws/FIX-SOAK-LINFIELD` | 2026-12-05 |
 | DEPTH-TICKETS (season tickets + charity cups) | WORKSTATION | `ws/DEPTH-TICKETS` | 2026-12-05 |
 | ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
-| GB-2 League management committee seat | WORKSTATION | `ws/GB-2` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -44,7 +43,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Gameplay:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| GB-2 | the League management committee seat (D61 Q-3, D63): the secretary stands for election, sits, votes; judged on Safety/Spectacle/Solvency/Fairness/Standing | Sonnet | GOVERNING_BODIES.md, GB-1 seat |
 | DEPTH-PRESS | press relations + monthly committee motions: deepen into real choices with consequences (only 2 merges so far) | Sonnet | D60 P5 |
 | DEPTH-TICKETS | season tickets + charity cups: pricing choice, sales over the summer, a line in the accounts | Sonnet | D60 P5 |
 | DEPTH-INDIV | individual training on TR-2: per-man focus, visible progress in stars | Sonnet | D60 P5, TR-2 |
