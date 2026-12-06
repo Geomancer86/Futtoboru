@@ -18,7 +18,8 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * F-08: the data lookups of the Match Preview, headless (no libGDX) so they are unit tested: the expected eleven in
@@ -254,7 +255,7 @@ public final class MatchPreviewData {
         if (date == null) {
             return null;
         }
-        int start = date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
+        int start = SeasonWindow.yearOf(date, java.time.Month.JULY);
         return com.rndmodgames.futtoboru.data.Season.label(start); // "1899-00": two digits, no machine locale
     }
 

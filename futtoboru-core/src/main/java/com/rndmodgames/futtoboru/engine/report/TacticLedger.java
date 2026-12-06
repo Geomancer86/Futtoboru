@@ -29,7 +29,8 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.system.Log;
-import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * TAC-10 (Tactics Core section 5.5): the tactics ledger. Per club, per tactic, per season, a compact record of what the
@@ -204,7 +205,7 @@ public final class TacticLedger {
         if (date == null) {
             return 0;
         }
-        return date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
+        return SeasonWindow.yearOf(date, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     private static String passingOf(Tactic t) {

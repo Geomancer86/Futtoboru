@@ -21,7 +21,8 @@ import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * GB-2 (GOVERNING_BODIES 4.1, WORLD_SETTINGS 9, D61 Q-3, D64): the Football League management committee, the second
@@ -411,7 +412,7 @@ public final class Committee {
 
     /** The season (its first year) a day belongs to: July onward starts a season. */
     static int season(LocalDate d) {
-        return d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+        return SeasonWindow.yearOf(d, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     public static Question question(String id) {
@@ -431,7 +432,7 @@ public final class Committee {
         }
         Club mine = game.getCurrentClub();
         List<Club> clubs = new ArrayList<>();
-        for (Club c : Meetings.clubsOf(game, body, LocalDate.of(season, 9, 1))) {
+        for (Club c : Meetings.clubsOf(game, body, SeasonWindow.leagueMonthsStart(season))) {
             if (mine == null || !c.getId().equals(mine.getId())) {
                 clubs.add(c);
             }

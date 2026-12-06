@@ -14,7 +14,8 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * D60 P6 / CLUB_GROWTH CG-D3: a club's stature, the spine of its growth. Stored on the {@link Club} as points 0-100 and
@@ -317,8 +318,8 @@ public final class ClubStature {
         if (capacity <= 0 || club.getId() == null || club.getPlayedMatches() == null) {
             return null;
         }
-        LocalDate from = LocalDate.of(season, 7, 1);
-        LocalDate to = LocalDate.of(season + 1, 6, 30);
+        LocalDate from = SeasonWindow.startOfSeason(season, java.time.Month.JULY); // ARG-PLAY-2
+        LocalDate to = SeasonWindow.endOfSeason(season, java.time.Month.JULY);
         long sum = 0;
         int n = 0;
         for (Match m : club.getPlayedMatches()) {

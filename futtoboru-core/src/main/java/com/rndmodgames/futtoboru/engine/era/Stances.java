@@ -17,7 +17,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * W-07 (WORLD_SETTINGS 4.4 and 7): a seat's stance on a law, a signed term added to the support in
@@ -181,7 +182,7 @@ final class Stances {
     }
 
     private static long seasonWeeks(LocalDate date) {
-        LocalDate start = LocalDate.of(date.getMonthValue() >= 9 ? date.getYear() : date.getYear() - 1, 9, 1);
+        LocalDate start = SeasonWindow.leagueMonthsStart(date); // ARG-PLAY-2
         return Math.max(1, java.time.temporal.ChronoUnit.WEEKS.between(start, date));
     }
 

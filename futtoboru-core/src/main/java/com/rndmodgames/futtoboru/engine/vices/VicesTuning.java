@@ -9,7 +9,8 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
-import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * VH-2a: the tuning numbers of the vice, illness and treatment systems (drink habits, rumours, influenza, constitution,
@@ -42,7 +43,7 @@ public final class VicesTuning {
 
     /** @return the season start year of a day: from July the year itself, before it the year before */
     public static int seasonOf(LocalDate day) {
-        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        return SeasonWindow.yearOf(day, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     /** Sets the day the era follows (null: not known, the code defaults apply). */

@@ -44,7 +44,8 @@ import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * F-09: the period newspaper that reaches the inbox each Monday of the season ("The Northern Football Gazette, Monday 10
@@ -379,7 +380,8 @@ public final class WeeklyPaper {
      * paper of September carries them once (a number of the paper already holding the line is not repeated).
      */
     private void meetings(StringBuilder out, LocalDate from) {
-        LocalDate since = monday.getMonthValue() == 9 ? LocalDate.of(monday.getYear(), 5, 1) : from;
+        LocalDate since = SeasonWindow.isFirstLeagueMonth(monday) // ARG-PLAY-2
+                ? SeasonWindow.lastCloseSeasonStart(monday) : from;
         List<String> lines = new ArrayList<>();
         for (MeetingReport.Meeting m : MeetingReport.held(game)) {
             if (m.held() == null || m.held().isBefore(since) || !m.held().isBefore(monday)) {
@@ -497,8 +499,7 @@ public final class WeeklyPaper {
     }
 
     private void leading(StringBuilder out, League league) {
-        LocalDate seasonStart = LocalDate.of(monday.getMonthValue() >= 8 ? monday.getYear() : monday.getYear() - 1, 8,
-                1);
+        LocalDate seasonStart = SeasonWindow.startOf(monday, java.time.Month.AUGUST); // ARG-PLAY-2
         Map<Long, Integer> goals = new LinkedHashMap<>();
         Map<Long, Match> seen = new LinkedHashMap<>();
         Map<Long, Club> clubOf = new LinkedHashMap<>();

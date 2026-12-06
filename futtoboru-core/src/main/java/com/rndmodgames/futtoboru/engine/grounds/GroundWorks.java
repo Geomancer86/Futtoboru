@@ -21,13 +21,14 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * GRD-01a: close-season ground works. The secretary proposes a work as a motion ({@link Motions}, the kinds below),
  * the committee votes, a carried work is paid from the balance at once and is ready on a date; on that day the
- * ground's capacity rises and a letter says so. Works are put only in the close season ({@link #CLOSE_SEASON_FROM} to
- * {@link #CLOSE_SEASON_TO}), one at a time, and never past {@link #MAX_CAPACITY}. AI clubs do the same by their
+ * ground's capacity rises and a letter says so. Works are put only in the close season (May to August; ARG-PLAY-2:
+ * {@code SeasonWindow.isCloseSeason}, the months outside the league on the calendar year), one at a time, and never past {@link #MAX_CAPACITY}. AI clubs do the same by their
  * balance (D31, {@link #aiMonthly}). The price list is a placeholder (D30): the secretary has no sourced prices yet.
  */
 public final class GroundWorks {
@@ -65,9 +66,6 @@ public final class GroundWorks {
             new Work(DRAINAGE, 120 * 240, 0, 4));
     public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES, DRAINAGE);
 
-    /** the close season, in months of the year (May to August; placeholder) */
-    public static final int CLOSE_SEASON_FROM = 5;
-    public static final int CLOSE_SEASON_TO = 8;
     /** a ground is not built past this many people (placeholder) */
     public static final int MAX_CAPACITY = 40000;
 
@@ -113,7 +111,7 @@ public final class GroundWorks {
     }
 
     public static boolean closeSeason(LocalDateTime now) {
-        return now != null && now.getMonthValue() >= CLOSE_SEASON_FROM && now.getMonthValue() <= CLOSE_SEASON_TO;
+        return now != null && SeasonWindow.isCloseSeason(now.toLocalDate()); // ARG-PLAY-2
     }
 
     /** @return the work under way at the club, or null */

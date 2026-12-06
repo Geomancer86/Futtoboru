@@ -11,7 +11,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
-import com.rndmodgames.futtoboru.engine.report.MatchRatings;
+import com.rndmodgames.futtoboru.engine.report.MatchRatings;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * F-17: what the player page shows besides his attributes, computed headless so it can be tested: the season block
@@ -317,7 +318,7 @@ public final class PlayerDetailData {
 
     /** First day (1 August) of the football season that {@code today} falls in. */
     static LocalDate seasonStart(LocalDate today) {
-        return LocalDate.of(today.getMonthValue() >= 8 ? today.getYear() : today.getYear() - 1, 8, 1);
+        return SeasonWindow.startOf(today, java.time.Month.AUGUST); // ARG-PLAY-2
     }
 
     private static List<Match> playedOldestFirst(Club club, Player player) {
