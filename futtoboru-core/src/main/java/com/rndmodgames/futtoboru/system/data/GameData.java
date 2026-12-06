@@ -255,6 +255,8 @@ public class GameData {
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
         CompetitionsV2Checks.enums(ENUMS);
+        // MGR-01 (D73): the role ladder's rungs, posts, powers and holders (same lists as tools/data/validate.py)
+        Ladder.enums(ENUMS);
     }
 
     /** H-05: the fan-love scale of a squad entry. */
@@ -359,6 +361,20 @@ public class GameData {
                 "leaguelessClubs", "refs?:club",
                 // C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads them yet
                 "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block");
+        // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
+        spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
+                "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("ladder_rung", "id", "enum:ladder_rung!", "rank", "int!", "name", "str!", "powers", "list:ladder_power!",
+                "notes", "str");
+        spec("ladder_power", "power", "enum:ladder_power!", "holder", "enum:power_holder!", "or", "enum:power_holder",
+                "proposer", "enum:power_holder", "notes", "str");
+        spec("ladder_post", "id", "enum:ladder_post!", "name", "str!", "coveredBy", "enum:ladder_post", "notes", "str");
+        spec("ladder_country", "country", "ref:country!", "rungs", "list:ladder_step!", "posts", "list:ladder_step",
+                "labels", "list:ladder_label!", "notes", "str");
+        spec("ladder_step", "of", "str!", "from", "date!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("ladder_label", "of", "str!", "label", "str!", "native", "str", "from", "date", "notes", "str");
         // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
                 "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs", "sources", "strs!",
@@ -787,6 +803,8 @@ public class GameData {
         // C2-01 (D73): data only, nothing reads them yet
         PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
+        // MGR-01 (D73): data only, nothing reads it yet (MGR-02 does, through Ladder.of)
+        PACK_FILES.put("roles/ladder.json", new String[] { "role_ladder", null });
         PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
         PACK_FILES.put("exchange_rates.json", new String[] { "exchange_rate", null });
         PACK_FILES.put("price_index.json", new String[] { "price_index", null });
@@ -2249,6 +2267,10 @@ public class GameData {
 
     /** P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in validate.py). */
     private void checkRules(JsonValue v, String specName, String where) {
+        if (Ladder.SPECS.contains(specName)) {
+            Ladder.check(specName, v, where, report);
+            return;
+        }
         if (CompetitionsV2Checks.SPECS.contains(specName)) {
             CompetitionsV2Checks.check(specName, v, where, report);
             return;
