@@ -1639,3 +1639,5 @@
 - 2026-12-05 · DONE · QOL-INBOX · merged 91d6a1a9 (other clubs' results in a weekly Back numbers digest, Settings > Gameplay toggle default on; own results/draws/mandatory stay letters; MessageManager EOL normalised, 1 real line)
 - 2026-12-05 · CLAIM · DEPTH-TICKETS · WS PM (D69 queue)
 - 2026-12-05 · DONE · QOL-PREVIEW + QOL-DASH · merged 7d045ac8 (follow choices beside venue card, above the fold at 1x/2x/borderless; CompetitionUi.fixtureRow shared + FixtureRowGuardTest) · CLAIM · ARG-PLAY-1 (design + calendar-year season code)
+
+- 2026-12-05 · DONE · CARRY-91 · merged (tests only, carry-on into 1891-92 clean; Carry91RolloverTests tagged slow by PM, 7-9 s). Batch done: S3-TAIL, VOTE-91, RULE-91, SCOT-PRO, SCOT-PRO2, PACK-91, CARRY-91. Next Season 4: 1891-92 research gaps (BOARD), a 1891-92 lever (D61 needs one new thing to do), PLACEHOLDERS regen

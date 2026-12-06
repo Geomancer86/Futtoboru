@@ -13,6 +13,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -56,6 +57,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * goal nets) hold from 1891-92, unless a Living History vote put the kick off (VOTE-91); the League's September 1891
  * levy (RULE-91) charges every member of the carried career's League once.
  */
+@Tag("slow") // 7-9 s, over the 2 s rule (PM at merge)
 class Carry91RolloverTests extends BaseTest {
 
     static final LocalDate LAST_DAY = LocalDate.of(1891, 4, 30);

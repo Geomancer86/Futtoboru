@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| CARRY-91 Season 4: a 1890-91 career carries on into 1891-92 | WORKSTATION | `ws/CARRY-91` | 2026-12-05 |
 | FIX-SOAK-LINFIELD (Windows Soak red #174-178) | WORKSTATION | `ws/FIX-SOAK-LINFIELD` | 2026-12-05 |
 | DEPTH-TICKETS (season tickets + charity cups) | WORKSTATION | `ws/DEPTH-TICKETS` | 2026-12-05 |
 | ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
