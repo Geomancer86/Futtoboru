@@ -299,7 +299,8 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
         _write(core / "text" / "en" / "history.json", core_text)
 
     if generate:
-        _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res, squad_target)
+        _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res, squad_target,
+                  shipped=shipped_fillers(root, season))
         _generate_capacity(core, staging, season, res)
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
     before = season_rules.STRICT_SQUAD_DUPLICATES
@@ -324,10 +325,46 @@ def _pack_squad_target(root: Path, season: str) -> int:
     return gen_fill.MEN_TARGET
 
 
-def _generate(core: Path, season: str, added: set, res: Result, squad_target: int = gen_fill.MEN_TARGET) -> None:
+# the note every squad generator writes: "Generated filler for <club> <season> (" (here, fill_pack_squads) and
+# "Generated man for <club> <season> (" (build_start_pack)
+_FILLER_NOTE = re.compile(r"^Generated (?:filler|man) for (\S+) (\S+) \(")
+_GEN_NUM = re.compile(r"-g(\d+)$")
+
+
+def shipped_fillers(root: Path, season: str) -> dict[str, list[dict]]:
+    """FIX-FILLER-IDS: the generated fillers the shipped packs under `root` (core and season-*) already hold for `season`,
+    by club, in slot order (their order in the shipped squads.json, then people.json order). A re-promotion reuses them,
+    so a filler keeps his id (ids.json stays append-only without churn; a save naming him still finds him)."""
+    recs: dict[str, tuple] = {}  # id -> (record, club)
+    for pp in sorted(root.glob("*/people.json")):
+        for p in _read(pp):
+            m = _FILLER_NOTE.match(str(p.get("notes", ""))) if isinstance(p, dict) and p.get("generated") else None
+            if m and m.group(2) == season:
+                recs.setdefault(p["id"], (p, m.group(1)))
+    out: dict[str, list[dict]] = {}
+    seen: set = set()
+
+    def add(club, pid):
+        if pid in recs and pid not in seen and recs[pid][1] == club:
+            seen.add(pid)
+            out.setdefault(club, []).append(recs[pid][0])
+
+    for sp in sorted(root.glob(f"*/seasons/{season}/squads.json")):
+        for sq in _read(sp):
+            for pid in (sq.get("players") or []) if isinstance(sq, dict) else []:
+                add(sq.get("club"), pid)
+    for pid, (_, club) in recs.items():  # a shipped filler no shipped squad lists keeps his slot, after the listed ones
+        add(club, pid)
+    return out
+
+
+def _generate(core: Path, season: str, added: set, res: Result, squad_target: int = gen_fill.MEN_TARGET,
+              shipped: dict | None = None) -> None:
     """GATE-GEN (D65): label-and-fill the promoted season. A man added by this promotion without an exact birth gets a
     generated one (`generated: true`), a squad man without a rating gets a generated rating, and a squad with fewer than
-    `squad_target` men (pack.json `squadTarget`, default 11) is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten."""
+    `squad_target` men (pack.json `squadTarget`, default 11) is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten.
+    FIX-FILLER-IDS: the top-up first reuses the club's shipped fillers for the season (`shipped`, from shipped_fillers)
+    slot by slot, so their ids never change; only slots beyond them get new ids (`-g<n>`, n above every -g number taken)."""
     people = _read(core / "people.json")
     by_id = {p["id"]: p for p in people}
     sq_path = core / "seasons" / season / "squads.json"
@@ -336,6 +373,13 @@ def _generate(core: Path, season: str, added: set, res: Result, squad_target: in
     squads = _read(sq_path)
     clubs = {c["id"]: c for c in _read(core / "clubs.json")}
     taken = set(by_id)
+    ids_path = core / "ids.json"
+    if ids_path.exists():  # a numbered or retired id is never minted again
+        reg = _read(ids_path)
+        taken |= set((reg.get("ids") or {}).get("person") or {}) | set((reg.get("retired") or {}).get("person") or [])
+    shipped = shipped or {}
+    taken |= {p["id"] for men in shipped.values() for p in men}
+    next_g = 1 + max((int(m.group(1)) for m in map(_GEN_NUM.search, taken) if m), default=0)
     for sq in squads:
         # men counted toward the 11: those not already generated, taken BEFORE a generated birth marks a real man
         sourced = [pid for pid in sq.get("players") or [] if not (by_id.get(pid) or {}).get("generated")]
@@ -354,11 +398,21 @@ def _generate(core: Path, season: str, added: set, res: Result, squad_target: in
             firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
         except SystemExit:
             need = 0
+        reuse = [p for p in shipped.get(sq.get("club"), []) if p["id"] not in (sq.get("players") or [])][:need]
+        for p in reuse:  # FIX-FILLER-IDS: the shipped filler of this slot keeps his id and record
+            if p["id"] not in by_id:
+                rec = json.loads(json.dumps(p))
+                people.append(rec)
+                by_id[rec["id"]] = rec
+            sq.setdefault("players", []).append(p["id"])
+            res.generated["men"] += 1
+        need -= len(reuse)
         rng = random.Random(f"gen_topup|{sq.get('club')}|{season}")
         for _ in range(need):
             while True:
                 first, last = rng.choice(firsts), rng.choice(lasts)
-                pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-g{len(taken)}"
+                pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-g{next_g}"
+                next_g += 1
                 if pid not in taken:
                     break
             taken.add(pid)
