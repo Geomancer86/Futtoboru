@@ -1,0 +1,145 @@
+[
+  {
+    "league": "liga-rosarina-de-futbol",
+    "season": 1965,
+    "champion": null,
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Rosarina_de_F%C3%BAtbol",
+    "note": "not printed or sources disagree (see competition notes)"
+  },
+  {
+    "league": "liga-rosarina-de-futbol",
+    "season": 1966,
+    "champion": null,
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Rosarina_de_F%C3%BAtbol",
+    "note": "not printed or sources disagree (see competition notes)"
+  },
+  {
+    "league": "liga-cordobesa-de-futbol",
+    "season": 1965,
+    "champion": "Club Atlético Racing",
+    "clubId": "racing-cordoba-1965",
+    "source": "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-cordobesa-de-futbol",
+    "season": 1966,
+    "champion": "Instituto Atlético Central Córdoba",
+    "clubId": "instituto-atletico-central-cordoba",
+    "source": "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+  },
+  {
+    "league": "federacion-tucumana-de-futbol",
+    "season": 1965,
+    "champion": "Sportivo Guzmán",
+    "clubId": "sportivo-guzman-1965",
+    "source": "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+  },
+  {
+    "league": "federacion-tucumana-de-futbol",
+    "season": 1966,
+    "champion": null,
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol",
+    "note": "not printed or sources disagree (see competition notes)"
+  },
+  {
+    "league": "liga-mendocina-de-futbol",
+    "season": 1965,
+    "champion": "Independiente Rivadavia",
+    "clubId": "club-sportivo-independiente-rivadavia",
+    "source": "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-mendocina-de-futbol",
+    "season": 1966,
+    "champion": "San Martín",
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-santafesina-de-futbol",
+    "season": 1965,
+    "champion": "Unión (Reserva)",
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-santafesina-de-futbol",
+    "season": 1966,
+    "champion": "Unión (Reserva)",
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-paranaense-de-futbol",
+    "season": 1965,
+    "champion": "Patronato",
+    "clubId": "club-atletico-patronato",
+    "source": "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-paranaense-de-futbol",
+    "season": 1966,
+    "champion": "Sportivo Urquiza",
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-marplatense-de-futbol",
+    "season": 1965,
+    "champion": "San Lorenzo",
+    "clubId": "san-lorenzo-mar-del-plata-1965",
+    "source": "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-marplatense-de-futbol",
+    "season": 1966,
+    "champion": "San Lorenzo",
+    "clubId": "san-lorenzo-mar-del-plata-1965",
+    "source": "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-del-sur-bahia-blanca",
+    "season": 1965,
+    "champion": "Olimpo",
+    "clubId": "club-atletico-olimpo",
+    "source": "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+  },
+  {
+    "league": "liga-del-sur-bahia-blanca",
+    "season": 1966,
+    "champion": "Olimpo",
+    "clubId": "club-atletico-olimpo",
+    "source": "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+  },
+  {
+    "league": "liga-salteña-de-futbol",
+    "season": 1965,
+    "champion": "Central Norte",
+    "clubId": "club-atletico-central-norte-salta",
+    "source": "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-salteña-de-futbol",
+    "season": 1966,
+    "champion": "Central Norte",
+    "clubId": "club-atletico-central-norte-salta",
+    "source": "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-santiaguena-de-futbol",
+    "season": 1965,
+    "champion": "Club Atlético Central Córdoba (Torneo de Honor and Torneo Anual)",
+    "clubId": "club-atletico-central-cordoba-santiago-del-estero",
+    "source": "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+  },
+  {
+    "league": "liga-santiaguena-de-futbol",
+    "season": 1966,
+    "champion": "Club Atlético Mitre (Torneo de Honor and Torneo Anual); Club Atlético Güemes also listed (Torneo Anual)",
+    "clubId": null,
+    "source": "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+  }
+]
