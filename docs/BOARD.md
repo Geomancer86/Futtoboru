@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
+| PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | MGR-11 (D73): cross-country manager moves | WORKSTATION | `ws/MGR-11` | 2026-12-06 |
 | C2-16 (D73, COMPETITIONS_V2): depth + digest per league | WORKSTATION | `ws/C2-16` | 2026-12-06 |
 | C2-13 (D73, COMPETITIONS_V2): qualification graph | WORKSTATION | `ws/C2-13` | 2026-12-06 |
