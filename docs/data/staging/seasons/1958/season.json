@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -88,6 +89,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1958, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile58.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -192,6 +218,31 @@
         "http://www.rsssfbrasil.com/tablessz/sp1958.htm"
       ],
       "notes": "R-877: 20 clubs, 380 rows (1958-05-25 to 1958-12-20); santos-futebol-clube champions. 20 clubs, one double round (380 rows); Ypiranga relegated. Comercial is read as the Ribeirao Preto club and America-SP as the Sao Jose do Rio Preto club (pt Wikipedia 1958 participants links); Nacional-SP is Nacional Atletico Clube (Sao Paulo) per the same page."
+    },
+    {
+      "id": "chilean-primera-division-1958",
+      "competition": "chilean-primera-division",
+      "name": "1958 Primera Division (Chile)",
+      "participants": [
+        "santiago-wanderers",
+        "colo-colo",
+        "deportes-la-serena",
+        "palestino",
+        "universidad-de-chile",
+        "universidad-catolica",
+        "club-deportivo-ferrobadminton",
+        "everton-vina-del-mar",
+        "cd-ohiggins",
+        "union-espanola",
+        "audax-italiano",
+        "green-cross-santiago",
+        "rangers-talca",
+        "magallanes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile58.html"
+      ],
+      "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; santiago-wanderers champions on 34 points (Colo Colo and La Serena 33); Green Cross relegated on the 1956-58 average; Ferrobadminton not relegated (the page's rule: it competed in the first championship, 1933). La Serena = existing deportes-la-serena."
     }
   ]
 }

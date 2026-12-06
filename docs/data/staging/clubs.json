@@ -85474,5 +85474,41 @@
       "https://www.rsssf.org/tablesp/parahist.html"
     ],
     "notes": "R-880: printed \"General Genes\" in the 1953 Paraguayan Primera Division (last on 11 points, printed \"Relegated\"). City, founding date and ground not printed. Not merged with other General clubs on name alone."
+  },
+  {
+    "id": "nacional-atletico-clube-sao-paulo",
+    "name": "Nacional",
+    "fullName": "Nacional Atlético Clube (São Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1959.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1959"
+    ],
+    "notes": "R-882: printed \"Nacional\" (Nacional-SP) in the 1959 Campeonato Paulista (19th, relegated); the pt Wikipedia 1959 participants link it to Nacional Atlético Clube (São Paulo). Founding date and ground not printed. Not merged with any other Nacional on name alone."
+  },
+  {
+    "id": "corinthians-presidente-prudente",
+    "name": "Corinthians (PP)",
+    "fullName": "Esporte Clube Corinthians (Presidente Prudente)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1960.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1960"
+    ],
+    "notes": "R-882: printed \"Corinthians (PP)\" in the 1960 Campeonato Paulista (17th, relegated after the Rebolo play-off); the pt Wikipedia 1960 participants list \"Corinthians de Presidente Prudente\" (Presidente Prudente) linked to Esporte Clube Corinthians. Founding date and ground not printed. Not merged with sport-club-corinthians-paulista or corinthians-sbc-sao-paulo."
+  },
+  {
+    "id": "san-luis-quillota",
+    "name": "San Luis",
+    "fullName": "San Luis (Quillota)",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile56.html",
+      "https://www.rsssf.org/tablesc/chile57.html"
+    ],
+    "notes": "R-882: printed \"San Luis\" with location Quillota in the Chilean Primera Division 1956 (12th) and 1957 (14th, 13 points deducted for an ineligible player, relegated). Founding date and ground not printed."
   }
 ]

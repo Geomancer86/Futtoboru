@@ -17,3 +17,8 @@ Source: RSSSF chile56, chile57, chile58. No dates printed; each row's note carri
 
 ## Left over (time limit)
 Chile 1959, 1960; Peru 1956 to 1960.
+
+## Fold (R-882, 2026-12-06)
+- `incoming/R-882/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

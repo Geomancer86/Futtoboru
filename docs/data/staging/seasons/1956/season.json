@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -88,6 +89,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1956, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile56.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile56.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile56.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1956, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -190,6 +216,31 @@
         "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
       ],
       "notes": "R-877: 18 clubs, 300 rows (1956-01-03 to 1956-12-30); santos-futebol-clube champions. Format: Torneio de Classificacao (18 clubs, one round), Serie Azul (top 10, two rounds) and Serie Branca (other 8, two rounds); the printed classification counts all three plus the 3 Jan 1957 Santos 4-2 Sao Paulo title play-off (it is in the results file, not the playoff file). Ferroviaria is read as Associacao Ferroviaria de Esportes (Araraquara) from its club record, not from this page. Santos champions."
+    },
+    {
+      "id": "chilean-primera-division-1956",
+      "competition": "chilean-primera-division",
+      "name": "1956 Primera Division (Chile)",
+      "participants": [
+        "colo-colo",
+        "santiago-wanderers",
+        "rangers-talca",
+        "union-espanola",
+        "magallanes",
+        "everton-vina-del-mar",
+        "audax-italiano",
+        "cd-ohiggins",
+        "palestino",
+        "green-cross-santiago",
+        "universidad-de-chile",
+        "san-luis-quillota",
+        "club-deportivo-ferrobadminton",
+        "santiago-morning"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile56.html"
+      ],
+      "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; colo-colo champions; Santiago Morning marked relegated by the page, which also prints that no team was relegated as the league was extended (1957). New club san-luis-quillota."
     }
   ]
 }

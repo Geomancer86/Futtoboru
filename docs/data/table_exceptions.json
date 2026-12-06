@@ -4718,5 +4718,17 @@
     "sources": [
       "https://www.rsssf.org/tablesp/parahist.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1957",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "san-luis-quillota"
+    ],
+    "reason": "The printed final table gives San Luis 17 points for 12 W 6 D 8 L in 26 games (30 points by the 2-1-0 rule); the page prints [-13] and says San Luis lost 13 points for an ineligible player (J.J. Negri) and was relegated instead of Universidad Catolica, whose relegation by the three-club relegation group is said to be revoked. Rows kept as played, table kept as printed with the word deducted in the row note.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile57.html"
+    ]
   }
 ]

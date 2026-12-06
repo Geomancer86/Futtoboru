@@ -160,6 +160,35 @@
         "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
       ],
       "notes": "R-877: 12 clubs, 132 rows (1960-07-24 to 1960-12-18); america-football-club-rio champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1960",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1960 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "esporte-clube-noroeste",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "sao-paulo-futebol-clube",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "xv-de-novembro-piracicaba",
+        "comercial-futebol-clube-ribeirao-preto",
+        "ec-taubate",
+        "jabaquara-atletico-clube-santos",
+        "portuguesa-santista-santos",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "corinthians-presidente-prudente",
+        "ponte-preta-campinas"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1960.htm"
+      ],
+      "notes": "R-882: 18 clubs, 306 rows (1960-06-11 to 1960-12-18); santos-futebol-clube champions; Ponte Preta, America and Corinthians (PP) relegated; table equals the rows for all 18 clubs. pt Wikipedia (same table, organiser FPF) says America, Juventus and Corinthians (PP) then played a Rebolo mini-tournament for the last two relegation places (Juventus stayed up); RSSSF prints no such matches, so they are not staged. New club corinthians-presidente-prudente."
     }
   ]
 }

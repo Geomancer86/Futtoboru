@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -88,6 +89,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1957, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile57.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -192,6 +218,31 @@
         "http://www.rsssfbrasil.com/tablessz/sp1957.htm"
       ],
       "notes": "R-877: 20 clubs, 371 rows (1957-01-05 to 1957-12-29); sao-paulo-futebol-clube champions. Format: classification phase (20 clubs, one round, 190 rows); a 6 Oct 1957 Botafogo-SP 4-1 Noroeste tie-break (counted in the printed final tables, so in the results file); Serie Azul (10 clubs, two rounds, 90 rows) and Serie Branca (10 clubs, two rounds, 90 rows). The league table is the printed final Azul and Branca tables, cumulative over classification phase plus series, in the order printed (the Azul order follows the series: Sao Paulo champions although Corinthians has more cumulative points); pt Wikipedia gives series-only tables. Linense relegated. Botafogo-SP is read as the existing Ribeirao Preto club from the pt Wikipedia 1957 participants list."
+    },
+    {
+      "id": "chilean-primera-division-1957",
+      "competition": "chilean-primera-division",
+      "name": "1957 Primera Division (Chile)",
+      "participants": [
+        "audax-italiano",
+        "universidad-de-chile",
+        "palestino",
+        "santiago-wanderers",
+        "union-espanola",
+        "rangers-talca",
+        "everton-vina-del-mar",
+        "colo-colo",
+        "magallanes",
+        "green-cross-santiago",
+        "club-deportivo-ferrobadminton",
+        "cd-ohiggins",
+        "universidad-catolica",
+        "san-luis-quillota"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile57.html"
+      ],
+      "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; audax-italiano champions; San Luis lost 13 points (ineligible player) and was relegated instead of Universidad Catolica; the three relegation-group matches (Univ. Catolica, Ferrobadminton, O'Higgins) are in the _playoff file; exception filed for San Luis points."
     }
   ]
 }
