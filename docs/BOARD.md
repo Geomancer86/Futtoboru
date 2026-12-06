@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| MGR-11 (D73): cross-country manager moves | WORKSTATION | `ws/MGR-11` | 2026-12-06 |
 | C2-16 (D73, COMPETITIONS_V2): depth + digest per league | WORKSTATION | `ws/C2-16` | 2026-12-06 |
-| FIX-TRAIN960 (D31): Training page week-plan and regime rows ~887 px in a 650 px panel at 960x540 | WORKSTATION | `ws/FIX-TRAIN960` | 2026-12-06 |
 | C2-13 (D73, COMPETITIONS_V2): qualification graph | WORKSTATION | `ws/C2-13` | 2026-12-06 |
 | C2-17 (D73, COMPETITIONS_V2): table zones from links | WORKSTATION | `ws/C2-17` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
