@@ -1,0 +1,13 @@
+# C2-16 test league (digest-two of foreign-test/depth.json): one real season, 1901, of three clubs; a digest 1901-03, quick from 1904, a digest again in 1906
+n,two-a,Two Alpha
+n,two-b,Two Beta
+n,two-c,Two Gamma
+m,1901,1901-05-05,two-a,two-b,2,0
+m,1901,1901-05-12,two-b,two-c,1,1
+m,1901,1901-05-19,two-c,two-a,0,1
+m,1901,1901-05-26,two-b,two-a,1,3
+m,1901,1901-06-02,two-c,two-b,2,2
+m,1901,1901-06-09,two-a,two-c,4,1
+t,1901,1,two-a,4,4,0,0,10,2,8
+t,1901,2,two-c,4,0,2,2,4,8,2
+t,1901,3,two-b,4,0,2,2,4,8,2

@@ -251,6 +251,12 @@ public class GameData {
             details.add(d.id());
         }
         ENUMS.put("league_detail", details);
+        // C2-16 (D73, COMPETITIONS_V2 §3): a league's simulation depth per season (LeagueDepth)
+        TreeSet<String> depths = new TreeSet<>();
+        for (com.rndmodgames.futtoboru.engine.foreign.LeagueDepth d : com.rndmodgames.futtoboru.engine.foreign.LeagueDepth.values()) {
+            depths.add(d.id());
+        }
+        ENUMS.put("league_depth", depths);
         ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
@@ -364,7 +370,11 @@ public class GameData {
                 // C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
                 "ties", "list:tie_block",
                 // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
-                "structure", "list:cup_structure");
+                "structure", "list:cup_structure",
+                // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
+                "depth", "list:depth_block");
+        spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
         spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
                 "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",

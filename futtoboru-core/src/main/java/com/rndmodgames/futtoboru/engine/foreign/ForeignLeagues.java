@@ -174,7 +174,8 @@ public final class ForeignLeagues {
     /**
      * @return true when this game shows {@code league} as background: its first year has come, the game has no
      *         league of that id of its own (a career in that country plays it for real) and its league detail
-     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names
+     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names; C2-16: and its
+     *         dated depth ({@link LeagueDepth}) for the season on the game's date is {@code digest}
      */
     public static boolean runs(SaveGame game, String league) {
         if (game == null || game.getGameDate() == null || game.getGameDate().getYear() < entry(league).firstYear()) {
@@ -188,7 +189,14 @@ public final class ForeignLeagues {
                 return false;
             }
         }
-        return true;
+        return LeagueDepth.of(league, seasonOn(league, game.getGameDate().toLocalDate())) == LeagueDepth.DIGEST;
+    }
+
+    /** C2-16: @return the start year of the season of {@code league} on {@code date} (an AM/SJ league before its opening: the year before) */
+    public static int seasonOn(String league, LocalDate date) {
+        ForeignLeagueManifest.Entry e = entry(league);
+        int y = date.getYear();
+        return e.spansYears() && date.isBefore(e.rules().opening(y)) ? y - 1 : y;
     }
 
     /** @return the ids of the manifest's leagues this game shows as background, in manifest order */

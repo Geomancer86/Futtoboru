@@ -32,6 +32,8 @@ import com.rndmodgames.futtoboru.system.newgame.Detail;
  * W65-09 (D73): an entry may carry {@code relegation: {mode: swap, count, pool}} ({@link Relegation}): at the end of
  * each season that leads into a generated one, its bottom {@code count} leave and as many seeded picks from the named
  * pool come in. Absent (or {@code closed}) = closed membership, the rule before W65-09.
+ * <p>
+ * C2-16 (D73): an entry may carry dated {@code depth} blocks ({@link LeagueDepth}); absent = a digest every season.
  */
 public final class ForeignLeagueManifest {
 
@@ -64,9 +66,16 @@ public final class ForeignLeagueManifest {
      * @param textKey   the language key of its name
      * @param rules     W65-08: the rules of its generated seasons
      * @param relegation W65-09: who leaves and who comes in between generated seasons (closed when absent)
+     * @param depth     C2-16: the dated depth blocks (empty = a digest every season)
      */
     public record Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
-            String textKey, Rules rules, Relegation relegation) {
+            String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth) {
+
+        /** an entry with no depth blocks (a digest every season) */
+        public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
+                String textKey, Rules rules, Relegation relegation) {
+            this(id, country, resource, calendar, firstYear, detail, textKey, rules, relegation, List.of());
+        }
 
         /** an entry with closed membership */
         public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
@@ -213,7 +222,7 @@ public final class ForeignLeagueManifest {
                 }
                 out.add(new Entry(r.getString("id"), country, r.getString("resource"), calendar, r.getInt("firstYear"),
                         detail, r.getString("textKey", "foreign_" + country + "_name"), rules(r, calendar, resource),
-                        relegation(r, resource)));
+                        relegation(r, resource), LeagueDepth.blocks(r.get("depth"), resource)));
             }
         } catch (IOException | RuntimeException e) {
             Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "cannot read " + resource + ": " + e);

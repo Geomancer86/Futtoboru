@@ -319,3 +319,42 @@ def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
     assert "structure[1].stages[0]: a `groups` stage needs `qualify`" in out
     assert "structure[2].stages[0].then" in out
     assert "structure[3].stages[0].rounds" in out
+
+
+def test_depth_blocks_validate_and_malformed_ones_are_rejected(pack):
+    """C2-16 (COMPETITIONS_V2 §3): a league's dated simulation depth (full, quick, digest) on a competition record."""
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["depth"] = [{"from": "1888-89", "depth": "full", "confidence": "placeholder"}]
+    write(pack, cup=cup)
+    assert errors(pack) == ""
+    cup["depth"] = [{"from": "1888-89", "depth": "digest"}, {"from": "1890-91", "until": "1889-90", "depth": "deep"}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "depth[0]" not in out
+    assert "depth[1].until" in out and "is before `1890-91`" in out
+    assert "depth[1].depth" in out
+
+
+def test_foreign_manifest_depth_is_checked(tmp_path):
+    """C2-16: the same dated depth blocks on a foreign/leagues.json entry."""
+    import types
+    path = tmp_path / "foreign" / "leagues.json"
+    path.parent.mkdir()
+    entry = {"id": "x-league", "country": "uruguay", "resource": "foreign/x.csv", "firstYear": 1900,
+             "depth": [{"from": "1900", "depth": "digest"}, {"from": "1910", "depth": "sideways"},
+                       {"from": "1920", "depth": "quick", "mode": "x"}]}
+    path.write_text(json.dumps([entry]), encoding="utf-8")
+    rep = validate.Report()
+    validate.check_foreign_manifest(path, types.SimpleNamespace(ids={}), rep)
+    out = "\n".join(rep.errors)
+    assert "depth[0]" not in out
+    assert "depth[1]" in out and "needs `from`" in out
+    assert "depth[2]" in out and "unknown fields ['mode']" in out
+    assert "unknown field `depth`" not in out
+
+
+def test_shipped_foreign_manifest_keeps_argentina_a_digest():
+    """C2-16: Argentina's manifest entry is a digest from 1893 (the ForeignLeaguesTests pins do not move)."""
+    entries = json.loads((ROOT.parent / "foreign" / "leagues.json").read_text(encoding="utf-8"))
+    arg = next(e for e in entries if e["id"] == "argentine-primera-division")
+    assert [b["depth"] for b in arg["depth"]] == ["digest"]
