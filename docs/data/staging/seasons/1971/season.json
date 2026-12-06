@@ -8,7 +8,8 @@
     "http://www.rsssfbrasil.com/tablessz/sp1971.htm"
   ],
   "countries": [
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -32,6 +33,31 @@
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1971.htm",
           "http://www.rsssfbrasil.com/tablessz/sp1971.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1971, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile71.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile71.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile71.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -86,6 +112,35 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1971"
       ],
       "notes": "R-904: 12 clubs, 132 rows (27 Feb to 27 Jun 1971), double round robin of 22 each; the Preliminary Qualifying Competition (11 clubs, no matches printed) is not staged. Sao Paulo champions; no relegation. Table equals the rows for all 12 and pt Wikipedia. Paulista is printed Paulista (JUN): staged as the new id paulista-jun-1971 (not merged on the name)."
+    },
+    {
+      "id": "chilean-primera-division-1971",
+      "competition": "chilean-primera-division",
+      "name": "1971 Chilean Primera Division",
+      "participants": [
+        "union-san-felipe",
+        "universidad-de-chile",
+        "union-espanola",
+        "colo-colo",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-wanderers",
+        "deportes-la-serena",
+        "rangers-talca",
+        "cd-antofagasta",
+        "cd-ohiggins",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "magallanes",
+        "green-cross-temuco",
+        "everton-vina-del-mar",
+        "club-de-deportes-lota-schwager",
+        "audax-italiano"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile71.html"
+      ],
+      "notes": "R-903. Campeonato Oficial of 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points (the page prints none). Union San Felipe champions (46); Lota Schwager and Audax Italiano level on 26, Lota won the relegation play-off 2-1 (playoff file, no date printed); Audax Italiano relegated, Naval (Second Division champions) promoted. Table equals the rows for all 18 clubs. The Second Division (Apertura and Campeonato Oficial) on the page is not staged."
     }
   ]
 }

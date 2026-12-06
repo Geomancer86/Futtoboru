@@ -26,3 +26,10 @@ Page deviation: the brief names `mex70.html`; that page is the Torneo Mexico 70 
 - Created minimal: `seasons/1968-69`, `1969-70` (countries mexico, edition in each); `seasons/1971`, `1972` (shape of 1970, Chile calendar only, edition in each). Existing `squads.json` untouched.
 - `clubs.json`: 2 new (`cd-laguna-torreon`, `cd-torreon-mexico`).
 - `table_exceptions_R-903.json`: 3 entries, all kind conflict.
+
+## Fold (R-903, 2026-12-06)
+- `incoming/R-903/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968-69/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969-70/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

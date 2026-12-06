@@ -851,6 +851,8 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-900 | Colombia, Ecuador, Bolivia, Venezuela 1966-1970 | merged (research, part) | Colombia 1966 (page lists 350 of 364 matches; all-club exception), Ecuador national 1966 (octagonal equal; zonal in _playoff; edition lists all 16, table the 8 finalists), Bolivia + Venezuela 1966-70 champions; Colombia 1967-70 + Ecuador 1967-70 -> R-902 |
 | R-901 | Uruguay + Paraguay 1966-1970 | merged (research, part) | Uruguay 1966-70 (es Wikipedia; 1967 Fenix-Nacional and 1969 Cerro page-own conflicts; 1969-70 later phases in _playoff), Paraguay 1966-67 (equal); Paraguay 1968-70: no free source prints a table or full results |
 | R-902 | Colombia + Ecuador 1967-1970 | merged (research, part) | Colombia 1967 (364/364 equal), 1968 (sum of Apertura+Finalizacion tables; one unprinted match; finals in _playoff), 1969-70 tables only (grids without fechas not staged); Ecuador national 1967-70 (1968 grid rows; 1967/69/70 tables only; 4 page-own exceptions); Guayaquil 1967-70 unchecked |
-| R-903 | Mexico 1968-69..1969-70, Chile 1971-1972 | running | `ws/R-R-903` 2026-12-06 |
+| R-903 | Mexico 1968-69..1969-70, Chile 1971-1972 | merged (research) | Mexico 1968-69 (equal; relegation play-off) + 1969-70 (mex6970; UNAM -4 deducted + 3 awards; one-goal page-own exceptions), Chile 1971 (equal) + 1972 (one doubly-printed line unstaged) |
 | R-904 | Rio + Sao Paulo 1971-1972 (state leagues; national Brasileiro only as a new competition) | merged (research) | Rio 1971-72 + Sao Paulo 1971-72 (all 48 club-seasons equal; pt Wikipedia tables equal; Rio 1971 awards + double forfeit); gate: "not counted" rows are void |
-| R-905 | Peru + Uruguay 1971-1972 | not started (G: drive full, worktree creation failed; 48 finished lane worktrees removed) | relaunch |
+| R-905 | Peru + Uruguay 1971-1972 | running (relaunched after the disk cleanup) | `ws/R-R-905` 2026-12-06 |
+| R-906 | Colombia + Ecuador 1971-1972, Mexico 1970-71..1971-72 | running | `ws/R-R-906` 2026-12-06 |
+| R-907 | Chile 1973-1974, Rio + Sao Paulo 1973 | running | `ws/R-R-907` 2026-12-06 |

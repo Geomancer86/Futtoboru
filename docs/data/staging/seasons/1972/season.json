@@ -8,7 +8,8 @@
     "http://www.rsssfbrasil.com/tablessz/sp1972.htm"
   ],
   "countries": [
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "countryCalendars": [
     {
@@ -32,6 +33,31 @@
         "sources": [
           "http://www.rsssfbrasil.com/tablesr/rj1972.htm",
           "http://www.rsssfbrasil.com/tablessz/sp1972.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1972, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile72.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile72.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile72.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -86,6 +112,35 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1972"
       ],
       "notes": "R-904: 12 clubs, 132 rows (4 Mar to 7 Sep 1972), double round robin of 22 each; the 12-club Preliminary Qualifying Competition (no matches printed) is not staged. Palmeiras champions (title game 0-0 on 3 Sep v Sao Paulo, one of the league rows); no relegation. Table equals the rows for all 12 and pt Wikipedia (second turno standings)."
+    },
+    {
+      "id": "chilean-primera-division-1972",
+      "competition": "chilean-primera-division",
+      "name": "1972 Chilean Primera Division",
+      "participants": [
+        "union-san-felipe",
+        "universidad-de-chile",
+        "union-espanola",
+        "colo-colo",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-wanderers",
+        "deportes-la-serena",
+        "rangers-talca",
+        "cd-antofagasta",
+        "cd-ohiggins",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "magallanes",
+        "green-cross-temuco",
+        "everton-vina-del-mar",
+        "club-de-deportes-lota-schwager",
+        "deportes-naval"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile72.html"
+      ],
+      "notes": "R-903. 18 clubs, 34 rounds, 305 matches staged, 2-1-0 points, no bonus points (the page prints none). Colo Colo champions (52); Everton relegated, Palestino promoted. The round 17 line printed \"Universidad Catolica 2-0 Union San Felipe\" repeats the round 25 pair (1-1) and is not staged; no first-half Union Espanola v Union San Felipe line is printed, so the table differs from the rows for those two clubs (exception). Table equals the rows for the other 16."
     }
   ]
 }

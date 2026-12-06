@@ -1701,3 +1701,4 @@
 - 2026-12-06 · MERGE (research) · R-890 (SP 1963-65, Mexico to 1961-62), R-891 (Ecuador 1956-60 + national championship), R-892 (Colombia/BOL/VEN 1961-65), R-894 (Mexico to 1964-65). CLAIM R-895, R-896.
 - 2026-12-06 · MERGE (research) · R-893 (Ecuador 1961-65, Paraguay 1961-62), R-895 (Chile 1966-70, Peru 1966), R-896 (Rio 1966-70, SP 1966-67), R-897 (Paraguay 1963-65, Mexico to 1966-67). CLAIM R-898..R-900.
 - 2026-12-06 · MERGE (research) · R-898 (Peru 1967-70), R-899 (SP 1968-70, Mexico 1967-68), R-900 (Col/Ecu 1966, BOL/VEN 1966-70), R-901 (Uruguay 1966-70, Paraguay 1966-67). Argentina held at 1965 (1967+ two championships a year vs one-league foreign file). CLAIM R-902..R-904.
+- 2026-12-06 · MERGE (research) · R-902 (Col/Ecu 1967-70), R-903 (Mexico to 1969-70, Chile 1971-72), R-904 (Rio/SP 1971-72). G: drive hit 0.6 GB free; removed 48 finished lane worktrees (now ~27 GB free; ~320 worktrees of other sessions untouched). CLAIM R-905..R-907.

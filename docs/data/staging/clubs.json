@@ -86059,5 +86059,27 @@
       "http://www.rsssfbrasil.com/tablessz/sp1971.htm"
     ],
     "notes": "R-904: printed \"Paulista (JUN)\" in the 1971 Campeonato Paulista (11th of 12, 11 points); the page does not spell out the city. Not merged with paulista-futebol-clube-1969, paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone (pt Wikipedia places the 1971 Paulista in Jundiai through a match summary); no founding date or ground printed. Candidate for a later duplicate review."
+  },
+  {
+    "id": "cd-laguna-torreon",
+    "name": "Laguna",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex69.html",
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ],
+    "notes": "R-903: printed \"Laguna\" in the Liga Mayor 1968-69 and 1969-70 (R-899 lists it as promoted in 1967-68; last place in 1969-70). City not printed on the pages (Laguna region, Torreon area). Not merged with santos-laguna (founded 1983) or with Torreon on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "cd-torreon-mexico",
+    "name": "Torreon",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex69.html",
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ],
+    "notes": "R-903: printed \"Torreon\"; RSSSF mex69 prints \"Promoted: Torreon\" after 1968-69 and the club played 1969-70 (15th). A separate club from Laguna, printed in the same 1969-70 table. No founding date or ground printed; not merged with any other record on the name alone."
   }
 ]
