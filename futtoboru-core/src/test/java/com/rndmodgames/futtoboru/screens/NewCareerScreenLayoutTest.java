@@ -242,7 +242,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
             for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
                 ids.add(o.season().getDataId());
             }
-            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893"), ids); // PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93
+            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893", "1891"), ids); // PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
                 screen.buildStepNow(0, false);
@@ -250,7 +250,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(9, grid.getChildren().size, where + ": a card per start season"); // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93
+                assertEquals(10, grid.getChildren().size, where + ": a card per start season"); // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
             }
             screen.pickSeasonAt(1);
             assertEquals("1889-90", screen.choices().season().getDataId());

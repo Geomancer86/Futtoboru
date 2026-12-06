@@ -1,0 +1,32 @@
+[
+  {
+    "id": "estacion-sola-barracas",
+    "name": "Barracas (behind Estacion Sola)",
+    "description": "Old Caledonians' field in Barracas behind the Estacion Sola goods station of the Ferrocarril Sud, between Luzuriaga, Araoz de Lamadrid, Santa Elena and Olavarria streets.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Opening year not sourced. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3500
+  },
+  {
+    "id": "highfield-belgrano",
+    "name": "Highfield",
+    "description": "Belgrano F.C.'s field, also called Prado General Belgrano, on the block bounded by Cabildo, Olleros, 11 de Septiembre and Gorostiaga streets (Belgrano).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Opening year not sourced. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3500
+  },
+  {
+    "id": "montes-de-oca-barracas",
+    "name": "Montes de Oca 1336",
+    "description": "St. Andrew's ground in Barracas, Buenos Aires, Avenida Montes de Oca 1336.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club"
+    ],
+    "notes": "Opening year not sourced. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 4500
+  }
+]

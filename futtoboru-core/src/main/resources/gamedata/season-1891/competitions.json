@@ -1,0 +1,15 @@
+[
+  {
+    "id": "argentine-first-league",
+    "name": "Argentine Association Football League",
+    "longName": "The championship of the first Argentine Association Football League (1891)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league-1891",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season."
+  }
+]

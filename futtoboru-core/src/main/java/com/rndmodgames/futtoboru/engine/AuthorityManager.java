@@ -2350,6 +2350,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                         || movesPending(league) || foundingDue(league)) { // LG-1892f, FIX-DIV3, FOUND-DIV3
                     continue;
                 }
+                if (dissolvedBy(league, currentDate)) { // ARG-PLAY-7: its body is gone, the league lapses
+                    lapseDissolved(league, currentDate);
+                    continue;
+                }
                 if (needsNextSeasonGeneration(league, currentDate)) {
                     generateNextSeason(league, currentDate);
                 }
@@ -2379,11 +2383,49 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         if (!league.isLapsed() && !reElection.isPending(league) && !movesPending(league) // LG-1892f, FIX-DIV3
                 && !foundingDue(league) // FOUND-DIV3
+                && !dissolvedBy(league, currentDate) // ARG-PLAY-7: checkNewSeasonGeneration lapses it
                 && needsNextSeasonGeneration(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }
     }
+
+    /**
+     * ARG-PLAY-7: true when the league's body (its competition's {@code authority}) was dissolved on or before
+     * {@code day}: the 1891 Argentine league, whose association lapsed after its one season (dissolved 1892). Only
+     * asked between seasons (never while one is being played), so a season under way is always finished.
+     */
+    private static boolean dissolvedBy(League league, LocalDateTime day) {
+        if (league == null || day == null || league.getDataId() == null || DatabaseLoader.getInstance() == null) {
+            return false;
+        }
+        java.time.LocalDate gone = DatabaseLoader.getInstance().getCompetitionDissolved(league.getDataId());
+        return gone != null && !day.toLocalDate().isBefore(gone) && !isSeasonRunning(league);
+    }
+
+    /**
+     * ARG-PLAY-7: the league lapses (its clubs stay in the world outside any league: friendlies, tours, and a league
+     * the data founds later) and the inbox says why the year has no championship.
+     */
+    private void lapseDissolved(League league, LocalDateTime day) {
+        com.rndmodgames.futtoboru.engine.season.SecondDivision.lapse(currentGame, league, day.getYear());
+        if (game == null || game.getGameEngine() == null || game.getGameEngine().getMessageManager() == null) {
+            return;
+        }
+        Message msg = new Message();
+        msg.setCategory(MessageCategory.AUTHORITY);
+        msg.setMessageType(MSG_LEAGUE_DISSOLVED);
+        msg.setPriority(MessagePriority.NORMAL);
+        msg.setTitle(LanguageModLoader.format("league_dissolved_title", league.getName()));
+        msg.setPlainTextMessage(LanguageModLoader.format("league_dissolved_text", league.getName(),
+                String.valueOf(day.getYear())));
+        msg.setIsRead(false);
+        msg.setIsDeleted(false);
+        game.getGameEngine().getMessageManager().deliverMessage(msg);
+    }
+
+    /** ARG-PLAY-7: the letter that a league lapsed with its dissolved body */
+    public static final String MSG_LEAGUE_DISSOLVED = "LEAGUE_DISSOLVED";
 
     /** @return true when a club of the league has a played league match */
     private static boolean hasPlayedLeagueMatches(League league) {

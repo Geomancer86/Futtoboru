@@ -1,0 +1,992 @@
+[
+  {
+    "id": "alexander-buchanan-1865",
+    "firstName": "Alexander",
+    "lastName": "Buchanan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's half-back; same man as the 'A. Buchanan' of Lomas 1893 not established."
+  },
+  {
+    "id": "charles-douglas-moffatt-1870",
+    "firstName": "Charles Douglas",
+    "lastName": "Moffatt",
+    "born": "1870-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Douglas_Moffatt"
+    ],
+    "notes": "Born London; died 1 March 1953, Buenos Aires. Inside forward; to Argentina Nov 1889. St. Andrew's 1891 (three goals in the playoff per the St. Andrew's page), Lomas 1892, Flores 1893-97, Banfield 1897-1901."
+  },
+  {
+    "id": "e-wilson-old-caledonians-1865",
+    "firstName": "E. L.",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Old Caledonians, scored in the 1891 playoff (goal icon on the page)."
+  },
+  {
+    "id": "edward-morgan-1865",
+    "firstName": "Edward",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's forward; may be the 'E. Morgan' of the 1893 board (unsure)."
+  },
+  {
+    "id": "f-edmonds-1865",
+    "firstName": "F.",
+    "lastName": "Edmonds",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians goalkeeper (30 Aug)."
+  },
+  {
+    "id": "f-francis-1865",
+    "firstName": "F.",
+    "lastName": "Francis",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's half-back."
+  },
+  {
+    "id": "finnarty-1865",
+    "firstName": "(unknown)",
+    "lastName": "Finnarty",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward (13 Sep playoff); surname only."
+  },
+  {
+    "id": "frederick-archer-1865",
+    "firstName": "Frederick",
+    "lastName": "Archer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Buenos Aires and Rosario Railway, 1891 top scorer with 7 goals. Nationality assumed from the name; not sourced."
+  },
+  {
+    "id": "fv-carter-1865",
+    "firstName": "F. V.",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's goalkeeper."
+  },
+  {
+    "id": "h-barnes-1865",
+    "firstName": "H.",
+    "lastName": "Barnes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's half-back (13 Sep playoff)."
+  },
+  {
+    "id": "h-downes-1865",
+    "firstName": "H.",
+    "lastName": "Downes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's forward (30 Aug)."
+  },
+  {
+    "id": "h-white-1865",
+    "firstName": "H.",
+    "lastName": "White",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward; scored on 30 Aug (The Standard)."
+  },
+  {
+    "id": "j-clark-old-caledonians-1865",
+    "firstName": "J.",
+    "lastName": "Clark",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward (13 Sep playoff)."
+  },
+  {
+    "id": "j-riggs-1865",
+    "firstName": "J.",
+    "lastName": "Riggs",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward (30 Aug, scorer), captain in the 13 Sep playoff."
+  },
+  {
+    "id": "james-buchanan-1865",
+    "firstName": "James",
+    "lastName": "Buchanan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900",
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC; top scorer of the 1900 league with 6 goals. Nationality not sourced (Scottish assumed from the name only). Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's forward (13 Sep playoff)."
+  },
+  {
+    "id": "john-younger-caldwell-1865",
+    "firstName": "John Younger",
+    "lastName": "Caldwell",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's forward; scored twice on 30 Aug (The Standard)."
+  },
+  {
+    "id": "m-scott-1865",
+    "firstName": "M.",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians back."
+  },
+  {
+    "id": "nc-penman-1865",
+    "firstName": "N. C.",
+    "lastName": "Penman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's back."
+  },
+  {
+    "id": "r-cordner-1865",
+    "firstName": "R.",
+    "lastName": "Cordner",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward (30 Aug)."
+  },
+  {
+    "id": "r-phillips-1865",
+    "firstName": "R.",
+    "lastName": "Phillips",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians half-back."
+  },
+  {
+    "id": "r-smith-old-caledonians-1865",
+    "firstName": "R.",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians half-back."
+  },
+  {
+    "id": "r-sutherland-1865",
+    "firstName": "R.",
+    "lastName": "Sutherland",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians forward; scored on 30 Aug."
+  },
+  {
+    "id": "w-angus-1865",
+    "firstName": "W.",
+    "lastName": "Angus",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians half-back."
+  },
+  {
+    "id": "w-brown-st-andrews-1865",
+    "firstName": "W.",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's forward (30 Aug)."
+  },
+  {
+    "id": "w-gibson-old-caledonians-1865",
+    "firstName": "W.",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). Old Caledonians goalkeeper (13 Sep playoff)."
+  },
+  {
+    "id": "william-a-waters-1865",
+    "firstName": "William A.",
+    "lastName": "Waters",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's captain in both matches."
+  },
+  {
+    "id": "wyke-smith-1865",
+    "firstName": "Wyke",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's half-back (30 Aug); 'Wyke' taken as the first name as printed."
+  },
+  {
+    "id": "andrew-edwards-1862",
+    "firstName": "Andrew",
+    "lastName": "Edwards",
+    "born": "1862",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club"
+    ],
+    "notes": "Generated man for st-andrews-athletic-ar 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "amos-king-1867",
+    "firstName": "Amos",
+    "lastName": "King",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club"
+    ],
+    "notes": "Generated man for st-andrews-athletic-ar 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anthony-brown-1867",
+    "firstName": "Anthony",
+    "lastName": "Brown",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Generated man for old-caledonians 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaiah-brown-1865",
+    "firstName": "Isaiah",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Generated man for old-caledonians 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jonas-edwards-1868",
+    "firstName": "Jonas",
+    "lastName": "Edwards",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jacob-harris-1866",
+    "firstName": "Jacob",
+    "lastName": "Harris",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "samuel-cook-1870",
+    "firstName": "Samuel",
+    "lastName": "Cook",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfred-watson-1868",
+    "firstName": "Alfred",
+    "lastName": "Watson",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tom-hill-1867",
+    "firstName": "Tom",
+    "lastName": "Hill",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edmund-davies-1861",
+    "firstName": "Edmund",
+    "lastName": "Davies",
+    "born": "1861",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "moses-robinson-1868",
+    "firstName": "Moses",
+    "lastName": "Robinson",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "daniel-james-1864",
+    "firstName": "Daniel",
+    "lastName": "James",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "abel-phillips-1867",
+    "firstName": "Abel",
+    "lastName": "Phillips",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "elias-harrison-1867",
+    "firstName": "Elias",
+    "lastName": "Harrison",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "solomon-ward-1869",
+    "firstName": "Solomon",
+    "lastName": "Ward",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roger-thompson-1871",
+    "firstName": "Roger",
+    "lastName": "Thompson",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lawrence-lee-1867",
+    "firstName": "Lawrence",
+    "lastName": "Lee",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "josiah-thompson-1865",
+    "firstName": "Josiah",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-shaw-1865",
+    "firstName": "Joseph",
+    "lastName": "Shaw",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-davies-1868",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "thomas-williams-1869",
+    "firstName": "Thomas",
+    "lastName": "Williams",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "philip-cook-1864",
+    "firstName": "Philip",
+    "lastName": "Cook",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "griffith-james-1864",
+    "firstName": "Griffith",
+    "lastName": "James",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leonard-turner-1868",
+    "firstName": "Leonard",
+    "lastName": "Turner",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tom-brown-1870",
+    "firstName": "Tom",
+    "lastName": "Brown",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "squire-moore-1871",
+    "firstName": "Squire",
+    "lastName": "Moore",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaac-jones-1866",
+    "firstName": "Isaac",
+    "lastName": "Jones",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "griffith-martin-1859",
+    "firstName": "Griffith",
+    "lastName": "Martin",
+    "born": "1859",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edmund-griffiths-1866",
+    "firstName": "Edmund",
+    "lastName": "Griffiths",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "walter-thompson-1872",
+    "firstName": "Walter",
+    "lastName": "Thompson",
+    "born": "1872",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lawrence-shaw-1867",
+    "firstName": "Lawrence",
+    "lastName": "Shaw",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morgan-hill-1863",
+    "firstName": "Morgan",
+    "lastName": "Hill",
+    "born": "1863",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "israel-phillips-1866",
+    "firstName": "Israel",
+    "lastName": "Phillips",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-evans-1865",
+    "firstName": "Dennis",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilson-hill-1864",
+    "firstName": "Wilson",
+    "lastName": "Hill",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ambrose-johnson-1866",
+    "firstName": "Ambrose",
+    "lastName": "Johnson",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "michael-robinson-1871",
+    "firstName": "Michael",
+    "lastName": "Robinson",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nathaniel-cooper-1869",
+    "firstName": "Nathaniel",
+    "lastName": "Cooper",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ellis-thompson-1864",
+    "firstName": "Ellis",
+    "lastName": "Thompson",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilson-carter-1871",
+    "firstName": "Wilson",
+    "lastName": "Carter",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilson-phillips-1869",
+    "firstName": "Wilson",
+    "lastName": "Phillips",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-hall-1861",
+    "firstName": "Peter",
+    "lastName": "Hall",
+    "born": "1861",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgar-turner-1866",
+    "firstName": "Edgar",
+    "lastName": "Turner",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luke-shaw-1866",
+    "firstName": "Luke",
+    "lastName": "Shaw",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-cook-1870",
+    "firstName": "John",
+    "lastName": "Cook",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "abraham-bennett-1869",
+    "firstName": "Abraham",
+    "lastName": "Bennett",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-parker-1871",
+    "firstName": "Peter",
+    "lastName": "Parker",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tom-turner-1865",
+    "firstName": "Tom",
+    "lastName": "Turner",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jonas-griffiths-1869",
+    "firstName": "Jonas",
+    "lastName": "Griffiths",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frederic-clarke-1866",
+    "firstName": "Frederic",
+    "lastName": "Clarke",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-hughes-1867",
+    "firstName": "Peter",
+    "lastName": "Hughes",
+    "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  }
+]
