@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "french-league-second",
+    "clubs": [
+      "sc-angouleme-1965"
+    ],
+    "reason": "en Wikipedia prints Angouleme 36 11 10 15 48-52 (GD -4); fr Wikipedia prints 48-42 (+6). The table's goals for and against must balance (988 each) only with 42; staged 48-42. Both read once.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "french-league-second",
+    "clubs": [
+      "ac-ajaccio"
+    ],
+    "reason": "en Wikipedia prints Ajaccio 36 8 11 17 45-65 (GD -20); fr Wikipedia prints 45-64 (-19). The goals balance (988 each) only with 64; staged 45-64. Both read once.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ]
+  }
+]
