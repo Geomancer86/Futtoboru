@@ -215,7 +215,9 @@ public final class LeagueDetail {
                 v = new Value(rule.detail(), rule.playable(), Source.TIER);
             }
             DetailPresets.Country row = preset.country(country, place.level());
-            if (row != null) {
+            // W65-13: a tier the pack names for the country decides it; the country rows only reproduce today's
+            // world where the pack says nothing (England 1888 and every pack without tiers read as before)
+            if (row != null && rule == null) {
                 v = new Value(row.detail(), row.playable(), Source.COUNTRY);
             }
         }
@@ -345,10 +347,17 @@ public final class LeagueDetail {
     /** @return the start season's country tiers ({@code tiers} object of its season record); empty when none */
     public static Map<String, String> tiers(GameData data) {
         DataRecord season = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
-        JsonValue t = season != null ? season.raw("tiers") : null;
+        return season == null ? new TreeMap<>() : tiersOf(season);
+    }
+
+    /** W65-13: @return a season record's country tiers ({@code countryTiers}, W65-11; the older {@code tiers} too) */
+    public static Map<String, String> tiersOf(DataRecord season) {
         Map<String, String> out = new TreeMap<>();
-        for (JsonValue x = t != null && t.isObject() ? t.child : null; x != null; x = x.next) {
-            out.put(x.name, x.asString());
+        for (String field : new String[] { "tiers", "countryTiers" }) {
+            JsonValue t = season.raw(field);
+            for (JsonValue x = t != null && t.isObject() ? t.child : null; x != null; x = x.next) {
+                out.put(x.name, x.asString());
+            }
         }
         return out;
     }
