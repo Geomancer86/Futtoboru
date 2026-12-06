@@ -2866,38 +2866,6 @@
     "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): Scottish football names one substitute from 1966-67: Archie Gemmill (St Mirren) came on for Jim Clunie on 13 August 1966 in a League Cup tie at Shawfield, 'the first tactical substitute in Scottish football history' (Archie Gemmill page). 1965-66 had none (Q3). The reason ANY follows 'tactical' (verify whether injury-only came first); the Scottish Cup taking it the same season and the number 12 are placeholders. The Scottish League Cup has no competition id yet: add it here when COMPETITIONS_V2 does."
   },
   {
-    "id": "league-1966-substitute-any-reason",
-    "kind": "rule",
-    "authority": "football-league",
-    "announced": "1967-08-19",
-    "effective": "1967-08-19",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [
-      {
-        "param": "rules.substituteReason",
-        "op": "set",
-        "value": "ANY"
-      }
-    ],
-    "message": {
-      "key": "era.league-1966-substitute-any-reason"
-    },
-    "confidence": "unverified",
-    "activation": "V",
-    "pressure": "injuries",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
-      "https://www.soccerhistory.co.uk/"
-    ],
-    "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
-  },
-  {
     "id": "league-1966-loans",
     "kind": "authority",
     "authority": "football-league",
@@ -3006,6 +2974,38 @@
       "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
     ],
     "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1966-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://www.soccerhistory.co.uk/"
+    ],
+    "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
   },
   {
     "id": "afa-1968-field-player-substitute",
