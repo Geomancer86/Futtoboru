@@ -18,3 +18,10 @@ Every page was read through the fetch tool's summary (a small model), so a score
 - Mexico: Copa Mexico, Campeon de Campeones, second division; Sao Paulo: Torneio Rio-Sao Paulo and other cups.
 - pt Wikipedia was not cross-checked for Mexico (RSSSF only).
 - Mexico 1960-61 notes on goalscorers and ground are not carried.
+
+## Fold (R-890, 2026-12-06)
+- `incoming/R-890/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960-61/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1961-62/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

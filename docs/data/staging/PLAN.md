@@ -838,6 +838,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-887 | Rio + Sao Paulo 1961-1965 | merged (research, part) | Rio 1961-65 (all tables equal, pt Wikipedia identical; 1963 annulled+replayed matches; 1964 tie-break in _playoff), Sao Paulo 1961-62 (1962 RSSSF and pt tables both differ from rows: conflict, RSSSF kept); SP 1963-65 -> R-890 |
 | R-888 | Colombia, Ecuador (Guayaquil pro), Bolivia, Venezuela 1956-1960 | merged (research, part) | Colombia 1956-60 (all differing clubs re-read, rows unchanged; 5 page-own exceptions; 1957 later stages in _playoff), Bolivia + Venezuela 1956-60 champions; Ecuador 1956-60 -> R-891 |
 | R-889 | Chile + Peru 1961-1965 | merged (research) | Chile 1961-65 (one-goal page-own differences as exceptions; 1961-62 title play-offs), Peru 1961-65 (2-1-0; 1964-65 liguilla outcomes in notes); PM restored the 10 missing Chile/Peru editions (lane staged CSVs only) |
-| R-890 | Sao Paulo 1963-1965 + Mexico 1960-61..1961-62 | running | `ws/R-R-890` 2026-12-06 |
+| R-890 | Sao Paulo 1963-1965 + Mexico 1960-61..1961-62 | merged (research) | Sao Paulo 1963-65 (1964-65 equal + pt identical; 1963 Portuguesa/Noroeste page-own exception), Mexico 1960-61 + 1961-62 (1960-61 Atlas one-goal exception) |
 | R-891 | Ecuador 1956-1960 (Guayaquil pro + national Campeonato Ecuatoriano from 1957 if printed) | running | `ws/R-R-891` 2026-12-06 |
 | R-892 | Colombia, Bolivia, Venezuela 1961-1965 | running | `ws/R-R-892` 2026-12-06 |

@@ -261,6 +261,33 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963"
       ],
       "notes": "PM 2026-12-06: edition restored from league_table_1963_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1963",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1963 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "esporte-clube-sao-bento",
+        "juventus-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "comercial-futebol-clube-ribeirao-preto",
+        "sport-club-corinthians-paulista",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "xv-de-novembro-piracicaba",
+        "portuguesa-sao-paulo",
+        "esporte-clube-noroeste",
+        "associacao-esportiva-guaratingueta",
+        "associacao-prudentina-de-esportes-atleticos",
+        "jabaquara-atletico-clube-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1963.htm"
+      ],
+      "notes": "R-890: 16 clubs, 240 rows (12 May to 17 Dec 1963; RSSSF prints dated matches, no rounds); Palmeiras champions, Jabaquara relegated. Table equals the rows for 14 clubs; Portuguesa and Noroeste differ (exception filed). pt Wikipedia has no table for 1963."
     }
   ]
 }

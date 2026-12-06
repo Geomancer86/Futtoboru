@@ -260,6 +260,34 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
       ],
       "notes": "PM 2026-12-06: edition restored from league_table_1965_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1965",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1965 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "esporte-clube-sao-bento",
+        "guarani-campinas",
+        "comercial-futebol-clube-ribeirao-preto",
+        "associacao-prudentina-de-esportes-atleticos",
+        "america-fc-sao-jose-do-rio-preto",
+        "esporte-clube-noroeste",
+        "juventus-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "portuguesa-santista-santos",
+        "xv-de-novembro-piracicaba",
+        "associacao-ferroviaria-de-esportes"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1965.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1965"
+      ],
+      "notes": "R-890: 16 clubs, 240 rows (4 Jul to 16 Dec 1965); Santos champions; XV de Piracicaba and Ferroviaria relegated. Table equals the rows for all 16; pt Wikipedia identical."
     }
   ]
 }

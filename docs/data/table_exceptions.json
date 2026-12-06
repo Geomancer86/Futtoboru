@@ -5178,5 +5178,31 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "esporte-clube-noroeste"
+    ],
+    "reason": "RSSSF sp1963 (read through the fetch tool) prints a final table that differs from its own 240 match rows for two clubs. Portuguesa printed 27 points, 8-11-11, 36-43; the rows give 28 points, 9-10-11, 38-43. Noroeste printed 26 points, 10-6-14, 39-53; the rows give 25 points, 10-5-15, 39-55. The 60 match lines of the two clubs were re-read once and equal the staged rows. The other 14 clubs equal the table. pt Wikipedia 1963 prints no table. The league_table file keeps the RSSSF table as printed; no row was changed to fit it.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1963.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1963"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960-61",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "atlas-guadalajara"
+    ],
+    "reason": "RSSSF mex61 prints Atlas with 38 goals for; the staged 26 rows give 39 (every other club and every other column equals the table). All 26 Atlas lines were re-read once and agree with the staged rows (the Round 21 Oro v Atlas match was suspended by a storm on Dec 11 and printed 1-0 on Dec 12, staged once). The league_table file keeps the printed 38; no row was changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex61.html"
+    ]
   }
 ]
