@@ -1,0 +1,116 @@
+{
+  "id": "1957",
+  "name": "1957 Season",
+  "description": "Staged pack for the 1957 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1957-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru57.html",
+    "https://www.rsssf.org/tablesa/arg57.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru57.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg57.html",
+          "notes": "First match printed 1957-05-05. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg57.html",
+          "notes": "Last match printed within 1957: 1957-12-15 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg57.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1957",
+      "competition": "uruguayan-primera-division",
+      "name": "1957 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru57.html"
+      ],
+      "notes": "R-879: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; Racing Club relegated. Table equals the rows. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1957",
+      "competition": "argentine-primera-division",
+      "name": "1957 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "boca-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg57.html"
+      ],
+      "notes": "R-879: 16 clubs, 30 rounds, 240 rows; River Plate champions; Ferro Carril Oeste relegated. Table equals the rows for every club. Venues not staged."
+    }
+  ]
+}

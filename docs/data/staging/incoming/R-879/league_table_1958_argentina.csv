@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1958,1,racing-club-avellaneda,30,16,9,5,69,38,41,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,2,boca-juniors,30,14,10,6,70,48,38,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,3,san-lorenzo-de-almagro,30,16,6,8,66,47,38,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,4,club-atletico-atlanta,30,14,8,8,47,33,36,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,5,rosario-central,30,13,9,8,50,43,35,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,6,river-plate-buenos-aires,30,14,9,7,62,45,35,2 points deducted,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,7,velez-sarsfield,30,13,8,9,50,47,34,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,8,club-atletico-independiente,30,11,11,8,58,47,33,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,9,estudiantes-la-plata,30,13,5,12,60,56,31,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,10,central-cordoba-rosario,30,12,3,15,57,65,27,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,11,club-atletico-huracan,30,12,3,15,46,51,27,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,12,argentinos-juniors,30,8,9,13,58,68,25,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,13,club-atletico-lanus,30,8,9,13,58,70,25,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,14,gimnasia-y-esgrima-la-plata,30,7,10,13,55,68,24,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,15,newells-old-boys,30,4,9,17,29,56,17,,SRC:https://www.rsssf.org/tablesa/arg58.html
+1958,16,club-atletico-tigre,30,4,4,22,29,82,12,relegated,SRC:https://www.rsssf.org/tablesa/arg58.html

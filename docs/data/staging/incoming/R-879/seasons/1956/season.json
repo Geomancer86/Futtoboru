@@ -1,0 +1,116 @@
+{
+  "id": "1956",
+  "name": "1956 Season",
+  "description": "Staged pack for the 1956 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1956-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru56.html",
+    "https://www.rsssf.org/tablesa/arg56.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru56.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru56.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru56.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1956, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg56.html",
+          "notes": "First match printed 1956-04-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg56.html",
+          "notes": "Last match printed within 1956: 1956-12-02 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg56.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1956, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1956",
+      "competition": "uruguayan-primera-division",
+      "name": "1956 Uruguayan Primera Division",
+      "participants": [
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru56.html"
+      ],
+      "notes": "R-879: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; Sud America relegated. Table differs from the rows in goals for Penarol and goals against for Liverpool (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1956",
+      "competition": "argentine-primera-division",
+      "name": "1956 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg56.html"
+      ],
+      "notes": "R-879: 16 clubs, 30 rounds, 240 rows; River Plate champions; Chacarita Juniors relegated (the page's 16th-place mini-table of 14 matches is not staged; its matches are the rows already counted). Table equals the rows for every club. Dates are the printed round dates. Venues not staged."
+    }
+  ]
+}
