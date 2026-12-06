@@ -124,7 +124,7 @@ In the game's words: a guess 2421 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1293 marked lines in 396 files.
+1294 marked lines in 396 files.
 
 | File | Lines |
 |---|---|
@@ -266,7 +266,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Poaching.java` | 45, 57 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Registrations.java` | 26, 42 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ReserveScouting.java` | 36, 40, 42, 44 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java` | 39, 61, 63, 65 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java` | 39, 61, 63, 65, 75 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Shortlists.java` | 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Signings.java` | 58, 89, 113, 120, 122, 124, 126, 925, 954 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/StaffRoles.java` | 35, 39, 46, 48, 52, 274 |
@@ -420,10 +420,10 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchWatchView.java` | 91, 362 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderAdvice.java` | 14 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 174, 206, 341, 393, 492, 523, 1024, 2171, 2175, 2176, 2190, 2195, 2231, 2474, 2917, 3069, 3071, 3072, 3104, 3105 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 174, 206, 343, 395, 494, 525, 1026, 2173, 2177, 2178, 2192, 2197, 2233, 2476, 2919, 3071, 3073, 3074, 3106, 3107 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 142, 149 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 24 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 438, 1023, 1479, 1732, 1771, 1785, 1788, 1876 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 438, 1024, 1480, 1733, 1772, 1786, 1789, 1877 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/GameOptions.java` | 297 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/PositionAssigner.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/RatingProfile.java` | 72, 157, 213, 215 |

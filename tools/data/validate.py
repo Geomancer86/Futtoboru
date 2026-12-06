@@ -290,7 +290,9 @@ SPECS = {
                   "parentUntil": ("datetime", False), "confidence": ("enum:confidence", False),
                   "notes": ("str", False),
                   # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
-                  "amateurUntil": ("datetime", False)},
+                  "amateurUntil": ("datetime", False),
+                  # SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
+                  "amateurStartOnly": ("bool", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)

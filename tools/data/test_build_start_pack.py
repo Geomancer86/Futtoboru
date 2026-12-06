@@ -290,7 +290,8 @@ FOLLOW = validate.DEFAULT_ROOT / "season-1890-91"
 
 def test_the_1890_pack_is_a_follow_on_season_with_its_rules_and_the_irish_league():
     manifest = json.loads((FOLLOW / "pack.json").read_text(encoding="utf-8"))
-    assert manifest["startSeasons"] == [] and manifest["seasons"] == ["1890-91"], "PACK-90: L1 follow-on, no start"
+    # SCOT-PLAY-1: also the Scottish start season (season.json startCountries: only Scotland starts there)
+    assert manifest["startSeasons"] == ["1890-91"] and manifest["seasons"] == ["1890-91"], "PACK-90 follow-on, SCOT-PLAY-1 start"
     order = (validate.DEFAULT_ROOT / "index.txt").read_text(encoding="utf-8").split()
     assert order.index("season-1889-90") < order.index("season-1890-91") < order.index("season-1892-93")
     rec = json.loads((FOLLOW / "seasons/1890-91/season.json").read_text(encoding="utf-8"))

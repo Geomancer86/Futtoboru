@@ -607,10 +607,11 @@ public class DatabaseLoader {
             if (r.str("parent", null) != null) {
                 parents.put(r.str("id"), r.str("parent"));
             }
-            // ARG-PLAY-3: strict amateurism (no wages, fees, retain). SCOT-PLAY-1: only in a career whose start season
-            // plays the body's country (the SFA in a Scotland 1890-91 start); where the country only enters later as
-            // background (the Scots of an English 1888 start) its clubs keep the rules they had (England unchanged)
-            if (r.str("amateurUntil", null) != null && startPlays(data, r.ref("country"))) {
+            // ARG-PLAY-3: strict amateurism (no wages, fees, retain). SCOT-PLAY-1: a body marked amateurStartOnly (the
+            // SFA) holds it only in a career whose start season plays its country (a Scotland 1890-91 start); where the
+            // country enters later as background (the Scots of an English 1888 start) its clubs keep their old rules
+            if (r.str("amateurUntil", null) != null
+                    && (!r.bool("amateurStartOnly", false) || startPlays(data, r.ref("country")))) {
                 authorityAmateurUntil.put(r.str("id"), LocalDateTime.parse(r.str("amateurUntil")).toLocalDate());
             }
             if (r.str("dissolved", null) != null) { // ARG-PLAY-7: its league lapses (the 1891 Argentine league)
