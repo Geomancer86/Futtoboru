@@ -1,0 +1,106 @@
+{
+  "id": "1937",
+  "name": "1937 Season",
+  "description": "Staged pack for the 1937 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1937-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+          "notes": "First match printed 1937-05-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1937.htm",
+          "notes": "Last match printed 1937-12-29 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1937, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-fmd-1937",
+      "competition": "campeonato-carioca-fmd",
+      "name": "1937 Campeonato Carioca (FMD)",
+      "participants": [
+        "sao-cristovao-rio",
+        "madureira-esporte-clube",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "olaria-rio",
+        "botafogo-football-club",
+        "carioca-rio",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1937.htm"
+      ],
+      "notes": "R-855: 8 clubs in the printed table, 26 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sao-cristovao-rio. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1937",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1937 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "america-football-club-rio",
+        "madureira-esporte-clube",
+        "portuguesa-rio",
+        "bonsucesso-rio",
+        "olaria-rio",
+        "bangu-athletic-club",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1937.htm"
+      ],
+      "notes": "R-855: 12 clubs in the printed table, 132 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1937",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1937 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-santista-santos",
+        "estudantes-sao-paulo",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "hespanha-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "lusitano-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
+      ],
+      "notes": "R-855: 10 clubs in the printed table, 60 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    }
+  ]
+}
