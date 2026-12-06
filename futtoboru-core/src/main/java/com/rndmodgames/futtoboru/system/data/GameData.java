@@ -402,7 +402,7 @@ public class GameData {
                 "tie", "enums:tie_rule", "upperPlaces", "nums", "lowerPlaces", "nums", "format", "enum:playoff_format",
                 "groupSize", "int", "qualify", "int", "seasons", "int", "minSeasons", "int", "by", "enum:assign_by",
                 "body", "str", "chairs", "int", "targetSize", "int", "fillFrom", "enums:pyramid_move", "eraKey", "str",
-                "blocking", "bool",
+                "blocking", "bool", "held", "bool",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("competition_format", "from", "seasonkey!", "until", "seasonkey", "entry", "obj:competition_entry",
                 "qualificationDay", "monthday", "venue", "enum:venue_kind", "finalGround", "ref:ground",

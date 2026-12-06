@@ -59,11 +59,19 @@ public final class PyramidSeason {
      */
     public record Mechanism(String kind, Integer count, Integer perGroup, String by, Integer pairs, String pairing,
             Integer legs, List<String> tie, List<Integer> places, List<Integer> upperPlaces, String format,
-            Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom) {
+            Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom, Boolean held) {
 
         public Mechanism(String kind, Integer count, Integer perGroup, String by) {
             this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null, null,
-                    null, null, List.of());
+                    null, null, List.of(), null);
+        }
+
+        /**
+         * C2-17: false when the game shows the mechanism's table marks but does not hold it yet (a vote not modelled:
+         * the Scottish and Argentine re-elections); null or true otherwise.
+         */
+        public boolean isHeld() {
+            return !Boolean.FALSE.equals(held);
         }
 
         /** C2-09: true when this mechanism's empty chairs are also filled from the clubs of {@code kind}. */
@@ -78,7 +86,8 @@ public final class PyramidSeason {
                     strings(v.get("tie")), ints(v.get("places")), ints(v.get("upperPlaces")),
                     v.getString("format", null), b != null && b.isBoolean() ? b.asBoolean() : null,
                     v.getString("eraKey", null), v.getString("body", null), integer(v, "chairs"),
-                    integer(v, "targetSize"), strings(v.get("fillFrom")));
+                    integer(v, "targetSize"), strings(v.get("fillFrom")),
+                    v.get("held") != null && v.get("held").isBoolean() ? v.get("held").asBoolean() : null);
         }
 
         private static Integer integer(JsonValue v, String field) {
@@ -548,7 +557,7 @@ public final class PyramidSeason {
     // ------------------------------------------------------------------------------------------------ auto
 
     /** How many clubs an {@code auto} mechanism moves with this many groups on the lower level (0 without one). */
-    static int count(Mechanism auto, int groups) {
+    public static int count(Mechanism auto, int groups) {
         if (auto == null) {
             return 0;
         }
