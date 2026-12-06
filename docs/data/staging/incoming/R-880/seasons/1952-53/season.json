@@ -1,0 +1,37 @@
+{
+  "id": "1952-53",
+  "name": "1952-53 Season",
+  "description": "Staged pack for the 1952-53 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1952-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex53.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1952-53",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1952-53 Liga Mayor",
+      "participants": [
+        "tampico-mexico",
+        "club-atletico-zacatepec",
+        "club-leon",
+        "atlas-guadalajara",
+        "cd-guadalajara",
+        "puebla-fc",
+        "marte-mexico-city",
+        "atlante-mexico-city",
+        "cd-oro-guadalajara",
+        "necaxa-mexico-city",
+        "club-america-mexico-city",
+        "la-piedad-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex53.html"
+      ],
+      "notes": "R-880: Liga Mayor 1952-53: 12 clubs, 22 rounds, 132 matches staged; table equals the rows. Tampico champions (printed); La Piedad relegated; Toluca promoted (printed). Postponed or suspended matches (round 1 Marte v Zacatepec; round 12 Atlas v Puebla and Atlante v Leon, printed in pending blocks; round 2, 16 and 17 storm/rain postponements replayed in the same round; round 6 America v Leon suspended at 45 minutes) staged once as the later played match. Second division and cups not staged."
+    }
+  ]
+}

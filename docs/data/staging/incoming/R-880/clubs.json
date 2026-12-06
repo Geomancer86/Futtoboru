@@ -1,0 +1,46 @@
+[
+  {
+    "id": "la-piedad-mexico",
+    "name": "La Piedad",
+    "fullName": "La Piedad",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex53.html"
+    ],
+    "notes": "R-880: printed \"La Piedad\" in the 1952-53 Mexican Liga Mayor (last, 14 points, relegated; the page prints no city). Founding date and ground not printed."
+  },
+  {
+    "id": "zamora-fc-mexico",
+    "name": "Zamora",
+    "fullName": "Zamora",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex55.html"
+    ],
+    "notes": "R-880: printed \"Zamora\" in the 1955 promotion tournament (second division club promoted; 4 points). Founding date, city and ground not printed."
+  },
+  {
+    "id": "cuautla-mexico",
+    "name": "Cuautla",
+    "fullName": "Cuautla",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex55.html"
+    ],
+    "notes": "R-880: printed \"Cuautla\" in the 1955 promotion tournament (second division club promoted; 4 points). Founding date, city and ground not printed."
+  },
+  {
+    "id": "general-genes-paraguay",
+    "name": "General Genes",
+    "fullName": "General Genes",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-880: printed \"General Genes\" in the 1953 Paraguayan Primera Division (last on 11 points, printed \"Relegated\"). City, founding date and ground not printed. Not merged with other General clubs on name alone."
+  }
+]
