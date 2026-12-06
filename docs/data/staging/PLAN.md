@@ -900,3 +900,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RP-18 | 1965 era: T1 rules 1965-66 (substitutes, re-election, Argentine format), handed to ERA_RULES | running | `ws/R-RP-18` 2026-12-06 |
 | RP-11 | 1965 era: Argentina Primera C + D / aficionados 1965-66 clubs, tables (pools below Primera B) | running | `ws/R-RP-11` 2026-12-06 |
 | RP-22a | 1965 era (T2): domestic cups 1965-66 Italy, Spain, France (rounds, finals with XIs) | running | `ws/R-RP-22a` 2026-12-06 |
+| C2-18R | 1965 era, for C2-18 (dev loop: before R-1891-GAPS): the format facts not yet staged: FA Cup 1965-66 R1-R2 proper (~44 non-League club ids) + qualifying/exemption structure; League Cup 1965-66 entrants vs clubs that declined + round format; Scottish Cup and Scottish League Cup formats (section winners -> QF, legs); Charity Shield entry rule | todo (the 1 research lane, next free) | |
