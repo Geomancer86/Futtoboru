@@ -172,6 +172,10 @@ AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
 FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
 FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
+# ECO-02 (ECONOMY_1965 §2.3): what a rate is quoted against, the money's regime, its market (same lists as GameData)
+FX_PIVOTS = {"gold", "usd", "gbp"}
+FX_REGIMES = {"gold", "paper", "peg", "float", "controlled"}
+FX_MARKETS = {"official", "free"}
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -220,6 +224,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS, "currency_display": CURRENCY_DISPLAYS,
+         "fx_pivot": FX_PIVOTS, "fx_regime": FX_REGIMES, "fx_market": FX_MARKETS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
@@ -666,6 +671,12 @@ SPECS = {
                        "minorUnits": ("int", False), "display": ("enum:currency_display", False),
                        "confidence": ("enum:data_confidence", False), "sources": ("strs", False),
                        "notes": ("str", False)},
+    # ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate, holding until the money's next record: `perPivot` units
+    # of the money per pivot unit, or `inPivot` pivot units per unit of the money (exactly one)
+    "exchange_rate": {"id": ("str", True), "currency": ("ref:currency", True), "date": ("date", True),
+                      "pivot": ("enum:fx_pivot", True), "perPivot": ("num", False), "inPivot": ("num", False),
+                      "regime": ("enum:fx_regime", True), "market": ("enum:fx_market", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -842,6 +853,7 @@ PACK_FILES = {
     "finances/gold_premium.json": ("gold_premium", None),
     "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
+    "exchange_rates.json": ("exchange_rate", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
@@ -2082,6 +2094,31 @@ def check_currencies(data, where: str, rep: Report):
             seen.add(cur)
 
 
+def check_exchange_rates(data, where: str, rep: Report):
+    """ECO-02 (same checks in GameData): ids once; exactly one positive `perPivot` / `inPivot`; a money is never its
+    own pivot; each money's days in order per market, each once; a source or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"exchange rate `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        given = [k for k in ("perPivot", "inPivot") if r.get(k) is not None]
+        if len(given) != 1:
+            rep.error(w, "give exactly one of `perPivot` / `inPivot`")
+        for k in given:
+            if is_num(r.get(k)) and r[k] <= 0:
+                rep.error(f"{w}.{k}", "must be above 0")
+        if r.get("pivot") is not None and r.get("pivot") == r.get("currency"):
+            rep.error(f"{w}.pivot", "a money is not quoted against itself")
+        day, key = r.get("date"), (r.get("currency"), r.get("market") or "official")
+        if isinstance(day, str):
+            before = last.get(key)
+            if before is not None and day <= before:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+            last[key] = day
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -2322,6 +2359,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "finances/bank_rate.json": check_bank_rate,
                "finances/gold_premium.json": check_gold_premium,
                "currencies.json": check_currencies,
+               "exchange_rates.json": check_exchange_rates,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,

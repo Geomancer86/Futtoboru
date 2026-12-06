@@ -28,6 +28,7 @@
     "discipline/rules.json",
     "countries.json",
     "currencies.json",
+    "exchange_rates.json",
     "detail/presets.json",
     "engine/brains.json",
     "engine/ticks.json",

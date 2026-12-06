@@ -201,6 +201,10 @@ public class GameData {
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
         // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
         ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
+        // ECO-02: an exchange rate's pivot, regime and market (same lists as tools/data/validate.py)
+        ENUMS.put("fx_pivot", new TreeSet<>(Arrays.asList("gold", "usd", "gbp")));
+        ENUMS.put("fx_regime", new TreeSet<>(Arrays.asList("gold", "paper", "peg", "float", "controlled")));
+        ENUMS.put("fx_market", new TreeSet<>(Arrays.asList("official", "free")));
         // TRF-02: a country's transfer market (same lists as tools/data/validate.py)
         ENUMS.put("transfer_system", new TreeSet<>(Arrays.asList("FREE", "RETAIN_1893", "RETAIN_1963", "PASE",
                 "LIFE_CONTRACT", "STATE")));
@@ -658,6 +662,10 @@ public class GameData {
         // ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (GoldPremium)
         spec("gold_premium", "id", "str!", "country", "ref:country!", "date", "date!", "premium", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
+        spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
+                "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
         spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
@@ -758,6 +766,7 @@ public class GameData {
         PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
         PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
+        PACK_FILES.put("exchange_rates.json", new String[] { "exchange_rate", null });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
         SEASON_FILES.put("history.json", new String[] { "season_history", null });
@@ -2725,6 +2734,25 @@ public class GameData {
                 report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
             }
             return;
+        case "exchange_rate": {
+            checkSourced(v, where);
+            int given = 0;
+            for (String k : new String[] { "perPivot", "inPivot" }) {
+                if (v.has(k) && !v.get(k).isNull()) {
+                    given++;
+                    if (v.getDouble(k, 0) <= 0) {
+                        report.error(where, "`" + k + "` must be above 0");
+                    }
+                }
+            }
+            if (given != 1) {
+                report.error(where, "give exactly one of `perPivot` / `inPivot`");
+            }
+            if (v.has("pivot") && v.getString("pivot", "").equals(v.getString("currency", null))) {
+                report.error(where, "a money is not quoted against itself");
+            }
+            return;
+        }
         case "transfer_market":
             checkSourced(v, where);
             checkTransferMarket(v, where);
