@@ -95,6 +95,18 @@ public class ClubCommittee implements Serializable {
     /** PRESS-01: the club's standing with each paper, null until the first statement (optional in saves). */
     private PressBook press;
 
+    /** DEPTH-PRESS: the motion the committee tabled this month, awaiting the secretary's stance (optional in saves). */
+    private CommitteeMotion tabledOpen;
+
+    /** DEPTH-PRESS: the committee's own motion awaiting the secretary's stance, or null */
+    public CommitteeMotion getTabledOpen() {
+        return tabledOpen;
+    }
+
+    public void setTabledOpen(CommitteeMotion tabledOpen) {
+        this.tabledOpen = tabledOpen;
+    }
+
     /** PRESS-01: the admission as a percentage of the usual (a carried price motion), null = 100 (optional in saves). */
     private Integer admissionPercent;
 

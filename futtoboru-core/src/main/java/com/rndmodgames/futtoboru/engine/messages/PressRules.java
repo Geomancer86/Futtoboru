@@ -22,6 +22,11 @@ public final class PressRules {
     public static final String WEEK_DAYS = "press-statement-days";
     public static final String AI_BLUNT_BELOW = "press-ai-blunt-below";
     public static final String AI_CIVIL_ABOVE = "press-ai-civil-above";
+    /** DEPTH-PRESS: what a sharp (-) or soft (+) paper does to the committee and the terraces once a month */
+    public static final String STANCE_CONFIDENCE = "press-stance-confidence";
+    public static final String STANCE_MOOD = "press-stance-mood";
+    /** DEPTH-PRESS: days the secretary has to answer a reporter's letter */
+    public static final String REPORTER_DAYS = "press-reporter-days";
 
     public static final String ADMISSION_STEP = "motion-admission-step-percent";
     public static final String ADMISSION_MAX = "motion-admission-max-percent";
@@ -56,6 +61,9 @@ public final class PressRules {
         m.put(WEEK_DAYS, 7.0);
         m.put(AI_BLUNT_BELOW, 0.35);
         m.put(AI_CIVIL_ABOVE, 0.65);
+        m.put(STANCE_CONFIDENCE, 1.0);
+        m.put(STANCE_MOOD, 1.0);
+        m.put(REPORTER_DAYS, 3.0);
         for (String s : PressRelations.STATEMENTS) {
             m.put(key(s, "relation"), PressRelations.defaultMove(s)[0]);
             m.put(key(s, "supporters"), PressRelations.defaultMove(s)[1]);
