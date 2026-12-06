@@ -106,12 +106,12 @@ class CareerCurrencyTest extends BaseTest {
     void thePremiumIsADatedEraFact() {
         List<GoldPremium.Change> arg = GoldPremium.series().get("argentina");
         assertNotNull(arg, "gold_premium.json has the Argentine series");
-        assertEquals(0, new BigDecimal("2.5").compareTo(GoldPremium.on(arg, LocalDate.of(1885, 1, 1))), "before: the first");
-        assertEquals(0, new BigDecimal("3.7").compareTo(GoldPremium.on(arg, LocalDate.of(1891, 6, 1))));
-        assertEquals(0, new BigDecimal("3.2").compareTo(GoldPremium.on(arg, LocalDate.of(1893, 10, 6))));
-        assertEquals(0, new BigDecimal("2.27").compareTo(GoldPremium.on(arg, LocalDate.of(1905, 1, 1))), "conversion");
+        assertEquals(0, new BigDecimal("1.37").compareTo(GoldPremium.on(arg, LocalDate.of(1884, 6, 1))), "before: the first");
+        assertEquals(0, new BigDecimal("3.87").compareTo(GoldPremium.on(arg, LocalDate.of(1891, 6, 1))));
+        assertEquals(0, new BigDecimal("3.24").compareTo(GoldPremium.on(arg, LocalDate.of(1893, 10, 6))));
+        assertEquals(0, new BigDecimal("2.2727").compareTo(GoldPremium.on(arg, LocalDate.of(1905, 1, 1))), "conversion");
         assertEquals(0, new BigDecimal("2.7").compareTo(GoldPremium.on(arg, LocalDate.of(1920, 1, 1))));
-        assertEquals(0, new BigDecimal("2.27").compareTo(GoldPremium.on(arg, LocalDate.of(1928, 1, 1))));
+        assertEquals(0, new BigDecimal("2.2727").compareTo(GoldPremium.on(arg, LocalDate.of(1928, 1, 1))));
         assertNull(GoldPremium.on(DatabaseLoader.getInstance().getCountryByDataId("england"), LocalDate.of(1891, 6, 1)));
         assertEquals(LanguageModLoader.format("finances_gold_premium_line", GameFormat.decimal(3.2, 1)),
                 GoldPremium.note(new BigDecimal("3.2")));
