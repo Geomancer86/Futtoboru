@@ -28,3 +28,10 @@ Sources: RSSSF `tablesc/chile73.html`, `chile74.html`; RSSSF Brasil `tablesr/rj1
 - `seasons/1973/season.json` (countries brazil and chile, the Brazil calendar, the Chile placeholder calendar, three editions) and `seasons/1974/season.json` (chile, one edition) are new; neither existed besides `squads.json`.
 - `clubs.json`: 1 new (`aviacion-santiago`). `table_exceptions_R-907.json`: 1 entry, kind conflict, 9 clubs.
 - Left over: pt Wikipedia cross-checks (Rio 1973, SP 1973); Chile Copa Chile and Second Divisions; SP preliminary competition.
+
+## Fold (R-907, 2026-12-06)
+- `incoming/R-907/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

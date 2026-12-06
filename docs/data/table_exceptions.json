@@ -5964,9 +5964,10 @@
     "season": "1972",
     "competition": "uruguayan-primera-division",
     "clubs": [
-      "curcc"
+      "curcc",
+      "club-huracan-buceo"
     ],
-    "reason": "The printed table has Penarol 22 played, 10 W, 8 D, 4 L, 26 GF, 13 GA, +13 and 29 points (re-read verbatim once); 10 W and 8 D give 28, the staged rows (22 lines, round 22 the W.O. loss at Huracan Buceo, re-read verbatim once) give 10-8-4, 26-13 and 28, and the cumulative 1971+1972 table on the same page prints 28 for 1972. Rows kept as printed, table points kept as printed (29). Every other club equals its rows.",
+    "reason": "The printed table has Penarol 22 played, 10 W, 8 D, 4 L, 26 GF, 13 GA, +13 and 29 points (re-read verbatim once); 10 W and 8 D give 28, the staged rows (22 lines, round 22 the W.O. loss at Huracan Buceo, re-read verbatim once) give 10-8-4, 26-13 and 28, and the cumulative 1971+1972 table on the same page prints 28 for 1972. Rows kept as printed, table points kept as printed (29). Every other club equals its rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-huracan-buceo.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
     ]
@@ -5981,6 +5982,26 @@
     "reason": "The Torneo Descentralizado row of Atletico Grau prints 30 played, 11 W, 7 D, 12 L, 38 GF, 47 GA, -9 and 31 points (re-read verbatim once); 11 W and 7 D give 29 under the 2-1-0 system that fits every other row. The page prints no result of the round, so there are no rows to check it against. Printed value kept (31).",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "huachipato-talcahuano",
+      "cd-ohiggins",
+      "deportes-la-serena",
+      "cd-antofagasta",
+      "universidad-de-chile",
+      "palestino",
+      "deportes-naval",
+      "union-san-felipe",
+      "universidad-catolica"
+    ],
+    "reason": "The printed First Division table and the 306 printed match lines disagree on goals for these nine clubs (W/D/L and points agree for all 18). Rows against table (GF-GA): Huachipato 53-28 vs 52-28, O'Higgins 50-32 vs 50-33, La Serena 42-33 vs 43-33, Antofagasta 47-47 vs 47-46, Universidad de Chile 52-63 vs 54-64, Palestino 38-58 vs 37-58, Naval 29-51 vs 30-53, Union San Felipe 44-71 vs 45-72, Universidad Catolica 43-63 vs 43-62; the rows hold 853 goals, the table 856. Every club's 34 lines were re-read verbatim once (three requests) and are identical to the staged rows; no row changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile73.html"
     ]
   }
 ]

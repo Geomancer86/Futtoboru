@@ -86148,5 +86148,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
     ],
     "notes": "R-905: printed \"Central Español\" in the Uruguayan Primera Division 1971 and 1972 (promoted for 1971 as Segunda 1970 play-off runner-up). City not printed on the pages read (Montevideo club); no founding date or ground read."
+  },
+  {
+    "id": "aviacion-santiago",
+    "name": "Aviacion",
+    "fullName": "Club Deportivo Aviacion",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile73.html",
+      "https://www.rsssf.org/tablesc/chile74.html"
+    ],
+    "notes": "R-907: printed \"Aviacion (Santiago)\" Second Division champions 1973 (promoted) and 10th of 18 in the 1974 First Division. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
   }
 ]
