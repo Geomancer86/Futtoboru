@@ -134,7 +134,7 @@ In the game's words: a guess 2740 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1422 marked lines in 445 files.
+1424 marked lines in 445 files.
 
 | File | Lines |
 |---|---|
@@ -269,7 +269,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/JobManager.java` | 279 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryFame.java` | 16, 146 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryMoves.java` | 39, 43, 45, 47, 49 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/StaffPosts.java` | 38, 56, 58, 60, 62 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/StaffPosts.java` | 38, 58, 60, 62, 64, 66, 68 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/Succession.java` | 39 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/TrainerHiring.java` | 57, 68, 70, 72, 76, 78, 86, 92, 96, 529, 534 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/matchday/OppositionWatch.java` | 31, 43, 45, 47 |
@@ -317,7 +317,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchVoices.java` | 271, 275, 277, 280, 284, 296 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchWhy.java` | 38, 86, 88, 90, 92, 97, 99, 101 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/TacticLedger.java` | 61, 70, 72, 74, 76 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/Ageing.java` | 26, 37, 49, 74, 114 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/Ageing.java` | 26, 37, 49, 74, 122 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/AllianceFounding.java` | 42, 52, 57 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/AnnualMeeting.java` | 66, 68, 73, 465 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ExpansionCampaign.java` | 49 |
