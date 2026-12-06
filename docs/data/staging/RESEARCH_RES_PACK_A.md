@@ -28,3 +28,11 @@ This lane did not change any gate number (the gate reads squads/clubs/era, none 
 
 ## Next
 1. Last-day and first-draw dates from dated club season pages (Everton, Sunderland) per season. 2. Squad/ground deficits for the four seasons. 3. G3 era events (referee control 1894 etc.).
+
+## Fold (RES-PACK-A, 2026-12-06)
+- `incoming/RES-PACK-A/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1894-95/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
