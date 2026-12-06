@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-DUES (D31): member clubs take both weekly subscriptions and ECO-15 monthly dues | WORKSTATION | `ws/FIX-DUES` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
-| ECO-15 (D73, ECONOMY_1965): member-owned clubs (socios, dues, election hook) | WORKSTATION | `ws/ECO-15` | 2026-12-06 |
 | FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
 | TRF-13 (D73, TRANSFERS_ABROAD): Argentina professional era | WORKSTATION | `ws/TRF-13` | 2026-12-06 |
 | FIX-PARITY2 (D31): CompetitionParityTests baseline stale on develop (members line moved after 4bb9ee536) | WORKSTATION | `ws/FIX-PARITY2` | 2026-12-06 |
