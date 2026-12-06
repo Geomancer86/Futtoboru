@@ -1,0 +1,32 @@
+[
+  {
+    "season": "1937",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago",
+      "magallanes",
+      "santiago-wanderers",
+      "union-espanola"
+    ],
+    "reason": "1937 professional Primera Division (7 clubs, 42 rows). RSSSF: six matches were awarded a win (and two points) to a team which had not won it; W-D-L and points include the awards while the original scores stayed valid for the goal records. The six award rows (Badminton-Wanderers 3-4 awarded to Badminton, Wanderers-Magallanes 2-1 to Magallanes, Wanderers-Union Espanola 2-1 to Union Espanola, Audax-Union Espanola 2-1 to Union Espanola, Badminton-Magallanes 6-6 to Magallanes, Union Espanola-Magallanes 1-1 to Magallanes) are staged without goals (decided on points, printed score in the note), so GF/GA of the five clubs involved are lower than printed: Magallanes 30-23 (printed 38-32), Union Espanola 19-16 (22-21), Audax Italiano 31-33 (33-34), Badminton 22-39 (31-49), Santiago Wanderers 9-32 (17-37). W-D-L and points equal the table with the credited wins; with the printed scores added back every column of the 7 clubs is exact.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile37.html"
+    ]
+  },
+  {
+    "season": "1940",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "atletico-chalaco",
+      "sport-boys"
+    ],
+    "reason": "1940 Primera Division. es Wikipedia (staged, with its 56 rows) and RSSSF print different lines for two clubs: Atletico Chalaco 6-3-5, 23-28, 29 points (es Wikipedia, equals the rows) v 5-3-6, 20-31, 27 (RSSSF); Sport Boys 6-1-7, 27-23, 27 (es Wikipedia) v 7-1-6, 30-23, 29 (RSSSF). Even in the staged table Sport Boys' goals against are printed 23 on both pages but the 14 rows give 26 (all other columns of both clubs equal the rows); the rows were copied as the page prints them, no row is changed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  }
+]

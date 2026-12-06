@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937,1,colo-colo,12,9,3,0,47,20,21,champions,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,2,magallanes,12,7,2,3,38,32,16,,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,3,union-espanola,12,8,0,4,22,21,16,,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,4,santiago-morning,12,6,1,5,38,33,13,,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,5,audax-italiano,12,5,2,5,33,34,12,,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,6,badminton-santiago,12,2,2,8,31,49,6,,SRC:https://www.rsssf.org/tablesc/chile37.html
+1937,7,santiago-wanderers,12,0,0,12,17,37,0,Santiago Wanderers of Valparaiso in the Santiago league (RSSSF),SRC:https://www.rsssf.org/tablesc/chile37.html

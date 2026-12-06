@@ -1,0 +1,276 @@
+{
+  "id": "1936",
+  "name": "1936 Season",
+  "description": "Staged pack for the 1936 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89); the Chilean, Paraguayan and Peruvian first divisions (R-857).",
+  "start": "1936-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru36.html",
+    "https://www.rsssf.org/tablesc/chile36.html",
+    "https://www.rsssf.org/tablesp/parahist.html",
+    "https://www.rsssf.org/tablesc/chilevalparaiso.html",
+    "https://www.rsssf.org/tablesp/peruhist.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "chile",
+    "paraguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru36.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1936, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1936.htm",
+          "notes": "First match printed 1936-04-25 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1936.htm",
+          "notes": "Last match printed 1936-12-27 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1936.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile36.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Only a few match dates printed (no year in RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1936",
+      "competition": "uruguayan-primera-division",
+      "name": "1936 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "ca-river-plate-montevideo",
+        "montevideo-wanderers-uruguay",
+        "central-football-club-montevideo",
+        "sud-america-montevideo",
+        "bella-vista-montevideo",
+        "defensor-montevideo",
+        "racing-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru36.html"
+      ],
+      "notes": "Ten clubs, 18 rounds (90 matches, 287 goals), Penarol champions, no promotion or relegation printed. All 90 matches staged, undated (RSSSF uru36); the table is reproduced exactly."
+    },
+    {
+      "id": "campeonato-carioca-fmd-1936",
+      "competition": "campeonato-carioca-fmd",
+      "name": "1936 Campeonato Carioca (FMD)",
+      "participants": [
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "sao-cristovao-rio",
+        "botafogo-football-club",
+        "andarahy-rio",
+        "bangu-athletic-club",
+        "olaria-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+      ],
+      "notes": "R-855: 7 clubs in the printed table, 42 rows (0 without goals: awards, void or annulled, see the row notes), 4 playoff rows (tie-break, final); first in the table vasco-da-gama. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-carioca-lcf-1936",
+      "competition": "campeonato-carioca-lcf",
+      "name": "1936 Campeonato Carioca (LCF)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "jequia-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+      ],
+      "notes": "R-855: 6 clubs in the printed table, 45 rows (0 without goals: awards, void or annulled, see the row notes), 3 playoff rows (tie-break, final); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-apea-1936",
+      "competition": "campeonato-paulista-apea",
+      "name": "1936 Campeonato Paulista (APEA)",
+      "participants": [
+        "portuguesa-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "ec-sao-caetano-sao-paulo",
+        "tremembe-sao-paulo",
+        "primeiro-de-maio-apea-sao-paulo",
+        "humberto-i-sao-paulo",
+        "ordem-e-progresso-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+      ],
+      "notes": "R-855: 7 clubs in the printed table, 42 rows (0 without goals: awards, void or annulled, see the row notes); first in the table portuguesa-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1936",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1936 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "estudantes-sao-paulo",
+        "hespanha-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "paulista-sp",
+        "lusitano-fc-sao-paulo",
+        "albion-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+      ],
+      "notes": "R-855: 12 clubs in the printed table, 121 rows (0 without goals: awards, void or annulled, see the row notes), 3 playoff rows (tie-break, final); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1936",
+      "competition": "chilean-primera-division",
+      "name": "1936 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "audax-italiano",
+        "magallanes",
+        "colo-colo",
+        "santiago-morning",
+        "badminton-santiago",
+        "union-espanola"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile36.html"
+      ],
+      "notes": "R-857: 6 clubs, single round robin of 10 rounds, 30 rows from RSSSF (no dates). Audax Italiano champions. Table equals the rows for every club. RSSSF footnote: Santiago and Morning Star merged into Santiago Morning (santiago-fc-santiago of 1935 not merged into santiago-morning here). Serie B not staged."
+    },
+    {
+      "id": "football-association-of-chile-championship-1936",
+      "competition": "football-association-of-chile-championship",
+      "name": "1936 Liga de Valparaiso",
+      "participants": [
+        "ferroviarios-valparaiso",
+        "gimnastico-administracion-del-puerto-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-857: Champion only, no CSV (Valparaiso 1936: champion CD Valparaiso Ferroviarios, runner-up Gimnastico-Administracion del Puerto; RSSSF Liga de Valparaiso 1898-1935 \"Palmares Primera Division A\"; no table or results printed). "
+    },
+    {
+      "id": "paraguayan-primera-division-1936",
+      "competition": "paraguayan-primera-division",
+      "name": "1936 Paraguayan Liga",
+      "participants": [
+        "olimpia-asuncion",
+        "atlantida-sport-club-asuncion",
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "presidente-hayes-asuncion",
+        "atletico-corrales-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-857: 11 clubs, \"Table at Abandonment\" (RSSSF prints no headers): Olimpia 12 10 1 1 21, Atlantida and Nacional played-points, the others one number read as points; no ranks printed for ties. Abandoned November 1936 to prepare the team for the South American championship; on 28 Feb 1937 the league was not resumed and the leaders Olimpia were declared champions. One match printed (Atletico Corrales 3-2 Olimpia, 13 Nov), no fixture list, so no table check. Top scorer Flaminio Silva (Olimpia), 34. Federacion Paraguaya de Deportes (Presidente Alvear) and Liga Amateur (Atletico San Blas) champions not staged."
+    }
+  ]
+}
