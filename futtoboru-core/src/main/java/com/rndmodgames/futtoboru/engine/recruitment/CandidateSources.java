@@ -736,7 +736,7 @@ public final class CandidateSources {
     }
 
     private static void secretaryWatches(SaveGame game, Club club, Player p, float minutes) {
-        Person secretary = StaffRoles.topPostOf(game, club);
+        Person secretary = StaffRoles.secretaryOf(game, club);
         if (secretary != null && secretary.getId() != null && p != null) {
             Perception.watch(game, Observers.personKey(secretary), p, minutes);
         }

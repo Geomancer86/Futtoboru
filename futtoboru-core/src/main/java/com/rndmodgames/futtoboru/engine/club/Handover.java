@@ -36,7 +36,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * the club engages a secretary (an AI man) who keeps the paperwork desks ({@link #PAPER_DESKS}): standing desk
  * policies name him, so those letters leave the player's desk.</li>
  * <li><b>Refuse</b>: he keeps his title; the club appoints a man to the new post over him, and the desks of the powers
- * he declined ({@link #FOOTBALL_DESKS}) move to that man. A later step at the club is that man's.</li>
+ * he declined ({@link #FOOTBALL_DESKS}) move to that man. MGR-07b: that man holds the club's {@code manager} post, so
+ * he is the club's top post ({@link StaffRoles#topPostOf}) and every power of the post is his (the team sheet, the
+ * retained list, the staff), not the player's. A later step at the club is that man's.</li>
  * </ul>
  * An AI club's top post steps the same way (D31) by a seeded answer of its own fork: accepting takes the title (and a
  * secretary beside him on the {@code manager} rung); refusing, a new man takes the post and the old one stays beside
@@ -94,6 +96,7 @@ public final class Handover {
                 club.setHandover(new RungHandover(club.getRung(), NONE));
                 continue;
             }
+            seatOver(game, club, h);
             if (PENDING.equals(h.getAnswer()) && h.getReplyBy() != null && today.toEpochDay() > h.getReplyBy()) {
                 settle(game, club, true); // the default: accept
             }
@@ -105,6 +108,24 @@ public final class Handover {
         return stepped;
     }
 
+    /**
+     * MGR-07b: a save made by MGR-07 kept the man appointed over a player who refused on the record alone: he takes the
+     * club's manager post (when empty), as a refusal now gives it, so the top post and its powers are his.
+     */
+    static void seatOver(SaveGame game, Club club, RungHandover h) {
+        if (!REFUSE.equals(h.getAnswer()) || h.getAppointedId() == null || club != game.getCurrentClub()) {
+            return;
+        }
+        Profession manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
+        Person over = personById(game, h.getAppointedId());
+        if (manager == null || manager.getId() == null || over == null || club.getStaffId(manager.getId()) != null
+                || over == game.getOwner() || !club.getId().equals(over.getCurrentClubId())
+                || over.getPrimaryProfession() == null || !over.getPrimaryProfession().is(Profession.MANAGER)) {
+            return;
+        }
+        club.setStaffId(manager.getId(), over.getId());
+    }
+
     /** The club's top post is offered the rung it has reached. */
     static void crossed(SaveGame game, Club club, String rung) {
         RungHandover h = club.getHandover();
@@ -112,7 +133,8 @@ public final class Handover {
             settle(game, club, true); // a second step before the answer: the first is taken as accepted
         }
         boolean mine = club == game.getCurrentClub() && game.getOwner() != null;
-        if (mine && !REFUSE.equals(h.getAnswer())) {
+        // MGR-07b: once the man appointed over him has gone, the next step is offered to the player again
+        if (mine && (!REFUSE.equals(h.getAnswer()) || StaffRoles.appointedOver(game, club) == null)) {
             write(game, club, h, rung);
             return;
         }
@@ -196,6 +218,10 @@ public final class Handover {
             Profession manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
             if (manager != null) {
                 over.setPrimaryProfession(manager);
+                if (manager.getId() != null) {
+                    // MGR-07b: he holds the club's manager post, so the top post (and its powers) is his
+                    club.setStaffId(manager.getId(), over.getId());
+                }
             }
             h.setAppointedId(over.getId());
             moveDesks(game, club, over, FOOTBALL_DESKS);

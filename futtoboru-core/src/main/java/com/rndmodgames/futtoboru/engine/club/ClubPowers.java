@@ -7,6 +7,7 @@ import java.util.Collections;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.Ladder;
 
@@ -65,6 +66,34 @@ public final class ClubPowers {
     /** @return true when the club's top post holds the power today: the committee's vote for it is skipped */
     public static boolean topPostDecides(SaveGame game, Club club, String power) {
         return game != null && club != null && decide(game, club, power).byTopPost();
+    }
+
+    /**
+     * MGR-07b: true when the player holds his club's top post: his own club, with no man appointed over him
+     * ({@link StaffRoles#topPostOf}). Where he does not, the powers of the post are that man's: the callers that let
+     * the player decide what the top post holds ask this, and that man decides as an AI club's top post does.
+     */
+    public static boolean playerIsTopPost(SaveGame game, Club club) {
+        return game != null && club != null && game.getOwner() != null && club == game.getCurrentClub()
+                && StaffRoles.topPostOf(game, club) == game.getOwner();
+    }
+
+    /**
+     * MGR-07b: true when the power is the top post's at the player's club today and the post is held by the man
+     * appointed over him (the player refused it): that man decides it, as an AI club's top post would.
+     */
+    public static boolean overThePlayer(SaveGame game, Club club, String power) {
+        LocalDate today = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        return overThePlayer(game, club, power, today);
+    }
+
+    /** MGR-07b: {@link #overThePlayer(SaveGame, Club, String)} on a date (a match day). */
+    public static boolean overThePlayer(SaveGame game, Club club, String power, LocalDate date) {
+        if (game == null || club == null || date == null || game.getOwner() == null
+                || club != game.getCurrentClub() || playerIsTopPost(game, club)) {
+            return false;
+        }
+        return decide(roles(game), club, power, date).byTopPost();
     }
 
     /** @return each power the panel lists and who decides it at the club on the date */

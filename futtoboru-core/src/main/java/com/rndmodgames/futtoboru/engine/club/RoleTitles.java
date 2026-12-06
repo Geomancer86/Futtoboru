@@ -4,8 +4,10 @@ import java.time.LocalDate;
 import java.util.Collections;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -62,6 +64,25 @@ public final class RoleTitles {
     /** @return the shown title of the club's top post today ("Secretary", "Secretary-manager", "Coach (entrenador)") */
     public static String shown(SaveGame game, Club club) {
         return of(game, club).shown();
+    }
+
+    /**
+     * MGR-07b: the shown title of a man's post at the club today: the club's top post reads the club's rung
+     * ({@link #shown}); a man who refused the step and kept his lower post (the player under the man appointed over
+     * him) reads the rung of his own engagement ({@link Person#getContractTitle}).
+     */
+    public static String shownFor(SaveGame game, Club club, Person person) {
+        String held = person != null ? person.getContractTitle() : null;
+        if (club == null || held == null || StaffRoles.topPostOf(game, club) == person) {
+            return shown(game, club);
+        }
+        Ladder ladder = ladder();
+        if (ladder.rung(held) == null) {
+            return shown(game, club);
+        }
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        LocalDate on = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : LocalDate.MIN;
+        return new Title(held, ladder.label(country, held, on), ladder.nativeLabel(country, held, on)).shown();
     }
 
     /**
