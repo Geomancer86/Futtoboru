@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| MGR-06 (D73, MANAGER_CAREER): committee selection on the eve of the match | WORKSTATION | `ws/MGR-06` | 2026-12-06 |
 | MGR-08 (D73, MANAGER_CAREER): manager / secretary-manager posts on the job board | WORKSTATION | `ws/MGR-08` | 2026-12-06 |
-| MGR-05 (D73, MANAGER_CAREER): powers wired + Who decides panel | WORKSTATION | `ws/MGR-05` | 2026-12-06 |
 | C2-08 (D73, COMPETITIONS_V2): test matches + playoff links | WORKSTATION | `ws/C2-08` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
 | FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
