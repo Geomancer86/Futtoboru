@@ -450,10 +450,15 @@ public class GameData {
                 "qualificationDay", "monthday", "edges", "list:qualification_edge!",
                 "constraints", "enums:qualification_constraint", "excludeIfIn", "refs:competition",
                 "perAssociation", "int", "fallback", "enum:qualification_fallback", "sources", "strs!",
-                "confidence", "enum:data_confidence!", "notes", "str");
+                "confidence", "enum:data_confidence!", "notes", "str",
+                // C2-13 (engine/cup/Qualification): the most clubs the edges name, only the named enter
+                "count", "int", "closed", "bool");
         spec("qualification_edge", "source", "enum:qualification_source!", "competition", "ref:competition",
                 "pyramid", "ref:pyramid", "level", "int", "topFlights", "bool", "places", "nums",
-                "perAssociation", "int", "stage", "str", "count", "int", "clubs", "refs:club", "notes", "str");
+                "perAssociation", "int", "stage", "str", "count", "int", "clubs", "refs:club", "notes", "str",
+                // C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
+                "fill", "bool", "round", "str", "fallback", "enum:qualification_fallback",
+                "qualificationDay", "monthday");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",

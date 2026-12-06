@@ -1,0 +1,424 @@
+package com.rndmodgames.futtoboru.engine.cup;
+
+import java.time.LocalDate;
+import java.time.MonthDay;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.Function;
+import java.util.function.Predicate;
+
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * C2-13 (COMPETITIONS_V2 2.5, D73): the qualification graph of {@code qualification.json}. A record names a target
+ * competition, the seasons it covers and its edges, each from an outcome of a finished edition (a league place, a cup's
+ * winner or runner-up, a stage reached, the holders, a committee list) to an entry of the target:
+ *
+ * <pre>
+ * { "to": "fa-cup", "from": "1888-89", "until": "1926-27", "count": 16,
+ *   "edges": [ { "source": "HOLDER" }, { "source": "STAGE", "stage": "L16" },
+ *              { "source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1], "fill": true } ],
+ *   "constraints": ["notAlreadyIn"], "fallback": "NEXT_PLACE" }
+ * </pre>
+ *
+ * <ul>
+ * <li><b>Edges</b> are taken in order; a club enters once (the first edge that names it, {@code notAlreadyIn} always
+ * holds), the record's {@code count} (or the caller's limit) caps the total.</li>
+ * <li><b>Fallback</b> ({@code NEXT_PLACE} / {@code RUNNER_UP}, the edge's own or the record's): when the club an edge
+ * names is already in, excluded or cannot field a side, the next club of the same outcome takes its place (the next
+ * table place, the cup's runner-up); {@code NONE}: nobody. {@code CUP_RUNNER_UP_IF_DOUBLE} names the runner-up only when
+ * the winner qualified elsewhere (by another edge, or excluded: in the European Cup).</li>
+ * <li><b>Constraints</b>: {@code excludeIfIn} (clubs entered in those competitions stay out), {@code oneClubPerCity}.</li>
+ * <li><b>Qualification day</b>: each source is read as its last edition finished by that day of the target's start
+ * year ({@link #qualificationDate}); no day: the last finished edition.</li>
+ * <li><b>closed</b>: only the clubs the edges name enter (a continental cup); otherwise every eligible club enters and
+ * the edges name who is exempt (the FA Cup).</li>
+ * </ul>
+ * A national cup reads its exemptions here ({@link CupEntry#next}, {@link CupStructure#entry}); AI clubs and the
+ * player's club alike (D31). {@code PYRAMID} edges stay with the pyramid's moves ({@code PyramidSeason}), and
+ * {@code topFlights} / {@code perAssociation} wait for the continental cups: both resolve to nobody here.
+ */
+public final class Qualification {
+
+    public static final String LEAGUE_PLACE = "LEAGUE_PLACE";
+    public static final String CUP_WINNER = "CUP_WINNER";
+    public static final String CUP_RUNNER_UP_IF_DOUBLE = "CUP_RUNNER_UP_IF_DOUBLE";
+    public static final String HOLDER = "HOLDER";
+    public static final String INVITATION = "INVITATION";
+    public static final String NOMINEE = "NOMINEE";
+    public static final String STAGE = "STAGE";
+
+    public static final String NEXT_PLACE = "NEXT_PLACE";
+    public static final String RUNNER_UP = "RUNNER_UP";
+    public static final String NONE = "NONE";
+
+    public static final String ONE_CLUB_PER_CITY = "oneClubPerCity";
+
+    /**
+     * One edge: its source and the fields that source reads. {@code round}: the round the clubs it names enter (null:
+     * the target's own rule); {@code fallback}: the edge's own (null: the record's); {@code qualificationDay}: the
+     * edge's own day (null: the record's).
+     */
+    public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
+            List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
+            String fallback, MonthDay qualificationDay) {
+    }
+
+    /** One record of {@code qualification.json}. */
+    public record Rule(String to, int from, int until, MonthDay qualificationDay, List<Edge> edges,
+            Set<String> constraints, List<String> excludeIfIn, String fallback, Integer count, boolean closed) {
+
+        /** The edges of a source, in order. */
+        public List<Edge> edges(String source) {
+            List<Edge> out = new ArrayList<>();
+            for (Edge e : edges) {
+                if (source.equals(e.source())) {
+                    out.add(e);
+                }
+            }
+            return out;
+        }
+
+        /** The day the sources are read for the edition starting {@code startYear} (null: no day, the last finished). */
+        public LocalDate qualificationDate(int startYear) {
+            return qualificationDay != null ? qualificationDay.atYear(startYear) : null;
+        }
+
+        /** The day an edge's source is read: its own day, else the record's (null: the last finished). */
+        public LocalDate qualificationDate(Edge e, int startYear) {
+            return e.qualificationDay() != null ? e.qualificationDay().atYear(startYear) : qualificationDate(startYear);
+        }
+    }
+
+    /**
+     * What the graph reads from the world: each source as its last edition finished by the qualification day. A
+     * competition id is a data id; {@code null} names the target itself (and, for a table, the target's own league).
+     */
+    public interface Outcomes {
+
+        /** The winners of the competition's last edition finished by {@code by} (null: the last finished), or null. */
+        Long holder(String competition, LocalDate by);
+
+        /** The finalists of a cup's last finished edition, winner first (empty: none). */
+        List<Long> finalists(String competition, LocalDate by);
+
+        /** A league's last final table, top first ({@code competition} a league id; null: the target's league). */
+        List<Long> table(String competition, LocalDate by);
+
+        /** The last final table of the league at {@code level} of a pyramid, top first. */
+        List<Long> table(String pyramid, int level, LocalDate by);
+
+        /**
+         * The clubs that reached {@code stage} of the competition's last finished edition, furthest first (the
+         * holders first), by id on an equal run: {@code L16} the round with sixteen clubs left (counted back from the
+         * final), {@code QF}, {@code SF}, {@code F}.
+         */
+        List<Long> reached(String competition, String stage, LocalDate by);
+
+        /** The clubs entered in a competition's edition of the target's season (excludeIfIn). */
+        Set<Long> entrants(String competition);
+
+        /** A club by its data id (an invitation list), or null. */
+        Long club(String dataId);
+
+        /** A club's town (oneClubPerCity), or null. */
+        String town(Long club);
+    }
+
+    /** The clubs that qualify, in order, each with the edge that named it. */
+    public record Result(Map<Long, Edge> picks) {
+
+        public List<Long> clubs() {
+            return new ArrayList<>(picks.keySet());
+        }
+
+        /** The clubs named by an edge of a source. */
+        public Set<Long> by(String source) {
+            Set<Long> out = new HashSet<>();
+            picks.forEach((c, e) -> {
+                if (source.equals(e.source())) {
+                    out.add(c);
+                }
+            });
+            return out;
+        }
+    }
+
+    private Qualification() {
+    }
+
+    // ------------------------------------------------------------------------------------------------ resolving
+
+    /**
+     * Resolves a rule.
+     *
+     * @param startYear the target edition's start year (the qualification day's year)
+     * @param eligible a club that can enter at all (an XI and a ground, a member of the cup's association)
+     * @param limit at most this many clubs (0 or less: the rule's {@code count}, else no cap)
+     */
+    public static Result resolve(Rule rule, Outcomes world, int startYear, Predicate<Long> eligible, int limit) {
+        int cap = limit > 0 ? limit : rule.count() != null ? rule.count() : Integer.MAX_VALUE;
+        Map<Long, Edge> picks = new LinkedHashMap<>();
+        Set<Long> excluded = new HashSet<>();
+        for (String c : rule.excludeIfIn() != null ? rule.excludeIfIn() : List.<String>of()) {
+            excluded.addAll(world.entrants(c));
+        }
+        Set<String> towns = new HashSet<>();
+        boolean perCity = rule.constraints() != null && rule.constraints().contains(ONE_CLUB_PER_CITY);
+        Predicate<Long> free = id -> id != null && !picks.containsKey(id) && !excluded.contains(id)
+                && eligible.test(id) && !(perCity && world.town(id) != null && towns.contains(world.town(id)));
+        for (Edge e : rule.edges()) {
+            if (picks.size() >= cap) {
+                break;
+            }
+            String fallback = e.fallback() != null ? e.fallback() : rule.fallback() != null ? rule.fallback() : NONE;
+            boolean walk = NEXT_PLACE.equals(fallback) || RUNNER_UP.equals(fallback);
+            LocalDate by = rule.qualificationDate(e, startYear);
+            List<Long> named = new ArrayList<>();
+            switch (e.source()) {
+            case HOLDER: {
+                Long h = world.holder(e.competition(), by);
+                if (free.test(h)) {
+                    named.add(h);
+                }
+                break;
+            }
+            case CUP_WINNER: {
+                List<Long> f = world.finalists(e.competition(), by);
+                for (int i = 0; i < f.size() && named.isEmpty() && (i == 0 || walk); i++) {
+                    if (free.test(f.get(i))) {
+                        named.add(f.get(i));
+                    }
+                }
+                break;
+            }
+            case CUP_RUNNER_UP_IF_DOUBLE: {
+                List<Long> f = world.finalists(e.competition(), by);
+                Edge winnerBy = f.isEmpty() ? null : picks.get(f.get(0));
+                boolean elsewhere = winnerBy != null && !(CUP_WINNER.equals(winnerBy.source())
+                        && java.util.Objects.equals(winnerBy.competition(), e.competition()));
+                if (f.size() > 1 && (elsewhere || excluded.contains(f.get(0))) && free.test(f.get(1))) {
+                    named.add(f.get(1));
+                }
+                break;
+            }
+            case LEAGUE_PLACE:
+                named.addAll(places(e, world, by, free, walk, cap - picks.size()));
+                break;
+            case STAGE: {
+                int want = e.count() != null ? e.count() : Integer.MAX_VALUE;
+                for (Long c : world.reached(e.competition(), e.stage(), by)) {
+                    if (named.size() >= want) {
+                        break;
+                    }
+                    if (free.test(c) && !named.contains(c)) {
+                        named.add(c);
+                    }
+                }
+                break;
+            }
+            case INVITATION:
+            case NOMINEE:
+                for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
+                    Long c = world.club(d);
+                    if (free.test(c) && !named.contains(c)) {
+                        named.add(c);
+                    }
+                }
+                break;
+            default:
+                break; // PYRAMID: the pyramid's moves; topFlights: the continental cups (later cards)
+            }
+            for (Long c : named) {
+                if (picks.size() >= cap) {
+                    break;
+                }
+                if (free.test(c)) {
+                    picks.put(c, e);
+                    if (perCity && world.town(c) != null) {
+                        towns.add(world.town(c));
+                    }
+                }
+            }
+        }
+        return new Result(Collections.unmodifiableMap(picks));
+    }
+
+    /**
+     * A {@code LEAGUE_PLACE} edge's clubs: the clubs at its places; with a fallback, a taken place passes to the next
+     * free club down the table, so the edge names as many clubs as it has places; {@code fill}: from its first place
+     * down the table until {@code room} is used.
+     */
+    private static List<Long> places(Edge e, Outcomes world, LocalDate by, Predicate<Long> free, boolean walk,
+            int room) {
+        if (e.topFlights() || e.places() == null || e.places().isEmpty()) {
+            return List.of();
+        }
+        List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
+                : world.table(e.competition(), by);
+        List<Long> out = new ArrayList<>();
+        int first = Integer.MAX_VALUE;
+        for (Integer p : e.places()) {
+            first = Math.min(first, p);
+        }
+        if (e.fill() || walk) {
+            int want = e.fill() ? room : e.places().size();
+            for (int i = Math.max(0, first - 1); i < table.size() && out.size() < want; i++) {
+                if (free.test(table.get(i))) {
+                    out.add(table.get(i));
+                }
+            }
+            return out;
+        }
+        for (Integer p : e.places()) {
+            if (p != null && p >= 1 && p <= table.size() && free.test(table.get(p - 1))) {
+                out.add(table.get(p - 1));
+            }
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------------ data
+
+    /**
+     * The FA Cup's exemptions as the code had them before the graph (F13, {@link CupEntry}): the holders, the clubs of
+     * last season's last sixteen (furthest first), topped up from the target's league table. Used by a cup with no
+     * record for the season (the Scottish Cup, a test world with no data).
+     */
+    public static Rule defaultExemptions() {
+        return new Rule(null, Integer.MIN_VALUE, Integer.MAX_VALUE, null,
+                List.of(new Edge(HOLDER, null, null, null, false, null, false, null, null, null, null, null, null),
+                        new Edge(STAGE, null, null, null, false, null, false, "L" + CupEntry.EXEMPT_LAST, null, null,
+                                null, null, null),
+                        new Edge(LEAGUE_PLACE, null, null, null, false, List.of(1), true, null, null, null, null,
+                                null, null)),
+                Set.of("notAlreadyIn"), List.of(), NONE, CupEntry.EXEMPT_COUNT, false);
+    }
+
+    /** The record for the target's season starting {@code startYear} (the latest {@code from} that covers it), or null. */
+    public static Rule at(String to, int startYear) {
+        if (to == null) {
+            return null;
+        }
+        Rule found = null;
+        for (Rule r : rules()) {
+            if (to.equals(r.to()) && r.from() <= startYear && startYear <= r.until()
+                    && (found == null || r.from() >= found.from())) {
+                found = r;
+            }
+        }
+        return found;
+    }
+
+    /** Parses one record. */
+    public static Rule parse(JsonValue v) {
+        return parse(v::get);
+    }
+
+    /** Parses one record from its fields (a JSON object's, a loaded record's). */
+    static Rule parse(Function<String, JsonValue> field) {
+        List<Edge> edges = new ArrayList<>();
+        for (JsonValue e = child(field.apply("edges")); e != null; e = e.next) {
+            edges.add(edge(e));
+        }
+        String until = str(field.apply("until"));
+        MonthDay md = monthDay(str(field.apply("qualificationDay")));
+        JsonValue count = field.apply("count");
+        JsonValue closed = field.apply("closed");
+        return new Rule(str(field.apply("to")), TieRules.seasonYear(str(field.apply("from"))),
+                until != null ? TieRules.seasonYear(until) : Integer.MAX_VALUE, md, edges,
+                new HashSet<>(strings(field.apply("constraints"))), strings(field.apply("excludeIfIn")),
+                str(field.apply("fallback")), count != null && count.isNumber() ? count.asInt() : null,
+                closed != null && closed.isBoolean() && closed.asBoolean());
+    }
+
+    private static Edge edge(JsonValue e) {
+        List<Integer> places = new ArrayList<>();
+        for (JsonValue p = child(e.get("places")); p != null; p = p.next) {
+            places.add(p.asInt());
+        }
+        JsonValue level = e.get("level");
+        JsonValue count = e.get("count");
+        return new Edge(e.getString("source", null), e.getString("competition", null), e.getString("pyramid", null),
+                level != null && level.isNumber() ? level.asInt() : null, e.getBoolean("topFlights", false), places,
+                e.getBoolean("fill", false), e.getString("stage", null),
+                count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
+                e.getString("round", null), e.getString("fallback", null),
+                monthDay(e.getString("qualificationDay", null)));
+    }
+
+    /** A {@code MM-DD} day, or null. */
+    private static MonthDay monthDay(String day) {
+        if (day == null || !day.matches("\\d{2}-\\d{2}")) {
+            return null;
+        }
+        try {
+            return MonthDay.of(Integer.parseInt(day.substring(0, 2)), Integer.parseInt(day.substring(3)));
+        } catch (java.time.DateTimeException ex) {
+            return null;
+        }
+    }
+
+    private static String str(JsonValue v) {
+        return v != null && v.isString() ? v.asString() : null;
+    }
+
+    private static List<String> strings(JsonValue list) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue x = child(list); x != null; x = x.next) {
+            out.add(x.asString());
+        }
+        return out;
+    }
+
+    private static JsonValue child(JsonValue list) {
+        return list != null && list.isArray() ? list.child : null;
+    }
+
+    /** Test hook: the records, over the data (null: the data). */
+    static volatile List<Rule> testRules;
+
+    /** Test hook: replaces every record with these (JSON array text; null clears the hook). */
+    static void testRules(String json) {
+        if (json == null) {
+            testRules = null;
+            return;
+        }
+        List<Rule> out = new ArrayList<>();
+        for (JsonValue v = new JsonReader().parse(json).child; v != null; v = v.next) {
+            out.add(parse(v));
+        }
+        testRules = out;
+    }
+
+    private static final Map<GameData, List<Rule>> CACHE = Collections.synchronizedMap(new java.util.WeakHashMap<>());
+
+    private static List<Rule> rules() {
+        List<Rule> forTest = testRules;
+        if (forTest != null) {
+            return forTest;
+        }
+        DatabaseLoader loader = DatabaseLoader.getInstance();
+        GameData data = loader != null ? loader.getGameData() : null;
+        if (data == null) {
+            return List.of();
+        }
+        return CACHE.computeIfAbsent(data, d -> {
+            List<Rule> out = new ArrayList<>();
+            for (DataRecord r : d.records("qualification", null)) {
+                out.add(parse(r::raw));
+            }
+            return out;
+        });
+    }
+}

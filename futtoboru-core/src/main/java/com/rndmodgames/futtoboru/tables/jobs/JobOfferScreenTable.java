@@ -131,6 +131,8 @@ public class JobOfferScreenTable extends VisTable {
                     offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
                             : LanguageModLoader.getValue("not_available"));
 
+            // MGR-11 (D73): a post abroad says why it weighs differently (name by distance, months to settle)
+            JobBoardScreenTable.abroadRow(card, currentGame, currentGame.getOwner(), club, 2);
             if (offer.isApproach()) {
                 // CAREER-03: the club wrote to him; they say why
                 card.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)

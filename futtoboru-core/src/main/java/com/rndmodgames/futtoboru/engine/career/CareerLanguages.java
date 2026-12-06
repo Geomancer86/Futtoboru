@@ -53,14 +53,15 @@ public final class CareerLanguages {
             Map.entry("post.points-per-level", 4.0), Map.entry("post.target-level", 3.0),
             Map.entry("post.confidence-per-level", 3.0), Map.entry("tour.surcharge", 0.25),
             Map.entry("learn.months-per-level", 12.0), Map.entry("classes.fee", 360.0),
-            Map.entry("classes.credit-per-week", 0.25));
+            Map.entry("classes.credit-per-week", 0.25), Map.entry("abroad.discount-country", 0.8),
+            Map.entry("abroad.discount-continent", 0.5), Map.entry("abroad.settle-months-per-level", 3.0));
     private static Map<String, Double> numbers;
 
 
     private CareerLanguages() {
     }
 
-    private static synchronized double num(String id) {
+    static synchronized double num(String id) {
         if (numbers == null) {
             Map<String, Double> m = new HashMap<>(FALLBACK);
             try (InputStream in = CareerLanguages.class.getClassLoader().getResourceAsStream(FILE)) {
@@ -191,7 +192,7 @@ public final class CareerLanguages {
 
     // ----------------------------------------------------------------------------------------------- 2. a post abroad
 
-    private static int shortOf(Person man, Club club) {
+    static int shortOf(Person man, Club club) {
         String lang = languageOf(club);
         return Math.max(0, (int) num("post.target-level") - speak(man, lang));
     }
