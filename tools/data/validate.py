@@ -295,10 +295,15 @@ SPECS = {
                 # ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country (currencies.json ids); the
                 # currencyPerPound fields above stay read for old data until ECO-04/05 move the engine
                 "currencies": ("list:country_currency", False),
+                # W65-03 (D73, WORLD_1965 §4.2): dated spells in FIFA and the confederations (authorities.json ids)
+                "memberships": ("list:country_membership", False),
                 # W65-02: where a historical state's dates come from
                 "confidence": ("enum:confidence", False), "sources": ("strs", False), "notes": ("str", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
+    # W65-03: one spell of the country's association in a governing body (from..until inclusive; no until = still in)
+    "country_membership": {"body": ("str", True), "from": ("date", True), "until": ("date", False),
+                           "confidence": ("enum:confidence", False), "sources": ("strs", True), "notes": ("str", False)},
     "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),
                          "notes": ("str", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
@@ -1225,6 +1230,57 @@ def check_country_dates(rec: dict, where: str, rep: Report):
             rep.error(f"{w}.from", f"{f} is after the country's `until` {end}")
         if isinstance(n.get("name"), str) and not n["name"].strip():
             rep.error(f"{w}.name", "empty")
+    check_country_memberships(rec, where, rep)
+
+
+def check_country_memberships(rec: dict, where: str, rep: Report):
+    """W65-03: a country's spells in one body run oldest first and never overlap (a partial `until` covers its whole
+    year or month), each `until` is not before its `from`, and every spell lies inside the state's own dates. That the
+    body is an authorities.json id founded by then is checked across files (`check_membership_bodies`)."""
+    start, end = rec.get("from"), rec.get("until")
+    last: dict = {}  # body -> the previous spell's until ("" = still open)
+    for i, m in enumerate(rec.get("memberships") or []):
+        if not isinstance(m, dict) or not _dated(m.get("from")):
+            continue
+        b, f, u, w = m.get("body"), m["from"], m.get("until"), f"{where}.memberships[{i}]"
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if b in last:
+            prev = last[b]
+            if prev == "" or f <= prev or f.startswith(prev):
+                rep.error(f"{w}.from", f"{f} overlaps the spell before in `{b}` (until {prev or 'open'}): "
+                                       "spells run oldest first")
+        last[b] = u if _dated(u) else ""
+        if _dated(start) and f < start:
+            rep.error(f"{w}.from", f"{f} is before the country's `from` {start}")
+        if _dated(end) and (not _dated(u) or u > end):
+            rep.error(f"{w}.until", f"runs past the country's `until` {end}")
+
+
+def check_membership_bodies(countries, authorities, rep: Report):
+    """W65-03: every membership `body` is an authorities.json id, and no spell starts before the body was founded."""
+    founded = {a["id"]: str(a.get("founded", ""))[:10] for a in authorities
+               if isinstance(a, dict) and isinstance(a.get("id"), str)}
+    for recs, where in countries:
+        for i, c in enumerate(recs):
+            for j, m in enumerate((c.get("memberships") or []) if isinstance(c, dict) else []):
+                if not isinstance(m, dict) or not isinstance(m.get("body"), str):
+                    continue
+                w = f"{where}[{i}].memberships[{j}]"
+                if m["body"] not in founded:
+                    rep.error(f"{w}.body", f"`{m['body']}` is not in authorities.json")
+                elif _dated(m.get("from")) and _dated(founded[m["body"]]) \
+                        and m["from"] < founded[m["body"]][:len(m["from"])]:
+                    rep.error(f"{w}.from", f"{m['from']} is before `{m['body']}` was founded ({founded[m['body']]})")
+
+
+def membership_on(rec: dict, body: str, day: str) -> bool:
+    """W65-03: true when the country's association was in `body` on `day` (same rule as Java Bodies.memberOn)."""
+    for m in rec.get("memberships") or []:
+        f, u = m.get("from"), m.get("until")
+        if m.get("body") == body and f <= day and (u is None or day <= u or day.startswith(u)):
+            return True
+    return False
 
 
 def country_name_on(rec: dict, day: str) -> str:
@@ -3727,6 +3783,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_events: list[tuple[object, str]] = []
     era_bodies: list[tuple[object, str]] = []
     authority_ids: set = set()
+    authority_rows: list = []
+    country_files: list[tuple[list, str]] = []
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
@@ -3900,6 +3958,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 pyramid_files.append((data, where))
             if spec_name == "authority":
                 authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
+                authority_rows.extend(data)
+            if spec_name == "country":  # W65-03: memberships name authorities (cross-file)
+                country_files.append((data, where))
             if spec_name == "contract_band":
                 check_contract_bands(data, where, rep)
             if spec_name == "economy":
@@ -3920,6 +3981,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_membership_bodies(country_files, authority_rows, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)

@@ -49,6 +49,26 @@
         "currency": "ars-ley",
         "from": "1970-01-01"
       }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1912-07-01",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+        ]
+      },
+      {
+        "body": "conmebol",
+        "from": "1916-07-09",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ],
+        "notes": "founding member"
+      }
     ]
   },
   {
@@ -121,7 +141,17 @@
     "id": "bolivia",
     "name": "Bolivia",
     "continent": "south-america",
-    "southernHemisphere": true
+    "southernHemisphere": true,
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1926",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ]
+      }
+    ]
   },
   {
     "id": "bosnia-and-herzegovina",
@@ -152,6 +182,17 @@
       {
         "currency": "brl-cruzeiro-novo",
         "from": "1967-02-13"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1916-07-09",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -209,7 +250,18 @@
     "id": "chile",
     "name": "Chile",
     "continent": "south-america",
-    "southernHemisphere": true
+    "southernHemisphere": true,
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1916-07-09",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ],
+        "notes": "founding member"
+      }
+    ]
   },
   {
     "id": "china",
@@ -219,7 +271,17 @@
   {
     "id": "colombia",
     "name": "Colombia",
-    "continent": "south-america"
+    "continent": "south-america",
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1936",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ]
+      }
+    ]
   },
   {
     "id": "comoros",
@@ -365,7 +427,17 @@
   {
     "id": "ecuador",
     "name": "Ecuador",
-    "continent": "south-america"
+    "continent": "south-america",
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1927",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ]
+      }
+    ]
   },
   {
     "id": "egypt",
@@ -385,6 +457,46 @@
     "currencies": [
       {
         "currency": "gbp"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1905-04-14",
+        "until": "1920",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ],
+        "notes": "joined 14 April 1905; out 1920-1924 (would not meet the Central Powers) and 1928-1946 (broken-time payments); infobox years only, the days are not printed"
+      },
+      {
+        "body": "fifa",
+        "from": "1924",
+        "until": "1928",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association"
+        ]
+      },
+      {
+        "body": "fifa",
+        "from": "1946",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -438,6 +550,27 @@
         "currency": "frf",
         "from": "1960-01-01"
       }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1904-05-21",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/French_Football_Federation",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ],
+        "notes": "founding member; held by the USFSA (1904), the CFI (1907) and the FFF (1919) in turn, no gap printed"
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/French_Football_Federation"
+        ],
+        "notes": "founding member"
+      }
     ]
   },
   {
@@ -459,6 +592,35 @@
         "currency": "dem",
         "from": "1948-06-21",
         "notes": "West Germany; the Mark/Reichsmark before 1948 is not staged yet"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1904-05-21",
+        "until": "1945-11",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/German_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ],
+        "notes": "joined by telegram on the founding day (not counted a founder); FIFA banned the dissolved DFB in November 1945 (day not printed). 1949-1990: west-germany. Reunified Germany continues the West German membership from 3 Oct 1990"
+      },
+      {
+        "body": "fifa",
+        "from": "1990-10-03",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/German_Football_Association"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1990-10-03",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/German_Football_Association"
+        ]
       }
     ]
   },
@@ -553,7 +715,46 @@
       "https://en.wikipedia.org/wiki/Government_of_Ireland_Act_1920",
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
     ],
-    "notes": "W65-02 (D73 Q3): the IFA side; Northern Ireland from partition (3 May 1921)"
+    "notes": "W65-02 (D73 Q3): the IFA side; Northern Ireland from partition (3 May 1921)",
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1911",
+        "until": "1920",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irish_Football_Association"
+        ],
+        "notes": "the IFA; out 1920-1924 (would not meet the Central Powers) and 1928-1946 (broken-time payments); infobox years only, the days are not printed"
+      },
+      {
+        "body": "fifa",
+        "from": "1924",
+        "until": "1928",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irish_Football_Association"
+        ]
+      },
+      {
+        "body": "fifa",
+        "from": "1946",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irish_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irish_Football_Association"
+        ],
+        "notes": "founding member"
+      }
+    ]
   },
   {
     "id": "israel",
@@ -567,6 +768,25 @@
     "currencies": [
       {
         "currency": "itl"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1905",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -726,7 +946,18 @@
   {
     "id": "mexico",
     "name": "Mexico",
-    "continent": "north-america"
+    "continent": "north-america",
+    "memberships": [
+      {
+        "body": "concacaf",
+        "from": "1961-09-18",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONCACAF"
+        ],
+        "notes": "founding member"
+      }
+    ]
   },
   {
     "id": "micronesia",
@@ -792,6 +1023,27 @@
     "currencies": [
       {
         "currency": "nlg"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1904-05-21",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ],
+        "notes": "founding member"
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -860,12 +1112,32 @@
     "id": "paraguay",
     "name": "Paraguay",
     "continent": "south-america",
-    "southernHemisphere": true
+    "southernHemisphere": true,
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1921",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ]
+      }
+    ]
   },
   {
     "id": "peru",
     "name": "Peru",
-    "continent": "south-america"
+    "continent": "south-america",
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1925",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ]
+      }
+    ]
   },
   {
     "id": "philippines",
@@ -885,6 +1157,25 @@
       {
         "currency": "pte",
         "from": "1911-05-22"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1923",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Portuguese_Football_Federation"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Portuguese_Football_Federation"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -951,6 +1242,45 @@
     "currencies": [
       {
         "currency": "gbp"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1910",
+        "until": "1920",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+        ],
+        "notes": "out 1920-1924 (would not meet the Central Powers) and 1928-1946 (broken-time payments); infobox years only, the days are not printed"
+      },
+      {
+        "body": "fifa",
+        "from": "1924",
+        "until": "1928",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+        ]
+      },
+      {
+        "body": "fifa",
+        "from": "1946",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_Association",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -1049,6 +1379,26 @@
     "currencies": [
       {
         "currency": "esp"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1914",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+        ],
+        "notes": "the RFEF (founded 1913); Madrid FC sat at FIFA's founding in 1904 as a club, not stored"
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -1177,7 +1527,18 @@
     "name": "Uruguay",
     "continent": "south-america",
     "southernHemisphere": true,
-    "friendlyReach": "river-plate"
+    "friendlyReach": "river-plate",
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1916-07-09",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ],
+        "notes": "founding member"
+      }
+    ]
   },
   {
     "id": "uzbekistan",
@@ -1197,7 +1558,18 @@
   {
     "id": "venezuela",
     "name": "Venezuela",
-    "continent": "south-america"
+    "continent": "south-america",
+    "memberships": [
+      {
+        "body": "conmebol",
+        "from": "1953",
+        "confidence": "unverified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/CONMEBOL"
+        ],
+        "notes": "membership table 1953; the history section says 1952"
+      }
+    ]
   },
   {
     "id": "vietnam",
@@ -1212,6 +1584,45 @@
     "currencies": [
       {
         "currency": "gbp"
+      }
+    ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1910",
+        "until": "1920",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+        ],
+        "notes": "out 1920-1924 (would not meet the Central Powers) and 1928-1946 (broken-time payments); infobox years only, the days are not printed"
+      },
+      {
+        "body": "fifa",
+        "from": "1924",
+        "until": "1928",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+        ]
+      },
+      {
+        "body": "fifa",
+        "from": "1946",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Wales",
+          "https://en.wikipedia.org/wiki/History_of_FIFA"
+        ]
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+        ],
+        "notes": "founding member"
       }
     ]
   },
@@ -1231,7 +1642,29 @@
       "https://en.wikipedia.org/wiki/Basic_Law_for_the_Federal_Republic_of_Germany",
       "https://en.wikipedia.org/wiki/German_reunification"
     ],
-    "notes": "W65-02 (D73 Q1 B): its own id; Basic Law promulgated 23 May 1949; reunified as germany on 3 Oct 1990"
+    "notes": "W65-02 (D73 Q1 B): its own id; Basic Law promulgated 23 May 1949; reunified as germany on 3 Oct 1990",
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1950-09-22",
+        "until": "1990-10-02",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/German_Football_Association"
+        ],
+        "notes": "the DFB refounded 1950; full FIFA membership granted 22 September 1950"
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "until": "1990-10-02",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/German_Football_Association"
+        ],
+        "notes": "founding member"
+      }
+    ]
   },
   {
     "id": "yemen",
