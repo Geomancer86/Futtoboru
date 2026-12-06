@@ -331,18 +331,35 @@ public final class EraProfile {
      * scope {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
      */
     public Resolved scoped(LocalDate date, String country, String competition, String family) {
-        return resolve(date, country, competition, family, true);
+        return scoped(date, country, competition, family, null);
+    }
+
+    /**
+     * FIX-SCOPE65: as {@link #scoped(LocalDate, String, String, String)}; on a country read with no competition, an
+     * event scoped to competitions applies only when one of them belongs to {@code country} ({@code competitionCountry}
+     * gives a competition's country; null keeps the unfiltered behaviour). England's League substitute rule no longer
+     * reaches an Argentine read.
+     */
+    public Resolved scoped(LocalDate date, String country, String competition, String family,
+            java.util.function.Function<String, String> competitionCountry) {
+        return resolve(date, country, competition, family, true, competitionCountry);
     }
 
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry) {
+        return resolve(date, country, competition, family, strictCountry, null);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry, java.util.function.Function<String, String> competitionCountry) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
             }
-            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)) {
+            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)
+                    || !competitionsInCountry(e, country, competition, competitionCountry)) {
                 continue; // folded into the baseline, or not for this country / competition
             }
             for (Effect f : e.effects()) {
@@ -450,6 +467,20 @@ public final class EraProfile {
         }
         out.sort(Comparator.comparing(Event::announced));
         return out;
+    }
+
+    /** FIX-SCOPE65: a country read without a competition takes competition-scoped events of that country only. */
+    private static boolean competitionsInCountry(Event e, String country, String competition,
+            java.util.function.Function<String, String> competitionCountry) {
+        if (competitionCountry == null || competition != null || country == null || e.competitions().isEmpty()) {
+            return true;
+        }
+        for (String c : e.competitions()) {
+            if (country.equals(competitionCountry.apply(c))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static boolean inScope(Event e, String country, String competition, String family,

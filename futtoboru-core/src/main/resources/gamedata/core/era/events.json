@@ -1777,6 +1777,32 @@
     "notes": "PACK-25: in force from the first League Saturday of 1925-26, 29 August 1925 (the 1925-26 calendar: club season pages show the first matches that day); it was 1 September, so a 1925-26 career played its opening day under the old law."
   },
   {
+    "id": "afa-1931-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-19",
+    "effective": "1931-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1931-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Liga_Argentina_de_Football"
+    ],
+    "notes": "ER65-04 (D73, ERA_RULES_1946_1966 5): the Liga Argentina de Football, founded 19 May 1931 by the clubs that broke with the amateur association, plays the first professional championship from 31 May 1931 (eighteen clubs, double round robin); the two bodies unite as the AFA on 3 November 1934. News only: no era parameter models professionalism. The staging rows press-1931-0519-liga-argentina-de-football-founded / press-1931-0531-liga-argentina-first-professional-matchday tell the same story: drop them when staging is promoted."
+  },
+  {
     "id": "press-1931-laceless-ball",
     "kind": "ball",
     "authority": "press",
@@ -1960,6 +1986,38 @@
       "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
     ],
     "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "afa-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-04-21",
+    "effective": "1946-04-21",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1946_(Argentina)"
+    ],
+    "notes": "ER65-04 placeholder (D30): an Argentine tie on points for the title (and, in 1959, for the last relegation place) is settled by a deciding match or a desempate table, not by goal average: the 1968 Nacional's three-way tie went to a triangular at El Gasometro (19-29 December), the 1959 relegation tie to an ad hoc table. When the rule started is not sourced; it is anchored on the opening day of the first post-war season (21 April 1946) so 1888-1939 reads stay as they were."
   },
   {
     "id": "sfl-1946-league-resumes",
@@ -2315,6 +2373,41 @@
     "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
   },
   {
+    "id": "afa-1957-relegation-averages",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1957-05-05",
+    "effective": "1957-05-05",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "AVERAGES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.afa-1957-relegation-averages"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1957_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1957 Primera introduces the tabla de promedios for relegation: the points of the previous and the current championship, divided by the seasons played (es Wikipedia 1957: 'la implementacion de la tabla de promedios para establecer el descenso'; Ferro Carril Oeste last on 22.0, relegated). Effective on the opening day, 5 May 1957. Country scope: the Primera B takes the word too until COMPETITIONS_V2 gives the Argentine divisions core ids a scope can name (the 1893 id lives in a season pack). The league code reading AVERAGES is COMPETITIONS_V2's."
+  },
+  {
     "id": "league-1957-maximum-wage-seventeen",
     "kind": "authority",
     "authority": "football-league",
@@ -2344,6 +2437,38 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "afa-1958-relegation-averages-three-seasons",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1958-03-23",
+    "effective": "1958-03-23",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.afa-1958-relegation-averages-three-seasons"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1958_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1962_(Argentina)"
+    ],
+    "notes": "ER65-04: from 1958 the relegation average spans three seasons (1958 table: 1956-58, Tigre last on 19.00; 1959: 1957-59; 1962: 1960-62, the last average taken per season). From 1963 the average is points per match played rather than per season (es Wikipedia 1963), a detail for the COMPETITIONS_V2 reader, not a parameter. Opening day 23 March 1958."
   },
   {
     "id": "league-1958-fourth-division",
@@ -2427,6 +2552,49 @@
     "notes": "ER65-03 (D73): the Board first adds substitution to the Laws in 1958 (Substitute page). News only: the Laws allow a substitute where a competition's own rules do; no competition in the game allows one until its own event (Football League 1965)."
   },
   {
+    "id": "afa-1959-injured-keeper-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1959-05-03",
+    "effective": "1959-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1959-injured-keeper-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/"
+    ],
+    "notes": "ER65-04: from the 1959 season (opening day 3 May 1959) the AFA allows a substitute for the first time, only for an injured goalkeeper, and the referee checks the injury before he allows it (en Wikipedia 1959, citing Infocielo 15 May 2020). LaFerropedia: Ferro named a reserve keeper (Esteban Allende) on 3 May 1959; Infocielo/El Grafico date the first substitution to 24 May 1959, Floreal Rodriguez for Roque Marrapodi in Velez Sarsfield v San Lorenzo. Before 1959 a hurt keeper was replaced in goal by an outfield man."
+  },
+  {
     "id": "league-1961-maximum-wage-abolished",
     "kind": "authority",
     "authority": "football-league",
@@ -2459,6 +2627,44 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
+  },
+  {
+    "id": "afa-1963-relegation-suspended",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1963-11-24",
+    "effective": "1963-11-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "NONE"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1963-relegation-suspended"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1963_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1964_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
+    ],
+    "notes": "ER65-04: relegation is suspended four seasons running while the averages system stays formally in force: the 1963 drop of Estudiantes (LP), last on the 1961-63 average, is cancelled before the 1964 season; 1964 'no hubo descensos'; 1965 suspended 'por tercer ano consecutivo, a pesar de estar en vigencia el sistema de promedios'; 1966 suspended again after the penultimate round. Modelled as one NONE spell from the last day of the 1963 championship (24 November; the cancellation's own day is not given, hence unverified) to the 1967 Reclasificatorio."
   },
   {
     "id": "league-1965-transfer-deadline",
@@ -2739,6 +2945,115 @@
       "https://en.wikipedia.org/wiki/Substitute_(association_football)"
     ],
     "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
+  },
+  {
+    "id": "afa-1967-reclasificatorio",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1967-03-03",
+    "effective": "1967-03-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "PLACES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1967-reclasificatorio"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
+  },
+  {
+    "id": "afa-1968-field-player-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1968-09-06",
+    "effective": "1968-09-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1968-field-player-substitute"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER65-04: for the 1968 Nacional (from 6 September 1968) the one substitute may replace a field player as well as the keeper, the change made before the second half begins (Infocielo, via a search summary; LaFerropedia: 'la AFA admitio que el reemplazo permitido fuera tanto el arquero como un jugador de campo'; the Primera B took it in 1969: Turco Weber of Ferro on 8 March 1969 at half-time). Reason kept INJURY (the 1959 check widened): whether a fit man could be changed is not sourced, and the before-half-time limit is not a parameter. The country scope reaches the Primera B a season early."
+  },
+  {
+    "id": "afa-1970-two-substitutes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1970-03-20",
+    "effective": "1970-03-20",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1970-two-substitutes"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
+    ],
+    "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
   },
   {
     "id": "ifab-1993-technical-area",
