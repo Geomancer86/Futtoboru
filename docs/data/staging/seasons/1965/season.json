@@ -51,7 +51,8 @@
         ],
         "notes": "No midweek day or no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "argentina",
@@ -76,7 +77,8 @@
         ],
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "brazil",
@@ -101,7 +103,8 @@
         ],
         "notes": "No midweek day or no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "chile",
@@ -126,7 +129,8 @@
         ],
         "notes": "No midweek day or no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "peru",
@@ -151,7 +155,8 @@
         ],
         "notes": "No round or date per match on the page."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "colombia",
@@ -176,7 +181,8 @@
         ],
         "notes": "Round dates are printed only where stated in the edition notes."
       },
-      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "bolivia",
@@ -201,7 +207,8 @@
         ],
         "notes": "Round dates are printed only where stated in the edition notes."
       },
-      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "venezuela",
@@ -226,7 +233,8 @@
         ],
         "notes": "Round dates are printed only where stated in the edition notes."
       },
-      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "ecuador",
@@ -251,13 +259,8 @@
         ],
         "notes": "No midweek day or no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
-    },
-    {
-      "country": "argentina",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
     },
     {
       "country": "sweden",
@@ -302,55 +305,7 @@
       "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
     },
     {
-      "country": "brazil",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "uruguay",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "chile",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
       "country": "paraguay",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "peru",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "colombia",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "ecuador",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "bolivia",
-      "inverted": true,
-      "rollover": "01-01",
-      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "venezuela",
       "inverted": true,
       "rollover": "01-01",
       "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."

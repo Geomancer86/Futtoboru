@@ -953,7 +953,8 @@
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
         ],
         "notes": "RP-19b: dates not printed on the pages read."
-      }
+      },
+      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
     },
     {
       "country": "england",
@@ -979,10 +980,6 @@
     },
     {
       "country": "west-germany",
-      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
-      "country": "france",
       "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
     },
     {
