@@ -82,6 +82,11 @@ public class Match implements Serializable {
     private java.util.List<Long> awayOutIds;
     /** SUB-01: the substitutions made in the match, both sides, in order (optional; null = none, as every old save). */
     private java.util.List<Substitution> substitutions;
+    /**
+     * FIX-UI65: the person ids of the men (both sides) whose substitute at the interval the foreigners-per-sheet limit refused
+     * (FIX-QUOTA2): they stayed on. Optional; null = none, as every old save.
+     */
+    private java.util.List<Long> subsRefused;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -574,6 +579,17 @@ public class Match implements Serializable {
             substitutions = new java.util.ArrayList<>();
         }
         substitutions.add(substitution);
+    }
+
+    /** FIX-UI65: the men whose substitute the foreigners-per-sheet limit refused, a read-only view; never null. */
+    public java.util.List<Long> getSubsRefused() {
+        return subsRefused != null ? java.util.Collections.unmodifiableList(subsRefused)
+                : java.util.Collections.emptyList();
+    }
+
+    /** FIX-UI65: records the refused men (null or empty stores nothing, so a match with none saves nothing new). */
+    public void setSubsRefused(java.util.List<Long> refused) {
+        this.subsRefused = refused == null || refused.isEmpty() ? null : new java.util.ArrayList<>(refused);
     }
 
     /** G-03: the minute of each home goal, ascending (empty when unknown). Never null. */
