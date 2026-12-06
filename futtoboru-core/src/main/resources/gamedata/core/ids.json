@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1998,
+  "next": 1999,
   "ids": {
     "continent": {
       "africa": 38,
@@ -236,7 +236,8 @@
       "coach": 1994,
       "physio": 1995,
       "chief-scout": 1996,
-      "assistant-manager": 1997
+      "assistant-manager": 1997,
+      "youth-coach": 1998
     },
     "occupation": {
       "spinner": 281,

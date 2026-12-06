@@ -53,6 +53,8 @@ public class Profession implements Serializable {
     public static final String PHYSIO = "physio";
     public static final String CHIEF_SCOUT = "chief-scout";
     public static final String ASSISTANT_MANAGER = "assistant-manager";
+    // MGR-09b: the fifth post
+    public static final String YOUTH_COACH = "youth-coach";
 
     // stable data id from the game data (P2-4, D11); null for objects made during play
     private String dataId;

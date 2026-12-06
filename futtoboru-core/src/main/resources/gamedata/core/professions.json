@@ -73,5 +73,10 @@
     "id": "assistant-manager",
     "name": "Assistant manager",
     "playerSelectable": false
+  },
+  {
+    "id": "youth-coach",
+    "name": "Youth coach",
+    "playerSelectable": false
   }
 ]

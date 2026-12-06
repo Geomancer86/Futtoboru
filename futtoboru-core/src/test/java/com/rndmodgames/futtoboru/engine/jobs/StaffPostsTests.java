@@ -73,8 +73,8 @@ class StaffPostsTests extends BaseTest {
     }
 
     @Test
-    void thePostsAreTheFourOfTheCardAndEachIsAProfession() {
-        assertEquals(4, StaffPosts.POSTS.size());
+    void thePostsAreTheFiveOfTheCardAndEachIsAProfession() {
+        assertEquals(5, StaffPosts.POSTS.size());
         for (String post : StaffPosts.POSTS) {
             assertNotNull(DatabaseLoader.getInstance().getProfessionByDataId(post), post);
         }
@@ -89,6 +89,8 @@ class StaffPostsTests extends BaseTest {
         assertTrue(StaffPosts.offered(mine, Profession.PHYSIO, LocalDate.of(1950, 1, 1)));
         assertFalse(StaffPosts.offered(mine, Profession.ASSISTANT_MANAGER, LocalDate.of(1954, 12, 31)));
         assertTrue(StaffPosts.offered(mine, Profession.CHIEF_SCOUT, LocalDate.of(1946, 1, 1)));
+        assertFalse(StaffPosts.offered(mine, Profession.YOUTH_COACH, LocalDate.of(1949, 12, 31)), "MGR-09b");
+        assertTrue(StaffPosts.offered(mine, Profession.YOUTH_COACH, LocalDate.of(1950, 1, 1)), "England's row: 1950");
         // the AI does not advertise a post that does not exist yet
         passDays(5);
         for (TrainerSearch s : game.getTrainerSearches()) {
@@ -96,6 +98,7 @@ class StaffPostsTests extends BaseTest {
         }
         Club rival = rival();
         assertFalse(StaffPosts.aiAdvertise(game, rival, Profession.COACH, day));
+        assertFalse(StaffPosts.aiAdvertise(game, rival, Profession.YOUTH_COACH, day));
     }
 
     @Test
@@ -190,6 +193,21 @@ class StaffPostsTests extends BaseTest {
         assertEquals(SecondEleven.SPIRITS_LIFT, SecondEleven.liftOf(game, mine));
         place(mine, Profession.ASSISTANT_MANAGER, 18);
         assertTrue(SecondEleven.liftOf(game, mine) > SecondEleven.SPIRITS_LIFT);
+    }
+
+    @Test
+    void theYouthCoachSpeedsTheYoungMensGrowthAndABetterOneMore() {
+        assertEquals(1.0, StaffPosts.youthFactor(game, mine, 18), "no youth coach: nothing moves");
+        place(mine, Profession.YOUTH_COACH, 4);
+        double poor = StaffPosts.youthFactor(game, mine, 18);
+        place(mine, Profession.YOUTH_COACH, 22);
+        double good = StaffPosts.youthFactor(game, mine, 18);
+        assertTrue(poor > 1.0 && good > poor, "poor " + poor + ", good " + good);
+        assertEquals(1.0, StaffPosts.youthFactor(game, mine, StaffPosts.YOUTH_AGE + 1), "not the grown men");
+        assertEquals(1.0, StaffPosts.youthFactor(game, rival(), 18), "another club's men are not his");
+        Person man = StaffPosts.holderOf(game, mine, Profession.YOUTH_COACH);
+        assertEquals("staff_post_skill_5", StaffPosts.skillKey(man, Profession.YOUTH_COACH));
+        assertTrue(StaffPosts.stars(game, rival(), man, Profession.YOUTH_COACH).seen());
     }
 
     @Test
