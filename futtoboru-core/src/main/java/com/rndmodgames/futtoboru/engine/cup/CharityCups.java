@@ -122,6 +122,32 @@ public final class CharityCups {
         return null;
     }
 
+    /**
+     * DEPTH-TICKETS: what a home tie of the invitation's cup should draw for the manager's club (a full week's sale on
+     * its first-round day) and the charity's share: the whole gate goes to the charity, the club bears its own costs.
+     * Null when no forecast can be made.
+     */
+    public static String expectedLine(SaveGame game, GameData data, Message letter) {
+        CharityRecord rec = ofLetter(game, letter);
+        Club mine = game != null ? game.getCurrentClub() : null;
+        if (rec == null || mine == null || rec.getFirstRound() == null) {
+            return null;
+        }
+        Match probe = new Match();
+        probe.setMatchType(Match.CUP_MATCH);
+        probe.setHomeClubId(mine.getId());
+        probe.setCharity(rec.getCharity());
+        probe.setMatchDateTime(rec.getFirstRound().atTime(SeasonCalendar.KICK_OFF));
+        com.rndmodgames.futtoboru.data.ExpectedGate gate = com.rndmodgames.futtoboru.engine.finances.GateBook.forecast(
+                game, probe, rec.getFirstRound().minusDays(com.rndmodgames.futtoboru.engine.finances.GateBook.SELLING_DAYS - 1));
+        if (gate == null || gate.getLow() == null || gate.getHigh() == null) {
+            return null;
+        }
+        Rules rules = CharityCupData.rules(data, rec.getSeason());
+        return FriendlyArranger.fill(LanguageModLoader.getValue("charity_expected"), Money.format(gate.getLow()),
+                Money.format(gate.getHigh()), rec.getCharity(), Money.format(ClubEconomy.pounds(rules.expensePence())));
+    }
+
     /** The record whose cup edition is {@code editionId}, or null. */
     public static CharityRecord ofEdition(SaveGame game, Long editionId) {
         if (game == null || editionId == null) {
@@ -441,12 +467,25 @@ public final class CharityCups {
         home.setSeasonExpenditure(home.getSeasonExpenditure().add(cost));
         home.setMonthExpenditure(home.getMonthExpenditure().add(cost));
         rec.setExpenses(rec.getExpenses().add(cost));
+        // DEPTH-TICKETS: the season-ticket holders the perk let in free are paid for by the club, to the charity
+        BigDecimal holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.charityDue(game, home, match);
+        if (holders.signum() > 0) {
+            home.setClubBalance(home.getClubBalance().subtract(holders));
+            home.setSeasonExpenditure(home.getSeasonExpenditure().add(holders));
+            home.setMonthExpenditure(home.getMonthExpenditure().add(holders));
+            rec.setRaised(rec.getRaised().add(holders));
+        }
         Club mine = game.getCurrentClub();
         if (messages != null && mine != null && (mine == home || mine == away)) {
             BigDecimal gate = match.getMatchRevenue() != null ? match.getMatchRevenue() : BigDecimal.ZERO;
+            gate = gate.add(holders);
             String costs = mine == home
                     ? FriendlyArranger.fill(LanguageModLoader.getValue("charity_costs_own"), Money.format(cost))
                     : LanguageModLoader.getValue("charity_costs_away");
+            if (mine == home && holders.signum() > 0) {
+                costs = costs + " " + FriendlyArranger.fill(LanguageModLoader.getValue("charity_holders_paid"),
+                        Money.format(holders));
+            }
             messages.deliverMessage(plain(MSG_TAKINGS, "charity_takings_title", "charity_takings_body",
                     home.getName(), away != null ? away.getName() : "", Money.format(gate), rec.getCharity(),
                     costs));

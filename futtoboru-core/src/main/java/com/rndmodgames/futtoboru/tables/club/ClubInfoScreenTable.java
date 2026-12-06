@@ -23,6 +23,8 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 public class ClubInfoScreenTable extends VisTable {
     /** actor name of the cards that tell the club's history (ground story, history panel, records): they may name past seasons */
     public static final String HISTORY_CARD = "club.history";
+    /** DEPTH-TICKETS: the season-tickets fact (tests find it by name). */
+    public static final String TICKETS_NAME = "club-tickets";
 
 
     // keep track for easy access
@@ -72,6 +74,11 @@ public class ClubInfoScreenTable extends VisTable {
             Cards.section(clubCard, LanguageModLoader.getValue("club_finances"), 2);
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), Money.format(club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
+        }
+        if (currentGame.getGameDate() != null) { // DEPTH-TICKETS: the season tickets sold
+            Cards.fact(clubCard, LanguageModLoader.getValue("club_season_tickets"),
+                    com.rndmodgames.futtoboru.engine.finances.SeasonTickets.clubFact(club,
+                            currentGame.getGameDate().toLocalDate())).setName(TICKETS_NAME);
         }
         Cards.section(clubCard, LanguageModLoader.getValue("club_staff"), 2);
         com.rndmodgames.futtoboru.data.Person secretary =
