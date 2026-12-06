@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1949,1,sao-paulo-futebol-clube,22,16,4,2,70,23,36,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,2,palestra-italia-sao-paulo,22,12,4,6,40,31,28,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,3,portuguesa-sao-paulo,22,11,5,6,57,42,27,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,4,santos-futebol-clube,22,11,4,7,51,40,26,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,5,club-athletico-ypiranga-sao-paulo,22,11,2,9,50,42,24,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,5,sport-club-corinthians-paulista,22,8,8,6,49,37,24,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,7,portuguesa-santista-santos,22,9,5,8,38,32,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,8,xv-de-novembro-piracicaba,22,9,4,9,45,44,22,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,9,hespanha-sao-paulo,22,7,3,12,44,53,17,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,10,juventus-sao-paulo,22,5,5,12,28,51,15,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,11,sao-paulo-railway-fc-sao-paulo,22,5,2,15,27,70,12,,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm
+1949,12,comercial-fc-sao-paulo,22,3,4,15,29,63,10,relegated,SRC:http://www.rsssfbrasil.com/tablessz/sp1949.htm

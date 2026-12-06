@@ -1,0 +1,87 @@
+{
+  "id": "1947",
+  "name": "1947 Season",
+  "description": "Staged pack for the 1947 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1947-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1947.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1947.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1947.htm",
+          "notes": "First match printed 1947-05-17 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1947.htm",
+          "notes": "Last match printed 1947-12-28 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1947.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1947.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1947",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1947 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "madureira-esporte-clube",
+        "olaria-rio",
+        "canto-do-rio-niteroi",
+        "sao-cristovao-rio",
+        "bangu-athletic-club",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1947.htm"
+      ],
+      "notes": "R-870: 11 clubs (Olaria added), 20 rounds, 110 rows; Vasco champions (title match 7 Dec at Sao Januario, Vasco 0-0 Botafogo)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1947",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1947 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1947.htm"
+      ],
+      "notes": "R-870: 11 clubs, 110 rows (the page footnote says Sao Paulo Railway was renamed Nacional); Palmeiras champions; the last 4 rows dated Jan 1948."
+    }
+  ]
+}

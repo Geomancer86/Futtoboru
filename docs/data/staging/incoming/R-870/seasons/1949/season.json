@@ -1,0 +1,88 @@
+{
+  "id": "1949",
+  "name": "1949 Season",
+  "description": "Staged pack for the 1949 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1949-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1949.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1949.htm",
+          "notes": "First match printed 1949-06-05 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1949.htm",
+          "notes": "Last match printed 1949-12-11 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1949.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1949",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1949 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "olaria-rio",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1949.htm"
+      ],
+      "notes": "R-870: 11 clubs, 110 rows; Vasco champions (title match 20 Nov at Madureira 1-3 Vasco). One row printed 11 Nov in the 11 Sep round."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1949",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1949 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "xv-de-novembro-piracicaba",
+        "hespanha-sao-paulo",
+        "juventus-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "comercial-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
+      ],
+      "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated."
+    }
+  ]
+}

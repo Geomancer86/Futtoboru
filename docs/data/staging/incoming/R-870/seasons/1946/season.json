@@ -1,0 +1,86 @@
+{
+  "id": "1946",
+  "name": "1946 Season",
+  "description": "Staged pack for the 1946 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1946-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1946.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1946.htm",
+          "notes": "First match printed 1946-04-07 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1946.htm",
+          "notes": "Last match printed 1946-12-22 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1946.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1946, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1946",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1946 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "sao-cristovao-rio",
+        "canto-do-rio-niteroi",
+        "bangu-athletic-club",
+        "madureira-esporte-clube",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1946.htm"
+      ],
+      "notes": "R-870: 10 clubs, 18 rounds; four clubs level on 26 points, decided by a tie-break tournament (Fluminense, Botafogo, Flamengo, America; 12 rows after the 90 league rows, marked in the notes)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1946",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1946 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-santista-santos",
+        "club-athletico-ypiranga-sao-paulo",
+        "comercial-fc-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "hespanha-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
+      ],
+      "notes": "R-870: 11 clubs (page prints Jabaquara = hespanha-sao-paulo, Palmeiras = palestra-italia-sao-paulo), 110 rows; Sao Paulo champions. pt Wikipedia names the Federacao Paulista de Futebol as organiser (not used for the id)."
+    }
+  ]
+}
