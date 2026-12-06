@@ -12,6 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | ARG-PLAYTEST (D71 Q6: jar + PM plays one Lomas season, then producer build) | WORKSTATION | (PM) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
+| DSN-1965 (D72): nine design docs for the 1965-66 era (COMPETITIONS_V2, WORLD_1965, CONTINENTAL_CUPS, TRANSFERS_ABROAD, ERA_RULES_1946_1966, MANAGER_CAREER, NATIONAL_SIDES, ECONOMY_1965, RESEARCH_PLAN_1965), docs only | WORKSTATION | `ws/DSN-1965-*` | 2026-12-06 |
 | SCO-CUP (producer pick 6 Dec; gap from PACK-89): the Scottish Cup — cup engine beyond the FA Cup, Scottish clubs (founders + league-less) entered, AI the same | BOOK3PRO | `b3/SCO-CUP` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
