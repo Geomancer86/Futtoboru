@@ -818,3 +818,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-867 | Rio + Sao Paulo 1941-1945 | merged (research) | Rio LFRJ 1941-45 (tables equal; 1945 award counted as a win in points as printed), Sao Paulo LPF 1941-45 (6 exceptions; SP 1944-45 printed goals unbalanced); pt Wikipedia read only for Rio 1941 and 1945 |
 | R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | running | `ws/R-R-868` 2026-12-05 |
 | R-869 | Argentina + Uruguay 1946-1950 | running | `ws/R-R-869` 2026-12-05 |
+| R-870 | Rio + Sao Paulo 1946-1950 (pt Wikipedia cross-check every season) | running | `ws/R-R-870` 2026-12-05 |
