@@ -1,0 +1,249 @@
+{
+  "id": "1957",
+  "name": "1957 Season",
+  "description": "Staged pack for the 1957 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1957-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru57.html",
+    "https://www.rsssf.org/tablesa/arg57.html",
+    "https://www.rsssf.org/tablesc/chile57.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru57.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg57.html",
+          "notes": "First match printed 1957-05-05. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg57.html",
+          "notes": "Last match printed within 1957: 1957-12-15 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg57.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1957.htm",
+          "notes": "First match printed 1957-01-05 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1957.htm",
+          "notes": "Last match printed 1957-12-29 within the year (latest of the editions; later matches, if any, fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1957.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1957.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile57.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile57.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1957",
+      "competition": "uruguayan-primera-division",
+      "name": "1957 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru57.html"
+      ],
+      "notes": "R-879: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; Racing Club relegated. Table equals the rows. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1957",
+      "competition": "argentine-primera-division",
+      "name": "1957 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "boca-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg57.html"
+      ],
+      "notes": "R-879: 16 clubs, 30 rounds, 240 rows; River Plate champions; Ferro Carril Oeste relegated. Table equals the rows for every club. Venues not staged."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1957",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1957 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "canto-do-rio-niteroi",
+        "sao-cristovao-rio",
+        "portuguesa-rio",
+        "madureira-esporte-clube",
+        "bonsucesso-rio",
+        "olaria-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1957.htm"
+      ],
+      "notes": "R-877: 12 clubs, 132 rows (1957-07-21 to 1957-12-22); botafogo-football-club champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1957",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1957 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ponte-preta-campinas",
+        "portuguesa-santista-santos",
+        "jabaquara-atletico-clube-santos",
+        "xv-de-novembro-piracicaba",
+        "palestra-italia-sao-paulo",
+        "esporte-clube-noroeste",
+        "ec-taubate",
+        "sao-bento-sao-caetano-do-sul",
+        "juventus-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "sao-paulo-railway-fc-sao-paulo",
+        "guarani-campinas",
+        "xv-de-novembro-jau",
+        "club-athletico-ypiranga-sao-paulo",
+        "clube-atletico-linense"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1957.htm"
+      ],
+      "notes": "R-877: 20 clubs, 371 rows (1957-01-05 to 1957-12-29); sao-paulo-futebol-clube champions. Format: classification phase (20 clubs, one round, 190 rows); a 6 Oct 1957 Botafogo-SP 4-1 Noroeste tie-break (counted in the printed final tables, so in the results file); Serie Azul (10 clubs, two rounds, 90 rows) and Serie Branca (10 clubs, two rounds, 90 rows). The league table is the printed final Azul and Branca tables, cumulative over classification phase plus series, in the order printed (the Azul order follows the series: Sao Paulo champions although Corinthians has more cumulative points); pt Wikipedia gives series-only tables. Linense relegated. Botafogo-SP is read as the existing Ribeirao Preto club from the pt Wikipedia 1957 participants list."
+    },
+    {
+      "id": "chilean-primera-division-1957",
+      "competition": "chilean-primera-division",
+      "name": "1957 Primera Division (Chile)",
+      "participants": [
+        "audax-italiano",
+        "universidad-de-chile",
+        "palestino",
+        "santiago-wanderers",
+        "union-espanola",
+        "rangers-talca",
+        "everton-vina-del-mar",
+        "colo-colo",
+        "magallanes",
+        "green-cross-santiago",
+        "club-deportivo-ferrobadminton",
+        "cd-ohiggins",
+        "universidad-catolica",
+        "san-luis-quillota"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile57.html"
+      ],
+      "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; audax-italiano champions; San Luis lost 13 points (ineligible player) and was relegated instead of Universidad Catolica; the three relegation-group matches (Univ. Catolica, Ferrobadminton, O'Higgins) are in the _playoff file; exception filed for San Luis points."
+    }
+  ]
+}
