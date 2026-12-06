@@ -877,10 +877,10 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-926 | Rio + Sao Paulo 1979, Chile 1980 | merged (research) | Rio 1979 state championship (all stages; award, replay, bonus exceptions), Sao Paulo 1979 (stage tables equal; finals in _playoff), Chile 1980 (bonus points; PM restored the printed 16-12-4 for Universidad de Chile, exception) — last LATAM expansion batch |
 | R-927 | Peru + Uruguay 1980 | merged (research) | Peru 1980 (grid 16/16 + cumulative Liguillas in results; La Palma printed -2; repechaje in _playoff), Uruguay 1980 table only |
 | R-928 | Peru + Uruguay 1981-1982 | merged (research) | Peru 1981 (table only: grid reproduced 8/16; regional + play-offs in _playoff), Peru 1982 (first-phase + permanencia + Liguilla rows, all stage tables reproduce; segunda fase unlabelled, not staged), Uruguay 1981-82 tables only — LATAM expansion paused for the 1965 era |
-| RP-02 | 1965 era: England Div 1 squads + evidence + positions (the 14 clubs R-809 did not reach) | running | `ws/R-RP-02` 2026-12-06 |
+| RP-02 | 1965 era: England Div 1 squads + evidence + positions (the 14 clubs R-809 did not reach) | merged (research) | England Div 1 1965-66: all 14 missing clubs from StatsCrew (310 men, 310 evidence rows League apps/goals, 161 positions, 169 new people with printed births); Div 1 squads now complete; 1965-66 ratings 173 men; PM re-applied the extended Sheffield Wednesday squad |
 | RP-04 | 1965 era: England Div 2 squads + evidence (the 19 clubs R-810 did not reach) | merged (findings only) | no free per-season appearance source for the 19 Div 2 clubs (season pages 404; fan sites career totals; neilbrown refused) -> RP-04b: squads from player-list pages + own articles (membership, no evidence) |
 | RP-06 | 1965 era: Scotland 1965-66, 2 divisions, Scottish Cup, League Cup sections (C2-12 group stages use the SLC) | running | `ws/R-RP-06` 2026-12-06 |
-| RP-01 | 1965 era: England Div 3-4 results 1965-66 | todo (4) | |
+| RP-01 | 1965 era: England Div 3-4 results 1965-66 | running | `ws/R-RP-01` 2026-12-06 |
 | RP-16a | 1965 era: League Cup 1965-66 + Charity Shield 1965 if not in season.json | todo (5) | |
 | RES-PACK-A | England 1894-95..1897-98 pack inputs (BOARD) | todo (6) | |
 | R-ARG-GOLD | Argentine paper-peso/gold premium 1884-1940 + 1890s amateurismo marron evidence (BOARD, ARG-PLAY-4) | todo (7) | |

@@ -39,3 +39,12 @@ Every man listed has at least one League appearance on the stats page; roster-on
 1. Club pages / club history sites (swfc, burnleyfootballclub history, Toon1892-type) for FA Cup + League Cup apps and positions, and to check the StatsCrew figures.
 2. Second Division 1965-66 (22 clubs) from StatsCrew `l-ENGCHA/y-1965`, same method (2 fetches per club).
 3. Evidence for the 8 R-809 clubs with no apps (West Ham, Arsenal, Villa lists) from StatsCrew stats pages, and birth dates for their 1865 placeholders from the roster pages.
+
+## Fold (RP-02, 2026-12-06)
+- `incoming/RP-02/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 150 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/evidence_RP-02.json`: 310 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-02.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 13 new, 18 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965-66/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)

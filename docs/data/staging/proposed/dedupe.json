@@ -19986,5 +19986,195 @@
       "https://en.wikipedia.org/wiki/Rowland_Codling"
     ],
     "notes": "PM 2026-12-05: Clapton Orient 1905-06 already lists 'Ralph Codling' (theoszone line-up); Rowland Codling's article has him at Orient that season. Probably one man, but no page prints both first names: kept apart until one does."
+  },
+  {
+    "keep": "harry-hadley-1877",
+    "drop": "harry-hadley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q8214926"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1877-10-26 (placeholder id whose birth was corrected later)."
+  },
+  {
+    "keep": "andrew-raisbeck-1865",
+    "drop": "andrew-raisbeck-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-04-10 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "harry-singleton-1865",
+    "drop": "harry-singleton-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4172",
+      "https://en.wikipedia.org/wiki/Harry_Singleton"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1877-09-08 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "ben-olney-1899",
+    "drop": "ben-olney-derby-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Ben_Olney"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-03-30 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "stan-lynn-1928",
+    "drop": "stan-lynn-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Stan_Lynn"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1928-06-18 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "johnny-quigley-1935",
+    "drop": "johnny-quigley-huddersfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Johnny_Quigley"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1935-06-28 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "jimmy-murray-1935",
+    "drop": "jimmy-murray-ardwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(English_footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1935-10-11 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "matt-gray-1936",
+    "drop": "matt-gray-ardwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Matt_Gray_(footballer,_born_1936)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1936-07-11 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "bobby-kennedy-1937",
+    "drop": "bobby-kennedy-ardwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Bobby_Kennedy_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1937-06-23 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "ralph-brand-1936",
+    "drop": "ralph-brand-ardwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Ralph_Brand"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1936-12-08 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "jimmy-nicholson-1943",
+    "drop": "jimmy-nicholson-huddersfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Nicholson_(Northern_Irish_footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1943-02-27 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "manuel-sanchis-1938",
+    "drop": "manuel-sanchis-madrid-fc-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_European_Cup_final",
+      "https://en.wikipedia.org/wiki/Manuel_Sanch%C3%ADs"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1938-03-26 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "raul-savoy-1940",
+    "drop": "raul-savoy-club-atletico-independiente-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1940-11-11 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "ruben-marino-navarro-1933",
+    "drop": "ruben-navarro-club-atletico-independiente-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1933-03-30 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "jim-herriot-1939",
+    "drop": "jim-herriot-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Jim_Herriot"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1939-12-20 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "mick-meagan-1934",
+    "drop": "mick-meagan-huddersfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Mick_Meagan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1934-05-29 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "bob-mcnab-1943",
+    "drop": "bob-mcnab-huddersfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_McNab"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1943-07-20 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "malcolm-page-1947",
+    "drop": "malcolm-page-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Malcolm_Page_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1947-02-05 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "trevor-hockey-1943",
+    "drop": "trevor-hockey-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Trevor_Hockey"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1943-05-01 (placeholder id with a club suffix whose birth was set later)."
   }
 ]
