@@ -84,7 +84,14 @@ public final class NewGameClubs {
                     continue;
                 }
                 int added = 0;
+                // FIX-ENTERSLATER: with other countries ticked too, a later founder (the Scots in an 1888 start) waits
+                // for its founding day like in a one-country career; a career of that country alone keeps them
+                boolean otherCountries = selectedCountries.stream()
+                        .anyMatch(c -> c != null && c.getId() != null && !c.getId().equals(country.getId()));
                 for (Club club : clubs) {
+                    if (otherCountries && DatabaseLoader.getInstance().entersLater(club.getDataId())) {
+                        continue; // enters on its founding day (LeagueFoundingDay.daily), PACK-89
+                    }
                     if (DatabaseLoader.getInstance().entersWithItsLeague(club.getDataId())) {
                         continue; // ARG-PLAY-7: an 1893 founder in an 1891 start enters on its league's day
                     }
