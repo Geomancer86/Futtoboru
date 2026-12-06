@@ -497,8 +497,9 @@ public final class SeasonTickets {
             return BigDecimal.ZERO;
         }
         ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
-        return ClubEconomy.pounds((double) holders * GatePrice.matchPence(home, economy, match))
-                .setScale(2, java.math.RoundingMode.HALF_UP);
+        // FIX-ECORATE: the holder's admission is the gate's price (ECO-12's table from 1946)
+        return GatePrice.tablePounds(home, economy, match, match.getMatchDateTime().toLocalDate())
+                .multiply(BigDecimal.valueOf(holders)).setScale(2, java.math.RoundingMode.HALF_UP);
     }
 
     /** The holders of the club's season tickets for the season of {@code day}, or 0. */

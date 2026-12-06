@@ -542,6 +542,9 @@ public final class SaveCodec {
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
                 }
+                // FIX-ECORATE: the pound rate is read on the loaded game's day
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
+                        loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
                 // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item

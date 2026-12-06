@@ -22,8 +22,11 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * expense weeks, budget) is in its book money: an Argentine club's in pesos m$n. Engine data and every figure that is
  * not on a ledger (rules, admission prices, a match's revenue, quotes, offers and contract terms) stay in engine pounds,
  * the pivot; a pound figure becomes book money where it reaches a club's ledger ({@link #toBooks(Club, BigDecimal)},
- * at the country's {@code currencyPerPound}, to the centavo) and book money goes back to pounds where it meets pound
- * figures ({@link #toPounds}). A £ club (and a club of a country with no era rate) has no rate: its books are pounds
+ * at the day's rate, to the centavo) and book money goes back to pounds where it meets pound
+ * figures ({@link #toPounds}). FIX-ECORATE: the rate is the dated one ({@link FxRates}, pounds to the book money on the
+ * game's day, {@link #useDay}) once the money's exchange table has started; before it (Argentina's m$n table starts in
+ * 1930) the country's era {@code currencyPerPound} holds, so a 1891/1893 career is what it was. Stored balances are
+ * never rescaled when the rate moves: they are already in the club's money. A £ club (and a club of a country with no era rate) has no rate: its books are pounds
  * and nothing it does is touched, so an English game is byte for byte what it was.
  * <p>
  * ECO-11: contract terms are in the club's book money too, in memory and in the save alike (no conversion in the
@@ -68,7 +71,20 @@ public final class BookMoney {
             "budget", Set.of("expectedGates", "expectedWages", "expectedGround", "expectedOther", "facilityLimit",
                     "actualGates", "actualWages", "actualGround", "actualOther", "actualInterest"));
 
+    /** FIX-ECORATE: the game's day, for the dated pound rate ({@link #rate(Club)}); null before any game */
+    private static volatile LocalDate today;
+
     private BookMoney() {
+    }
+
+    /** FIX-ECORATE: the game's day the pound rate is read on ({@code SaveGame.setGameDate}, game load, a new game) */
+    public static void useDay(LocalDate day) {
+        today = day;
+    }
+
+    /** @return the day the pound rate is read on, or null */
+    public static LocalDate day() {
+        return today;
     }
 
     // ------------------------------------------------------------------------------------------------ the money
@@ -103,7 +119,7 @@ public final class BookMoney {
         for (Club c : clubs) {
             if (c != null && c.getBookCurrency() == null) {
                 c.setBookCurrency(resolve(c.getCountry() == null ? null : c.getCountry().getDataId(), on, table));
-                open(c); // ECO-06: its pound books become its money once
+                open(c, on); // ECO-06: its pound books become its money once, at the day's rate
                 n++;
             }
         }
@@ -115,12 +131,34 @@ public final class BookMoney {
      *         (no conversion) for pounds, or when the country has no era rate ({@code currencyPerPound})
      */
     public static BigDecimal perPound(String countryId, String currency, GameData data) {
+        return perPound(countryId, currency, data, null);
+    }
+
+    /** FIX-ECORATE: {@link #perPound(String, String, GameData)} at the dated rate on {@code day} ({@link #dated}) */
+    public static BigDecimal perPound(String countryId, String currency, GameData data, LocalDate day) {
         if (currency == null || Amount.GBP.equals(currency) || countryId == null || data == null) {
             return null;
         }
         DataRecord country = data.get(GameData.COUNTRY, countryId);
         BigDecimal rate = country == null ? null : country.decimal("currencyPerPound");
-        return rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0 ? null : rate;
+        rate = rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0 ? null : rate;
+        return rate == null ? null : dated(FxRates.table(data), currency, rate, day);
+    }
+
+    /**
+     * FIX-ECORATE: units of {@code currency} per pound on {@code day} from the dated exchange table, once that
+     * money's own table has started; {@code fallback} (the country's era rate) before it, without a day or a rate
+     */
+    static BigDecimal dated(FxRates.Table table, String currency, BigDecimal fallback, LocalDate day) {
+        if (day == null || table == null || currency == null) {
+            return fallback;
+        }
+        java.util.List<FxRates.Rate> own = table.records(currency);
+        if (own.isEmpty() || day.isBefore(own.get(0).day())) {
+            return fallback;
+        }
+        BigDecimal r = table.rate(Amount.GBP, currency, day);
+        return r == null || r.signum() <= 0 ? fallback : r;
     }
 
     // ------------------------------------------------------------------------------------------------ the ledger
@@ -130,12 +168,20 @@ public final class BookMoney {
      *         given a money ({@link #assign}) or one whose country has no era rate ({@code currencyPerPound})
      */
     public static BigDecimal rate(Club club) {
+        return rate(club, today);
+    }
+
+    /** FIX-ECORATE: {@link #rate(Club)} on {@code day} (the dated pound rate once the money's table starts) */
+    public static BigDecimal rate(Club club, LocalDate day) {
         if (club == null || club.getBookCurrency() == null || Amount.GBP.equals(club.getBookCurrency())
                 || club.getCountry() == null || club.getCountry().getCurrency() == null) {
             return null;
         }
         BigDecimal rate = club.getCountry().getCurrency().perPound();
-        return rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0 ? null : rate;
+        if (rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0) {
+            return null; // a club of a country with no era rate keeps pound books, untouched
+        }
+        return day == null ? rate : dated(FxRates.table(), club.getBookCurrency(), rate, day);
     }
 
     /** @return the money the club's ledger figures are in: its book money when it has a rate, else pounds */
@@ -148,7 +194,12 @@ public final class BookMoney {
      *         units at entry); the very same object for a club without a rate (a £ club's books are untouched)
      */
     public static BigDecimal toBooks(Club club, BigDecimal pounds) {
-        BigDecimal rate = rate(club);
+        return toBooks(club, pounds, today);
+    }
+
+    /** FIX-ECORATE: {@link #toBooks(Club, BigDecimal)} at the rate of {@code day} */
+    public static BigDecimal toBooks(Club club, BigDecimal pounds, LocalDate day) {
+        BigDecimal rate = rate(club, day);
         if (rate == null || pounds == null) {
             return pounds;
         }
@@ -160,7 +211,12 @@ public final class BookMoney {
      *         the very same object for a club without a rate
      */
     public static BigDecimal toPounds(Club club, BigDecimal books) {
-        BigDecimal rate = rate(club);
+        return toPounds(club, books, today);
+    }
+
+    /** FIX-ECORATE: {@link #toPounds(Club, BigDecimal)} at the rate of {@code day} */
+    public static BigDecimal toPounds(Club club, BigDecimal books, LocalDate day) {
+        BigDecimal rate = rate(club, day);
         if (rate == null || books == null) {
             return books;
         }
@@ -251,8 +307,8 @@ public final class BookMoney {
      * Turns a club's books, kept in pounds until it has a money, into its book money once: the in-memory twin of the
      * save's v8 step (every field the save holds in book money, the contract terms included since ECO-11).
      */
-    static void open(Club club) {
-        BigDecimal rate = rate(club);
+    static void open(Club club, LocalDate day) {
+        BigDecimal rate = rate(club, day != null ? day : today);
         if (rate == null) {
             return;
         }
@@ -321,7 +377,7 @@ public final class BookMoney {
             String country = string(c, "country");
             String money = resolve(country, day, table);
             c.addChild("bookCurrency", new JsonValue(money));
-            scaleClub(c, perPound(country, money, data), true);
+            scaleClub(c, perPound(country, money, data, day), true);
         }
         return root;
     }
@@ -339,7 +395,7 @@ public final class BookMoney {
             if (!c.isObject()) {
                 continue;
             }
-            BigDecimal rate = perPound(string(c, "country"), string(c, "bookCurrency"), data);
+            BigDecimal rate = perPound(string(c, "country"), string(c, "bookCurrency"), data, gameDay(root));
             JsonValue committee = c.get("committee");
             JsonValue band = committee != null && committee.isObject() ? committee.get("wageBandPence") : null;
             if (rate == null || band == null || !band.isNumber()) {

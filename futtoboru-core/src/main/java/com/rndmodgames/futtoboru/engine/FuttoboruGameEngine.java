@@ -958,6 +958,7 @@ public class FuttoboruGameEngine {
          */
         LocalDateTime newDate = current.plusDays(1);
         gameInstance.getCurrentGame().setGameDate(newDate);
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(newDate.toLocalDate()); // FIX-ECORATE: the day's rate
 
         // W-05: Living History bodies meet on their day; a law they carry is announced now (the past year's window:
         // its announcement moved with its date; ids already sent are skipped). Historical and Sandbox return at once.
