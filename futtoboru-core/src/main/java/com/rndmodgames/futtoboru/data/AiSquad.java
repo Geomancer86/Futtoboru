@@ -20,6 +20,8 @@ public class AiSquad implements Serializable {
     private String league;
     private String season;
     private List<AiSquadMan> men = new ArrayList<>();
+    /** LD-08: the club's wealth band id ({@code engine.foreign.WealthBand}), null until first read; optional */
+    private String wealthBand;
 
     public AiSquad() {
     }
@@ -48,6 +50,14 @@ public class AiSquad implements Serializable {
             men = new ArrayList<>();
         }
         return men;
+    }
+
+    public String getWealthBand() {
+        return wealthBand;
+    }
+
+    public void setWealthBand(String wealthBand) {
+        this.wealthBand = wealthBand;
     }
 
     @Override
