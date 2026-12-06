@@ -1,0 +1,118 @@
+{
+  "id": "1976",
+  "name": "1976 Season",
+  "description": "Staged pack for the 1976 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1976-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+  ],
+  "countries": [
+    "peru",
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+          "notes": "Season start 30 May 1976 as printed on the page; ended 5 January 1977 (final)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1976",
+      "competition": "peruvian-primera-division",
+      "name": "1976 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "union-huaral",
+        "sport-boys",
+        "juan-aurich",
+        "universitario-de-deportes",
+        "alianza-lima",
+        "leon-de-huanuco",
+        "sporting-cristal",
+        "deportivo-junin-peru",
+        "cni-peru",
+        "foot-ball-club-melgar",
+        "alfonso-ugarte-peru",
+        "club-cienciano-cusco",
+        "atletico-chalaco",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "carlos-a-mannucci"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976"
+      ],
+      "notes": "R-912: 16 clubs, 30 rounds, 2-1-0 points (every row checked; no points deduction printed; goals 630 for and against), table only: the page has no results grid and RSSSF peru76 is 404. Union Huaral and Sport Boys level on 39: single final 5 Jan 1977 Sport Boys 0-2 Union Huaral (playoff file; the page prose says Sport Boys won 2-0 but its score box and champion line say Huaral). Huaral champions (first title); Carlos Mannucci relegated to Copa Peru 1977."
+    },
+    {
+      "id": "uruguayan-primera-division-1976",
+      "competition": "uruguayan-primera-division",
+      "name": "1976 Uruguayan Primera Division",
+      "participants": [
+        "defensor-montevideo",
+        "curcc",
+        "nacional-uruguay",
+        "danubio-montevideo",
+        "club-huracan-buceo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "cerro-montevideo",
+        "centro-atletico-fenix",
+        "club-atletico-rentistas",
+        "sud-america-montevideo",
+        "liverpool-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+      ],
+      "notes": "R-912: 12 clubs, 22 rounds, 2-1-0 points, table only (no match results printed; every row consistent, goals 360 for and against). Defensor champions (32) after winning the Liguilla Pre-Libertadores title play-off 4-1 v Penarol (27 Dec 1976, playoff file). Liguilla (table only): Defensor 8, Penarol 8, Nacional 6, Wanderers 5, Huracan Buceo 3, Danubio 0. Fenix relegated by the two-season aggregate, Bella Vista promoted. RSSSF uru76 not tried."
+    }
+  ]
+}
