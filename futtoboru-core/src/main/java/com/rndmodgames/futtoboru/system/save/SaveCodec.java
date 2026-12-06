@@ -533,8 +533,6 @@ public final class SaveCodec {
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
-                // C2-05a: a league saved before League.pyramidId gets the pyramid its data id says (additive)
-                com.rndmodgames.futtoboru.engine.season.Leagues.fillPyramids(loaded);
                 // R-04 (SAVE-FIX-062): only a save from before live perception tracking is counted from its played
                 // matches on load; a current save already tracks knowledge, so counting it here would flip
                 // knowledgeCounted and make the next save differ (the load must be idempotent)

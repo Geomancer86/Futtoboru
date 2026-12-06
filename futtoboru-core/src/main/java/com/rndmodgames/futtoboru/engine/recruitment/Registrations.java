@@ -170,7 +170,6 @@ public final class Registrations {
         int season = CandidatePools.poolSeason(game, day);
         Registration r = new Registration(p.getId(), club.getId(), season, now);
         r.setProfessional(professional);
-        r.setSettled(settled); // TRF-06: no new signing, the transfer deadline does not bar him
         int days = 0;
         if (professional && rule(RegistrationRule.Kind.REGISTRATION, day, true) != null) {
             days = FA_DAYS;

@@ -68,8 +68,6 @@ public class ContractManager {
     public static final String MESSAGE_RETAINED_LIST = "RETAINED_LIST";
     public static final String MESSAGE_REPLIES = "RETAINED_REPLIES";
     public static final String MESSAGE_CLOSE_SEASON = "CLOSE_SEASON";
-    /** TRF-05: the tribunal's decision on a listed man's fee */
-    public static final String MESSAGE_TRIBUNAL = "TRIBUNAL";
     /** D60 P6: the letter when the player's club rises or falls a word of stature */
     public static final String MESSAGE_STATURE = "CLUB_STATURE";
     /** BUG-12: the letter proposing the men the committee would sign on 1 May (needs a reply) */
@@ -119,7 +117,6 @@ public class ContractManager {
             answerProposal(null, true); // BUG-12: no answer, the committee signs them
         }
         otherCalendars(g, now); // FIX-CAL-COUNTRY: clubs of a country on another calendar roll over on their own
-        tribunals(g, today); // TRF-05: appeals against a listed man's fee are heard, every club alike
         if (today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate())) {
             // G-08: a League whose annual meeting is still to come decides its clubs first (the band of a club
             // elected or voted out follows the vote); never later than MAX_VOTE_WAIT_DAYS after 1 May
@@ -138,24 +135,6 @@ public class ContractManager {
         }
         answerOffers(today);
         MidSeasonRelease.aiDaily(g, running, now); // SQD-01 (D31): AI clubs deep in debt let a man go
-    }
-
-    /** TRF-05: the tribunal's decisions due today; the player's club gets a letter for each of its men */
-    private void tribunals(SaveGame g, LocalDate today) {
-        Club mine = g.getCurrentClub();
-        for (Eastham.Hearing h : Eastham.hear(g, random(), today)) {
-            if (mine == null || h.player() == null || mine.getId() == null || !mine.getId().equals(h.club().getId())) {
-                continue;
-            }
-            String man = name(h.player());
-            String why = LanguageModLoader.getValue(h.fixedPence() < h.askedPence() ? "trf05_tribunal_why_lower"
-                    : h.fixedPence() > h.askedPence() ? "trf05_tribunal_why_higher" : "trf05_tribunal_why_same");
-            letter(mine, MESSAGE_TRIBUNAL, LanguageModLoader.format("trf05_tribunal_title", man),
-                    LanguageModLoader.format("trf05_tribunal_body", man,
-                            com.rndmodgames.futtoboru.engine.recruitment.Signings.money(h.askedPence()),
-                            com.rndmodgames.futtoboru.engine.recruitment.Signings.money(h.fixedPence()), why),
-                    false);
-        }
     }
 
     /**
@@ -342,14 +321,12 @@ public class ContractManager {
             return;
         }
         c.setRetain(PlayerContract.Retain.RETAINED);
-        c.setTransferListed(false); // TRF-05: retained on terms, off the list
         if (c.getOfferedWage() == null) {
             c.setOfferedWage(c.getWeeklyWage());
             c.setOfferedSummerWage(c.getSummerWage());
         }
         SaveGame g = game(); // the retained list is the manager's club's
         capOffer(c, g != null ? WageCap.forClub(g, g.getCurrentClub(), managerSeason(g) + 1) : null);
-        noWorse(g, g != null ? g.getCurrentClub() : null, c);
     }
 
     /**
@@ -370,39 +347,8 @@ public class ContractManager {
             return;
         }
         c.setRetain(PlayerContract.Retain.NOT_RETAINED);
-        c.setTransferListed(false); // TRF-05
         c.setOfferSentDate(null);
         c.setAnswer(null);
-    }
-
-    /**
-     * TRF-05: true when the list of {@code club}'s men ending this season is settled under the post-Eastham rule
-     * (terms no worse, the transfer list, the appeal).
-     */
-    public boolean eastham(Club club) {
-        SaveGame g = game();
-        return g != null && club != null && Eastham.atRollover(g, club, runningSeason(g, club));
-    }
-
-    /**
-     * TRF-05 "Put on the transfer list": under the post-Eastham rule only; he stays on his present terms until sold
-     * and may appeal against the fee. Nothing while the terms are with him or once he accepted.
-     *
-     * @return true when he is listed
-     */
-    public boolean list(Club club, PlayerContract c) {
-        SaveGame g = game();
-        if (c == null || g == null || !eastham(club) || isSentAndWaiting(c)) {
-            return false;
-        }
-        return Eastham.list(club, c, g.getGameDate().toLocalDate());
-    }
-
-    /** TRF-05: under the post-Eastham rule the terms offered are lifted to his present ones where below them */
-    private void noWorse(SaveGame g, Club club, PlayerContract c) {
-        if (g != null && club != null && Eastham.atRollover(g, club, runningSeason(g, club))) {
-            Eastham.floor(c);
-        }
     }
 
     /** Raises or lowers the wage offered by whole shillings (never below nothing); a declined offer can be sent again. */
@@ -418,7 +364,6 @@ public class ContractManager {
         if (c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0) {
             c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1)));
         }
-        noWorse(game(), club, c); // TRF-05: never below his present terms after Eastham (the panel says why)
         c.setAnswer(null); // a changed offer is a draft again: sent again, it is a new offer
         c.setOfferSentDate(null);
     }
@@ -456,7 +401,6 @@ public class ContractManager {
         }
         c.setOfferedSummerWage(on ? ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1))
                 : BigDecimal.ZERO);
-        noWorse(game(), club, c); // TRF-05
         c.setAnswer(null);
         c.setOfferSentDate(null);
     }
@@ -474,7 +418,6 @@ public class ContractManager {
             return false;
         }
         c.setRetain(PlayerContract.Retain.RETAINED);
-        c.setTransferListed(false); // TRF-05
         if (c.isAmateur()) {
             c.setOfferedWage(c.getWeeklyWage());
             c.setOfferedSummerWage(c.getSummerWage());
@@ -486,7 +429,6 @@ public class ContractManager {
             c.setOfferedWage(asking);
             c.setOfferedSummerWage(c.getSummerWage());
             capOffer(c, WageCap.forClub(g, club, runningSeason(g, club) + 1));
-            noWorse(g, club, c); // TRF-05: what he asks may be below what he has
         }
         c.setAnswer(null);
         c.setOfferSentDate(null);
@@ -502,7 +444,6 @@ public class ContractManager {
             return false;
         }
         c.setRetain(null);
-        c.setTransferListed(false); // TRF-05
         c.setOfferedWage(null);
         c.setOfferedSummerWage(null);
         c.setAnswer(null);
@@ -587,8 +528,7 @@ public class ContractManager {
         }
         int sent = 0;
         for (PlayerContract c : endingContracts(club)) {
-            if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !isSentAndWaiting(c)
-                    && !c.isTransferListed()) { // TRF-05: a listed man stays on his terms, nothing to send
+            if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !isSentAndWaiting(c)) {
                 c.setOfferSentDate(g.getGameDate());
                 c.setAnswer(null);
                 c.setOffers(c.getOffers() + 1);
@@ -822,18 +762,6 @@ public class ContractManager {
                     summary.elsewhereClub.put(choice, club.getName());
                 }
             }
-            // TRF-05: after Eastham the same rule binds every club (D31): terms no worse, an AI club lists young men
-            boolean eastham = Eastham.atRollover(g, club, season);
-            if (eastham) {
-                if (!managed) {
-                    Eastham.aiLists(club, ending, day);
-                }
-                for (PlayerContract c : ending) {
-                    if (c.getRetain() == PlayerContract.Retain.RETAINED && !c.isTransferListed()) {
-                        Eastham.floor(c);
-                    }
-                }
-            }
 
             ContractBand band = bandOf(club, next);
             for (PlayerContract c : ending) {
@@ -842,14 +770,13 @@ public class ContractManager {
                     club.getPlayerContracts().remove(c);
                     continue;
                 }
-                boolean listed = eastham && c.isTransferListed() && !c.isAmateur();
-                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !listed) {
+                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null) {
                     if (c.getOfferSentDate() == null) {
                         c.setOffers(c.getOffers() + 1);
                     }
                     answer(club, p, c, season, day);
                 }
-                boolean held = heldByRetain(g, club, c, season) || listed; // TRF-05: a listed man is held
+                boolean held = heldByRetain(g, club, c, season);
                 dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
@@ -858,13 +785,7 @@ public class ContractManager {
                     EngagementTerm.apply(renewed, EngagementTerm.offered(c, club, p, start.toLocalDate()));
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
-                    boolean appeals = listed && Eastham.afterListedRenewal(renewed, c, season, start, random());
-                    if (managed && listed) { // TRF-05: the close-season letter says he is listed, and his appeal
-                        summary.stayed.add(LanguageModLoader.format(appeals ? "trf05_listed_appeal_line"
-                                : "trf05_listed_line", name(p), com.rndmodgames.futtoboru.engine.recruitment.Signings
-                                        .money(renewed.getListedFeePence()),
-                                appeals ? formatDate(renewed.getAppealHearing().toLocalDate()) : ""));
-                    } else if (managed) {
+                    if (managed) {
                         summary.stayed.add(held ? LanguageModLoader.format("fee_held_line", name(p))
                                 : settledLine(name(p), c, byCommittee.contains(c)));
                     }
@@ -1627,10 +1548,10 @@ public class ContractManager {
         }
         // CARRY-92: a Second Division club (from 1892) is a Football League member: the League's band, money and
         // retain and transfer, not the Alliance's (every club alike, D31)
-        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inPyramid(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL)) {
+        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeagueDivision(g, club)) {
             return ContractBand.LEAGUE;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL) != null ? ContractBand.ALLIANCE
+        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
                 : ContractBand.OTHER;
     }
 
@@ -1646,7 +1567,7 @@ public class ContractManager {
 
     /** ALL-01a: true once the Football League (by id, not any league) has its clubs. */
     static boolean hasLeagueClubs(SaveGame g) {
-        return com.rndmodgames.futtoboru.engine.season.Leagues.formed(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.footballLeagueFormed(g);
     }
 
     /** ALL-01a: a League club is a member of the Football League (by id); another league's club is not. */
@@ -1654,7 +1575,7 @@ public class ContractManager {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.lists(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), club);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeague(g, club);
     }
 
     /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order */

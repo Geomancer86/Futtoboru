@@ -471,18 +471,18 @@ public final class CharityCups {
         Rules rules = CharityCupData.rules(data, rec.getSeason());
         BigDecimal cost = ClubEconomy.pounds(rules.expensePence());
         // ECO-06: the club books its costs in its own money; the charity's record keeps engine pounds
+        // FIX-ECOSEASON (D31): booked as a match-day record too, not only off the balance (the books explain it)
+        LocalDateTime at = game.getGameDate() != null ? game.getGameDate() : match.getMatchDateTime();
         BigDecimal booked = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, cost);
-        home.setClubBalance(home.getClubBalance().subtract(booked));
-        home.setSeasonExpenditure(home.getSeasonExpenditure().add(booked));
-        home.setMonthExpenditure(home.getMonthExpenditure().add(booked));
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(home, booked, at,
+                com.rndmodgames.futtoboru.data.ClubExpenses::setMatchdayExpenses);
         rec.setExpenses(rec.getExpenses().add(cost));
         // DEPTH-TICKETS: the season-ticket holders the perk let in free are paid for by the club, to the charity
         BigDecimal holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.charityDue(game, home, match);
         if (holders.signum() > 0) {
             BigDecimal paid = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, holders);
-            home.setClubBalance(home.getClubBalance().subtract(paid));
-            home.setSeasonExpenditure(home.getSeasonExpenditure().add(paid));
-            home.setMonthExpenditure(home.getMonthExpenditure().add(paid));
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(home, paid, at,
+                    com.rndmodgames.futtoboru.data.ClubExpenses::setMatchdayExpenses);
             rec.setRaised(rec.getRaised().add(holders));
         }
         Club mine = game.getCurrentClub();

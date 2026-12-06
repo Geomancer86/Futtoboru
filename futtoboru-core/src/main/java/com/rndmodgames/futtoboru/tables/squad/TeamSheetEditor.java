@@ -94,19 +94,6 @@ public class TeamSheetEditor extends VisTable {
         this.benchMatch = benchMatch;
     }
 
-    /** TRF-06: the men of the club barred from {@link #benchMatch} by its competition's transfer deadline. */
-    java.util.Set<Long> barred() {
-        return game != null && benchMatch != null && club != null
-                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, benchMatch)
-                : java.util.Collections.emptySet();
-    }
-
-    /** TRF-06: the why line of a man barred from the next match by the transfer deadline. */
-    private String barredLine(Player p) {
-        return com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.whyLine(p,
-                com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.deadlineOf(benchMatch, game));
-    }
-
     /** SUB-02: men named on the bench under the rules of the day (0: no bench rows, every era before 1965). */
     int benchSize() {
         return com.rndmodgames.futtoboru.engine.team.Bench.size(benchMatch, game);
@@ -270,13 +257,11 @@ public class TeamSheetEditor extends VisTable {
         }
 
         // warnings, under the controls they are about
-        TeamSheets.Check check = TeamSheets.check(sheet, club, game, benchMatch);
+        TeamSheets.Check check = TeamSheets.check(sheet, club);
         VisTable warnings = new VisTable(true);
         // BUG-02: a man on the sheet who cannot play is named first, with why
         for (TeamSheets.Unavailable u : check.unavailable()) {
-            // TRF-06: a man signed after the deadline gets the rule's own why line
-            warning(warnings, u.reason() == Availability.Reason.DEADLINE ? barredLine(u.player())
-                    : unavailableLine(u.player(), u.reason()), "state.critical");
+            warning(warnings, unavailableLine(u.player(), u.reason()), "state.critical");
         }
         if (check.playsShort()) {
             warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
@@ -350,7 +335,7 @@ public class TeamSheetEditor extends VisTable {
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
             places.add(isCaptain ? UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new WrapLabel("")).left();
-            places.add(barredMark(p)).left();
+            places.add(unavailableMark(p)).left();
             if (p != null && com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData, p.getPerson())) { // FILLER-MARK
                 places.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).left();
             }
@@ -554,18 +539,6 @@ public class TeamSheetEditor extends VisTable {
     static String unavailableLine(Player p, Availability.Reason reason) {
         return LanguageModLoader.format("team_sheet_unavailable", name(p),
                 LanguageModLoader.getValue(reason.labelKey()));
-    }
-
-    /** TRF-06: {@link #unavailableMark}, also for a man the transfer deadline bars from the next match. */
-    private Actor barredMark(Player p) {
-        if (p != null && TeamSheets.isAvailable(p) && barred().contains(p.getId())) {
-            VisLabel mark = new WrapLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
-            mark.setName("trf06-barred-mark");
-            mark.setColor(UiTheme.color("state.critical"));
-            UiTooltips.tipText(mark, barredLine(p));
-            return mark;
-        }
-        return unavailableMark(p);
     }
 
     /** BUG-02: a red "Out" (with why in the tooltip) for a man on the sheet who cannot play, else nothing. */
@@ -858,8 +831,6 @@ public class TeamSheetEditor extends VisTable {
     /** Every squad man, best for the place first, then by name; "-" for an empty place. */
     private VisSelectBox<Choice> manBox(int slot, Map<Long, Player> squad) {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
-        java.util.Set<Long> barred = barred();
-        men.removeIf(p -> barred.contains(p.getId())); // TRF-06: the sheet refuses a man signed after the deadline
         // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
         Player current = sheet.getPlayerId(slot) != null ? squad.get(sheet.getPlayerId(slot)) : null;
         if (current != null && !men.contains(current)) {

@@ -246,7 +246,8 @@ public final class PressureLedger {
      * a world with no League formed, or none in it, has nothing to read.
      */
     static Double leagueSize(SaveGame game) {
-        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                .footballLeague(game);
         if (league == null) {
             return null;
         }

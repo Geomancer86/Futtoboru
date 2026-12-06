@@ -206,16 +206,6 @@ public class CandidatesScreenTable extends VisTable {
         top.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
-        // TRF-06: the calendar strip names the league's transfer deadline (none before its event)
-        String deadline = com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.stripLine(save, currentClub,
-                save.getGameDate() != null ? save.getGameDate().toLocalDate() : null);
-        if (deadline != null) {
-            VisLabel strip = new WrapLabel(deadline);
-            strip.setName(DEADLINE_STRIP);
-            strip.setWrap(true);
-            strip.setColor(UiTheme.color("state.warning"));
-            this.add(strip).left().width(UiTheme.size("text.wrap")).padBottom(UiTheme.space("sm")).row();
-        }
         // ARG-PLAY-3: under a strictly amateur body (the AAFL), money or a clerkship slipped to a man of a rival club
         VisTable marron = MarronCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
                 this::updateDynamicComponents);
@@ -299,9 +289,6 @@ public class CandidatesScreenTable extends VisTable {
             game.getGameEngine().getMainMenuManager().setActiveMainScreen(GameScreenId.SHORTLIST);
         }
     }
-
-    /** TRF-06: the name of the calendar strip's transfer-deadline line (tests). */
-    public static final String DEADLINE_STRIP = "trf06-strip";
 
     /** One man of the list with the staff's verdict. */
     record Row(Candidate c, Perception.Report report, CandidateOpinions.Verdict v, ShortlistEntry entry,

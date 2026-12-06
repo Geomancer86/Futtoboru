@@ -34,19 +34,6 @@ public class Registration implements Serializable {
     private boolean consent;
     /** the club he leaves (a second registration), or null */
     private Long fromClub;
-    /**
-     * TRF-06: a man already in the club's squad registered again (an amateur turning professional): not a new
-     * signing, so the transfer deadline does not bar him. Optional in saves (false).
-     */
-    private boolean settled;
-
-    public boolean isSettled() {
-        return settled;
-    }
-
-    public void setSettled(boolean settled) {
-        this.settled = settled;
-    }
 
     public Registration() {
     }

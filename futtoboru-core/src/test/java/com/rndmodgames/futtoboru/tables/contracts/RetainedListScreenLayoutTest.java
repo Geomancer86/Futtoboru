@@ -270,66 +270,6 @@ class RetainedListScreenLayoutTest extends BaseTest {
         }
     }
 
-    /**
-     * TRF-05: the open list of 1965 (after Eastham) offers "Put on the transfer list" on an undecided professional; the
-     * press makes his row say he is listed at a fee and the terms panel says why his terms are fixed; a drafted man's
-     * panel says his terms may not be worse than his present ones. It fits at both sizes.
-     */
-    @Test
-    void theOpenListOf1965OffersTheTransferListAndFits() {
-        to1964();
-        world.game.setGameDate(LocalDateTime.of(1965, 4, 20, 12, 0));
-        com.rndmodgames.futtoboru.engine.contracts.ContractManager m = world.engine.getContractManager();
-        List<PlayerContract> pros = new ArrayList<>();
-        for (PlayerContract c : m.endingContracts(mine)) {
-            if (!c.isAmateur()) {
-                pros.add(c);
-            }
-        }
-        for (float[] size : SIZES) {
-            for (PlayerContract c : pros) {
-                m.withdraw(c);
-            }
-            Stage stage = stage();
-            try {
-                RetainedListScreenTable screen = screen(stage, size);
-                String where = "1965 " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
-                assertFits(stage, screen, where);
-                assertEveryButtonListens(screen, where);
-                assertFalse(named(screen, "transfer-list").isEmpty(), where + ": the transfer-list press");
-                ((Button) named(screen, "transfer-list").get(0)).toggle();
-                settle(stage);
-                PlayerContract listed = null;
-                for (PlayerContract c : pros) {
-                    if (c.isTransferListed()) {
-                        listed = c;
-                    }
-                }
-                assertNotNull(listed, where + ": the press lists him");
-                String shown = text(screen);
-                assertTrue(shown.contains(LanguageModLoader.getValue("trf05_terms_why_listed")), where + ": why");
-                assertTrue(shown.contains(LanguageModLoader.format("trf05_row_listed",
-                        com.rndmodgames.futtoboru.engine.recruitment.Signings.money(listed.getListedFeePence()),
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(listed.getWeeklyWage()))),
-                        where + ": the row says he is listed");
-                assertFits(stage, screen, where + " after the press");
-            } finally {
-                stage.dispose();
-            }
-
-            m.offerAsking(mine, pros.get(0));
-            stage = stage();
-            try {
-                RetainedListScreenTable screen = screen(stage, size);
-                String where = "1965 drafted " + (int) size[0] + "x" + (int) size[1];
-                assertNotNull(screen.findActor("terms-no-worse"), where + ": the no-worse line");
-                assertFits(stage, screen, where);
-            } finally {
-                stage.dispose();
-            }
-        }
-    }
-
     /** TRF-04: the closed register of 1965 names the men engaged beyond the season with the seasons left; it fits */
     @Test
     void theClosedRegisterOf1965NamesTheMenEngagedBeyondTheSeason() {

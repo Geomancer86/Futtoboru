@@ -420,7 +420,7 @@ public class RetainedListScreenTable extends VisTable {
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
         // ROLL-FLOW: the presses stack in the column (three side by side ran past the right edge at 1280x720,
         // "Offer what he asks" cut off on an undecided man)
-        for (RetainedTerms.Action action : RetainedTerms.actions(c, more, manager.eastham(currentClub))) {
+        for (RetainedTerms.Action action : RetainedTerms.actions(c, more)) {
             buttons.add(actionButton(manager, p, c, action)).left().fillX().row();
         }
         rows.add(buttons).left();
@@ -448,10 +448,6 @@ public class RetainedListScreenTable extends VisTable {
             case ACCEPTED:
             case DECLINED:
                 return ContractManager.replyLine(p, c); // RET-02e: the replies letter's sentence, word for word
-            case LISTED: // TRF-05
-                return LanguageModLoader.format("trf05_row_listed",
-                        com.rndmodgames.futtoboru.engine.recruitment.Signings.money(c.getListedFeePence()),
-                        Money.format(c.getWeeklyWage()));
             case NOT_RETAINED:
                 return LanguageModLoader.format("retained_row_not_retained",
                         ContractManager.formatDate(ContractCalendar.seasonEnd(currentClub, season).toLocalDate()));
@@ -525,12 +521,6 @@ public class RetainedListScreenTable extends VisTable {
                         selected = c;
                         afterPress(true, LanguageModLoader.format("retained_status_kept", man, offerTerms(c),
                                 nextSeason(), nextBill()));
-                        break;
-                    case LIST: // TRF-05
-                        manager.list(currentClub, c);
-                        selected = c;
-                        afterPress(true, LanguageModLoader.format("trf05_status_listed", man,
-                                com.rndmodgames.futtoboru.engine.recruitment.Signings.money(c.getListedFeePence())));
                         break;
                     case LET_GO:
                         SpendConfirm.release(button.getStage(), // BUG-06: asks first
@@ -655,13 +645,6 @@ public class RetainedListScreenTable extends VisTable {
             });
             stepper.add(summer).padLeft(UiTheme.space("sm"));
             panel.add(stepper).left().colspan(2).row();
-            if (manager.eastham(currentClub)) { // TRF-05: why the stepper stops at his present terms
-                VisLabel floor = new WrapLabel(LanguageModLoader.format("trf05_floor_line",
-                        ContractManager.terms(c)));
-                floor.setName("terms-no-worse");
-                floor.setColor(UiTheme.color("text.muted"));
-                panel.add(floor).left().colspan(2).row();
-            }
             termStepper(manager, panel, p, c, today);
         } else {
             VisLabel why = new WrapLabel(text(lockedKey(state, c)));
@@ -746,8 +729,6 @@ public class RetainedListScreenTable extends VisTable {
                 return "retained_terms_why_accepted";
             case NOT_RETAINED:
                 return "retained_terms_why_let_go";
-            case LISTED:
-                return "trf05_terms_why_listed";
             default:
                 return "retained_terms_why_undecided";
         }

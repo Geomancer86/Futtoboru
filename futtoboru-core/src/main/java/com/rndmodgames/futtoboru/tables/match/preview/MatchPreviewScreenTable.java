@@ -391,8 +391,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         boolean isHome = mine == home;
         TeamSheet sheet = isHome ? homeSheet : awaySheet;
-        // TRF-06: a man the transfer deadline bars from this match is named too
-        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine, save, match) : null;
+        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
         boolean night = sheet != null
                 && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
         Player captainMan = null;

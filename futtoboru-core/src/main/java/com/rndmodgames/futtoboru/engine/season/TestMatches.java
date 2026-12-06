@@ -152,7 +152,7 @@ public final class TestMatches {
      */
     public int pairsAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(game);
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -180,7 +180,7 @@ public final class TestMatches {
      */
     public int automaticAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(game);
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -208,7 +208,7 @@ public final class TestMatches {
      * that opens on {@code nextOpening} (its bottom clubs then do not seek re-election); 0 for any other league.
      */
     public int placesFor(League league, LocalDate nextOpening) {
-        if (league == null || nextOpening == null || !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
+        if (league == null || nextOpening == null || !Leagues.isFootballLeague(save(), league)) {
             return 0;
         }
         return movesAfter(nextOpening.getYear() - 1);
@@ -223,7 +223,7 @@ public final class TestMatches {
         if (league == null || game == null) {
             return false;
         }
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(game);
         League second = SecondDivision.of(game);
         if (league != fl && league != second) {
             return false;
@@ -238,7 +238,7 @@ public final class TestMatches {
 
     /** @return the series after the season starting in {@code year}, or null */
     public TestMatchSeries seriesOf(int year) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(save());
         CompetitionEdition e = edition(fl, year);
         return e != null ? e.getTestMatches() : null;
     }
@@ -254,7 +254,7 @@ public final class TestMatches {
         if (game == null || now == null) {
             return;
         }
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(game);
         League second = SecondDivision.of(game);
         int year = finishedYear(fl, second);
         if (year < 0) {

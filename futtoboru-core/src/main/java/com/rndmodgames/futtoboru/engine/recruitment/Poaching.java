@@ -105,9 +105,6 @@ public final class Poaching {
             if (rival.getId() == null || Shortlists.isHuman(game, rival) || rivalBusy(game, rival)) {
                 continue;
             }
-            if (TransferDeadline.passed(game, rival, day)) {
-                continue; // TRF-06: past its league's transfer deadline the club stops buying for the run-in
-            }
             RandomSource rng = root.fork("recruit:poach:ai:" + CandidateSources.clubKey(rival) + ":" + day);
             if (rng.nextDouble() >= AI_APPROACH_A_WEEK) {
                 continue;
@@ -230,11 +227,7 @@ public final class Poaching {
         if (!TransferFees.retainAndTransfer(game, own, day) || !TransferFees.retainAndTransfer(game, rival, day)) {
             return null;
         }
-        // TRF-05: a listed man whose appeal was heard goes at the tribunal's fee, no draw
-        com.rndmodgames.futtoboru.data.PlayerContract held = own != null && p.getId() != null
-                ? own.getContractForPlayer(p.getId()) : null;
-        int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
-                : TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
+        int fee = TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
         return TransferFees.affords(rival, weeklyPence, fee) ? fee : -1;
     }
 

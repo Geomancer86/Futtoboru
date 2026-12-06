@@ -140,7 +140,7 @@ public final class AllianceFounding {
      *         (the founders could not meet before the season opens)
      */
     LocalDate opensOn(LocalDate today) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(save());
         if (fl == null || votes.isPending(fl)) {
             return null;
         }
@@ -197,7 +197,7 @@ public final class AllianceFounding {
     /** The League members that lost their place at this spring's annual meeting. */
     List<Long> votedOut(LocalDate today) {
         List<Long> out = new ArrayList<>();
-        CompetitionEdition ended = endedLeagueSeason(Leagues.topOf(save(), Leagues.ENGLAND_FL), today.getYear());
+        CompetitionEdition ended = endedLeagueSeason(Leagues.footballLeague(save()), today.getYear());
         ReElection vote = ended != null ? ended.getReElection() : null;
         if (vote != null && vote.isHeld()) {
             for (Long id : vote.getRetiringIds()) {
@@ -210,7 +210,7 @@ public final class AllianceFounding {
     }
 
     private double standing(Club club, LocalDateTime now) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(save());
         CompetitionEdition ended = endedLeagueSeason(fl, now.getYear());
         CompetitionEdition season = ended != null ? ended : new CompetitionEdition();
         return votes.standing(club, fl != null ? fl : new League(), season, now, false);
@@ -396,7 +396,7 @@ public final class AllianceFounding {
     /** true when the club is of the Football League's country (or the League has no country yet) */
     boolean ofLeagueCountry(Club club) {
         String country = null;
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(save());
         if (fl != null && fl.getLeagueClubs() != null) {
             for (Club c : fl.getLeagueClubs()) {
                 if (countryKey(c) != null) {
@@ -478,12 +478,11 @@ public final class AllianceFounding {
     /** The league, its competition record, its first season and fixtures; the members join it. */
     League found(List<Long> members, LocalDateTime now) {
         SaveGame save = save();
-        League fl = Leagues.topOf(save, Leagues.ENGLAND_FL);
+        League fl = Leagues.footballLeague(save);
         League league = new League();
         league.setId(save.getIdAllocator().nextId());
         league.setName(rule.name());
         league.setDataId(rule.dataId());
-        league.setPyramidId(Leagues.pyramidOfDivision(rule.dataId())); // C2-05a: none for the Alliance
         league.setLevel(rule.level());
         league.setRules(CompetitionRules.createHistoricalRules());
         league.setLeagueClubs(new ArrayList<>());

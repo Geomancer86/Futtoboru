@@ -154,11 +154,11 @@ class ThirdDivisionTests extends BaseTest {
 
     @Test
     void theSectionsTakeLevelThreeAndScotlandKeepsItsOwn() {
-        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(NORTH));
-        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(SOUTH));
-        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(ThirdDivision.PREFIX));
-        assertNull(Leagues.pyramidLevel("scottish-league"), "another pyramid's top level is not the League's");
-        assertEquals(Integer.valueOf(1), Leagues.pyramidLevel(Leagues.FOOTBALL_LEAGUE)); // C2-05a: the top of england-fl
+        assertEquals(3, Leagues.dataLevel(NORTH));
+        assertEquals(3, Leagues.dataLevel(SOUTH));
+        assertEquals(3, Leagues.dataLevel(ThirdDivision.PREFIX));
+        assertNull(Leagues.dataLevel("scottish-league"), "another pyramid's top level is not the League's");
+        assertNull(Leagues.dataLevel(Leagues.FOOTBALL_LEAGUE));
         EngineTestWorld w = new EngineTestWorld(new Futtoboru(3), 2);
         League north = new League();
         north.setDataId(NORTH);

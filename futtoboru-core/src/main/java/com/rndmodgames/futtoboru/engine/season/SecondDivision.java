@@ -199,7 +199,6 @@ public final class SecondDivision {
         league.setId(game.getIdAllocator().nextId());
         league.setName(name());
         league.setDataId(DATA_ID);
-        league.setPyramidId(Leagues.pyramidOfDivision(DATA_ID)); // C2-05a
         league.setLevel(level());
         // C2-06: its own dated `table` block, else the League's rules
         league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(

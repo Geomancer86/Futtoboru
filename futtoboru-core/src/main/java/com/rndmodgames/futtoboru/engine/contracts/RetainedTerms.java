@@ -22,7 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public final class RetainedTerms {
 
     /** The six decision states of the state table */
-    public enum RowState { UNDECIDED, DRAFTED, SENT, ACCEPTED, DECLINED, NOT_RETAINED, /** TRF-05 */ LISTED }
+    public enum RowState { UNDECIDED, DRAFTED, SENT, ACCEPTED, DECLINED, NOT_RETAINED }
 
     /** The presses a row can offer */
     public enum Action {
@@ -39,9 +39,7 @@ public final class RetainedTerms {
         /** "Let him go": not retained (asks first) */
         LET_GO("let-go", "retained_act_let_go"),
         /** "Keep him after all": retained again, his last terms drafted */
-        KEEP_AFTER_ALL("keep-after-all", "retained_act_keep"),
-        /** TRF-05 "Put on the transfer list" (after Eastham): held on his present terms until sold */
-        LIST("transfer-list", "trf05_act_list");
+        KEEP_AFTER_ALL("keep-after-all", "retained_act_keep");
 
         private final String id;
         private final String key;
@@ -75,9 +73,6 @@ public final class RetainedTerms {
         if (c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
             return RowState.ACCEPTED;
         }
-        if (c.isTransferListed()) {
-            return RowState.LISTED;
-        }
         if (c.getRetain() == PlayerContract.Retain.NOT_RETAINED) {
             return RowState.NOT_RETAINED;
         }
@@ -95,14 +90,6 @@ public final class RetainedTerms {
      * @return the presses his state offers, in the order drawn; none while the terms are with him or settled
      */
     public static List<Action> actions(PlayerContract c, int wantsMore) {
-        return actions(c, wantsMore, false);
-    }
-
-    /**
-     * TRF-05: the same, under the post-Eastham rule when {@code eastham}: an undecided or declined professional may be
-     * put on the transfer list; a listed man may be taken off it (withdraw) or let go.
-     */
-    public static List<Action> actions(PlayerContract c, int wantsMore, boolean eastham) {
         List<Action> out = new ArrayList<>();
         boolean wage = !c.isAmateur(); // an amateur stays on expenses: there is no wage to change
         switch (stateOf(c)) {
@@ -110,9 +97,6 @@ public final class RetainedTerms {
                 out.add(Action.OFFER_ASKING);
                 if (wage) {
                     out.add(Action.OFFER_OTHER);
-                }
-                if (wage && eastham) {
-                    out.add(Action.LIST);
                 }
                 out.add(Action.LET_GO);
                 break;
@@ -130,13 +114,6 @@ public final class RetainedTerms {
                 if (wage) {
                     out.add(Action.CHANGE_TERMS);
                 }
-                if (wage && eastham) {
-                    out.add(Action.LIST);
-                }
-                out.add(Action.LET_GO);
-                break;
-            case LISTED:
-                out.add(Action.WITHDRAW);
                 out.add(Action.LET_GO);
                 break;
             case NOT_RETAINED:
