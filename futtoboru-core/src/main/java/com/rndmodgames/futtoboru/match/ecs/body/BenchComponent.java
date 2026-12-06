@@ -20,6 +20,15 @@ public final class BenchComponent implements Component, HashedComponent {
     public final AthleteInputs inputs;
     /** True once he has come on (SUB-05b); false on the bench. */
     public boolean active;
+    /**
+     * SUB-05b: once on, the original slot he took over (the departing man's {@code BodyComponent#slot}); -1 on the
+     * bench. The slot's body entity plays on with his inputs; the departing man is off for good.
+     */
+    public int slot = -1;
+    /** SUB-05b: the tick he came on, -1 on the bench. */
+    public long tickOn = -1;
+    /** SUB-05b: the {@code data.Substitution.Reason} ordinal of his change (INJURY, KEEPER, TACTICAL), -1 on the bench. */
+    public int reason = -1;
 
     public BenchComponent(Team team, int benchIndex, AthleteInputs inputs) {
         if (team == null || inputs == null || benchIndex < 0) {
@@ -35,6 +44,11 @@ public final class BenchComponent implements Component, HashedComponent {
         h.mix("bench.team", team.ordinal());
         h.mix("bench.index", benchIndex);
         h.mix("bench.active", active ? 1 : 0);
+        if (active) { // SUB-05b: an unused bench hashes as in SUB-05a
+            h.mix("bench.slot", slot);
+            h.mix("bench.tickOn", tickOn);
+            h.mix("bench.reason", reason);
+        }
         AthleteInputs a = inputs;
         h.mix("bench.position", a.position().ordinal());
         h.mix("bench.speed", a.speed());

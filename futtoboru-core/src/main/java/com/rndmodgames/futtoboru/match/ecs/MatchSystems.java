@@ -128,6 +128,7 @@ public final class MatchSystems {
         if (vp.enabled) {
             laws.setVoice(voice, vp.pressureGain, vp.refereePressureGain, vp.maxLeanFactor); // B-19 appeals
         }
+        world.addSimulation(new com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem(world)).setPitch(pitch); // SUB-05b
         CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
         world.engine().getSystem(ActionSystem.class).setCrowd(crowd);
