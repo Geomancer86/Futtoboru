@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1940-41,1,atlante-mexico-city,14,11,0,3,48,29,22,champions; official table,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,2,seleccion-jalisco-guadalajara,14,8,1,5,34,29,17,,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,3,real-club-espana-mexico-city,14,8,1,5,34,30,17,,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,4,necaxa-mexico-city,14,7,2,5,28,18,16,,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,5,asturias-mexico-city,14,5,2,7,25,20,12,"official table after 4 points deducted (René Hansen fielded unduly); the original table printed Asturias 6-4-4 GF 33 GA 24, 16 points",SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,6,moctezuma-orizaba,14,4,3,7,25,37,11,,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,7,club-america-mexico-city,14,4,2,8,31,37,10,,SRC:https://www.rsssf.org/tablesm/mex41.html
+1940-41,8,marte-mexico-city,14,3,1,10,22,47,7,,SRC:https://www.rsssf.org/tablesm/mex41.html
