@@ -37,6 +37,17 @@ public class Approach implements Serializable {
     private Integer feePence;
     /** RULE-FEE: the fee the secretary asks instead (pence), or null */
     private Integer askedFeePence;
+    /**
+     * TRF-09 (D73, TRANSFERS_ABROAD 2.3): a fee that crossed moneys keeps its conversion as it passed, so a later rate
+     * never rewrites it: the countries, the buyer's money and the fee in it, the seller's money and the rate on the
+     * day (seller's units per buyer's unit). All null for a fee in one money (optional, no save step).
+     */
+    private String fromCountry;
+    private String toCountry;
+    private String feeCurrency;
+    private java.math.BigDecimal feeOriginal;
+    private String feeReceivedCurrency;
+    private java.math.BigDecimal feeRate;
 
     public Approach() {
     }
@@ -132,6 +143,54 @@ public class Approach implements Serializable {
 
     public void setAskedFeePence(Integer askedFeePence) {
         this.askedFeePence = askedFeePence;
+    }
+
+    public String getFromCountry() {
+        return fromCountry;
+    }
+
+    public void setFromCountry(String fromCountry) {
+        this.fromCountry = fromCountry;
+    }
+
+    public String getToCountry() {
+        return toCountry;
+    }
+
+    public void setToCountry(String toCountry) {
+        this.toCountry = toCountry;
+    }
+
+    public String getFeeCurrency() {
+        return feeCurrency;
+    }
+
+    public void setFeeCurrency(String feeCurrency) {
+        this.feeCurrency = feeCurrency;
+    }
+
+    public java.math.BigDecimal getFeeOriginal() {
+        return feeOriginal;
+    }
+
+    public void setFeeOriginal(java.math.BigDecimal feeOriginal) {
+        this.feeOriginal = feeOriginal;
+    }
+
+    public String getFeeReceivedCurrency() {
+        return feeReceivedCurrency;
+    }
+
+    public void setFeeReceivedCurrency(String feeReceivedCurrency) {
+        this.feeReceivedCurrency = feeReceivedCurrency;
+    }
+
+    public java.math.BigDecimal getFeeRate() {
+        return feeRate;
+    }
+
+    public void setFeeRate(java.math.BigDecimal feeRate) {
+        this.feeRate = feeRate;
     }
 
     @Override
