@@ -835,6 +835,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-884 | Verify R-881 (re-read Colombia 1951-53, Guayaquil 1951-54 where tables differ; Caldas/Quindio 1955; Ecuador 1955) | merged (research) | verified R-881: no misread rows in Colombia 1951-53 or Guayaquil 1952-54; Caldas = department label (Quindio); Ecuador 1955 staged |
 | R-885 | Chile 1959-1960, Peru 1956-1960 | merged (research) | Chile 1959-60 (tables equal; 1959 title play-off in _playoff), Peru 1956-60 (2-1-0; 1957-59 first-stage tables, liguilla outcomes in notes only; 1958-60 goal exceptions) |
 | R-886 | Mexico 1955-56..1959-60, Paraguay 1956-1960 | merged (research) | Mexico 1955-56..1959-60 (all tables equal; 1955-56 title playoff), Paraguay 1956-60 (1956-59 points/order only; 1960 full rows, award exception); monterrey-mexico-1956 kept apart (RSSSF: 1945 club dissolved) |
-| R-887 | Rio + Sao Paulo 1961-1965 | running | `ws/R-R-887` 2026-12-06 |
+| R-887 | Rio + Sao Paulo 1961-1965 | merged (research, part) | Rio 1961-65 (all tables equal, pt Wikipedia identical; 1963 annulled+replayed matches; 1964 tie-break in _playoff), Sao Paulo 1961-62 (1962 RSSSF and pt tables both differ from rows: conflict, RSSSF kept); SP 1963-65 -> R-890 |
 | R-888 | Colombia, Ecuador (Guayaquil pro), Bolivia, Venezuela 1956-1960 | running | `ws/R-R-888` 2026-12-06 |
 | R-889 | Chile + Peru 1961-1965 | running | `ws/R-R-889` 2026-12-06 |
+| R-890 | Sao Paulo 1963-1965 + Mexico 1960-61..1961-62 | running | `ws/R-R-890` 2026-12-06 |

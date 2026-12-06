@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -59,6 +60,31 @@
           "https://www.rsssf.org/tablesa/arg65.html"
         ],
         "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "09-11",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1965.htm",
+          "notes": "First match printed 1965-09-11 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1965.htm",
+          "notes": "Last match printed 1965-12-19 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1965.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
     }
@@ -113,6 +139,25 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ],
       "notes": "R-883: 18 clubs, 34 rounds, 306 rows (1 without goals: Independiente v Racing suspended at 68 minutes, 2-2, not continued); Boca Juniors champions. The printed table counts that match's goals but not the match played (exception for Racing and Independiente); every other club equals its rows."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1965",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1965 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "bonsucesso-rio",
+        "america-football-club-rio",
+        "portuguesa-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1965.htm"
+      ],
+      "notes": "R-887: 8 clubs, 14 games each, 56 rows; Flamengo champions. Table equals the rows for all 8."
     }
   ]
 }

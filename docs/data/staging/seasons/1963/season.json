@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,31 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1963, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1963.htm",
+          "notes": "First match printed 1963-06-30 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1963.htm",
+          "notes": "Last match printed 1963-12-15 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1963.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1963, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -109,6 +135,30 @@
         "https://www.rsssf.org/tablesa/arg63.html"
       ],
       "notes": "R-883: 14 clubs, 26 rounds, 182 rows; Independiente champions; Estudiantes marked 'relegation suspended'. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1963",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1963 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "sao-cristovao-rio",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "portuguesa-rio",
+        "bonsucesso-rio",
+        "canto-do-rio-niteroi",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1963.htm"
+      ],
+      "notes": "R-887: 13 clubs, 158 rows (two annulled matches without goals, replayed 7 Aug and 25 Sep); Flamengo champions after the 0-0 with Fluminense on 15 Dec. Table equals the rows for all 13."
     }
   ]
 }

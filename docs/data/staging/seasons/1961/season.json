@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -61,6 +62,32 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1961, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1961.htm",
+          "notes": "First match printed 1961-07-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1961.htm",
+          "notes": "Last match printed 1961-12-28 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1961.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1961.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1961, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
     }
   ],
   "editions": [
@@ -111,6 +138,56 @@
         "https://www.rsssf.org/tablesa/arg61.html"
       ],
       "notes": "R-883: 16 clubs, 30 rounds, 240 rows; Racing Club champions; Lanus and Los Andes relegated. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1961",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1961 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "portuguesa-rio",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1961.htm"
+      ],
+      "notes": "R-887: 12 clubs; Botafogo champions (42 points). Portuguesa, Canto do Rio, Bonsucesso and Madureira played the first round only (11 games), the top eight three rounds (25); 122 rows. RSSSF prints only games and points; W/D/L/GF/GA are from pt Wikipedia and equal the rows for all 12."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1961",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1961 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "sport-club-corinthians-paulista",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "comercial-futebol-clube-ribeirao-preto",
+        "associacao-esportiva-guaratingueta",
+        "xv-de-novembro-piracicaba",
+        "juventus-sao-paulo",
+        "ec-taubate",
+        "esporte-clube-noroeste",
+        "jabaquara-atletico-clube-santos",
+        "portuguesa-santista-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1961.htm"
+      ],
+      "notes": "R-887: 16 clubs, 240 rows (2 Jul to 17 Dec 1961); Santos champions; Portuguesa Santista relegated. Table equals the rows for all 16."
     }
   ]
 }

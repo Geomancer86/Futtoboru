@@ -16,3 +16,8 @@ Every page was read through the fetch tool's summary (a small model), so a score
 ## Left over (time limit)
 Sao Paulo 1963, 1964, 1965 (RSSSF sp1963..sp1965 not read).
 Season packs 1963-1965 carry the Rio edition only; the Sao Paulo editions are to be added when its files land.
+
+## Fold (R-887, 2026-12-06)
+- `incoming/R-887/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

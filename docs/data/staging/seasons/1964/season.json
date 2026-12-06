@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -59,6 +60,31 @@
           "https://www.rsssf.org/tablesa/arg64.html"
         ],
         "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1964, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-04",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1964.htm",
+          "notes": "First match printed 1964-07-04 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1964.htm",
+          "notes": "Last match printed 1964-12-13 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1964.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1964, every month in the start year (inverted)."
     }
@@ -111,6 +137,30 @@
         "https://www.rsssf.org/tablesa/arg64.html"
       ],
       "notes": "R-883: 16 clubs, 30 rounds, 240 rows; Boca Juniors champions. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1964",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1964 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio",
+        "olaria-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1964.htm"
+      ],
+      "notes": "R-887: 13 clubs, 156 rows; Fluminense and Bangu level on 35 points, Fluminense won the two tie-break matches (16 and 20 Dec, in the playoff file). Campo Grande, Sao Cristovao, Olaria, Madureira relegated; Canto do Rio left (as printed in 1965). Table equals the rows for all 13."
     }
   ]
 }
