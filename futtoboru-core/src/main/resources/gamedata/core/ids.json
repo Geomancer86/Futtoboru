@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1767,
+  "next": 1773,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1339,7 +1339,13 @@
       "motion-famous-notice-days": 1230,
       "motion-hard-admission": 1231,
       "motion-hard-trainer": 1232,
-      "motion-hard-famous": 1233
+      "motion-hard-famous": 1233,
+      "press-letter-editor-relation": 1767,
+      "press-letter-editor-supporters": 1768,
+      "press-letter-editor-confidence": 1769,
+      "press-stance-confidence": 1770,
+      "press-stance-mood": 1771,
+      "press-reporter-days": 1772
     },
     "spirits-rule": {
       "level": 1084,

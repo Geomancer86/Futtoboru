@@ -264,8 +264,11 @@ public class CommitteeScreenTable extends VisTable {
                 "text.primary")).colspan(2).left().width(wide).padLeft(indent).row();
         card.add(Cards.prose(LanguageModLoader.getValue("press_relation_why"), "text.secondary")).colspan(2).left()
                 .width(wide).padLeft(indent).row();
-        String why = com.rndmodgames.futtoboru.engine.messages.PressRelations.whyNot(club, now, rules);
+        String weekWhy = com.rndmodgames.futtoboru.engine.messages.PressRelations.whyNot(club, now, rules);
         for (String statement : com.rndmodgames.futtoboru.engine.messages.PressRelations.STATEMENTS) {
+            // DEPTH-PRESS: the week's rule for every statement; a letter to the editor also needs a recent defeat
+            String ownWhy = com.rndmodgames.futtoboru.engine.messages.PressRelations.whyNot(club, statement, now, rules);
+            String why = weekWhy != null ? weekWhy : ownWhy;
             VisTextButton give = new VisTextButton(LanguageModLoader.getValue(
                     com.rndmodgames.futtoboru.engine.messages.PressRelations.statementKey(statement)));
             give.setDisabled(why != null);
@@ -285,9 +288,10 @@ public class CommitteeScreenTable extends VisTable {
                 }
             });
             card.add(give).colspan(2).left().row();
-            card.add(Cards.prose(LanguageModLoader.getValue(why != null ? why
-                    : com.rndmodgames.futtoboru.engine.messages.PressRelations.statementWhyKey(statement)),
-                    why != null ? "text.secondary" : "text.primary")).colspan(2).left().width(wide).padLeft(indent)
+            String whyLine = weekWhy != null ? LanguageModLoader.getValue(weekWhy)
+                    : LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.messages.PressRelations
+                            .statementWhyKey(statement)) + (ownWhy != null ? " " + LanguageModLoader.getValue(ownWhy) : "");
+            card.add(Cards.prose(whyLine, why != null ? "text.secondary" : "text.primary")).colspan(2).left().width(wide).padLeft(indent)
                     .padBottom(UiTheme.space("sm")).row();
         }
         com.rndmodgames.futtoboru.data.PressBook book = club.getCommittee() != null ? club.getCommittee().getPress() : null;

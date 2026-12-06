@@ -1044,11 +1044,19 @@ public class FuttoboruGameEngine {
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // DEPTH-PRESS: on the 15th every committee tables its own motion (support / oppose / amend); lapses voted
+        step("motions.tabled", () -> com.rndmodgames.futtoboru.engine.committee.TabledMotions.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // PRESS-01: Mondays, press relations drift to nothing; on the first Monday the AI secretaries make their statement
         step("press.ai", () -> com.rndmodgames.futtoboru.engine.messages.PressRelations.aiWeekly(
                 gameInstance.getCurrentGame(),
                 com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
                 com.rndmodgames.futtoboru.engine.messages.PressRules.current()));
+        // DEPTH-PRESS: the day after a defeat the club's paper writes; unanswered letters lapse to "no comment"
+        step("press.letters", () -> com.rndmodgames.futtoboru.engine.messages.PressLetters.daily(
+                gameInstance.getCurrentGame(),
+                com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
+                com.rndmodgames.futtoboru.engine.messages.PressRules.current(), messageManager));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
