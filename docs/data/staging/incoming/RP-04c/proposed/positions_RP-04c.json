@@ -60,6 +60,102 @@
    "confidence": "medium",
    "idMatch": "new",
    "note": "Club list page prints the position next to his club years 1964-1974"
+  },
+  {
+   "person": "kevin-keelan-1941",
+   "nameAsPrinted": "Kevin Keelan",
+   "club": "norwich-city",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1963-1980"
+  },
+  {
+   "person": "tommy-bryceland-1939",
+   "nameAsPrinted": "Tommy Bryceland",
+   "club": "norwich-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1962-1969"
+  },
+  {
+   "person": "phil-kelly-1939",
+   "nameAsPrinted": "Phil Kelly",
+   "club": "norwich-city",
+   "season": "1965-66",
+   "position": "fullback",
+   "printedAs": "FB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1962-1967"
+  },
+  {
+   "person": "gordon-bolland-1943",
+   "nameAsPrinted": "Gordon Bolland",
+   "club": "norwich-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964-1968"
+  },
+  {
+   "person": "mal-lucas-1938",
+   "nameAsPrinted": "Mal Lucas",
+   "club": "norwich-city",
+   "season": "1965-66",
+   "position": "halfback",
+   "printedAs": "HB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1965-1970"
+  },
+  {
+   "person": "len-glover-1944",
+   "nameAsPrinted": "Len Glover",
+   "club": "charlton-athletic",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1962-1968"
+  },
+  {
+   "person": "mike-kenning-1940",
+   "nameAsPrinted": "Mike Kenning",
+   "club": "charlton-athletic",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1962-1967"
+  },
+  {
+   "person": "roy-matthews-1940",
+   "nameAsPrinted": "Roy Matthews",
+   "club": "charlton-athletic",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1959-1967"
   }
  ]
 }

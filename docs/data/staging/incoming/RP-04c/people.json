@@ -238,5 +238,161 @@
    "https://en.wikipedia.org/wiki/Ken_Hancock"
   ],
   "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at ipswich-town in 1965-66 by the club years printed on List_of_Ipswich_Town_F.C._players (1964-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "barry-butler-1934",
+  "firstName": "Barry",
+  "lastName": "Butler",
+  "born": "1934-07-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barry_Butler_(footballer,_born_1934)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1957-1966). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "terry-allcock-1935",
+  "firstName": "Terry",
+  "lastName": "Allcock",
+  "born": "1935-12-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terry_Allcock"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1958-1969). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "joe-mullett-1936",
+  "firstName": "Joe",
+  "lastName": "Mullett",
+  "born": "1936-10-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Mullett"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1959-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bill-punton-1934",
+  "firstName": "Bill",
+  "lastName": "Punton",
+  "born": "1934-05-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Punton_(footballer,_born_1934)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1959-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "gerry-mannion-1939",
+  "firstName": "Gerry",
+  "lastName": "Mannion",
+  "born": "1939-12-21",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gerry_Mannion"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1961-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "phil-kelly-1939",
+  "firstName": "Phil",
+  "lastName": "Kelly",
+  "born": "1939-07-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phil_Kelly_(footballer,_born_1939)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1962-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "freddie-sharpe-1937",
+  "firstName": "Freddie",
+  "lastName": "Sharpe",
+  "born": "1937-11-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Freddie_Sharpe"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1963-1969). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "gordon-bolland-1943",
+  "firstName": "Gordon",
+  "lastName": "Bolland",
+  "born": "1943-08-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gordon_Bolland"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1964-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "len-glover-1944",
+  "firstName": "Len",
+  "lastName": "Glover",
+  "born": "1944-01-31",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Len_Glover"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1962-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mike-kenning-1940",
+  "firstName": "Mike",
+  "lastName": "Kenning",
+  "born": "1940-08-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mike_Kenning"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1962-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "brian-kinsey-1938",
+  "firstName": "Brian",
+  "lastName": "Kinsey",
+  "born": "1938-03-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brian_Kinsey"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1956-1971). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "roy-matthews-1940",
+  "firstName": "Roy",
+  "lastName": "Matthews",
+  "born": "1940-03-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roy_Matthews"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1959-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "keith-peacock-1945",
+  "firstName": "Keith",
+  "lastName": "Peacock",
+  "born": "1945-05-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keith_Peacock"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1962-1979). Country is the nation of his club (nationality not read)."
  }
 ]
