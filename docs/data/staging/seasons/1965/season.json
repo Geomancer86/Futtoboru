@@ -1,0 +1,152 @@
+{
+  "id": "1965",
+  "name": "1965 Season",
+  "description": "Staged shell for the 1965 calendar-year countries of the 1965 world (W65-11): tier and inverted calendar per country; no editions yet (start state stays 1888-89).",
+  "start": "1965-01-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1965_in_association_football"
+  ],
+  "countries": [
+    "argentina",
+    "sweden",
+    "norway",
+    "denmark",
+    "finland",
+    "iceland",
+    "soviet-union",
+    "hungary",
+    "brazil",
+    "uruguay",
+    "chile",
+    "paraguay",
+    "peru",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
+  ],
+  "countryTiers": {
+    "argentina": "T1",
+    "sweden": "T3",
+    "norway": "T3",
+    "denmark": "T3",
+    "finland": "T3",
+    "iceland": "T3",
+    "soviet-union": "T3",
+    "hungary": "T3",
+    "brazil": "T3",
+    "uruguay": "T3",
+    "chile": "T3",
+    "paraguay": "T3",
+    "peru": "T3",
+    "colombia": "T3",
+    "ecuador": "T3",
+    "bolivia": "T3",
+    "venezuela": "T3"
+  },
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "sweden",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "norway",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "denmark",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "finland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "iceland",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "soviet-union",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "hungary",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "rollover": "01-01",
+      "notes": "W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
+    }
+  ],
+  "editions": []
+}
