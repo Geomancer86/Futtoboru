@@ -52,5 +52,31 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
     ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1970",
+    "clubs": [
+      "sporting-cristal",
+      "universitario-de-deportes",
+      "defensor-arica-lima",
+      "juan-aurich",
+      "defensor-lima",
+      "deportivo-municipal-lima",
+      "octavio-espinosa-peru",
+      "sport-boys",
+      "alianza-lima",
+      "porvenir-miraflores-lima",
+      "atletico-torino",
+      "carlos-a-mannucci",
+      "deportivo-sima-peru",
+      "club-atletico-grau"
+    ],
+    "reason": "The page prints only standings tables, no match result of the league (the one score on the page is the youth-team final), so the tables cannot be checked against rows. The printed points do not fit 2-1-0 either: the first round scored 2-1-0 and the second round and the liguillas 4-2-0 per the page, so the cumulative points (e.g. Sporting Cristal 18 won 9 drawn = 71) are not derivable from won/drawn. Deportivo Sima and Atletico Grau both 40 points, printed order kept, both relegated. The page lists Deportivo Sima both among the clubs promoted for 1970 and among the relegated (promoted into 1970, relegated at its end). The table is staged as printed, with no result rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+      "https://www.rsssf.org/tablesp/peru70.html"
+    ]
   }
 ]
