@@ -89,7 +89,7 @@ class CompetitionsV2SchemaTests {
         // C2-03: England 1888-1939 (pyramid, FA Cup 1888 format, its exemption edges); nothing reads it yet
         GameData shipped = GameData.loadDefault();
         assertEquals("", shipped.getReport().errorsText());
-        assertEquals(1, shipped.all(GameData.PYRAMID).size());
+        assertEquals(3, shipped.all(GameData.PYRAMID).size(), "C2-17: england-fl, scotland-sl, argentina-afa");
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
         assertEquals(4, fl.raw("levels").size);
         assertEquals(2, shipped.records("qualification", null).size()); // C2-13: FA Cup 1888-1926 and from 1927-28

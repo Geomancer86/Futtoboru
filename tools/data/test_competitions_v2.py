@@ -54,7 +54,10 @@ def pack(tmp_path):
 
 def write(root: Path, pyramid=None, cup=None, table=None, qualification=None):
     core = root / "core"
-    (core / "pyramids.json").write_text(json.dumps([pyramid or PYRAMID]), encoding="utf-8")
+    example = pyramid or PYRAMID  # C2-17: the shipped pyramids of other bodies stay (their ids keep a record)
+    shipped = json.loads((core / "pyramids.json").read_text(encoding="utf-8"))
+    others = [p for p in shipped if p.get("id") != example.get("id")]
+    (core / "pyramids.json").write_text(json.dumps([example] + others), encoding="utf-8")
     (core / "qualification.json").write_text(json.dumps([qualification or QUALIFICATION]), encoding="utf-8")
     comps = json.loads((core / "competitions.json").read_text(encoding="utf-8"))
     for c in comps:

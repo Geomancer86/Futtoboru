@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90103,
+  "next": 90104,
   "ids": {
     "continent": {},
     "country": {},
@@ -154,7 +154,11 @@
     "club-link": {},
     "place": {},
     "match-official": {},
-    "official-season": {}
+    "official-season": {},
+    "pyramid": {
+      "argentina-afa": 90103
+    },
+    "currency": {}
   },
   "retired": {}
 }
