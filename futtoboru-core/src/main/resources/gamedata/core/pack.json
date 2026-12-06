@@ -27,6 +27,7 @@
     "morale/rules.json",
     "discipline/rules.json",
     "countries.json",
+    "currencies.json",
     "detail/presets.json",
     "engine/brains.json",
     "engine/ticks.json",

@@ -533,6 +533,14 @@ reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`C
   `constraints` (oneClubPerCity, notAlreadyIn), `excludeIfIn`, `perAssociation`, `fallback` (NEXT_PLACE, RUNNER_UP,
   NONE), `sources`, `confidence`.
 
+## Currencies (ECO-01, D73)
+`core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until
+ECO-04/05): `id`, `name`, `symbol`, `code`, `minorUnits` (minor units per main unit: 240 for £sd, 100, 1 for whole
+lire), `display` (`sd`/`decimal`), `from`, `until`, `redenominations` (`date`, `to`, `ratio` = old units per new unit,
+optional `minorUnits`/`display` after it; `to` the money itself with ratio 1 = a display switch, Decimal Day 1971),
+`sources`, `confidence`. A country row may carry dated `currencies: [{currency, from, until}]` (in order, no overlap,
+only the first open at the start and the last open at the end); `currencyPerPound`/`goldPerPound` stay read for old data.
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files

@@ -104,7 +104,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # REF-02 (D68): real match officials, history only (DATA_MODEL.md "Match officials")
          "match-official", "official-season",
          # C2-01 (D73, COMPETITIONS_V2 §2.1): a governing body's pyramid of divisions (pyramids.json)
-         "pyramid"]
+         "pyramid",
+         # ECO-01 (D73, ECONOMY_1965 §2.2): a currency with its dated redenominations (currencies.json)
+         "currency"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -164,6 +166,7 @@ OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see che
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
 OFFICIAL_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
 PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
+CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -211,7 +214,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
-         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
+         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS, "currency_display": CURRENCY_DISPLAYS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
@@ -288,9 +291,14 @@ SPECS = {
                 # W65-01 (WORLD_1965 §5.4): a dated state (1965 USSR, GDR...): its first and last day, the states
                 # that took its place, its names by date, and the default calendar of its AI leagues
                 "from": ("date", False), "until": ("date", False), "successors": ("refs:country", False),
-                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False)},
+                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False),
+                # ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country (currencies.json ids); the
+                # currencyPerPound fields above stay read for old data until ECO-04/05 move the engine
+                "currencies": ("list:country_currency", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
+    "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),
+                         "notes": ("str", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -622,6 +630,17 @@ SPECS = {
     "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
                      "premium": ("num", True), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
+    # cents, 1 for whole lire) and display style; a redenomination converts `ratio` old units into one of `to` on its
+    # day (`to` its own id with ratio 1 = a display switch only, Decimal Day 1971)
+    "currency": {"id": ("str", True), "name": ("str", True), "symbol": ("str", True), "code": ("str", False),
+                 "minorUnits": ("int", True), "display": ("enum:currency_display", True), "from": ("date", False),
+                 "until": ("date", False), "redenominations": ("list:redenomination", False),
+                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    "redenomination": {"date": ("date", True), "to": ("ref:currency", True), "ratio": ("num", True),
+                       "minorUnits": ("int", False), "display": ("enum:currency_display", False),
+                       "confidence": ("enum:data_confidence", False), "sources": ("strs", False),
+                       "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -796,6 +815,7 @@ PACK_FILES = {
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/gold_premium.json": ("gold_premium", None),
+    "currencies.json": ("currency", "currency"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
@@ -1230,6 +1250,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
     elif spec_name == "place":
         check_place(rec, where, rep)
+    elif spec_name in ("currency", "redenomination", "country"):
+        check_currency_rules(rec, spec_name, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
     elif spec_name == "country":
@@ -1845,6 +1867,82 @@ def check_gold_premium(data, where: str, rep: Report):
             rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
 
 
+def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
+    """ECO-01 (ECONOMY_1965 §2.2, same checks in GameData): minor units at least 1; a positive ratio; a redenomination
+    to the money itself is a display switch (ratio 1, a new display or minor units); redenominations in date order and
+    inside the money's life; a country's dated currencies in order without overlap."""
+    if spec_name == "currency":
+        check_sourced(rec, where, rep)
+        check_span(rec, where, rep)
+        if is_int(rec.get("minorUnits")) and rec["minorUnits"] < 1:
+            rep.error(f"{where}.minorUnits", "must be at least 1")
+        last = None
+        for i, r in enumerate(rec.get("redenominations") or []):
+            if not isinstance(r, dict) or not isinstance(r.get("date"), str):
+                continue
+            w = f"{where}.redenominations[{i}]"
+            if last is not None and r["date"] <= last:
+                rep.error(f"{w}.date", f"{r['date']} is not after the redenomination before it ({last})")
+            last = r["date"]
+            if isinstance(rec.get("from"), str) and r["date"] < rec["from"]:
+                rep.error(f"{w}.date", f"{r['date']} is before the money's `from` {rec['from']}")
+            if r.get("to") == rec.get("id"):
+                if is_num(r.get("ratio")) and r["ratio"] != 1:
+                    rep.error(f"{w}.ratio", "a redenomination to the same money is a display switch: ratio 1")
+                if r.get("display") is None and r.get("minorUnits") is None:
+                    rep.error(w, "a display switch changes `display` or `minorUnits`")
+    elif spec_name == "redenomination":
+        if is_num(rec.get("ratio")) and rec["ratio"] <= 0:
+            rep.error(f"{where}.ratio", "must be above 0 (old units per new unit)")
+        if is_int(rec.get("minorUnits")) and rec["minorUnits"] < 1:
+            rep.error(f"{where}.minorUnits", "must be at least 1")
+    elif spec_name == "country":
+        periods = rec.get("currencies") if isinstance(rec.get("currencies"), list) else []
+        last = None
+        for i, c in enumerate(periods):
+            if not isinstance(c, dict):
+                continue
+            w = f"{where}.currencies[{i}]"
+            frm, until = c.get("from"), c.get("until")
+            if isinstance(frm, str) and isinstance(until, str) and until < frm:
+                rep.error(w, f"`until` {until} is before `from` {frm}")
+            if i > 0 and not isinstance(frm, str):
+                rep.error(f"{w}.from", "only the first currency of a country may have no `from`")
+            if last is not None and isinstance(frm, str) and frm <= last:
+                rep.error(f"{w}.from", f"{frm} overlaps the currency before it (until {last})")
+            if i < len(periods) - 1 and not isinstance(until, str):
+                rep.error(f"{w}.until", "only the last currency of a country may have no `until`")
+            last = until if isinstance(until, str) else None
+
+
+def check_currencies(data, where: str, rep: Report):
+    """ECO-01: a redenomination's new money starts on its day (its `from`, when given) and the old one ends before
+    it; a chain of redenominations never comes back to a money it left."""
+    by_id = {r.get("id"): r for r, _ in recs(data, where) if isinstance(r.get("id"), str)}
+    for r, w in recs(data, where):
+        for i, d in enumerate(r.get("redenominations") or []):
+            if not isinstance(d, dict) or d.get("to") == r.get("id"):
+                continue
+            target = by_id.get(d.get("to"))
+            if target is not None and isinstance(target.get("from"), str) and target["from"] != d.get("date"):
+                rep.error(f"{w}.redenominations[{i}].date",
+                          f"{d.get('date')} is not the day `{d.get('to')}` starts ({target['from']})")
+            if isinstance(r.get("until"), str) and isinstance(d.get("date"), str) and r["until"] >= d["date"]:
+                rep.error(f"{w}.until", f"{r['until']} is not before the redenomination of {d['date']}")
+    for start in by_id:
+        seen, cur = {start}, start
+        while True:
+            nxt = [d.get("to") for d in (by_id.get(cur) or {}).get("redenominations") or []
+                   if isinstance(d, dict) and d.get("to") != cur]
+            if not nxt:
+                break
+            cur = nxt[-1]
+            if cur in seen:
+                rep.error(f"{where} `{start}`", f"redenominations come back to `{cur}`")
+                break
+            seen.add(cur)
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -2084,6 +2182,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "finances/gold_premium.json": check_gold_premium,
+               "currencies.json": check_currencies,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,

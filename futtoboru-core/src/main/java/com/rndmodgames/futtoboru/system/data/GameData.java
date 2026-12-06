@@ -117,12 +117,15 @@ public class GameData {
     public static final String OFFICIAL_SEASON = "official-season";
     // C2-01 (D73): a governing body's pyramid of divisions (pyramids.json); data only, nothing reads it yet
     public static final String PYRAMID = "pyramid";
+    // ECO-01 (D73, ECONOMY_1965 §2.2): a money and its dated redenominations (currencies.json; Currencies reads it)
+    public static final String CURRENCY = "currency";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID,
+            CURRENCY);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -196,6 +199,8 @@ public class GameData {
                 "meeting-place", "section-of", "works-team-of")));
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
+        // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
+        ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // REF-02 (same lists as tools/data/validate.py)
         ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
@@ -298,9 +303,21 @@ public class GameData {
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
                 "from", "date", "until", "date", "successors", "refs:country", "nameHistory", "list:country_name",
-                "calendar", "enum:country_calendar");
+                "calendar", "enum:country_calendar",
+                // ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country; the currencyPerPound fields stay
+                // read for old data until ECO-04/05 move the engine (rules in CurrencyChecks)
+                "currencies", "list:country_currency");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
+        spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");
+        // ECO-01: a money; a redenomination converts `ratio` old units into one of `to` on its day (same as validate.py)
+        spec("currency", "id", "str!", "name", "str!", "symbol", "str!", "code", "str", "minorUnits", "int!",
+                "display", "enum:currency_display!", "from", "date", "until", "date",
+                "redenominations", "list:redenomination", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("redenomination", "date", "date!", "to", "ref:currency!", "ratio", "num!", "minorUnits", "int",
+                "display", "enum:currency_display", "confidence", "enum:data_confidence", "sources", "strs",
+                "notes", "str");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
@@ -719,6 +736,7 @@ public class GameData {
         // C2-01 (D73): data only, nothing reads them yet
         PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
+        PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
         SEASON_FILES.put("history.json", new String[] { "season_history", null });
@@ -2176,6 +2194,9 @@ public class GameData {
         if (CompetitionsV2Checks.SPECS.contains(specName)) {
             CompetitionsV2Checks.check(specName, v, where, report);
             return;
+        }
+        if (CurrencyChecks.SPECS.contains(specName)) {
+            CurrencyChecks.check(specName, v, where, report);
         }
         switch (specName) {
         case "day_rule": {
