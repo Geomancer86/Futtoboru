@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "wcq-1965-08-01-argentina-v-paraguay",
+    "date": "1965-08-01",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Monumental",
+    "city": "Buenos Aires",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": 63817,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "CONMEBOL qualifier."
+  },
+  {
+    "id": "wcq-1965-08-08-paraguay-v-argentina",
+    "date": "1965-08-08",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Estadio Defensores del Chaco",
+    "city": "Asuncion",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 20763,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "CONMEBOL qualifier."
+  },
+  {
+    "id": "wcq-1965-08-17-argentina-v-bolivia",
+    "date": "1965-08-17",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Estadio Monumental",
+    "city": "Buenos Aires",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 4,
+    "scoreAway": 1,
+    "attendance": 56173,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "CONMEBOL qualifier."
+  },
+  {
+    "id": "wcq-1965-08-29-bolivia-v-argentina",
+    "date": "1965-08-29",
+    "home": "bolivia",
+    "away": "argentina",
+    "venue": "Estadio Hernando Siles",
+    "city": "La Paz",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 2,
+    "attendance": 9690,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "CONMEBOL qualifier."
+  },
+  {
+    "id": "wcq-1965-09-15-norway-v-france",
+    "date": "1965-09-15",
+    "home": "norway",
+    "away": "france",
+    "venue": "Ullevaal Stadion",
+    "city": "Oslo",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 0,
+    "scoreAway": 1,
+    "attendance": 31234,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "UEFA Group 3."
+  },
+  {
+    "id": "wcq-1965-09-26-sweden-v-west-germany",
+    "date": "1965-09-26",
+    "home": "sweden",
+    "away": "west-germany",
+    "venue": "Rasundastadion",
+    "city": "Solna",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 2,
+    "attendance": 52943,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "UEFA Group 2. Half-time 1-1 as printed on the West Germany results page."
+  },
+  {
+    "id": "hc-1965-10-02-northern-ireland-v-scotland",
+    "date": "1965-10-02",
+    "home": "northern-ireland",
+    "away": "scotland",
+    "venue": "Windsor Park",
+    "city": "Belfast",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 3,
+    "scoreAway": 2,
+    "attendance": 50000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland."
+  },
+  {
+    "id": "hc-1965-10-02-wales-v-england",
+    "date": "1965-10-02",
+    "home": "wales",
+    "away": "england",
+    "venue": "Ninian Park",
+    "city": "Cardiff",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 30000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland."
+  },
+  {
+    "id": "fr-1965-10-09-west-germany-v-austria",
+    "date": "1965-10-09",
+    "home": "west-germany",
+    "away": "austria",
+    "venue": "Neckarstadion",
+    "city": "Stuttgart",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 4,
+    "scoreAway": 1,
+    "attendance": 74000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Competition cell blank on the West Germany results page; recorded as a friendly (not sourced as a qualifier). Half-time 1-1."
+  },
+  {
+    "id": "wcq-1965-10-09-france-v-yugoslavia",
+    "date": "1965-10-09",
+    "home": "france",
+    "away": "yugoslavia",
+    "venue": "Parc des Princes",
+    "city": "Paris",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 36546,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "UEFA Group 3."
+  },
+  {
+    "id": "wcq-1965-10-13-scotland-v-poland",
+    "date": "1965-10-13",
+    "home": "scotland",
+    "away": "poland",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 2,
+    "attendance": 107580,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
+    ],
+    "notes": "UEFA Group 8."
+  },
+  {
+    "id": "wcq-1965-10-17-netherlands-v-switzerland",
+    "date": "1965-10-17",
+    "home": "netherlands",
+    "away": "switzerland",
+    "venue": "Amsterdam (stadium not printed)",
+    "city": "Amsterdam",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 57759,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5"
+    ],
+    "notes": "UEFA Group 5; the group page prints city only."
+  },
+  {
+    "id": "fr-1965-10-20-england-v-austria",
+    "date": "1965-10-20",
+    "home": "england",
+    "away": "austria",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 2,
+    "scoreAway": 3,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Attendance not printed on the England results page."
+  },
+  {
+    "id": "wcq-1965-10-27-spain-v-republic-of-ireland",
+    "date": "1965-10-27",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Estadio Ramon Sanchez Pizjuan",
+    "city": "Seville",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 4,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "UEFA Group 9. Attendance not printed."
+  },
+  {
+    "id": "wcq-1965-10-31-portugal-v-czechoslovakia",
+    "date": "1965-10-31",
+    "home": "portugal",
+    "away": "czechoslovakia",
+    "venue": "Estadio das Antas",
+    "city": "Porto",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 31432,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4"
+    ],
+    "notes": "UEFA Group 4."
+  },
+  {
+    "id": "wcq-1965-11-01-italy-v-poland",
+    "date": "1965-11-01",
+    "home": "italy",
+    "away": "poland",
+    "venue": "Stadio Olimpico",
+    "city": "Rome",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 6,
+    "scoreAway": 1,
+    "attendance": 80000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "UEFA Group 8 (the Italy results page labels the qualifier '1964 FIFA World Cup qualification', a page label error; Scotland page and the qualification page say 1966)."
+  },
+  {
+    "id": "wcq-1965-11-06-france-v-luxembourg",
+    "date": "1965-11-06",
+    "home": "france",
+    "away": "luxembourg",
+    "venue": "Stade Velodrome",
+    "city": "Marseille",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 4,
+    "scoreAway": 1,
+    "attendance": 30080,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "UEFA Group 3."
+  },
+  {
+    "id": "wcq-1965-11-09-scotland-v-italy",
+    "date": "1965-11-09",
+    "home": "scotland",
+    "away": "italy",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "UEFA Group 8. Attendance left blank: Scotland page 100,393, Italy page 103,000."
+  },
+  {
+    "id": "hc-1965-11-10-england-v-northern-ireland",
+    "date": "1965-11-10",
+    "home": "england",
+    "away": "northern-ireland",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 70000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland."
+  },
+  {
+    "id": "wcq-1965-11-10-spain-v-republic-of-ireland",
+    "date": "1965-11-10",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Parc des Princes",
+    "city": "Paris",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Play-off on neutral ground (Spain results page label '1966 W.C. TB'); first-named side as printed. Attendance not printed. Date as printed on the Spain page only."
+  },
+  {
+    "id": "wcq-1965-11-14-cyprus-v-west-germany",
+    "date": "1965-11-14",
+    "home": "cyprus",
+    "away": "west-germany",
+    "venue": "GSP Stadium",
+    "city": "Nicosia",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 0,
+    "scoreAway": 6,
+    "attendance": 3412,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "UEFA Group 2. Half-time 2-0."
+  },
+  {
+    "id": "wcq-1965-11-14-switzerland-v-netherlands",
+    "date": "1965-11-14",
+    "home": "switzerland",
+    "away": "netherlands",
+    "venue": "Bern (stadium not printed)",
+    "city": "Bern",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 44009,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5"
+    ],
+    "notes": "UEFA Group 5; the group page prints city only."
+  },
+  {
+    "id": "wcq-1965-11-21-romania-v-portugal",
+    "date": "1965-11-21",
+    "home": "romania",
+    "away": "portugal",
+    "venue": "Stadionul National",
+    "city": "Bucharest",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4"
+    ],
+    "notes": "UEFA Group 4. Attendance left blank: group page 27,532, Portugal results page 50,500."
+  },
+  {
+    "id": "hc-1965-11-24-scotland-v-wales",
+    "date": "1965-11-24",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 4,
+    "scoreAway": 1,
+    "attendance": 49888,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland."
+  },
+  {
+    "id": "fr-1965-12-01-argentina-v-soviet-union",
+    "date": "1965-12-01",
+    "home": "argentina",
+    "away": "soviet-union",
+    "venue": "Estadio Monumental",
+    "city": "Buenos Aires",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 60000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "wcq-1965-12-07-italy-v-scotland",
+    "date": "1965-12-07",
+    "home": "italy",
+    "away": "scotland",
+    "venue": "Stadio San Paolo",
+    "city": "Naples",
+    "competition": "world-cup-1966-qualifying",
+    "stage": "Qualifying",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "UEFA Group 8. Attendance left blank: Scotland page 68,873, Italy page 77,000."
+  },
+  {
+    "id": "fr-1965-12-08-spain-v-england",
+    "date": "1965-12-08",
+    "home": "spain",
+    "away": "england",
+    "venue": "Estadio Santiago Bernabeu",
+    "city": "Madrid",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 2,
+    "attendance": 25000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Attendance 25,000 printed on the Spain results page only."
+  },
+  {
+    "id": "fr-1966-01-05-england-v-poland",
+    "date": "1966-01-05",
+    "home": "england",
+    "away": "poland",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 47750,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-02-23-england-v-west-germany",
+    "date": "1966-02-23",
+    "home": "england",
+    "away": "west-germany",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 75000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ]
+  },
+  {
+    "id": "fr-1966-03-19-france-v-italy",
+    "date": "1966-03-19",
+    "home": "france",
+    "away": "italy",
+    "venue": "Parc des Princes",
+    "city": "Paris",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "Attendance left blank: France page 31,795, Italy page 35,000."
+  },
+  {
+    "id": "fr-1966-03-23-netherlands-v-west-germany",
+    "date": "1966-03-23",
+    "home": "netherlands",
+    "away": "west-germany",
+    "venue": "De Kuip",
+    "city": "Rotterdam",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 2,
+    "scoreAway": 4,
+    "attendance": 63000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Venue in the Netherlands, Netherlands recorded as home; the West Germany page prints 4-2 (HT 3-1) West Germany first."
+  },
+  {
+    "id": "hc-1966-03-30-wales-v-northern-ireland",
+    "date": "1966-03-30",
+    "home": "wales",
+    "away": "northern-ireland",
+    "venue": "Ninian Park",
+    "city": "Cardiff",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 1,
+    "scoreAway": 4,
+    "attendance": 12860,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland."
+  },
+  {
+    "id": "hc-1966-04-02-scotland-v-england",
+    "date": "1966-04-02",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "british-home-championship-1965-66",
+    "stage": "Home Championship",
+    "scoreHome": 3,
+    "scoreAway": 4,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Wikipedia prints 'Ireland' for Northern Ireland; recorded as northern-ireland. Attendance left blank: Home Championship page and Scotland results page print 123,052, England results page prints 133,000."
+  },
+  {
+    "id": "fr-1966-04-20-france-v-belgium",
+    "date": "1966-04-20",
+    "home": "france",
+    "away": "belgium",
+    "venue": "Parc des Princes",
+    "city": "Paris",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 3,
+    "attendance": 17000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-05-04-england-v-yugoslavia",
+    "date": "1966-05-04",
+    "home": "england",
+    "away": "yugoslavia",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 54000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-05-04-republic-of-ireland-v-west-germany",
+    "date": "1966-05-04",
+    "home": "republic-of-ireland",
+    "away": "west-germany",
+    "venue": "Dalymount Park",
+    "city": "Dublin",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 4,
+    "attendance": 16091,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Venue in Dublin, Republic of Ireland recorded as home. Half-time 2-0."
+  },
+  {
+    "id": "fr-1966-05-07-northern-ireland-v-west-germany",
+    "date": "1966-05-07",
+    "home": "northern-ireland",
+    "away": "west-germany",
+    "venue": "Windsor Park",
+    "city": "Belfast",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 2,
+    "attendance": 22000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Half-time 1-0."
+  },
+  {
+    "id": "fr-1966-05-11-scotland-v-netherlands",
+    "date": "1966-05-11",
+    "home": "scotland",
+    "away": "netherlands",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 3,
+    "attendance": 16513,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-01-west-germany-v-romania",
+    "date": "1966-06-01",
+    "home": "west-germany",
+    "away": "romania",
+    "venue": "Sudweststadion",
+    "city": "Ludwigshafen",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 60000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Half-time 0-0."
+  },
+  {
+    "id": "fr-1966-06-05-soviet-union-v-france",
+    "date": "1966-06-05",
+    "home": "soviet-union",
+    "away": "france",
+    "venue": "Central Lenin Stadium",
+    "city": "Moscow",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 3,
+    "scoreAway": 3,
+    "attendance": 102000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-11-argentina-v-poland",
+    "date": "1966-06-11",
+    "home": "argentina",
+    "away": "poland",
+    "venue": "Estadio Monumental",
+    "city": "Buenos Aires",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 50000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-12-portugal-v-norway",
+    "date": "1966-06-12",
+    "home": "portugal",
+    "away": "norway",
+    "venue": "Estadio Nacional",
+    "city": "Lisbon",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 4,
+    "scoreAway": 0,
+    "attendance": 20000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-14-italy-v-bulgaria",
+    "date": "1966-06-14",
+    "home": "italy",
+    "away": "bulgaria",
+    "venue": "Stadio Comunale",
+    "city": "Bologna",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 6,
+    "scoreAway": 1,
+    "attendance": 25000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-18-italy-v-austria",
+    "date": "1966-06-18",
+    "home": "italy",
+    "away": "austria",
+    "venue": "San Siro",
+    "city": "Milan",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 40000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-18-scotland-v-portugal",
+    "date": "1966-06-18",
+    "home": "scotland",
+    "away": "portugal",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 1,
+    "attendance": 23332,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-21-denmark-v-portugal",
+    "date": "1966-06-21",
+    "home": "denmark",
+    "away": "portugal",
+    "venue": "Idraetsparken",
+    "city": "Copenhagen",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 3,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Attendance cut off in the fetched excerpt, recorded blank."
+  },
+  {
+    "id": "fr-1966-06-22-italy-v-argentina",
+    "date": "1966-06-22",
+    "home": "italy",
+    "away": "argentina",
+    "venue": "Stadio Comunale",
+    "city": "Turin",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": 65000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-23-spain-v-uruguay",
+    "date": "1966-06-23",
+    "home": "spain",
+    "away": "uruguay",
+    "venue": "Estadio Riazor",
+    "city": "A Coruna",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Attendance not printed."
+  },
+  {
+    "id": "fr-1966-06-23-west-germany-v-yugoslavia",
+    "date": "1966-06-23",
+    "home": "west-germany",
+    "away": "yugoslavia",
+    "venue": "Niedersachsenstadion",
+    "city": "Hanover",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 75000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany_national_football_team_results"
+    ],
+    "notes": "Half-time 1-0."
+  },
+  {
+    "id": "fr-1966-06-25-scotland-v-brazil",
+    "date": "1966-06-25",
+    "home": "scotland",
+    "away": "brazil",
+    "venue": "Hampden Park",
+    "city": "Glasgow",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 74933,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-26-finland-v-england",
+    "date": "1966-06-26",
+    "home": "finland",
+    "away": "england",
+    "venue": "Olympic Stadium",
+    "city": "Helsinki",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 3,
+    "attendance": 10500,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Home/away order: venue in Finland, so Finland recorded as home; the England page prints the score England-first."
+  },
+  {
+    "id": "fr-1966-06-26-portugal-v-uruguay",
+    "date": "1966-06-26",
+    "home": "portugal",
+    "away": "uruguay",
+    "venue": "Estadio Nacional",
+    "city": "Lisbon",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": 35000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-29-italy-v-mexico",
+    "date": "1966-06-29",
+    "home": "italy",
+    "away": "mexico",
+    "venue": "Stadio Comunale",
+    "city": "Florence",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 5,
+    "scoreAway": 0,
+    "attendance": 45000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ]
+  },
+  {
+    "id": "fr-1966-06-29-norway-v-england",
+    "date": "1966-06-29",
+    "home": "norway",
+    "away": "england",
+    "venue": "Ullevaal Stadion",
+    "city": "Oslo",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 6,
+    "attendance": 29500,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Venue in Norway, Norway recorded as home."
+  },
+  {
+    "id": "fr-1966-07-03-denmark-v-england",
+    "date": "1966-07-03",
+    "home": "denmark",
+    "away": "england",
+    "venue": "Idraetsparken",
+    "city": "Copenhagen",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 2,
+    "attendance": 32000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Venue in Denmark, Denmark recorded as home."
+  },
+  {
+    "id": "fr-1966-07-03-portugal-v-romania",
+    "date": "1966-07-03",
+    "home": "portugal",
+    "away": "romania",
+    "venue": "Estadio das Antas",
+    "city": "Porto",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 25000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1960%E2%80%931979)"
+    ]
+  },
+  {
+    "id": "fr-1966-07-05-poland-v-england",
+    "date": "1966-07-05",
+    "home": "poland",
+    "away": "england",
+    "venue": "Silesian Stadium",
+    "city": "Chorzow",
+    "competition": "international-friendly",
+    "stage": "Friendly",
+    "scoreHome": 0,
+    "scoreAway": 1,
+    "attendance": 70000,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "Venue in Poland, Poland recorded as home."
+  },
+  {
+    "id": "wc-1966-g1-england-v-uruguay",
+    "date": "1966-07-11",
+    "kickoff": "19:30",
+    "home": "england",
+    "away": "uruguay",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 87148,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-west-germany-v-switzerland",
+    "date": "1966-07-12",
+    "kickoff": "19:30",
+    "home": "west-germany",
+    "away": "switzerland",
+    "venue": "Hillsborough Stadium",
+    "city": "Sheffield",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 5,
+    "scoreAway": 0,
+    "attendance": 36127,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g3-brazil-v-bulgaria",
+    "date": "1966-07-12",
+    "kickoff": "19:30",
+    "home": "brazil",
+    "away": "bulgaria",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 47308,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g4-soviet-union-v-north-korea",
+    "date": "1966-07-12",
+    "kickoff": "19:30",
+    "home": "soviet-union",
+    "away": "north-korea",
+    "venue": "Ayresome Park",
+    "city": "Middlesbrough",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": 23006,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g1-france-v-mexico",
+    "date": "1966-07-13",
+    "kickoff": "19:30",
+    "home": "france",
+    "away": "mexico",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 69237,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-argentina-v-spain",
+    "date": "1966-07-13",
+    "kickoff": "19:30",
+    "home": "argentina",
+    "away": "spain",
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: group page 42,738; Spain results page 48,000."
+  },
+  {
+    "id": "wc-1966-g3-portugal-v-hungary",
+    "date": "1966-07-13",
+    "kickoff": "19:30",
+    "home": "portugal",
+    "away": "hungary",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 3,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: group page 29,886; Portugal results page 37,311."
+  },
+  {
+    "id": "wc-1966-g4-italy-v-chile",
+    "date": "1966-07-13",
+    "kickoff": "19:30",
+    "home": "italy",
+    "away": "chile",
+    "venue": "Roker Park",
+    "city": "Sunderland",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 27199,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g1-uruguay-v-france",
+    "date": "1966-07-15",
+    "kickoff": "19:30",
+    "home": "uruguay",
+    "away": "france",
+    "venue": "White City Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 45662,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-spain-v-switzerland",
+    "date": "1966-07-15",
+    "kickoff": "19:30",
+    "home": "spain",
+    "away": "switzerland",
+    "venue": "Hillsborough Stadium",
+    "city": "Sheffield",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 32028,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g3-hungary-v-brazil",
+    "date": "1966-07-15",
+    "kickoff": "19:30",
+    "home": "hungary",
+    "away": "brazil",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 3,
+    "scoreAway": 1,
+    "attendance": 51387,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g4-chile-v-north-korea",
+    "date": "1966-07-15",
+    "kickoff": "19:30",
+    "home": "chile",
+    "away": "north-korea",
+    "venue": "Ayresome Park",
+    "city": "Middlesbrough",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 1,
+    "scoreAway": 1,
+    "attendance": 13792,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g1-england-v-mexico",
+    "date": "1966-07-16",
+    "kickoff": "19:30",
+    "home": "england",
+    "away": "mexico",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 92570,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-argentina-v-west-germany",
+    "date": "1966-07-16",
+    "kickoff": "15:00",
+    "home": "argentina",
+    "away": "west-germany",
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 46587,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g3-portugal-v-bulgaria",
+    "date": "1966-07-16",
+    "kickoff": "15:00",
+    "home": "portugal",
+    "away": "bulgaria",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 3,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: group page 25,438; Portugal results page 33,355."
+  },
+  {
+    "id": "wc-1966-g4-soviet-union-v-italy",
+    "date": "1966-07-16",
+    "kickoff": "15:00",
+    "home": "soviet-union",
+    "away": "italy",
+    "venue": "Roker Park",
+    "city": "Sunderland",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 27793,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g1-mexico-v-uruguay",
+    "date": "1966-07-19",
+    "kickoff": "16:30",
+    "home": "mexico",
+    "away": "uruguay",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 0,
+    "scoreAway": 0,
+    "attendance": 61112,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-argentina-v-switzerland",
+    "date": "1966-07-19",
+    "kickoff": "19:30",
+    "home": "argentina",
+    "away": "switzerland",
+    "venue": "Hillsborough Stadium",
+    "city": "Sheffield",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 32127,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g3-portugal-v-brazil",
+    "date": "1966-07-19",
+    "kickoff": "19:30",
+    "home": "portugal",
+    "away": "brazil",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 3,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: group page 58,479; Portugal results page 62,204."
+  },
+  {
+    "id": "wc-1966-g4-north-korea-v-italy",
+    "date": "1966-07-19",
+    "kickoff": "19:30",
+    "home": "north-korea",
+    "away": "italy",
+    "venue": "Ayresome Park",
+    "city": "Middlesbrough",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 17829,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g1-england-v-france",
+    "date": "1966-07-20",
+    "kickoff": "19:30",
+    "home": "england",
+    "away": "france",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Group 1",
+    "scoreHome": 2,
+    "scoreAway": 0,
+    "attendance": 98270,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_1"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g2-west-germany-v-spain",
+    "date": "1966-07-20",
+    "kickoff": "19:30",
+    "home": "west-germany",
+    "away": "spain",
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "competition": "world-cup-1966",
+    "stage": "Group 2",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: group page 42,187; Spain results page 51,000."
+  },
+  {
+    "id": "wc-1966-g3-hungary-v-bulgaria",
+    "date": "1966-07-20",
+    "kickoff": "19:30",
+    "home": "hungary",
+    "away": "bulgaria",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "competition": "world-cup-1966",
+    "stage": "Group 3",
+    "scoreHome": 3,
+    "scoreAway": 1,
+    "attendance": 24129,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-g4-soviet-union-v-chile",
+    "date": "1966-07-20",
+    "kickoff": "19:30",
+    "home": "soviet-union",
+    "away": "chile",
+    "venue": "Roker Park",
+    "city": "Sunderland",
+    "competition": "world-cup-1966",
+    "stage": "Group 4",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 16027,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_4"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed."
+  },
+  {
+    "id": "wc-1966-qf-england-v-argentina",
+    "date": "1966-07-23",
+    "kickoff": "15:00",
+    "home": "england",
+    "away": "argentina",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Quarter-final",
+    "scoreHome": 1,
+    "scoreAway": 0,
+    "attendance": 90584,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-qf-portugal-v-north-korea",
+    "date": "1966-07-23",
+    "kickoff": "15:00",
+    "home": "portugal",
+    "away": "north-korea",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "world-cup-1966",
+    "stage": "Quarter-final",
+    "scoreHome": 5,
+    "scoreAway": 3,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: knockout page 40,248; Portugal results page 51,780. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-qf-soviet-union-v-hungary",
+    "date": "1966-07-23",
+    "kickoff": "15:00",
+    "home": "soviet-union",
+    "away": "hungary",
+    "venue": "Roker Park",
+    "city": "Sunderland",
+    "competition": "world-cup-1966",
+    "stage": "Quarter-final",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 26844,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-qf-west-germany-v-uruguay",
+    "date": "1966-07-23",
+    "kickoff": "15:00",
+    "home": "west-germany",
+    "away": "uruguay",
+    "venue": "Hillsborough Stadium",
+    "city": "Sheffield",
+    "competition": "world-cup-1966",
+    "stage": "Quarter-final",
+    "scoreHome": 4,
+    "scoreAway": 0,
+    "attendance": null,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Attendance left blank, the Wikipedia pages disagree: knockout page 40,007; West Germany results page 35,000. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-sf-west-germany-v-soviet-union",
+    "date": "1966-07-25",
+    "kickoff": "19:30",
+    "home": "west-germany",
+    "away": "soviet-union",
+    "venue": "Goodison Park",
+    "city": "Liverpool",
+    "competition": "world-cup-1966",
+    "stage": "Semi-final",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 38273,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-sf-england-v-portugal",
+    "date": "1966-07-26",
+    "kickoff": "19:30",
+    "home": "england",
+    "away": "portugal",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Semi-final",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 94493,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-3p-portugal-v-soviet-union",
+    "date": "1966-07-28",
+    "kickoff": "19:30",
+    "home": "portugal",
+    "away": "soviet-union",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Third place",
+    "scoreHome": 2,
+    "scoreAway": 1,
+    "attendance": 87696,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra-time note printed only for the final."
+  },
+  {
+    "id": "wc-1966-f-england-v-west-germany",
+    "date": "1966-07-30",
+    "kickoff": "15:00",
+    "home": "england",
+    "away": "west-germany",
+    "venue": "Wembley Stadium",
+    "city": "London",
+    "competition": "world-cup-1966",
+    "stage": "Final",
+    "scoreHome": 4,
+    "scoreAway": 2,
+    "extraTime": "a.e.t.",
+    "halfTimeScore": "1-1",
+    "fullTimeScore": "2-2",
+    "attendance": 96924,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "Home/away: first-named side as printed (neutral tournament, no home side). Kick-off BST as printed. Extra time printed (a.e.t., 4-2); full-time 2-2 and half-time 1-1 as printed on the West Germany results page. Extra-time note printed only for the final."
+  }
+]
