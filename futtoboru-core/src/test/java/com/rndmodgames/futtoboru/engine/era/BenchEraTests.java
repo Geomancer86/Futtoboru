@@ -41,7 +41,7 @@ class BenchEraTests {
         String base = read("gamedata/core/era/baseline.json");
         String events = read("gamedata/core/era/events.json");
         String extra = "[{\"id\":\"test-sub-01\",\"kind\":\"rule\",\"authority\":\"test\",\"announced\":\"1965-06-01\","
-                + "\"effective\":\"1965-08-01\",\"effects\":[{\"param\":\"rules.substitutesNamed\",\"op\":\"set\","
+                + "\"effective\":\"1965-08-22\",\"effects\":[{\"param\":\"rules.substitutesNamed\",\"op\":\"set\","
                 + "\"value\":" + named + "},{\"param\":\"rules.maxSubstitutes\",\"op\":\"set\",\"value\":" + named
                 + "},{\"param\":\"rules.substituteReason\",\"op\":\"set\",\"value\":\"INJURY\"}],"
                 + "\"message\":{\"key\":\"era.test-sub-01\"}}]";
@@ -92,9 +92,13 @@ class BenchEraTests {
     }
 
     @Test
-    void theShippedErasNameNobody() {
-        for (int year : new int[] { 1888, 1920, 1965, 1966 }) {
+    void theShippedErasNameOneFrom1965() {
+        // ER65-03: nobody before the Football League's 1965-66 substitute, one from it
+        for (int year : new int[] { 1888, 1920, 1964 }) {
             assertEquals(0, Bench.size(match(1, LocalDateTime.of(year, 10, 1, 15, 0)), null), "" + year);
+        }
+        for (int year : new int[] { 1965, 1966 }) {
+            assertEquals(1, Bench.size(match(1, LocalDateTime.of(year, 10, 1, 15, 0)), null), "" + year);
         }
     }
 

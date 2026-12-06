@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.era.EraTestOverride;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -36,7 +37,13 @@ class InstantSubstitutesIdentityTest {
     @Test
     void anEmptyOrUnusableBenchLeavesEveryResultAsItWas() throws Exception {
         assertEquals(PINNED, seasonHash(false), "no bench");
-        assertEquals(PINNED, seasonHash(true), "a bench named under eras that allow no substitute");
+        // ER65-03: the shipped League allows one from 1965-66, so the bench case reads an era that allows none
+        EraTestOverride.load(EraTestOverride.withSubstitutes(0, "NONE"));
+        try {
+            assertEquals(PINNED, seasonHash(true), "a bench named under eras that allow no substitute");
+        } finally {
+            EraTestOverride.clear();
+        }
     }
 
     static String seasonHash(boolean bench) throws Exception {

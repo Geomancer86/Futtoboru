@@ -73,10 +73,21 @@ class PostwarRulesTests {
         return root.toJson(JsonWriter.OutputType.json);
     }
 
+    private static String eventsUpTo1939(String text) {
+        JsonValue root = new JsonReader().parse(text);
+        for (int i = root.size - 1; i >= 0; i--) {
+            if (root.get(i).getString("effective").compareTo("1940") >= 0) {
+                root.remove(i);
+            }
+        }
+        return root.toJson(JsonWriter.OutputType.json);
+    }
+
     @Test
     void everyEraReadFrom1888To1939IsUnchanged() throws IOException {
         String base = read("gamedata/core/era/baseline.json");
-        String events = read("gamedata/core/era/events.json");
+        // ER65-03: events after 1939 set the new parameters (unknown to the old baseline) and touch no 1888-1939 read
+        String events = eventsUpTo1939(read("gamedata/core/era/events.json"));
         EraProfile now = EraProfile.parse(base, List.of(events));
         EraProfile before = EraProfile.parse(baselineWithout(base), List.of(events));
         TreeSet<LocalDate> days = new TreeSet<>();

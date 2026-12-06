@@ -31,9 +31,9 @@ public final class EraTestOverride {
         EraRules.testLoaded = profile;
     }
 
-    /** SUB-03: the shipped era plus substitutes from 1965-08-01: {@code max} named and allowed, replaced for {@code reason}. */
+    /** SUB-03: the shipped era plus substitutes from 1965-08-22 (after the shipped ER65-03 event): {@code max} named and allowed, replaced for {@code reason}. */
     public static EraProfile withSubstitutes(int max, String reason) {
-        return profile("test-sub-03", max, reason, "1965-06-01", "1965-08-01");
+        return profile("test-sub-03", max, reason, "1965-06-01", "1965-08-22");
     }
 
     /** Back to the shipped era data. */

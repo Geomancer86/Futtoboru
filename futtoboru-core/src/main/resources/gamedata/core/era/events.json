@@ -2058,6 +2058,30 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "league-1950-ninety-two-clubs",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1950-08-19",
+    "effective": "1950-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1950-ninety-two-clubs"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Football_League"
+    ],
+    "notes": "ER65-03 (D73, ERA_RULES_1946_1966 3): the Third Divisions North and South grow to 24 clubs each, 92 in the League. News only: COMPETITIONS_V2 owns the divisions' shape (no era parameter sizes the Third Divisions). The opening day is the season's first Saturday (verify)."
+  },
+  {
     "id": "league-1951-maximum-wage-fourteen",
     "kind": "authority",
     "authority": "football-league",
@@ -2087,6 +2111,32 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fa-1951-white-ball",
+    "kind": "ball",
+    "authority": "fa",
+    "announced": "1951-09-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.white",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1951-white-ball",
+      "priority": "LOW"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the white ball allowed in English football from 1951 (gap analysis; the cited page does not give the year, verify). Words only: reports and the match view's ball colour."
   },
   {
     "id": "league-1953-maximum-wage-fifteen",
@@ -2120,6 +2170,93 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "press-1955-valve-ball",
+    "kind": "ball",
+    "authority": "press",
+    "announced": "1955-08-20",
+    "effective": "1955-08-20",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.laced",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.press-1955-valve-ball",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the laceless valve ball (patented in Argentina in 1931, news era.press-1931-laceless-ball) is in general use in English football by the mid-1950s; the year is a stand-in until research dates it. ball.laced false drops the lace strike in the ECS physics (PhysicsParams)."
+  },
+  {
+    "id": "fa-1955-floodlit-cup-ties",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1955-09-14",
+    "effective": "1955-09-14",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1955-floodlit-cup-ties"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "ER65-03 placeholder (D30): FA Cup ties may be played under lights from 1955-56; the first is usually given as Kidderminster Harriers v Brierley Hill Alliance, a preliminary-round replay of 14 September 1955 (not in the cited page, verify)."
+  },
+  {
+    "id": "league-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-02-22",
+    "effective": "1956-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1956-floodlit-matches"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight",
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
+  },
+  {
     "id": "league-1957-maximum-wage-seventeen",
     "kind": "authority",
     "authority": "football-league",
@@ -2151,6 +2288,36 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "league-1958-fourth-division",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-08-23",
+    "effective": "1958-08-23",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.divisions",
+        "op": "set",
+        "value": 4
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-fourth-division"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division"
+    ],
+    "notes": "ER65-03 (D73): the regional Third Divisions North and South become the national Third and Fourth Divisions from 1958-59 (staging news). league.divisions 4 only says how many; COMPETITIONS_V2 owns the shape and the four up/four down between them. Opening day (verify)."
+  },
+  {
     "id": "league-1958-maximum-wage-twenty",
     "kind": "authority",
     "authority": "football-league",
@@ -2180,6 +2347,26 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "ifab-1958-substitutes-permitted",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1958-substitutes-permitted",
+      "priority": "LOW"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): the Board first adds substitution to the Laws in 1958 (Substitute page). News only: the Laws allow a substitute where a competition's own rules do; no competition in the game allows one until its own event (Football League 1965)."
   },
   {
     "id": "league-1961-maximum-wage-abolished",
@@ -2214,6 +2401,190 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
+  },
+  {
+    "id": "league-1965-transfer-deadline",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.transferDeadline",
+        "op": "set",
+        "value": "03-17"
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-transfer-deadline"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Transfer_window"
+    ],
+    "notes": "ER65-03 placeholder (D30): a man signed after the March deadline may not play in the League that season; the deadline is given as the third Thursday of March (17 March in 1966), held here as a fixed 03-17. The year the deadline was introduced is not sourced: it is set on the first day of 1965-66, the first season a modern career starts in. TRF-06 builds the rule."
+  },
+  {
+    "id": "league-1965-one-substitute-injury",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-one-substitute-injury",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Peacock",
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): from 1965-66 a Football League side names one substitute, who may replace an injured man. The first came on on the opening day, 21 August 1965: Keith Peacock of Charlton Athletic for the injured goalkeeper Mick Rose at Bolton (Keith Peacock page). The injury-only wording is from the gap analysis (verify). Scoped to the League family (the Third Divisions and later the Fourth); the FA Cup, the European cups and the World Cup keep 0."
+  },
+  {
+    "id": "league-1966-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): from 1966-67 the League's one substitute may replace a man for any reason, not only injury (gap analysis, web-checked 6 Dec; the day is the season's first Saturday, verify)."
+  },
+  {
+    "id": "league-1966-loans",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.loansPerSeason",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-loans"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loan_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): from 1966-67 a League club may take in up to two men a season on loan, no fee (gap analysis; TRANSFERS_ABROAD 5, verify). TRF-07 builds loans."
+  },
+  {
+    "id": "fa-1966-cup-substitute",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1966-09-01",
+    "effective": "1966-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.fa-1966-cup-substitute"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
   },
   {
     "id": "ifab-1993-technical-area",
