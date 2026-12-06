@@ -195,7 +195,8 @@ public final class NewCareerBuilder {
 
     /**
      * The countries of the world step: every country with clubs in the data (selectable), then the countries the
-     * season lists that have none (shown, not selectable). Data order.
+     * season lists that have none (shown, not selectable). Data order; only the states that exist on the start day
+     * ({@link com.rndmodgames.futtoboru.system.data.StatesByDate}, W65-02).
      */
     public List<CountryOption> countries(Season season) {
         List<CountryOption> out = new ArrayList<>();
@@ -212,10 +213,20 @@ public final class NewCareerBuilder {
                 }
             }
         }
+        // W65-02: only the states of the start day (no West Germany in 1888, no Russia beside the USSR in 1965)
+        List<Country> offered = com.rndmodgames.futtoboru.system.data.StatesByDate.offered(database().getCountries(),
+                startDay(season));
         for (Country country : listed) {
-            out.add(countryOption(country));
+            if (offered.contains(country)) {
+                out.add(countryOption(country));
+            }
         }
         return out;
+    }
+
+    /** W65-02: the season's first day, or null when it has none */
+    public static java.time.LocalDate startDay(Season season) {
+        return season == null || season.getStartDate() == null ? null : season.getStartDate().toLocalDate();
     }
 
     /**

@@ -254,6 +254,9 @@ public class NewCareerScreen implements Screen {
         }
         season = built;
         choices.season(season);
+        // W65-02: born in a state founded by the start day (no West Germany for an 1888 manager)
+        placeOfBirth.setCountries(com.rndmodgames.futtoboru.system.data.StatesByDate.bornBy(
+                game.getSession().database().getCountries(), NewCareerBuilder.startDay(season)));
         countries = builder.countries(season);
         // FIX-ARG-WORLD: a calendar-year start ticks only its own countries (Argentina 1893 without the British world)
         List<Country> selected = builder.defaultCountries(season, countries);
@@ -274,6 +277,11 @@ public class NewCareerScreen implements Screen {
             choices.startingCountry(starting.get(0));
         }
         fitClub();
+    }
+
+    /** W65-02: the country's name on the start day (Northern Ireland in 1965, Ireland in 1888) */
+    private String nameOf(Country country) {
+        return country.getNameOn(NewCareerBuilder.startDay(choices.season()));
     }
 
     /** the club stays when the background and country can still start there, else the first one (or none) */
@@ -649,7 +657,7 @@ public class NewCareerScreen implements Screen {
             card.add(tick).padRight(UiTheme.space("md"));
             VisTable words = new VisTable();
             words.defaults().left();
-            words.add(new WrapLabel(option.country().getCommonName(), skin.textStyle)).row();
+            words.add(new WrapLabel(nameOf(option.country()), skin.textStyle)).row();
             Label adds = new WrapLabel(countryLine(option), skin.smallDimStyle);
             adds.setWrap(true);
             words.add(adds).growX();
@@ -1327,7 +1335,7 @@ public class NewCareerScreen implements Screen {
         List<Country> selected = builder.startingCountries(choices.season(), choices.countries());
         if (!builder.startCountries(choices.season()).isEmpty()) {
             Label onlyWhy = new WrapLabel(LanguageModLoader.format("scotplay_start_country_why",
-                    choices.startingCountry() != null ? choices.startingCountry().getCommonName() : ""),
+                    choices.startingCountry() != null ? nameOf(choices.startingCountry()) : ""),
                     skin.smallDimStyle);
             onlyWhy.setName("start-country-why");
             onlyWhy.setWrap(true);
@@ -1337,7 +1345,7 @@ public class NewCareerScreen implements Screen {
             content.add(caption("newcareer_starting_country")).padBottom(UiTheme.space("xs")).row();
             String[] names = new String[selected.size()];
             for (int i = 0; i < names.length; i++) {
-                names[i] = selected.get(i).getCommonName();
+                names[i] = nameOf(selected.get(i));
             }
             int at = Math.max(0, selected.indexOf(choices.startingCountry()));
             java.util.function.IntConsumer pick = i -> {
@@ -1500,7 +1508,7 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_manager", managerName());
         List<String> names = new ArrayList<>();
         for (Country country : choices.countries()) {
-            names.add(country.getCommonName());
+            names.add(nameOf(country));
         }
         summaryRow("newcareer_sum_world", names.isEmpty() ? null : String.join(", ", names));
         List<String> competitions = new ArrayList<>();

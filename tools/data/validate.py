@@ -294,7 +294,9 @@ SPECS = {
                 "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False),
                 # ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country (currencies.json ids); the
                 # currencyPerPound fields above stay read for old data until ECO-04/05 move the engine
-                "currencies": ("list:country_currency", False)},
+                "currencies": ("list:country_currency", False),
+                # W65-02: where a historical state's dates come from
+                "confidence": ("enum:confidence", False), "sources": ("strs", False), "notes": ("str", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
     "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),

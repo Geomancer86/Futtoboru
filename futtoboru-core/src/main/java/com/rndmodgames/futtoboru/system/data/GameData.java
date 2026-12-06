@@ -306,7 +306,9 @@ public class GameData {
                 "calendar", "enum:country_calendar",
                 // ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country; the currencyPerPound fields stay
                 // read for old data until ECO-04/05 move the engine (rules in CurrencyChecks)
-                "currencies", "list:country_currency");
+                "currencies", "list:country_currency",
+                // W65-02: where a historical state's dates come from
+                "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
         spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");

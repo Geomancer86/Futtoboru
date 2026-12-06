@@ -84,6 +84,22 @@ public class CountryAndCitySelectBox extends VisTable {
     }
 
     /**
+     * W65-02: lists these countries instead (the states of a new start date); the selection stays when still listed,
+     * else the first country is selected.
+     */
+    public void setCountries(List<Country> countries) {
+        Country keep = countrySelectBox.getSelected();
+        countrySelectBox.setItems(countries.toArray(new Country[countries.size()]));
+        if (keep != null && countries.contains(keep)) {
+            countrySelectBox.setSelected(keep);
+            fillPlaces(keep);
+        } else if (!countries.isEmpty()) {
+            countrySelectBox.setSelected(countries.get(0));
+            fillPlaces(countries.get(0));
+        }
+    }
+
+    /**
      * PT1-02: each box is at most {@code width} wide and shrinks (to nothing at worst) when its table has less room,
      * so a long country or town name never widens the form.
      */
