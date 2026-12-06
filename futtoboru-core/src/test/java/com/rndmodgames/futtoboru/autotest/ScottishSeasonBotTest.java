@@ -59,9 +59,16 @@ class ScottishSeasonBotTest extends BaseTest {
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
     // friendlies and later results after the founding move; no FA Cup or League rule reads the Scottish Cup
-    static final String ENGLAND_TO_1891 = "41e47e89a9fb9bd5/2375";
+    // SCOT-PLAY-2 re-pin (reported only; was 41e47e89a9fb9bd5/2375): the Scots now enter under the SFA's amateur rule
+    // (DatabaseLoader.entersLater), so from 30 April 1890 their clubs pay no wages, book men's expenses, take the
+    // under-the-table lever and its verdicts, and England goes north at the amateur rate: shared streams after the
+    // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
+    static final String ENGLAND_TO_1891 = "01827c7f65778fd8/2374";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
-    static final String SCOTTISH_CUP_1891 = "d67460c1f2bbc741/36";
+    // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
+    // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
+    // ties (33 played, fewer replays)
+    static final String SCOTTISH_CUP_1891 = "cbc0d79509064df8/33";
 
     @AfterAll
     static void finish() {

@@ -179,6 +179,23 @@ public final class GameInvariants {
      * The live table of each league adds up (W+D+L=P, points from the rules, goals for = goals against) and equals
      * the league matches of the running edition played so far.
      */
+    /** SCOT-PLAY-2: the points the club's body took off it since the edition began (under-the-table verdicts) */
+    static int sanctionedPoints(SaveGame game, Club club, CompetitionEdition edition) {
+        int off = 0;
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable u : game.getUnderTheTable()) {
+            java.time.LocalDateTime when = u.getMade(); // the latest of its days: the verdict comes after them
+            for (java.time.LocalDateTime d : new java.time.LocalDateTime[] { u.getInquiry(), u.getDue() }) {
+                when = d != null && (when == null || d.isAfter(when)) ? d : when;
+            }
+            if (u != null && club.getId() != null && club.getId().equals(u.getClub())
+                    && com.rndmodgames.futtoboru.data.recruitment.UnderTheTable.POINTS.equals(u.getVerdict())
+                    && (edition.getStartDate() == null || when == null || !when.isBefore(edition.getStartDate()))) {
+                off += com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.POINTS_OFF;
+            }
+        }
+        return off;
+    }
+
     public static void tables(String where, SaveGame game) {
         if (game.getMainAuthority() == null) {
             return;
@@ -213,9 +230,15 @@ public final class GameInvariants {
                 String w = where + " " + league.getName() + " " + c.getName();
                 int p = nz(c.getMatchesPlayed());
                 check(p == nz(c.getMatchesWon()) + nz(c.getMatchesDrawn()) + nz(c.getMatchesLost()), w, "W+D+L != P");
-                check(nz(c.getPoints()) == nz(c.getMatchesWon()) * rules.getPointsForWin()
+                int earned = nz(c.getMatchesWon()) * rules.getPointsForWin()
                         + nz(c.getMatchesDrawn()) * rules.getPointsForDraw()
-                        + nz(c.getMatchesLost()) * rules.getPointsForLoss(), w, "points do not follow the rules");
+                        + nz(c.getMatchesLost()) * rules.getPointsForLoss();
+                // SCOT-PLAY-2: points the club's body took off it this season (an under-the-table verdict) are
+                // the rules too: the table may stand that much below what the matches earned (never below 0)
+                int off = sanctionedPoints(game, c, edition);
+                int points = nz(c.getPoints());
+                check(points == earned || points >= 0 && points < earned && earned - points <= off, w,
+                        "points do not follow the rules");
                 check(p <= 2 * (n - 1), w, "played " + p + " of " + 2 * (n - 1));
                 int[] r = fromMatches.getOrDefault(c.getId(), new int[5]);
                 String rec = p + "p " + nz(c.getMatchesWon()) + "w " + nz(c.getMatchesDrawn()) + "d "
