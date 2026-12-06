@@ -1,0 +1,185 @@
+[
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "gate-receipts",
+    "amount": "£5,747 (home gate receipts 1891-92)",
+    "value": 5747,
+    "pence": 1379280,
+    "printed": "During the expired season the gate receipts amounted to £5,747",
+    "source": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "sources": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "confidence": "unverified",
+    "notes": "Liverpool Mercury 14 May 1892 (transcribed on playupliverpool.com); club-level evidence for Everton only, no league-wide band. Does not move the gate."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "away-receipts",
+    "amount": "£502 (receipts from matches played away)",
+    "value": 502,
+    "pence": 120480,
+    "printed": "receipts from matches played away £502",
+    "source": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "sources": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "confidence": "unverified",
+    "notes": "Liverpool Mercury 14 May 1892 (transcribed on playupliverpool.com); club-level evidence for Everton only, no league-wide band. Does not move the gate."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "club-expenditure",
+    "amount": "£7,740 (total expenditure 1891-92)",
+    "value": 7740,
+    "pence": 1857600,
+    "printed": "The expenditure amounted to £7740",
+    "source": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "sources": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "confidence": "unverified",
+    "notes": "Liverpool Mercury 14 May 1892 (transcribed on playupliverpool.com); club-level evidence for Everton only, no league-wide band. Does not move the gate."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "wage-bill",
+    "amount": "£4,038 (players' wages, within the £7,740 expenditure)",
+    "value": 4038,
+    "pence": 969120,
+    "printed": "of which sum £4,038 went in payment of players' wages",
+    "source": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "sources": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "confidence": "unverified",
+    "notes": "Liverpool Mercury 14 May 1892 (transcribed on playupliverpool.com); club-level evidence for Everton only, no league-wide band. Does not move the gate. The page prints no squad size, so no per-man wage is derived."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "club-balance",
+    "amount": "£875 2s 1d in hand (previous year £1,792)",
+    "value": 875,
+    "pence": 210025,
+    "printed": "a balance of £875 2s 1d in hand ... balance carried forward from last year was £1,792",
+    "source": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "sources": [
+      "https://playupliverpool.com/1892/05/14/everton-fc-balance-sheet-1891-92"
+    ],
+    "confidence": "unverified",
+    "notes": "Liverpool Mercury 14 May 1892 (transcribed on playupliverpool.com); club-level evidence for Everton only, no league-wide band. Does not move the gate."
+  },
+  {
+    "season": "1891-92",
+    "club": "small-heath",
+    "item": "club-balance",
+    "amount": "-£234 (in debt at the end of the season)",
+    "value": -234,
+    "pence": -56160,
+    "printed": "The club were £234 in debt at the end of the season.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "confidence": "unverified",
+    "notes": "Wikipedia 1891-92 Small Heath season page, Background section; Football Alliance club. Club-level evidence only."
+  },
+  {
+    "season": "1891-92",
+    "club": "small-heath",
+    "item": "match-payment",
+    "amount": "£200 (paid to Small Heath to give up home advantage in the FA Cup tie v Sheffield Wednesday, January 1892)",
+    "value": 200,
+    "pence": 48000,
+    "printed": "Small Heath forfeited home advantage to Sheffield Wednesday for a £200 payment.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "confidence": "unverified",
+    "notes": "Wikipedia 1891-92 Small Heath season page (FA Cup table footnote and review). A gate-sharing side deal, not a gate price."
+  },
+  {
+    "season": "1891-92",
+    "club": "league",
+    "item": "avg-attendance-div1",
+    "amount": "6,193 (all 14 clubs; highest club average Everton 10,730, lowest Accrington 3,770)",
+    "value": 6193,
+    "printed": "Average attendance: 6,193",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "confidence": "unverified",
+    "notes": "Wikipedia 1891-92 Football League infobox and club average table (Everton 10,730; Sunderland 8,225; Bolton 7,500; Aston Villa 7,045; Preston 6,225; West Brom 6,195; Burnley 6,125; Notts County 6,100; Derby 5,965; Blackburn 5,105; Darwen 4,920; Wolves 4,850; Stoke 3,950; Accrington 3,770). Attendances, not gate receipts."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "avg-home-attendance",
+    "amount": "10,730",
+    "value": 10730,
+    "printed": "Everton | 10,730",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "confidence": "unverified",
+    "notes": "Highest club average in the 1891-92 League table on Wikipedia. Not gate receipts."
+  },
+  {
+    "season": "1891-92",
+    "club": "accrington",
+    "item": "avg-home-attendance",
+    "amount": "3,770",
+    "value": 3770,
+    "printed": "Accrington | 3,770",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "confidence": "unverified",
+    "notes": "Lowest club average in the 1891-92 League table on Wikipedia. Not gate receipts."
+  },
+  {
+    "season": "1891-92",
+    "club": "everton",
+    "item": "wage-top",
+    "amount": "£3 a week all the year round (Holt, September 1891)",
+    "value": 3,
+    "printed": "in addition to his ordinary pay of £3, a week all the year round",
+    "source": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "confidence": "unverified",
+    "notes": "Birmingham Post, 7 Sep 1891 ('Scraps'), transcribed on bluecorrespondent.co.uk; about Johnny Holt's pay in a dispute over a premium. Same top figure as the three August 1891 rows in economy_R-704.json."
+  }
+]
