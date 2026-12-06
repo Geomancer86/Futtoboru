@@ -1,0 +1,117 @@
+[
+  {
+    "id": "side-england",
+    "country": "england",
+    "tier": 1,
+    "strength": 0.8,
+    "colours": [
+      "white",
+      "navy"
+    ],
+    "homeGrounds": [
+      "Wembley Stadium"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T1: squad chosen from the world, so no standing squad."
+  },
+  {
+    "id": "side-scotland",
+    "country": "scotland",
+    "tier": 1,
+    "strength": 0.7,
+    "colours": [
+      "navy",
+      "white"
+    ],
+    "homeGrounds": [
+      "Hampden Park"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T1."
+  },
+  {
+    "id": "side-wales",
+    "country": "wales",
+    "tier": 1,
+    "strength": 0.55,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [
+      "Ninian Park",
+      "Vetch Field"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T1 Home nation; grounds to verify."
+  },
+  {
+    "id": "side-ireland",
+    "country": "ireland",
+    "tier": 1,
+    "strength": 0.5,
+    "colours": [
+      "green",
+      "white"
+    ],
+    "homeGrounds": [
+      "Windsor Park"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T1 Home nation (Northern Ireland from 1921)."
+  },
+  {
+    "id": "side-argentina",
+    "country": "argentina",
+    "tier": 1,
+    "strength": 0.75,
+    "colours": [
+      "sky blue",
+      "white"
+    ],
+    "homeGrounds": [
+      "Estadio Monumental"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T1."
+  },
+  {
+    "id": "side-uruguay",
+    "country": "uruguay",
+    "tier": 3,
+    "strength": 0.7,
+    "colours": [
+      "sky blue",
+      "black"
+    ],
+    "homeGrounds": [
+      "Estadio Centenario"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder. T3: sourced finalists' 22 for 1966."
+  }
+]

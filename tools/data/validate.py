@@ -792,8 +792,27 @@ SPECS = {
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
+                            # NAT-01 (NATIONAL_SIDES 6): optional; a record without them is today's one-day call-up
+                            "kickOff": ("str", False), "stage": ("str", False), "group": ("str", False),
+                            "assemble": ("int", False), "release": ("int", False), "neutral": ("bool", False),
+                            "score": ("str", False),
                             "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                             "notes": ("str", False)},
+    # NAT-01 (NATIONAL_SIDES 6): the tournaments, who selects, and the sides; data only, nothing reads them yet
+    "international_competition": {"id": ("str", True), "name": ("str", True), "kind": ("str", True),
+                                  "from": ("int", True), "until": ("int", False), "sides": ("int", True),
+                                  "groups": ("int", True), "pointsForWin": ("int", False),
+                                  "tieBreaks": ("strs", False), "confidence": ("enum:data_confidence", True),
+                                  "sources": ("strs", True), "notes": ("str", False)},
+    "national_selection": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                           "until": ("date", False), "mode": ("str", True), "person": ("str", False),
+                           "clubMustRelease": ("bool", True), "leagueStops": ("bool", True),
+                           "picksAbroad": ("bool", True), "confidence": ("enum:data_confidence", True),
+                           "sources": ("strs", True), "notes": ("str", False)},
+    "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
+                      "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
+                      "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -1094,6 +1113,9 @@ PACK_FILES = {
     "training/tuning.json": ("training_tuning", None),
     "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
+    "internationals/competitions.json": ("international_competition", None),
+    "internationals/selection.json": ("national_selection", None),
+    "internationals/sides.json": ("national_side", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -2191,6 +2213,65 @@ def check_internationals(data, where: str, rep: Report):
             rep.error(w, f"`{r.get('home')}` cannot play itself")
 
 
+SELECTION_MODES = ("committee", "committee-manager", "manager", "technical-commission")
+COMPETITION_KINDS = ("round-robin", "tournament", "knockout")
+
+
+def check_international_competitions(data, where: str, rep: Report):
+    """NAT-01: ids once; a known kind; two or more sides, one or more groups; `until` not before `from`; sourced."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"competition `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("kind") not in COMPETITION_KINDS:
+            rep.error(f"{w}.kind", "must be one of " + ", ".join(COMPETITION_KINDS))
+        if isinstance(r.get("sides"), int) and r["sides"] < 2:
+            rep.error(f"{w}.sides", "a competition has two sides or more")
+        if isinstance(r.get("groups"), int) and r["groups"] < 1:
+            rep.error(f"{w}.groups", "a competition has one group or more")
+        if isinstance(r.get("until"), int) and isinstance(r.get("from"), int) and r["until"] < r["from"]:
+            rep.error(w, "`until` is before `from`")
+
+
+def check_national_selection(data, where: str, rep: Report):
+    """NAT-01: ids once; a known mode; `until` after `from`; one country's rows never overlap; sourced."""
+    seen, spans = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"selection `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("mode") not in SELECTION_MODES:
+            rep.error(f"{w}.mode", "must be one of " + ", ".join(SELECTION_MODES))
+        if isinstance(r.get("until"), str) and date_key(r["until"]) <= date_key(r.get("from")):
+            rep.error(w, f"`until` {r['until']} is not after `from` {r.get('from')}")
+        spans.setdefault(r.get("country"), []).append((r, w))
+    for rows in spans.values():
+        rows.sort(key=lambda x: date_key(x[0].get("from")))
+        for (a, _), (b, wb) in zip(rows, rows[1:]):
+            if not isinstance(a.get("until"), str) or date_key(a["until"]) > date_key(b.get("from")):
+                rep.error(wb, f"overlaps `{a.get('id')}` (give it an `until` on or before {b.get('from')})")
+
+
+def check_national_sides(data, where: str, rep: Report):
+    """NAT-01: ids once; one side per country; tier 1 to 4; strength 0 to 1; sourced."""
+    seen, countries = set(), set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"side `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("country") in countries:
+            rep.error(w, f"`{r.get('country')}` has two sides")
+        countries.add(r.get("country"))
+        if isinstance(r.get("tier"), int) and not 1 <= r["tier"] <= 4:
+            rep.error(f"{w}.tier", "must be 1 to 4")
+        if is_num(r.get("strength")) and not 0 <= r["strength"] <= 1:
+            rep.error(f"{w}.strength", "must be from 0 to 1")
+
+
 def check_bank_rate(data, where: str, rep: Report):
     """FIN-OD: ids once; days in order, each once; a rate from 0 to 20 per cent; a source or `placeholder`."""
     seen, last = set(), None
@@ -2706,6 +2787,9 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
+               "internationals/competitions.json": check_international_competitions,
+               "internationals/selection.json": check_national_selection,
+               "internationals/sides.json": check_national_sides,
                "finances/bank_rate.json": check_bank_rate,
                "finances/league_distributions.json": check_league_distributions,
                "finances/admission.json": check_admission,
