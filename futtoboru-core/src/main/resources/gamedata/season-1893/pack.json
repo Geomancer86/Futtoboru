@@ -9,6 +9,13 @@
   "startSeasons": [
     "1893"
   ],
+  "level": "L2",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1891.html",
+    "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893"
+  ],
+  "notes": "ARG-PLAY-6 (D71): L2 by tools/data/pack_gate.py 1893 --level L2; 5 clubs, every squad 16+ men (real men first, the rest generated D65 fillers, English pool: the clubs were British-run); calendar-year season, English laws by date.",
   "files": [
     "clubs.json",
     "competitions.json",
