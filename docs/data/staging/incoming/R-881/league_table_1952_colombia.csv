@@ -1,0 +1,16 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1952,1,millonarios,28,20,6,2,70,13,46,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,2,boca-juniors-de-cali,28,18,4,6,67,36,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,3,deportivo-pereira,28,16,5,7,50,44,37,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,4,deportivo-cali,28,15,5,8,69,41,35,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,5,deportes-quindio,28,14,7,7,67,43,35,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,6,junior-barranquilla,28,14,5,9,57,43,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,7,america-de-cali,28,13,7,8,49,35,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,8,cucuta-deportivo,28,14,4,10,54,36,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,9,santa-fe,28,9,7,12,54,65,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,10,universidad-nacional-bogota,28,9,6,13,52,54,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,11,deportivo-samarios,28,7,5,16,38,78,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,12,deportivo-manizales,28,7,4,17,38,60,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,13,atletico-nacional,28,5,7,16,38,69,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,14,sporting-colombia,28,7,2,19,33,66,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
+1952,15,atletico-bucaramanga,28,2,6,20,32,85,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1952
