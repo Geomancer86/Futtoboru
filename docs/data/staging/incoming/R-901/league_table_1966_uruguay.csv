@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1966,1,nacional-uruguay,18,11,6,1,28,6,28,champions (Copa Libertadores 1967),SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,2,curcc,18,10,6,2,31,11,26,Copa Libertadores 1967,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,3,cerro-montevideo,18,9,5,4,31,15,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,4,danubio-montevideo,18,8,6,4,24,15,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,5,rampla-juniors-montevideo,18,9,4,5,26,18,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,6,sud-america-montevideo,18,4,6,8,15,30,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,7,montevideo-wanderers-uruguay,18,5,3,10,18,29,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,8,defensor-montevideo,18,3,6,9,9,24,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,9,centro-atletico-fenix,18,3,4,11,15,30,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
+1966,10,racing-club-montevideo,18,4,2,12,23,42,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966
