@@ -296,7 +296,8 @@ def test_the_1890_pack_is_a_follow_on_season_with_its_rules_and_the_irish_league
     rec = json.loads((FOLLOW / "seasons/1890-91/season.json").read_text(encoding="utf-8"))
     assert rec.get("calendar") and rec["countryCalendars"][0]["country"] == "ireland"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
-    assert sizes == {"football-league": 12, "fa-cup": 32, "irish-league": 8}
+    # SCO-CUP: the 1890-91 Scottish Cup's reference edition (29 of the game's 30 Scottish clubs; Hibernian off the list)
+    assert sizes == {"football-league": 12, "fa-cup": 32, "irish-league": 8, "scottish-cup": 29}
     irish = json.loads((FOLLOW / "competitions.json").read_text(encoding="utf-8"))[0]
     assert irish["id"] == "irish-league" and irish["founded"].startswith("1890-03-14") and len(irish["founders"]) == 8
     people = json.loads((FOLLOW / "people.json").read_text(encoding="utf-8"))
@@ -340,7 +341,8 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["country"] == "scotland"
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
-    assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12}, "PROMO-91"
+    assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12,
+                     "scottish-cup": 35}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
     ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
     assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
     assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"

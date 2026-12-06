@@ -89,7 +89,9 @@ class ScottishSeasonBotTest extends BaseTest {
         assertEquals(LocalDate.of(1890, 4, 30), founded[0], "founded on its day");
         League sl = Leagues.byDataId(g, "scottish-league");
         assertNotNull(sl);
-        assertEquals(11, sl.getLeagueClubs().size());
+        // SCO-CUP (D31 fix): PROMO-91's roll call (1 June 1891) makes 1891-92 a League of 12 (Clyde and Leith Athletic
+        // elected, Cowlairs out): the 1890-91 checks below read the first season's eleven, not today's members
+        assertEquals(12, sl.getLeagueClubs().size(), "1891-92's sourced members");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
 
         CompetitionEdition first = edition(sl, "1890-91");
@@ -97,7 +99,9 @@ class ScottishSeasonBotTest extends BaseTest {
         assertEquals(11, first.getFinalStandings().size(), "the final table");
         assertNotNull(first.getChampionsId(), "a champion");
         Set<Long> ids = new HashSet<>();
-        for (Club c : sl.getLeagueClubs()) {
+        assertEquals(11, first.getParticipantClubsIds().size(), "the eleven founders played 1890-91");
+        for (Long id : first.getParticipantClubsIds()) {
+            Club c = g.getClubById(id);
             int games = 0;
             for (Match m : c.getPlayedMatches()) {
                 if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
@@ -108,14 +112,16 @@ class ScottishSeasonBotTest extends BaseTest {
                 }
             }
             assertEquals(20, games, c.getName() + " played 20 League matches");
-            assertEquals(0, (int) c.getMatchesPlayed(), c.getName() + ": the table was reset for 1891-92");
+            if (Leagues.lists(sl, c)) { // Cowlairs left at the roll call
+                assertEquals(0, (int) c.getMatchesPlayed(), c.getName() + ": the table was reset for 1891-92");
+            }
         }
         assertEquals(110, ids.size(), "every fixture played once");
 
         assertEquals(LocalDate.of(1891, 6, 1), nextSeason[0], "the next season on Scotland's rollover day");
         CompetitionEdition second = edition(sl, "1891-92");
         assertEquals(SeasonCalendar.forSeason(1891, "scotland").leagueOpening(), second.getStartDate().toLocalDate());
-        assertEquals(11, second.getParticipantClubsIds().size());
+        assertEquals(12, second.getParticipantClubsIds().size(), "PROMO-91: 1891-92's twelve");
 
         // PACK-89 re-pin: a Scot plays only in a Scottish cup (the Glasgow and East of Scotland charity cups), and the
         // Scottish clubs outside the League do enter them; no Scot is ever in an English cup
