@@ -120,6 +120,63 @@ public final class CareerCurrency {
         return line == null ? GameFormat.money(pounds) : GameFormat.money(pounds) + " " + line;
     }
 
+    /** @return the game's date, or null without a game */
+    public static LocalDate today() {
+        SaveGame g = game;
+        return g == null || g.getGameDate() == null ? null : g.getGameDate().toLocalDate();
+    }
+
+    /**
+     * ECO-04: the id of the career club's money on {@code day} ({@code currencies.json}, the country's dated
+     * {@code currencies}); "gbp" without a career, a country or a period on that day.
+     */
+    public static String clubMoney(LocalDate day) {
+        return clubMoney(country(), day, Currencies.table());
+    }
+
+    /** {@link #clubMoney(LocalDate)} for any country and table */
+    public static String clubMoney(Country country, LocalDate day, Currencies.Table table) {
+        String id = country == null || table == null ? null : table.countryCurrency(country.getDataId(), day);
+        return id != null ? id : Amount.GBP;
+    }
+
+    /**
+     * ECO-04: the money of the comparison line under a club's sums: pounds sterling (the D71 "£ line"; a US$ setting
+     * may follow, ECONOMY_1965 §2.1).
+     */
+    public static String referenceMoney() {
+        return Amount.GBP;
+    }
+
+    /**
+     * ECO-04: engine pounds as an {@link Amount} in the career club's money at its era rate ({@link #toLocal}); pounds
+     * stay pounds in a £ career. Bridge until ECO-05 keeps the books in their own money.
+     */
+    public static Amount clubAmount(BigDecimal pounds) {
+        Currency currency = active();
+        if (currency == null) {
+            return Amount.gbp(pounds);
+        }
+        return Amount.of(toLocal(pounds, currency), clubMoney(today()));
+    }
+
+    /**
+     * ECO-04: the faint "(about £98)" reference line under {@code amount} on {@code day}: null when the amount is
+     * already in the {@linkplain #referenceMoney reference money}, the option is off, or there is no rate to it yet
+     * (only the career country's gold rate exists before ECO-02's exchange rates).
+     */
+    public static String referenceLine(Amount amount, LocalDate day) {
+        if (amount == null || referenceMoney().equals(amount.currency()) || !GameOptions.poundLine()) {
+            return null;
+        }
+        Currency currency = active();
+        if (currency == null || !amount.currency().equals(clubMoney(day))) {
+            return null;
+        }
+        BigDecimal pounds = amount.value().divide(currency.perPound(), 10, RoundingMode.HALF_UP);
+        return poundLine(pounds, currency, GoldPremium.on(country(), day));
+    }
+
     /** {@link #poundLine(BigDecimal, LocalDate)} with the currency and premium given (always a line) */
     public static String poundLine(BigDecimal pounds, Currency currency, BigDecimal premium) {
         BigDecimal st = sterling(pounds, currency, premium);
