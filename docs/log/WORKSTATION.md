@@ -1642,3 +1642,4 @@
 
 - 2026-12-05 · DONE · CARRY-91 · merged (tests only, carry-on into 1891-92 clean; Carry91RolloverTests tagged slow by PM, 7-9 s). Batch done: S3-TAIL, VOTE-91, RULE-91, SCOT-PRO, SCOT-PRO2, PACK-91, CARRY-91. Next Season 4: 1891-92 research gaps (BOARD), a 1891-92 lever (D61 needs one new thing to do), PLACEHOLDERS regen
 - 2026-12-05 · DONE · GB-2 · merged 03cba900 (management committee seat, election, office cap, 4 question letters; follow-ups: seat votes/appeals/chair, AI answers, pressure-ledger readers, R-730c committee size, event-driven questions, GB-3 next)
+- 2026-12-05 · CLAIM · CARRY-92 + CARRY-93 (one lane) · WS PM
