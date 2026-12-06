@@ -55,8 +55,8 @@ class SpillLayoutTest extends SaveScreenHarness {
             }
         }
         assertTrue(opened == 3 * SPILL_SIZES.length, "opened " + opened + " views");
-        // the game shell's top bar (MainGameMenuTable) is the shell's own business: it is wider than 960 (reported)
-        findings.removeIf(f -> !f.contains(SPILL) || f.contains("MainGameMenuTable"));
+        // FIX-TOPBAR: the game shell's top bar fits too (the Find box and the date give way at 960)
+        findings.removeIf(f -> !f.contains(SPILL));
         assertTrue(findings.isEmpty(), String.join("\n", findings));
     }
 
