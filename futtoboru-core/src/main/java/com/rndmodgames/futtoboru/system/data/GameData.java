@@ -663,6 +663,10 @@ public class GameData {
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
+        spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
+                "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
         spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "price", "num!", "monthly", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
@@ -755,6 +759,7 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
+        PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
@@ -2747,6 +2752,15 @@ public class GameData {
             checkSourced(v, where);
             if (v.has("rate") && (v.getDouble("rate", 0) < 0 || v.getDouble("rate", 0) > 20)) {
                 report.error(where, "a bank rate is from 0 to 20 per cent");
+            }
+            return;
+        case "league_distribution":
+            checkSourced(v, where);
+            if (!"pools".equals(v.getString("kind", "")) && !"tv".equals(v.getString("kind", ""))) {
+                report.error(where, "a league distribution's kind is `pools` or `tv`");
+            }
+            if (v.has("total") && v.getDouble("total", 0) <= 0) {
+                report.error(where, "a league distribution's total is above zero");
             }
             return;
         case "admission_price":

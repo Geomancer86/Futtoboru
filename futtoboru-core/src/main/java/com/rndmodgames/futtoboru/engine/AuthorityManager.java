@@ -372,9 +372,24 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // BUG-09: the prize is season income (and the balance), not only a balance entry
         com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(champion, championPrize);
         com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(runnerUp, runnerUpPrize);
-        
+
+        // ECO-13: the League's pools (1959-60 on) and TV (1964-65 on) money, equal shares to every member club
+        int distSeason = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
+                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
+        List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
+                com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
+                        edition != null && edition.getStartDate() != null ? edition.getStartDate()
+                                : currentGame.getGameDate().minusWeeks(52),
+                        currentGame.getGameDate());
+
         // Create completion and awards messages
         MessageManager messageManager = game.getGameEngine().getMessageManager();
+        Message shareLetter = com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.letter(
+                currentGame.getCurrentClub(), shares, seasonName, currentGame.getGameDate(),
+                com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.language());
+        if (shareLetter != null) {
+            messageManager.deliverMessage(shareLetter);
+        }
         // ALL-01a: the four season letters go to the player for his own league (the Football League for a club in
         // none); another league's season ends with one NORMAL line, its final table
         boolean playersLeague = com.rndmodgames.futtoboru.engine.season.Leagues.isPlayersLeague(currentGame, league);
