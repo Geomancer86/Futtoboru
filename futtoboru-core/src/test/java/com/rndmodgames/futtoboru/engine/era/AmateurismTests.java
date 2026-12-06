@@ -115,7 +115,11 @@ class AmateurismTests extends BaseTest {
         assertEquals(AAFL, Amateurism.bodyOf(game, lomas), "no league yet: the country's amateur body");
         assertTrue(Amateurism.strict(game, lomas, MAY_1893));
         assertTrue(Amateurism.strict(game, lomas, LocalDate.of(1930, 12, 31)));
-        assertFalse(Amateurism.strict(game, lomas, LocalDate.of(1931, 1, 1)), "professionalism from 1931");
+        // TRF-13 re-pin: amateur.status is the market row's, off on 31 May 1931; a club in no league stays with the
+        // amateur association until the 1934 merger
+        assertTrue(Amateurism.strict(game, lomas, LocalDate.of(1931, 1, 1)), "the professional league starts in May");
+        assertTrue(Amateurism.strict(game, lomas, LocalDate.of(1931, 6, 1)), "no league: the amateur association");
+        assertFalse(Amateurism.strict(game, lomas, LocalDate.of(1934, 11, 3)), "one professional body from the merger");
         assertEquals("AAFL", Amateurism.bodyName(game, lomas));
 
         League league = new League();
@@ -172,6 +176,6 @@ class AmateurismTests extends BaseTest {
         assertEquals(TurnProfessional.AMATEUR_BODY, TurnProfessional.whyNot(game, lomas, p, MAY_1893),
                 "no paid terms for a member");
         assertFalse(Registrations.professionalsAllowed(game, lomas, LocalDate.of(1930, 6, 1)));
-        assertTrue(Registrations.professionalsAllowed(game, lomas, LocalDate.of(1931, 6, 1)));
+        assertTrue(Registrations.professionalsAllowed(game, lomas, LocalDate.of(1934, 11, 3))); // TRF-13 re-pin
     }
 }

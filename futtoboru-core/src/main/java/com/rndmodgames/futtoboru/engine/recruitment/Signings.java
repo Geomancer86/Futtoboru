@@ -646,7 +646,7 @@ public final class Signings {
         c.setIsActive(true);
         // TRF-04: the era's term for him (one season before the multi-season era), every club alike
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, club, p, day);
-        Residency.arrive(p, from != null ? game.getClubById(from) : null, club, day); // TRF-12: a move abroad
+        Residency.arrive(game, p, from != null ? game.getClubById(from) : null, club, day); // TRF-12/13
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);
