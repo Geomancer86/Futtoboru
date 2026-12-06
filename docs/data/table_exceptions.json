@@ -6556,5 +6556,97 @@
     "sources": [
       "https://www.rsssf.org/tablesc/chile79.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "cucuta-deportivo",
+      "union-magdalena",
+      "independiente-medellin",
+      "atletico-nacional",
+      "deportivo-pereira",
+      "deportes-quindio",
+      "deportes-tolima"
+    ],
+    "reason": "Torneo Apertura matrix (182 matches, read twice, identical) reproduces only 6 of 14 printed rows, so the Apertura matches are NOT staged (reliability bar). Computed vs printed: atletico-bucaramanga GF 35 vs 34; cucuta-deportivo GA 34 vs 35; union-magdalena GF 19 vs 20; independiente-medellin 7-3-16 GF 28 vs printed 8-2-16 GF 29; atletico-nacional GA 26 vs 25; deportivo-pereira GF 12 vs 13; deportes-quindio GF 25 vs 24; deportes-tolima 7-8-11 GA 37 vs printed 7-7-12 GA 38. The staged table uses the printed Apertura rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "america-de-cali",
+      "deportivo-cali",
+      "independiente-medellin",
+      "atletico-nacional"
+    ],
+    "reason": "Torneo Finalizacion matrix (147 matches, read twice, identical) reproduces 10 of 14 printed group rows, so the matches are staged. Computed vs printed: america-de-cali 9-7-5 GF 30 GA 25 vs printed 10-7-4 GF 32 GA 23; deportivo-cali 6-6-9 GF 29 GA 33 vs printed 5-6-10 GF 27 GA 35; independiente-medellin GF 19 vs printed 18 (GA 34 equal); atletico-nacional GA 19 vs printed 18. No score changed to fit the table; the staged table rows are the printed ones.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "cd-tecnico-universitario",
+      "emelec",
+      "barcelona-sc"
+    ],
+    "reason": "Liguilla final points are printed as PT = points from the matches + bonus points carried from the stages (el-nacional-quito 13 = 7 + 6, cd-tecnico-universitario 9 = 6 + 3, emelec 7 = 6 + 1, barcelona-sc 7 = 5 + 2; bracketed bonus as printed), so the staged points (sum of the printed stage Pts and the printed Liguilla PT) are above 2W+D from the rows by those bonus points.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "deportivo-cuenca",
+      "deportivo-quito",
+      "bonita-banana-ecuador",
+      "liga-deportiva-universitaria-de-portoviejo",
+      "ud-valdez-ecuador"
+    ],
+    "reason": "The es Wikipedia stage tables (read through the fetch summary) carry the same numbers as RSSSF but attach some rows to a different club: Primera etapa, the rows 5-9-4 GF 17 GA 19 (RSSSF and the matches: deportivo-quito) and 6-6-6 GF 15 GA 17 (deportivo-cuenca) are swapped; Segunda etapa, the rows 10-2-6 GF 20 GA 19 (RSSSF and the matches: bonita-banana-ecuador) and 6-4-8 GF 19 GA 21 (deportivo-quito) and 5-3-10 GF 25 GA 37 (liga-deportiva-universitaria-de-portoviejo) and 1-7-10 GF 10 GA 37 (ud-valdez-ecuador) are attached to other clubs. The RSSSF match lists reproduce the RSSSF tables for all 20 club-stage rows, so RSSSF is staged.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978-79",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "tampico-mexico-1977",
+      "deportivo-neza-mexico"
+    ],
+    "reason": "Round 3 Tampico v Deportivo Neza was awarded to Neza 0-1 (Tampico had won 4-1 on the field; undue alignment of Sergio Lira, as printed). The printed table counts it as a win for Neza and a loss for Tampico with goals 0-1; the staged row has no goals (award rule), so the goals computed from the rows are 1 below the printed GF for deportivo-neza-mexico and 1 below the printed GA for tampico-mexico-1977 (GF/GA printed as in the table row).",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978-79",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "tigres-uanl"
+    ],
+    "reason": "Championship play-off semifinal round, Group 2 (not staged as a table): the printed row of U. de N.L. is 6-3-2-1, GF 8, GA 7, 8 points; its six matches (read twice, identical, scorers match the scores) give GF 7, GA 6. The other seven clubs of the two semifinal groups reproduce their printed rows. No score changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ]
   }
 ]

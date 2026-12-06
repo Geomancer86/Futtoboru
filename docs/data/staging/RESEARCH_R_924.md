@@ -30,3 +30,9 @@ Sources: es Wikipedia `Campeonato_colombiano_1978` and `Campeonato_Ecuatoriano_d
 
 ## Not done
 Colombia 1978 Apertura matches (reliability bar); dates for the matrices and Mexico/Ecuador; Nuevos Valores, Segunda, Tercera Mexico 1978-79; Ecuador Serie B; Colombia promotion/relegation.
+
+## Fold (R-924, 2026-12-06)
+- `incoming/R-924/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978-79/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

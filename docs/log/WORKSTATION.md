@@ -1707,3 +1707,4 @@
 - 2026-12-06 · MERGE (research) · R-911 (Mexico to 1973-74, Colombia 1973), R-912 (Peru/Uruguay 1975-76), R-913 (Rio/SP 1975, Chile 1976). CLAIM R-914..R-916.
 - 2026-12-06 · MERGE (research) · R-914 (Guayaquil 1966-67, Bolivian national 1966-75), R-915 (Ecuador 1973-75, Colombia 1974-75 part), R-916 (Mexico to 1975-76, Chile 1977), R-917 (Rio/SP 1976, Peru/Uruguay 1977). CLAIM R-918..R-920.
 - 2026-12-06 · MERGE (research) · R-918 (Colombia 1974-75 rest, Ecuador 1976; Col 1975 Apertura dropped), R-919 (Rio/SP 1977, Peru/Uruguay 1978), R-920 (Mexico to 1977-78, Chile 1978). CLAIM R-921..R-923.
+- 2026-12-06 · MERGE (research) · R-921 (Colombia 1976-77, Ecuador 1977), R-922 (Peru 1978 complete, Peru/Uruguay 1979), R-923 (Rio/SP 1978, Chile 1979), R-924 (Col/Ecu 1978, Mexico 1978-79). CLAIM R-925..R-927.
