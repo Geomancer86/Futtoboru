@@ -3,7 +3,7 @@
     810000,
     819999
   ],
-  "next": 810088,
+  "next": 810089,
   "ids": {
     "continent": {},
     "country": {},
@@ -107,7 +107,8 @@
     "region": {},
     "season": {},
     "edition": {
-      "irish-league-1890-91": 810087
+      "irish-league-1890-91": 810087,
+      "scottish-cup-1890-91": 810088
     },
     "rule": {},
     "wage": {},
