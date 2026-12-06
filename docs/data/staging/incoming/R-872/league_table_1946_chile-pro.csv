@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1946,1,audax-italiano,29,16,6,7,66,50,38,champions,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,2,magallanes,29,13,10,6,69,49,36,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,3,universidad-de-chile,29,11,12,6,62,47,34,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,4,santiago-wanderers,29,12,8,9,53,48,32,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,5,green-cross-santiago,29,13,6,10,73,69,32,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,6,colo-colo,29,9,12,8,53,47,30,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,7,union-espanola,30,13,8,9,65,52,34,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,8,badminton-santiago,30,9,12,9,67,73,30,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,9,everton-vina-del-mar,30,11,7,12,56,58,29,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,10,universidad-catolica,30,10,6,14,46,56,26,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,11,santiago-morning,30,8,8,14,60,69,24,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,12,iberia-santiago,30,7,7,16,51,64,21,,SRC:https://www.rsssf.org/tablesc/chile46.html
+1946,13,santiago-national,30,6,6,18,59,98,18,"Not relegated, apparently due to an unconfirmed rule that no club of the first championship (1933) could be relegated (RSSSF)",SRC:https://www.rsssf.org/tablesc/chile46.html
