@@ -38,6 +38,9 @@ public final class CareerCurrency {
     /** {@code Futtoboru.setCurrentGame}: the game whose career club decides the money */
     public static void useGame(SaveGame current) {
         game = current;
+        if (current != null && current.getGameDate() != null) {
+            BookMoney.useDay(current.getGameDate().toLocalDate()); // FIX-ECORATE: the game's day for the pound rate
+        }
     }
 
     /** @return the country of the career's club (also while the committee runs it), or null */
@@ -86,7 +89,15 @@ public final class CareerCurrency {
     /** @return {@code pounds} (engine pounds) in {@code currency} at its era rate, to the centavo, half up */
     public static BigDecimal toLocal(BigDecimal pounds, Currency currency) {
         BigDecimal value = pounds != null ? pounds : BigDecimal.ZERO;
-        return value.multiply(currency.perPound()).setScale(2, RoundingMode.HALF_UP);
+        BigDecimal rate = currency.perPound();
+        Club club = club();
+        if (club != null && club.getCountry() != null && currency.equals(club.getCountry().getCurrency())) {
+            BigDecimal dated = BookMoney.rate(club); // FIX-ECORATE: the career's money at the day's rate, as its books
+            if (dated != null) {
+                rate = dated;
+            }
+        }
+        return value.multiply(rate).setScale(2, RoundingMode.HALF_UP);
     }
 
     /** {@link #format(BigDecimal, Currency, Locale)} in the game language */

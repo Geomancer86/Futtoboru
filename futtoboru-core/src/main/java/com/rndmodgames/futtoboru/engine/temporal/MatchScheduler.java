@@ -40,27 +40,9 @@ public class MatchScheduler {
      * friendly, 2d League, 2.5d Cup for every club).
      */
     BigDecimal ticketPrice(Club seller, Match match) {
-        com.rndmodgames.futtoboru.data.ClubEconomy economy = economyOf(seller, match);
-        double pence = com.rndmodgames.futtoboru.engine.finances.GatePrice.matchPence(seller, economy, match);
-        BigDecimal price = com.rndmodgames.futtoboru.data.ClubEconomy.pounds(pence);
-        // ECO-08 (ECONOMY_1965 §4.1): admission is football rule/market money, not a price index, so it no longer
-        // takes the inflation factor. ECO-12: from 1946 the country's dated admission table sets the League price;
-        // the club's own step, the kind of match and the occasion step keep their ratio to the League data price.
-        BigDecimal table = com.rndmodgames.futtoboru.engine.finances.AdmissionTables.leaguePounds(seller,
+        // FIX-ECORATE: one price for the sale and the gate book's forecast (GatePrice.salePounds)
+        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(seller, economyOf(seller, match), match,
                 matchDay(match));
-        double base = table == null ? 0 : economy.admissionPence(Match.LEAGUE_MATCH);
-        if (table != null && base > 0) {
-            price = pence == base ? table
-                    : table.multiply(BigDecimal.valueOf(pence / base)).setScale(6, java.math.RoundingMode.HALF_UP);
-        }
-        price = price.multiply(BigDecimal.valueOf(
-                com.rndmodgames.futtoboru.engine.finances.ExhibitionGate.admissionFactorOf(match))); // E-05
-        if (seller != null && seller.getCommittee() != null && seller.getCommittee().getAdmissionPercent() != 100) {
-            // PRESS-01: a carried admission-price motion
-            price = price.multiply(BigDecimal.valueOf(seller.getCommittee().getAdmissionPercent()))
-                    .divide(BigDecimal.valueOf(100), 6, java.math.RoundingMode.HALF_UP);
-        }
-        return price;
     }
 
     private java.time.LocalDate matchDay(Match match) {

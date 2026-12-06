@@ -28,6 +28,8 @@ public class FreshDatabaseExtension implements BeforeAllCallback, AfterAllCallba
     }
 
     static void unbind() {
+        // FIX-ECORATE: no class reads the pound rate on the day a class before it left
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(null);
         if (DatabaseLoader.isBoundToGame()) {
             DatabaseLoader.rebuild();
         }
