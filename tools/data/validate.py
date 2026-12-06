@@ -667,6 +667,16 @@ SPECS = {
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
+    # toward the country's next record (AdmissionTables)
+    "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
+                        "date": ("date", True), "price": ("num", True), "monthly": ("bool", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
+    # ECO-12: a country's League gate rule from a day: the visitors' share (after the levy) and the league's levy
+    "gate_share": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                   "visitorsShare": ("num", True), "levy": ("num", True),
+                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
     # point at era parameters read for `eraCompetition`
     "transfer_market": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
@@ -877,6 +887,8 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
+    "finances/admission.json": ("admission_price", None),
+    "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
@@ -1979,6 +1991,43 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
+def _dated_by_country(r, w, rep, last, what):
+    check_sourced(r, w, rep)
+    day, key = r.get("date"), r.get("country")
+    if isinstance(day, str):
+        before = last.get(key)
+        if before is not None and day <= before:
+            rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+        last[key] = day
+
+
+def check_admission(data, where: str, rep: Report):
+    """ECO-12 (same checks in GameData): ids once; `price` above 0; each country's days in order, each once; a source
+    or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        if r.get("id") in seen:
+            rep.error(w, f"admission `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        _dated_by_country(r, w, rep, last, "admission")
+        if is_num(r.get("price")) and r["price"] <= 0:
+            rep.error(f"{w}.price", "must be above 0")
+
+
+def check_gate_shares(data, where: str, rep: Report):
+    """ECO-12 (same checks in GameData): ids once; `visitorsShare` and `levy` shares from 0 to 0.5; each country's
+    days in order, each once; a source or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        if r.get("id") in seen:
+            rep.error(w, f"gate share `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        _dated_by_country(r, w, rep, last, "gate share")
+        for k in ("visitorsShare", "levy"):
+            if is_num(r.get(k)) and not 0 <= r[k] <= 0.5:
+                rep.error(f"{w}.{k}", "must be a share from 0 to 0.5")
+
+
 TRANSFER_POINTERS = ("retainParam", "feeCapParam", "wageCapParam")
 DEADLINE_RE = re.compile(r"\d\d-\d\d")
 
@@ -2411,6 +2460,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
+               "finances/admission.json": check_admission,
+               "finances/gate_shares.json": check_gate_shares,
                "currencies.json": check_currencies,
                "exchange_rates.json": check_exchange_rates,
                "price_index.json": check_price_index,

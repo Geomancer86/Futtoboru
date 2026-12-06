@@ -31,6 +31,10 @@ public class MatchIncome implements Serializable {
     
     /** G-13: a friendly's guarantee: paid to the visitors (positive) or by the home club (negative). */
     private BigDecimal guarantee = BigDecimal.ZERO;
+    /** ECO-12: the league's levy paid off the gate (home club, book money); see {@link #getLeagueLevy()}. */
+    private BigDecimal leagueLevy;
+    /** ECO-12: the visitors' share, paid (negative) or received (positive), book money. */
+    private BigDecimal visitorsShare;
 
     // Constructors
     public MatchIncome() {
@@ -136,5 +140,26 @@ public class MatchIncome implements Serializable {
 
     public void setGuarantee(BigDecimal guarantee) {
         this.guarantee = guarantee;
+    }
+
+    /** ECO-12: the league's levy the home club paid off this gate (book money; a record, already out of ticketRevenue). */
+    public BigDecimal getLeagueLevy() {
+        return leagueLevy != null ? leagueLevy : BigDecimal.ZERO;
+    }
+
+    public void setLeagueLevy(BigDecimal leagueLevy) {
+        this.leagueLevy = leagueLevy;
+    }
+
+    /**
+     * ECO-12: the visitors' share of this gate (book money): paid by the home club (negative, already out of its
+     * ticketRevenue) or received by the visitors (positive, already in their ticketRevenue). A record only.
+     */
+    public BigDecimal getVisitorsShare() {
+        return visitorsShare != null ? visitorsShare : BigDecimal.ZERO;
+    }
+
+    public void setVisitorsShare(BigDecimal visitorsShare) {
+        this.visitorsShare = visitorsShare;
     }
 }
