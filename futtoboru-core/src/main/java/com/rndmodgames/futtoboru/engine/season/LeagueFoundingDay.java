@@ -59,7 +59,11 @@ public final class LeagueFoundingDay {
         }
     }
 
-    /** The day step ({@code leagues.founding}): every league whose founding day has come and that the game lacks. */
+    /**
+     * The day step ({@code leagues.founding}): every league whose founding day has come and that the game lacks.
+     * FIX-ARG-DOUBLE: a career whose start season opens the league by its own edition (Argentina 1893, founded 21
+     * February 1893) never founds it again: the edition's league is it, under its season name.
+     */
     public static List<League> daily(Context ctx, LocalDateTime now) {
         List<League> out = new ArrayList<>();
         if (ctx == null || ctx.game() == null || ctx.database() == null || now == null
@@ -69,6 +73,7 @@ public final class LeagueFoundingDay {
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
                     || replacedBy(ctx.database(), f.competitionDataId(), now)) { // FOUND-DIV3: taken over
                 continue;
             }
@@ -475,7 +480,8 @@ public final class LeagueFoundingDay {
         for (FoundedLeague f : db.getFoundedLeagues()) {
             if (!f.founded().isAfter(game.getGameStartDate()) || now.toLocalDate().isAfter(f.founded().toLocalDate())
                     || now.isBefore(f.founded().minusDays(HOLD_DAYS))
-                    || Leagues.byDataId(game, f.competitionDataId()) != null) {
+                    || Leagues.byDataId(game, f.competitionDataId()) != null
+                    || opensByEdition(db, f.competitionDataId())) { // FIX-ARG-DOUBLE: never founded again
                 continue;
             }
             if (id != null && id.equals(f.replaces())) {
