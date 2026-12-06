@@ -1148,27 +1148,79 @@ public class MainGameMenuTable extends VisTable {
         invalidateHierarchy();
     }
 
-    /** whether the bar has no room for all its actions beside the facts, the Find box and the date */
-    boolean needsOverflow() {
-        if (shown.size <= 1 || getWidth() <= 0f) {
-            return false;
+    /**
+     * FIX-TOPBAR: how far the bar gives way when it is short of room, in the order fixed by the PM. The balance, the
+     * next fixture, Forward and the primary action never shrink; first the Find box collapses to a search icon, then
+     * the date takes its short form, then the secondary actions go into the "..." menu.
+     */
+    static final int ROOM_FULL = 0;
+    static final int ROOM_FIND_ICON = 1;
+    static final int ROOM_SHORT_DATE = 2;
+    static final int ROOM_OVERFLOW = 3;
+    private int room = ROOM_FULL;
+
+    /** the step the bar is at now (tests) */
+    public int room() {
+        return room;
+    }
+
+    /** the first step at which the bar fits its width, from the bar's minimum width as laid out now */
+    int roomNeeded() {
+        if (getWidth() <= 0f) {
+            return ROOM_FULL;
         }
-        float others = getMinWidth() - mainButtonContainer.getMinWidth();
-        float buttons = 0f;
+        float findSaving = findBox.compactSaving();
+        float dateSaving = dateTimeWidget.shortSaving();
+        float buttonsNow = mainButtonContainer.getMinWidth();
+        // the bar without its actions, with the Find field and the usual date
+        float rest = getMinWidth() - buttonsNow + (findBox.isCompact() ? findSaving : 0f)
+                + (dateTimeWidget.isShortForm() ? dateSaving : 0f);
+        float all = 0f;
         for (VisTextButton b : shown) {
-            buttons += b.getPrefWidth() + UiTheme.space("sm");
+            all += b.getPrefWidth() + UiTheme.space("sm");
         }
-        return others + buttons > getWidth();
+        float few = all;
+        if (shown.size > 1) {
+            if (overflowed) {
+                few = buttonsNow;
+            } else if (autoAdvancing) {
+                few = continueToEventButton.getPrefWidth() + UiTheme.space("sm");
+            } else {
+                few = primaryAction.getPrefWidth() + moreButton.getPrefWidth() + 2 * UiTheme.space("sm");
+            }
+        }
+        float width = getWidth() + 0.5f;
+        if (rest + all <= width) {
+            return ROOM_FULL;
+        }
+        if (rest - findSaving + all <= width) {
+            return ROOM_FIND_ICON;
+        }
+        if (rest - findSaving - dateSaving + all <= width || few >= all) {
+            return ROOM_SHORT_DATE;
+        }
+        return ROOM_OVERFLOW;
     }
 
     @Override
     public void layout() {
-        boolean need = needsOverflow();
-        if (need != overflowed) {
-            overflowed = need;
+        int need = roomNeeded();
+        if (need != room) {
+            room = need;
+            findBox.setCompact(need >= ROOM_FIND_ICON);
+            dateTimeWidget.setShortForm(need >= ROOM_SHORT_DATE);
+        }
+        boolean over = need >= ROOM_OVERFLOW && shown.size > 1;
+        if (over != overflowed) {
+            overflowed = over;
             rebuildActions();
         }
         super.layout();
+    }
+
+    /** the Find box of the bar (tests) */
+    public com.rndmodgames.futtoboru.tables.main.FindBox findBox() {
+        return findBox;
     }
 
     /** the "..." menu: every action but the primary one */
@@ -1477,7 +1529,10 @@ public class MainGameMenuTable extends VisTable {
     public void setForwardButtonVisible(boolean visible) {
         forwardButton.setVisible(visible);
         if (forwardCell != null) { // a hidden Forward keeps no room in the bar (it is narrow at 1280)
-            forwardCell.width(visible ? com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth : com.badlogic.gdx.scenes.scene2d.ui.Value.zero)
+            // FIX-TOPBAR: shown, Forward never shrinks (its minimum is its whole width; the Find box and the date give way)
+            com.badlogic.gdx.scenes.scene2d.ui.Value w = visible ? com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth
+                    : com.badlogic.gdx.scenes.scene2d.ui.Value.zero;
+            forwardCell.width(w).minWidth(w)
                     .padLeft(visible ? UiTheme.space("xs") : 0f);
             dynamicMainGameMenuTable.invalidateHierarchy();
         }

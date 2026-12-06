@@ -84,7 +84,55 @@ public class CurrentDateAndTimeWidget extends VisTable {
     static final float SHORT_DATE_BELOW = 1600f;
     private final DateTimeFormatter weekdayFormatter = GameFormat.formatter(GameFormat.WEEKDAY);
 
+    /** FIX-TOPBAR: the short form ("Oct 18"), set by the top bar when it is short of room after the Find box gave way */
+    private boolean shortForm;
+    private final DateTimeFormatter shortFormatter = GameFormat.formatter(GameFormat.SHORT);
+
+    /** FIX-TOPBAR: the short date form on or off; the text follows at once */
+    public void setShortForm(boolean shortForm) {
+        if (this.shortForm == shortForm) {
+            return;
+        }
+        this.shortForm = shortForm;
+        if (saveGame != null && saveGame.getGameDate() != null) {
+            dateValueLabel.setText(formatter().format(saveGame.getGameDate()));
+        }
+    }
+
+    public boolean isShortForm() {
+        return shortForm;
+    }
+
+    /** the date as shown now */
+    public String shownText() {
+        return dateValueLabel.getText().toString();
+    }
+
+    /** FIX-TOPBAR: how much narrower the widget is in the short form than in the form it would have without it */
+    public float shortSaving() {
+        if (saveGame == null || saveGame.getGameDate() == null) {
+            return 0f;
+        }
+        boolean was = shortForm;
+        shortForm = false;
+        String longer = formatter().format(saveGame.getGameDate());
+        shortForm = was;
+        String shorter = shortFormatter.format(saveGame.getGameDate());
+        return Math.max(0f, textWidth(longer) - textWidth(shorter));
+    }
+
+    private float textWidth(String text) {
+        com.badlogic.gdx.graphics.g2d.BitmapFont font = dateValueLabel.getStyle().font;
+        if (font == null) {
+            return 0f;
+        }
+        return new com.badlogic.gdx.graphics.g2d.GlyphLayout(font, text).width * dateValueLabel.getFontScaleX();
+    }
+
     DateTimeFormatter formatter() {
+        if (shortForm) {
+            return shortFormatter;
+        }
         return getStage() != null && getStage().getWidth() < SHORT_DATE_BELOW ? weekdayFormatter : dateFormatter;
     }
 

@@ -142,7 +142,14 @@ public class MainGameScreen implements Screen {
         if (!skin.isStock()) {
             sidebar.setBackground(skin.card);
         }
-        sidebar.add(menuManager.getButtonsMenu()).top().growX().minWidth(skin.isStock() ? 0 : UiTheme.size("game.nav.w"));
+        // FIX-TOPBAR: the menu scrolls down when the window is short (960x540): its height no longer pushes the top bar
+        // above the window's top edge
+        com.badlogic.gdx.scenes.scene2d.ui.ScrollPane menuScroll = com.rndmodgames.futtoboru.ui.UiScroll.vertical(
+                menuManager.getButtonsMenu());
+        if (!skin.isStock()) {
+            menuScroll.setStyle(skin.scrollBareStyle);
+        }
+        sidebar.add(menuScroll).top().grow().minWidth(skin.isStock() ? 0 : UiTheme.size("game.nav.w"));
         gameWindowTable.add(sidebar).top().fillY().padRight(UiTheme.size("game.gap"));
 
         VisScrollPane contentScroll = UiScale.newFitPane(mainTable); // U-21: the screen fits the panel, no sideways scroll (PT-A02)
