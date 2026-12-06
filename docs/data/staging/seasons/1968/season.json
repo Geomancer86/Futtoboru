@@ -236,6 +236,31 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-900: champion U.D. Canarias (1st title), runner-up Deportivo Italia, third place Deportivo Portugues, 10 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1968",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1968 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "associacao-ferroviaria-de-esportes",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "esporte-clube-sao-bento",
+        "xv-de-novembro-piracicaba",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "guarani-campinas",
+        "portuguesa-santista-santos",
+        "palestra-italia-sao-paulo",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "comercial-futebol-clube-ribeirao-preto"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1968.htm"
+      ],
+      "notes": "R-899: 14 clubs, 182 rows (28 Jan to 3 Jul 1968), two turnos. Santos champions, Comercial relegated (printed). Guarani v Palmeiras (29 Jun, printed 1-1) is a points award to Palmeiras (Guarani fielded an ineligible player): row without goals. The printed table differs from the rows for 6 clubs (Ferroviaria, Portuguesa, XV de Novembro, Palmeiras, Juventus, Comercial; exception filed). pt Wikipedia not read."
     }
   ]
 }

@@ -244,6 +244,27 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-900: champion Deportivo Galicia (3rd title), runner-up Deportivo Italia, third place Valencia F.C., 8 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1970",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1970 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "ponte-preta-campinas",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "esporte-clube-sao-bento",
+        "botafogo-futebol-clube-ribeirao-preto"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1970.htm"
+      ],
+      "notes": "R-899: 10 clubs (the five qualifiers of an 11-club preliminary competition and five others; the preliminary table is printed without matches and not staged), 90 rows (28 Jun to 13 Sep 1970), two turnos. Sao Paulo champions; no club relegated (printed). The printed table differs from the rows for Sao Bento and Botafogo (exception filed). pt Wikipedia not read."
     }
   ]
 }

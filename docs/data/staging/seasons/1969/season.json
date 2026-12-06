@@ -244,6 +244,31 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-900: champion Deportivo Galicia (2nd title), runner-up Valencia F.C., third place Deportivo Italia, 9 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1969",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1969 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "america-fc-sao-jose-do-rio-preto",
+        "guarani-campinas",
+        "portuguesa-santista-santos",
+        "xv-de-novembro-piracicaba",
+        "juventus-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "paulista-futebol-clube-1969"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+      ],
+      "notes": "R-899: 14 clubs, 182 rows (26 Jan to 27 Jul 1969), two turnos printed as Group A and B tables of seven clubs that each list 26 games (staged as one table). Turno Final of four clubs (Santos, Palmeiras, Sao Paulo, Corinthians; Santos champions) in the play-off file: 5 rows, the sixth (Corinthians 1-3 Santos, 8 Jun) is printed in the league list too and staged once there. No club relegated (printed). The printed table differs from the rows for 7 clubs (exception filed). Paulista is a new club id (printed without a city). pt Wikipedia not read."
     }
   ]
 }

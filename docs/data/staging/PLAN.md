@@ -847,7 +847,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-896 | Rio + Sao Paulo 1966-1970 | merged (research, part) | Rio 1966-70 (1966-69 equal, pt Wikipedia identical; 1970 one page-own conflict; title matches staged once), Sao Paulo 1966-67 (page-own exceptions; 1966 one unprinted meeting not staged); SP 1968-70 -> R-899 |
 | R-897 | Paraguay 1963-1965, Mexico 1965-66..1966-67 | merged (research) | Paraguay 1963-65 full rows (1965 Rubio Nu award exception; playoffs), Mexico 1965-66 + 1966-67 (1965-66 two one-goal page-own exceptions; Oro 1966-67 losses 12 per its rows) |
 | R-898 | Peru 1967-1970 | merged (research) | Peru 1967-70 (1968 equal, 3-1-0; 1967 page-own exception; 1969 first stage only, liguilla grids unpairable; 1970 printed standings only, no rows) |
-| R-899 | Sao Paulo 1968-1970, Mexico 1967-68..1969-70 | running | `ws/R-R-899` 2026-12-06 |
+| R-899 | Sao Paulo 1968-1970, Mexico 1967-68..1969-70 | merged (research, part) | Sao Paulo 1968-70 (page-own exceptions after re-reads; 1969 two groups staged as one table, Turno Final in _playoff), Mexico 1967-68 (equal); Mexico 1968-69..1969-70 left |
 | R-900 | Colombia, Ecuador, Bolivia, Venezuela 1966-1970 | merged (research, part) | Colombia 1966 (page lists 350 of 364 matches; all-club exception), Ecuador national 1966 (octagonal equal; zonal in _playoff; edition lists all 16, table the 8 finalists), Bolivia + Venezuela 1966-70 champions; Colombia 1967-70 + Ecuador 1967-70 -> R-902 |
 | R-901 | Uruguay + Paraguay 1966-1970 | running | `ws/R-R-901` 2026-12-06 |
 | R-902 | Colombia + Ecuador 1967-1970 | running | `ws/R-R-902` 2026-12-06 |

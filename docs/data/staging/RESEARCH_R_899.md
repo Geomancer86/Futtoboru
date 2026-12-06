@@ -25,3 +25,9 @@ Sources: RSSSF Brasil `tablessz/sp1968.htm`, `sp1969.htm`, `sp1970.htm`; RSSSF `
 - `seasons/1967-68` created minimal with its edition (`countries` mexico).
 - `seasons/1968`, `1969`, `1970`: existing content kept (Chile, Rio), one Sao Paulo edition added each; the Brazil calendar opens/closes now cover the Sao Paulo dates.
 - `table_exceptions_R-899.json`: Sao Paulo 1968 (6 clubs), 1969 (7), 1970 (2).
+
+## Fold (R-899, 2026-12-06)
+- `incoming/R-899/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1967-68/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
