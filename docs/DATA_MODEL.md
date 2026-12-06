@@ -556,6 +556,12 @@ optional `minorUnits`/`display` after it; `to` the money itself with ratio 1 = a
 `sources`, `confidence`. A country row may carry dated `currencies: [{currency, from, until}]` (in order, no overlap,
 only the first open at the start and the last open at the end); `currencyPerPound`/`goldPerPound` stay read for old data.
 
+`core/exchange_rates.json` (ECO-02), spec `exchange_rate`, no runtime ids (read by `engine/finances/FxRates`):
+`id`, `currency`, `date` (holds until that money's next record; before its first, the first holds), `pivot` (`gold` =
+the gold of a pre-1914 pound, `usd`, `gbp`), exactly one of `perPivot` (money per pivot unit) / `inPivot` (pivot units
+per money: US$ 2.80 a pound), `regime` (gold/paper/peg/float/controlled), `market` (official default, free),
+`sources`, `confidence`. A record may sit in the money before or after a redenomination (the `Currencies` ratio bridges it).
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
