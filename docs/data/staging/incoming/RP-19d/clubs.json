@@ -1,0 +1,20 @@
+[
+  {
+    "id": "borussia-neunkirchen-1965",
+    "name": "Borussia Neunkirchen",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Borussia Neunkirchen' in the 1965-66 Bundesliga table; not merged with any staged club on the name alone. Ground printed: Ellenfeld (capacity 32,000). No founding year read. confidence placeholder."
+  },
+  {
+    "id": "tasmania-berlin-1965",
+    "name": "Tasmania Berlin",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Tasmania Berlin' in the 1965-66 Bundesliga table; printed 'Tasmania 1900 Berlin' in the ground table; not merged with staged bfc-tasmania-1890 (a different 1890 Berlin side) on the name alone. Ground printed: Olympiastadion (capacity 100,000). No founding year read. confidence placeholder."
+  }
+]
