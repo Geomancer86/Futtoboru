@@ -308,7 +308,7 @@ public class ReElectionManager {
 
     /** LG-1892h: true unless the club owes more than {@link #INSOLVENT_DEBT} (1892: St George's did not apply). */
     static boolean solvent(Club club) {
-        return club.getClubBalance() == null || club.getClubBalance().compareTo(INSOLVENT_DEBT.negate()) >= 0;
+        return club.getClubBalance() == null || com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(INSOLVENT_DEBT.negate()) >= 0;
     }
 
     /**
@@ -1061,7 +1061,7 @@ public class ReElectionManager {
         double gates = gates(club, season);
         double strength = strength(club);
         double money = club.getClubBalance() == null ? 0.0
-                : Math.max(0.0, Math.min(1.0, club.getClubBalance().doubleValue() / 1000.0));
+                : Math.max(0.0, Math.min(1.0, com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / 1000.0));
         double bonus = member ? MEMBER_BONUS : other != null ? ALLIANCE_BONUS : 0.0;
         return new Parts(record, gates, strength, money, bonus, other);
     }

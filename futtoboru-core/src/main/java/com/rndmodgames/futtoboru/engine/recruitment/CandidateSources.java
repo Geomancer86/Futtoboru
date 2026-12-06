@@ -35,6 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -270,13 +271,13 @@ public final class CandidateSources {
 
     /** BUG-06: the club's balance once {@code pence} is paid (it may be negative) */
     public static BigDecimal balanceAfter(Club club, int pence) {
-        BigDecimal balance = club != null && club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         return balance.subtract(Shortlists.pounds(pence));
     }
 
     private static BigDecimal facilityOf(Club club) {
         return club.getBudget() != null && club.getBudget().getFacilityLimit() != null
-                ? club.getBudget().getFacilityLimit() : BigDecimal.ZERO;
+                ? com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, club.getBudget().getFacilityLimit()) : BigDecimal.ZERO;
     }
 
     /**
@@ -399,7 +400,7 @@ public final class CandidateSources {
         }
         Newspaper paper = aiPaper(club, now, root.fork("recruit:src:ai-advert-for:" + clubKey(club) + ":"
                 + now.toLocalDate()));
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (paper == null || balance.compareTo(Shortlists.pounds(paper.costPence())) < 0) {
             return null;
         }

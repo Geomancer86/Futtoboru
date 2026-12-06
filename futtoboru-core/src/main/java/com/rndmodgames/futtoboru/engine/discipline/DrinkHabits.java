@@ -329,7 +329,7 @@ public final class DrinkHabits {
         boolean eleven = Treatments.oneOfTheEleven(club, p);
         boolean strict = RuleBook.STRICT.equals(RuleBook.scaleOf(club));
         boolean heavy = of(p) >= r.get("heavy-habit");
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         BigDecimal fee = Shortlists.pounds(r.get("retreat-pence").intValue());
         if (strict && !eleven && heavy && MidSeasonRelease.whyNot(club, p) == null) {
             return DisciplineCases.Answer.RELEASE;

@@ -84,7 +84,7 @@ public final class SaveCodec {
      * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
      * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04;
      * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
-     * engine still reckons in pounds ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
+     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
      */
     public static final int SAVE_VERSION = 9;
 
@@ -201,8 +201,8 @@ public final class SaveCodec {
         }
         json.writeObjectEnd();
         JsonValue tree = new JsonReader().parse(out.toString());
-        // ECO-05: each club's books in its own money (an Argentine club's in pesos); the engine keeps pounds
-        com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(tree, data);
+        // ECO-06: the books are in each club's money in memory too; only contract terms (pounds until ECO-11) convert
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.contractsToBooks(tree, data);
         return tree.prettyPrint(OutputType.json, 100);
     }
 
@@ -501,8 +501,8 @@ public final class SaveCodec {
             // START-89: the database is built for the season the game started in (1888-89 when the save says none)
             DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
-            // ECO-05: the books come back from each club's money to the engine's pounds
-            com.rndmodgames.futtoboru.engine.finances.BookMoney.toEngine(root,
+            // ECO-06: the books stay in each club's money; contract terms come back to the engine's pounds
+            com.rndmodgames.futtoboru.engine.finances.BookMoney.contractsToEngine(root,
                     DatabaseLoader.getInstance().getGameData());
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {

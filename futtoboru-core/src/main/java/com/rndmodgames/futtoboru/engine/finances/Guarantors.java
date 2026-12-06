@@ -41,7 +41,7 @@ public final class Guarantors {
         return !day.isBefore(ContractCalendar.retainedListOpens(season));
     }
 
-    /** @return what the guarantors pay in for the club now: their generosity's worth, at most its debt (pounds) */
+    /** @return what the guarantors pay in for the club now: their generosity's worth, at most its debt (book money) */
     public static BigDecimal amount(Club club, String standing) {
         BigDecimal debt = BudgetManager.debt(club);
         ClubCommittee committee = club != null ? club.getCommittee() : null;
@@ -55,7 +55,9 @@ public final class Guarantors {
                 generosity += m.getGenerosity();
             }
         }
-        BigDecimal offered = each.multiply(BigDecimal.valueOf(generosity)).setScale(2, RoundingMode.HALF_UP);
+        // ECO-06: their pounds in the club's book money, as its debt is
+        BigDecimal offered = BookMoney.toBooks(club,
+                each.multiply(BigDecimal.valueOf(generosity)).setScale(2, RoundingMode.HALF_UP));
         return offered.min(debt);
     }
 

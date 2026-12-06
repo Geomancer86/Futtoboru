@@ -181,6 +181,8 @@ public class ExpenseCalculator {
         
         // Calculate total
         expenses.setTotalExpenses(expenses.calculateTotal());
+        // ECO-06: worked out in engine pounds, booked in the club's own money (an Argentine club's in pesos m$n)
+        BookMoney.weekToBooks(club, expenses);
         
         return expenses;
     }

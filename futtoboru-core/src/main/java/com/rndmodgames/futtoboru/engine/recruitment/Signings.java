@@ -375,7 +375,7 @@ public final class Signings {
                 String body = vote.shortOfMoney()
                         ? LanguageModLoader.format(vote.approved() ? "signing_vote_money_yes_body" : "signing_vote_money_no_body",
                                 CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
-                                Money.format(club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
+                                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
                                 vote.yes(), vote.no(), Money.format(needed(club, weekly)))
                         : LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
                                 CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
@@ -903,7 +903,7 @@ public final class Signings {
      * spend on strengthening (fares, papers, a man it does not need), so more signings never put it in debt.
      */
     static boolean inCredit(Club club) {
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         return balance.signum() > 0 && balance.compareTo(
                 ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS))) > 0;
     }
@@ -945,7 +945,7 @@ public final class Signings {
         if (club == null || weekly == null || weekly.signum() <= 0) {
             return 0;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         BigDecimal needed = needed(club, weekly);
         if (balance.compareTo(needed) >= 0 || needed.signum() <= 0) {
             return 0;

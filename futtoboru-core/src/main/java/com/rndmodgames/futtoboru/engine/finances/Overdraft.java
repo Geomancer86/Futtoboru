@@ -76,9 +76,12 @@ public final class Overdraft {
                 : each.multiply(BigDecimal.valueOf(generosity)).setScale(2, RoundingMode.HALF_UP);
     }
 
-    /** @return how far the bank lets the club overdraw: its owned ground's share plus its guarantors' names */
+    /**
+     * @return how far the bank lets the club overdraw: its owned ground's share plus its guarantors' names, in the
+     *         club's book money (ECO-06; the parts are engine pounds)
+     */
     public static BigDecimal limit(Club club, String standing, Map<String, BigDecimal> rules) {
-        return groundSecurity(club, rules).add(guarantee(club, standing, rules));
+        return BookMoney.toBooks(club, groundSecurity(club, rules).add(guarantee(club, standing, rules)));
     }
 
     /** @return true when {@code debt} has reached the near share of {@code limit} but not passed the limit */

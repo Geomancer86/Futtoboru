@@ -165,7 +165,7 @@ public final class TransferFees {
 
     /** @return true when the rival can pay {@code feePence} on top of the season's wage S-02 asks for */
     public static boolean affords(Club rival, int weeklyPence, int feePence) {
-        BigDecimal balance = rival.getClubBalance() != null ? rival.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(rival);
         return balance.subtract(Shortlists.pounds(feePence))
                 .compareTo(Signings.needed(rival, Shortlists.pounds(weeklyPence))) >= 0;
     }

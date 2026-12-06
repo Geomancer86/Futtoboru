@@ -47,13 +47,13 @@ public final class Adaptations {
         Set<Long> seen = new HashSet<>();
         int below = 0;
         int n = 0;
-        double mine = club.getClubBalance() == null ? 0 : club.getClubBalance().doubleValue();
+        double mine = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue();
         for (Club c : game.getAllClubs()) {
             if (c == null || c.getId() == null || !seen.add(c.getId())) {
                 continue;
             }
             n++;
-            double b = c.getClubBalance() == null ? 0 : c.getClubBalance().doubleValue();
+            double b = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(c).doubleValue();
             if (b < mine) {
                 below++;
             }

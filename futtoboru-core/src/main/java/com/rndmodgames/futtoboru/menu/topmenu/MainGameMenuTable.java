@@ -422,7 +422,7 @@ public class MainGameMenuTable extends VisTable {
         }
         java.math.BigDecimal balance = club.getClubBalance();
         balanceLabel.setText(LanguageModLoader.format("topbar_balance",
-                com.rndmodgames.futtoboru.engine.finances.Money.format(balance)));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, balance))); // ECO-06: the books, in the club's own money
         balanceLabel.setColor(UiTheme.color(balance != null && balance.signum() < 0 ? "state.negative" : "text.primary"));
         com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture next =
                 com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextFixture(save, club, save.getGameDate());

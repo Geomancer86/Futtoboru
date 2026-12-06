@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -142,7 +143,7 @@ public final class GroundWorks {
         if (ground.getCapacity() + w.places() > capacityCap(club)) { // D60 P6: the club's stature scales the cap
             return "motion_ground_full";
         }
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (balance.compareTo(Shortlists.pounds(w.costPence())) >= 0) {
             return null;
         }
@@ -166,7 +167,7 @@ public final class GroundWorks {
 
     /** @return the bundle key of why no loan can meet {@code w} (the purse is short), or null when the committee would lend */
     private static String loanWhyNot(Club club, Work w) {
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         ClubCommittee c = club.getCommittee();
         if (balance.signum() < 0) {
             return "motion_no_money"; // a club already in debt to the bank is not lent to
@@ -186,7 +187,7 @@ public final class GroundWorks {
         if (w == null || club == null) {
             return 0;
         }
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         java.math.BigDecimal short1 = Shortlists.pounds(w.costPence()).subtract(balance);
         if (short1.signum() <= 0) {
             return 0;
@@ -233,7 +234,7 @@ public final class GroundWorks {
                 sum = sum.add(i.getTicketRevenue());
             }
         }
-        return sum;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, sum); // ECO-06: the gates are books, the loan pounds
     }
 
     /** @return true when the club's last year of gates, at the repaying share, would clear {@code pence} within a year */
@@ -467,8 +468,7 @@ public final class GroundWorks {
             }
             List<String> may = new ArrayList<>();
             for (Work w : PRICES) {
-                java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance()
-                        : java.math.BigDecimal.ZERO;
+                java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
                 if (whyNot(club, w.kind(), now) != null || Motions.whyNot(game, club, w.kind(), now) != null) {
                     continue;
                 }

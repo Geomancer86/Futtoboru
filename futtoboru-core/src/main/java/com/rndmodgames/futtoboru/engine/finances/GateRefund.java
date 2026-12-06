@@ -19,7 +19,7 @@ public final class GateRefund {
     private GateRefund() {
     }
 
-    /** @return what the clubs handed back for {@code match} (zero when no ticket was sold) */
+    /** @return what the clubs handed back for {@code match} (zero when no ticket was sold), in their book money */
     public static BigDecimal refund(Match match, Club... clubs) {
         BigDecimal total = BigDecimal.ZERO;
         if (match == null || match.getId() == null) {

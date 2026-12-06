@@ -14,25 +14,33 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
- * ECO-05 (D73 Q1 A + Q3 A, docs/design/ECONOMY_1965.md §2.5): the money each club keeps its books in
- * ({@link Club#getBookCurrency()}, a {@code currencies.json} id from its country's dated money) and the save's books in
- * that money.
+ * ECO-05 + ECO-06 (D73 Q1 A + Q3 A, docs/design/ECONOMY_1965.md §2.5): the money each club keeps its books in
+ * ({@link Club#getBookCurrency()}, a {@code currencies.json} id from its country's dated money) and its books in that
+ * money, in the save and in memory alike.
  * <p>
- * A save holds a club's books (balance, season and month totals, the committee's start balance, weekly snapshots,
- * match incomes, expense weeks, contracts, budget) in its book money: an Argentine club's in pesos m$n, the engine
- * pounds times the country's {@code currencyPerPound} (11.45). The engine itself still reckons in pounds until ECO-06,
- * so the codec converts at its boundary: {@link #toBooks} when it writes, {@link #toEngine} when it reads. The player
- * sees the same figures as before (CareerCurrency shows engine pounds at the same rate). A £ club's books are never
- * touched, so an English save is byte for byte what it was plus its {@code bookCurrency}.
+ * A club's ledger (balance, season and month totals, the committee's start balance, weekly snapshots, match incomes,
+ * expense weeks, budget) is in its book money: an Argentine club's in pesos m$n. Engine data and every figure that is
+ * not on a ledger (rules, admission prices, a match's revenue, quotes, offers and contract terms) stay in engine pounds,
+ * the pivot; a pound figure becomes book money where it reaches a club's ledger ({@link #toBooks(Club, BigDecimal)},
+ * at the country's {@code currencyPerPound}, to the centavo) and book money goes back to pounds where it meets pound
+ * figures ({@link #toPounds}). A £ club (and a club of a country with no era rate) has no rate: its books are pounds
+ * and nothing it does is touched, so an English game is byte for byte what it was.
  * <p>
- * Old saves (version 8 and older) held engine pounds: the v8 to v9 step ({@link #migrate}) tags each club with its
- * money and turns its books into that money once; a club already tagged is left alone, so the step never converts twice.
+ * Contract terms are still negotiated in pounds until wage bands come in each money (ECO-11), so the codec keeps only
+ * their conversion ({@link #contractsToBooks}, {@link #contractsToEngine}); every other book field is saved as it is.
+ * <p>
+ * A new club's books start in pounds (its starting balance from the data): {@link #assign} tags it with its money and
+ * turns them into it once ({@link #open}). Old saves (version 8 and older) held engine pounds: the v8 to v9 step
+ * ({@link #migrate}) tags each club with its money and turns its books into that money once; a club already tagged is
+ * left alone, so neither step ever converts twice.
  */
 public final class BookMoney {
 
     /** a club's own money fields (top level of its save object) */
     static final Set<String> CLUB_FIELDS = Set.of("clubBalance", "seasonIncome", "seasonExpenditure",
             "seasonPrizeIncome", "monthIncome", "monthExpenditure");
+    /** the club's contracts: terms in engine pounds in memory, in its book money in the save (until ECO-11) */
+    static final String CONTRACTS = "playerContracts";
     /** the money fields of each object in a club's book lists, by list */
     static final Map<String, Set<String>> LIST_FIELDS = Map.of(
             "financialHistory", Set.of("balance", "income", "expenditure", "matchDayIncome", "ticketSales",
@@ -43,7 +51,7 @@ public final class BookMoney {
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
                     "subscriptions", "otherIncome", "stadiumValue"),
             // relegationWageDrop and sellOnFeePercentage are percentages, not money
-            "playerContracts", Set.of("weeklyWage", "signingBonus", "loyaltyBonus", "agentFee", "appearanceFee",
+            CONTRACTS, Set.of("weeklyWage", "signingBonus", "loyaltyBonus", "agentFee", "appearanceFee",
                     "unusedSubstituteFee", "goalBonus", "assistBonus", "cleanSheetBonus", "manOfTheMatchBonus",
                     "leagueWinBonus", "leagueRunnerUpBonus", "cupWinBonus", "cupRunnerUpBonus", "promotionBonus",
                     "top3FinishBonus", "topHalfFinishBonus", "avoidRelegationBonus", "topGoalscorerBonus",
@@ -80,7 +88,8 @@ public final class BookMoney {
     }
 
     /**
-     * Gives every club without a book money its country's money on {@code day} (the player's and the AI's, D31).
+     * Gives every club without a book money its country's money on {@code day} (the player's and the AI's, D31) and
+     * turns its books, pounds until then, into that money ({@link #open}).
      *
      * @return how many clubs got one
      */
@@ -91,6 +100,7 @@ public final class BookMoney {
         for (Club c : clubs) {
             if (c != null && c.getBookCurrency() == null) {
                 c.setBookCurrency(resolve(c.getCountry() == null ? null : c.getCountry().getDataId(), on, table));
+                open(c); // ECO-06: its pound books become its money once
                 n++;
             }
         }
@@ -108,6 +118,142 @@ public final class BookMoney {
         DataRecord country = data.get(GameData.COUNTRY, countryId);
         BigDecimal rate = country == null ? null : country.decimal("currencyPerPound");
         return rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0 ? null : rate;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the ledger
+
+    /**
+     * @return the club's book money units per engine pound: null (its books are pounds) for a £ club, a club not yet
+     *         given a money ({@link #assign}) or one whose country has no era rate ({@code currencyPerPound})
+     */
+    public static BigDecimal rate(Club club) {
+        if (club == null || club.getBookCurrency() == null || Amount.GBP.equals(club.getBookCurrency())
+                || club.getCountry() == null || club.getCountry().getCurrency() == null) {
+            return null;
+        }
+        BigDecimal rate = club.getCountry().getCurrency().perPound();
+        return rate == null || rate.signum() <= 0 || rate.compareTo(BigDecimal.ONE) == 0 ? null : rate;
+    }
+
+    /** @return the money the club's ledger figures are in: its book money when it has a rate, else pounds */
+    public static String ledgerMoney(Club club) {
+        return rate(club) == null ? Amount.GBP : club.getBookCurrency();
+    }
+
+    /**
+     * @return {@code pounds} (an engine figure) in the club's book money, to the centavo, half up (D73 Q1 A: minor
+     *         units at entry); the very same object for a club without a rate (a £ club's books are untouched)
+     */
+    public static BigDecimal toBooks(Club club, BigDecimal pounds) {
+        BigDecimal rate = rate(club);
+        if (rate == null || pounds == null) {
+            return pounds;
+        }
+        return pounds.multiply(rate).setScale(2, RoundingMode.HALF_UP);
+    }
+
+    /**
+     * @return {@code books} (a figure of the club's ledger) in engine pounds, to compare with or feed pound figures;
+     *         the very same object for a club without a rate
+     */
+    public static BigDecimal toPounds(Club club, BigDecimal books) {
+        BigDecimal rate = rate(club);
+        if (rate == null || books == null) {
+            return books;
+        }
+        return scale(books, rate, false);
+    }
+
+    /** @return the club's balance in engine pounds (zero without one), for rules and prices reckoned in pounds */
+    public static BigDecimal balancePounds(Club club) {
+        BigDecimal balance = club != null ? club.getClubBalance() : null;
+        return balance == null ? BigDecimal.ZERO : toPounds(club, balance);
+    }
+
+    /** @return a figure of the club's ledger as an {@link Amount} in its {@linkplain #ledgerMoney ledger money} */
+    public static Amount amount(Club club, BigDecimal books) {
+        return Amount.of(books, ledgerMoney(club));
+    }
+
+    /**
+     * @return a figure of the club's ledger as money text, read directly in its own money ("$1,250.50 m$n", no
+     *         conversion); a £ club's figure exactly as {@link Money#format(BigDecimal)} writes it in a £ career
+     */
+    public static String text(Club club, BigDecimal books) {
+        String money = ledgerMoney(club);
+        if (Amount.GBP.equals(money) && CareerCurrency.active() == null) {
+            return Money.format(books);
+        }
+        return Money.format(Amount.of(books, money));
+    }
+
+    /** @return a figure of the career club's ledger as money text ({@link #text}), for the desk's screens and letters */
+    public static String careerText(BigDecimal books) {
+        return text(CareerCurrency.careerClub(), books);
+    }
+
+    /**
+     * Turns a week's expenses, worked out in engine pounds, into the club's book money, each line to the centavo and
+     * the total their sum (nothing for a £ club).
+     */
+    public static void weekToBooks(Club club, com.rndmodgames.futtoboru.data.ClubExpenses week) {
+        BigDecimal rate = rate(club);
+        if (rate != null && week != null) {
+            scaleObject(week, LIST_FIELDS.get("expensesHistory"), rate, true);
+            week.calculateTotal();
+        }
+    }
+
+    /**
+     * Turns a club's books, kept in pounds until it has a money, into its book money once: the in-memory twin of the
+     * save's v8 step (every field the save holds in book money but the contracts, which stay pounds until ECO-11).
+     */
+    static void open(Club club) {
+        BigDecimal rate = rate(club);
+        if (rate == null) {
+            return;
+        }
+        scaleObject(club, CLUB_FIELDS, rate, false);
+        if (club.getCommittee() != null) {
+            scaleObject(club.getCommittee(), OBJECT_FIELDS.get("committee"), rate, false);
+        }
+        if (club.getBudget() != null) {
+            scaleObject(club.getBudget(), OBJECT_FIELDS.get("budget"), rate, false);
+        }
+        for (Object o : club.getFinancialHistory()) {
+            scaleObject(o, LIST_FIELDS.get("financialHistory"), rate, false);
+        }
+        for (Object o : club.getMatchIncomes()) {
+            scaleObject(o, LIST_FIELDS.get("matchIncomes"), rate, false);
+        }
+        for (Object o : club.getExpensesHistory()) {
+            scaleObject(o, LIST_FIELDS.get("expensesHistory"), rate, false);
+        }
+    }
+
+    /** multiplies each named BigDecimal field of {@code o} (and its superclasses) by {@code rate}: exactly, or to the centavo */
+    private static void scaleObject(Object o, Set<String> fields, BigDecimal rate, boolean centavos) {
+        if (o == null) {
+            return;
+        }
+        for (Class<?> k = o.getClass(); k != null && k != Object.class; k = k.getSuperclass()) {
+            for (java.lang.reflect.Field f : k.getDeclaredFields()) {
+                if (f.getType() != BigDecimal.class || !fields.contains(f.getName())
+                        || java.lang.reflect.Modifier.isStatic(f.getModifiers())) {
+                    continue;
+                }
+                try {
+                    f.setAccessible(true);
+                    BigDecimal v = (BigDecimal) f.get(o);
+                    if (v != null) {
+                        BigDecimal scaled = v.multiply(rate);
+                        f.set(o, centavos ? scaled.setScale(2, RoundingMode.HALF_UP) : scaled);
+                    }
+                } catch (IllegalAccessException | RuntimeException e) {
+                    throw new IllegalStateException("cannot convert " + k.getSimpleName() + "." + f.getName(), e);
+                }
+            }
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ the save
@@ -134,20 +280,30 @@ public final class BookMoney {
         return root;
     }
 
-    /** Writing: the engine pounds of each club's books in the tree become its book money. */
-    public static void toBooks(JsonValue root, GameData data) {
-        convert(root, data, true);
+    /** Writing: each club's contract terms (engine pounds in memory, ECO-11 moves them) become its book money. */
+    public static void contractsToBooks(JsonValue root, GameData data) {
+        convertContracts(root, data, true);
     }
 
-    /** Reading: each club's books in the tree, in its book money, become engine pounds. */
-    public static void toEngine(JsonValue root, GameData data) {
-        convert(root, data, false);
+    /** Reading: each club's contract terms in the tree, in its book money, become engine pounds. */
+    public static void contractsToEngine(JsonValue root, GameData data) {
+        convertContracts(root, data, false);
     }
 
-    private static void convert(JsonValue root, GameData data, boolean toBooks) {
+    private static void convertContracts(JsonValue root, GameData data, boolean toBooks) {
+        Set<String> fields = LIST_FIELDS.get(CONTRACTS);
         for (JsonValue c = list(root, "clubs"); c != null; c = c.next) {
-            if (c.isObject()) {
-                scaleClub(c, perPound(string(c, "country"), string(c, "bookCurrency"), data), toBooks);
+            if (!c.isObject()) {
+                continue;
+            }
+            BigDecimal rate = perPound(string(c, "country"), string(c, "bookCurrency"), data);
+            if (rate == null) {
+                continue;
+            }
+            for (JsonValue o = list(c, CONTRACTS); o != null; o = o.next) {
+                if (o.isObject()) {
+                    scaleFields(o, fields, rate, toBooks);
+                }
             }
         }
     }

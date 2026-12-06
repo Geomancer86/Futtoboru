@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -349,7 +350,7 @@ public final class ClubStature {
     }
 
     private static BigDecimal balance(Club club) {
-        return club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club) /* ECO-06: weighed against pounds */;
     }
 
     private static double clampStep(double v, double step) {

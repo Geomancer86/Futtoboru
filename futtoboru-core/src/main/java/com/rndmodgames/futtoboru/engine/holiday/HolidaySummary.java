@@ -202,7 +202,7 @@ public final class HolidaySummary {
                 BigDecimal change = b.subtract(balance);
                 String key = change.signum() > 0 ? "holiday_summary_balance_up"
                         : change.signum() < 0 ? "holiday_summary_balance_down" : "holiday_summary_balance_same";
-                out.add(LanguageModLoader.format(key, Money.format(change.abs()), Money.format(b)));
+                out.add(LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.finances.BookMoney.text(c, change.abs()), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(c, b)));
             }
         }
         return out;

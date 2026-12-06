@@ -16,9 +16,11 @@ import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * ARG-PLAY-4 (D71 Q3): the money of the career's country. The engine keeps every sum in pounds; a career at a club of
- * a country with its own money ({@code countries.json} {@code currencyCode}, {@link Currency}) shows them in that money
- * at the fixed era rate: "$1,250.50 m$n" in English, "$ 1.250,50 m$n" in Spanish. A £ career (England, Scotland) has
+ * ARG-PLAY-4 (D71 Q3): the money of the career's country. Engine figures (prices, quotes, offers, contract terms) are
+ * pounds; a career at a club of a country with its own money ({@code countries.json} {@code currencyCode},
+ * {@link Currency}) shows them in that money at the fixed era rate: "$1,250.50 m$n" in English, "$ 1.250,50 m$n" in
+ * Spanish. A club's books are already in its own money (ECO-06) and read directly ({@link BookMoney#text}), with no
+ * rate applied. A £ career (England, Scotland) has
  * no currency and keeps the £sd text byte for byte ({@link GameFormat#money}). Display only: no amount changes.
  * <p>
  * The {@linkplain #poundLine £ comparison line} gives a sum in sterling at the dated era rate: the peso amount over
@@ -42,6 +44,11 @@ public final class CareerCurrency {
     public static Country country() {
         Club club = club();
         return club == null ? null : club.getCountry();
+    }
+
+    /** ECO-06: the career's club (also while the committee runs it), whose books the desk shows; or null */
+    public static Club careerClub() {
+        return club();
     }
 
     /** @return the career's club (also while the committee runs it), or null */

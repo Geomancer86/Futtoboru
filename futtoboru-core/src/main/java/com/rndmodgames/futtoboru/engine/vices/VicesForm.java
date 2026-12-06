@@ -163,10 +163,11 @@ public final class VicesForm {
     }
 
     /** Books the doctor's bill once (administrative expenses of a tagged one-off), off the balance. */
-    static void book(Club club, BigDecimal cost, LocalDateTime now) {
-        if (club == null || cost == null || cost.signum() <= 0) {
+    static void book(Club club, BigDecimal pounds, LocalDateTime now) {
+        if (club == null || pounds == null || pounds.signum() <= 0) {
             return;
         }
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds); // ECO-06: in the club's own money
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setAdministrativeExpenses(cost);
         e.setTag(TAG_MEDICAL);
