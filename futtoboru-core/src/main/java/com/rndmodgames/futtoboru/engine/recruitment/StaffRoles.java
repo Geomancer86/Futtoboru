@@ -124,6 +124,8 @@ public final class StaffRoles {
         }
         // MGR-03b: every club latches its rung, every top post without a title takes his club's (draw-free)
         com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+        // MGR-07: a club whose rung rose writes its handover letter (the player's) or steps (an AI club's)
+        com.rndmodgames.futtoboru.engine.club.Handover.step(game);
         if (appointed > 0) {
             Log.info(Log.ENGINE_JOBS, "StaffRoles", appointed + " trainers and secretaries appointed");
         }

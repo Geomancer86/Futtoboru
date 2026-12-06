@@ -216,6 +216,11 @@ public final class InboxDelegate {
                 out.add(o);
             }
         }
+        // MGR-07: the man the club appointed at a step up the ladder answers the desks moved to him
+        Observer deskMan = com.rndmodgames.futtoboru.engine.club.Handover.deskMan(game, club);
+        if (deskMan != null && roles.contains(roleOf(deskMan))) {
+            out.add(deskMan);
+        }
         return out;
     }
 
