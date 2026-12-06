@@ -239,7 +239,9 @@ public final class ClubArrivals {
                 && joining.contains(c.getPlayer().getPerson().getDataId()));
         save.addClub(club);
         CommitteeManager.ensure(save, club, ctx.random());
-        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, db.getGameData());
+        // FIX-PACKROLL: its own stature only (ensureAll stamped every club lacking one, so an arrival moved the gates
+        // of the clubs already in the world and a later pack changed the earlier season)
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensure(save, club, db.getGameData());
         int engaged = ContractManager.engageArrivingClub(save, club, men, year, now.toLocalDate(), ctx.random());
         AiTactics.ensure(club, now, ClubIdentities.loadDefault());
         Log.info(Log.ENGINE_AUTHORITY, "ClubArrivals", club.getName() + " enters on " + now.toLocalDate() + " at "
