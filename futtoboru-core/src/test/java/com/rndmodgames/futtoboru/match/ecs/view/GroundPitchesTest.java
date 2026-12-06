@@ -49,7 +49,7 @@ class GroundPitchesTest {
     void everyGroundHasAPitchWithinTheLaws() throws IOException {
         GroundPitches pitches = GroundPitches.shared();
         Set<String> grounds = coreGrounds();
-        assertEquals(54, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890)
+        assertEquals(73, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890) + 19 league-less Scottish (PACK-89)
         int placeholder = 0;
         int sloped = 0;
         for (String id : grounds) {

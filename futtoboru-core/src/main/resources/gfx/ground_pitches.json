@@ -543,6 +543,177 @@
       "placeholder": true,
       "source": "placeholder (D30)",
       "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "bank-park": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "hibernian-ground": {
+      "lengthYd": 110,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "rugby-park-1877": {
+      "lengthYd": 110,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "mossend-park": {
+      "lengthYd": 105,
+      "widthYd": 65,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "hampden-park-1884": {
+      "lengthYd": 115,
+      "widthYd": 72,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "partick-thistle-ground": {
+      "lengthYd": 106,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "merchiston-park": {
+      "lengthYd": 106,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "kilbirnie-ground": {
+      "lengthYd": 104,
+      "widthYd": 64,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "links-park-1887": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "hurlford-ground": {
+      "lengthYd": 104,
+      "widthYd": 64,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "greenock-morton-ground": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "motherwell-ground": {
+      "lengthYd": 106,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "raith-rovers-ground": {
+      "lengthYd": 106,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "somerset-park": {
+      "lengthYd": 110,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "alloa-athletic-ground": {
+      "lengthYd": 104,
+      "widthYd": 64,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "langlands-park": {
+      "lengthYd": 106,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "raploch-park": {
+      "lengthYd": 104,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "well-village-cricket-field": {
+      "lengthYd": 110,
+      "widthYd": 72,
+      "surface": "cricket",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "thistle-park-paisley": {
+      "lengthYd": 108,
+      "widthYd": 70,
+      "surface": "cricket",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
     }
   }
 }

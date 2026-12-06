@@ -26,7 +26,7 @@ class GroundStandsAllTest {
     void everyGroundHasADescriptorWhoseSharesAddUpToOne() throws IOException {
         GroundStands stands = GroundStands.load();
         Set<String> grounds = coreGrounds();
-        assertEquals(54, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890)
+        assertEquals(73, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890) + 19 league-less Scottish (PACK-89)
         int placeholder = 0;
         for (String id : grounds) {
             GroundStands.Layout l = stands.layout(id);
@@ -51,7 +51,7 @@ class GroundStandsAllTest {
         for (String id : coreGrounds()) {
             GroundLocations.Place p = places.place(id);
             assertNotNull(p, id + " has no place");
-            assertTrue(p.lat() > 50 && p.lat() < 56 && p.lon() > -7 && p.lon() < 2, id + " " + p);
+            assertTrue(p.lat() > 50 && p.lat() < 59 && p.lon() > -7 && p.lon() < 2, id + " " + p);
         }
         assertEquals(Double.NaN, places.latitude("nowhere"));
         assertThrows(IllegalArgumentException.class,

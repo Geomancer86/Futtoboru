@@ -119,7 +119,7 @@ class CastShadowTest {
             for (JsonValue c = clubs.child; c != null; c = c.next) {
                 String id = c.getString("id");
                 double lat = GroundPlaces.latitude(id);
-                assertTrue(lat > 50 && lat < 56, id + " latitude " + lat);
+                assertTrue(lat > 50 && lat < 59, id + " latitude " + lat);
                 assertTrue(GroundPlaces.longitude(id) > -7 && GroundPlaces.longitude(id) < 2, id);
             }
         }
