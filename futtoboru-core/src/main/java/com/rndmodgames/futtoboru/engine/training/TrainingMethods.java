@@ -373,7 +373,7 @@ public final class TrainingMethods {
         int year = today.getYear();
         int cost = weekCostPence(club, year);
         if (cost > 0) {
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             if (balance.compareTo(Shortlists.pounds(cost)) < 0) {
                 t.getRegime().clear();
                 t.setRegimeLapsed(true);
@@ -516,7 +516,7 @@ public final class TrainingMethods {
 
     /** TR-6a: the advice for the purse and the kinds a profile spends on (null: the plain advice). */
     public static Map<String, String> adviceFor(SaveGame game, Club club, int year, String profile) {
-        double balance = club.getClubBalance() != null ? club.getClubBalance().doubleValue() : 0;
+        double balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue();
         // FIX-AIDEBT3: a pound is 240 pence (it was reckoned at 100, a purse of 0.42 % of the balance)
         return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * aiPurseShare()
                 * TrainingProfiles.purseTimes(profile))), TrainingProfiles.skipKinds(profile), profile);

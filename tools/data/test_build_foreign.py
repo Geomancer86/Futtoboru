@@ -28,3 +28,57 @@ def test_one_season_goalless_and_undated_rows_drop_playoffs_and_tables_stay(tmp_
     assert [l for l in lines if not l.startswith("#")] == [
         "n,a,Alpha", "n,b,Beta", "m,1900,1900-05-06,a,b,2,1", "p,1900,1900-09-01,a,b,0,0",
         "t,1900,1,a,1,1,0,0,2,1,2", "t,1900,2,b,1,0,0,1,1,2,0"]
+
+
+# W65-07: every manifest entry, first-wins per year across bodies, positions-only tables and undated rows left out
+
+
+def test_every_committed_league_csv_equals_the_builders_output():
+    for e in bf.manifest():
+        committed = (bf.RESOURCES / e["resource"]).read_text(encoding="utf-8").replace("\r\n", "\n")
+        text = bf.build_league(e)
+        assert committed == text, f"{e['resource']}: run python tools/data/build_foreign.py"
+        assert bf.first_year(text) == e["firstYear"], e["id"]
+
+
+def test_the_manifest_has_the_w65_07_leagues_at_scores():
+    ids = {e["id"]: e for e in bf.manifest()}
+    assert list(ids)[0] == bf.ARGENTINA
+    for i in ("uruguayan-primera-division", "paraguayan-primera-division", "peruvian-primera-division",
+              "chilean-primera-division", "guayaquil-amateur-championship",
+              "liga-mexicana-de-football-amateur-association", "la-paz-football-association-championship",
+              "venezuelan-primera-division", "colombian-primera-division", "campeonato-paulista", "campeonato-carioca"):
+        assert ids[i]["detail"] == "scores", i
+        assert ids[i]["resource"] == f"foreign/{i}.csv", i
+    assert ids["liga-mexicana-de-football-amateur-association"]["calendar"] == "AM"
+
+
+RES = "date,home_id,away_id,home_goals,away_goals,attendance,source\n"
+TAB = "season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source\n"
+
+
+def _write(path, text):
+    path.write_text(text, encoding="utf-8")
+
+
+def test_first_body_wins_a_year_am_seasons_key_by_start_year(tmp_path):
+    _write(tmp_path / "results_1910-11_x.csv", RES + "1910-10-09,a,b,1,0,,S\n1910-10-16,b,a,,,,S\n")
+    _write(tmp_path / "league_table_1911-12_x.csv", TAB + "1911-12,1,a,1,1,0,0,1,0,2,,S\n")
+    _write(tmp_path / "results_1911-12_y.csv", RES + "1911-11-01,b,a,3,3,,S\n")
+    _write(tmp_path / "league_table_1912-13_y.csv", TAB + "1912-13,1,b,2,1,1,0,4,3,3,,S\n")
+    e = {"id": "lg", "country": "c", "data": ["x", "y"]}
+    lines = [l for l in bf.build_league(e, tmp_path, {"a": "A", "b": "B"}).splitlines() if not l.startswith("#")]
+    assert lines == ["n,a,A", "n,b,B", "m,1910,1910-10-09,a,b,1,0", "t,1911,1,a,1,1,0,0,1,0,2",
+                     "t,1912,1,b,2,1,1,0,4,3,3"]
+
+
+def test_positions_only_tables_unpositioned_rows_and_undated_matches_are_left_out(tmp_path):
+    _write(tmp_path / "league_table_1930_x.csv", TAB + "1930,1,a,,,,,,,,champion,S\n1930,2,b,,,,,,,,,S\n")
+    _write(tmp_path / "results_1930_x.csv", RES + ",a,b,2,1,,S;no date\n")
+    _write(tmp_path / "league_table_1931_x.csv", TAB + "1931,1,a,2,2,0,0,5,1,4,,S\n1931,,b,1,0,0,1,0,3,0,disq,S\n"
+                                               "1931,2,c,1,0,0,1,1,2,0,,S\n")
+    e = {"id": "lg", "country": "c", "data": ["x"]}
+    text = bf.build_league(e, tmp_path, {"a": "A", "b": "B", "c": "C"})
+    assert [l for l in text.splitlines() if not l.startswith("#")] == [
+        "n,a,A", "n,c,C", "t,1931,1,a,2,2,0,0,5,1,4", "t,1931,2,c,1,0,0,1,1,2,0"]
+    assert bf.first_year(text) == 1931

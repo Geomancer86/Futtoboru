@@ -87,9 +87,10 @@ class EraRulesTests extends BaseTest {
         assertFalse(EraRules.goalNets(LocalDate.of(1891, 8, 31)));
         assertTrue(EraRules.goalNets(LocalDate.of(1891, 9, 1)));
         assertFalse(EraRules.goalNets(null), "no date: the 1888-89 baseline");
-        // League clubs only: a competition outside the scope keeps the baseline
+        // ER65-01b: the League and the FA Cup (the scope), not before 1891-92
         assertTrue(EraRules.at(LocalDate.of(1892, 1, 1), "football-league").getBoolean("rules.goalNets"));
-        assertFalse(EraRules.at(LocalDate.of(1892, 1, 1), "fa-cup").getBoolean("rules.goalNets"));
+        assertTrue(EraRules.at(LocalDate.of(1892, 1, 1), "fa-cup").getBoolean("rules.goalNets"));
+        assertFalse(EraRules.at(LocalDate.of(1891, 8, 31), "fa-cup").getBoolean("rules.goalNets"));
     }
 
     @Test

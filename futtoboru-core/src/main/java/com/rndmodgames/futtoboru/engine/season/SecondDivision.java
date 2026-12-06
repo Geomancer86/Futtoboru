@@ -199,8 +199,12 @@ public final class SecondDivision {
         league.setId(game.getIdAllocator().nextId());
         league.setName(name());
         league.setDataId(DATA_ID);
+        league.setPyramidId(Leagues.pyramidOfDivision(DATA_ID)); // C2-05a
         league.setLevel(level());
-        league.setRules(fl.getRules() != null ? fl.getRules() : CompetitionRules.createHistoricalRules());
+        // C2-06: its own dated `table` block, else the League's rules
+        league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(
+                com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.leagueMonthsStart(year), DATA_ID,
+                fl.getRules() != null ? fl.getRules() : CompetitionRules.createHistoricalRules()));
         league.setLeagueClubs(new ArrayList<>());
         league.setCountry(fl.getCountry());
         if (Leagues.competitionOf(game, league) == null) {

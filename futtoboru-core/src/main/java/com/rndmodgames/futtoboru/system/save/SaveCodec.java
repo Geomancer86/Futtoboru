@@ -81,9 +81,12 @@ public final class SaveCodec {
      * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED;
      * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01;
      * 7: persons have an optional {@code fameLog}, and an older career's secretary has his standing rebuilt from the
-     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02).
+     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
+     * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04;
+     * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
+     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
      */
-    public static final int SAVE_VERSION = 7;
+    public static final int SAVE_VERSION = 10;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
@@ -158,6 +161,8 @@ public final class SaveCodec {
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
         SavePruning.beforeSave(game);
+        // ECO-05: every club keeps its books in a money (the player's and the AI's, D31)
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
         Writing w = collect(game);
         Json json = w.json;
 
@@ -195,7 +200,9 @@ public final class SaveCodec {
             json.writeArrayEnd();
         }
         json.writeObjectEnd();
-        return new JsonReader().parse(out.toString()).prettyPrint(OutputType.json, 100);
+        JsonValue tree = new JsonReader().parse(out.toString());
+        // ECO-06 + ECO-11: the books and the contract terms are in each club's money in memory and in the save alike
+        return tree.prettyPrint(OutputType.json, 100);
     }
 
     /** Pass 1 of {@link #encode}: every game object reachable from the game, found by writing to nowhere. */
@@ -493,6 +500,7 @@ public final class SaveCodec {
             // START-89: the database is built for the season the game started in (1888-89 when the save says none)
             DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
+            // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
                 // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the
@@ -522,16 +530,25 @@ public final class SaveCodec {
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
+                // C2-05a: a league saved before League.pyramidId gets the pyramid its data id says (additive)
+                com.rndmodgames.futtoboru.engine.season.Leagues.fillPyramids(loaded);
                 // R-04 (SAVE-FIX-062): only a save from before live perception tracking is counted from its played
                 // matches on load; a current save already tracks knowledge, so counting it here would flip
                 // knowledgeCounted and make the next save differ (the load must be idempotent)
                 if (parsed.fileVersion < KNOWLEDGE_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
                 }
+                // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
+                com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
                 }
+                // FIX-ECORATE: the pound rate is read on the loaded game's day
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
+                        loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
+                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
                 // (a save the day loop kept up to date has none: the load stays idempotent)
                 if (loaded.getSeed() != null && loaded.getGameDate() != null) {

@@ -497,8 +497,9 @@ public final class SeasonTickets {
             return BigDecimal.ZERO;
         }
         ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
-        return ClubEconomy.pounds((double) holders * GatePrice.matchPence(home, economy, match))
-                .setScale(2, java.math.RoundingMode.HALF_UP);
+        // FIX-ECORATE: the holder's admission is the gate's price (ECO-12's table from 1946)
+        return GatePrice.tablePounds(home, economy, match, match.getMatchDateTime().toLocalDate())
+                .multiply(BigDecimal.valueOf(holders)).setScale(2, java.math.RoundingMode.HALF_UP);
     }
 
     /** The holders of the club's season tickets for the season of {@code day}, or 0. */
@@ -568,9 +569,11 @@ public final class SeasonTickets {
         if (paid.signum() <= 0) {
             return BigDecimal.ZERO;
         }
-        club.setClubBalance(club.getClubBalance().subtract(paid));
-        club.setSeasonExpenditure(club.getSeasonExpenditure().add(paid));
-        club.setMonthExpenditure(club.getMonthExpenditure().add(paid));
+        // ECO-06: the pounds handed back, booked in the club's own money
+        BigDecimal booked = BookMoney.toBooks(club, paid);
+        club.setClubBalance(club.getClubBalance().subtract(booked));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(booked));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(booked));
         if (messages != null && game != null && club == game.getCurrentClub()) {
             com.rndmodgames.futtoboru.data.Message m = new com.rndmodgames.futtoboru.data.Message();
             m.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.SYSTEM);

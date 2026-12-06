@@ -71,7 +71,7 @@ class DetailPresetsTests {
         assertTrue(england.playable());
         DetailPresets.Country scotland = tiers.country("scotland", 1);
         assertEquals(Detail.FULL, scotland.detail());
-        assertFalse(scotland.playable());
+        assertTrue(scotland.playable(), "FIX-LDSTART: playable, as before LD-05");
         DetailPresets.Country argentina = tiers.country("argentina", 2);
         assertEquals(Detail.SCORES, argentina.detail());
         assertFalse(argentina.playable());

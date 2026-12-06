@@ -127,6 +127,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return era;
     }
 
+    /**
+     * ER65-01b: the shipped era on {@code date} for {@code competition}'s country and family (the scoped read): a
+     * friendly (null competition) is not filtered, an Italy-only or League-only event stays out of other matches.
+     */
+    static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
+            String competition) {
+        String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
+        return era().scoped(date, scope[0], competition, scope[1]);
+    }
+
     /** Season (starting year) of a kick-off: seasons start in July. */
     static int seasonStartYear(java.time.LocalDateTime kickOff) {
         return SeasonWindow.yearOf(kickOff, java.time.Month.JULY); // ARG-PLAY-2
@@ -154,9 +164,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
         // ER65-01: the Laws, ball and kit for the fixture's country and competition (scoped read)
-        String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(fixture.competition());
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().scoped(date, scope[0],
-                fixture.competition(), scope[1]);
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition());
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
@@ -384,7 +392,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
             date = java.time.LocalDate.of(1888, 7, 1);
         }
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(era().at(date), p.lengthYd(), p.widthYd());
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition()), p.lengthYd(),
+                p.widthYd());
     }
 
     /**

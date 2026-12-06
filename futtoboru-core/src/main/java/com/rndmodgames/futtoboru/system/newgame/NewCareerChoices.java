@@ -109,6 +109,37 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** LD-02: the league-detail preset id (Historical world by default; LD-06 adds the dial) */
+    private String leagueDetail = DetailPresets.TIERS;
+
+    /** LD-02: the per-level hand changes over the preset (none by default) */
+    private final java.util.Map<String, Detail> leagueDetailOverrides = new java.util.TreeMap<>();
+
+    public String leagueDetail() {
+        return leagueDetail;
+    }
+
+    public NewCareerChoices leagueDetail(String presetId) {
+        this.leagueDetail = presetId == null || presetId.isBlank() ? DetailPresets.TIERS : presetId;
+        return this;
+    }
+
+    public java.util.Map<String, Detail> leagueDetailOverrides() {
+        return leagueDetailOverrides;
+    }
+
+    /** LD-06: the playable dial set by hand, per override key (only where it differs from what the level gets) */
+    private final java.util.Map<String, Boolean> leagueDetailPlayable = new java.util.TreeMap<>();
+
+    public java.util.Map<String, Boolean> leagueDetailPlayable() {
+        return leagueDetailPlayable;
+    }
+
+    /** LD-02: true when the league detail differs from the default world (the summary badges it) */
+    public boolean leagueDetailNonDefault() {
+        return WorldOptions.nonDefaultLeagueDetail(leagueDetail, leagueDetailOverrides);
+    }
+
     /** DIFF-01: the difficulty level (Normal by default; inert until DIFF-02) */
     private Difficulty difficulty = Difficulty.DEFAULT;
 

@@ -252,7 +252,7 @@ public final class Treatments {
             return new Advice(Option.REST, "treat_why_not_eleven");
         }
         if (left >= tuned("doctor-min-days", DOCTOR_MIN_DAYS)) {
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             BigDecimal fee = effect(t, Option.DOCTOR).cost();
             return balance.compareTo(fee.multiply(BigDecimal.valueOf(tuned("afford-times", AFFORD_TIMES)))) >= 0
                     ? new Advice(Option.DOCTOR, "treat_why_doctor_eleven")
@@ -418,10 +418,11 @@ public final class Treatments {
     }
 
     /** Books the fee once: off the balance, into the season's and month's expenditure, a one-off record (other). */
-    static void book(Club club, BigDecimal cost, LocalDateTime now) {
-        if (club == null || cost == null || cost.signum() <= 0) {
+    static void book(Club club, BigDecimal pounds, LocalDateTime now) {
+        if (club == null || pounds == null || pounds.signum() <= 0) {
             return;
         }
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds); // ECO-06: in the club's own money
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
         e.setTag(com.rndmodgames.futtoboru.engine.vices.VicesForm.TAG_MEDICAL);

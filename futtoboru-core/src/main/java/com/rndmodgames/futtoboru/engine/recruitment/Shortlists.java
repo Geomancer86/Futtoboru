@@ -238,13 +238,13 @@ public final class Shortlists {
     /**
      * Books a one-off cost (an advert, an agent's fee) once: off the balance, into the season's and month's
      * expenditure, and as a record in the club's expense history (administration: printing, postage, advertising),
-     * marked {@link #ONE_OFF}.
+     * marked {@link #ONE_OFF}. {@code pence} are engine pence; the club books them in its own money (ECO-06).
      */
     public static void book(Club club, int pence, LocalDateTime now) {
         if (club == null || pence <= 0) {
             return;
         }
-        BigDecimal cost = pounds(pence);
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds(pence));
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setAdministrativeExpenses(cost);
         e.calculateTotal();
@@ -253,6 +253,26 @@ public final class Shortlists {
         club.setClubBalance(balance.subtract(cost));
         club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
         club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
+    }
+
+    /**
+     * FIX-ECOSEASON (D31): books a one-off cost already in the club's own money (book money) once, in the category
+     * {@code as} sets (e.g. {@code ClubExpenses::setMatchdayExpenses}): off the balance, into the season's and month's
+     * expenditure, and as a {@link #ONE_OFF} record in the expense history, so every balance move has its record.
+     */
+    public static void pay(Club club, BigDecimal booked, LocalDateTime now,
+            java.util.function.BiConsumer<ClubExpenses, BigDecimal> as) {
+        if (club == null || booked == null || booked.signum() <= 0) {
+            return;
+        }
+        ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
+        as.accept(e, booked);
+        e.calculateTotal();
+        club.addExpense(e);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        club.setClubBalance(balance.subtract(booked));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(booked));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(booked));
     }
 
     /**
@@ -274,8 +294,22 @@ public final class Shortlists {
         receive(club, money, now, null);
     }
 
-    /** The same, tagged (VH-4b: {@code FINE}) so the finance screen can name it. */
-    public static void receive(Club club, BigDecimal money, LocalDateTime now, String tag) {
+    /**
+     * The same, tagged (VH-4b: {@code FINE}) so the finance screen can name it. {@code pounds} are engine pounds; the
+     * club books them in its own money (ECO-06).
+     */
+    public static void receive(Club club, BigDecimal pounds, LocalDateTime now, String tag) {
+        if (club == null || pounds == null || pounds.signum() <= 0) {
+            return;
+        }
+        receiveBooks(club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds), now, tag);
+    }
+
+    /**
+     * FIX-ECOSEASON (D31): {@link #receive} of money already in the club's own money (book money): onto the balance,
+     * into the season's and month's income, and as a {@link #ONE_OFF} record ({@code otherIncome}).
+     */
+    public static void receiveBooks(Club club, BigDecimal money, LocalDateTime now, String tag) {
         if (club == null || money == null || money.signum() <= 0) {
             return;
         }

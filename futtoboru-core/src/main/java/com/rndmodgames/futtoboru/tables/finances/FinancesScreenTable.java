@@ -51,6 +51,15 @@ public class FinancesScreenTable extends VisTable {
         return v != null ? v : BigDecimal.ZERO;
     }
 
+    /** ECO-06: the screen's sums are the club's books, read directly in its own money ("$1,250.50 m$n") */
+    private String books(BigDecimal money) {
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club(), money);
+    }
+
+    private Club club() {
+        return currentGame != null ? currentGame.getCurrentClub() : null;
+    }
+
     // keep track for easy access
     Futtoboru game;
     SaveGame currentGame;
@@ -236,7 +245,7 @@ public class FinancesScreenTable extends VisTable {
     private <T extends com.badlogic.gdx.scenes.scene2d.Actor> T hover(T label, BigDecimal money) {
         if (money != null && currentGame != null && currentGame.getGameDate() != null) {
             com.rndmodgames.futtoboru.ui.UiTooltips.tipText(label,
-                    TodayValue.hover(money, currentGame.getGameDate().getYear()));
+                    TodayValue.hover(com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club(), money), currentGame.getGameDate().getYear()));
         }
         return label;
     }
@@ -247,8 +256,8 @@ public class FinancesScreenTable extends VisTable {
      */
     private void poundLine(VisTable t, String name, BigDecimal money) {
         String line = currentGame == null || currentGame.getGameDate() == null ? null
-                : com.rndmodgames.futtoboru.engine.finances.CareerCurrency.poundLine(money,
-                        currentGame.getGameDate().toLocalDate());
+                : com.rndmodgames.futtoboru.engine.finances.CareerCurrency.referenceLine(
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.amount(club(), money), currentGame.getGameDate().toLocalDate()); // ECO-06: from the books
         if (line != null) {
             com.rndmodgames.futtoboru.ui.WrapLabel l = new com.rndmodgames.futtoboru.ui.WrapLabel(line); // short: wrap stays off (a wrapped label in a bare cell widened the column)
             l.setColor(UiTheme.color("text.secondary"));
@@ -309,7 +318,7 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         VisTable left = new VisTable();
         left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
-        VisLabel balanceLabel = hover(new WrapLabel(Money.format(balance)), balance);
+        VisLabel balanceLabel = hover(new WrapLabel(books(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
         balanceLabel.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
@@ -401,8 +410,8 @@ public class FinancesScreenTable extends VisTable {
         card.setName(MEN_EXPENSES_NAME);
         Cards.section(card, LanguageModLoader.getValue("scotplay2_expenses_heading"), 2);
         VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
-                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)), Money.format(pence(perMan)),
-                GameFormat.integer(men), Money.format(week), body != null ? body : "SFA")
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)), Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
+                GameFormat.integer(men), Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)), // ECO-06: in the club's money body != null ? body : "SFA")
                 + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
         why.setWrap(true);
         why.setColor(UiTheme.color("text.secondary"));
@@ -423,7 +432,7 @@ public class FinancesScreenTable extends VisTable {
             String key, String tipKey) {
         int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
         com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(
-                LanguageModLoader.format(key, Money.format(pence(perMan))));
+                LanguageModLoader.format(key, Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
         button.setName(name);
         button.setDisabled(policy.equals(current));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
@@ -478,7 +487,7 @@ public class FinancesScreenTable extends VisTable {
                 : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap")).row();
         if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {
-            card.add(Cards.tinted(LanguageModLoader.format("finances_forecast_rate", Money.format(f.weeklyRate())),
+            card.add(Cards.tinted(LanguageModLoader.format("finances_forecast_rate", books(f.weeklyRate())),
                     "text.secondary")).colspan(2).left().row();
         }
         if (!f.recent().isEmpty()) {
@@ -498,7 +507,7 @@ public class FinancesScreenTable extends VisTable {
     private VisTable stat(String label, BigDecimal amount) {
         VisTable t = new VisTable();
         t.add(tipped(Cards.header(bare(label)), label)).left().row();
-        VisLabel value = hover(new WrapLabel(Money.format(amount)), amount);
+        VisLabel value = hover(new WrapLabel(books(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
         value.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         value.setColor(UiTheme.color(stateToken(amount)));
@@ -531,7 +540,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** an amount: right-aligned in its column, in a colour token (null: the plain text) */
     private void amount(VisTable t, BigDecimal money, String token) {
-        amount(t, Money.format(money), token, money);
+        amount(t, books(money), token, money);
     }
 
     /** a count in a money column: right-aligned, no hover */
@@ -554,7 +563,7 @@ public class FinancesScreenTable extends VisTable {
         VisLabel l = tipped(new WrapLabel(bare(label)), label);
         l.setFontScale(UiTheme.fontScale("subheading"));
         t.add(l).left();
-        VisLabel a = hover(new WrapLabel(Money.format(amount)), amount);
+        VisLabel a = hover(new WrapLabel(books(amount)), amount);
         a.setFontScale(UiTheme.fontScale("subheading"));
         a.setAlignment(Align.right);
         if (token != null) {
@@ -574,19 +583,19 @@ public class FinancesScreenTable extends VisTable {
         java.time.LocalDate day = currentGame != null && currentGame.getGameDate() != null
                 ? currentGame.getGameDate().toLocalDate() : null;
         BigDecimal abedWage = day == null ? BigDecimal.ZERO
-                : com.rndmodgames.futtoboru.engine.vices.VicesForm.wagesToMenAbed(club, day);
+                : com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, com.rndmodgames.futtoboru.engine.vices.VicesForm.wagesToMenAbed(club, day));
         if (medical.signum() == 0 && fines.signum() == 0 && abedWage.signum() == 0) {
             return null;
         }
         StringBuilder out = new StringBuilder();
         if (medical.signum() > 0) {
-            out.append(LanguageModLoader.format("finances_vices_medical", Money.format(medical)));
+            out.append(LanguageModLoader.format("finances_vices_medical", books(medical)));
         }
         if (fines.signum() > 0) {
-            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_fines", Money.format(fines)));
+            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_fines", books(fines)));
         }
         if (abedWage.signum() > 0) {
-            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_abed", Money.format(abedWage)));
+            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_abed", books(abedWage)));
         }
         return out.toString();
     }
@@ -602,7 +611,7 @@ public class FinancesScreenTable extends VisTable {
     private void namedRow(VisTable t, String name, String category, BigDecimal amount) {
         BigDecimal money = amount != null ? amount : BigDecimal.ZERO;
         category(t, category);
-        VisLabel l = hover(new WrapLabel(Money.format(money)), money);
+        VisLabel l = hover(new WrapLabel(books(money)), money);
         l.setName(name);
         l.setAlignment(Align.right);
         if (money.signum() == 0) {
@@ -647,7 +656,7 @@ public class FinancesScreenTable extends VisTable {
     private void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
         amount(t, season, season.signum() != 0 ? colorToken : null);
-        VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", Money.format(month)),
+        VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", books(month)),
                 month.signum() != 0 ? colorToken : "text.secondary");
         t.add(monthLabel).left().padLeft(UiTheme.space("md"));
         t.row();
@@ -699,11 +708,13 @@ public class FinancesScreenTable extends VisTable {
         t.add().minWidth(UiTheme.size("col.xwide"));
         t.add().minWidth(UiTheme.size("col.long"));
         t.row();
+        // ECO-06: the bill is contract terms (engine pounds), shown as the books will pay it
         BigDecimal seasonBill = ContractTerms.wageBill(club, false);
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), seasonBill);
         poundLine(t, "finance-wage-pound-line", seasonBill);
         t.row();
-        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"), ContractTerms.wageBill(club, true));
+        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"),
+                ContractTerms.wageBill(club, true));
         VisLabel men = Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs),
                 "text.secondary");
         men.setName("finance-wage-men");
@@ -754,7 +765,7 @@ public class FinancesScreenTable extends VisTable {
         boolean onBudget = b.actualSpend().compareTo(b.spendToDate()) <= 0;
         BigDecimal[] totals = { b.expectedSpend(), b.spendToDate(), b.actualSpend() };
         for (int i = 0; i < totals.length; i++) {
-            VisLabel l = hover(new WrapLabel(Money.format(totals[i])), totals[i]);
+            VisLabel l = hover(new WrapLabel(books(totals[i])), totals[i]);
             l.setFontScale(UiTheme.fontScale("subheading"));
             l.setAlignment(Align.right);
             if (i == totals.length - 1) {
@@ -785,7 +796,7 @@ public class FinancesScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.GroundLoan groundLoan = com.rndmodgames.futtoboru.engine.grounds.GroundWorks
                 .loanOf(club);
         if (groundLoan != null) { // GRD-01b: the committee's loan for a ground work, repaid from the home gates
-            namedRow(d, "finance-ground-loan", LanguageModLoader.getValue("finances_debt_ground_loan"), groundLoan.getOwed());
+            namedRow(d, "finance-ground-loan", LanguageModLoader.getValue("finances_debt_ground_loan"), com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, groundLoan.getOwed())); // ECO-06: the loan is pounds
         }
         namedRow(d, "finance-overdraft-limit", LanguageModLoader.getValue("finances_debt_facility"),
                 b.getFacilityLimit());

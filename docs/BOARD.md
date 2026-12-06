@@ -9,15 +9,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| W65-07 (D73, WORLD_1965): build_foreign.py for many leagues (LATAM + Mexico) | WORKSTATION | `ws/W65-07` | 2026-12-06 |
-| W65-02 (D73, WORLD Q1 B): historical states incl. west-germany id | WORKSTATION | `ws/W65-02` | 2026-12-06 |
-| ECO-01 (D73, ECONOMY_1965): currencies.json + loader | WORKSTATION | `ws/ECO-01` | 2026-12-06 |
-| C2-02 (D73, COMPETITIONS_V2): parity harness | WORKSTATION | `ws/C2-02` | 2026-12-06 |
+| TRF-10 (D73, TRANSFERS_ABROAD): the three gates (exit/clearance/entry) | WORKSTATION | `ws/TRF-10` | 2026-12-06 |
+| SUB-06 (D73, SUBSTITUTES): words and records | WORKSTATION | `ws/SUB-06` | 2026-12-06 |
+| ECO-13 (D73, ECONOMY_1965): LeagueDistributions (pools 1959-60, TV 1964-65) | WORKSTATION | `ws/ECO-13` | 2026-12-06 |
+| C2-07 (D73, COMPETITIONS_V2): generic PyramidSeason step (auto, assign); ThirdDivision as adapter | WORKSTATION | `ws/C2-07` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
 | SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
-| FIX-ENTERS89 (D31): 1889-90 start: 11 league-less Scots (kilmarnock, mossend-swifts, montrose, hurlford, greenock-morton, raith-rovers, ayr, linthouse, royal-albert, moffat, dykebar) have no club record, so never enter on 30 Apr 1890 | BOOK3PRO | `b3/FIX-ENTERS89` | 2026-12-06 |
+| FIX-DEVREDS2 (D31): reds SCOT-PLAY-2 saw on develop: EconomySeasonTests (sheffield-united joined during the year), SaveSizeProbeTests (45 MB), FullSeasonTests (4), Carry91RolloverTests (2), SeasonPackRolloverTests (2): rerun on current develop, fix what is still red | BOOK3PRO | `b3/FIX-DEVREDS2` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
@@ -27,9 +27,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| ER65-01b | goal-nets event scope covers the FA Cup (and other cups that used nets), then scope the ECS pitch read + EraRules.goalNets/refereeOnField helpers; competitions.json record for football-league-second (country, family) | Sonnet | ER65-01 merge note |
-| W65-03 | FIFA + confederations as bodies | Sonnet | WORLD_1965 |
-| TRF-02, TRF-04 | market params by country/league; multi-season engagements | Sonnet | TRANSFERS_ABROAD |
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
 **Fix first (red):**

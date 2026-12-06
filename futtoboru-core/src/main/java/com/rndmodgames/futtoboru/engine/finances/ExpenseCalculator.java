@@ -112,9 +112,12 @@ public class ExpenseCalculator {
         // little: no paid trainer or groundsman) and takes its members' subscriptions (economy.json)
         ClubEconomy economy = ClubEconomies.of(game != null ? game.getCurrentGame() : null, club,
                 gameDate.toLocalDate());
-        // CRAM-INFLATION: running costs drift with the season's price level (1.0 unless the world has inflation)
+        // CRAM-INFLATION, ECO-08: running costs are figures of their base year (rules.json `baseYear`/`currency`, 1888
+        // pounds by default), carried to the season's price level by the index ratio (1.0 in 1888-89 or without a mode)
+        FinanceRules.Base costBase = FinanceRules.base(FinanceRules.ADMIN_MIN);
         BigDecimal level = com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
-                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate());
+                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate(), costBase.baseYear(),
+                costBase.currency());
         BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(level);
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
@@ -170,11 +173,21 @@ public class ExpenseCalculator {
         expenses.setSubscriptions(economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
-        expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
-                calculatePlayerWages(club, gameDate), level)); // CRAM-POLISH: wages follow the price level
-        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy
-        expenses.setMenExpenses(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(
-                game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate()));
+        // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it
+        // drifts from the career start only (a 1965 start's wages do not take the jump from the 1888 base year)
+        BigDecimal playerWages = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                calculatePlayerWages(club, gameDate).add(com.rndmodgames.futtoboru.engine.recruitment.Loans
+                        .wageAdjustment(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())),
+                com.rndmodgames.futtoboru.system.newgame.Inflation.drift(
+                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate())); // TRF-07: a loan's wage share
+        // ECO-11: the contract terms are in the club's own money already; the rest of the week converts below
+        boolean ownMoney = BookMoney.rate(club) != null;
+        expenses.setPlayerWages(ownMoney ? BigDecimal.ZERO : playerWages);
+        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy;
+        // worked out in engine pounds like the lines above, booked in the club's own money by weekToBooks below
+        expenses.setMenExpenses(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(game != null ? game.getCurrentGame() : null,
+                        club, gameDate.toLocalDate()), level)); // running costs follow the price level
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match
@@ -184,6 +197,12 @@ public class ExpenseCalculator {
         
         // Calculate total
         expenses.setTotalExpenses(expenses.calculateTotal());
+        // ECO-06: worked out in engine pounds, booked in the club's own money (an Argentine club's in pesos m$n)
+        BookMoney.weekToBooks(club, expenses);
+        if (ownMoney) {
+            expenses.setPlayerWages(playerWages.setScale(2, RoundingMode.HALF_UP));
+            expenses.setTotalExpenses(expenses.calculateTotal());
+        }
         
         return expenses;
     }

@@ -105,7 +105,8 @@ public class JobManager {
     /**
      * Get all available job openings
      *
-     * @return the openings taking applications: before their deadline, for a post that is still vacant
+     * @return the openings taking applications: before their deadline, for a post that is still vacant, at a club
+     *         the player may hold a post at (LD-05: a club of an AI-only level is never listed; its AI men still fill it)
      */
     public List<JobOpening> getAvailableJobs() {
         if (currentGame == null || currentGame.getActiveJobOpenings() == null) {
@@ -115,8 +116,22 @@ public class JobManager {
         LocalDateTime gameDate = currentGame.getGameDate();
         Map<Long, Club> clubs = clubsById();
         return currentGame.getActiveJobOpenings().stream()
-            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs))
+            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs)
+                    && playerMayHold(clubs.get(job.getClubId())))
             .collect(Collectors.toList());
+    }
+
+    /**
+     * LD-05 (D73): true when the player may apply to or be offered a post at this club: its level is playable in
+     * this world ({@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail#playable(SaveGame, Club)}).
+     */
+    public boolean playerMayHold(Club club) {
+        return com.rndmodgames.futtoboru.system.newgame.LeagueDetail.playable(currentGame, club);
+    }
+
+    /** LD-05: true when {@code person} is the player and the club's level is AI only (no application, no offer) */
+    private boolean aiOnlyForPlayer(Person person, Club club) {
+        return person != null && currentGame != null && person == currentGame.getOwner() && !playerMayHold(club);
     }
 
     /**
@@ -225,7 +240,7 @@ public class JobManager {
             return new BigDecimal("10.00");
         }
 
-        BigDecimal baseSalary = club.getClubBalance()
+        BigDecimal baseSalary = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
             .multiply(new BigDecimal("0.01"))
             .divide(new BigDecimal("12"), 2, RoundingMode.HALF_UP); // Monthly
 
@@ -610,6 +625,10 @@ public class JobManager {
             return null;
         }
         Map<Long, Club> clubs = clubsById();
+        if (aiOnlyForPlayer(applicant, clubs.get(jobOpening.getClubId()))) {
+            Log.info(Log.ENGINE_JOBS, "JobManager", "Application refused, AI-only level: " + jobOpening.getId()); // LD-05
+            return null;
+        }
         if (!jobOpening.isAcceptingApplications(gameDate) || !isPostVacant(jobOpening, clubs)) {
             Log.info(Log.ENGINE_JOBS, "JobManager", "Job opening not accepting applications: " + jobOpening.getId());
             return null;
@@ -798,6 +817,9 @@ public class JobManager {
         if (jobOpening == null || candidate == null || currentGame == null) {
             return null;
         }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(jobOpening.getClubId()))) {
+            return null; // LD-05: an AI-only level offers the player no post
+        }
         JobOffer live = liveOffer(jobOpening, candidate);
         if (live != null) {
             return live;
@@ -833,6 +855,9 @@ public class JobManager {
     JobOffer makeApproach(JobOpening opening, Person candidate, String whyKey, String whyArg) {
         if (opening == null || candidate == null || currentGame == null) {
             return null;
+        }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(opening.getClubId()))) {
+            return null; // LD-05: an AI-only level writes no approach to the player
         }
         JobOffer live = liveOffer(opening, candidate);
         if (live != null) {

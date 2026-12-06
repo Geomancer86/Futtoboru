@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "to": "fa-cup",
+    "from": "1888-89",
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders are exempt to the first round proper"
+      },
+      {
+        "source": "STAGE",
+        "stage": "2",
+        "count": 16,
+        "notes": "last season's edition in this save: the clubs that reached round 2 proper (the last 16), furthest run first, at most 16 exempt (CupEntry)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "notes": "top-up: the Football League's last final table, top first, until 16 are exempt"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+      "code: CupEntry.exempt"
+    ],
+    "confidence": "placeholder",
+    "notes": "C2-03 (F13, COMPETITIONS_V2 §2.5): the FA Cup's exemptions as qualification edges (domestic cups use the graph too). England has no continental edge before 1955. Everyone else enters the qualifying rounds."
+  }
+]

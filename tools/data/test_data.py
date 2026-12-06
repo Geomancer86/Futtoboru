@@ -555,6 +555,69 @@ def test_era_baseline_is_strict(pack):
     assert "value must be a number, true/false or text" in e
 
 
+ER65_02_BASELINE = {"rules.substitutesNamed": 0, "rules.substituteReason": "NONE", "ball.white": False,
+                    "kit.substituteNumber": 0, "league.floodlitMatches": False, "league.transferDeadline": "",
+                    "league.loansPerSeason": 0, "league.titleTie": "TIEBREAK", "league.relegation": "PLACES",
+                    "league.averageSeasons": 0, "league.foreignOnField": 0}
+
+
+def test_er65_02_parameters_hold_their_1888_values():
+    base = json.loads((ROOT / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
+    for name, value in ER65_02_BASELINE.items():
+        group, key = name.split(".")
+        assert base["parameters"][group][key] == value, name
+        assert key in base["description"], f"{name} is described"
+    assert base["parameters"]["rules"]["maxSubstitutes"] == 0
+    assert base["parameters"]["league"]["pointsWin"] == 2
+    assert base["parameters"]["league"]["tieBreak"] == "GOAL_AVERAGE"
+
+
+def test_er65_02_value_problem_words_counts_and_deadline():
+    vp = validate.era_value_problem
+    assert vp("rules.substituteReason", "GOALKEEPER_INJURY") is None
+    assert "is not one of" in vp("rules.substituteReason", "TACTICAL")
+    assert vp("league.relegation", "AVERAGES") is None and vp("league.relegation", "NONE") is None
+    assert "is not one of" in vp("league.relegation", "PROMEDIOS")
+    assert "is not one of" in vp("league.titleTie", "COIN")
+    assert vp("league.tieBreak", "GOAL_DIFFERENCE") is None
+    assert "is not one of" in vp("league.tieBreak", "GOAL_QUOTIENT")
+    assert "whole number from 0 to 11" in vp("rules.maxSubstitutes", 1.5)
+    assert "whole number from 0 to 11" in vp("league.foreignOnField", -1)
+    assert "whole number from 1 to 5" in vp("league.pointsWin", 0)
+    assert vp("league.pointsWin", 3) is None
+    assert vp("league.transferDeadline", "") is None and vp("league.transferDeadline", "03-17") is None
+    assert "MM-DD" in vp("league.transferDeadline", "17 March")
+    assert "MM-DD" in vp("league.transferDeadline", "13-01")
+    assert vp("rules.minutes", 90) is None  # unlisted: type only
+
+
+def test_er65_02_baseline_problems_taken_together():
+    bp = validate.era_baseline_problems
+    ok = {"rules.maxSubstitutes": 1, "rules.substitutesNamed": 1, "league.relegation": "AVERAGES",
+          "league.averageSeasons": 3, "league.pointsWin": 2, "league.pointsDraw": 1}
+    assert bp(ok) == []
+    assert any("more than `rules.substitutesNamed`" in p for p in bp({**ok, "rules.substitutesNamed": 0}))
+    assert any("averageSeasons" in p for p in bp({**ok, "league.averageSeasons": 0}))
+    assert any("averageSeasons" in p for p in bp({**ok, "league.relegation": "PLACES"}))
+    assert any("pointsDraw" in p for p in bp({**ok, "league.pointsDraw": 2}))
+
+
+def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
+    edit(era(pack, "baseline.json"), lambda d: (d["parameters"]["rules"].update({"substituteReason": "TACTICAL",
+                                                                                 "maxSubstitutes": 2}),
+                                               d["parameters"]["league"].update({"transferDeadline": "March"})))
+    edit(era(pack, "events.json"),
+         lambda d: event(d, "ifab-1889-ball-weight")["effects"].extend([
+             {"param": "league.relegation", "op": "set", "value": "PROMEDIOS"},
+             {"param": "league.loansPerSeason", "op": "set", "value": 2.5}]))
+    e = errors(pack)
+    assert "`rules.substituteReason` `TACTICAL` is not one of" in e
+    assert "`league.transferDeadline` `March` must be empty" in e
+    assert "`rules.maxSubstitutes` 2 is more than `rules.substitutesNamed` 0" in e
+    assert "`league.relegation` `PROMEDIOS` is not one of" in e
+    assert "`league.loansPerSeason` 2.5 must be a whole number" in e
+
+
 def test_every_baseline_parameter_is_used_or_documented_in_a_group():
     base = json.loads((ROOT / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
     assert set(base["parameters"]) == {"rules", "ball", "kit", "league"}

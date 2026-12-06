@@ -117,12 +117,15 @@ public class GameData {
     public static final String OFFICIAL_SEASON = "official-season";
     // C2-01 (D73): a governing body's pyramid of divisions (pyramids.json); data only, nothing reads it yet
     public static final String PYRAMID = "pyramid";
+    // ECO-01 (D73, ECONOMY_1965 §2.2): a money and its dated redenominations (currencies.json; Currencies reads it)
+    public static final String CURRENCY = "currency";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID,
+            CURRENCY);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -196,6 +199,19 @@ public class GameData {
                 "meeting-place", "section-of", "works-team-of")));
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
+        // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
+        ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
+        // ECO-02: an exchange rate's pivot, regime and market (same lists as tools/data/validate.py)
+        // ECO-03: `gold-premium` = paper money per its country's gold coin (`gold-coin`), the GoldPremium series
+        ENUMS.put("fx_pivot", new TreeSet<>(Arrays.asList("gold", "usd", "gbp", "gold-coin")));
+        ENUMS.put("fx_regime", new TreeSet<>(Arrays.asList("gold", "paper", "peg", "float", "controlled")));
+        ENUMS.put("fx_market", new TreeSet<>(Arrays.asList("official", "free", "gold-premium")));
+        // TRF-02: a country's transfer market (same lists as tools/data/validate.py)
+        ENUMS.put("transfer_system", new TreeSet<>(Arrays.asList("FREE", "RETAIN_1893", "RETAIN_1963", "PASE",
+                "LIFE_CONTRACT", "STATE")));
+        ENUMS.put("amateur_status", new TreeSet<>(Arrays.asList("NONE", "STRICT", "STATE")));
+        ENUMS.put("foreign_import", new TreeSet<>(Arrays.asList("OPEN", "RESIDENCY", "QUOTA", "CLOSED")));
+        ENUMS.put("foreign_count", new TreeSet<>(Arrays.asList("citizen", "oriundo", "colonial", "home-nations")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // REF-02 (same lists as tools/data/validate.py)
         ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
@@ -212,7 +228,7 @@ public class GameData {
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
         ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa")));
         ENUMS.put("applies_to", new TreeSet<>(Arrays.asList("professional", "amateur", "all")));
-        ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band")));
+        ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band", "cap")));
         ENUMS.put("standing", new TreeSet<>(Arrays.asList("leading", "middling", "small", "any")));
         ENUMS.put("source_kind", new TreeSet<>(Arrays.asList("local-junior", "works-team", "scottish-import",
                 "league-poach", "released", "amateur", "veteran", "schoolboy")));
@@ -298,9 +314,29 @@ public class GameData {
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
                 "from", "date", "until", "date", "successors", "refs:country", "nameHistory", "list:country_name",
-                "calendar", "enum:country_calendar");
+                "calendar", "enum:country_calendar",
+                // ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country; the currencyPerPound fields stay
+                // read for old data until ECO-04/05 move the engine (rules in CurrencyChecks)
+                "currencies", "list:country_currency",
+                // W65-03 (D73, WORLD_1965 §4.2): dated spells in FIFA and the confederations (engine/world/Bodies)
+                "memberships", "list:country_membership",
+                // W65-02: where a historical state's dates come from
+                "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
+        // W65-03: one spell of the country's association in a body (an authorities.json id; validate.py checks the
+        // link, the founding day and that spells don't overlap)
+        spec("country_membership", "body", "str!", "from", "date!", "until", "date", "confidence", "enum:confidence",
+                "sources", "strs!", "notes", "str");
+        spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");
+        // ECO-01: a money; a redenomination converts `ratio` old units into one of `to` on its day (same as validate.py)
+        spec("currency", "id", "str!", "name", "str!", "symbol", "str!", "code", "str", "minorUnits", "int!",
+                "display", "enum:currency_display!", "from", "date", "until", "date",
+                "redenominations", "list:redenomination", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("redenomination", "date", "date!", "to", "ref:currency!", "ratio", "num!", "minorUnits", "int",
+                "display", "enum:currency_display", "confidence", "enum:data_confidence", "sources", "strs",
+                "notes", "str");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
@@ -489,8 +525,10 @@ public class GameData {
                 "pence", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("wage", "id", "str!", "type", "enum:wage_type!", "from", "date!", "until", "date", "standing",
                 "enum:standing!", "club", "ref:club", "person", "ref:person", "weeklyPence", "int",
-                "summerWeeklyPence", "int", "minWeeklyPence", "int", "maxWeeklyPence", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "summerWeeklyPence", "int", "minWeeklyPence", "int", "maxWeeklyPence", "int",
+                // ECO-11: a country's own bands in its money (minWeekly/maxWeekly), a country's cap (maxMonthly)
+                "country", "ref:country", "currency", "ref:currency", "minWeekly", "num", "maxWeekly", "num",
+                "maxMonthly", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("origin", "id", "str!", "name", "str!", "occupations", "refs:occupation!", "sourceKinds",
                 "enums:source_kind!", "nudges", "attrs!", "literacyShift", "int!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -567,8 +605,9 @@ public class GameData {
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
-        spec("finance_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
-                "strs!", "notes", "str");
+        // ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's base year and money (absent = 1888 pounds)
+        spec("finance_rule", "id", "str!", "value", "num!", "baseYear", "int", "currency", "ref:currency",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -624,9 +663,26 @@ public class GameData {
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        // ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (GoldPremium)
-        spec("gold_premium", "id", "str!", "country", "ref:country!", "date", "date!", "premium", "num!", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
+        spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
+                "price", "num!", "monthly", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
+                "str");
+        // ECO-12: a country's League gate rule from a day: the visitors' share and the league's levy (AdmissionTables)
+        spec("gate_share", "id", "str!", "country", "ref:country!", "date", "date!", "visitorsShare", "num!", "levy",
+                "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
+        spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
+                "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
+        spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
+                "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
+        spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
+                "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
+                "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
+                "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
+                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -659,6 +715,9 @@ public class GameData {
 
     /** Pack-level file -> {record spec, id kind or null}. */
     static final Map<String, String[]> PACK_FILES = new HashMap<>();
+    /** A pack file gone for good and where its records went (same list in tools/data/validate.py). */
+    static final Map<String, String> RETIRED_FILES = Map.of("finances/gold_premium.json",
+            "ECO-03 moved its records to exchange_rates.json (market `gold-premium`)");
     /** Season file -> {record spec, id kind or null}. */
     static final Map<String, String[]> SEASON_FILES = new HashMap<>();
     static {
@@ -696,7 +755,9 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
-        PACK_FILES.put("finances/gold_premium.json", new String[] { "gold_premium", null });
+        PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
+        PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
+        PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
@@ -719,6 +780,9 @@ public class GameData {
         // C2-01 (D73): data only, nothing reads them yet
         PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
+        PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
+        PACK_FILES.put("exchange_rates.json", new String[] { "exchange_rate", null });
+        PACK_FILES.put("price_index.json", new String[] { "price_index", null });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
         SEASON_FILES.put("history.json", new String[] { "season_history", null });
@@ -897,7 +961,8 @@ public class GameData {
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
                     && !playsCountry(season, c.ref("country")) // FOUND-DIV3: see playsCountry
-                    && !calendarYearCountry(c.ref("country"))) { // ARG-PLAY-7: founded only in its own careers
+                    && com.rndmodgames.futtoboru.system.newgame.LeagueDetail.atBuild(this, c.id(), c.ref("country"),
+                            competitionLevel(c.id())).builds()) { // ARG-PLAY-7, LD-03: founded only where it builds
                 java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
                 entering.addAll(c.refs("leaguelessClubs")); // PACK-89
                 for (String club : entering) {
@@ -1596,6 +1661,10 @@ public class GameData {
                 }
             } else {
                 spec = PACK_FILES.get(f);
+                if (spec == null && RETIRED_FILES.containsKey(f)) {
+                    report.error(where, "retired data file: " + RETIRED_FILES.get(f));
+                    continue;
+                }
                 if (spec == null) {
                     report.error(where, "unknown data file");
                     continue;
@@ -2177,6 +2246,9 @@ public class GameData {
             CompetitionsV2Checks.check(specName, v, where, report);
             return;
         }
+        if (CurrencyChecks.SPECS.contains(specName)) {
+            CurrencyChecks.check(specName, v, where, report);
+        }
         switch (specName) {
         case "day_rule": {
             int anchors = (v.get("onOrAfter") != null && !v.get("onOrAfter").isNull() ? 1 : 0)
@@ -2677,11 +2749,59 @@ public class GameData {
                 report.error(where, "a bank rate is from 0 to 20 per cent");
             }
             return;
-        case "gold_premium":
+        case "admission_price":
             checkSourced(v, where);
-            if (v.has("premium") && (v.getDouble("premium", 0) < 1 || v.getDouble("premium", 0) > 10)) {
+            if (v.has("price") && v.getDouble("price", 0) <= 0) {
+                report.error(where, "`price` must be above 0");
+            }
+            return;
+        case "gate_share":
+            checkSourced(v, where);
+            for (String k : new String[] { "visitorsShare", "levy" }) {
+                if (v.has(k) && (v.getDouble(k, 0) < 0 || v.getDouble(k, 0) > 0.5)) {
+                    report.error(where, "`" + k + "` is a share from 0 to 0.5");
+                }
+            }
+            return;
+        case "exchange_rate": {
+            checkSourced(v, where);
+            int given = 0;
+            for (String k : new String[] { "perPivot", "inPivot" }) {
+                if (v.has(k) && !v.get(k).isNull()) {
+                    given++;
+                    if (v.getDouble(k, 0) <= 0) {
+                        report.error(where, "`" + k + "` must be above 0");
+                    }
+                }
+            }
+            if (given != 1) {
+                report.error(where, "give exactly one of `perPivot` / `inPivot`");
+            }
+            if (v.has("pivot") && v.getString("pivot", "").equals(v.getString("currency", null))) {
+                report.error(where, "a money is not quoted against itself");
+            }
+            // ECO-03: the gold premium (was finances/gold_premium.json) is quoted against the country's gold coin
+            boolean premium = "gold-premium".equals(v.getString("market", null));
+            if (premium != "gold-coin".equals(v.getString("pivot", null))) {
+                report.error(where, "a `gold-premium` record is quoted against `gold-coin`, and only it");
+            }
+            if (premium && !v.has("perPivot")) {
+                report.error(where, "a gold premium gives `perPivot` (paper units per gold unit)");
+            }
+            if (premium && v.has("perPivot") && (v.getDouble("perPivot", 0) < 1 || v.getDouble("perPivot", 0) > 10)) {
                 report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
             }
+            return;
+        }
+        case "price_index":
+            checkSourced(v, where);
+            if (v.has("index") && v.getDouble("index", 0) <= 0) {
+                report.error(where, "`index` must be above 0");
+            }
+            return;
+        case "transfer_market":
+            checkSourced(v, where);
+            checkTransferMarket(v, where);
             return;
         case "committee_rule":
         case "spirits_rule":
@@ -2763,7 +2883,20 @@ public class GameData {
             if ("example".equals(v.getString("type", null)) && !v.has("weeklyPence")) {
                 report.error(where, "an `example` needs `weeklyPence`");
             }
-            if ("band".equals(v.getString("type", null))) {
+            if ("cap".equals(v.getString("type", null))
+                    && (!v.has("country") || !v.has("currency") || !v.has("maxMonthly"))) {
+                report.error(where, "a `cap` needs `country`, `currency` and `maxMonthly`");
+            }
+            boolean ownMoney = v.has("currency") && !"gbp".equals(v.getString("currency", null));
+            if ("band".equals(v.getString("type", null)) && ownMoney) {
+                JsonValue lo = v.get("minWeekly");
+                JsonValue hi = v.get("maxWeekly");
+                if (lo == null || hi == null) {
+                    report.error(where, "a `band` in another money needs `minWeekly` and `maxWeekly`");
+                } else if (lo.isNumber() && hi.isNumber() && lo.asDouble() > hi.asDouble()) {
+                    report.error(where, "minWeekly " + lo.asDouble() + " is above maxWeekly " + hi.asDouble());
+                }
+            } else if ("band".equals(v.getString("type", null))) {
                 JsonValue lo = v.get("minWeeklyPence");
                 JsonValue hi = v.get("maxWeeklyPence");
                 if (lo == null || hi == null) {
@@ -2772,7 +2905,8 @@ public class GameData {
                     report.error(where, "minWeeklyPence " + lo.asLong() + " is above maxWeeklyPence " + hi.asLong());
                 }
             }
-            for (String f : new String[] { "weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence" }) {
+            for (String f : new String[] { "weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence",
+                    "minWeekly", "maxWeekly", "maxMonthly" }) {
                 JsonValue x = v.get(f);
                 if (x != null && x.isNumber() && x.asDouble() < 0) {
                     report.error(where + "." + f, "must not be negative");
@@ -3039,6 +3173,50 @@ public class GameData {
         }
         if ("band".equals(rule) && x.asDouble() <= 0) {
             report.error(where + ".value", "must be positive");
+        }
+    }
+
+    /**
+     * TRF-02, same per-record checks as validate.py check_transfer_markets (the cross-record ones stay there): a
+     * positive fee scale; years with RESIDENCY and a quota with QUOTA only; a strictly amateur body holds no one; a
+     * pointer needs the competition it is read for; a deadline is MM-DD.
+     */
+    private void checkTransferMarket(JsonValue v, String where) {
+        if (v.has("feeWeeks") && v.get("feeWeeks").isNumber() && v.getDouble("feeWeeks") <= 0) {
+            report.error(where + ".feeWeeks", "must be positive");
+        }
+        if (v.has("feeSpan") && v.get("feeSpan").isNumber() && v.getDouble("feeSpan") < 0) {
+            report.error(where + ".feeSpan", "must not be negative");
+        }
+        String imp = v.getString("foreignImport", "");
+        if ("RESIDENCY".equals(imp) != v.has("foreignYears")) {
+            report.error(where + ".foreignYears", "is given with RESIDENCY, and only then");
+        }
+        if ("QUOTA".equals(imp) != v.has("foreignQuota")) {
+            report.error(where + ".foreignQuota", "is given with QUOTA, and only then");
+        }
+        if ("STRICT".equals(v.getString("amateur", "")) && !"FREE".equals(v.getString("system", ""))) {
+            report.error(where + ".system", "a strictly amateur body holds no one: FREE");
+        }
+        boolean pointer = v.has("retainParam") || v.has("feeCapParam") || v.has("wageCapParam");
+        if (pointer && !v.has("eraCompetition")) {
+            report.error(where + ".eraCompetition", "an era parameter pointer needs the competition it is read for");
+        }
+        if (v.has("contractYears") && v.get("contractYears").isLong()
+                && (v.getLong("contractYears") < 1 || v.getLong("contractYears") > 5)) {
+            report.error(where + ".contractYears", "must be from 1 to 5"); // TRF-04
+        }
+        // TRF-08: the signing-on limit in pounds (0 = no limit) and the man's share of a fee (0-1)
+        if (v.has("signingOnMax") && v.get("signingOnMax").isNumber() && v.getDouble("signingOnMax") < 0) {
+            report.error(where + ".signingOnMax", "must not be negative");
+        }
+        if (v.has("playerShare") && v.get("playerShare").isNumber()
+                && (v.getDouble("playerShare") < 0 || v.getDouble("playerShare") > 1)) {
+            report.error(where + ".playerShare", "must be from 0 to 1");
+        }
+        String deadline = v.getString("deadline", null);
+        if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {
+            report.error(where + ".deadline", "must be MM-DD");
         }
     }
 

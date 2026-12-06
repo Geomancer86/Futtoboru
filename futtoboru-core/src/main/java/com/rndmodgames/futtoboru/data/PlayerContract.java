@@ -130,6 +130,15 @@ public class PlayerContract implements Serializable {
     private String jobFound;
     /** R-07: the weekly wage of that job (paid by his employer, not the club) */
     private BigDecimal jobWage;
+    /**
+     * TRF-04: the last season of a multi-season engagement (1965 = 1965-66); null = {@link #season} (one season, every
+     * save made before TRF-04). {@code season} stays the season running: the rollover moves it on while seasons remain.
+     */
+    private Integer lastSeason;
+    /** TRF-04: the seasons the engagement was signed for (null = 1, older saves) */
+    private Integer termSeasons;
+    /** TRF-04: the seasons offered at the retained list (null = the era's term for him) */
+    private Integer offeredSeasons;
 
     /** The retained list: the club's decision for next season (null = not decided yet) */
     public enum Retain { RETAINED, NOT_RETAINED }
@@ -152,6 +161,22 @@ public class PlayerContract implements Serializable {
     private Integer refusalShillings;
     /** RET-02f: the club whose terms he has, when another club's approach was why he declined (null otherwise) */
     private String refusalClub;
+    /**
+     * TRF-05 (Eastham 1963): put on the transfer list at the retained list: held on his present terms until sold, open
+     * to offers (null = not listed; optional in saves)
+     */
+    private Boolean transferListed;
+    /**
+     * TRF-07: while he is on loan, the club that lent him (his engagement travels with him to the borrower, who pays
+     * his wage, and comes back at the season's end); null when he is at his own club. Optional in saves.
+     */
+    private Long loanFrom;
+    /** TRF-05: the fee his club asks for a listed man, in pence (null = none) */
+    private Integer listedFeePence;
+    /** TRF-05: the day the tribunal hears his appeal against the fee (null = no appeal) */
+    private LocalDateTime appealHearing;
+    /** TRF-05: the fee the tribunal fixed, in pence (null = not heard yet); a rival's fee for him is this one */
+    private Integer tribunalFeePence;
 
     // ========================================
     // CONSTRUCTORS
@@ -638,6 +663,44 @@ public class PlayerContract implements Serializable {
         this.season = season;
     }
 
+    /** @return TRF-04: the last season of the engagement (its {@link #getSeason()} for a one-season one) */
+    public Integer getLastSeason() {
+        return lastSeason != null ? lastSeason : season;
+    }
+
+    public void setLastSeason(Integer lastSeason) {
+        this.lastSeason = lastSeason;
+    }
+
+    /** @return TRF-04: the seasons he signed for (1 for a one-season engagement and for saves before TRF-04) */
+    public int getTermSeasons() {
+        return termSeasons != null && termSeasons > 0 ? termSeasons : 1;
+    }
+
+    public void setTermSeasons(Integer termSeasons) {
+        this.termSeasons = termSeasons;
+    }
+
+    public Integer getOfferedSeasons() {
+        return offeredSeasons;
+    }
+
+    public void setOfferedSeasons(Integer offeredSeasons) {
+        this.offeredSeasons = offeredSeasons;
+    }
+
+    /** @return TRF-04: the seasons left counting {@code running} (1 in the last; 1 without a season) */
+    public int seasonsLeft(int running) {
+        Integer last = getLastSeason();
+        return last == null ? 1 : Math.max(1, last - running + 1);
+    }
+
+    /** @return TRF-04: true when the engagement ends with {@code season} (its last season, or earlier) */
+    public boolean endsWith(int season) {
+        Integer last = getLastSeason();
+        return last == null || last <= season;
+    }
+
     public BigDecimal getSummerWage() {
         return summerWage != null ? summerWage : BigDecimal.ZERO;
     }
@@ -757,6 +820,7 @@ public class PlayerContract implements Serializable {
     /** Clears the retained-list marks (a new engagement starts without them) */
     public void clearRetainedList() {
         retain = null;
+        transferListed = null; // TRF-05
         offeredWage = null;
         offeredSummerWage = null;
         offerSentDate = null;
@@ -765,6 +829,53 @@ public class PlayerContract implements Serializable {
         refusalReason = null;
         refusalShillings = null;
         refusalClub = null;
+        offeredSeasons = null;
+    }
+
+    /** TRF-07: the club that lent him, or null when he is not on loan. */
+    public Long getLoanFrom() {
+        return loanFrom;
+    }
+
+    public void setLoanFrom(Long loanFrom) {
+        this.loanFrom = loanFrom;
+    }
+
+    /** TRF-07: true while he is on loan from another club. */
+    public boolean isOnLoan() {
+        return loanFrom != null;
+    }
+
+    public boolean isTransferListed() {
+        return Boolean.TRUE.equals(transferListed);
+    }
+
+    public void setTransferListed(boolean listed) {
+        this.transferListed = listed ? Boolean.TRUE : null;
+    }
+
+    public Integer getListedFeePence() {
+        return listedFeePence;
+    }
+
+    public void setListedFeePence(Integer listedFeePence) {
+        this.listedFeePence = listedFeePence;
+    }
+
+    public LocalDateTime getAppealHearing() {
+        return appealHearing;
+    }
+
+    public void setAppealHearing(LocalDateTime appealHearing) {
+        this.appealHearing = appealHearing;
+    }
+
+    public Integer getTribunalFeePence() {
+        return tribunalFeePence;
+    }
+
+    public void setTribunalFeePence(Integer tribunalFeePence) {
+        this.tribunalFeePence = tribunalFeePence;
     }
 
     public boolean isOpenToOffers() {

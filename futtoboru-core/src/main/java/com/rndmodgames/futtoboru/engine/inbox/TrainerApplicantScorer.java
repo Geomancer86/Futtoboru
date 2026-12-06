@@ -125,7 +125,9 @@ final class TrainerApplicantScorer implements InboxDelegate.OptionScorer {
             Person man = personById(game, id);
             int ask = i < s.getAsks().size() && s.getAsks().get(i) != null ? s.getAsks().get(i) : 0;
             if (man == null || man.getCurrentClubId() != null || s.getVoted().contains(id)
-                    || !Committee.previewWage(game, club, Shortlists.pounds(ask), false).approved()) {
+                    || !Committee.previewWage(game, club,
+                            com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(ask)), false)
+                            .approved()) {
                 continue;
             }
             Range r = DelegateEyes.trainerSkill(root, delegate, man, TrainerHiring.skillOf(man), minutes);

@@ -1,1 +1,229 @@
-[]
+[
+  {
+    "id": "england-fl",
+    "name": "The Football League",
+    "body": "football-league",
+    "country": "england",
+    "levels": [
+      {
+        "from": "1888-89",
+        "level": 1,
+        "divisions": [
+          "football-league"
+        ],
+        "notes": "One division of 12 to 1891-92 (14 in 1891-92); the First Division from 1892-93."
+      },
+      {
+        "from": "1892-93",
+        "level": 2,
+        "divisions": [
+          "football-league-second"
+        ],
+        "notes": "Formed by the 1892 annual meeting's second ballot (SecondDivision, F6: minimum 8 clubs, else it waits a year; an Alliance left with fewer than 6 lapses into it; rules/football-league-second.json). C2-09 turns this into `formedBy: vote`."
+      },
+      {
+        "from": "1920-21",
+        "until": "1920-21",
+        "level": 3,
+        "divisions": [
+          "football-league-third"
+        ],
+        "notes": "The Third Division of 1920-21, founded on 1 June 1920 (FOUND-DIV3)."
+      },
+      {
+        "from": "1921-22",
+        "level": 3,
+        "divisions": [
+          "football-league-third-north",
+          "football-league-third-south"
+        ],
+        "notes": "Regional groups from 1921-22: the North founded on 1 June 1921, the South takes over the Third Division (`replaces`). The game does not end them (1958 is outside this pack's years)."
+      }
+    ],
+    "links": [
+      {
+        "from": "1888-89",
+        "until": "1891-92",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 4,
+            "body": "football-league",
+            "eraKey": "league.reElectionBottom"
+          },
+          {
+            "kind": "expand",
+            "targetSize": 14,
+            "fillFrom": [
+              "reElection"
+            ],
+            "eraKey": "league.topDivisionClubs",
+            "notes": "LG-14: 14 clubs from 1891-92 (era event league-1891-fourteen-clubs); the same vote fills the new places"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "F9: the bottom four retire and seek re-election at the annual meeting (competition record reElectionPlaces 4, 1888 to 1891)."
+      },
+      {
+        "from": "1892-93",
+        "until": "1897-98",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "testMatches",
+            "pairs": 3,
+            "pairing": "cross",
+            "legs": 1,
+            "venue": "neutral",
+            "tie": [
+              "REPLAY:SAME",
+              "UPPER_STAYS"
+            ],
+            "eraKey": "league.testMatchPairs",
+            "notes": "F8: First Division n-k+1..n v Second k..1, one match on a League ground neither club owns (seeded), the Saturday after both tables end; a draw replayed at the same ground at most MAX_REPLAYS = 2 times, then the First Division club stays. The same ties decide both ways (no separate `down`)."
+          }
+        ],
+        "eraKey": "league.promotion",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_test_matches",
+          "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "Test matches after the seasons 1892-93 to 1897-98 (played April 1893 to April 1898) while the era's league.promotion is TEST_MATCHES; 3 pairs every year as the code does (1896-98 were a mini-league of four in history: not modelled). The First Division's bottom clubs do not seek re-election in these years (TestMatches.placesFor)."
+      },
+      {
+        "from": "1898-99",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "eraKey": "league.automaticPlaces",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+        ],
+        "confidence": "high",
+        "notes": "RULE-DIV: automatic promotion and relegation, two each way, from the 1898-99 season (era league.promotion AUTOMATIC)."
+      },
+      {
+        "from": "1892-93",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "expand",
+            "targetSize": 16,
+            "fillFrom": [
+              "election"
+            ],
+            "eraKey": "league.topDivisionClubs",
+            "notes": "First Division sizes by the era: 16 in 1892-93, 18 from 1898-99, 20 from 1905-06, 22 from 1919-20; the annual meeting's vote fills new places (LG-14)"
+          }
+        ],
+        "confidence": "high",
+        "sources": [
+          "https://en.wikipedia.org/wiki/English_Football_League"
+        ],
+        "notes": "The targetSize is the 1892-93 one; later sizes are the era's league.topDivisionClubs events."
+      },
+      {
+        "from": "1892-93",
+        "until": "1919-20",
+        "lower": 2,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 4,
+            "body": "football-league",
+            "eraKey": "league.secondDivisionReElection",
+            "confidence": "placeholder"
+          },
+          {
+            "kind": "expand",
+            "targetSize": 12,
+            "fillFrom": [
+              "election"
+            ],
+            "eraKey": "league.secondDivisionClubs",
+            "notes": "Second Division sizes by the era: 12 in 1892-93, 15 from 1893-94, 16 from 1894-95, 18 from 1898-99, 20 from 1905-06, 22 from 1919-20; its own meeting fills new chairs (CARRY-93)"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_Second_Division"
+        ],
+        "confidence": "placeholder",
+        "notes": "The Second Division's bottom four seek re-election at its own meeting (rule file 4, placeholder D30) until the era sets league.secondDivisionReElection 0 from 1920-21."
+      },
+      {
+        "from": "1920-21",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "perGroup": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "perGroup": 1
+          },
+          {
+            "kind": "assign",
+            "by": "latitude"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+          "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+          "code: ThirdDivision, rules/football-league-third-moves.json"
+        ],
+        "confidence": "medium",
+        "notes": "F7: each section's champion up; as many of the Second's bottom clubs down, one into each section that lost a club, the more northern club into the more northern section (town latitude, placeholder). 1920-21: one up, one down; from 1921-22 two and two. No match played."
+      },
+      {
+        "from": "1920-21",
+        "lower": 3,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 2,
+            "body": "football-league"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_Third_Division_North",
+          "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
+        ],
+        "confidence": "medium",
+        "notes": "The bottom two of the Third Division (1920-21) and of each section (from 1921-22) seek re-election (competition records reElectionPlaces 2)."
+      }
+    ],
+    "feeders": [
+      "football-alliance",
+      "southern-league"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Second_Division",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "confidence": "medium",
+    "notes": "C2-03 (D73, COMPETITIONS_V2 §2.1 and §4.1): England 1888-1939 as the game plays it today (F6-F8): data only, nothing reads it yet (C2-05/07/08/09 will, through adapters). The era keys stay in era/events.json; links point at them with `eraKey`. The 1915-19 and 1939-46 suspensions are era events (league.suspended), not pyramid moves."
+  }
+]

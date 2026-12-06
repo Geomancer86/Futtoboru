@@ -46,6 +46,7 @@ committee
 preseason
 jobs.openings?
 money.monthReset?
+loans
 contracts
 recruitment
 recruitment.sources

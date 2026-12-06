@@ -170,7 +170,10 @@ public final class ContractTerms {
         return c.getWeeklyWage().add(c.getWeeklyExpenses());
     }
 
-    /** The club's weekly bill for its engagements, in the playing season ({@code summer} false) or the close season */
+    /**
+     * The club's weekly bill for its engagements, in the playing season ({@code summer} false) or the close season, in
+     * the club's own money (ECO-11: its terms are kept in it)
+     */
     public static BigDecimal wageBill(Club club, boolean summer) {
         BigDecimal total = BigDecimal.ZERO;
         if (club == null) {

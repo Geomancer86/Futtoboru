@@ -11,7 +11,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
-import com.rndmodgames.futtoboru.engine.report.MatchRatings;
+import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -34,6 +34,11 @@ public final class PlayerDetailData {
             return null;
         }
         return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(p.getPerson().getRetiredSeason());
+    }
+
+    /** TRF-03: the why lines of the bars standing on him today (empty when none) */
+    public static java.util.List<String> barLines(Player p, java.time.LocalDateTime now) {
+        return com.rndmodgames.futtoboru.engine.recruitment.Bars.whyLines(p, now != null ? now.toLocalDate() : null);
     }
 
     // ------------------------------------------------------------------------------------------- attribute bands

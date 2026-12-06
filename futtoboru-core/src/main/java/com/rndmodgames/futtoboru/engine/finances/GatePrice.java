@@ -75,6 +75,56 @@ public final class GatePrice {
                 : pence(club, economy, match.getMatchType());
     }
 
+    /**
+     * FIX-ECORATE: the admission in engine pounds the home club charges at the gate of {@code match} on {@code day},
+     * the one price the sale ({@code MatchScheduler.ticketPrice}) and the forecast ({@link GateBook#forecast}) share:
+     * {@link #tablePounds}, times the exhibition factor (E-05) and a carried admission motion (PRESS-01).
+     */
+    public static BigDecimal salePounds(Club club, ClubEconomy economy, Match match, LocalDate day) {
+        BigDecimal price = tablePounds(club, economy, match, day)
+                .multiply(BigDecimal.valueOf(ExhibitionGate.admissionFactorOf(match))); // E-05
+        if (club != null && club.getCommittee() != null && club.getCommittee().getAdmissionPercent() != 100) {
+            // PRESS-01: a carried admission-price motion
+            price = price.multiply(BigDecimal.valueOf(club.getCommittee().getAdmissionPercent()))
+                    .divide(BigDecimal.valueOf(100), 6, java.math.RoundingMode.HALF_UP);
+        }
+        return price;
+    }
+
+    /**
+     * The club's admission for {@code match} in engine pounds on {@code day} ({@link #matchPence}). ECO-08
+     * (ECONOMY_1965 §4.1): admission is football rule/market money, not a price index, so it takes no inflation
+     * factor. ECO-12: from 1946 the country's dated admission table sets the League price; the club's own step, the
+     * kind of match and the occasion step keep their ratio to the League data price.
+     */
+    public static BigDecimal tablePounds(Club club, ClubEconomy economy, Match match, LocalDate day) {
+        double pence = matchPence(club, economy, match);
+        BigDecimal table = onTable(club, economy, pence, day);
+        return table != null ? table : ClubEconomy.pounds(pence);
+    }
+
+    /**
+     * FIX-ECORATE: the price panel's admission for {@code matchType} (a step dearer with {@code occasion}) in engine
+     * pounds from the country's dated table on {@code day}; null when no table applies (before 1946: the panel shows
+     * the club's pence step as it always did).
+     */
+    public static BigDecimal kindTablePounds(Club club, ClubEconomy economy, Integer matchType, boolean occasion,
+            LocalDate day) {
+        return onTable(club, economy, occasion ? occasionPence(club, economy, matchType)
+                : pence(club, economy, matchType), day);
+    }
+
+    /** {@code pence} (a step of the club's standing) on the dated League table of {@code day}, or null without one */
+    private static BigDecimal onTable(Club club, ClubEconomy economy, double pence, LocalDate day) {
+        BigDecimal table = AdmissionTables.leaguePounds(club, day);
+        double base = table == null || economy == null ? 0 : economy.admissionPence(Match.LEAGUE_MATCH);
+        if (table == null || base <= 0) {
+            return null;
+        }
+        return pence == base ? table
+                : table.multiply(BigDecimal.valueOf(pence / base)).setScale(6, java.math.RoundingMode.HALF_UP);
+    }
+
     /** GATE-02: does the club charge a step dearer on a Cup tie or holiday? Yes by default (every AI club). */
     public static boolean occasionStep(Club club) {
         AdmissionChoice choice = club != null ? club.getAdmissionChoice() : null;

@@ -733,14 +733,19 @@ public class Player implements Serializable {
         this.gentlemanAmateur = gentlemanAmateur ? Boolean.TRUE : null;
     }
 
-    /** SCOT-PRO: barred by the SFA (went south as a professional before 1893): no Scottish club, no Scotland cap. Optional in saves. */
+    /**
+     * SCOT-PRO (legacy): the old single SFA flag, read only from saves written before TRF-03. Load turns it into one SFA
+     * bar on his person ({@code Bars.migrate}) and clears it; nothing else reads it. Optional in saves.
+     */
     private Boolean sfaBanned;
 
-    public boolean isSfaBanned() {
+    /** @return the legacy flag as read from an old save (TRF-03 migration only) */
+    public boolean legacySfaBanned() {
         return Boolean.TRUE.equals(sfaBanned);
     }
 
-    public void setSfaBanned(boolean sfaBanned) {
+    /** Sets or clears the legacy flag (the migration clears it; tests set it to stand for an old save). */
+    public void setLegacySfaBanned(boolean sfaBanned) {
         this.sfaBanned = sfaBanned ? Boolean.TRUE : null;
     }
 }

@@ -104,7 +104,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # REF-02 (D68): real match officials, history only (DATA_MODEL.md "Match officials")
          "match-official", "official-season",
          # C2-01 (D73, COMPETITIONS_V2 §2.1): a governing body's pyramid of divisions (pyramids.json)
-         "pyramid"]
+         "pyramid",
+         # ECO-01 (D73, ECONOMY_1965 §2.2): a currency with its dated redenominations (currencies.json)
+         "currency"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -114,7 +116,7 @@ RULE_KINDS = {"registration", "residence", "second-registration-consent", "regis
 RULE_VALUES = {"residence": ("miles", "years"), "registration-wait": ("days",), "max-wage": ("pence",)}
 RULE_BODIES = {"fa", "fa-council", "football-league", "sfa"}
 APPLIES_TO = {"professional", "amateur", "all"}
-WAGE_TYPES = {"example", "band"}
+WAGE_TYPES = {"example", "band", "cap"}
 STANDINGS = {"leading", "middling", "small", "any"}
 # docs/design/RECRUITMENT_AND_TRIALS.md §3.1 candidate source kinds
 SOURCE_KINDS = {"local-junior", "works-team", "scottish-import", "league-poach", "released", "amateur", "veteran",
@@ -164,6 +166,18 @@ OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see che
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
 OFFICIAL_SEASON_RE = re.compile(r"^\d{4}-\d{2}$")
 PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
+# TRF-02: a country's transfer market (same lists as GameData)
+TRANSFER_SYSTEMS = {"FREE", "RETAIN_1893", "RETAIN_1963", "PASE", "LIFE_CONTRACT", "STATE"}
+AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
+FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
+FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
+CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
+# ECO-02 (ECONOMY_1965 §2.3): what a rate is quoted against, the money's regime, its market (same lists as GameData)
+# ECO-03: `gold-premium` is a paper money per its own country's gold coin (`gold-coin`, Argentina's gold peso), the
+# series GoldPremium reads (was finances/gold_premium.json)
+FX_PIVOTS = {"gold", "usd", "gbp", "gold-coin"}
+FX_REGIMES = {"gold", "paper", "peg", "float", "controlled"}
+FX_MARKETS = {"official", "free", "gold-premium"}
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -173,6 +187,21 @@ PAPER_ALIGNS = {"center", "left"}
 PAPER_HEADINGS = {"plain", "caps"}
 LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  # a year or a full date
 ERA_GROUPS = ("rules", "ball", "kit", "league")
+# ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words a text era parameter may hold (EraProfile.WORDS checks the new three)
+ERA_WORDS = {
+    "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+    "league.titleTie": ("TIEBREAK", "PLAYOFF"),
+    "league.relegation": ("PLACES", "AVERAGES", "NONE"),
+    "league.tieBreak": ("GOAL_AVERAGE", "GOAL_DIFFERENCE"),
+    "league.promotion": ("NONE", "TEST_MATCHES", "AUTOMATIC"),
+}
+# ER65-02: whole-number era parameters and their range (inclusive)
+ERA_COUNTS = {
+    "rules.maxSubstitutes": (0, 11), "rules.substitutesNamed": (0, 11), "kit.substituteNumber": (0, 99),
+    "league.loansPerSeason": (0, 50), "league.averageSeasons": (0, 10), "league.foreignOnField": (0, 11),
+    "league.pointsWin": (1, 5), "league.pointsDraw": (0, 5),
+}
+ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
 
 # LD-01 (D73, docs/design/LEAGUE_DETAIL.md 3.1): the six league-detail words (Detail.java), top to bottom, and the old
@@ -211,12 +240,14 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
-         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
+         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS, "currency_display": CURRENCY_DISPLAYS,
+         "fx_pivot": FX_PIVOTS, "fx_regime": FX_REGIMES, "fx_market": FX_MARKETS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
          "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS,
-         "country_calendar": COUNTRY_CALENDARS}
+         "country_calendar": COUNTRY_CALENDARS, "transfer_system": TRANSFER_SYSTEMS,
+         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -288,9 +319,21 @@ SPECS = {
                 # W65-01 (WORLD_1965 §5.4): a dated state (1965 USSR, GDR...): its first and last day, the states
                 # that took its place, its names by date, and the default calendar of its AI leagues
                 "from": ("date", False), "until": ("date", False), "successors": ("refs:country", False),
-                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False)},
+                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False),
+                # ECO-01 (D73, ECONOMY_1965 §2.2): the dated money of the country (currencies.json ids); the
+                # currencyPerPound fields above stay read for old data until ECO-04/05 move the engine
+                "currencies": ("list:country_currency", False),
+                # W65-03 (D73, WORLD_1965 §4.2): dated spells in FIFA and the confederations (authorities.json ids)
+                "memberships": ("list:country_membership", False),
+                # W65-02: where a historical state's dates come from
+                "confidence": ("enum:confidence", False), "sources": ("strs", False), "notes": ("str", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
+    # W65-03: one spell of the country's association in a governing body (from..until inclusive; no until = still in)
+    "country_membership": {"body": ("str", True), "from": ("date", True), "until": ("date", False),
+                           "confidence": ("enum:confidence", False), "sources": ("strs", True), "notes": ("str", False)},
+    "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),
+                         "notes": ("str", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -497,7 +540,11 @@ SPECS = {
     "wage": {"id": ("str", True), "type": ("enum:wage_type", True), "from": ("date", True), "until": ("date", False),
              "standing": ("enum:standing", True), "club": ("ref:club", False), "person": ("ref:person", False),
              "weeklyPence": ("int", False), "summerWeeklyPence": ("int", False), "minWeeklyPence": ("int", False),
-             "maxWeeklyPence": ("int", False), "confidence": ("enum:data_confidence", True),
+             "maxWeeklyPence": ("int", False),
+             # ECO-11: a country's own bands in its money (minWeekly/maxWeekly) and a country's cap (maxMonthly)
+             "country": ("ref:country", False), "currency": ("ref:currency", False), "minWeekly": ("num", False),
+             "maxWeekly": ("num", False), "maxMonthly": ("num", False),
+             "confidence": ("enum:data_confidence", True),
              "sources": ("strs", True), "notes": ("str", False)},
     "origin": {"id": ("str", True), "name": ("str", True), "occupations": ("refs:occupation", True),
                "sourceKinds": ("enums:source_kind", True), "nudges": ("attrs", True), "literacyShift": ("int", True),
@@ -613,15 +660,60 @@ SPECS = {
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
-    "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+    # ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's year and money (absent = 1888 pounds); ratios carry neither
+    "finance_rule": {"id": ("str", True), "value": ("num", True), "baseYear": ("int", False),
+                     "currency": ("ref:currency", False), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
-    # ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (imports cost premium x gold price)
-    "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
-                     "premium": ("num", True), "confidence": ("enum:data_confidence", True),
-                     "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
+    # toward the country's next record (AdmissionTables)
+    "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
+                        "date": ("date", True), "price": ("num", True), "monthly": ("bool", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
+    # ECO-12: a country's League gate rule from a day: the visitors' share (after the levy) and the league's levy
+    "gate_share": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                   "visitorsShare": ("num", True), "levy": ("num", True),
+                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
+    # point at era parameters read for `eraCompetition`
+    "transfer_market": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                        "system": ("enum:transfer_system", True), "amateur": ("enum:amateur_status", False),
+                        "eraCompetition": ("str", False), "retainParam": ("str", False),
+                        "feeCapParam": ("str", False), "wageCapParam": ("str", False), "feeWeeks": ("num", True),
+                        "feeSpan": ("num", True), "deadline": ("str", False),
+                        "foreignImport": ("enum:foreign_import", True), "foreignYears": ("int", False),
+                        "foreignQuota": ("int", False), "contractYears": ("int", False),
+                        "foreignCounts": ("enums:foreign_count", False),
+                        # TRF-08: the signing-on limit in pounds (absent = no such term, 0 = no limit) and the
+                        # man's share of a transfer fee (0-1)
+                        "signingOnMax": ("num", False), "playerShare": ("num", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
+    # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
+    # cents, 1 for whole lire) and display style; a redenomination converts `ratio` old units into one of `to` on its
+    # day (`to` its own id with ratio 1 = a display switch only, Decimal Day 1971)
+    "currency": {"id": ("str", True), "name": ("str", True), "symbol": ("str", True), "code": ("str", False),
+                 "minorUnits": ("int", True), "display": ("enum:currency_display", True), "from": ("date", False),
+                 "until": ("date", False), "redenominations": ("list:redenomination", False),
+                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    "redenomination": {"date": ("date", True), "to": ("ref:currency", True), "ratio": ("num", True),
+                       "minorUnits": ("int", False), "display": ("enum:currency_display", False),
+                       "confidence": ("enum:data_confidence", False), "sources": ("strs", False),
+                       "notes": ("str", False)},
+    # ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate, holding until the money's next record: `perPivot` units
+    # of the money per pivot unit, or `inPivot` pivot units per unit of the money (exactly one)
+    "exchange_rate": {"id": ("str", True), "currency": ("ref:currency", True), "date": ("date", True),
+                      "pivot": ("enum:fx_pivot", True), "perPivot": ("num", False), "inPivot": ("num", False),
+                      "regime": ("enum:fx_regime", True), "market": ("enum:fx_market", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in the money of that day (PriceIndex
+    # interpolates between records and rebases across redenominations with the Currencies ratio)
+    "price_index": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
+                    "date": ("date", True), "index": ("num", True), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -795,7 +887,12 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
-    "finances/gold_premium.json": ("gold_premium", None),
+    "finances/admission.json": ("admission_price", None),
+    "finances/gate_shares.json": ("gate_share", None),
+    "transfers/markets.json": ("transfer_market", None),
+    "currencies.json": ("currency", "currency"),
+    "exchange_rates.json": ("exchange_rate", None),
+    "price_index.json": ("price_index", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
@@ -823,6 +920,10 @@ PACK_FILES = {
     "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
     # C2-01 (D73): data only, nothing reads them yet
     "pyramids.json": ("pyramid", "pyramid"), "qualification.json": ("qualification", None),
+}
+# a pack file that is gone for good, and where its records went (same list in GameData)
+RETIRED_FILES = {
+    "finances/gold_premium.json": "ECO-03 moved its records to exchange_rates.json (market `gold-premium`)",
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -1203,6 +1304,57 @@ def check_country_dates(rec: dict, where: str, rep: Report):
             rep.error(f"{w}.from", f"{f} is after the country's `until` {end}")
         if isinstance(n.get("name"), str) and not n["name"].strip():
             rep.error(f"{w}.name", "empty")
+    check_country_memberships(rec, where, rep)
+
+
+def check_country_memberships(rec: dict, where: str, rep: Report):
+    """W65-03: a country's spells in one body run oldest first and never overlap (a partial `until` covers its whole
+    year or month), each `until` is not before its `from`, and every spell lies inside the state's own dates. That the
+    body is an authorities.json id founded by then is checked across files (`check_membership_bodies`)."""
+    start, end = rec.get("from"), rec.get("until")
+    last: dict = {}  # body -> the previous spell's until ("" = still open)
+    for i, m in enumerate(rec.get("memberships") or []):
+        if not isinstance(m, dict) or not _dated(m.get("from")):
+            continue
+        b, f, u, w = m.get("body"), m["from"], m.get("until"), f"{where}.memberships[{i}]"
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if b in last:
+            prev = last[b]
+            if prev == "" or f <= prev or f.startswith(prev):
+                rep.error(f"{w}.from", f"{f} overlaps the spell before in `{b}` (until {prev or 'open'}): "
+                                       "spells run oldest first")
+        last[b] = u if _dated(u) else ""
+        if _dated(start) and f < start:
+            rep.error(f"{w}.from", f"{f} is before the country's `from` {start}")
+        if _dated(end) and (not _dated(u) or u > end):
+            rep.error(f"{w}.until", f"runs past the country's `until` {end}")
+
+
+def check_membership_bodies(countries, authorities, rep: Report):
+    """W65-03: every membership `body` is an authorities.json id, and no spell starts before the body was founded."""
+    founded = {a["id"]: str(a.get("founded", ""))[:10] for a in authorities
+               if isinstance(a, dict) and isinstance(a.get("id"), str)}
+    for recs, where in countries:
+        for i, c in enumerate(recs):
+            for j, m in enumerate((c.get("memberships") or []) if isinstance(c, dict) else []):
+                if not isinstance(m, dict) or not isinstance(m.get("body"), str):
+                    continue
+                w = f"{where}[{i}].memberships[{j}]"
+                if m["body"] not in founded:
+                    rep.error(f"{w}.body", f"`{m['body']}` is not in authorities.json")
+                elif _dated(m.get("from")) and _dated(founded[m["body"]]) \
+                        and m["from"] < founded[m["body"]][:len(m["from"])]:
+                    rep.error(f"{w}.from", f"{m['from']} is before `{m['body']}` was founded ({founded[m['body']]})")
+
+
+def membership_on(rec: dict, body: str, day: str) -> bool:
+    """W65-03: true when the country's association was in `body` on `day` (same rule as Java Bodies.memberOn)."""
+    for m in rec.get("memberships") or []:
+        f, u = m.get("from"), m.get("until")
+        if m.get("body") == body and f <= day and (u is None or day <= u or day.startswith(u)):
+            return True
+    return False
 
 
 def country_name_on(rec: dict, day: str) -> str:
@@ -1230,10 +1382,12 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
     elif spec_name == "place":
         check_place(rec, where, rep)
+    elif spec_name in ("currency", "redenomination", "country"):
+        check_currency_rules(rec, spec_name, where, rep)
+        if spec_name == "country":  # W65-01 dates and ECO-01 money both check a country row
+            check_country_dates(rec, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
-    elif spec_name == "country":
-        check_country_dates(rec, where, rep)
     elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
     elif spec_name == "official_season":
@@ -1531,13 +1685,23 @@ def check_wages(data, where: str, rep: Report):
         check_span(r, w, rep)
         if r.get("type") == "example" and r.get("weeklyPence") is None:
             rep.error(w, "an `example` needs `weeklyPence`")
-        if r.get("type") == "band":
+        if r.get("type") == "cap" and any(r.get(f) is None for f in ("country", "currency", "maxMonthly")):
+            rep.error(w, "a `cap` needs `country`, `currency` and `maxMonthly`")
+        own_money = r.get("currency") not in (None, "gbp")
+        if r.get("type") == "band" and own_money:
+            lo, hi = r.get("minWeekly"), r.get("maxWeekly")
+            if lo is None or hi is None:
+                rep.error(w, "a `band` in another money needs `minWeekly` and `maxWeekly`")
+            elif is_num(lo) and is_num(hi) and lo > hi:
+                rep.error(w, f"minWeekly {lo} is above maxWeekly {hi}")
+        elif r.get("type") == "band":
             lo, hi = r.get("minWeeklyPence"), r.get("maxWeeklyPence")
             if lo is None or hi is None:
                 rep.error(w, "a `band` needs `minWeeklyPence` and `maxWeeklyPence`")
             elif is_num(lo) and is_num(hi) and lo > hi:
                 rep.error(w, f"minWeeklyPence {lo} is above maxWeeklyPence {hi}")
-        for f in ("weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence"):
+        for f in ("weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence", "minWeekly", "maxWeekly",
+                  "maxMonthly"):
             if is_num(r.get(f)) and r[f] < 0:
                 rep.error(f"{w}.{f}", "must not be negative")
 
@@ -1827,22 +1991,235 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
-def check_gold_premium(data, where: str, rep: Report):
-    """ARG-PLAY-4: ids once; each country's days in order, each once; a premium from 1 to 10; a source or `placeholder`."""
+def _dated_by_country(r, w, rep, last, what):
+    check_sourced(r, w, rep)
+    day, key = r.get("date"), r.get("country")
+    if isinstance(day, str):
+        before = last.get(key)
+        if before is not None and day <= before:
+            rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+        last[key] = day
+
+
+def check_admission(data, where: str, rep: Report):
+    """ECO-12 (same checks in GameData): ids once; `price` above 0; each country's days in order, each once; a source
+    or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        if r.get("id") in seen:
+            rep.error(w, f"admission `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        _dated_by_country(r, w, rep, last, "admission")
+        if is_num(r.get("price")) and r["price"] <= 0:
+            rep.error(f"{w}.price", "must be above 0")
+
+
+def check_gate_shares(data, where: str, rep: Report):
+    """ECO-12 (same checks in GameData): ids once; `visitorsShare` and `levy` shares from 0 to 0.5; each country's
+    days in order, each once; a source or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        if r.get("id") in seen:
+            rep.error(w, f"gate share `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        _dated_by_country(r, w, rep, last, "gate share")
+        for k in ("visitorsShare", "levy"):
+            if is_num(r.get(k)) and not 0 <= r[k] <= 0.5:
+                rep.error(f"{w}.{k}", "must be a share from 0 to 0.5")
+
+
+TRANSFER_POINTERS = ("retainParam", "feeCapParam", "wageCapParam")
+DEADLINE_RE = re.compile(r"\d\d-\d\d")
+
+
+def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
+    """TRF-02: ids once; each country's rows in date order, each day once; `england` (the default market) present; a
+    positive fee scale; years with RESIDENCY and a quota with QUOTA only; a strictly amateur body is FREE; a pointer
+    needs `eraCompetition` and names a `league.*` parameter of era/baseline.json (retain a flag, caps numbers); a
+    deadline MM-DD; a source or `placeholder` (same per-record checks in GameData)."""
+    params = {}
+    for base, _bw in era_baselines or []:
+        for group, values in ((base or {}).get("parameters") or {}).items():
+            if isinstance(values, dict):
+                for name, v in values.items():
+                    params[f"{group}.{name}"] = v
+    seen, last, countries = set(), {}, set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"market `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        country, day = r.get("country"), r.get("from")
+        countries.add(country)
+        if isinstance(day, str):
+            before = last.get(country)
+            if before is not None and day <= before:
+                rep.error(f"{w}.from", f"{day} is not after the row before it ({before})")
+            last[country] = day
+        if is_num(r.get("feeWeeks")) and r["feeWeeks"] <= 0:
+            rep.error(f"{w}.feeWeeks", "must be positive")
+        if is_num(r.get("feeSpan")) and r["feeSpan"] < 0:
+            rep.error(f"{w}.feeSpan", "must not be negative")
+        imp = r.get("foreignImport")
+        if (imp == "RESIDENCY") != ("foreignYears" in r):
+            rep.error(f"{w}.foreignYears", "is given with RESIDENCY, and only then")
+        if (imp == "QUOTA") != ("foreignQuota" in r):
+            rep.error(f"{w}.foreignQuota", "is given with QUOTA, and only then")
+        if r.get("amateur") == "STRICT" and r.get("system") != "FREE":
+            rep.error(f"{w}.system", "a strictly amateur body holds no one: FREE")
+        pointers = [f for f in TRANSFER_POINTERS if f in r]
+        if pointers and "eraCompetition" not in r:
+            rep.error(f"{w}.eraCompetition", "an era parameter pointer needs the competition it is read for")
+        for f in pointers:
+            name = r[f]
+            if not isinstance(name, str) or not name.startswith("league."):
+                rep.error(f"{w}.{f}", "must name a `league.*` era parameter")
+            elif params and name not in params:
+                rep.error(f"{w}.{f}", f"unknown era parameter `{name}` (not in era/baseline.json)")
+            elif params:
+                flag = isinstance(params[name], bool)
+                if (f == "retainParam") != flag:
+                    rep.error(f"{w}.{f}", f"`{name}` is a {'flag' if flag else 'number'}: wrong pointer for {f}")
+        years = r.get("contractYears")  # TRF-04: the longest engagement a club may sign, in seasons
+        if isinstance(years, int) and not 1 <= years <= 5:
+            rep.error(f"{w}.contractYears", "must be from 1 to 5")
+        if is_num(r.get("signingOnMax")) and r["signingOnMax"] < 0:  # TRF-08
+            rep.error(f"{w}.signingOnMax", "must not be negative")
+        if is_num(r.get("playerShare")) and not 0 <= r["playerShare"] <= 1:
+            rep.error(f"{w}.playerShare", "must be from 0 to 1")
+        deadline = r.get("deadline")
+        if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
+            rep.error(f"{w}.deadline", "must be MM-DD")
+    if data and "england" not in countries:
+        rep.error(where, "`england` (the default market) has no row")
+
+
+def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
+    """ECO-01 (ECONOMY_1965 §2.2, same checks in GameData): minor units at least 1; a positive ratio; a redenomination
+    to the money itself is a display switch (ratio 1, a new display or minor units); redenominations in date order and
+    inside the money's life; a country's dated currencies in order without overlap."""
+    if spec_name == "currency":
+        check_sourced(rec, where, rep)
+        check_span(rec, where, rep)
+        if is_int(rec.get("minorUnits")) and rec["minorUnits"] < 1:
+            rep.error(f"{where}.minorUnits", "must be at least 1")
+        last = None
+        for i, r in enumerate(rec.get("redenominations") or []):
+            if not isinstance(r, dict) or not isinstance(r.get("date"), str):
+                continue
+            w = f"{where}.redenominations[{i}]"
+            if last is not None and r["date"] <= last:
+                rep.error(f"{w}.date", f"{r['date']} is not after the redenomination before it ({last})")
+            last = r["date"]
+            if isinstance(rec.get("from"), str) and r["date"] < rec["from"]:
+                rep.error(f"{w}.date", f"{r['date']} is before the money's `from` {rec['from']}")
+            if r.get("to") == rec.get("id"):
+                if is_num(r.get("ratio")) and r["ratio"] != 1:
+                    rep.error(f"{w}.ratio", "a redenomination to the same money is a display switch: ratio 1")
+                if r.get("display") is None and r.get("minorUnits") is None:
+                    rep.error(w, "a display switch changes `display` or `minorUnits`")
+    elif spec_name == "redenomination":
+        if is_num(rec.get("ratio")) and rec["ratio"] <= 0:
+            rep.error(f"{where}.ratio", "must be above 0 (old units per new unit)")
+        if is_int(rec.get("minorUnits")) and rec["minorUnits"] < 1:
+            rep.error(f"{where}.minorUnits", "must be at least 1")
+    elif spec_name == "country":
+        periods = rec.get("currencies") if isinstance(rec.get("currencies"), list) else []
+        last = None
+        for i, c in enumerate(periods):
+            if not isinstance(c, dict):
+                continue
+            w = f"{where}.currencies[{i}]"
+            frm, until = c.get("from"), c.get("until")
+            if isinstance(frm, str) and isinstance(until, str) and until < frm:
+                rep.error(w, f"`until` {until} is before `from` {frm}")
+            if i > 0 and not isinstance(frm, str):
+                rep.error(f"{w}.from", "only the first currency of a country may have no `from`")
+            if last is not None and isinstance(frm, str) and frm <= last:
+                rep.error(f"{w}.from", f"{frm} overlaps the currency before it (until {last})")
+            if i < len(periods) - 1 and not isinstance(until, str):
+                rep.error(f"{w}.until", "only the last currency of a country may have no `until`")
+            last = until if isinstance(until, str) else None
+
+
+def check_currencies(data, where: str, rep: Report):
+    """ECO-01: a redenomination's new money starts on its day (its `from`, when given) and the old one ends before
+    it; a chain of redenominations never comes back to a money it left."""
+    by_id = {r.get("id"): r for r, _ in recs(data, where) if isinstance(r.get("id"), str)}
+    for r, w in recs(data, where):
+        for i, d in enumerate(r.get("redenominations") or []):
+            if not isinstance(d, dict) or d.get("to") == r.get("id"):
+                continue
+            target = by_id.get(d.get("to"))
+            if target is not None and isinstance(target.get("from"), str) and target["from"] != d.get("date"):
+                rep.error(f"{w}.redenominations[{i}].date",
+                          f"{d.get('date')} is not the day `{d.get('to')}` starts ({target['from']})")
+            if isinstance(r.get("until"), str) and isinstance(d.get("date"), str) and r["until"] >= d["date"]:
+                rep.error(f"{w}.until", f"{r['until']} is not before the redenomination of {d['date']}")
+    for start in by_id:
+        seen, cur = {start}, start
+        while True:
+            nxt = [d.get("to") for d in (by_id.get(cur) or {}).get("redenominations") or []
+                   if isinstance(d, dict) and d.get("to") != cur]
+            if not nxt:
+                break
+            cur = nxt[-1]
+            if cur in seen:
+                rep.error(f"{where} `{start}`", f"redenominations come back to `{cur}`")
+                break
+            seen.add(cur)
+
+
+def check_exchange_rates(data, where: str, rep: Report):
+    """ECO-02 (same checks in GameData): ids once; exactly one positive `perPivot` / `inPivot`; a money is never its
+    own pivot; each money's days in order per market, each once; a source or `placeholder`. ECO-03: a `gold-premium`
+    record (and only one) is quoted against `gold-coin` with a `perPivot` from 1 to 10 paper units per gold unit."""
     seen, last = set(), {}
     for r, w in recs(data, where):
         check_sourced(r, w, rep)
         if r.get("id") in seen:
-            rep.error(w, f"gold premium `{r.get('id')}` is listed twice")
+            rep.error(w, f"exchange rate `{r.get('id')}` is listed twice")
         seen.add(r.get("id"))
-        day, country = r.get("date"), r.get("country")
+        given = [k for k in ("perPivot", "inPivot") if r.get(k) is not None]
+        if len(given) != 1:
+            rep.error(w, "give exactly one of `perPivot` / `inPivot`")
+        for k in given:
+            if is_num(r.get(k)) and r[k] <= 0:
+                rep.error(f"{w}.{k}", "must be above 0")
+        if r.get("pivot") is not None and r.get("pivot") == r.get("currency"):
+            rep.error(f"{w}.pivot", "a money is not quoted against itself")
+        day, key = r.get("date"), (r.get("currency"), r.get("market") or "official")
         if isinstance(day, str):
-            before = last.get(country)
+            before = last.get(key)
             if before is not None and day <= before:
                 rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
-            last[country] = day
-        if is_num(r.get("premium")) and not 1 <= r["premium"] <= 10:
-            rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
+            last[key] = day
+        premium, coin = r.get("market") == "gold-premium", r.get("pivot") == "gold-coin"
+        if premium != coin:
+            rep.error(f"{w}.pivot", "a `gold-premium` record is quoted against `gold-coin`, and only it")
+        if premium and r.get("perPivot") is None:
+            rep.error(w, "a gold premium gives `perPivot` (paper units per gold unit)")
+        if premium and is_num(r.get("perPivot")) and not 1 <= r["perPivot"] <= 10:
+            rep.error(f"{w}.perPivot", "a gold premium is from 1 to 10 paper units per gold unit")
+
+
+def check_price_index(data, where: str, rep: Report):
+    """ECO-07 (same checks in GameData): ids once; `index` above 0; each country's days in order, each once; a source
+    or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"price index `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if is_num(r.get("index")) and r["index"] <= 0:
+            rep.error(f"{w}.index", "must be above 0")
+        day, key = r.get("date"), r.get("country")
+        if isinstance(day, str):
+            before = last.get(key)
+            if before is not None and day <= before:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+            last[key] = day
 
 
 def check_injuries(data, where: str, rep: Report):
@@ -2083,7 +2460,11 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
-               "finances/gold_premium.json": check_gold_premium,
+               "finances/admission.json": check_admission,
+               "finances/gate_shares.json": check_gate_shares,
+               "currencies.json": check_currencies,
+               "exchange_rates.json": check_exchange_rates,
+               "price_index.json": check_price_index,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
@@ -2330,8 +2711,9 @@ def check_bodies(data, where: str, rep: Report):
 BODY_POWERS = {"laws", "eligibility", "wages-transfers", "competition", "internationals", "discipline", "grounds"}
 BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClubs", "seats", "confidence", "sources",
                "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
-               "founding"}
-BODY_KINDS = {"international", "national", "league", "county", "regional", "federation"}
+               "founding", "nameHistory"}
+# W65-04 (D73, WORLD_1965 4.2): `world` (FIFA) and `confederation` (GOVERNING_BODIES 2.1)
+BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation"}
 
 
 def _body_date(v):
@@ -2381,12 +2763,47 @@ def check_body_v2(b: dict, w: str, rep: Report):
     for j, o in enumerate(b.get("offices", [])):
         if not isinstance(o, dict) or not isinstance(o.get("id"), str) or not is_int(o.get("seats")) or o["seats"] < 0:
             rep.error(f"{w}.offices[{j}]", "expected {id, seats 0 or more}")
+    check_body_names(b, w, rep)
     if "founding" in b:
         f = b["founding"]
         if not isinstance(f, dict) or _body_date(f.get("anchor")) is None:
             rep.error(f"{w}.founding", "expected {anchor yyyy-mm-dd, by, pressure}")
         elif start and abs((_body_date(f["anchor"]) - start).days) > 1:
             rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
+
+
+def check_body_names(b: dict, w: str, rep: Report):
+    """W65-04: optional `nameHistory` [{from, until?, name}] (yyyy[-mm[-dd]], compared as text like a country's):
+    names run oldest first, none before the body's `from` or after its `dissolved`, no empty name."""
+    names = b.get("nameHistory")
+    if names is None:
+        return
+    if not isinstance(names, list) or not names:
+        rep.error(f"{w}.nameHistory", "expected a non-empty list of {from, until, name}")
+        return
+    start, end, last = str(b.get("from", "")), b.get("dissolved"), None
+    for i, n in enumerate(names):
+        nw = f"{w}.nameHistory[{i}]"
+        if not isinstance(n, dict) or not _dated(n.get("from")) or not isinstance(n.get("name"), str)                 or not n["name"].strip():
+            rep.error(nw, "expected {from yyyy[-mm[-dd]], until, name}")
+            continue
+        f, u = n["from"], n.get("until")
+        if set(n) - {"from", "until", "name"}:
+            rep.error(nw, f"unknown field(s) {sorted(set(n) - {'from', 'until', 'name'})}")
+        if u is not None and (not _dated(u) or u < f):
+            rep.error(f"{nw}.until", "expected a date not before `from`")
+        if last is not None and f <= last:
+            rep.error(f"{nw}.from", f"{f} is not after the name before ({last}): names run oldest first")
+        last = f
+        if _dated(start) and f < start[:len(f)]:
+            rep.error(f"{nw}.from", f"{f} is before the body's `from` {start}")
+        if isinstance(end, str) and f > end:
+            rep.error(f"{nw}.from", f"{f} is after the body was dissolved ({end})")
+
+
+def body_name_on(b: dict, day: str) -> str:
+    """W65-04: the name a body bore on `day` (same rule as country_name_on and Java LivingHistoryData.nameOn)."""
+    return country_name_on(b, day)
 
 
 def check_body_links(files, authority_ids: set, rep: Report):
@@ -2580,6 +2997,38 @@ def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
                 rep.error(wa, f"active rows of `{ea}` overlap in region and event (also {wb})")
 
 
+def era_value_problem(param: str, value) -> str | None:
+    """ER65-02: what is wrong with one value of a known era parameter (a baseline value or a `set` effect), or None:
+    a word outside its list, a count that is not a whole number in range, a transfer deadline that is not empty or
+    MM-DD. Other parameters are checked by type only."""
+    if param in ERA_WORDS and isinstance(value, str) and value not in ERA_WORDS[param]:
+        return f"`{param}` `{value}` is not one of {', '.join(ERA_WORDS[param])}"
+    if param in ERA_COUNTS and is_number(value):
+        lo, hi = ERA_COUNTS[param]
+        if value != int(value) or not lo <= value <= hi:
+            return f"`{param}` {value} must be a whole number from {lo} to {hi}"
+    if param == "league.transferDeadline" and isinstance(value, str) and value \
+            and not ERA_MONTH_DAY_RE.fullmatch(value):
+        return f"`{param}` `{value}` must be empty (no deadline) or MM-DD"
+    return None
+
+
+def era_baseline_problems(params: dict) -> list:
+    """ER65-02: the baseline's parameters taken together: no more substitutes than men named, an average only with
+    AVERAGES relegation, a draw worth less than a win."""
+    out = []
+    subs, named = params.get("rules.maxSubstitutes"), params.get("rules.substitutesNamed")
+    if is_number(subs) and is_number(named) and subs > named:
+        out.append(f"`rules.maxSubstitutes` {subs} is more than `rules.substitutesNamed` {named}")
+    rel, seasons = params.get("league.relegation"), params.get("league.averageSeasons")
+    if isinstance(rel, str) and is_number(seasons) and (rel == "AVERAGES") != (seasons > 0):
+        out.append("`league.averageSeasons` is more than 0 with `league.relegation` AVERAGES, and only then")
+    win, draw = params.get("league.pointsWin"), params.get("league.pointsDraw")
+    if is_number(win) and is_number(draw) and draw >= win:
+        out.append(f"`league.pointsDraw` {draw} is not less than `league.pointsWin` {win}")
+    return out
+
+
 def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list, mod_packs=frozenset()):
     """H-06: era/baseline.json (the 1888-89 value of every parameter) and era/events.json (dated changes).
     MOD-01b: a mod pack's event text may come from a language pack, so a key missing in the game's bundles is a
@@ -2618,9 +3067,14 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                     rep.error(f"{where}.{g}.{name}", "value must be a number, true/false or text")
                 else:
                     params[f"{g}.{name}"] = val
+                    problem = era_value_problem(f"{g}.{name}", val)
+                    if problem:
+                        rep.error(f"{where}.{g}.{name}", problem)
         for g in ERA_GROUPS:
             if g not in groups:
                 rep.error(where, f"missing parameter group `{g}`")
+        for problem in era_baseline_problems(params):
+            rep.error(where, problem)
 
     bundles = read_bundle_values(root)
     seen: dict[str, str] = {}      # event id -> where
@@ -2684,6 +3138,8 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                          (is_number(base) and is_number(val))
                     if not ok:
                         rep.error(fw, f"value {json.dumps(val)} does not match the type of `{p}` ({type(base).__name__})")
+                    elif era_value_problem(p, val):
+                        rep.error(fw, era_value_problem(p, val))
                 elif op in ("scale", "add"):
                     if not (is_number(base) and is_number(val)):
                         rep.error(fw, f"`{op}` needs a numeric parameter and a number (`{p}`)")
@@ -3626,6 +4082,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_events: list[tuple[object, str]] = []
     era_bodies: list[tuple[object, str]] = []
     authority_ids: set = set()
+    authority_rows: list = []
+    country_files: list[tuple[list, str]] = []
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
@@ -3774,6 +4232,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     continue
             else:
                 spec = PACK_FILES.get(f)
+                if spec is None and f in RETIRED_FILES:
+                    rep.error(where, f"retired data file: {RETIRED_FILES[f]}")
+                    continue
                 if spec is None:
                     rep.error(where, "unknown data file")
                     continue
@@ -3799,10 +4260,15 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 pyramid_files.append((data, where))
             if spec_name == "authority":
                 authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
+                authority_rows.extend(data)
+            if spec_name == "country":  # W65-03: memberships name authorities (cross-file)
+                country_files.append((data, where))
             if spec_name == "contract_band":
                 check_contract_bands(data, where, rep)
             if spec_name == "economy":
                 check_economies(data, where, rep)
+            if spec_name == "transfer_market":
+                check_transfer_markets(data, where, rep, era_baselines)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
         for sid in manifest.get("seasons", []):
@@ -3819,6 +4285,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_membership_bodies(country_files, authority_rows, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
@@ -3885,7 +4352,65 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
         n_ph = sum(1 for p in people.values() if p.get("confidence") == "placeholder")
         if n_ph:
             rep.warn(f"season {sid}", f"{n_ph} people are placeholders")
+    check_foreign_manifest(root.parent / "foreign" / "leagues.json", s, rep)
     return rep
+
+
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes"}
+
+
+def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
+    """W65-07: foreign/leagues.json (WORLD_1965 5.3): unique ids, a known country, a calendar code, a detail word,
+    its CSV beside it whose first season is the entry's firstYear."""
+    if not path.exists():
+        return
+    where = "foreign/leagues.json"
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        rep.error(where, f"not JSON: {e}")
+        return
+    if not isinstance(entries, list):
+        rep.error(where, "must be a list of leagues")
+        return
+    seen = set()
+    for i, e in enumerate(entries):
+        if not isinstance(e, dict):
+            rep.error(f"{where}[{i}]", "a league must be an object")
+            continue
+        w = f"{where} `{e.get('id')}`"
+        for k in sorted(set(e) - FOREIGN_FIELDS):
+            rep.error(w, f"unknown field `{k}`")
+        for k in ("id", "country", "resource"):
+            if not isinstance(e.get(k), str) or not e.get(k):
+                rep.error(w, f"`{k}` must be a non-empty string")
+        if e.get("id") in seen:
+            rep.error(w, "duplicate id")
+        seen.add(e.get("id"))
+        country = e.get("country")
+        if isinstance(country, str) and s.ids.get("country") and country.lower() not in s.ids["country"]:
+            rep.error(w, f"unknown country `{country}`")
+        if e.get("calendar", "CY") not in COUNTRY_CALENDARS:
+            rep.error(w, f"calendar must be one of {sorted(COUNTRY_CALENDARS)}")
+        if "detail" in e and detail_word(e["detail"]) is None:
+            rep.error(w, f"unknown detail `{e['detail']}`")
+        if not is_int(e.get("firstYear")):
+            rep.error(w, "`firstYear` must be a whole year")
+        data = e.get("data")
+        if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
+            rep.error(w, "`data` must be a non-empty list of file names")
+        res = e.get("resource")
+        if isinstance(res, str) and res:
+            csv_path = path.parent.parent / res
+            if not csv_path.exists():
+                rep.error(w, f"no resource {res} (python tools/data/build_foreign.py)")
+            elif is_int(e.get("firstYear")):
+                years = [int(l.split(",")[1]) for l in csv_path.read_text(encoding="utf-8").splitlines()
+                         if l[:2] in ("m,", "p,", "t,")]
+                if not years:
+                    rep.error(w, f"{res} has no season")
+                elif min(years) != e["firstYear"]:
+                    rep.error(w, f"firstYear {e['firstYear']} but {res} starts in {min(years)}")
 
 
 def resolve(kind: str, rid: str, aliases, ids, depth: int = 0):

@@ -176,7 +176,7 @@ public final class CareerLanguages {
         }
         int fee = interpreterFee(game, club, man);
         if (!human) {
-            boolean can = club.getClubBalance() != null && club.getClubBalance().compareTo(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(fee * 20)) > 0;
+            boolean can = club.getClubBalance() != null && com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(fee * 20)) > 0;
             offer.setGoBetween(can ? INTERPRETER : null);
         }
         if (SECRETARY.equals(offer.getGoBetween()) && !goBetweenAvailable(game, club, man)) {
@@ -306,7 +306,8 @@ public final class CareerLanguages {
         if (club == null || pence <= 0) {
             return;
         }
-        BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence);
+        // ECO-06: booked in the club's own money
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence));
         com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(club.getId(), now,
                 now, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
         e.setAdministrativeExpenses(cost);

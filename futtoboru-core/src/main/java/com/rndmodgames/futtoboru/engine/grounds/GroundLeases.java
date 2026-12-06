@@ -98,7 +98,7 @@ public final class GroundLeases {
     }
 
     private static BigDecimal balance(Club club) {
-        return club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club) /* ECO-06: weighed against pounds */;
     }
 
     private static BigDecimal pounds(double v) {

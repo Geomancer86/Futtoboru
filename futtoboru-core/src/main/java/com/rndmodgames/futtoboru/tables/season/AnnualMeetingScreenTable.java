@@ -113,8 +113,8 @@ public class AnnualMeetingScreenTable extends VisTable {
         columns.add(side("agm_screen_spending", page.spending)).left();
         body.add(columns).left().row();
         if (page.balanceStart != null && page.balanceEnd != null) {
-            body.add(new WrapLabel(LanguageModLoader.format("agm_screen_balance", Money.format(page.balanceStart),
-                    Money.format(page.balanceEnd)))).left().row();
+            body.add(new WrapLabel(LanguageModLoader.format("agm_screen_balance", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(page.balanceStart),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(page.balanceEnd)))).left().row();
         }
     }
 
@@ -125,7 +125,7 @@ public class AnnualMeetingScreenTable extends VisTable {
         t.add(head).left().colspan(2).row();
         for (Line l : lines) {
             t.add(new WrapLabel(text(AnnualMeetingPage.lineKey(l)))).left().width(UiTheme.size("col.label"));
-            t.add(new WrapLabel(Money.format(l.getAmount()))).right().width(UiTheme.size("col.number")).row();
+            t.add(new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(l.getAmount()))).right().width(UiTheme.size("col.number")).row();
         }
         return t;
     }
@@ -190,7 +190,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             Question question = page.questions.get(q);
             VisLabel ask = new WrapLabel(LanguageModLoader.format(AnnualMeetingPage.questionKey(question),
                     question.getMember().isEmpty() ? text("agm_screen_a_member") : question.getMember(),
-                    Money.format(question.getAmount())));
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(question.getAmount())));
             ask.setWrap(true);
             body.add(ask).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
             VisTable options = new VisTable(true);

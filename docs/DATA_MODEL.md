@@ -107,8 +107,9 @@ the list above. A pack that would outgrow 10 000 numbers needs a new rule (a sec
 - **Renaming:** only the alias (above); the new id inherits the old id's number.
 - `validate.py` checks it: every record has a number, numbers unique across kinds and packs, inside the range and
   below `next`; an entry without a record must be retired or an old (aliased) id. `assign_ids.py --check` fails when
-  a record has no number. Numbers 900 000-999 999 are for objects built at load (copies, random contracts), 1 000 000+
-  for play.
+  a record has no number. Numbers 900 000-999 999 are for objects built at load (copies, random contracts): the start
+  world takes 900 000-949 999, the later clubs (founding-day entrants, their grounds and men) 950 000+ so a new
+  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play.
 
 ## Quality: confidence and sources
 Every person has `confidence`: `unverified` (typed by hand from the cited pages, may have errors; the default),
@@ -321,6 +322,9 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
   advert / tip / agent / released / own; status due / offered / unpaid / listed / ignored), `adverts` = `[{club,
   newspaper, wanted, placed, costPence, replies}]`, `notRetainedListSeason`; `Person.previousClubId` (the club he last
   left). An advert or an agent's fee is one `ClubExpenses` record of period type `ONE_OFF`.
+  TRF-09: an `SaveGame.approaches` entry whose fee crossed moneys keeps `fromCountry`, `toCountry`, `feeCurrency` (the
+  buyer's book money), `feeOriginal` (the fee in it), `feeReceivedCurrency` (the seller's) and `feeRate` (seller's units
+  per buyer's unit on the day of the move); all absent for a fee in one money (optional, no save step).
 - Java: `GameData` checks the same rules; `RecruitmentData` and `LanguageData` (from `DatabaseLoader`) are the
   read-only lookups.
 
@@ -488,7 +492,7 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 
 `discipline/rules.json` (pack level, `discipline-rule`: `id`, `value`, `confidence`; ids 1097-1111), all `placeholder`: the rate (`man-week-rate`, `low-spirits-weight`, `first-month-days`), the answer (`reply-days`, `low-spirits-below`, `lenient`, `accept-gain`, `out-spirits`), the fine band (`fine-min`, `fine-max`, `fine-step`, `repeat-days`) and the offence-kind weights (`kind-absence`, `kind-late-train`, `kind-drink`; kinds sourced in kind). Read by `DisciplineCases` (DIS-01). Save: `SaveGame.disciplineCases`, `Player.suspendedUntil`, `Match.homeOutIds/awayOutIds` (all optional).
 
-`finances/rules.json` (pack level, `finance-rule`: `id`, `value`, `confidence`; ids 1168-1190), all `placeholder` (CAL-01e, the 1888 constants `ExpenseCalculator` had): ground-value shares a year (`ground-upkeep-share` 0.05, `pitch-upkeep-share` 0.02), fallbacks (`default-ground-value`, `default-ground-capacity`), weekly pounds as min/max draw bands (`kit-*` per man, `trainer-*`, `groundsman-*`, `admin-*`, `medical-*`, `insurance-*`, `training-*`, `entertainment-*`), `capacity-per-groundsman`, `secretary-wage` (1.50) and `close-season-admin` (0.5). Read by `FinanceRules` (code defaults equal the shipped values).
+`finances/rules.json` (pack level, `finance-rule`: `id`, `value`, `confidence`; ids 1168-1190), all `placeholder` (CAL-01e, the 1888 constants `ExpenseCalculator` had): ground-value shares a year (`ground-upkeep-share` 0.05, `pitch-upkeep-share` 0.02), fallbacks (`default-ground-value`, `default-ground-capacity`), weekly pounds as min/max draw bands (`kit-*` per man, `trainer-*`, `groundsman-*`, `admin-*`, `medical-*`, `insurance-*`, `training-*`, `entertainment-*`), `capacity-per-groundsman`, `secretary-wage` (1.50) and `close-season-admin` (0.5). Read by `FinanceRules` (code defaults equal the shipped values). ECO-08: money figures carry `baseYear` and `currency` (absent = 1888, `gbp`); `Inflation.costFactor` carries a figure to the game date by the `price_index` ratio from its base year (Off: frozen at the career start). Admission takes no price factor.
 
 `contracts/advice.json` (pack level, `advice-rule`: `id`, `value`, `confidence`; ids 1112-1150), all `placeholder`: the retained-list advice (RET-02b). Trainer thresholds (`form-*`, `*-share`, `age-*`, `condition-poor-below`, `long-injury-days`, `spirits-low-below`) and weights (`w-<reason>`), his verdict cuts (`trainer-keep-from`, `trainer-cheap-from`, `cheap-wage-share`); committee thresholds (`wage-low-upto`, `wage-high-from`, `crowd-*-tier`) and weights that only order its reasons (its verdict is `CommitteeView`, the 1 May rule). Read by `engine/contracts/RetainedAdvice`.
 
@@ -508,9 +512,26 @@ History screen ("Officials of the season") and on the page of a man who is also 
   `linesman` only from the `ifab-1891-referee-linesmen` effective day (warning, read from era/events.json).
   Every count is a floor: the source transcribes Everton's matches and the FA Cup finals only.
 
+## World bodies and memberships (W65-03, D73)
+FIFA (1904) and the confederations (`conmebol`, `afc`, `uefa`, `caf`, `concacaf`, `ofc`) are `authorities.json`
+records (level 1, sourced founding day). A country row may carry `memberships`: `{body, from, until?, confidence?,
+sources, notes?}`, one per spell (the British associations: three FIFA spells). `body` is an authorities.json id; a
+spell never starts before the body's founding day, spells in one body run oldest first without overlap (a partial
+`until` covers its year or month), and they lie inside the country's own `from`/`until`. Lookup:
+`engine/era/Bodies.memberOn(country, body, day)`; nothing in gameplay reads it yet (CONT-xx will).
+
+W65-04: `era/bodies.json` holds FIFA (`kind: world`), CONMEBOL, UEFA and CONCACAF (`kind: confederation`) and the
+associations of T1/T2 plus the Irish, Welsh, CONMEBOL and Mexican ones (`kind: national`). An association's
+FIFA/confederation `parents` are its country's `memberships` as full dates (`until` exclusive), clipped to the body's
+life (FFF from 1919, `dfb` 1900-1940, `dfb-1950` for West Germany); the world body's `members` mirror them seat for
+seat (`tools/data/test_world_bodies.py`). Powers sit on T2 bodies only; none meets. A body may carry `nameHistory`
+(`{from, until?, name}`, the country rule): the `aafl` is today's AFA (`LivingHistoryData.nameOn`).
+
 ## Competitions v2: pyramids, format blocks, qualification (C2-01, D73)
-Schema only ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); the core files ship empty and nothing in the game
-reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key
+Schema ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); nothing in the game reads it yet. C2-03 ships England
+1888-1939 as the code plays it: pyramid `england-fl` (levels, test matches 1892-93..1897-98, automatic from 1898-99,
+Third Division moves, re-election exits), the FA Cup's 1888 `format`/`stages` and its exemption edges, `table` blocks
+on the League divisions; `football-league-second` moved into core (number kept via `moved`). Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key
 (`from`/`until`) is `1888-89`, `1899-1900` or `1891` (calendar year); `until` is never before `from`.
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
@@ -532,6 +553,37 @@ reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`C
   CUP_RUNNER_UP_IF_DOUBLE with `competition`; HOLDER; INVITATION `clubs`; NOMINEE; PYRAMID `pyramid`; STAGE `stage`),
   `constraints` (oneClubPerCity, notAlreadyIn), `excludeIfIn`, `perAssociation`, `fallback` (NEXT_PLACE, RUNNER_UP,
   NONE), `sources`, `confidence`.
+
+## Currencies (ECO-01, D73)
+`core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until
+ECO-04/05): `id`, `name`, `symbol`, `code`, `minorUnits` (minor units per main unit: 240 for £sd, 100, 1 for whole
+lire), `display` (`sd`/`decimal`), `from`, `until`, `redenominations` (`date`, `to`, `ratio` = old units per new unit,
+optional `minorUnits`/`display` after it; `to` the money itself with ratio 1 = a display switch, Decimal Day 1971),
+`sources`, `confidence`. A country row may carry dated `currencies: [{currency, from, until}]` (in order, no overlap,
+only the first open at the start and the last open at the end); `currencyPerPound`/`goldPerPound` stay read for old data.
+
+`core/exchange_rates.json` (ECO-02), spec `exchange_rate`, no runtime ids (read by `engine/finances/FxRates`):
+`id`, `currency`, `date` (holds until that money's next record; before its first, the first holds), `pivot` (`gold` =
+the gold of a pre-1914 pound, `usd`, `gbp`), exactly one of `perPivot` (money per pivot unit) / `inPivot` (pivot units
+per money: US$ 2.80 a pound), `regime` (gold/paper/peg/float/controlled), `market` (official default, free),
+`sources`, `confidence`. A record may sit in the money before or after a redenomination (the `Currencies` ratio bridges it).
+
+`core/price_index.json` (ECO-07), spec `price_index`, no runtime ids (read by `engine/finances/PriceIndex`; the
+today's-value hover reads the `england` series): `id`, `country`, `currency` (the country's money on that day), `date`,
+`index` (price level counted in that money), `sources`, `confidence`. Straight lines between records in fractional
+years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
+records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
+
+## Transfer markets (TRF-02, D73)
+`core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
+country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
+trades under `england`'s, which must exist. Fields: `system` (`FREE`/`RETAIN_1893`/`RETAIN_1963`/`PASE`/
+`LIFE_CONTRACT`/`STATE`), `amateur` (`NONE`/`STRICT`/`STATE`; `STRICT` needs `FREE`), `feeWeeks`/`feeSpan` (a rival's
+opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (`OPEN`/`RESIDENCY` + `foreignYears`/
+`QUOTA` + `foreignQuota`/`CLOSED`), `foreignCounts`. Rules that are era events stay there: `retainParam`,
+`feeCapParam`, `wageCapParam` name a `league.*` era parameter, read for `eraCompetition` (`TransferFees`, `WageCap`).
+TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no limit) and `playerShare` (0-1, the
+man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in

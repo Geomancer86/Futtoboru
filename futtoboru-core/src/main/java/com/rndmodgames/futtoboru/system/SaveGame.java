@@ -69,6 +69,13 @@ public class SaveGame implements Serializable {
      *  - TODO: when the game is being played we have to make sure we always use the most recent/updated data version and not the original static data from the DatabaseLoader
      */
     private Authority mainAuthority;
+
+    /**
+     * C2-04 (D73, COMPETITIONS_V2 §3, §4.3): every live governing body that runs leagues, the main authority first
+     * ({@link #getBodies}). {@link com.rndmodgames.futtoboru.engine.season.Leagues#all} iterates these, not one body's
+     * list. A save of version 7 or older gets {@code [mainAuthority]} from its migration (SAVE_VERSION 8).
+     */
+    private List<Authority> bodies = new ArrayList<>();
     
     /**
      * Competitions
@@ -267,6 +274,8 @@ public class SaveGame implements Serializable {
 
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+    /** TRF-07: men lent between clubs from 1966-67 (engine/recruitment/Loans), kept after the return. Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Loan> loans = new ArrayList<>();
     /** SCOT-PRO: men sent north to lure a Scot south before 1893 (engine/recruitment/ScotchProfessors). Optional. */
     private List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> scotchApproaches = new ArrayList<>();
     /** ARG-PLAY-3: "amateurismo marron" cases: money or a job slipped to a man under an amateur body. Optional. */
@@ -829,6 +838,14 @@ public class SaveGame implements Serializable {
         return scotchApproaches;
     }
 
+    /** TRF-07: @return the loans, running and returned (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Loan> getLoans() {
+        if (loans == null) {
+            loans = new ArrayList<>();
+        }
+        return loans;
+    }
+
     /** @return the close-season approaches (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.Approach> getApproaches() {
         if (approaches == null) {
@@ -1109,8 +1126,43 @@ public class SaveGame implements Serializable {
         return mainAuthority;
     }
 
+    /** Sets the main authority; it becomes (or replaces the old main authority as) the first of {@link #getBodies}. */
     public void setMainAuthority(Authority mainAuthority) {
+        Authority old = this.mainAuthority;
         this.mainAuthority = mainAuthority;
+        if (bodies == null) {
+            bodies = new ArrayList<>();
+        }
+        if (old != null && old != mainAuthority) {
+            bodies.remove(old);
+        }
+        firstBody();
+    }
+
+    /**
+     * C2-04: the governing bodies that run leagues in this game (never null), the main authority first. A game whose
+     * main authority was set without {@link #setMainAuthority} gets it put first here.
+     */
+    public List<Authority> getBodies() {
+        if (bodies == null) {
+            bodies = new ArrayList<>();
+        }
+        firstBody();
+        return bodies;
+    }
+
+    /** C2-04: adds a governing body after the ones already held (no duplicates). */
+    public void addBody(Authority body) {
+        if (body != null && !getBodies().contains(body)) {
+            bodies.add(body);
+        }
+    }
+
+    private void firstBody() {
+        if (mainAuthority != null && (bodies.isEmpty() || bodies.get(0) != mainAuthority)) {
+            bodies.remove(mainAuthority);
+            bodies.add(0, mainAuthority);
+        }
     }
 
     /** CHARITY-01: the charity cup records, made on first use (an older save has none). */

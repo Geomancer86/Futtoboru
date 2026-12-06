@@ -623,6 +623,16 @@ public class SettingsScreen implements Screen {
         if (WorldOptions.worldMode(current).nonDefault()) {
             worldRow(pane, text("world_mode"), text(WorldOptions.worldMode(current).labelKey()), help);
         }
+        // LD-02: the league detail (an older save reads as the historical world) and any hand changes
+        worldRow(pane, text("league_detail_label"),
+                com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords.presetWord(WorldOptions.leagueDetail(current)),
+                help);
+        java.util.Map<String, com.rndmodgames.futtoboru.system.newgame.Detail> detailOverrides =
+                WorldOptions.leagueDetailOverrides(current);
+        if (!detailOverrides.isEmpty()) {
+            worldRow(pane, text("league_detail_overrides_label"),
+                    com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords.overridesText(detailOverrides), help);
+        }
         livingHistoryRows(pane, current, help);
         // TAC-13: the anachronism option (tactic steps outside their era), shown only when the career has it on
         if (WorldOptions.anachronism(current)) {

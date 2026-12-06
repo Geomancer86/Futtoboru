@@ -484,6 +484,12 @@ public class LeagueDetailScreenTable extends VisTable {
                 return LanguageModLoader.getValue("league_tb_head_to_head");
             case ALPHABETICAL:
                 return LanguageModLoader.getValue("league_tb_alphabetical");
+            case HEAD_TO_HEAD_GOALS:
+                return LanguageModLoader.getValue("league_tb_head_to_head_goals");
+            case WINS:
+                return LanguageModLoader.getValue("league_tb_wins");
+            case LOTS:
+                return LanguageModLoader.getValue("league_tb_lots");
             default:
                 return breaker.toString();
         }

@@ -181,7 +181,7 @@ public final class AwayVenues {
 
     /** TR-6a: as {@link #aiPick(Club, Match, int, double)}, the tier the tie asks for moved by the club's profile. */
     public static String aiPick(Club club, Match tie, int days, double purseTimes, String profile) {
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         List<Tier> tiers = tierList();
         int from = tiers.indexOf(tier(TrainingProfiles.tierFor(profile, aiWant(tie))));
         for (int i = from; i >= 0; i--) {

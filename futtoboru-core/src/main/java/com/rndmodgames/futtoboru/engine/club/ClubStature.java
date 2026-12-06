@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -291,7 +292,7 @@ public final class ClubStature {
         }
         if (place != null && size > 0) {
             double frac = size == 1 ? 1 : clamp01((double) (size - place) / (size - 1));
-            int level = league.getLevel() != null ? league.getLevel() : 1;
+            int level = com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, league); // C2-05b: per pyramid (a missing level read 1)
             double target = level <= 1 ? 40 + 60 * frac : 10 + 50 * frac;
             d += PLACE_PULL * (target - now);
         }
@@ -349,7 +350,7 @@ public final class ClubStature {
     }
 
     private static BigDecimal balance(Club club) {
-        return club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club) /* ECO-06: weighed against pounds */;
     }
 
     private static double clampStep(double v, double step) {

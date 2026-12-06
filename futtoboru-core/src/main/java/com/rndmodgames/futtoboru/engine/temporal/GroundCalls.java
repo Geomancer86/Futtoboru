@@ -221,7 +221,7 @@ public final class GroundCalls {
         }
         Message m = Postponements.letter(game, p, home, away);
         String refundLine = refund.signum() > 0
-                ? LanguageModLoader.format("ground_call_refund", Money.format(refund))
+                ? LanguageModLoader.format("ground_call_refund", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(home, refund))
                 : LanguageModLoader.getValue("ground_call_no_refund");
         // the ordinary letter says the tickets stand; this call-off hands them back
         m.setPlainTextMessage(m.getPlainTextMessage().replace(LanguageModLoader.getValue("msg_postponed_gate"),

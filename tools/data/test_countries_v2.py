@@ -41,9 +41,10 @@ def add_state(pack, **fields):
 
 def test_shipped_countries_still_parse_and_v2_fields_are_accepted(pack):
     shipped = json.loads((validate.DEFAULT_ROOT / "core" / "countries.json").read_text(encoding="utf-8"))
-    assert len(shipped) == 200
+    assert len(shipped) == 206  # W65-02: six historical states added
     add_state(pack, **{"from": "1922-12-30", "until": "1991-12-26", "successors": ["austria", "poland"],
-                       "nameHistory": [{"from": "1922-12-30", "name": "Soviet Union"}], "calendar": "CY"})
+                       "nameHistory": [{"from": "1922-12-30", "name": "Soviet Union"}], "calendar": "CY",
+                       "memberships": []})  # W65-03: Germany's real FIFA spells fall outside these dates
     assert errors(pack) == ""
 
 

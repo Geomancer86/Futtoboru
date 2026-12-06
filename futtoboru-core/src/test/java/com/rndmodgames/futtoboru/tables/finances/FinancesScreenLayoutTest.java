@@ -95,6 +95,7 @@ class FinancesScreenLayoutTest extends BaseTest {
             stage.dispose();
         }
         world.club(0).setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
+        world.club(0).setBookCurrency("ars-mn"); // ECO-06: its books (the figures set above) are pesos
         // the world's season stays 1888-89 (the chart spans the season): before the series, the first value holds
         BigDecimal premium = com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(world.club(0).getCountry(),
                 world.game.getGameDate().toLocalDate());

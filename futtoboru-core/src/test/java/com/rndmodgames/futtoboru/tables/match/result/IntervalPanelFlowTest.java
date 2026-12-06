@@ -137,10 +137,14 @@ class IntervalPanelFlowTest extends BaseTest {
     }
 
     private static Stage stage() {
+        return stage(1280, 720);
+    }
+
+    private static Stage stage(int width, int height) {
         Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
                 (proxy, method, args) -> defaultOf(method.getReturnType()));
         Stage stage = new Stage(new ScreenViewport(), batch);
-        stage.getViewport().update(1280, 720, true);
+        stage.getViewport().update(width, height, true);
         return stage;
     }
 
@@ -314,7 +318,11 @@ class IntervalPanelFlowTest extends BaseTest {
             assertTrue(shown.contains(name), "the hurt man is named: " + shown);
             assertFalse(shown.contains("hurt_") || shown.contains("interval_"), "no raw key: " + shown);
             for (HurtCall c : HurtCall.values()) {
-                assertNotNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + c.name()), c.name());
+                if (c == HurtCall.SUBSTITUTE) {
+                    assertNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + c.name()), "1888: none");
+                } else {
+                    assertNotNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + c.name()), c.name());
+                }
             }
             assertEquals(HurtCall.WING, screen.hurtCall(), "the trainer's advice is chosen (condition 70)");
             assertTrue(shown.contains(LanguageModLoader.format("hurt_advice_wing", name)),
@@ -338,6 +346,68 @@ class IntervalPanelFlowTest extends BaseTest {
             assertEquals(homeFirst, firstHalfGoals(match.getHomeGoalMinutes()), "the first half stands");
         } finally {
             stage.dispose();
+        }
+    }
+
+    /** SUB-04: every actor of the panel inside the window */
+    private static void inside(Stage stage, Actor actor) {
+        if (actor.isVisible() && actor.getWidth() > 0) {
+            com.badlogic.gdx.math.Vector2 low = actor.localToStageCoordinates(new com.badlogic.gdx.math.Vector2(0, 0));
+            assertTrue(low.x >= -0.5f && low.x + actor.getWidth() <= stage.getWidth() + 0.5f,
+                    "inside the window: " + actor + " at " + low.x + " width " + actor.getWidth());
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                inside(stage, child);
+            }
+        }
+    }
+
+    /** SUB-04: where the rules of the day allow one, the substitute is a call, advised by the trainer, and acts */
+    @Test
+    void theSubstituteIsOfferedWhereTheRulesAllowOne() {
+        com.rndmodgames.futtoboru.engine.era.EraTestOverride.load(
+                com.rndmodgames.futtoboru.engine.era.EraTestOverride.withSubstitutes(1, "INJURY"));
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                world();
+                java.time.LocalDateTime day = java.time.LocalDateTime.of(1965, 9, 4, 15, 0);
+                world.game.setGameDate(day);
+                match.setMatchDateTime(day);
+                Stage stage = stage(size[0], size[1]);
+                try {
+                    Player back = onSheet(2);
+                    MatchResultScreenTable screen = playToIntervalWithHurtBack(stage);
+                    screen.advanceTicker(MinuteTicker.SECONDS);
+                    settle(stage);
+                    assertTrue(screen.atInterval());
+                    Actor panel = screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME);
+                    String shown = text(panel);
+                    String name = MatchVoices.surname(back);
+                    assertNotNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + "SUBSTITUTE"),
+                            "the substitute is a call: " + shown);
+                    assertEquals(HurtCall.SUBSTITUTE, screen.hurtCall(), "the trainer advises him");
+                    assertTrue(shown.contains(LanguageModLoader.format("hurt_advice_substitute", name)), shown);
+                    assertFalse(shown.contains(LanguageModLoader.getValue("interval_hurt_line").substring(0, 12))
+                            && shown.contains("no substitutes"), "no 'no substitutes' line: " + shown);
+                    assertFalse(shown.contains("hurt_") || shown.contains("interval_"), "no raw key: " + shown);
+                    inside(stage, panel);
+
+                    VisTextButton silent = screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT");
+                    silent.setChecked(true);
+                    settle(stage);
+                    assertTrue(home.getPlayedMatches().contains(match), "recorded");
+                    assertEquals("SUBSTITUTE", match.getHomeInjuries().get(0).getCall());
+                    assertTrue(match.getSubstitutions().stream().anyMatch(s -> s.getClubId().equals(home.getId())
+                            && s.getMinute() == GoalMinutes.HALF && s.getOffId().equals(back.getId())),
+                            "he came on at the change of ends: " + match.getSubstitutions());
+                } finally {
+                    stage.dispose();
+                    GameOptions.reset();
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.engine.era.EraTestOverride.clear();
         }
     }
 

@@ -121,6 +121,178 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
     ],
-    "notes": "The maximum is the sourced £4 cap (rules.json fa-maximum-wage-1901); the minimum is an estimate."
+    "notes": "The maximum is the sourced £4 cap (rules.json fa-maximum-wage-1901); the minimum is an estimate. ECO-11: closed at the post-war restart (31 Aug 1946); band-capped-1946 follows.",
+    "until": "1946-08-31"
+  },
+  {
+    "id": "band-capped-1946",
+    "type": "band",
+    "from": "1946-08-31",
+    "until": "1958-09-01",
+    "standing": "any",
+    "minWeeklyPence": 1440,
+    "maxWeeklyPence": 4080,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; the maximum follows the League's post-war steps (era events league-1946..1957-maximum-wage, £10 to £17, themselves placeholder); the minimum (£6) is a guess at a first-team professional's floor."
+  },
+  {
+    "id": "band-capped-1958",
+    "type": "band",
+    "from": "1958-09-01",
+    "until": "1961-01-18",
+    "standing": "any",
+    "minWeeklyPence": 2400,
+    "maxWeeklyPence": 4800,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; the maximum is the £20 maximum wage of 1958 (era event league-1958-maximum-wage-twenty), the minimum (£10) a guess."
+  },
+  {
+    "id": "haynes-fulham-1961",
+    "type": "example",
+    "from": "1961-01-18",
+    "standing": "leading",
+    "weeklyPence": 24000,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Haynes"
+    ],
+    "notes": "ECO-11: Fulham made Johnny Haynes the first £100-a-week footballer once the maximum wage went (1961); the club is in a later season pack, so it is named here only."
+  },
+  {
+    "id": "band-leading-1961",
+    "type": "band",
+    "from": "1961-01-18",
+    "standing": "leading",
+    "minWeeklyPence": 6000,
+    "maxWeeklyPence": 24000,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Haynes"
+    ],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; no maximum wage from 18 Jan 1961 (era event league-1961-maximum-wage-abolished); the top is the Haynes £100 example, the floor (£25) a guess."
+  },
+  {
+    "id": "band-middling-1961",
+    "type": "band",
+    "from": "1961-01-18",
+    "standing": "middling",
+    "minWeeklyPence": 4320,
+    "maxWeeklyPence": 10800,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; an ordinary League club after the maximum wage: £18 to £45 a week."
+  },
+  {
+    "id": "band-small-1961",
+    "type": "band",
+    "from": "1961-01-18",
+    "standing": "small",
+    "minWeeklyPence": 2880,
+    "maxWeeklyPence": 6000,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; a lower-division club after the maximum wage: £12 to £25 a week."
+  },
+  {
+    "id": "band-argentina-leading-1946",
+    "type": "band",
+    "from": "1946-01-01",
+    "until": "1956-01-01",
+    "standing": "leading",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 120,
+    "maxWeekly": 460,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week (about 500 to 2,000 a month) at a big club of the professional era; the AFA's salary ceiling behind the 1948 players' strike is to verify (RESEARCH_PLAN_1965)."
+  },
+  {
+    "id": "band-argentina-middling-1946",
+    "type": "band",
+    "from": "1946-01-01",
+    "until": "1956-01-01",
+    "standing": "middling",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 70,
+    "maxWeekly": 230,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week at an ordinary Primera club."
+  },
+  {
+    "id": "band-argentina-small-1946",
+    "type": "band",
+    "from": "1946-01-01",
+    "until": "1956-01-01",
+    "standing": "small",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 35,
+    "maxWeekly": 115,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week at a small club."
+  },
+  {
+    "id": "band-argentina-leading-1956",
+    "type": "band",
+    "from": "1956-01-01",
+    "until": "1970-01-01",
+    "standing": "leading",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 900,
+    "maxWeekly": 4600,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week after the 1950s inflation and the 1959 devaluation (ECONOMY_1965 §2.4); Q7: in-season steps come by bonus clauses, not here."
+  },
+  {
+    "id": "band-argentina-middling-1956",
+    "type": "band",
+    "from": "1956-01-01",
+    "until": "1970-01-01",
+    "standing": "middling",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 460,
+    "maxWeekly": 2300,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week at an ordinary Primera club."
+  },
+  {
+    "id": "band-argentina-small-1956",
+    "type": "band",
+    "from": "1956-01-01",
+    "until": "1970-01-01",
+    "standing": "small",
+    "country": "argentina",
+    "currency": "ars-mn",
+    "minWeekly": 230,
+    "maxWeekly": 1150,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; pesos m$n a week at a small club."
+  },
+  {
+    "id": "cap-bundesliga-1963",
+    "type": "cap",
+    "from": "1963-08-24",
+    "until": "1972-07-01",
+    "standing": "any",
+    "country": "germany",
+    "currency": "dem",
+    "maxMonthly": 1200,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bundesliga",
+      "https://en.wikipedia.org/wiki/1971_Bundesliga_scandal"
+    ],
+    "notes": "ECO-11 (D73, D30): placeholder figures, listed for review; the Bundesliga's salary limit from its first season (DM 1,200 a month, bonuses on top; fees capped too), given up in 1972 after the 1971 bribery scandal; figure and dates to verify (ECONOMY_1965 §7, Bundesliga cap figures)."
   }
 ]

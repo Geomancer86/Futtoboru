@@ -126,7 +126,8 @@ class TacticSaveTests {
         assertEquals(ClubStyle.COMBINATION, club.getTeamSheet().getStyle());
 
         String saved = SaveCodec.encode(game, "TAC-01", AT);
-        assertTrue(saved.contains("\"saveVersion\": 7") || saved.contains("\"saveVersion\":7"));
+        assertTrue(saved.contains("\"saveVersion\": " + SaveCodec.SAVE_VERSION)
+                || saved.contains("\"saveVersion\":" + SaveCodec.SAVE_VERSION));
         LoadResult again = SaveCodec.decode(saved);
         assertTrue(again.isLoaded(), again.toString());
         Club back = again.getGame().getCurrentClub();

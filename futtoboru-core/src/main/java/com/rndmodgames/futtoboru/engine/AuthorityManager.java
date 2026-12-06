@@ -430,6 +430,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // 6. Season rollover (P2-6): the final table is kept on the edition, the new season starts from zero
         resetLeagueTable(league);
+        // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
+        if (currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+        }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {
             com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
@@ -2436,7 +2441,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // Check leagues - now checks every month, not just July
         // This ensures seasons are generated even if league completes outside of July
         if (currentGame.getMainAuthority() != null && currentGame.getMainAuthority().getLeagues() != null) {
-            for (League league : currentGame.getMainAuthority().getLeagues()) {
+            for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                 // G-08: never while a season is still being played (the 1889-90 season was generated on 1 January
                 // 1889 with the old clubs) or while its re-election waits for the annual meeting
                 if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)

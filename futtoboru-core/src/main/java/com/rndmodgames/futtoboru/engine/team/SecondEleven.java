@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -606,10 +607,11 @@ public final class SecondEleven {
     /** the League reserve match of a Saturday: the small gate and travel above */
     static final Terms STANDARD = new Terms(HOME_GATE, BigDecimal.ZERO, AWAY_TRAVEL, false);
 
-    private static void spend(Club club, BigDecimal amount, LocalDateTime at) {
-        if (club.getClubBalance() == null || amount == null || amount.signum() <= 0) {
+    private static void spend(Club club, BigDecimal pounds, LocalDateTime at) {
+        if (club.getClubBalance() == null || pounds == null || pounds.signum() <= 0) {
             return;
         }
+        BigDecimal amount = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds); // ECO-06: in the club's own money
         com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(club.getId(),
                 at, at, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
         e.setTravelExpenses(amount);

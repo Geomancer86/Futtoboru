@@ -60,7 +60,16 @@ class PeriodWordsGuardTest {
             Map.entry("finances_msg_limit_near_body", "the bank manager: a period word, not the player's role"),
             Map.entry("msg_injury_no_substitutes", "says there are no substitutes (true in 1888)"),
             Map.entry("interval_hurt_line", "says there are no substitutes (true in 1888)"),
-            Map.entry("voices_press_down_2", "says there are no substitutes (true in 1888)"));
+            Map.entry("voices_press_down_2", "says there are no substitutes (true in 1888)"),
+            Map.entry("preview_bench_heading", "SUB-02: shown only when the era names a bench (1965-66 on)"),
+            Map.entry("team_sheet_bench", "SUB-02: shown only when the era names a bench (1965-66 on)"),
+            Map.entry("tip_team_sheet_bench_keeper", "SUB-02: shown only when the era names a bench (1965-66 on)"),
+            Map.entry("hurt_call_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
+            Map.entry("hurt_tip_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
+            Map.entry("hurt_advice_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
+            Map.entry("interval_sub_keeper_only", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
+            Map.entry("interval_sub_none_left", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
+            Map.entry("msg_injury_sub_none", "SUB-04: written only when the era allows a substitute (1965-66 on)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
 

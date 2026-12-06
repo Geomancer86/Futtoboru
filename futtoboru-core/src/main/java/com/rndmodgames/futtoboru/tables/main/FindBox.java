@@ -216,7 +216,7 @@ public class FindBox extends VisTable {
         }
         // LINK-05: the competitions (leagues and cups), public knowledge, open through the menu routing
         if (save.getMainAuthority() != null && save.getMainAuthority().getLeagues() != null) {
-            for (League league : save.getMainAuthority().getLeagues()) {
+            for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(save)) {
                 if (league != null && league.getName() != null) {
                     out.add(new Entry<>(Kind.COMPETITION, league.getName(), "", league.getName(), () -> {
                         MainMenuManager m = menu.get();

@@ -365,17 +365,17 @@ public class HomeScreenTable extends VisTable {
     private VisTable balanceCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_balance");
         BigDecimal balance = dashboard.getBalance();
-        line(card, Money.format(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        line(card, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
         // HOME-WIDGETS: two reading cues - the week's direction and wages against income (figures only on the dial)
         HomeDashboard.BalanceCue cue = dashboard.getBalanceCue();
         if (cue != null) {
             String trend = cue.trendSign() != 0 && GameOptions.showFigures() && cue.periodNet() != null
-                    ? format("stars_word_figure", text(cue.trendKey()), Money.format(cue.periodNet()))
+                    ? format("stars_word_figure", text(cue.trendKey()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.periodNet()))
                     : text(cue.trendKey());
             line(card, trend, cue.trendSign() > 0 ? "state.positive"
                     : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
             if (cue.wageBill() != null && cue.wageBill().signum() > 0 && GameOptions.showFigures()) {
-                line(card, format("dashboard_wage_bill", Money.format(cue.wageBill())), "text.secondary");
+                line(card, format("dashboard_wage_bill", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.wageBill())), "text.secondary");
             }
             if (cue.wageKey() != null) {
                 line(card, text(cue.wageKey()),

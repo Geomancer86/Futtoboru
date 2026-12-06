@@ -125,7 +125,7 @@ public final class EraRules {
         EraProfile p = profile();
         String[] scope = competitionScope(competition);
         return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
-                scope[1]);
+                scope[1], id -> competitionScope(id)[0]);
     }
 
     /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
@@ -146,33 +146,66 @@ public final class EraRules {
 
     private static volatile Map<String, String[]> shippedCompetitions;
 
-    /** The shipped core {@code competitions.json}: id to {country, family} (unit tests, tools: no database). */
+    /**
+     * The shipped {@code competitions.json} of every pack in {@code gamedata/index.txt} (core first; ER65-01b: the
+     * season packs too, e.g. the Second Division of 1892-93): id to {country, family} (unit tests, tools: no database).
+     */
     private static Map<String, String[]> shippedCompetitions() {
         Map<String, String[]> m = shippedCompetitions;
         if (m != null) {
             return m;
         }
         m = new java.util.HashMap<>();
-        try (java.io.InputStream in = EraRules.class.getClassLoader()
-                .getResourceAsStream("gamedata/core/competitions.json")) {
-            if (in != null) {
-                JsonValue root = new JsonReader().parse(new String(in.readAllBytes(),
-                        java.nio.charset.StandardCharsets.UTF_8));
-                for (JsonValue c = root.child; c != null; c = c.next) {
-                    m.put(c.getString("id"),
-                            new String[] { c.getString("country", null), c.getString("family", null) });
+        String index = resource("gamedata/index.txt");
+        java.util.List<String> packs = new java.util.ArrayList<>();
+        packs.add("core");
+        if (index != null) {
+            for (String line : index.split("\\R")) {
+                String pack = line.trim();
+                if (!pack.isEmpty() && !pack.startsWith("#") && !packs.contains(pack)) {
+                    packs.add(pack);
                 }
             }
-        } catch (java.io.IOException e) {
-            m = new java.util.HashMap<>();
+        }
+        for (String pack : packs) {
+            String json = resource("gamedata/" + pack + "/competitions.json");
+            if (json == null) {
+                continue;
+            }
+            JsonValue root = new JsonReader().parse(json);
+            for (JsonValue c = root.child; c != null; c = c.next) {
+                m.putIfAbsent(c.getString("id"),
+                        new String[] { c.getString("country", null), c.getString("family", null) });
+            }
         }
         shippedCompetitions = m;
         return m;
     }
 
-    /** True when goal nets are fitted on {@code date} ({@code rules.goalNets}, League clubs from 1891-92). */
+    /** A classpath resource as text, or null when absent or unreadable. */
+    private static String resource(String path) {
+        try (java.io.InputStream in = EraRules.class.getClassLoader().getResourceAsStream(path)) {
+            return in == null ? null : new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);
+        } catch (java.io.IOException e) {
+            return null;
+        }
+    }
+
+    /**
+     * True when goal nets are fitted on {@code date} ({@code rules.goalNets}, from 1891-92): the scoped read with no
+     * competition, which no competition scope filters. Match code passes its competition: {@link #goalNets(LocalDate,
+     * String)}.
+     */
     public static boolean goalNets(LocalDate date) {
-        return at(date).getBoolean("rules.goalNets");
+        return goalNets(date, null);
+    }
+
+    /**
+     * ER65-01b: true when goal nets are fitted on {@code date} in {@code competition} (a data id; null: a friendly,
+     * not filtered). The League (and its family) and the British cups and leagues have them from 1891-92.
+     */
+    public static boolean goalNets(LocalDate date, String competition) {
+        return at(date, competition).getBoolean("rules.goalNets");
     }
 
     /**
@@ -180,7 +213,37 @@ public final class EraRules {
      * rules.officials} not {@code UMPIRES_AND_REFEREE}; IFAB June 1891, from 1891-92). A null date is 1888-89: false.
      */
     public static boolean refereeOnField(LocalDate date) {
-        return date != null && !"UMPIRES_AND_REFEREE".equals(at(date).getString("rules.officials"));
+        return refereeOnField(date, null);
+    }
+
+    /** ER65-01b: {@link #refereeOnField(LocalDate)} for {@code competition}'s country and family (scoped read). */
+    public static boolean refereeOnField(LocalDate date, String competition) {
+        return date != null && !"UMPIRES_AND_REFEREE".equals(at(date, competition).getString("rules.officials"));
+    }
+
+    /** ER65-01b: data id of {@code match}'s competition in the game being played (null: a friendly or no game). */
+    public static String competitionOf(com.rndmodgames.futtoboru.data.Match match) {
+        return competitionOf(game, match);
+    }
+
+    /** ER65-01b: data id of {@code match}'s competition in {@code save} (null: a friendly, no game, no data id). */
+    public static String competitionOf(SaveGame save, com.rndmodgames.futtoboru.data.Match match) {
+        Long id = match != null ? match.getCompetitionId() : null;
+        if (id == null || save == null) {
+            return null;
+        }
+        for (java.util.List<? extends com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(
+                save.getAllLeagues(), save.getAllCups())) {
+            if (list == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && id.equals(c.getId())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
     }
 
     /** RULE-90: the era parameter of the penalty kick proposed but not yet law (McCrum, IFAB June 1890, put off). */

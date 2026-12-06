@@ -170,7 +170,7 @@ public final class TrainingProfiles {
                 generosity = g / n;
             }
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         double poor = balance.doubleValue() < poorPounds() ? 0.5 : 0;
         double[] s = scores(physical, mental, patience, generosity, poor);
         long seed = game != null && game.getSeed() != null ? game.getSeed() : 0L;

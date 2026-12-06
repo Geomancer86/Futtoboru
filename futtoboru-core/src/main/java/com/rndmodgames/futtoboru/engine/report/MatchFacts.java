@@ -33,10 +33,20 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * @param date null when unknown
  * @param play what the match's stored events add (E-17): weather, shots, saves, incidents; null when it has none
  * @param motm surname of the man of the match (F-06), null when unrated or unknown
+ * @param competitionId ER65-01b: data id of the competition for scoped era reads, null for a friendly or unknown
  */
 public record MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
         List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
-        boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm) {
+        boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm,
+        String competitionId) {
+
+    /** The facts without a competition data id (ER65-01b: era reads then take no competition scope). */
+    public MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
+            List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
+            boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm) {
+        this(matchKey, seed, home, away, homeGoals, awayGoals, goals, minutesKnown, matchType, competition, round,
+                roundTies, replay, cupFinal, ground, attendance, date, play, motm, null);
+    }
 
     /** One goal: its minute (0 when unknown), its side and its scorer (null when not recorded). */
     public record Goal(int minute, boolean home, String scorer) {
@@ -159,7 +169,8 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         long seed = game.getSeed() != null ? game.getSeed() : 0L;
         return new MatchFacts(key(match), seed, home, away, hg, ag, Collections.unmodifiableList(goals), known, type,
                 competition, round, roundTies, replay, cupFinal, ground, attendance, date,
-                events != null ? play(events, game, match) : null, motm(game, match));
+                events != null ? play(events, game, match) : null, motm(game, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match));
     }
 
     /** F-06: the surname of the man of the match, null when the match has no ratings or he is unknown. */
@@ -366,7 +377,7 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return null;
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getLeagueClubs() == null) {
                 continue;
             }

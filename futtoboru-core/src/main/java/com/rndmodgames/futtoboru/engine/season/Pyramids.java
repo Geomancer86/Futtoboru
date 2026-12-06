@@ -1,0 +1,110 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * C2-05a (D73, docs/design/COMPETITIONS_V2.md §2.1): the pyramids of the data ({@code pyramids.json}) read as plain
+ * lookups: which pyramid a division belongs to, its level there, the top divisions and the feeders. Levels are per
+ * pyramid; a division's level is the level of the first level record that lists it (a division keeps its level while
+ * it plays). The game-facing questions ({@code levelOf}, {@code mayApplyFrom}, {@code inPyramid}) are in
+ * {@link Leagues}.
+ */
+public final class Pyramids {
+
+    /** One pyramid's divisions by level, and its feeders. */
+    record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders) {
+    }
+
+    private static GameData cachedFor;
+    private static Map<String, Pyramid> cache = Collections.emptyMap();
+
+    private Pyramids() {
+    }
+
+    /** @return the pyramids of the loaded data by id (empty while the database loads or without data) */
+    static Map<String, Pyramid> all() {
+        DatabaseLoader db = DatabaseLoader.getInstance(); // outside this class's lock: the database has its own
+        GameData data = db != null ? db.getGameData() : null;
+        return data == null ? Collections.emptyMap() : of(data);
+    }
+
+    private static synchronized Map<String, Pyramid> of(GameData data) {
+        if (data != cachedFor) {
+            cache = read(data.all(GameData.PYRAMID));
+            cachedFor = data;
+        }
+        return cache;
+    }
+
+    /** The pyramids of these records (package-private for tests). */
+    static Map<String, Pyramid> read(List<DataRecord> records) {
+        Map<String, Pyramid> out = new HashMap<>();
+        if (records == null) {
+            return out;
+        }
+        for (DataRecord r : records) {
+            if (r == null || r.id() == null) {
+                continue;
+            }
+            Map<String, Integer> levels = new HashMap<>();
+            List<String> tops = new ArrayList<>();
+            JsonValue list = r.raw("levels");
+            for (JsonValue lv = list != null ? list.child : null; lv != null; lv = lv.next) {
+                int level = lv.getInt("level", 0);
+                JsonValue divisions = lv.get("divisions");
+                for (JsonValue d = divisions != null ? divisions.child : null; d != null; d = d.next) {
+                    String id = d.asString();
+                    if (id != null && !levels.containsKey(id)) {
+                        levels.put(id, level);
+                        if (level == 1) {
+                            tops.add(id);
+                        }
+                    }
+                }
+            }
+            List<String> feeders = r.strs("feeders");
+            out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of()));
+        }
+        return out;
+    }
+
+    /** @return the id of the pyramid that lists this division (a competition data id), or null */
+    public static String ofDivision(String divisionId) {
+        if (divisionId == null) {
+            return null;
+        }
+        for (Pyramid p : all().values()) {
+            if (p.levels().containsKey(divisionId)) {
+                return p.id();
+            }
+        }
+        return null;
+    }
+
+    /** @return the division's level in the pyramid (1 = top), or null when the pyramid does not list it */
+    public static Integer levelOf(String pyramidId, String divisionId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null && divisionId != null ? p.levels().get(divisionId) : null;
+    }
+
+    /** @return the data ids of the pyramid's level-1 divisions, in data order (empty for an unknown pyramid) */
+    public static List<String> tops(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null ? p.tops() : List.of();
+    }
+
+    /** @return true when the pyramid names this league (a competition data id) among its feeders */
+    public static boolean isFeeder(String pyramidId, String leagueId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null && leagueId != null && p.feeders().contains(leagueId);
+    }
+}

@@ -62,6 +62,9 @@ public class Person implements Serializable {
      * optional in saves (null reads as empty); see {@code engine/jobs/FameLog}.
      */
     private List<String> fameLog;
+
+    /** TRF-03: the bars laid on him (an SFA ban, later strike, outlaw and defector bans); optional in saves (null: none) */
+    private List<PersonBar> bars;
     
     /**
      * Job Applications (v1.0)
@@ -507,5 +510,18 @@ public class Person implements Serializable {
             honours = new ArrayList<>();
         }
         return honours;
+    }
+
+    /** TRF-03: the bars laid on him, oldest first (see {@code engine/recruitment/Bars}) */
+    public List<PersonBar> getBars() {
+        if (bars == null) {
+            bars = new ArrayList<>();
+        }
+        return bars;
+    }
+
+    /** @return true when he carries any bar at all, without making the list */
+    public boolean hasBars() {
+        return bars != null && !bars.isEmpty();
     }
 }

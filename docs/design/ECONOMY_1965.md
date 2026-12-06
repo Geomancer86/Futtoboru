@@ -111,8 +111,8 @@ as `bank_rate.json` and `gold_premium.json` do), `perPivot`, `regime` (`gold`, `
 - **Pivot by era**: gold before 1914 (ERA_ECONOMY 1.3 parities: $4.866, francs/lira 25.22, mark 20.43 to the £);
   **the US dollar for 1946-1971** (IMF par values were declared in dollars); sterling as reported for 1919-39.
   `FxRates.rate(from, to, day)` = `perPivot(to) / perPivot(from)` on the day, crossing pivots at the regime seams.
-- `GoldPremium` becomes a view on this table (Argentina's paper per gold peso is a `paper` regime rate); its file is
-  migrated, not deleted, so D71 saves keep their numbers (§2.5).
+- `GoldPremium` is a view on this table (ECO-03: Argentina's paper per gold peso, market `gold-premium`, pivot `gold-coin`,
+  `paper` regime); `gold_premium.json` is retired, its records moved with the same ids and values, so D71 saves keep their numbers (§2.5).
 
 **Bretton Woods parities that cover 1965-66** (placeholder until staged; the shape is high confidence, exact values
 and dates *(verify all)*):

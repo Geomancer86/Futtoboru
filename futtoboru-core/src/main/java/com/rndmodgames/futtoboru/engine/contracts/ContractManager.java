@@ -27,7 +27,6 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.career.CraftEffects;
@@ -68,6 +67,8 @@ public class ContractManager {
     public static final String MESSAGE_RETAINED_LIST = "RETAINED_LIST";
     public static final String MESSAGE_REPLIES = "RETAINED_REPLIES";
     public static final String MESSAGE_CLOSE_SEASON = "CLOSE_SEASON";
+    /** TRF-05: the tribunal's decision on a listed man's fee */
+    public static final String MESSAGE_TRIBUNAL = "TRIBUNAL";
     /** D60 P6: the letter when the player's club rises or falls a word of stature */
     public static final String MESSAGE_STATURE = "CLUB_STATURE";
     /** BUG-12: the letter proposing the men the committee would sign on 1 May (needs a reply) */
@@ -117,6 +118,7 @@ public class ContractManager {
             answerProposal(null, true); // BUG-12: no answer, the committee signs them
         }
         otherCalendars(g, now); // FIX-CAL-COUNTRY: clubs of a country on another calendar roll over on their own
+        tribunals(g, today); // TRF-05: appeals against a listed man's fee are heard, every club alike
         if (today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate())) {
             // G-08: a League whose annual meeting is still to come decides its clubs first (the band of a club
             // elected or voted out follows the vote); never later than MAX_VOTE_WAIT_DAYS after 1 May
@@ -135,6 +137,24 @@ public class ContractManager {
         }
         answerOffers(today);
         MidSeasonRelease.aiDaily(g, running, now); // SQD-01 (D31): AI clubs deep in debt let a man go
+    }
+
+    /** TRF-05: the tribunal's decisions due today; the player's club gets a letter for each of its men */
+    private void tribunals(SaveGame g, LocalDate today) {
+        Club mine = g.getCurrentClub();
+        for (Eastham.Hearing h : Eastham.hear(g, random(), today)) {
+            if (mine == null || h.player() == null || mine.getId() == null || !mine.getId().equals(h.club().getId())) {
+                continue;
+            }
+            String man = name(h.player());
+            String why = LanguageModLoader.getValue(h.fixedPence() < h.askedPence() ? "trf05_tribunal_why_lower"
+                    : h.fixedPence() > h.askedPence() ? "trf05_tribunal_why_higher" : "trf05_tribunal_why_same");
+            letter(mine, MESSAGE_TRIBUNAL, LanguageModLoader.format("trf05_tribunal_title", man),
+                    LanguageModLoader.format("trf05_tribunal_body", man,
+                            com.rndmodgames.futtoboru.engine.recruitment.Signings.money(h.askedPence()),
+                            com.rndmodgames.futtoboru.engine.recruitment.Signings.money(h.fixedPence()), why),
+                    false);
+        }
     }
 
     /**
@@ -307,7 +327,7 @@ public class ContractManager {
         }
         int running = runningSeason(g, club);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && Integer.valueOf(running).equals(c.getSeason())) {
+            if (c != null && Integer.valueOf(running).equals(c.getSeason()) && c.endsWith(running)) { // TRF-04
                 out.add(c);
             }
         }
@@ -321,12 +341,14 @@ public class ContractManager {
             return;
         }
         c.setRetain(PlayerContract.Retain.RETAINED);
+        c.setTransferListed(false); // TRF-05: retained on terms, off the list
         if (c.getOfferedWage() == null) {
             c.setOfferedWage(c.getWeeklyWage());
             c.setOfferedSummerWage(c.getSummerWage());
         }
         SaveGame g = game(); // the retained list is the manager's club's
         capOffer(c, g != null ? WageCap.forClub(g, g.getCurrentClub(), managerSeason(g) + 1) : null);
+        noWorse(g, g != null ? g.getCurrentClub() : null, c);
     }
 
     /**
@@ -347,8 +369,39 @@ public class ContractManager {
             return;
         }
         c.setRetain(PlayerContract.Retain.NOT_RETAINED);
+        c.setTransferListed(false); // TRF-05
         c.setOfferSentDate(null);
         c.setAnswer(null);
+    }
+
+    /**
+     * TRF-05: true when the list of {@code club}'s men ending this season is settled under the post-Eastham rule
+     * (terms no worse, the transfer list, the appeal).
+     */
+    public boolean eastham(Club club) {
+        SaveGame g = game();
+        return g != null && club != null && Eastham.atRollover(g, club, runningSeason(g, club));
+    }
+
+    /**
+     * TRF-05 "Put on the transfer list": under the post-Eastham rule only; he stays on his present terms until sold
+     * and may appeal against the fee. Nothing while the terms are with him or once he accepted.
+     *
+     * @return true when he is listed
+     */
+    public boolean list(Club club, PlayerContract c) {
+        SaveGame g = game();
+        if (c == null || g == null || !eastham(club) || isSentAndWaiting(c)) {
+            return false;
+        }
+        return Eastham.list(club, c, g.getGameDate().toLocalDate());
+    }
+
+    /** TRF-05: under the post-Eastham rule the terms offered are lifted to his present ones where below them */
+    private void noWorse(SaveGame g, Club club, PlayerContract c) {
+        if (g != null && club != null && Eastham.atRollover(g, club, runningSeason(g, club))) {
+            Eastham.floor(c);
+        }
     }
 
     /** Raises or lowers the wage offered by whole shillings (never below nothing); a declined offer can be sent again. */
@@ -364,7 +417,33 @@ public class ContractManager {
         if (c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0) {
             c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1)));
         }
+        noWorse(game(), club, c); // TRF-05: never below his present terms after Eastham (the panel says why)
         c.setAnswer(null); // a changed offer is a draft again: sent again, it is a new offer
+        c.setOfferSentDate(null);
+    }
+
+    /**
+     * TRF-04: lengthens or shortens the engagement offered by whole seasons, inside the era's longest term (one season
+     * before the multi-season era: nothing changes). A changed offer is a draft again.
+     */
+    public void changeOfferedSeasons(Club club, PlayerContract c, int seasons) {
+        if (c == null || c.getRetain() != PlayerContract.Retain.RETAINED || c.isAmateur()
+                || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
+            return;
+        }
+        SaveGame g = game();
+        LocalDate day = g != null && g.getGameDate() != null ? g.getGameDate().toLocalDate() : null;
+        int max = EngagementTerm.maxSeasons(club, day);
+        if (max <= 1) {
+            return;
+        }
+        int now = EngagementTerm.offered(c, club, playerOf(club, c), day);
+        int next = Math.max(1, Math.min(max, now + seasons));
+        if (next == now && c.getOfferedSeasons() != null) {
+            return;
+        }
+        c.setOfferedSeasons(next);
+        c.setAnswer(null);
         c.setOfferSentDate(null);
     }
 
@@ -376,6 +455,7 @@ public class ContractManager {
         }
         c.setOfferedSummerWage(on ? ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1))
                 : BigDecimal.ZERO);
+        noWorse(game(), club, c); // TRF-05
         c.setAnswer(null);
         c.setOfferSentDate(null);
     }
@@ -393,6 +473,7 @@ public class ContractManager {
             return false;
         }
         c.setRetain(PlayerContract.Retain.RETAINED);
+        c.setTransferListed(false); // TRF-05
         if (c.isAmateur()) {
             c.setOfferedWage(c.getWeeklyWage());
             c.setOfferedSummerWage(c.getSummerWage());
@@ -404,6 +485,7 @@ public class ContractManager {
             c.setOfferedWage(asking);
             c.setOfferedSummerWage(c.getSummerWage());
             capOffer(c, WageCap.forClub(g, club, runningSeason(g, club) + 1));
+            noWorse(g, club, c); // TRF-05: what he asks may be below what he has
         }
         c.setAnswer(null);
         c.setOfferSentDate(null);
@@ -419,6 +501,7 @@ public class ContractManager {
             return false;
         }
         c.setRetain(null);
+        c.setTransferListed(false); // TRF-05
         c.setOfferedWage(null);
         c.setOfferedSummerWage(null);
         c.setAnswer(null);
@@ -503,7 +586,8 @@ public class ContractManager {
         }
         int sent = 0;
         for (PlayerContract c : endingContracts(club)) {
-            if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !isSentAndWaiting(c)) {
+            if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !isSentAndWaiting(c)
+                    && !c.isTransferListed()) { // TRF-05: a listed man stays on his terms, nothing to send
                 c.setOfferSentDate(g.getGameDate());
                 c.setAnswer(null);
                 c.setOffers(c.getOffers() + 1);
@@ -705,6 +789,8 @@ public class ContractManager {
         for (Club club : clubs) {
             boolean managed = mine != null && mine.getId() != null && mine.getId().equals(club.getId());
             List<PlayerContract> ending = endingOf(club, season);
+            // TRF-04: a man with seasons left stays on his terms into the next season (every club alike, D31)
+            stayed += carryOn(club, season);
             if (ending.isEmpty()) {
                 continue;
             }
@@ -735,6 +821,18 @@ public class ContractManager {
                     summary.elsewhereClub.put(choice, club.getName());
                 }
             }
+            // TRF-05: after Eastham the same rule binds every club (D31): terms no worse, an AI club lists young men
+            boolean eastham = Eastham.atRollover(g, club, season);
+            if (eastham) {
+                if (!managed) {
+                    Eastham.aiLists(club, ending, day);
+                }
+                for (PlayerContract c : ending) {
+                    if (c.getRetain() == PlayerContract.Retain.RETAINED && !c.isTransferListed()) {
+                        Eastham.floor(c);
+                    }
+                }
+            }
 
             ContractBand band = bandOf(club, next);
             for (PlayerContract c : ending) {
@@ -743,20 +841,29 @@ public class ContractManager {
                     club.getPlayerContracts().remove(c);
                     continue;
                 }
-                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null) {
+                boolean listed = eastham && c.isTransferListed() && !c.isAmateur();
+                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == null && !listed) {
                     if (c.getOfferSentDate() == null) {
                         c.setOffers(c.getOffers() + 1);
                     }
                     answer(club, p, c, season, day);
                 }
-                boolean held = heldByRetain(g, club, c, season);
+                boolean held = heldByRetain(g, club, c, season) || listed; // TRF-05: a listed man is held
                 dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
+                    // TRF-04: renewed for the seasons offered (the era's term for an AI club's man, D31)
+                    EngagementTerm.apply(renewed, EngagementTerm.offered(c, club, p, start.toLocalDate()));
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
-                    if (managed) {
+                    boolean appeals = listed && Eastham.afterListedRenewal(renewed, c, season, start, random());
+                    if (managed && listed) { // TRF-05: the close-season letter says he is listed, and his appeal
+                        summary.stayed.add(LanguageModLoader.format(appeals ? "trf05_listed_appeal_line"
+                                : "trf05_listed_line", name(p), com.rndmodgames.futtoboru.engine.recruitment.Signings
+                                        .money(renewed.getListedFeePence()),
+                                appeals ? formatDate(renewed.getAppealHearing().toLocalDate()) : ""));
+                    } else if (managed) {
                         summary.stayed.add(held ? LanguageModLoader.format("fee_held_line", name(p))
                                 : settledLine(name(p), c, byCommittee.contains(c)));
                     }
@@ -859,8 +966,31 @@ public class ContractManager {
     }
 
     /**
+     * TRF-04: the club's engagements of {@code season} with seasons left move on to the next season on their terms.
+     *
+     * @return how many
+     */
+    static int carryOn(Club club, int season) {
+        int n = 0;
+        LocalDateTime start = null;
+        LocalDateTime end = null;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (EngagementTerm.runsOn(c, season)) {
+                if (start == null) {
+                    start = ContractCalendar.nextSeasonStart(club, season);
+                    end = ContractCalendar.seasonEnd(club, season + 1);
+                }
+                EngagementTerm.carryOn(c, season + 1, start, end);
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /**
      * The club's engagements that end with {@code season} (those of that season, or undated ones ending before the
-     * next season starts), in player id order: the men the retained list and the 1 May rollover are about.
+     * next season starts), in player id order: the men the retained list and the 1 May rollover are about. TRF-04: a
+     * multi-season engagement with seasons left is not ending.
      */
     public static List<PlayerContract> endingOf(Club club, int season) {
         List<PlayerContract> ending = new ArrayList<>();
@@ -869,7 +999,7 @@ public class ContractManager {
         }
         LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && (Integer.valueOf(season).equals(c.getSeason())
+            if (c != null && ((Integer.valueOf(season).equals(c.getSeason()) && c.endsWith(season)) // TRF-04
                     || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
                 ending.add(c);
             }
@@ -1358,7 +1488,9 @@ public class ContractManager {
         boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
         BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
-        if (!shortRelief && room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
+        // ECO-11: the least wage in the club's own money
+        int least = StartingTerms.minWageShillings(club);
+        if (!shortRelief && room != null && ContractBand.shillings(room) < least) {
             professional = false;
         }
         PlayerContract c = new PlayerContract();
@@ -1374,7 +1506,7 @@ public class ContractManager {
             c.setContractType(ContractType.PROFESSIONAL);
             BigDecimal wage = ContractTerms.askingWage(p, band, start.toLocalDate());
             if (room != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
-                wage = ContractBand.ofShillings(Math.max(StartingTerms.MIN_WAGE_SHILLINGS,
+                wage = ContractBand.ofShillings(Math.max(least,
                         Math.min(ContractBand.shillings(wage), ContractBand.shillings(room))));
             }
             if (shortRelief && band.getSeasonWageMax() != null && wage.compareTo(band.getSeasonWageMax()) > 0) {
@@ -1390,6 +1522,7 @@ public class ContractManager {
             c.setWeeklyExpenses(band.getAmateurExpenses());
         }
         c.setIsActive(true);
+        EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());
@@ -1456,7 +1589,7 @@ public class ContractManager {
         if (g == null || g.getMainAuthority() == null || g.getMainAuthority().getLeagues() == null) {
             return false;
         }
-        for (League league : g.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(g)) {
             if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.hasPendingMeeting(league)) {
                 return true;
             }
@@ -1476,11 +1609,17 @@ public class ContractManager {
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
         if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
                 ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
-            return band.amateurOnly();
+            return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, band.amateurOnly());
         }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
-        return ContractBand.LEAGUE.equals(band.getStanding()) ? WageCap.capped(band, WageCap.forStanding(standing, season))
-                : band;
+        ContractBand capped = ContractBand.LEAGUE.equals(band.getStanding())
+                ? WageCap.capped(band, WageCap.forStanding(standing, season,
+                        g != null && g.getGameDate() != null ? g.getGameDate().toLocalDate() : null)) : band;
+        // ECO-11 (D73): the club's terms are in its own money (an Argentine club's in pesos m$n), its band with them;
+        // a country's own cap in that money (ECO-11: the Bundesliga's) cuts it there
+        ContractBand own = com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, capped);
+        return WageCap.capped(own, WageCap.forCountryClub(club, ContractCalendar.nextSeasonStart(club, season - 1)
+                .toLocalDate()));
     }
 
     /**
@@ -1495,10 +1634,10 @@ public class ContractManager {
         }
         // CARRY-92: a Second Division club (from 1892) is a Football League member: the League's band, money and
         // retain and transfer, not the Alliance's (every club alike, D31)
-        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeagueDivision(g, club)) {
+        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inPyramid(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL)) {
             return ContractBand.LEAGUE;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
+        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL) != null ? ContractBand.ALLIANCE
                 : ContractBand.OTHER;
     }
 
@@ -1514,7 +1653,7 @@ public class ContractManager {
 
     /** ALL-01a: true once the Football League (by id, not any league) has its clubs. */
     static boolean hasLeagueClubs(SaveGame g) {
-        return com.rndmodgames.futtoboru.engine.season.Leagues.footballLeagueFormed(g);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.formed(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
     }
 
     /** ALL-01a: a League club is a member of the Football League (by id); another league's club is not. */
@@ -1522,7 +1661,7 @@ public class ContractManager {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeague(g, club);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.lists(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), club);
     }
 
     /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order */
@@ -1589,19 +1728,19 @@ public class ContractManager {
         return false;
     }
 
-    /** "45s a week, 20s in summer" style text of an engagement's pay (Money.format amounts) */
+    /** "45s a week, 20s in summer" style text of an engagement's pay (in its club's money, ECO-11) */
     public static String terms(PlayerContract c) {
         if (c == null) {
             return "";
         }
         if (c.isAmateur()) {
-            return LanguageModLoader.format("contracts_terms_amateur", Money.format(c.getWeeklyExpenses()));
+            return LanguageModLoader.format("contracts_terms_amateur", money(c, c.getWeeklyExpenses()));
         }
         if (c.hasSummerPay()) {
-            return LanguageModLoader.format("contracts_terms_summer", Money.format(c.getWeeklyWage()),
-                    Money.format(c.getSummerWage()));
+            return LanguageModLoader.format("contracts_terms_summer", money(c, c.getWeeklyWage()),
+                    money(c, c.getSummerWage()));
         }
-        return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage()));
+        return LanguageModLoader.format("contracts_terms", money(c, c.getWeeklyWage()));
     }
 
     /** RET-02f: the sentence of each reason with no sum or club in it */
@@ -1634,7 +1773,7 @@ public class ContractManager {
             Integer more = c.getRefusalShillings();
             return more != null && more > 0
                     ? LanguageModLoader.format("retained_answer_declined_wage", name,
-                            Money.format(ContractBand.ofShillings(more)))
+                            money(c, ContractBand.ofShillings(more)))
                     : LanguageModLoader.format("retained_answer_declined_wage_plain", name);
         }
         if (ContractTerms.REFUSED_ELSEWHERE.equals(reason)) {
@@ -1679,8 +1818,13 @@ public class ContractManager {
         BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
         BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
         return summer != null && summer.signum() > 0
-                ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
-                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+                ? LanguageModLoader.format("contracts_terms_summer", money(c, wage), money(c, summer))
+                : LanguageModLoader.format("contracts_terms", money(c, wage));
+    }
+
+    /** ECO-11: a term of an engagement as money text in its club's own money */
+    public static String money(PlayerContract c, BigDecimal amount) {
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsText(c != null ? c.getClubId() : null, amount);
     }
 
     /** RET-02e: the full name the letters and the list use for a man */

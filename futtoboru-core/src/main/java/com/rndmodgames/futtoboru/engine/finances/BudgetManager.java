@@ -173,7 +173,7 @@ public class BudgetManager {
                 l.onDebtLevel(club, previous, to);
             }
             Log.info(Log.ENGINE_GAME, "BudgetManager", club.getName() + " debt level " + previous + " -> " + to
-                    + " (balance " + Money.format(club.getClubBalance()) + ")");
+                    + " (balance " + BookMoney.text(club, club.getClubBalance()) + ")");
         }
         budget.setLastLevel(to);
         warnBudget(club, budget, now);
@@ -203,11 +203,11 @@ public class BudgetManager {
         }
         BigDecimal owed = debt(club);
         Guarantors.book(club, paid, now);
-        Log.info(Log.ENGINE_GAME, "BudgetManager", club.getName() + "'s guarantors paid in " + Money.format(paid)
-                + " of a debt of " + Money.format(owed));
+        Log.info(Log.ENGINE_GAME, "BudgetManager", club.getName() + "'s guarantors paid in " + BookMoney.text(club, paid)
+                + " of a debt of " + BookMoney.text(club, owed));
         if (messages != null && mine(club)) {
             Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
-                    Money.format(paid), Money.format(owed), Money.format(debt(club)) };
+                    BookMoney.text(club, paid), BookMoney.text(club, owed), BookMoney.text(club, debt(club)) };
             send(MESSAGE_GUARANTORS, MessagePriority.NORMAL,
                     LanguageModLoader.format("finances_msg_guarantors_title", args),
                     LanguageModLoader.format(pastLimit ? "finances_msg_guarantors_limit_body"
@@ -223,6 +223,7 @@ public class BudgetManager {
         int weeks = 0;
         int playing = 0;
         BigDecimal wages = BigDecimal.ZERO;
+        // ECO-06: the wage bill is contract terms (engine pounds), the budget is books (the club's money)
         BigDecimal season35 = ContractTerms.wageBill(club, false);
         BigDecimal summer = ContractTerms.wageBill(club, true);
         // FIX-ECO: the close season's running costs are lower than a playing week's; a budget planned in the close
@@ -336,7 +337,7 @@ public class BudgetManager {
         }
         Budget b = club.getBudget();
         Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
-                Money.format(debt(club)), Money.format(b.getFacilityLimit()) };
+                BookMoney.text(club, debt(club)), BookMoney.text(club, b.getFacilityLimit()) };
         send(MESSAGE_DEBT + level, level >= 3 ? MessagePriority.URGENT : MessagePriority.NORMAL,
                 LanguageModLoader.format(DEBT_TITLE[level], args), LanguageModLoader.format(DEBT_BODY[level], args), now);
     }
@@ -356,8 +357,8 @@ public class BudgetManager {
             return;
         }
         Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
-                Money.format(debt), Money.format(b.getFacilityLimit()),
-                Money.format(b.getFacilityLimit().subtract(debt)) };
+                BookMoney.text(club, debt), BookMoney.text(club, b.getFacilityLimit()),
+                BookMoney.text(club, b.getFacilityLimit().subtract(debt)) };
         send(MESSAGE_LIMIT_NEAR, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_limit_near_title", args),
                 LanguageModLoader.format("finances_msg_limit_near_body", args), now);
     }
@@ -375,8 +376,8 @@ public class BudgetManager {
         }
         BigDecimal rate = Overdraft.annualRate(series, rules.get(), day);
         Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
-                Overdraft.percent(changed.rate()), Overdraft.percent(rate), Money.format(debt(club)),
-                Money.format(Overdraft.weeklyInterest(debt(club), rate)) };
+                Overdraft.percent(changed.rate()), Overdraft.percent(rate), BookMoney.text(club, debt(club)),
+                BookMoney.text(club, Overdraft.weeklyInterest(debt(club), rate)) };
         String why = LanguageModLoader.format(Overdraft.whyKey(series, day), Overdraft.percent(changed.rate()));
         send(MESSAGE_BANK_RATE, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_bank_rate_title", args),
                 why + " " + LanguageModLoader.format("finances_msg_bank_rate_body", args), now);
@@ -409,14 +410,14 @@ public class BudgetManager {
         if (!b.isSpendWarned() && b.getWeeksDone() >= WARN_SPEND_AFTER_WEEKS && b.spendToDate().signum() > 0
                 && b.actualSpend().compareTo(b.spendToDate().multiply(WARN_SPEND_OVER)) > 0) {
             b.setSpendWarned(true);
-            Object[] args = { season, Money.format(b.actualSpend()), Money.format(b.spendToDate()) };
+            Object[] args = { season, BookMoney.text(club, b.actualSpend()), BookMoney.text(club, b.spendToDate()) };
             send(MESSAGE_SPEND, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_spend_title", args),
                     LanguageModLoader.format("finances_msg_spend_body", args), now);
         }
         if (!b.isGatesWarned() && b.getPlayingWeeksDone() >= WARN_GATES_AFTER_WEEKS && b.gatesToDate().signum() > 0
                 && b.getActualGates().compareTo(b.gatesToDate().multiply(WARN_GATES_UNDER)) < 0) {
             b.setGatesWarned(true);
-            Object[] args = { season, Money.format(b.getActualGates()), Money.format(b.gatesToDate()) };
+            Object[] args = { season, BookMoney.text(club, b.getActualGates()), BookMoney.text(club, b.gatesToDate()) };
             send(MESSAGE_GATES, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_gates_title", args),
                     LanguageModLoader.format("finances_msg_gates_body", args), now);
         }

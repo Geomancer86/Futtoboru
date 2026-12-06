@@ -332,7 +332,8 @@ public final class MatchWatchView {
         setTossEra(frame, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
         // FUT-03 D-15: goal nets from the era table (League clubs from 1891-92), none before
         java.time.LocalDateTime netDay = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
-        frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate()));
+        frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate(),
+                fixture.competition())); // ER65-01b: the fixture's competition (scoped read)
         // ERA-KIT: the kits of the match's own season (each club's nearest earlier kit, or the plain neutral kit)
         IndexActorSprites sprites = new IndexActorSprites(kitSeason(netDay), homeClub.getDataId(),
                 awayClub.getDataId());

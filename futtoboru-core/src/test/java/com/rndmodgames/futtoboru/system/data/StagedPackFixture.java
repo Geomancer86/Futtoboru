@@ -56,7 +56,10 @@ public final class StagedPackFixture {
                 case "core/clubs.json":
                     return append(text, stubs(missing));
                 case "core/competitions.json":
-                    return append(text, fixture.read("competition-second.json").trim().replaceAll("^\\[|\\]$", ""));
+                    // C2-03: core holds the Second Division now; the fixture gives it its staged `level` 2
+                    String core = "\"id\": \"football-league-second\",";
+                    return text.contains(core) ? text.replace(core, core + " \"level\": 2,")
+                            : append(text, fixture.read("competition-second.json").trim().replaceAll("^\\[|\\]$", ""));
                 default:
                     return text;
                 }

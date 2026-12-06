@@ -73,7 +73,7 @@ class RealismPresetTests {
         WorldOptions.recordPreset(balanced, RealismPreset.BALANCED);
         assertEquals("balanced", WorldOptions.nonDefault(balanced).get(WorldOptions.PRESET));
         String text = SaveCodec.encode(balanced, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(7, SaveCodec.SAVE_VERSION); // v7 = CAREER-02 (fame log), not the world options
+        assertEquals(9, SaveCodec.SAVE_VERSION); // v9 = ECO-05 (book money), not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals(RealismPreset.BALANCED, WorldOptions.preset(result.getGame()));

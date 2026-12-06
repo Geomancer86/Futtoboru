@@ -124,8 +124,8 @@ public final class BetterTerms {
             Signings.post(game, club, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                            CandidateSources.name(p.getPerson()), Signings.money(weeklyPence),
-                            Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+                            CandidateSources.name(p.getPerson()), Signings.money(club.getId(), weeklyPence),
+                            com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {
             return VOTED_DOWN;

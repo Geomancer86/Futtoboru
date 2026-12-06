@@ -334,7 +334,7 @@ public final class Hazards {
         }
         double weak = (double) (StaffJudgement.MAX - t.getJudgement().getMental())
                 / (StaffJudgement.MAX - StaffJudgement.MIN);
-        double money = Math.min(2.0, balance(club).doubleValue() / Math.max(1, k.num("moneyFrom", 100)));
+        double money = Math.min(2.0, com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / Math.max(1, k.num("moneyFrom", 100)));
         return Math.max(0, weak) * money;
     }
 
@@ -419,13 +419,22 @@ public final class Hazards {
             int injured = dead * (2 + rng.nextInt((int) Math.max(1, k.num("injuredPerDead", 8))));
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.2))));
-            club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 50))));
+            fine(club, today, BigDecimal.valueOf(k.num("fine", 50)));
             v.append(";dead=").append(dead).append(";injured=").append(injured);
         }
         case CLUB -> {
             if (folds(game, club, k)) {
                 v.append(";fold=pending");
             } else {
+                // FIX-ECOSEASON (D31): the books start again at nothing, the write-off booked like any other move
+                BigDecimal was = balance(club);
+                if (was.signum() < 0) {
+                    com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receiveBooks(club, was.negate(),
+                            today.atStartOfDay(), "hazard");
+                } else {
+                    com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(club, was, today.atStartOfDay(),
+                            com.rndmodgames.futtoboru.data.ClubExpenses::setOtherExpenses);
+                }
                 club.setClubBalance(BigDecimal.ZERO);
             }
         }
@@ -457,7 +466,7 @@ public final class Hazards {
         case RIOT -> {
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.1))));
-            club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 30))));
+            fine(club, today, BigDecimal.valueOf(k.num("fine", 30)));
             Match derby = k.num("abandonMinute", 0) > 0 ? riotMatch(game, club, today, k) : null;
             if (derby != null) {
                 int last = 0;
@@ -475,7 +484,8 @@ public final class Hazards {
             CommitteeMember t = treasurer(club);
             BigDecimal lost = balance(club).multiply(BigDecimal.valueOf(k.num("lossShare", 0.4)))
                     .setScale(0, java.math.RoundingMode.HALF_UP);
-            club.setClubBalance(balance(club).subtract(lost));
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(club, lost, today.atStartOfDay(),
+                    com.rndmodgames.futtoboru.data.ClubExpenses::setOtherExpenses); // FIX-ECOSEASON: booked (D31)
             if (t != null) {
                 v.append(";who=").append(t.getFullName().replaceAll("[;=]", " "));
                 if (club.getCommittee().getMembers().size() > 1) {
@@ -495,6 +505,13 @@ public final class Hazards {
             messages.deliverMessage(message(MSG_NEWS, k, club, today, fields(v.toString()), false));
         }
         return key;
+    }
+
+    /** FIX-ECOSEASON (D31): a fine in engine pounds, booked in the club's own money with its record. */
+    private static void fine(Club club, LocalDate today, BigDecimal pounds) {
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(club,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds), today.atStartOfDay(),
+                com.rndmodgames.futtoboru.data.ClubExpenses::setOtherExpenses);
     }
 
     /** W-10b: bans a referee of the pool for {@code officialBanDays}; null when the kind sets none or all are banned. */
@@ -575,7 +592,7 @@ public final class Hazards {
                 || Leagues.of(game, club) == null) {
             return false;
         }
-        return balance(club).compareTo(BigDecimal.valueOf(-depth)) < 0;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(BigDecimal.valueOf(-depth)) < 0;
     }
 
     /** True when the club folded (a hazard of the log marks it); a folded club does not apply for a place. */

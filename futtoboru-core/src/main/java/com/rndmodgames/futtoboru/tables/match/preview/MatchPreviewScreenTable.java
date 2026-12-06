@@ -60,7 +60,7 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -391,7 +391,8 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         boolean isHome = mine == home;
         TeamSheet sheet = isHome ? homeSheet : awaySheet;
-        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
+        // TRF-06: a man the transfer deadline bars from this match is named too
+        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine, save, match) : null;
         boolean night = sheet != null
                 && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
         Player captainMan = null;
@@ -1301,6 +1302,20 @@ public class MatchPreviewScreenTable extends VisTable {
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
+            column.row();
+        }
+        // SUB-02: the bench, only when the match's rules name substitutes (none before 1965); our own club picks its
+        // men until kick-off, the other side's is the pick its committee would make
+        boolean frozen = (club.getId() != null && club.getId().equals(match.getHomeClubId()) ? match.getHomeSheet()
+                : match.getAwaySheet()) != null;
+        VisTable bench = com.rndmodgames.futtoboru.tables.squad.BenchSlots.rows(club, sheet,
+                com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
+                com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save), own && !frozen,
+                this::updateDynamicComponents);
+        if (bench != null) {
+            column.add(section("preview_bench_heading")).left().colspan(4);
+            column.row();
+            column.add(bench).left().colspan(4);
             column.row();
         }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));

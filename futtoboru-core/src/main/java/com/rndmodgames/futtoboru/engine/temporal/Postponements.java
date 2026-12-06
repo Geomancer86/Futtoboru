@@ -332,7 +332,7 @@ public final class Postponements {
         if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null || from == null) {
             return;
         }
-        for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
+        for (com.rndmodgames.futtoboru.data.League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getEditions() == null || !lists(league, match.getHomeClubId())
                     || !lists(league, match.getAwayClubId())) {
                 continue;

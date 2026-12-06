@@ -303,6 +303,7 @@ class HazardsMoreTests extends BaseTest {
         Club burnley = DatabaseLoader.getInstance().getClubByDataId("burnley"); // the player is Preston: an AI club
         LocalDate day = LocalDate.of(1888, 11, 1);
         BigDecimal before = burnley.getClubBalance();
+        int records = burnley.getExpensesHistory().size();
         List<Message> mail = new ArrayList<>();
         MessageManager mm = inbox(mail);
         List<String> fired = Hazards.daily(g, day, RandomSource.seeded(2), mm, only(Hazards.RIOT));
@@ -310,6 +311,10 @@ class HazardsMoreTests extends BaseTest {
         assertTrue(fired.get(0).endsWith(Hazards.RIOT + " " + burnley.getId()));
         assertEquals(900, burnley.getStadium().getCapacity());
         assertEquals(0, before.subtract(new BigDecimal("30")).compareTo(burnley.getClubBalance()));
+        // FIX-ECOSEASON (D31): the fine has its record in the books
+        assertEquals(records + 1, burnley.getExpensesHistory().size());
+        assertEquals(0, new BigDecimal("30").compareTo(
+                burnley.getExpensesHistory().get(records).getOtherExpenses()));
         LocalDate to = day.plusDays(1);
         assertEquals(0.12, Hazards.bump(g, "officiating-disputes", day.minusYears(1), to, only(Hazards.RIOT)), 1e-9);
         assertEquals(0.12, Hazards.bump(g, PressureLedger.CROWD_SAFETY, day.minusYears(1), to, only(Hazards.RIOT)), 1e-9);

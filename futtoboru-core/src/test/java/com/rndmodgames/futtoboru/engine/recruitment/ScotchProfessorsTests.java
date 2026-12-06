@@ -169,12 +169,12 @@ class ScotchProfessorsTests extends BaseTest {
             assertNotNull(c);
             assertFalse(c.isAmateur(), "on professional forms");
             assertEquals(a.getOfferedPence(), Signings.pence(c.getWeeklyWage()));
-            assertTrue(p.isSfaBanned(), "the SFA bars him");
+            assertTrue(Bars.sfaBarred(p), "the SFA bars him");
             assertTrue(ScotchProfessors.barred(scot, p, a.getDue().toLocalDate()), "no Scottish club may take him");
             assertFalse(ScotchProfessors.barred(scot, p, LocalDate.of(1893, 6, 1)), "until Scotland allows professionals");
         } else {
             assertTrue(scot.getPlayers().contains(p));
-            assertFalse(p.isSfaBanned());
+            assertFalse(Bars.sfaBarred(p));
         }
         return a.getStatus();
     }

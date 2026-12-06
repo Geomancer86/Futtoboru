@@ -7,8 +7,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Currency;
@@ -20,8 +22,13 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * ARG-PLAY-4 (D71 Q3): the gold premium, paper money per gold unit in a country on paper money (Argentina's m$n per
- * gold peso), a dated era fact ({@code gamedata/core/finances/gold_premium.json}, spec {@code gold_premium}): each value
- * holds from its day until the next. The series is a placeholder (D30) for research card R-ARG-GOLD.
+ * gold peso), a dated era fact: each value holds from its day until the next. The series is a placeholder (D30) for
+ * research card R-ARG-GOLD.
+ * <p>
+ * ECO-03 (D73, ECONOMY_1965 §2.3): a view on {@link FxRates}. The series is the {@value FxRates#GOLD_PREMIUM} market of
+ * {@code gamedata/core/exchange_rates.json} (pivot {@value FxRates#GOLD_COIN}, {@code perPivot} = the premium; moved
+ * from the retired {@code finances/gold_premium.json} with the same ids and values), filed under every country that
+ * keeps its books in that money ({@code countries.json} {@code currencies}).
  * <p>
  * Imported goods (balls, kit) cost the premium times their gold price. The engine keeps its sums in pounds that a
  * country's money shows at a fixed era rate ({@link Currency#perPound()}), so an import priced at {@code P} pounds in
@@ -52,15 +59,28 @@ public final class GoldPremium {
             return Map.of();
         }
         if (data != cachedFor) {
+            FxRates.Table fx = FxRates.table(data);
+            Map<String, List<FxRates.Rate>> premiums = fx.market(FxRates.GOLD_PREMIUM);
             Map<String, List<Change>> byCountry = new HashMap<>();
-            for (DataRecord r : data.records("gold_premium", null)) {
-                String day = r.str("date");
-                String country = r.str("country", null);
-                BigDecimal premium = r.has("premium") ? r.decimal("premium") : null;
-                if (day == null || day.length() != 10 || premium == null || country == null) {
-                    continue;
+            if (!premiums.isEmpty()) {
+                for (DataRecord c : data.records("country", null)) {
+                    String country = c.str("id", null);
+                    if (country == null) {
+                        continue;
+                    }
+                    Set<String> moneys = new LinkedHashSet<>();
+                    for (Currencies.Period p : fx.currencies().periods(country)) {
+                        moneys.add(p.currency());
+                    }
+                    for (String money : moneys) {
+                        for (FxRates.Rate r : premiums.getOrDefault(money, List.of())) {
+                            if (FxRates.GOLD_COIN.equals(r.pivot()) && r.den().compareTo(BigDecimal.ONE) == 0) {
+                                byCountry.computeIfAbsent(country, k -> new ArrayList<>())
+                                        .add(new Change(country, r.day(), r.num()));
+                            }
+                        }
+                    }
                 }
-                byCountry.computeIfAbsent(country, k -> new ArrayList<>()).add(new Change(country, LocalDate.parse(day), premium));
             }
             Map<String, List<Change>> sorted = new HashMap<>();
             byCountry.forEach((k, v) -> {

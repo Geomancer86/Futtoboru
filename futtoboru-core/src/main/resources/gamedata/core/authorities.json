@@ -465,6 +465,96 @@
       "https://en.wikipedia.org/wiki/Argentine_Football_Association",
       "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names not stored). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names dated on the era body `aafl`, W65-04). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
+  },
+  {
+    "id": "conmebol",
+    "name": "South American Football Confederation",
+    "shortName": "CONMEBOL",
+    "country": "argentina",
+    "parent": "fifa",
+    "parentFrom": "1916-07-09T00:00:00",
+    "level": 1,
+    "founded": "1916-07-09T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "W65-03: founded 9 July 1916 in Buenos Aires by the associations of Argentina, Brazil, Chile and Uruguay (country = founding place). Later members (membership table): Paraguay 1921, Peru 1925, Bolivia 1926, Ecuador 1927, Colombia 1936, Venezuela 1953 (the history section says 1952). The `parent` FIFA link is a placeholder for FIFA's recognition (its date not read): parentFrom = founding. Members: countries.json `memberships`."
+  },
+  {
+    "id": "afc",
+    "name": "Asian Football Confederation",
+    "shortName": "AFC",
+    "country": "philippines",
+    "parent": "fifa",
+    "parentFrom": "1954-05-08T00:00:00",
+    "level": 1,
+    "founded": "1954-05-08T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asian_Football_Confederation"
+    ],
+    "notes": "W65-03: formed 8 May 1954 at the Asian Games in Manila. Members: countries.json `memberships` (T4 countries later, W65-04)."
+  },
+  {
+    "id": "uefa",
+    "name": "Union of European Football Associations",
+    "shortName": "UEFA",
+    "country": "switzerland",
+    "parent": "fifa",
+    "parentFrom": "1954-06-15T00:00:00",
+    "level": 1,
+    "founded": "1954-06-15T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA"
+    ],
+    "notes": "W65-03: inaugurated 15 June 1954 in Basel after talks between the Italian, French and Belgian associations. Founding members carry UEFA affiliation 15 June 1954 in their association infoboxes (countries.json `memberships`)."
+  },
+  {
+    "id": "caf",
+    "name": "Confederation of African Football",
+    "shortName": "CAF",
+    "country": "sudan",
+    "parent": "fifa",
+    "parentFrom": "1957-02-08T00:00:00",
+    "level": 1,
+    "founded": "1957-02-08T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Confederation_of_African_Football"
+    ],
+    "notes": "W65-03: established 8 February 1957 at the Grand Hotel, Khartoum. Members: countries.json `memberships` (T4, W65-04)."
+  },
+  {
+    "id": "concacaf",
+    "name": "Confederation of North, Central America and Caribbean Association Football",
+    "shortName": "CONCACAF",
+    "country": "mexico",
+    "parent": "fifa",
+    "parentFrom": "1961-09-18T00:00:00",
+    "level": 1,
+    "founded": "1961-09-18T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CONCACAF"
+    ],
+    "notes": "W65-03: founded in its current form 18 September 1961 in Mexico City by the merger of the NAFC and the CCCF (the older bodies are not stored)."
+  },
+  {
+    "id": "ofc",
+    "name": "Oceania Football Confederation",
+    "shortName": "OFC",
+    "country": "new-zealand",
+    "parent": "fifa",
+    "parentFrom": "1966-01-01T00:00:00",
+    "level": 1,
+    "founded": "1966-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oceania_Football_Confederation"
+    ],
+    "notes": "W65-03. Founded: only \"1966\" is printed, the first day of that period is stored (talks in Tokyo 1964, approved by the FIFA congress in 1966). Founding place not printed: country = its seat, Auckland. Opens mid-career in a 1965-66 start."
   }
 ]

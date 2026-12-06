@@ -34,7 +34,12 @@ public final class Availability {
         /** VH-5a: in a retreat for the drink */
         IN_RETREAT("availability_retreat"),
         /** CALL-UP (D44): away with his country for an international on that day */
-        CALLED_UP("availability_called_up");
+        CALLED_UP("availability_called_up"),
+        /**
+         * TRF-06: signed after the competition's transfer deadline: may not play in it this season. Match-scoped
+         * ({@code TransferDeadline}): {@link Availability#of} never returns it; the team sheet asks per match.
+         */
+        DEADLINE("availability_deadline");
 
         private final String labelKey;
 

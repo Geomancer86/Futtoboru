@@ -27,6 +27,9 @@
     "morale/rules.json",
     "discipline/rules.json",
     "countries.json",
+    "currencies.json",
+    "exchange_rates.json",
+    "price_index.json",
     "detail/presets.json",
     "engine/brains.json",
     "engine/ticks.json",
@@ -49,7 +52,8 @@
     "fans.json",
     "finances/rules.json",
     "finances/bank_rate.json",
-    "finances/gold_premium.json",
+    "finances/admission.json",
+    "finances/gate_shares.json",
     "grounds.json",
     "health/influenza.json",
     "health/tuning.json",
@@ -94,6 +98,7 @@
     "training/templates.json",
     "training/tuning.json",
     "training/weeks.json",
+    "transfers/markets.json",
     "travel/tuning.json"
   ]
 }

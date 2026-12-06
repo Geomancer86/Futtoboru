@@ -43,7 +43,7 @@ class AllianceSeasonBotTest extends BaseTest {
         SaveGame g = run.bot.game();
 
         League alliance = Leagues.byDataId(g, FoundingRule.ALLIANCE);
-        League fl = Leagues.footballLeague(g);
+        League fl = Leagues.topOf(g, Leagues.ENGLAND_FL);
         assertNotNull(alliance, "the Alliance exists");
         assertNotNull(fl);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
