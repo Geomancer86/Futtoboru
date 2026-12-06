@@ -14,11 +14,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ARG-PLAY-5 (D71 Q7: New Game card line, English default + Spanish, Buenos Aires press + officials) | WORKSTATION | ws/ARG-PLAY-5 | 2026-12-06 |
 | ARG-PLAY-7 (D71 Q1: START-ARG91, 1891 first-league start from staged R-16) | WORKSTATION | ws/ARG-PLAY-7 | 2026-12-06 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
+| PT4-FIX (B3 next, 2.5 R7): leftovers of the 4 Dec playtest triage + re-verify the recruit/counter-offer fix | BOOK3PRO | `b3/PT4-FIX` | 2026-12-06 |
+| ARG-PLAY-6 (D71): Argentina pack manifest + gates to L2, squads of 16+ | BOOK3PRO | `b3/ARG-PLAY-6` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | PT4-FIX (2.5 R7) | leftovers of the 4 Dec playtest triage + re-verify the recruit/counter-offer fix | Sonnet | BOOK3PRO.md:522 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **Fix first (red):**
