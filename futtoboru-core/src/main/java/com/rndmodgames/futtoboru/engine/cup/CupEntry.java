@@ -136,7 +136,7 @@ public final class CupEntry {
         int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
         int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
-        League league = national ? NationalCups.leagueOf(game, cup) : Leagues.footballLeague(game);
+        League league = national ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.ENGLAND_FL);
         Set<Long> countries = national ? Set.of() : countries(game, last, league);
         // SCO-CUP: a club whose country plays its own cup (a Scot) enters that cup only, never the FA Cup
         Set<Long> ownCup = national ? Set.of() : NationalCups.countriesWithOwnCup(game);
@@ -190,7 +190,7 @@ public final class CupEntry {
      */
     public static Entry startSeason(SaveGame game, List<Long> dataEntrants,
             com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
-        League league = Leagues.footballLeague(game);
+        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
         if (game == null || dataEntrants == null || league == null || league.getLeagueClubs() == null) {
             return null;
         }
