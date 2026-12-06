@@ -1,0 +1,224 @@
+{
+  "id": "1976",
+  "name": "1976 Season",
+  "description": "Staged pack for the 1976 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1976-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+  ],
+  "countries": [
+    "peru",
+    "uruguay",
+    "chile",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+          "notes": "Season start 30 May 1976 as printed on the page; ended 5 January 1977 (final)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile76.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile76.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile76.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua76.html",
+          "notes": "No match date printed (RSSSF and es Wikipedia list rounds without dates; only 27 de noviembre is mentioned for one Cuadrangular match). placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablese/ecua76.html",
+          "notes": "No close date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablese/ecua76.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1976",
+      "competition": "peruvian-primera-division",
+      "name": "1976 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "union-huaral",
+        "sport-boys",
+        "juan-aurich",
+        "universitario-de-deportes",
+        "alianza-lima",
+        "leon-de-huanuco",
+        "sporting-cristal",
+        "deportivo-junin-peru",
+        "cni-peru",
+        "foot-ball-club-melgar",
+        "alfonso-ugarte-peru",
+        "club-cienciano-cusco",
+        "atletico-chalaco",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "carlos-a-mannucci"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1976"
+      ],
+      "notes": "R-912: 16 clubs, 30 rounds, 2-1-0 points (every row checked; no points deduction printed; goals 630 for and against), table only: the page has no results grid and RSSSF peru76 is 404. Union Huaral and Sport Boys level on 39: single final 5 Jan 1977 Sport Boys 0-2 Union Huaral (playoff file; the page prose says Sport Boys won 2-0 but its score box and champion line say Huaral). Huaral champions (first title); Carlos Mannucci relegated to Copa Peru 1977."
+    },
+    {
+      "id": "uruguayan-primera-division-1976",
+      "competition": "uruguayan-primera-division",
+      "name": "1976 Uruguayan Primera Division",
+      "participants": [
+        "defensor-montevideo",
+        "curcc",
+        "nacional-uruguay",
+        "danubio-montevideo",
+        "club-huracan-buceo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "cerro-montevideo",
+        "centro-atletico-fenix",
+        "club-atletico-rentistas",
+        "sud-america-montevideo",
+        "liverpool-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1976"
+      ],
+      "notes": "R-912: 12 clubs, 22 rounds, 2-1-0 points, table only (no match results printed; every row consistent, goals 360 for and against). Defensor champions (32) after winning the Liguilla Pre-Libertadores title play-off 4-1 v Penarol (27 Dec 1976, playoff file). Liguilla (table only): Defensor 8, Penarol 8, Nacional 6, Wanderers 5, Huracan Buceo 3, Danubio 0. Fenix relegated by the two-season aggregate, Bella Vista promoted. RSSSF uru76 not tried."
+    },
+    {
+      "id": "chilean-primera-division-1976",
+      "competition": "chilean-primera-division",
+      "name": "1976 Chilean Primera Division",
+      "participants": [
+        "everton-vina-del-mar",
+        "union-espanola",
+        "universidad-de-chile",
+        "colo-colo",
+        "palestino",
+        "green-cross-temuco",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "deportes-concepcion",
+        "ovalle-chile",
+        "cd-antofagasta",
+        "aviacion-santiago",
+        "club-de-deportes-lota-schwager",
+        "santiago-morning",
+        "huachipato-talcahuano",
+        "rangers-talca",
+        "deportes-naval",
+        "deportes-la-serena"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile76.html"
+      ],
+      "notes": "R-913: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no dates printed. Everton and Union Espanola level on 53: championship play-off 0-0 and a replay Everton 3-1 (Everton champions). The printed table equals the rows for 14 clubs; Green Cross, Santiago Wanderers, Lota Schwager and Naval differ by one or two goals (exception). Liguilla Pre-Libertadores (Universidad de Chile, Palestino, Union Espanola, Colo Colo; winners Universidad de Chile on goal difference after a 2-2 play-off with Palestino) and the promotion/relegation Liguilla (Huachipato, Audax Italiano, Trasandino, Rangers; Rangers relegated with Naval and La Serena, Audax Italiano, Nublense and O'Higgins promoted) are in the playoff file. The Second Division is not staged."
+    },
+    {
+      "id": "ecuadorian-national-championship-1976",
+      "competition": "ecuadorian-national-championship",
+      "name": "1976 Ecuadorian Serie A",
+      "participants": [
+        "el-nacional-quito",
+        "emelec",
+        "deportivo-cuenca",
+        "ldu-quito",
+        "aucas",
+        "barcelona-sc",
+        "cd-universidad-catolica-ecuador",
+        "audaz-octubrino",
+        "carmen-mora-ecuador",
+        "deportivo-quito",
+        "america-de-quito",
+        "9-de-octubre-guayaquil"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/ecua76.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+      ],
+      "notes": "R-918: first stage (10 clubs, 90 matches), second stage (10 clubs, 90 matches), Cuadrangular final (4 clubs, 12 matches) and a two-leg runners-up decider (Dep. Cuenca 2-0 and Emelec 0-0, Cuenca runners-up), all from RSSSF round lists (es Wikipedia prints the fecha blocks empty; stage tables agree with RSSSF); 194 matches. No dates printed. El Nacional champions (14 points with bonus 6). Table = sum of the three printed stage tables, points as printed (the Cuadrangular Pts include bonus points). The two sources differ on which clubs were relegated, so no relegation is staged."
+    }
+  ]
+}

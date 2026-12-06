@@ -1,0 +1,404 @@
+{
+  "id": "1974",
+  "name": "1974 Season",
+  "description": "Staged pack for the 1974 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1974-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile74.html"
+  ],
+  "countries": [
+    "chile",
+    "peru",
+    "uruguay",
+    "brazil",
+    "bolivia",
+    "ecuador",
+    "colombia"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile74.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile74.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile74.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974",
+          "notes": "Season start 24 March 1974 as printed on the page; ended 2 March 1975 (Triangular May 1975)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-03",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1974.htm",
+          "notes": "First match printed 1974-08-03 (earliest of the editions: Rio 1st turno and Sao Paulo 1st turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+          "notes": "Last match printed 1974-12-22 within the year (Rio final phase and the Sao Paulo final). Weekday is the calendar day of 12-31, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1974.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1974.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974",
+          "notes": "No match date printed (grids without dates). placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974",
+          "notes": "The semi-final and final are printed 24 Nov to 15 Dec without a year in the extract. placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974",
+          "notes": "First match printed 10/02/1974 (Apertura fecha 1). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974",
+          "notes": "Last match printed 22/12/1974 (Hexagonal fecha 10) within the year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1974",
+      "competition": "chilean-primera-division",
+      "name": "1974 Chilean Primera Division",
+      "participants": [
+        "huachipato-talcahuano",
+        "palestino",
+        "colo-colo",
+        "union-espanola",
+        "magallanes",
+        "deportes-concepcion",
+        "green-cross-temuco",
+        "deportes-naval",
+        "cd-ohiggins",
+        "aviacion-santiago",
+        "club-de-deportes-lota-schwager",
+        "cd-antofagasta",
+        "universidad-de-chile",
+        "deportes-la-serena",
+        "santiago-wanderers",
+        "rangers-talca",
+        "union-la-calera",
+        "union-san-felipe"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile74.html"
+      ],
+      "notes": "R-907: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points. Huachipato champions (54); Union La Calera and Union San Felipe relegated, Santiago Morning and Everton promoted. Table equals the rows for all 18. The Liguilla Pre-Libertadores (Colo Colo, Palestino, Santiago Wanderers, Union Espanola; 6 matches and a play-off, Union Espanola winners) is in the playoff file."
+    },
+    {
+      "id": "peruvian-primera-division-1974",
+      "competition": "peruvian-primera-division",
+      "name": "1974 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "universitario-de-deportes",
+        "union-huaral",
+        "defensor-lima",
+        "alianza-lima",
+        "union-tuman",
+        "cni-peru",
+        "sporting-cristal",
+        "atletico-chalaco",
+        "juan-aurich",
+        "club-cienciano-cusco",
+        "alfonso-ugarte-peru",
+        "foot-ball-club-melgar",
+        "deportivo-municipal-lima",
+        "leon-de-huanuco",
+        "club-atletico-grau",
+        "sport-boys",
+        "walter-ormeno-peru",
+        "deportivo-junin-peru",
+        "foot-ball-club-pierola-peru",
+        "atletico-barrio-frigorifico-peru",
+        "carlos-a-mannucci",
+        "union-pesquero-peru"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+      ],
+      "notes": "R-909. Descentralizado 1974, 24 March 1974 to 2 March 1975 (Triangular May 1975), 22 clubs. Primera Etapa (42 matches each, 2-1-0 fits every printed row, goals 1308 for and against): the staged table; top six to the Grupo Final. Grupo Final (points from the first stage carried over, 47 played each, table only): Universitario 71, Union Huaral 65, Defensor Lima 60, Alianza Lima 59, Union Tuman 57, CNI 56; Universitario champions (15th title); the page's results grid is not mapped to pairings, so no Grupo Final match is staged. Triangular de Revalidacion (3 matches, 5, 7 and 9 May 1975, Estadio Alejandro Villanueva: Pierola 2-0 Walter Ormeno, Juan Aurich 1-0 Pierola, Walter Ormeno 2-3 Juan Aurich) in the playoff file: Juan Aurich 4 stayed up, Pierola 2 and Walter Ormeno 0 to Copa Peru 1975; the page prints no result for the Primera Etapa rounds, so the staged table has no row check. The table prints a (D) mark on four clubs without explaining it. No points deduction printed. RSSSF peru74.html not tried (peru73 was 404)."
+    },
+    {
+      "id": "uruguayan-primera-division-1974",
+      "competition": "uruguayan-primera-division",
+      "name": "1974 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "liverpool-montevideo",
+        "bella-vista-montevideo",
+        "defensor-montevideo",
+        "danubio-montevideo",
+        "montevideo-wanderers-uruguay",
+        "centro-atletico-fenix",
+        "club-huracan-buceo",
+        "club-atletico-rentistas",
+        "river-plate-fc-montevideo",
+        "cerro-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974"
+      ],
+      "notes": "R-909: 12 clubs (Fenix promoted from the Segunda), one stage of 22 rounds of 6 (132 rows, undated), 2-1-0, table equals rows for all 12 clubs. Penarol champions (36 points, 31st title), Nacional and Liverpool 31 points each (Nacional second). Liguilla Pre-Libertadores (six clubs, 15 matches staged in the playoff file, equal to its printed table): Penarol 9 (champions, Copa Libertadores 1975), Montevideo Wanderers 6, Nacional 5, Danubio 5, Liverpool 4, Cerro 1. Repechaje (Huracan Buceo 4, Bella Vista 3, Central Espanol 3, Colon 2): Huracan Buceo stayed up, Bella Vista and Central Espanol relegated; only Bella Vista v Huracan Buceo (1-1) is staged. Home side = the side printed first. No points deduction printed. RSSSF uru74.html is 404."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1974",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1974 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio",
+        "portuguesa-rio",
+        "olaria-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1974.htm"
+      ],
+      "notes": "R-910: 12 clubs, 125 rows (3 Aug to 22 Dec 1974). 1st turno (Taca Guanabara, 12 clubs, 66), 2nd turno (Taca Oscar Wright da Silva, 8, 28), 3rd turno (Taca Pedro Magalhaes Correa, 8, 28) and the final phase (3 matches among the three turno winners America, Vasco, Flamengo: Flamengo 2-1 America, America 2-2 Vasco, Flamengo 0-0 Vasco, Maracana). The printed final classification (PG final phase, TPG, games) counts all of them; the four printed stage tables and the classification equal the rows for all 12 clubs. Flamengo champions (39 TPG, 3 PG)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1974",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1974 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "guarani-campinas",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ponte-preta-campinas",
+        "juventus-sao-paulo",
+        "esporte-clube-noroeste",
+        "america-fc-sao-jose-do-rio-preto",
+        "comercial-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "saad-sao-paulo-lpf"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
+      ],
+      "notes": "R-910: 14 clubs in the main phase, 182 rows (3 Aug to 15 Dec 1974): 1st and 2nd turno, each a single round robin of 91. The two finals Corinthians (1st turno winner) 1-1 Palmeiras (18 Dec) and Palmeiras (2nd turno winner) 1-0 Corinthians (22 Dec) are in the playoff file; Palmeiras champions. The 14-club preliminary competition (points only) is not staged. No combined table on RSSSF: the staged table is the sum of the two turn tables in the order of the pt Wikipedia final classification. Seven clubs differ from a printed turn table line (exception)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1974",
+      "competition": "la-paz-football-association-championship",
+      "name": "1974 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "the-strongest",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-914: champion The Strongest, runner-up Bolivar (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\", three columns season/champion/runner-up). No table, participants or results printed."
+    },
+    {
+      "id": "bolivian-national-championship-1974",
+      "competition": "bolivian-national-championship",
+      "name": "1974 Campeonato Nacional (Copa Simon Bolivar)",
+      "participants": [
+        "the-strongest",
+        "jorge-wilstermann-cochabamba"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+      ],
+      "notes": "R-914: champion The Strongest, runner-up Wilstermann (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
+    },
+    {
+      "id": "ecuadorian-national-championship-1974",
+      "competition": "ecuadorian-national-championship",
+      "name": "1974 Ecuadorian Serie A",
+      "participants": [
+        "ldu-quito",
+        "el-nacional-quito",
+        "deportivo-cuenca",
+        "barcelona-sc",
+        "emelec",
+        "liga-deportiva-universitaria-de-portoviejo",
+        "cd-universidad-catolica-ecuador",
+        "america-de-quito",
+        "deportivo-quito",
+        "macara"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1974"
+      ],
+      "notes": "R-915: first stage (8 clubs, 14 matches each) and second stage (8 clubs: the 6 survivors plus LDU Quito and America de Quito promoted), each a home/away grid (112 matches staged, home = row; fecha lists printed empty, no dates); both grids equal their printed tables for all 16 club rows. Table = sum of the two printed stage tables (no aggregate printed); Dep. Quito and Macara relegated at mid-season (first stage only). Semi-final LDU Quito v Dep. Cuenca 1-0, 0-0; final LDU Quito v El Nacional 2-1, 0-0 (24 Nov to 15 Dec, year not printed in the extract, dates blank). LDU Quito champions, El Nacional runners-up."
+    },
+    {
+      "id": "colombian-primera-division-1974",
+      "competition": "colombian-primera-division",
+      "name": "1974 Colombian Primera Division",
+      "participants": [
+        "deportivo-cali",
+        "atletico-nacional",
+        "millonarios",
+        "america-de-cali",
+        "junior-barranquilla",
+        "santa-fe",
+        "independiente-medellin",
+        "once-caldas",
+        "deportes-quindio",
+        "deportivo-pereira",
+        "cucuta-deportivo",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportes-tolima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974"
+      ],
+      "notes": "R-915: Apertura 14 clubs x 26 fechas (182 matches, 10/02 to 07/07/1974, dated fecha lists) staged; Finalizacion (two groups of 7, 21 fechas, results matrix only, no dated fecha lists) not staged. Table = the printed Reclasificacion (Apertura + Finalizacion, 47 matches; hexagonal not included). Apertura desempate Nacional 3-2 Cali, Cali 2-1 Nacional (11 and 14 July) and Hexagonal final (Nacional, Cali, Pereira, Millonarios, Junior, America; 30 dated matches, equal to the printed table for all 6): Deportivo Cali champions on 13 points. Apertura fecha lists equal the printed Apertura table for 11 of 14 clubs after taking the results-matrix score for two matches (Caldas v Millonarios 1-2, America v Caldas 2-1) where matrix and printed table agree; exception filed for Medellin, Caldas, Pereira. R-918: Finalizacion (two groups of 7) staged from the printed results matrix (home = row, no fechas or dates printed): 147 matches, all 14 printed group-table rows reproduced exactly."
+    }
+  ]
+}
