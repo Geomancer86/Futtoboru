@@ -570,6 +570,12 @@ public class MatchSimulator {
         match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
         match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
         groundRiskKnocks(p, match);
+        // SUB-03: the substitutions made (none before the era allows them; an abandoned match keeps those before it)
+        for (com.rndmodgames.futtoboru.data.Substitution s : outcome.substitutions()) {
+            if (abandon <= 0 || s.getMinute() < abandon) {
+                match.addSubstitution(s);
+            }
+        }
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);

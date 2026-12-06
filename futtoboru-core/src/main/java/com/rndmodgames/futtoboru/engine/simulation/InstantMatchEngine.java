@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Substitution;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
@@ -56,6 +57,9 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
  * - TAC-08: each side's familiarity with its tactic and its men's cohesion (the fixture's readings) move its attack
  *   and defence (at most 6% down, 2% up) and widen or narrow its form range; at the neutral points (a new game's
  *   start) and without readings exactly as before
+ * - SUB-03: where the era allows a substitute ({@link InstantSubstitutes}), a bench man takes the slot of a man hurt
+ *   from the stoppage after; each half counts each eleven for its minutes and the replaced man costs nothing more; an
+ *   empty bench (every era before 1965) draws nothing and changes nothing
  *
  * @author Geomancer86
  */
@@ -124,6 +128,12 @@ public final class InstantMatchEngine implements MatchEngine {
                 fixture.anachronism(), fixture.homeUnderstanding());
         Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff(),
                 fixture.anachronism(), fixture.awayUnderstanding());
+        // SUB-03: the substitutes the era allows for the men hurt (each side's own "subs:" fork, taken only when one
+        // comes on; an empty bench reads nothing and the sides are the same objects)
+        List<Substitution> homeSubs = InstantSubstitutes.of(fixture, true, random);
+        List<Substitution> awaySubs = InstantSubstitutes.of(fixture, false, random);
+        home = home.withSubstitutes(homeSubs);
+        away = away.withSubstitutes(awaySubs);
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
@@ -174,7 +184,8 @@ public final class InstantMatchEngine implements MatchEngine {
             first = penalties(first, home, away, 0, HALF, 0, 0, 0, 0, kicks, penalties, award);
         }
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
-                hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
+                home.stillOn(hurtBy(fixture.homeInjuries(), HALF), HALF),
+                away.stillOn(hurtBy(fixture.awayInjuries(), HALF), HALF), home.condition,
                 away.condition, toss, random.fork("book")); // TAC-05: the captains read their books on their own fork
         IntervalDecisions decisions = interval.atInterval(state);
         if (decisions == null) {
@@ -218,7 +229,8 @@ public final class InstantMatchEngine implements MatchEngine {
                 homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
-                awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks);
+                awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks,
+                subs(homeSubs, awaySubs));
         return new Halves(state, outcome);
     }
 
@@ -256,6 +268,10 @@ public final class InstantMatchEngine implements MatchEngine {
         final double spirits;
         /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
+        /** SUB-03: the side's substitutions in minute order (empty: none), and the sheet and strength after each. */
+        final List<Substitution> subs;
+        final List<TeamSheet> subSheets;
+        final List<TeamStrength> subStrengths;
         double form = 1.0;
 
         Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff,
@@ -280,9 +296,12 @@ public final class InstantMatchEngine implements MatchEngine {
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
                     understanding != null ? understanding.context(context) : context);
+            this.subs = List.of();
+            this.subSheets = List.of();
+            this.subStrengths = List.of();
         }
 
-        private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {
+        private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries, List<Substitution> subs) {
             this.sheet = sheet;
             this.club = first.club;
             this.injuries = injuries;
@@ -292,6 +311,123 @@ public final class InstantMatchEngine implements MatchEngine {
             this.spirits = first.spirits;
             this.tactic = first.tactic;
             this.form = first.form;
+            this.subs = subs;
+            if (subs.isEmpty()) {
+                this.subSheets = List.of();
+                this.subStrengths = List.of();
+            } else if (sheet == first.sheet && subs == first.subs) {
+                this.subSheets = first.subSheets;
+                this.subStrengths = first.subStrengths;
+            } else {
+                this.subSheets = InstantSubstitutes.sheetsAfter(sheet, subs);
+                List<TeamStrength> strengths = new ArrayList<>();
+                for (TeamSheet s : subSheets) {
+                    strengths.add(TeamStrength.of(s, TeamSheets.squadById(club)));
+                }
+                this.subStrengths = strengths;
+            }
+        }
+
+        /** SUB-03: this side with its substitutions; this side itself when there are none. */
+        Side withSubstitutes(List<Substitution> made) {
+            return made == null || made.isEmpty() ? this : new Side(this, sheet, injuries, List.copyOf(made));
+        }
+
+        /** SUB-03: the eleven in place at {@code minute} (a substitution counts from its minute). */
+        TeamSheet sheetAt(int minute) {
+            TeamSheet at = sheet;
+            for (int k = 0; k < subs.size() && subs.get(k).getMinute() <= minute; k++) {
+                at = subSheets.get(k);
+            }
+            return at;
+        }
+
+        /** SUB-03: attack over the minutes {@code (from, to]}, each eleven for its minutes (the kick-off one without substitutions). */
+        double attack(int from, int to) {
+            if (subs.isEmpty()) {
+                return strength.attack();
+            }
+            double sum = 0;
+            for (int k = 0; k <= subs.size(); k++) {
+                sum += (k == 0 ? strength : subStrengths.get(k - 1)).attack() * spellShare(k, from, to);
+            }
+            return sum;
+        }
+
+        /** SUB-03: defence over the minutes {@code (from, to]}, as {@link #attack}. */
+        double defence(int from, int to) {
+            if (subs.isEmpty()) {
+                return strength.defence();
+            }
+            double sum = 0;
+            for (int k = 0; k <= subs.size(); k++) {
+                sum += (k == 0 ? strength : subStrengths.get(k - 1)).defence() * spellShare(k, from, to);
+            }
+            return sum;
+        }
+
+        /** The share of {@code (from, to]} the eleven after the k-th substitution (0: kick-off's) was on. */
+        private double spellShare(int k, int from, int to) {
+            int a = k == 0 ? 0 : subs.get(k - 1).getMinute();
+            int b = k == subs.size() ? FULL_TIME : subs.get(k).getMinute();
+            return Math.max(0, Math.min(b, to) - Math.max(a, from)) / (double) (to - from);
+        }
+
+        /**
+         * G-02 with SUB-03: what the side is worth over {@code (from, to]} next to the same men unhurt; a hurt man who
+         * was replaced costs nothing from the minute his substitute came on.
+         */
+        double hurtFactor(InjuryRules rules, int from, int to) {
+            double base = InstantMatchEngine.hurtFactor(men, injuries, rules, from, to);
+            if (subs.isEmpty() || men == 0 || injuries == null || injuries.isEmpty()) {
+                return base;
+            }
+            InjuryRules r = rules != null ? rules : InjuryRules.DEFAULTS;
+            Map<Long, Player> squad = TeamSheets.squadById(club);
+            double effective = base * men;
+            for (Substitution s : subs) {
+                MatchInjury i = injuryOf(squad.get(s.getOffId()));
+                int a = Math.max(from, s.getMinute());
+                if (i == null || a >= to) {
+                    continue;
+                }
+                double lost = men - MatchInjuries.effectiveMen(men, List.of(i), r, a, to);
+                effective += lost * (to - a) / (to - from);
+            }
+            return Math.min(men, effective) / men;
+        }
+
+        /** SUB-03: the hurt men of {@code hurt} not yet replaced by {@code minute} (the interval asks about no other). */
+        List<MatchInjury> stillOn(List<MatchInjury> hurt, int minute) {
+            if (subs.isEmpty()) {
+                return hurt;
+            }
+            Map<Long, Player> squad = TeamSheets.squadById(club);
+            List<MatchInjury> out = new ArrayList<>();
+            for (MatchInjury i : hurt) {
+                boolean replaced = false;
+                for (Substitution s : subs) {
+                    Player p = squad.get(s.getOffId());
+                    replaced |= s.getMinute() <= minute && p != null && p.getPerson() != null
+                            && p.getPerson().getId().equals(i.getPersonId());
+                }
+                if (!replaced) {
+                    out.add(i);
+                }
+            }
+            return out;
+        }
+
+        private MatchInjury injuryOf(Player p) {
+            if (p == null || p.getPerson() == null) {
+                return null;
+            }
+            for (MatchInjury i : injuries) {
+                if (p.getPerson().getId().equals(i.getPersonId())) {
+                    return i;
+                }
+            }
+            return null;
         }
 
         /**
@@ -309,8 +445,19 @@ public final class InstantMatchEngine implements MatchEngine {
                     second = toWing(second, club, e.getKey(), calls.keySet());
                 }
             }
-            return new Side(this, second, after);
+            return new Side(this, second, after, subs);
         }
+    }
+
+    /** SUB-03: both sides' substitutions in minute order, home first on a tie (empty without any). */
+    private static List<Substitution> subs(List<Substitution> home, List<Substitution> away) {
+        if (home.isEmpty() && away.isEmpty()) {
+            return List.of();
+        }
+        List<Substitution> all = new ArrayList<>(home);
+        all.addAll(away);
+        all.sort(java.util.Comparator.comparingInt(Substitution::getMinute));
+        return all;
     }
 
     /**
@@ -360,19 +507,20 @@ public final class InstantMatchEngine implements MatchEngine {
     private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
             int homeBefore, int awayBefore, double homeWord, double awayWord, TacticCatalogue.Factors homeTactic,
             TacticCatalogue.Factors awayTactic, RandomSource random) {
-        double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
+        double homeFactor = home.form * home.hurtFactor(fixture.injuryRules(), from, to)
                 * home.condition * home.spirits;
-        double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
+        double awayFactor = away.form * away.hurtFactor(fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
-        double homeAttack = home.strength.attack() * homeFactor * homeTactic.attack();
-        double homeDefence = home.strength.defence() * homeFactor * homeTactic.defence();
-        double awayAttack = away.strength.attack() * awayFactor * awayTactic.attack();
-        double awayDefence = away.strength.defence() * awayFactor * awayTactic.defence();
+        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack();
+        double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence();
+        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack();
+        double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
 
         int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
         int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);
-        List<Long> homeScorers = scorers(home.sheet, home.club, home.injuries, to, homeGoals, random);
-        List<Long> awayScorers = scorers(away.sheet, away.club, away.injuries, to, awayGoals, random);
+        // SUB-03: the eleven at the end of the half (a substitute who came on in it may score; the man he replaced not)
+        List<Long> homeScorers = scorers(home.sheetAt(to), home.club, home.injuries, to, homeGoals, random);
+        List<Long> awayScorers = scorers(away.sheetAt(to), away.club, away.injuries, to, awayGoals, random);
         return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
     }
 
@@ -396,8 +544,8 @@ public final class InstantMatchEngine implements MatchEngine {
     /** One side's chance of a penalty kick in a half; the goals it adds (0 or 1). */
     private static int kick(boolean home, Side side, Side other, int to, int from, int goalsSoFar, int halfGoals,
             List<Long> scorers, int base, List<PenaltyKicks.Kick> kicks, RandomSource stream, double award) {
-        PenaltyKicks.Kick k = PenaltyKicks.draw(home, side.sheet, canScore(side.club, side.injuries, to),
-                other.sheet, TeamSheets.squadById(other.club), from, to, stream, award);
+        PenaltyKicks.Kick k = PenaltyKicks.draw(home, side.sheetAt(to), canScore(side.club, side.injuries, to),
+                other.sheetAt(to), TeamSheets.squadById(other.club), from, to, stream, award);
         if (k == null || goalsSoFar >= MAX_GOALS || scorers.size() != halfGoals) {
             return 0;
         }
