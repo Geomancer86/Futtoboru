@@ -10,5 +10,17 @@
       "https://www.rsssf.org/ec/ec196566det.html"
     ],
     "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 31 clubs; Internazionale (holders) had a bye past the preliminary round; 15 preliminary ties, 8 first-round, 4 quarter-final and 2 semi-final ties on two legs (aggregate), final a single match at Heysel Stadium, Brussels. No play-off or coin toss was printed this season. Away goals not used in the European Cup this season; rule wording unverified."
+  },
+  {
+    "id": "cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: two-legged ties from the first round, away goals used (Honvéd over Dukla Prague 4-4, second round), final a single match at Hampden Park, Glasgow, after extra time. West Ham United (holders) had no first-round tie: Wikipedia prints a walkover v Czarni Żagań (Poland), RSSSF a bye. No play-off or coin toss printed this season."
   }
 ]

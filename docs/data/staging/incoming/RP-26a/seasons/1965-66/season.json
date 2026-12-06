@@ -877,6 +877,49 @@
         "https://www.rsssf.org/ec/ec196566det.html"
       ],
       "notes": "RP-26a: 31 clubs, 58 match rows in europeancup_1965-66.csv (preliminary round PR 15 ties, first round R1 8 ties, QF 4, SF 2, final). Real Madrid winners (2-1 Partizan, 11 May 1966, Heysel Stadium). Mappings by continuous club: Real Madrid = madrid-fc, Manchester United = newton-heath, Internazionale = internazionale-milano, 17 Nëntori Tirana = kf-tirana (name 1949-91), Vorwärts Berlin = fc-vorwaerts-frankfurt (moved 1971), Benfica, Lausanne-Sports, etc. one-to-one. Anderlecht v Derry City second leg forfeited (no row)."
+    },
+    {
+      "id": "cup-winners-cup-1965-66",
+      "competition": "cup-winners-cup",
+      "name": "1965-66 Cup Winners' Cup",
+      "participants": [
+        "aarhus-gymnastikforening",
+        "athletic-club-de-madrid",
+        "borussia-dortmund",
+        "budapest-honved",
+        "ca-spora-luxembourg",
+        "cardiff-city",
+        "celtic",
+        "coleraine",
+        "cska-sofia",
+        "dinamo-zagreb",
+        "dukla-prague",
+        "dynamo-kyiv",
+        "fc-sion",
+        "fc-universitatea-cluj",
+        "floriana-fc",
+        "galatasaray-sk",
+        "go-ahead-deventer",
+        "juventus",
+        "kr-reykjavik",
+        "limerick-fc",
+        "liverpool",
+        "magdeburg",
+        "olympiacos-fc",
+        "omonia-nicosia",
+        "reipas-lahti-1965",
+        "rosenborg-bk",
+        "sc-wiener-neustadt-1965",
+        "stade-rennais-fc",
+        "standard-liege",
+        "vitoria-futebol-club-setubal",
+        "west-ham-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+        "https://www.rsssf.org/ec/ec196566.html"
+      ],
+      "notes": "RP-26a: 31 clubs staged (Czarni Żagań, printed by Wikipedia as West Ham's walkover opponent, has no id and no row). 59 match rows in cupwinnerscup_1965-66.csv (R1 15 ties, R2 8, QF 4, SF 2, final). Borussia Dortmund winners (2-1 a.e.t. Liverpool, 5 May 1966, Hampden Park). Mappings by continuous club: Atlético Madrid = athletic-club-de-madrid, Știința Cluj = fc-universitatea-cluj, CSKA Cherveno Zname = cska-sofia, Go Ahead Eagles = go-ahead-deventer, Honvéd, Dynamo Kiev, Rennes (stade-rennais-fc as the staged 1965-66 French edition)."
     }
   ],
   "calendar": {

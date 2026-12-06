@@ -18,5 +18,25 @@
       "https://www.rsssf.org/ec/ec196566det.html"
     ],
     "notes": "RP-26a: Stade Dudelange, Luxembourg champions printed in the 1965-66 European Cup preliminary round against Benfica (home leg played at Stade de la Frontière, Esch-sur-Alzette). Not merged with f91-dudelange (founded 1991) on the name alone; city Dudelange in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sc-wiener-neustadt-1965",
+    "name": "SC Wiener Neustadt",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: SC Wiener Neustadt (Austria), 1965-66 Cup Winners' Cup first round v Știința Cluj. Not merged with sc-wiener-neustadt (founded 2008) on the name alone; city Wiener Neustadt in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "reipas-lahti-1965",
+    "name": "Reipas Lahti",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: Reipas Lahti (Finland), 1965-66 Cup Winners' Cup first round v Budapest Honvéd (home leg Lahden kisapuisto, Lahti). No staged club carries the name; city Lahti in this note; no founding year read. confidence placeholder."
   }
 ]
