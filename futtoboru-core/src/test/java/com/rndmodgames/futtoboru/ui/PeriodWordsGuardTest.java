@@ -72,6 +72,7 @@ class PeriodWordsGuardTest {
             Map.entry("hurt_advice_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
             Map.entry("interval_sub_keeper_only", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
             Map.entry("interval_sub_none_left", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
+            Map.entry("interval_sub_quota", "FIX-QUOTA: shown only when the era allows a substitute (1965-66 on)"),
             Map.entry("msg_injury_sub_none", "SUB-04: written only when the era allows a substitute (1965-66 on)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");

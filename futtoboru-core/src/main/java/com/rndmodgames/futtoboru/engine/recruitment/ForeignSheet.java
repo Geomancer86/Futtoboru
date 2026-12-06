@@ -80,9 +80,16 @@ public final class ForeignSheet {
     /** @return the most foreigners {@code club} may field in {@code match}, 0 for no limit */
     public static int limit(SaveGame game, Club club, Match match) {
         String competition = match != null ? EraRules.competitionOf(game, match) : null;
-        LocalDate day = dayOf(match, game);
+        return limit(club, dayOf(match, game), competition);
+    }
+
+    /**
+     * FIX-QUOTA: the most foreigners {@code club} may field on {@code day} in {@code competition} (a data id; null: a
+     * friendly, no competition rule reaches it), 0 for no limit. The instant result's substitutions read it here.
+     */
+    public static int limit(Club club, LocalDate day, String competition) {
         if (competition == null || day == null) {
-            return 0; // a friendly: no competition rule reaches it
+            return 0;
         }
         int era = PostwarRules.foreignOnField(EraRules.at(day, null, competition));
         if (era > 0) {
@@ -90,6 +97,23 @@ public final class ForeignSheet {
         }
         TransferMarkets.Market m = market(club, day);
         return m != null && m.foreignOnField() != null ? Math.max(0, m.foreignOnField()) : 0;
+    }
+
+    /** FIX-QUOTA: who {@code club}'s body counts as a foreigner on {@code day} (nobody with no market row). */
+    public static java.util.function.Predicate<Player> foreignerTest(Club club, LocalDate day) {
+        TransferMarkets.Market m = market(club, day);
+        return m == null ? p -> false : p -> foreigner(p, club, m);
+    }
+
+    /**
+     * FIX-QUOTA: the editor's Auto-pick and Best (the player's club) fill within the rules of {@code match}: the men
+     * a residency rule keeps out leave and the foreigners beyond the limit give way to home men, as at kick-off.
+     * Nothing changes with no match or no rule.
+     */
+    public static void fitWithin(TeamSheet sheet, Club club, SaveGame game, Match match) {
+        if (match != null) {
+            enforce(sheet, match, club, game);
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ the sheet
