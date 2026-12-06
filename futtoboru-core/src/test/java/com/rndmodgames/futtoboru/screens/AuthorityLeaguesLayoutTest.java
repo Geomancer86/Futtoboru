@@ -47,7 +47,7 @@ class AuthorityLeaguesLayoutTest extends SaveScreenHarness {
         for (Club c : outside) {
             Leagues.join(game, alliance, c);
         }
-        assertEquals(fl, Leagues.footballLeague(game), "the old save's League is the Football League by name");
+        assertEquals(fl, Leagues.topOf(game, Leagues.ENGLAND_FL), "the old save's League is the Football League by name");
 
         openScreen(1280, 720);
         open(GameScreenId.AUTHORITY);

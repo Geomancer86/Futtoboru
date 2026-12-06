@@ -302,7 +302,7 @@ public final class LeagueDetail {
 
     private static Place placeOf(SaveGame game, League league, String id) {
         String country = league.getCountryDataId();
-        if (country == null && Leagues.isFootballLeague(game, league)) {
+        if (country == null && Leagues.isTopOf(game, league, Leagues.ENGLAND_FL)) {
             country = "england"; // a save made before leagues carried their country: the Football League
         }
         return new Place(id, country, Leagues.levelOf(game, league));

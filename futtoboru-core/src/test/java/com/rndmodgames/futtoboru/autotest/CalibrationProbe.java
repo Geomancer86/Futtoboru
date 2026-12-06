@@ -74,7 +74,7 @@ public final class CalibrationProbe {
 
     /** Tallies the League matches played since the last scan. */
     public void scan(SaveGame g) {
-        League first = Leagues.footballLeague(g);
+        League first = Leagues.topOf(g, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(g);
         // a league match carries no edition id: it belongs to the edition of its season whose clubs both play in it
         Map<Integer, java.util.List<Object[]>> byYear = new HashMap<>();

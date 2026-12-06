@@ -93,7 +93,7 @@ class CupEntrySeasonTests extends BaseTest {
             }
         }
         assertEquals(entrants.size(), eligible, "only clubs with an XI and a ground");
-        for (Club c : Leagues.footballLeague(run.save).getLeagueClubs()) {
+        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
             if (CupEntry.eligible(c)) {
                 assertTrue(entrants.contains(c.getId()), c.getName() + " (League) entered");
             }
@@ -123,7 +123,7 @@ class CupEntrySeasonTests extends BaseTest {
         // The run's last sixteen are all exempt; the places the run cannot fill go to League clubs by last table.
         assertTrue(next.getExemptClubsIds().containsAll(lastSixteen), "this save's last sixteen are exempt");
         Set<Long> league = new HashSet<>();
-        for (Club c : Leagues.footballLeague(run.save).getLeagueClubs()) {
+        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
             league.add(c.getId());
         }
         for (Long id : next.getExemptClubsIds()) {
