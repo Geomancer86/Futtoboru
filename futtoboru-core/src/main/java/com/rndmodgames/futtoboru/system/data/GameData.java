@@ -296,6 +296,8 @@ public class GameData {
                 "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
                 "replaces", "ref:competition",
+                // ER65-01 (D73 Q4): the scope family: an era event scoped to it reaches this competition
+                "family", "ref:competition",
                 // PACK-89: the country's clubs that enter the world on the founding day outside the league
                 "leaguelessClubs", "refs?:club");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load

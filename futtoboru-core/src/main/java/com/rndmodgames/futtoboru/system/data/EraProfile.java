@@ -293,13 +293,28 @@ public final class EraProfile {
      * lists contain the given id; a null id means "not filtered by that dimension" (every scoped event applies).
      */
     public Resolved at(LocalDate date, String country, String competition) {
+        return resolve(date, country, competition, null, false);
+    }
+
+    /**
+     * ER65-01 (D73 Q4): the parameters on {@code date} for one match or competition read. An event scoped to
+     * countries applies only when they contain {@code country}; a null country (unknown) matches no country-scoped
+     * event, never every one. An event scoped to competitions applies when they contain {@code competition} or its
+     * scope {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     */
+    public Resolved scoped(LocalDate date, String country, String competition, String family) {
+        return resolve(date, country, competition, family, true);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
             }
-            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition)) {
+            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)) {
                 continue; // folded into the baseline, or not for this country / competition
             }
             for (Effect f : e.effects()) {
@@ -409,9 +424,12 @@ public final class EraProfile {
         return out;
     }
 
-    private static boolean inScope(Event e, String country, String competition) {
-        return (country == null || e.countries().isEmpty() || e.countries().contains(country))
-                && (competition == null || e.competitions().isEmpty() || e.competitions().contains(competition));
+    private static boolean inScope(Event e, String country, String competition, String family,
+            boolean strictCountry) {
+        boolean countryOk = e.countries().isEmpty()
+                || (country == null ? !strictCountry : e.countries().contains(country));
+        return countryOk && (competition == null || e.competitions().isEmpty() || e.competitions().contains(competition)
+                || (family != null && e.competitions().contains(family)));
     }
 
     private static void apply(Map<String, Object> values, Effect f, LocalDate effective, LocalDate date) {
