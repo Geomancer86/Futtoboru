@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1969-12-18,millonarios,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;Finalizacion desempate first match (Bogota)
+1969-12-21,deportivo-cali,millonarios,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;Finalizacion desempate second match (Cali)
+1969-12-23,millonarios,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;Finalizacion desempate third match (Medellin); Millonarios won the penalty shootout 5-0 and the Finalizacion title
+,america-de-cali,deportivo-cali,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)
+,america-de-cali,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)
+,deportivo-cali,america-de-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)
+,deportivo-cali,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)
+,millonarios,america-de-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)
+,millonarios,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969;triangular final (results grid; no date or round printed)

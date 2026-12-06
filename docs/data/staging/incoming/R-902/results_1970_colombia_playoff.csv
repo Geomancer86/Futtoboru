@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,deportivo-cali,cucuta-deportivo,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,cucuta-deportivo,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,deportivo-cali,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,junior-barranquilla,deportivo-cali,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,deportivo-cali,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,santa-fe,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,cucuta-deportivo,junior-barranquilla,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,junior-barranquilla,cucuta-deportivo,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,cucuta-deportivo,santa-fe,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,santa-fe,cucuta-deportivo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,junior-barranquilla,santa-fe,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)
+,santa-fe,junior-barranquilla,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970;cuadrangular final (results grid, home = row; no date or round printed)

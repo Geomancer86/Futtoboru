@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1969,1,deportivo-cali,52,32,12,8,96,50,76,champions (triangular final); sum of the two printed tournament tables,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,2,millonarios,52,29,14,9,86,50,72,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,3,america-de-cali,52,22,19,11,79,51,63,runners-up (triangular final),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,4,deportes-quindio,52,21,20,11,72,51,62,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,5,junior-barranquilla,52,20,17,15,87,81,57,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,6,deportivo-pereira,52,20,15,17,78,76,55,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,7,santa-fe,52,15,20,17,95,90,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,8,once-caldas,52,17,15,20,71,83,49,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,9,deportes-tolima,52,17,13,22,65,77,47,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,10,atletico-bucaramanga,52,14,14,24,54,70,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,11,cucuta-deportivo,52,16,8,28,74,94,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,12,atletico-nacional,52,13,13,26,58,86,39,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,13,independiente-medellin,52,13,12,27,77,98,38,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
+1969,14,union-magdalena,52,10,18,24,49,84,38,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1969
