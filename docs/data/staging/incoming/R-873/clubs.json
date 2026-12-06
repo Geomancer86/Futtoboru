@@ -1,0 +1,12 @@
+[
+  {
+    "id": "quilmes-atletico-club",
+    "name": "Quilmes",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg51.html"
+    ],
+    "notes": "R-873: printed as 'Quilmes' in the 1951 Argentine Primera Division (16th of 17, relegated); not merged with the 1890s Quilmes ids (quilmes-club, rovers-athletic-club-quilmes, quilmes-cricket-club), no page read links them. Full name, founding and ground not researched."
+  }
+]

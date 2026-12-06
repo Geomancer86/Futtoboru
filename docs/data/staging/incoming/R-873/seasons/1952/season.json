@@ -1,0 +1,116 @@
+{
+  "id": "1952",
+  "name": "1952 Season",
+  "description": "Staged pack for the 1952 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1952-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru52.html",
+    "https://www.rsssf.org/tablesa/arg52.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru52.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru52.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru52.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg52.html",
+          "notes": "First match printed 1952-04-06. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-29",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg52.html",
+          "notes": "Last match printed within 1952: 1952-11-29 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg52.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1952",
+      "competition": "uruguayan-primera-division",
+      "name": "1952 Uruguayan Primera Division",
+      "participants": [
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru52.html"
+      ],
+      "notes": "R-873: 10 clubs, 18 rounds, 90 matches, undated, plus the championship playoff of 25 Feb 1953 (Nacional 4-2 Penarol); Sud America relegated. Table equals the rows for every club. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1952",
+      "competition": "argentine-primera-division",
+      "name": "1952 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "newells-old-boys",
+        "platense",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg52.html"
+      ],
+      "notes": "R-873: 16 clubs, 30 rounds, 240 rows (1 without goals: Newell's v River Plate suspended at 60 minutes, decided on points); River Plate champions; Atlanta relegated. Table differs from the rows for River Plate and Newell's (exception filed)."
+    }
+  ]
+}
