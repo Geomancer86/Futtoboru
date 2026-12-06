@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | ARG-PLAYTEST (D71 Q6: jar + PM plays one Lomas season, then producer build) | WORKSTATION | (PM) | 2026-12-05 |
-| ARG-PLAY-5 (D71 Q7: New Game card line, English default + Spanish, Buenos Aires press + officials) | WORKSTATION | ws/ARG-PLAY-5 | 2026-12-06 |
 | ARG-PLAY-7 (D71 Q1: START-ARG91, 1891 first-league start from staged R-16) | WORKSTATION | ws/ARG-PLAY-7 | 2026-12-06 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | ARG-PLAY-6 (D71): Argentina pack manifest + gates to L2, squads of 16+ | BOOK3PRO | `b3/ARG-PLAY-6` | 2026-12-06 |
