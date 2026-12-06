@@ -268,6 +268,11 @@ public class NewCareerScreen implements Screen {
                 }
             }
         }
+        // SCOT-PLAY-1: a season that names its starting countries (Scotland on the 1890-91 card) starts there
+        List<Country> starting = builder.startingCountries(season, selected);
+        if (!starting.isEmpty() && !starting.contains(choices.startingCountry())) {
+            choices.startingCountry(starting.get(0));
+        }
         fitClub();
     }
 
@@ -1071,7 +1076,8 @@ public class NewCareerScreen implements Screen {
      */
     private void carryOnChoice(Button card, SeasonOption option) {
         SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
-        if (from == null) {
+        // SCOT-PLAY-1: a career is carried on in its own country; a card for another country's start offers none
+        if (from == null || !builder.startCountries(option.season()).isEmpty()) {
             return;
         }
         final int index = seasons.indexOf(option);
@@ -1317,7 +1323,16 @@ public class NewCareerScreen implements Screen {
         shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("md")).row();
 
-        List<Country> selected = choices.countries();
+        // SCOT-PLAY-1: only the season's own starting countries when it names some (Scotland in 1890-91), and why
+        List<Country> selected = builder.startingCountries(choices.season(), choices.countries());
+        if (!builder.startCountries(choices.season()).isEmpty()) {
+            Label onlyWhy = new WrapLabel(LanguageModLoader.format("scotplay_start_country_why",
+                    choices.startingCountry() != null ? choices.startingCountry().getCommonName() : ""),
+                    skin.smallDimStyle);
+            onlyWhy.setName("start-country-why");
+            onlyWhy.setWrap(true);
+            shareWidth(content.add(onlyWhy), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+        }
         if (selected.size() > 1) {
             content.add(caption("newcareer_starting_country")).padBottom(UiTheme.space("xs")).row();
             String[] names = new String[selected.size()];

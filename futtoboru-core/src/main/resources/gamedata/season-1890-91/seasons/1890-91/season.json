@@ -10,6 +10,9 @@
     "england",
     "ireland"
   ],
+  "startCountries": [
+    "scotland"
+  ],
   "editions": [
     {
       "id": "football-league-1890-91",

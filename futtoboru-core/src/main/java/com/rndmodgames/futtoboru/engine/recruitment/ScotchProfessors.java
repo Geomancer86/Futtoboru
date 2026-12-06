@@ -70,6 +70,12 @@ public final class ScotchProfessors {
     static final double FEAR = 0.25;
     static final double FEAR_KNOWN = 0.15;
     static final int KNOWN_REPUTATION = 70;
+    /**
+     * SCOT-PLAY-1: a plea to his loyalty (his club, his town, the SFA's ban) makes him refuse this much more often
+     * (placeholder, D30). A human Scottish club pleads from its letter; an amateur AI Scottish club that finds him no job
+     * pleads (only where its body is strictly amateur: a Scotland start, so no other career moves)
+     */
+    static final double PLEA_FEAR = 0.2;
     /** a counter-offer keeps him this often */
     static final double KEEP_IF_COUNTERED = 0.5;
     /** a Scottish AI club counters this often */
@@ -270,10 +276,42 @@ public final class ScotchProfessors {
             Message m = Signings.post(game, scot, now, MSG_NOTICE,
                     LanguageModLoader.format("scotpro_notice_title", name, club.getName()),
                     LanguageModLoader.format("scotpro_notice_body", name, club.getName(), Signings.money(offered),
-                            GameFormat.mediumDate(a.getDue().toLocalDate()), Signings.money(JOB_PENCE)));
+                            GameFormat.mediumDate(a.getDue().toLocalDate()), Signings.money(JOB_PENCE))
+                            + "\n\n" + noticeWhy(game, scot, p, offered, now.toLocalDate()));
             a.setLetter(m.getId());
         }
         return a;
+    }
+
+    /**
+     * SCOT-PLAY-1: the "why" of the warning letter: where he stands in the side, what England offers against what his
+     * club may give him (expenses only while its body is strictly amateur), and what each answer does.
+     */
+    static String noticeWhy(SaveGame game, Club scot, Player p, int offered, LocalDate day) {
+        int rank = 1;
+        double his = ContractTerms.ability(p);
+        for (Player o : scot.getPlayers()) {
+            if (o != null && o != p && ContractTerms.ability(o) > his) {
+                rank++;
+            }
+        }
+        String key = com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, scot, day)
+                ? "scotplay_notice_why_amateur" : "scotplay_notice_why";
+        String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, scot);
+        return LanguageModLoader.format(key, Integer.toString(rank), Integer.toString(scot.getPlayers().size()),
+                Signings.money(offered), body != null ? body : "SFA", Signings.money(JOB_PENCE));
+    }
+
+    /**
+     * SCOT-PLAY-1: a human Scottish club pleads his loyalty: free, nothing booked; he is reminded of his club, his
+     * town and the SFA's ban, so he refuses more often ({@link #PLEA_FEAR}). One answer per letter.
+     */
+    public static void plead(SaveGame game, ScotchApproach a) {
+        if (a == null || !a.isOpen() || a.getCounter() != null) {
+            return;
+        }
+        a.setPlea(true);
+        a.setCounter(false);
     }
 
     /** A human Scottish club's answer: find him a job (true, booked now) or let it ride (false). */
@@ -414,11 +452,19 @@ public final class ScotchProfessors {
         boolean humanScot = Shortlists.isHuman(game, scot);
         boolean countered = humanScot ? Boolean.TRUE.equals(a.getCounter())
                 : counterDraw < AI_COUNTER || !Poaching.canLose(scot, p);
+        // SCOT-PLAY-1: a plea to his loyalty (the human's answer; an amateur AI club's when it finds him no job)
+        boolean plea = humanScot ? a.isPlea()
+                : !countered && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, scot, now.toLocalDate());
+        if (plea) {
+            a.setPlea(true);
+            fearChance += PLEA_FEAR;
+        }
         String name = CandidateSources.name(p.getPerson());
         String body;
         if (fear < fearChance) {
             a.setStatus(ScotchApproach.REFUSED);
-            body = LanguageModLoader.format("scotpro_refused_body", name, scot.getName());
+            body = LanguageModLoader.format(plea ? "scotplay_refused_plea_body" : "scotpro_refused_body", name,
+                    scot.getName());
         } else if (countered && (keepDraw < KEEP_IF_COUNTERED || (!humanScot && !Poaching.canLose(scot, p)))) {
             a.setStatus(ScotchApproach.KEPT);
             if (!humanScot) {

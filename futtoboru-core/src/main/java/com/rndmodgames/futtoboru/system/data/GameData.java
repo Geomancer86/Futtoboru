@@ -346,7 +346,9 @@ public class GameData {
                 // START-89b: men released at the start season's retained lists, free on day one
                 "freeAgents", "refs:person",
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
-                "historyOnly", "bool");
+                "historyOnly", "bool",
+                // SCOT-PLAY-1: the only countries a career may start in on this start season (empty = any selected)
+                "startCountries", "refs:country");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");

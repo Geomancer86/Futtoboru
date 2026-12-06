@@ -350,7 +350,9 @@ SPECS = {
                # START-89b: men free on the start day (released at the retained lists)
                "freeAgents": ("refs:person", False),
                # GATE-SCOPE2: a season shipped as history only (no start, no play); data only, the game ignores it
-               "historyOnly": ("bool", False)},
+               "historyOnly": ("bool", False),
+               # SCOT-PLAY-1: the only countries a career may start in on this start season (none = any selected)
+               "startCountries": ("refs:country", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),

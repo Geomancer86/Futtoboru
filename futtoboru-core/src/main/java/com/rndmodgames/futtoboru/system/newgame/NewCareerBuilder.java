@@ -219,6 +219,46 @@ public final class NewCareerBuilder {
     }
 
     /**
+     * SCOT-PLAY-1: the only countries a career may start in on this start season ({@code season.json}
+     * {@code startCountries}: Scotland for 1890-91, the first Scottish League season), in data order; empty when any
+     * selected country may be the starting one (every other start).
+     */
+    public List<Country> startCountries(Season season) {
+        GameData data = database().getGameData();
+        DataRecord r = data == null || season == null || season.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        List<Country> out = new ArrayList<>();
+        if (r == null || !r.has("startCountries")) {
+            return out;
+        }
+        for (String id : r.refs("startCountries")) {
+            Country c = database().getCountryByDataId(id);
+            if (c != null) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * SCOT-PLAY-1: the countries the start step offers as the starting one: the selected countries, only those of
+     * {@link #startCountries} when the season names some (Scotland on the 1890-91 card).
+     */
+    public List<Country> startingCountries(Season season, List<Country> selected) {
+        List<Country> only = startCountries(season);
+        if (only.isEmpty() || selected == null) {
+            return selected == null ? new ArrayList<>() : new ArrayList<>(selected);
+        }
+        List<Country> out = new ArrayList<>();
+        for (Country c : selected) {
+            if (only.contains(c)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /**
      * FIX-ARG-WORLD: the countries the world step ticks before the player touches it. A calendar-year start
      * (Argentina 1893, {@link #calendarYearStart}) ticks only the start season's own countries: the British clubs
      * loaded by the other packs stay out of the career (the Argentine league abroad runs as background, ARG-AI), so
