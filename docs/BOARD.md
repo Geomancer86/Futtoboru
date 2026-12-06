@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-FLOODTIME (D31): arrange-friendly list shows 15:00 for floodlit 19:30 kick-offs | WORKSTATION | `ws/FIX-FLOODTIME` | 2026-12-06 |
 | MGR-04 (D73, MANAGER_CAREER): ClubCommittee.kind + chairman casting vote | WORKSTATION | `ws/MGR-04` | 2026-12-06 |
 | MGR-02 (D73, MANAGER_CAREER): ClubRoles.rungOf / holderOf | WORKSTATION | `ws/MGR-02` | 2026-12-06 |
 | TRF-12 (D73, TRANSFERS_ABROAD): residency and quotas | WORKSTATION | `ws/TRF-12` | 2026-12-06 |
