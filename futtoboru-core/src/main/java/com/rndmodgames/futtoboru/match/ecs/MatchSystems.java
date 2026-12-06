@@ -95,7 +95,9 @@ public final class MatchSystems {
             BrainComponent.class,
             TeamPhaseComponent.class,
             // B-19 voices on the pitch
-            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
+            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class,
+            // SUB-05a named substitutes (only BENCH entities carry it: no hash moves without a bench)
+            com.rndmodgames.futtoboru.match.ecs.body.BenchComponent.class);
 
     private MatchSystems() {
     }

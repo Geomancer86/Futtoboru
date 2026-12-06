@@ -777,6 +777,8 @@ public final class EcsMatchEngine {
                 input.away().style() == com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle.COMBINATION);
         world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
                 .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din
+        // SUB-05a: the named substitutes, inactive off the field, after every other entity (none before 1965)
+        BodySpawner.spawnBench(world, input.home().sheet(), input.away().sheet());
 
         int[] teamOf = new int[world.engine().getEntities().size()];
         int[] slotOf = new int[teamOf.length];
