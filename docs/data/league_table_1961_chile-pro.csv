@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1961,1,universidad-catolica,26,15,8,3,69,35,38,Championship play-off,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,2,universidad-de-chile,26,13,12,1,55,28,38,Championship play-off,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,3,colo-colo,26,13,9,4,80,47,35,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,4,santiago-morning,26,12,9,5,52,34,33,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,5,everton-vina-del-mar,26,11,9,6,45,40,31,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,6,santiago-wanderers,26,11,5,10,46,49,27,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,7,cd-ohiggins,26,11,4,11,41,40,26,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,8,union-espanola,26,10,6,10,51,55,26,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,9,palestino,26,11,3,12,47,60,25,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,10,club-deportivo-ferrobadminton,26,7,8,11,38,52,22,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,11,audax-italiano,26,7,7,12,46,57,21,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,12,green-cross-santiago,26,4,7,15,39,56,15,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,13,san-luis-quillota,26,5,5,16,36,58,15,,SRC:https://www.rsssf.org/tablesc/chile61.html
+1961,14,rangers-talca,26,2,8,16,31,65,12,,SRC:https://www.rsssf.org/tablesc/chile61.html

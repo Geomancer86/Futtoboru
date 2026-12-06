@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1954,1,curcc,18,14,4,0,49,11,32,champions,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,2,nacional-uruguay,18,9,4,5,34,17,22,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,3,danubio-montevideo,18,9,4,5,29,23,22,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,4,rampla-juniors-montevideo,18,7,5,6,25,26,19,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,5,defensor-montevideo,18,6,6,6,25,27,18,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,6,cerro-montevideo,18,6,5,7,21,26,17,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,7,liverpool-montevideo,18,5,7,6,25,34,17,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,8,ca-river-plate-montevideo,18,4,8,6,20,29,16,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,9,montevideo-wanderers-uruguay,18,2,6,10,17,29,10,,SRC:https://www.rsssf.org/tablesu/uru54.html
+1954,10,sportivo-miramar-montevideo,18,1,5,12,19,42,7,relegated,SRC:https://www.rsssf.org/tablesu/uru54.html

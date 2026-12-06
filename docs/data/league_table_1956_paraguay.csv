@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1956,1,libertad-asuncion,14,,,,,,,"first in the First Phase order; no points or W-D-L printed; played 14 is the printed note ""double round robin, 14 matches for all 8 clubs""; the Second Phase (single round robin of the top five, 4 matches) was won by Olimpia, and Olimpia beat Libertad in the championship playoff (2 legs, in the _playoff file)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,2,olimpia-asuncion,14,,,,,,,champion by the playoff (printed legs Olimpia 1-0 and Olimpia 5-1 Libertad); first in the Second Phase between the top five,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,3,sol-de-america-asuncion,14,,,,,,,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,4,cerro-porteno,14,,,,,,,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,5,guarani-asuncion,14,,,,,,,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,6,presidente-hayes-asuncion,14,,,,,,,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,7,nacional-asuncion,14,,,,,,,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1956,8,general-genes-paraguay,14,,,,,,,relegated (printed),SRC:https://www.rsssf.org/tablesp/parahist.html

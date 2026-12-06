@@ -1,0 +1,39 @@
+{
+  "id": "1960-61",
+  "name": "1960-61 Season",
+  "description": "Staged pack for the 1960-61 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1960-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex61.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1960-61",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1960-61 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "cd-oro-guadalajara",
+        "atlas-guadalajara",
+        "necaxa-mexico-city",
+        "club-leon",
+        "club-america-mexico-city",
+        "tampico-mexico",
+        "club-atletico-zacatepec",
+        "deportivo-toluca",
+        "atlante-mexico-city",
+        "atletico-morelia",
+        "deportivo-irapuato",
+        "monterrey-mexico-1956",
+        "celaya-fc"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex61.html"
+      ],
+      "notes": "R-890: Liga Mayor 1960-61: 14 clubs, 26 rounds, 182 matches staged (3 Jul 1960 to 15 Jan 1961; two round 4 matches postponed to 2 Oct; two storm-suspended matches replayed). Guadalajara champions (printed). Celaya relegated, Nacional (Guadalajara) promoted (printed). Table equals the rows for 13 clubs; Atlas printed GF 38, rows give 39 (exception filed). The tournament was interrupted from 31 Oct to 17 Nov for the World Cup qualifiers Mexico v USA (printed)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1970,1,santa-fe,52,23,21,8,86,52,67,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,2,deportivo-cali,52,21,21,10,67,45,63,champions (cuadrangular final); sum of the two printed tournament tables,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,3,cucuta-deportivo,52,25,11,16,90,68,61,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,4,millonarios,52,19,18,15,75,57,56,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,5,junior-barranquilla,52,19,18,15,68,64,56,runners-up (cuadrangular final),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,6,once-caldas,52,21,14,17,73,72,56,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,7,independiente-medellin,52,21,14,17,60,59,56,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,8,union-magdalena,52,19,17,16,68,68,55,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,9,america-de-cali,52,17,19,16,66,63,53,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,10,atletico-nacional,52,13,16,23,68,86,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,11,deportes-quindio,52,10,22,20,43,68,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,12,deportes-tolima,52,10,21,21,66,81,41,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,13,atletico-bucaramanga,52,14,12,26,60,84,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970
+1970,14,deportivo-pereira,52,11,15,26,62,95,37,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1970

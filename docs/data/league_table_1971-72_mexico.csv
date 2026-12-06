@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971-72,1,cruz-azul,34,22,7,5,65,36,51,"group A, group position 1; goal average 1.81 as printed; group winner (playoffs); champions",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,2,club-america-mexico-city,34,20,8,6,70,35,48,"group A, group position 2; goal average 2.00 as printed; group runners-up (playoffs); lost the final",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,3,monterrey-mexico-1956,34,14,12,8,41,37,40,"group 1, group position 1; goal average 1.11 as printed; group winner (playoffs)",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,4,cd-oro-guadalajara,34,15,9,10,57,48,39,"group A, group position 3; goal average 1.19 as printed; printed as Jalisco, Guadalajara",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,5,cd-guadalajara,34,14,11,9,37,33,39,"group 1, group position 2; goal average 1.12 as printed; group runners-up (playoffs)",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,6,club-leon,34,12,11,11,76,58,35,"group A, group position 4; goal average 1.31 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,7,puebla-fc,34,13,9,12,47,42,35,"group 1, group position 3; goal average 1.12 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,8,atlante-mexico-city,34,13,9,12,30,28,35,"group 1, group position 4; goal average 1.07 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,9,club-atletico-zacatepec,34,11,12,11,34,36,34,"group A, group position 5; goal average 0.94 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,10,cd-laguna-torreon,34,9,15,10,34,34,33,"group A, group position 6; goal average 1.00 as printed; printed Laguna, Torreon",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,11,cf-pachuca,34,10,13,11,38,46,33,"group 1, group position 5; goal average 0.83 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,12,san-luis-de-potosi,34,11,10,13,37,47,32,"group A, group position 7; goal average 0.79 as printed; printed as San Luis Potosi",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,13,pumas-unam,34,11,9,14,36,38,31,"group 1, group position 6; goal average 0.95 as printed; printed as U.N.A.M.",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,14,deportivo-toluca,34,11,9,14,46,51,31,"group 1, group position 7; goal average 0.90 as printed",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,15,cd-veracruz,34,8,13,13,40,51,29,"group A, group position 8; goal average 0.78 as printed; relegation playoffs; won its semi-final series v Irapuato (3-1, 0-0) and stayed up",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,16,cd-torreon-mexico,34,8,11,15,35,55,27,"group 1, group position 8; goal average 0.64 as printed; relegation playoffs; won the relegation final against Irapuato",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,17,necaxa-mexico-city,34,8,8,18,48,72,24,"group A, group position 9; goal average 0.67 as printed; printed as Atletico Espanol (Necaxa sold and renamed, 22 October as printed on the 1970-71 page); relegation playoffs, won its semi-final series v Torreon (1-1, 3-2) and stayed up",SRC:https://www.rsssf.org/tablesm/mex72.html
+1971-72,18,deportivo-irapuato,34,2,12,20,26,50,16,"group 1, group position 9; goal average 0.52 as printed; relegation playoffs; lost the final, relegated",SRC:https://www.rsssf.org/tablesm/mex72.html

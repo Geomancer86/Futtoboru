@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1947,1,colo-colo,24,16,6,2,48,21,38,champions,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,2,audax-italiano,24,14,3,7,56,38,31,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,3,universidad-de-chile,24,11,5,8,44,34,27,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,4,union-espanola,24,11,5,8,55,43,27,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,5,universidad-catolica,24,9,8,7,47,39,26,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,6,santiago-wanderers,24,10,5,9,46,45,25,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,7,badminton-santiago,24,9,6,9,48,42,24,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,8,magallanes,24,8,7,9,49,50,23,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,9,green-cross-santiago,24,10,3,11,45,51,23,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,10,santiago-national,24,8,3,13,49,64,19,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,11,santiago-morning,24,7,3,14,39,49,17,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,12,iberia-santiago,24,7,2,15,29,47,16,,SRC:https://www.rsssf.org/tablesc/chile47.html
+1947,13,everton-vina-del-mar,24,7,2,15,35,67,16,,SRC:https://www.rsssf.org/tablesc/chile47.html

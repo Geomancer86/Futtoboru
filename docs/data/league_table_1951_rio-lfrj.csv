@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1951,1,fluminense-football-club,20,14,3,3,51,22,31,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,2,bangu-athletic-club,20,14,3,3,57,28,31,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,3,botafogo-football-club,20,13,4,3,41,19,30,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,4,clube-de-regatas-do-flamengo,20,11,3,6,39,21,25,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,5,vasco-da-gama,20,9,4,7,36,29,22,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,6,america-football-club-rio,20,7,4,9,33,38,18,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,7,olaria-rio,20,6,5,9,34,44,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,8,sao-cristovao-rio,20,6,4,10,25,38,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,9,bonsucesso-rio,20,3,8,9,36,48,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,10,madureira-esporte-clube,20,3,6,11,24,44,12,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm
+1951,11,canto-do-rio-niteroi,20,0,4,16,20,65,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1951.htm

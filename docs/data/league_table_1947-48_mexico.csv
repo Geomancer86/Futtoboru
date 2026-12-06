@@ -1,0 +1,16 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1947-48,1,club-leon,28,15,6,7,87,39,36,"tied on 36 with Oro; both marked (playoff) on the page; León won the playoff (0-0 aet, then 2-0); no champion label printed",SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,2,cd-oro-guadalajara,28,16,4,8,80,49,36,tied on 36 with León; marked (playoff); lost the playoff,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,3,atlas-guadalajara,28,14,7,7,69,50,35,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,4,puebla-fc,28,15,5,8,40,34,35,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,5,ado-orizaba,28,13,5,10,68,66,31,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,6,san-sebastian-leon-mexico,28,12,4,12,50,76,28,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,7,real-club-espana-mexico-city,28,10,7,11,56,53,27,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,8,tampico-mexico,28,11,5,12,62,64,27,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,9,cd-veracruz,28,12,3,13,62,66,27,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,10,club-america-mexico-city,28,11,4,13,63,71,26,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,11,cd-guadalajara,28,9,7,12,55,69,25,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,12,moctezuma-orizaba,28,9,6,13,63,77,24,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,13,marte-mexico-city,28,9,5,14,66,78,23,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,14,atlante-mexico-city,28,8,5,15,58,66,21,,SRC:https://www.rsssf.org/tablesm/mex48.html
+1947-48,15,asturias-mexico-city,28,6,7,15,41,62,19,,SRC:https://www.rsssf.org/tablesm/mex48.html

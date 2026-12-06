@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1956,1,colo-colo,26,17,4,5,60,34,38,champions,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,2,santiago-wanderers,26,12,9,5,44,32,33,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,3,rangers-talca,26,11,9,6,39,31,31,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,4,union-espanola,26,12,6,8,48,41,30,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,5,magallanes,26,9,11,6,44,39,29,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,6,everton-vina-del-mar,26,8,11,7,49,47,27,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,7,audax-italiano,26,9,8,9,40,41,26,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,8,cd-ohiggins,26,8,10,8,41,43,26,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,9,palestino,26,10,5,11,52,52,25,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,10,green-cross-santiago,26,6,11,9,34,39,23,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,11,universidad-de-chile,26,8,5,13,38,45,21,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,12,san-luis-quillota,26,6,7,13,28,35,19,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,13,club-deportivo-ferrobadminton,26,5,9,12,33,51,19,,SRC:https://www.rsssf.org/tablesc/chile56.html
+1956,14,santiago-morning,26,6,5,15,36,56,17,marked relegated on the page; the page also prints that no teams were relegated as the league was extended to ten clubs in 1957 (sic),SRC:https://www.rsssf.org/tablesc/chile56.html

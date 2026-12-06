@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,valdez-sporting-club,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 1; no date printed
+,emelec,everest-guayaquil,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 1; no date printed
+,barcelona-sc,everest-guayaquil,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 2; no date printed
+,valdez-sporting-club,emelec,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 2; no date printed
+,barcelona-sc,emelec,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 3; no date printed
+,valdez-sporting-club,everest-guayaquil,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953;Cuadrangular final round 3; no date printed

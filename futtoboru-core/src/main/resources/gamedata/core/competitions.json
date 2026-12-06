@@ -309,9 +309,10 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Scottish_Cup",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England.",
+    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England. RP-06: the 1965-66 edition: two preliminary rounds, first round, second round, quarter-finals, semi-finals and final (Rangers 0-0 Celtic, replay Rangers 1-0 Celtic). Wikipedia prints no third round; londonhearts.com labels the quarter-finals R3.",
     "ties": [
       {
         "from": "1946-47",

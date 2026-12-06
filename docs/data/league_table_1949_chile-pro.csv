@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1949,1,universidad-catolica,22,16,2,4,43,25,34,champions,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,2,santiago-wanderers,22,13,4,5,48,23,30,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,3,audax-italiano,22,11,5,6,45,33,27,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,4,santiago-morning,22,8,8,6,39,36,24,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,5,union-espanola,22,9,5,8,49,43,23,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,6,universidad-de-chile,22,9,5,8,52,51,23,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,7,everton-vina-del-mar,22,10,3,9,40,43,23,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,8,magallanes,22,7,8,7,39,41,22,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,9,colo-colo,22,6,7,9,46,38,19,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,10,green-cross-santiago,22,8,3,11,52,53,19,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,11,iberia-santiago,22,3,7,12,30,53,13,,SRC:https://www.rsssf.org/tablesc/chile49.html
+1949,12,badminton-santiago,22,1,5,16,27,71,7,,SRC:https://www.rsssf.org/tablesc/chile49.html

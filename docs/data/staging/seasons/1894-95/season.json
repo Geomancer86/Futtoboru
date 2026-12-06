@@ -123,6 +123,62 @@
         "notes": "Qualifying rounds: 5 = a preliminary round (6 Oct 1894) and four qualifying rounds (13 Oct, 3 Nov, 24 Nov, 15 Dec 1894). Round 1 proper has 32 clubs (16 ties) on 2 Feb 1895, then R2, R3, SF, F."
       },
       "notes": "Participants are the 32 clubs of round 1 proper printed on the Wikipedia 1894-95 FA Cup page. PACK-98: Fairfield (`fairfield-droylsden`) and Barnsley St Peter's (`barnsley`) now have staged club records and are listed (32 of 32; both came through the qualifying rounds, docs/data/facup_1894-95.csv). `chesterfield-town` is the staged club for the page's `Chesterfield` (the present Chesterfield FC was formed in 1919): the identification is the lane's, not printed."
+    },
+    {
+      "id": "southern-league-1894-95",
+      "competition": "southern-league",
+      "name": "1894-95 Southern League Division One",
+      "participants": [
+        "millwall-athletic",
+        "luton-town",
+        "southampton",
+        "ilford",
+        "reading",
+        "chatham-town",
+        "royal-ordnance-factories",
+        "clapton",
+        "swindon-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+      ],
+      "notes": "Division One members from the printed 1894-95 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "southern-league-second-1894-95",
+      "competition": "southern-league-second",
+      "name": "1894-95 Southern League Division Two",
+      "participants": [
+        "new-brompton",
+        "sheppey-united",
+        "old-st-stephens",
+        "uxbridge",
+        "bromley",
+        "chesham-town",
+        "maidenhead"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+      ],
+      "notes": "Division Two members from the printed 1894-95 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "football-league-test-matches-1894-95",
+      "competition": "football-league-test-matches",
+      "name": "1894-95 Football League test matches",
+      "participants": [
+        "bury",
+        "liverpool",
+        "derby-county",
+        "notts-county",
+        "stoke",
+        "newton-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_League_test_matches",
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      ],
+      "notes": "Three single-pair test matches on 1895-04-27 (the bottom three of the First Division v the top three of the Second): Bury 1-0 Liverpool (Ewood Park, 5,000), Derby County 2-1 Notts County (Filbert Street, 8,000), Stoke 3-0 Newton Heath (Athletic Ground, 10,000). Printed order, home/away not labelled."
     }
   ],
   "calendar": {
@@ -185,5 +241,6 @@
       }
     ],
     "notes": "R-405: the 1894-95 calendar rules from the dates printed on the pages cited; `midweek` stays the 1888-89 Wednesday (placeholder)."
-  }
+  },
+  "countryCalendars": []
 }

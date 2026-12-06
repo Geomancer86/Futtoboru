@@ -122,6 +122,68 @@
         "notes": "Qualifying rounds: 6 = a preliminary round (Sat 18 Sep 1897) and five qualifying rounds (25 Sep, 16 Oct, 30 Oct, 20 Nov and a fifth the page dates 'Saturday 11 December 1898', a typo for 1897). Round 1 proper (16 ties, 32 clubs) was played Sat 29 Jan 1898; SF 19 Mar 1898 (replay 24 Mar); final Sat 16 Apr 1898 at Crystal Palace (62,017, Nottingham Forest 3-1 Derby County)."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page. The real entry is reference (D17)."
+    },
+    {
+      "id": "southern-league-1897-98",
+      "competition": "southern-league",
+      "name": "1897-98 Southern League Division One",
+      "participants": [
+        "southampton",
+        "bristol-city",
+        "tottenham-hotspur",
+        "chatham-town",
+        "reading",
+        "new-brompton",
+        "sheppey-united",
+        "gravesend-united",
+        "millwall-athletic",
+        "swindon-town",
+        "northfleet",
+        "wolverton-lnwr"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+      ],
+      "notes": "Division One members from the printed 1897-98 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "southern-league-second-1897-98",
+      "competition": "southern-league-second",
+      "name": "1897-98 Southern League Division Two",
+      "participants": [
+        "royal-artillery-portsmouth",
+        "warmley",
+        "west-herts",
+        "uxbridge",
+        "st-albans",
+        "dartford",
+        "southall",
+        "chesham-town",
+        "old-st-stephens",
+        "wycombe-wanderers",
+        "maidenhead",
+        "retb-chatham"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+      ],
+      "notes": "Division Two members from the printed 1897-98 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "football-league-test-matches-1897-98",
+      "competition": "football-league-test-matches",
+      "name": "1897-98 Football League test matches",
+      "participants": [
+        "stoke",
+        "burnley",
+        "blackburn-rovers",
+        "newcastle-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_League_test_matches",
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+      ],
+      "notes": "Mini-league of four (Stoke, Burnley, Blackburn Rovers, Newcastle United), 8 matches 20-30 April 1898, results in results_1897-98_test.csv; Stoke-Burnley 0-0 on 30 April ended the system. All four stood in the First Division in 1898-99 (history-agm-1898-end-of-test-matches)."
     }
   ],
   "calendar": {
@@ -186,5 +248,6 @@
       }
     ],
     "notes": "R-406: the calendar rules of 1897-98 from the dates on the Wikipedia pages read."
-  }
+  },
+  "countryCalendars": []
 }

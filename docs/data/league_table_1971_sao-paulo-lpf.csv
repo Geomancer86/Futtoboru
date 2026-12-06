@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971,1,sao-paulo-futebol-clube,22,17,2,3,39,17,36,champions (printed),SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,2,palestra-italia-sao-paulo,22,15,3,4,55,22,33,,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,3,sport-club-corinthians-paulista,22,10,8,4,36,21,28,level on 28 points; printed order,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,4,santos-futebol-clube,22,10,8,4,29,23,28,level on 28 points; printed order,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,5,portuguesa-sao-paulo,22,12,4,6,40,28,28,level on 28 points; printed order,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,6,ponte-preta-campinas,22,9,4,9,22,19,22,level on 22 points; printed order,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,7,associacao-ferroviaria-de-esportes,22,7,8,7,31,29,22,level on 22 points; printed order,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,8,guarani-campinas,22,5,9,8,22,29,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,9,juventus-sao-paulo,22,6,4,12,21,36,16,,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,10,botafogo-futebol-clube-ribeirao-preto,22,3,7,12,19,38,13,,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,11,paulista-jun-1971,22,3,5,14,19,37,11,"printed ""Paulista (JUN)""",SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm
+1971,12,esporte-clube-sao-bento,22,2,4,16,14,48,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1971.htm

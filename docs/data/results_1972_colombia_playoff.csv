@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,deportivo-cali,millonarios,3,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,deportivo-cali,atletico-nacional,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,millonarios,deportivo-cali,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,millonarios,atletico-nacional,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,atletico-nacional,deportivo-cali,0,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,atletico-nacional,millonarios,0,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;desempate Finalizacion 1972 (CAL, MIL, NAL tied on 36 points) (results grid, home = row; no date or round printed)"
+,deportivo-cali,junior-barranquilla,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
+,deportivo-cali,millonarios,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
+,junior-barranquilla,deportivo-cali,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
+,junior-barranquilla,millonarios,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
+,millonarios,deportivo-cali,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
+,millonarios,junior-barranquilla,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972;triangular final 1972 (results grid, home = row; no date or round printed)"
