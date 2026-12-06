@@ -1,0 +1,50 @@
+[
+  {
+    "id": "european-cup",
+    "name": "European Cup",
+    "longName": "European Champion Clubs' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 31 clubs; Internazionale (holders) had a bye past the preliminary round; 15 preliminary ties, 8 first-round, 4 quarter-final and 2 semi-final ties on two legs (aggregate), final a single match at Heysel Stadium, Brussels. No play-off or coin toss was printed this season. Away goals not used in the European Cup this season; rule wording unverified."
+  },
+  {
+    "id": "cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: two-legged ties from the first round, away goals used (Honvéd over Dukla Prague 4-4, second round), final a single match at Hampden Park, Glasgow, after extra time. West Ham United (holders) had no first-round tie: Wikipedia prints a walkover v Czarni Żagań (Poland), RSSSF a bye. No play-off or coin toss printed this season."
+  },
+  {
+    "id": "fairs-cup",
+    "name": "Fairs Cup",
+    "longName": "Inter-Cities Fairs Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 64 clubs (16 played a first round, 16 had byes), two-legged ties; a level aggregate went to a single play-off (a replay in the semi-finals) and, if still level after extra time, a coin toss (Milan v Strasbourg, Barcelona v Hannover, Chelsea v Milan); final over two legs in September 1966. Entry by city, one club per city, not by league place."
+  },
+  {
+    "id": "copa-libertadores",
+    "name": "Copa Libertadores",
+    "longName": "Copa Libertadores de América",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://www.rsssf.org/sacups/copa65.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965 edition: nine clubs in three first-round groups of three (home and away), holders Independiente had a bye to the semi-finals, which were two groups of two clubs (two legs, and a play-off when the clubs were level); final over two legs and a neutral-ground play-off. Colombia sent no club."
+  }
+]
