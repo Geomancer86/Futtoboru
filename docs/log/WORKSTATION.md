@@ -1686,3 +1686,5 @@
 
 - 2026-12-05 · CLAIM · POS-91 · 1891-92 positions + evidence ratings (R-861..866) into season-1891-92 squads; squad schema forward slot + URL sources; rest generated (D65); research says free sources exhausted for 1891-92
 - 2026-12-05 · MERGE (research) · R-865, R-866 (1891-92 positions 56.2%, ratings 33.9%); develop fix: argentina.csv real seasons to 1945 + foreign tests re-pinned. CLAIM R-868.
+
+- 2026-12-05 · DONE · POS-91 · merged (1891-92 squads: 187 sourced positions incl. 96 forward, 107 evidence ratings; schema forward + URL sources; G2 pos 56.2% / ratings 33.9%, L2; 5 birth-year ties held staged; PLACEHOLDERS conflict regenerated, register + foreign drift tests green). 1891-92 research closed (free sources exhausted, rest generated D65)
