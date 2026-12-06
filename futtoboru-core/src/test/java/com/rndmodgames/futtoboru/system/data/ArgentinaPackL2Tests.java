@@ -41,6 +41,7 @@ class ArgentinaPackL2Tests {
 
         List<DataRecord> squads = data.records("squad", SEASON);
         assertEquals(5, squads.size(), "five clubs in the Argentine league of 1893");
+        int real = 0;
         for (DataRecord sq : squads) {
             List<String> men = sq.strs("players");
             assertTrue(men.size() >= MIN_SQUAD, sq.str("club") + " has " + men.size() + " men");
@@ -53,7 +54,8 @@ class ArgentinaPackL2Tests {
                     assertEquals("placeholder", p.str("confidence"), id + " generated men stay placeholder");
                 }
             }
-            assertTrue(men.size() - generated >= 1, sq.str("club") + " keeps real men");
+            real += men.size() - generated;
         }
+        assertTrue(real >= 30, "the league keeps its staged real men: " + real);
     }
 }
