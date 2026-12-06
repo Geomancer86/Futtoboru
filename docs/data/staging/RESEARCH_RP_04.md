@@ -14,3 +14,7 @@ Done earlier (R-810): ardwick (21), huddersfield-town (21), small-heath (22). Le
 
 ## Next sources to try
 Per-club fan-history sites with a static season page (none found yet). Wikipedia articles of the men print clubs and years, not per-season apps, so they cannot give evidence rows.
+
+## Fold (RP-04, 2026-12-06)
+- `incoming/RP-04/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
