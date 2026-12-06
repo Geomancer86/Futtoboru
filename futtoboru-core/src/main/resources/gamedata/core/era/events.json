@@ -2869,8 +2869,8 @@
     "id": "league-1966-substitute-any-reason",
     "kind": "rule",
     "authority": "football-league",
-    "announced": "1966-08-20",
-    "effective": "1966-08-20",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
     "dateCertainty": "month",
     "scope": {
       "competitions": [
@@ -2892,9 +2892,10 @@
     "pressure": "injuries",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://www.soccerhistory.co.uk/"
     ],
-    "notes": "ER65-03 (D73): from 1966-67 the League's one substitute may replace a man for any reason, not only injury (gap analysis, web-checked 6 Dec; the day is the season's first Saturday, verify)."
+    "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
   },
   {
     "id": "league-1966-loans",
