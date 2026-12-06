@@ -1,0 +1,70 @@
+{
+  "id": "1978",
+  "name": "1978 Season",
+  "description": "Staged pack for the 1978 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1978-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile78.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile78.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile78.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile78.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1978, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1978",
+      "competition": "chilean-primera-division",
+      "name": "1978 Chilean Primera Division",
+      "participants": [
+        "palestino",
+        "cobreloa",
+        "cd-ohiggins",
+        "union-espanola",
+        "everton-vina-del-mar",
+        "colo-colo",
+        "universidad-de-chile",
+        "aviacion-santiago",
+        "universidad-catolica",
+        "deportes-concepcion",
+        "club-de-deportes-lota-schwager",
+        "audax-italiano",
+        "green-cross-temuco",
+        "santiago-morning",
+        "club-de-deportes-nublense",
+        "coquimbo-unido",
+        "huachipato-talcahuano",
+        "rangers-talca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile78.html"
+      ],
+      "notes": "R-920: Campeonato Oficial 1978 (First Division, 18 clubs, double round robin, 34 rounds of 9, 306 rows, 2-1-0 points). No dates printed (round in each row note). Table = the printed final table in the printed order (Concepcion, Lota Schwager and Universidad Catolica level on 33; Nublense and Coquimbo Unido marked relegation play-off). All 18 computed rows equal the printed rows (Lota Schwager 14-1 Rangers, round 21, is printed). Palestino champions (53). Playoff file: Liguilla Pre-Libertadores (Cobreloa, O'Higgins, Union Espanola, Everton; Union Espanola and O'Higgins level on 4 points, play-off 2-2, O'Higgins named winners, the page says it is not entirely clear why) and the Promotion/Relegation Liguilla (Nublense, Coquimbo Unido, Ovalle, Magallanes: Coquimbo Unido 5 points, Nublense 4, Ovalle 2, Magallanes 1; Nublense and Coquimbo Unido stay up). Relegated Huachipato and Rangers; promoted Santiago Wanderers and Naval (as printed, not staged: Naval not a participant). The page lists no home side or date: first-listed club as home."
+    }
+  ]
+}
