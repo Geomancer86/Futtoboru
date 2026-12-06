@@ -814,6 +814,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-863 | 1891-92 positions, Scottish + Irish men (own articles, cap line-ups; G2) | merged (research) | 1891-92 positions: 20 Scottish/Irish/Welsh men (outside the G2 count, which is the 14 League clubs); ~150 placeholders without articles |
 | R-864 | Argentina + Uruguay 1941-1945 | merged (research) | Argentina 1941-45 (all tables equal; Banfield 1941 bribery deduction), Uruguay 1941-45 (2 same-name rows as conflicts; 1944 playoff); gate honours noted deductions |
 | R-865 | 1891-92 positions, remaining English League men (club-history player pages; G2 48.5%) | merged (research) | 1891-92 positions: 18 more League men (own articles; no heritage site usable, evertoncollection TLS dead); G2 positions 48.5% -> 56.2%; the rest are mostly placeholders without articles |
-| R-866 | 1891-92 evidence (apps/goals) for League clubs without a Wikipedia season table (G2 ratings 23.6%) | running | `ws/R-R-866` 2026-12-05 |
+| R-866 | 1891-92 evidence (apps/goals) for League clubs without a Wikipedia season table (G2 ratings 23.6%) | merged (research) | 1891-92 evidence: 25 League men (Everton season page, own-article season tables; 5 name+club ties with differing staged birth years flagged); G2 ratings 23.6% -> 33.9%; Preston, Wolves, Bolton have no free source |
 | R-867 | Rio + Sao Paulo 1941-1945 | running | `ws/R-R-867` 2026-12-05 |
 | R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | running | `ws/R-R-868` 2026-12-05 |

@@ -10,3 +10,8 @@ Dead or useless: bluecorrespondent.co.uk (Everton 1891-92 has monthly match page
 
 ## Ratings (`python tools/data/ratings_from_evidence.py --all`, run with the file copied into proposed/, then copy and outputs reverted)
 1891-92 men rated: 88 -> 112; with c >= 0.5: 60 -> 84. Of the 233 men: 25.8% -> 36.1% by the script's count (the brief's 23.6% baseline uses its own definition).
+
+## Fold (R-866, 2026-12-05)
+- `incoming/R-866/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-866.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

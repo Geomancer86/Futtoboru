@@ -1638,3 +1638,4 @@
 - 2026-12-05 · CLAIM (research) · WS PM (producer-approved): 1891-92 pack gaps ahead of LATAM 1930s -> R-859..R-861; no new LATAM batches until these fold (R-856..R-858 finish).
 - 2026-12-05 · MERGE (research) · R-859..R-861 (1891-92 gaps), R-856..R-858 (LATAM 1935-40); restored R-852 1931-35 Andean editions; gate Peru 3-2-1 points; 1891-92 squads: Lindsay (Renton) and Dalton (Belfast YMCA) removed per own articles. validate 0.
 - 2026-12-05 · MERGE (research) · R-862, R-863 (1891-92 positions; G2 21->48.5%), R-864 (Arg+Uru 1941-45). CLAIM R-865..R-867.
+- 2026-12-05 · MERGE (research) · R-865, R-866 (1891-92 positions 56.2%, ratings 33.9%); develop fix: argentina.csv real seasons to 1945 + foreign tests re-pinned. CLAIM R-868.
