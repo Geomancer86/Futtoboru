@@ -54,6 +54,16 @@ public final class PriceIndex {
             return p == null ? List.of() : p;
         }
 
+        /** ECO-08: @return the first country whose series starts in {@code currency}, or null when none does */
+        public String countryKeeping(String currency) {
+            for (Map.Entry<String, List<Point>> e : byCountry.entrySet()) {
+                if (!e.getValue().isEmpty() && e.getValue().get(0).currency().equals(currency)) {
+                    return e.getKey();
+                }
+            }
+            return null;
+        }
+
         /** @return true when {@code country} has a series of its own */
         public boolean has(String country) {
             return !points(country).isEmpty();

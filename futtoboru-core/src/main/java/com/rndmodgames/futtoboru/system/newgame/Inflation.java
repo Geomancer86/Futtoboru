@@ -6,13 +6,15 @@ import java.time.LocalDate;
 import java.util.Locale;
 
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.finances.Amount;
+import com.rndmodgames.futtoboru.engine.finances.PriceIndex;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * CRAM-INFLATION: the World option "money and inflation" (ERA_ECONOMY_MONEY, SETTINGS_V2). Off, Reduced or Historical
- * (default): a small, deterministic drift of the clubs' running costs, compounded once a season from the start season.
- * The 1888-92 price level moves only 1-3% a year, so the default is nearly invisible in 1.0. It touches finance only
- * (never a match or a result) and uses no random draw. {@code placeholder} rates (D30), reviewed with the economy data.
+ * (default): the clubs' running costs follow the price index ({@code price_index.json}, ECO-07), stepping once a
+ * season. ECO-08: each figure is measured from its own base year, not from the start season. It touches finance only
+ * (never a match, a result or the admission) and uses no random draw.
  */
 public final class Inflation {
 
@@ -23,9 +25,6 @@ public final class Inflation {
 
     /** the default mode of a new career */
     public static final String DEFAULT = HISTORICAL;
-
-    /** placeholder yearly rate of the historical mode (2%); reduced is half of it */
-    public static final double HISTORICAL_RATE = 0.02;
 
     private static volatile String selected = DEFAULT;
 
@@ -70,37 +69,105 @@ public final class Inflation {
         }
     }
 
-    /** The yearly rate of a mode. */
-    public static double rate(String mode) {
-        switch (parse(mode)) {
-        case OFF:
-            return 0;
-        case REDUCED:
-            return HISTORICAL_RATE / 2;
-        default:
-            return HISTORICAL_RATE;
-        }
-    }
+    /** The year a money figure with no {@code baseYear} is counted in (the 1888 running costs, CAL-01e). */
+    public static final int DEFAULT_BASE_YEAR = 1888;
 
-    /** The price level after {@code seasons} whole seasons (1.0 in the start season). */
-    public static double factor(String mode, int seasons) {
-        return seasons <= 0 ? 1.0 : Math.pow(1 + rate(mode), seasons);
-    }
+    /** The money a figure with no {@code currency} is counted in. */
+    public static final String DEFAULT_CURRENCY = Amount.GBP;
 
     /**
-     * The multiplier for running costs on {@code day} in this game: 1.0 in the start season and for a game with no
-     * recorded mode (an older save, a bare test fixture), compounding each season after.
+     * ECO-08 (D73, ECONOMY_1965 §4.1, finding 2): the multiplier for a running-cost figure counted in {@code currency}
+     * at {@code baseYear}'s prices, on {@code day} in this game: the price-index ratio ({@link PriceIndex}) from the
+     * figure's year to the game date's season. The level steps once a season (read on 1 January of the season's
+     * first year), so the 1888-89 season pays the 1888 figures exactly. Historical = the index; Reduced = the start
+     * level, then half the log-growth since; Off = the level frozen at the career start, not at the base year (an Off
+     * 1965 game still pays 1965 prices). 1.0 for a game with no recorded mode (an older save, a bare test fixture).
+     * Admission is not a price: gates have their own tables (ECO-12) and never take this factor.
      */
-    public static BigDecimal costFactor(SaveGame game, LocalDate day) {
-        if (game == null || day == null || game.getGameStartDate() == null) {
+    public static BigDecimal costFactor(SaveGame game, LocalDate day, int baseYear, String currency) {
+        if (game == null || day == null || game.getGameStartDate() == null || game.getWorld() == null) {
             return BigDecimal.ONE;
         }
         String mode = game.getWorld().get(WorldOptions.INFLATION);
         if (mode == null) {
             return BigDecimal.ONE;
         }
-        int seasons = ContractCalendar.seasonOf(day) - ContractCalendar.seasonOf(game.getGameStartDate().toLocalDate());
-        return BigDecimal.valueOf(factor(mode, seasons)).setScale(6, RoundingMode.HALF_UP);
+        return round(ratio(PriceIndex.table(), mode, baseYear, currency, game.getGameStartDate().toLocalDate(), day));
+    }
+
+    /** {@link #costFactor(SaveGame, LocalDate, int, String)} for a figure of 1888 in pounds (no base year given). */
+    public static BigDecimal costFactor(SaveGame game, LocalDate day) {
+        return costFactor(game, day, DEFAULT_BASE_YEAR, DEFAULT_CURRENCY);
+    }
+
+    /**
+     * The drift since the career start (1.0 in the start season and Off): for money already counted in the game's
+     * own days (a contract's wage) and the price line of the letters, never the base-year jump.
+     */
+    public static BigDecimal drift(SaveGame game, LocalDate day) {
+        if (game == null || day == null || game.getGameStartDate() == null || game.getWorld() == null) {
+            return BigDecimal.ONE;
+        }
+        String mode = game.getWorld().get(WorldOptions.INFLATION);
+        if (mode == null) {
+            return BigDecimal.ONE;
+        }
+        return round(drift(PriceIndex.table(), mode, ContractCalendar.seasonOf(game.getGameStartDate().toLocalDate()),
+                ContractCalendar.seasonOf(day)));
+    }
+
+    /** The UK drift of {@code mode} from the season {@code fromSeason} to the season {@code toSeason}. */
+    public static double drift(PriceIndex.Table t, String mode, int fromSeason, int toSeason) {
+        String m = parse(mode);
+        if (OFF.equals(m) || toSeason == fromSeason) {
+            return 1.0;
+        }
+        double a = t.level(PriceIndex.UK, seasonDay(fromSeason), DEFAULT_CURRENCY);
+        double b = t.level(PriceIndex.UK, seasonDay(toSeason), DEFAULT_CURRENCY);
+        if (!(a > 0) || !(b > 0)) {
+            return 1.0;
+        }
+        return REDUCED.equals(m) ? Math.sqrt(b / a) : b / a;
+    }
+
+    /** The ratio of {@link #costFactor(SaveGame, LocalDate, int, String)} on a given price table (unrounded). */
+    public static double ratio(PriceIndex.Table t, String mode, int baseYear, String currency, LocalDate start,
+            LocalDate day) {
+        String money = currency != null ? currency : DEFAULT_CURRENCY;
+        String country = countryOf(t, money);
+        int startSeason = ContractCalendar.seasonOf(start);
+        double base = t.level(country, LocalDate.of(baseYear, 1, 1), money);
+        double atStart = t.level(country, seasonDay(startSeason), money);
+        if (!(base > 0) || !(atStart > 0)) {
+            return 1.0;
+        }
+        double toStart = atStart / base;
+        String m = parse(mode);
+        if (OFF.equals(m)) {
+            return toStart;
+        }
+        double now = t.level(country, seasonDay(ContractCalendar.seasonOf(day)), money);
+        if (!(now > 0)) {
+            return toStart;
+        }
+        return REDUCED.equals(m) ? toStart * Math.sqrt(now / atStart) : now / base;
+    }
+
+    /** The country whose price series counts a money: the UK for pounds, else the first series kept in it. */
+    static String countryOf(PriceIndex.Table t, String currency) {
+        if (DEFAULT_CURRENCY.equals(currency)) {
+            return PriceIndex.UK;
+        }
+        String country = t.countryKeeping(currency);
+        return country != null ? country : PriceIndex.UK;
+    }
+
+    private static LocalDate seasonDay(int season) {
+        return LocalDate.of(season, 1, 1);
+    }
+
+    private static BigDecimal round(double v) {
+        return BigDecimal.valueOf(v).setScale(6, RoundingMode.HALF_UP);
     }
 
     /**
