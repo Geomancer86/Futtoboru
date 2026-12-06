@@ -225,7 +225,7 @@ public class JobManager {
             return new BigDecimal("10.00");
         }
 
-        BigDecimal baseSalary = club.getClubBalance()
+        BigDecimal baseSalary = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
             .multiply(new BigDecimal("0.01"))
             .divide(new BigDecimal("12"), 2, RoundingMode.HALF_UP); // Monthly
 

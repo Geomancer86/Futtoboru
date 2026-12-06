@@ -182,7 +182,7 @@ public final class Committee {
         }
         double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
                 + overMeans + shortfall;
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         // a year of the extra wage the club can carry: easier; a club in debt: harder
         double money = balance.signum() < 0 ? -0.25
                 : balance.compareTo(weekly.subtract(band).multiply(BigDecimal.valueOf(52))) >= 0 ? 0.1 : -0.1;

@@ -146,7 +146,7 @@ public final class WeeklyChart {
         VisTable paper = new VisTable();
         paper.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("ticker.paper")));
         paper.pad(UiTheme.space("xs"));
-        paper.add(ink(LanguageModLoader.format("fin_chart_scale", Money.format(series.peak())), "ticker.ink.soft"))
+        paper.add(ink(LanguageModLoader.format("fin_chart_scale", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(series.peak())), "ticker.ink.soft"))
                 .left().row();
         EngravingImage image = new EngravingImage(width(series.weeks().size()), HEIGHT, pixels(series, c));
         image.setName(IMAGE);
@@ -171,7 +171,7 @@ public final class WeeklyChart {
         if (series.incomeGap().abs().compareTo(tolerance) > 0
                 || series.expenditureGap().abs().compareTo(tolerance) > 0) {
             VisLabel note = Cards.prose(LanguageModLoader.format("fin_chart_footnote",
-                    Money.format(series.incomeGap().abs()), Money.format(series.expenditureGap().abs())),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(series.incomeGap().abs()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(series.expenditureGap().abs())),
                     "text.secondary");
             note.setName(FOOTNOTE);
             card.add(note).left().growX().padTop(gap).row();

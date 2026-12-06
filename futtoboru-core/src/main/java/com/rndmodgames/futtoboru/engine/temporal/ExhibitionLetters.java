@@ -167,7 +167,7 @@ public final class ExhibitionLetters {
             }
         }
         messages.deliverMessage(letter(REPORT, fill(text("exhibition_report_title"), home.getName(), away.getName()),
-                fill(text("exhibition_report_body"), score, spectators, Money.format(gate),
+                fill(text("exhibition_report_body"), score, spectators, com.rndmodgames.futtoboru.engine.finances.BookMoney.text(home, gate),
                         Money.format(pounds(plan.getHireShillings())), kind, date),
                 match));
     }

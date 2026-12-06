@@ -322,7 +322,11 @@ class EconomySeasonTests extends BaseTest {
         void close() {
             for (Club c : save.getAllClubs()) {
                 Row r = rows.get(c.getId());
-                assertNotNull(r, "club " + c.getDataId() + " joined the game during the year");
+                if (r == null) {
+                    // CLUB-ARRIVALS: a club that entered the game during the year (Sheffield United, founded March 1889)
+                    // has no opening books, so no year of them to measure
+                    continue;
+                }
                 r.end = balance(c);
                 r.standing = com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(save, c, 1888);
                 r.league = com.rndmodgames.futtoboru.data.ContractBand.LEAGUE.equals(r.standing);

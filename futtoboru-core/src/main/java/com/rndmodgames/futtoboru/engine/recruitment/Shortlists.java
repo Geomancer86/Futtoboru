@@ -238,13 +238,13 @@ public final class Shortlists {
     /**
      * Books a one-off cost (an advert, an agent's fee) once: off the balance, into the season's and month's
      * expenditure, and as a record in the club's expense history (administration: printing, postage, advertising),
-     * marked {@link #ONE_OFF}.
+     * marked {@link #ONE_OFF}. {@code pence} are engine pence; the club books them in its own money (ECO-06).
      */
     public static void book(Club club, int pence, LocalDateTime now) {
         if (club == null || pence <= 0) {
             return;
         }
-        BigDecimal cost = pounds(pence);
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds(pence));
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setAdministrativeExpenses(cost);
         e.calculateTotal();
@@ -274,11 +274,15 @@ public final class Shortlists {
         receive(club, money, now, null);
     }
 
-    /** The same, tagged (VH-4b: {@code FINE}) so the finance screen can name it. */
-    public static void receive(Club club, BigDecimal money, LocalDateTime now, String tag) {
-        if (club == null || money == null || money.signum() <= 0) {
+    /**
+     * The same, tagged (VH-4b: {@code FINE}) so the finance screen can name it. {@code pounds} are engine pounds; the
+     * club books them in its own money (ECO-06).
+     */
+    public static void receive(Club club, BigDecimal pounds, LocalDateTime now, String tag) {
+        if (club == null || pounds == null || pounds.signum() <= 0) {
             return;
         }
+        BigDecimal money = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds);
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setOtherIncome(money);
         e.setTag(tag);

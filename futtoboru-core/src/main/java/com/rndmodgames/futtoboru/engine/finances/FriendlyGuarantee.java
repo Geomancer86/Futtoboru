@@ -40,14 +40,17 @@ public final class FriendlyGuarantee {
         if (amount.signum() <= 0) {
             return amount;
         }
-        home.setClubBalance(home.getClubBalance().subtract(amount));
-        home.setSeasonExpenditure(home.getSeasonExpenditure().add(amount));
-        home.setMonthExpenditure(home.getMonthExpenditure().add(amount));
-        away.setClubBalance(away.getClubBalance().add(amount));
-        away.setSeasonIncome(away.getSeasonIncome().add(amount));
-        away.setMonthIncome(away.getMonthIncome().add(amount));
-        entryOf(match, home).setGuarantee(entryOf(match, home).getGuarantee().subtract(amount));
-        entryOf(match, away).setGuarantee(entryOf(match, away).getGuarantee().add(amount));
+        // ECO-06: the match keeps engine pounds; each club books them in its own money
+        BigDecimal paid = BookMoney.toBooks(home, amount);
+        BigDecimal got = BookMoney.toBooks(away, amount);
+        home.setClubBalance(home.getClubBalance().subtract(paid));
+        home.setSeasonExpenditure(home.getSeasonExpenditure().add(paid));
+        home.setMonthExpenditure(home.getMonthExpenditure().add(paid));
+        away.setClubBalance(away.getClubBalance().add(got));
+        away.setSeasonIncome(away.getSeasonIncome().add(got));
+        away.setMonthIncome(away.getMonthIncome().add(got));
+        entryOf(match, home).setGuarantee(entryOf(match, home).getGuarantee().subtract(paid));
+        entryOf(match, away).setGuarantee(entryOf(match, away).getGuarantee().add(got));
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyGuarantee", home.getName() + " pay " + away.getName() + " "
                 + Money.format(amount) + " for the friendly " + match.getId());
         return amount;

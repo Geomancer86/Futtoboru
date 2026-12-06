@@ -404,7 +404,9 @@ public class MatchScheduler {
     }
     
     /** Books a share of a match's gate to a club: its gate entry, balance and period income (P2-12: once a day). */
-    private void book(Match match, Club club, int tickets, BigDecimal cash) {
+    private void book(Match match, Club club, int tickets, BigDecimal pounds) {
+        // ECO-06: the match keeps engine pounds; the club books its share in its own money
+        BigDecimal cash = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds);
         recordMatchIncome(match, club, tickets, cash);
         club.setClubBalance(club.getClubBalance().add(cash));
         club.setSeasonIncome(club.getSeasonIncome().add(cash));

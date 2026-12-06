@@ -45,6 +45,7 @@ import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyDial;
 import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -499,7 +500,7 @@ public final class CommitteeManager {
     static double size(Club club) {
         int capacity = club.getStadium() != null && club.getStadium().getCapacity() != null
                 ? club.getStadium().getCapacity() : 0;
-        return capacity + 20.0 * balance(club).doubleValue();
+        return capacity + 20.0 * com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue();
     }
 
     static Integer lastPosition(League league, Club club, int year) {
@@ -854,7 +855,7 @@ public final class CommitteeManager {
                 : balance.compareTo(c.getStartBalance()) >= 0;
         delta += balanceMet ? 3 : -5;
         lines.append(LanguageModLoader.format(balanceMet ? "committee_review_balance_met" : "committee_review_balance_missed",
-                Money.format(balance))).append('\n');
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, balance))).append('\n');
         if (c.getCupTiesExpected() > 0) {
             int[] tally = cupTally(club, from, today);
             int played = tally[0];
@@ -959,7 +960,7 @@ public final class CommitteeManager {
                     league != null ? league.getName() : ""));
         }
         lines.add(LanguageModLoader.format(c.isKeepBalancePositive() ? "committee_exp_balance_positive"
-                : "committee_exp_balance_debt", Money.format(shownBalance)));
+                : "committee_exp_balance_debt", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, shownBalance)));
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
         }

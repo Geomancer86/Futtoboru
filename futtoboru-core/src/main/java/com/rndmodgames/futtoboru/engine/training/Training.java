@@ -902,7 +902,7 @@ public final class Training {
         if (q == null) {
             return Booking.TOO_LATE;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
             return Booking.NO_MONEY;
         }
@@ -950,7 +950,7 @@ public final class Training {
             return Booking.FULL;
         }
         if (q.needsVote() && club.getCommittee() != null && !club.getCommittee().getMembers().isEmpty()) {
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
                 return Booking.NO_MONEY;
             }
@@ -1009,7 +1009,7 @@ public final class Training {
 
     /** As {@link #bookCost(Club, int, LocalDateTime)}; TRN-03a: a week's regime is a record spanning its week. */
     static void bookCost(Club club, int pence, LocalDateTime now, LocalDateTime end) {
-        BigDecimal cost = Shortlists.pounds(pence);
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(pence)); // ECO-06: in the club's own money
         of(club).addSpentPence(pence); // TR-6a: what the club has spent on training, for the balance report
         ClubExpenses e = new ClubExpenses(club.getId(), now, end, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);

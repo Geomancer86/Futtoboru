@@ -128,7 +128,7 @@ public final class AwaySummary {
             int sign = balanceChange.signum();
             String key = sign > 0 ? "away_summary_balance_up" : sign < 0 ? "away_summary_balance_down"
                     : "away_summary_balance_same";
-            out.add(LanguageModLoader.format(key, Money.format(balanceChange.abs()), Money.format(balance)));
+            out.add(LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balanceChange.abs()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balance)));
         }
         if (stop != null) {
             out.add(stop);

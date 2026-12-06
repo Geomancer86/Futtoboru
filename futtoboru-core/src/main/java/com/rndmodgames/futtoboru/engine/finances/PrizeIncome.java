@@ -10,11 +10,15 @@ public final class PrizeIncome {
     private PrizeIncome() {
     }
 
-    /** Books a prize for the club (any club, D31); nothing for a null club or a non-positive amount. */
-    public static void book(Club club, BigDecimal amount) {
-        if (club == null || amount == null || amount.signum() <= 0) {
+    /**
+     * Books a prize for the club (any club, D31); nothing for a null club or a non-positive amount. {@code pounds} is
+     * the prize in engine pounds; it is booked in the club's own money (ECO-06).
+     */
+    public static void book(Club club, BigDecimal pounds) {
+        if (club == null || pounds == null || pounds.signum() <= 0) {
             return;
         }
+        BigDecimal amount = BookMoney.toBooks(club, pounds);
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         club.setClubBalance(balance.add(amount));
         club.setSeasonIncome(club.getSeasonIncome().add(amount));

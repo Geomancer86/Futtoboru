@@ -8,7 +8,7 @@ import java.util.Objects;
  * ECO-04 (D73 Q1 A, docs/design/ECONOMY_1965.md §2.1): a sum of money, a value plus the id of its money in
  * {@code gamedata/core/currencies.json} ("gbp", "ars-mn", "itl", "dem"...). Adding or subtracting two moneys without a
  * conversion is a programming error and fails at once. Display goes through {@link Money#format(Amount)}.
- * The engine still keeps its books in pounds (ECO-05 moves them).
+ * A club's books are in its own money ({@link BookMoney}, ECO-06); engine data and quotes stay in pounds.
  *
  * @param value    the sum (null reads as zero)
  * @param currency the money's id

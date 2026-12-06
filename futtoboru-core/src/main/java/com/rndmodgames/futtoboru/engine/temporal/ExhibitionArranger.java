@@ -123,7 +123,7 @@ public final class ExhibitionArranger {
         if (count(g, season, null) >= rules.leaguePerSeason()) {
             return Refusal.LEAGUE_CAP;
         }
-        BigDecimal balance = host.getClubBalance() != null ? host.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(host);
         if (balance.compareTo(hirePounds(kind)) < 0) {
             return Refusal.NO_MONEY;
         }

@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.finances.Amount;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
+import com.rndmodgames.futtoboru.engine.finances.CareerCurrency;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -35,10 +36,10 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
- * ECO-05 (D73, ECONOMY_1965 §2.5): every club has a book money; a v9 save holds an Argentine club's books in pesos m$n
- * (engine pounds x 11.45) while the engine keeps pounds. The D71 Argentine fixture climbs to v9 with its books
- * converted once (a second load does not convert again, the same figures come back), and an English save is the same
- * text after a round trip.
+ * ECO-05 + ECO-06 (D73, ECONOMY_1965 §2.5): every club has a book money; a v9 save holds an Argentine club's books in
+ * pesos m$n (the D71 engine pounds x 11.45) and the game keeps them in pesos in memory too. The D71 Argentine fixture
+ * climbs to v9 with its books converted once (a second load does not convert again, the same figures come back and
+ * read as they did before ECO-06), and an English save is the same text after a round trip.
  */
 class BookMoneySaveTests {
 
@@ -155,9 +156,16 @@ class BookMoneySaveTests {
         for (Map.Entry<Long, BigDecimal> e : pounds.entrySet()) {
             Club c = game.getClubById(e.getKey());
             assertNotNull(c, "club " + e.getKey());
-            assertEquals(e.getValue(), c.getClubBalance(), c.getName() + ": the engine keeps the same pounds");
-            assertEquals("argentina".equals(countries.get(e.getKey())) ? "ars-mn" : Amount.GBP, c.getBookCurrency(),
-                    c.getName());
+            boolean peso = "argentina".equals(countries.get(e.getKey()));
+            assertEquals(peso ? "ars-mn" : Amount.GBP, c.getBookCurrency(), c.getName());
+            if (!peso) {
+                assertEquals(e.getValue(), c.getClubBalance(), c.getName() + ": a £ club keeps the same pounds");
+                continue;
+            }
+            // ECO-06: the books are pesos in memory, and they read as the D71 career showed its pounds
+            assertEquals(0, e.getValue().multiply(PESOS).compareTo(c.getClubBalance()), c.getName() + ": in pesos");
+            assertEquals(CareerCurrency.format(e.getValue(), c.getCountry().getCurrency()),
+                    BookMoney.text(c, c.getClubBalance()), c.getName() + ": the same figure on the desk");
         }
     }
 

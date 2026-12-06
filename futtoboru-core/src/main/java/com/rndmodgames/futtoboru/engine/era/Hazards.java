@@ -334,7 +334,7 @@ public final class Hazards {
         }
         double weak = (double) (StaffJudgement.MAX - t.getJudgement().getMental())
                 / (StaffJudgement.MAX - StaffJudgement.MIN);
-        double money = Math.min(2.0, balance(club).doubleValue() / Math.max(1, k.num("moneyFrom", 100)));
+        double money = Math.min(2.0, com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / Math.max(1, k.num("moneyFrom", 100)));
         return Math.max(0, weak) * money;
     }
 
@@ -419,7 +419,7 @@ public final class Hazards {
             int injured = dead * (2 + rng.nextInt((int) Math.max(1, k.num("injuredPerDead", 8))));
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.2))));
-            club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 50))));
+            club.setClubBalance(balance(club).subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, BigDecimal.valueOf(k.num("fine", 50)))));
             v.append(";dead=").append(dead).append(";injured=").append(injured);
         }
         case CLUB -> {
@@ -457,7 +457,7 @@ public final class Hazards {
         case RIOT -> {
             Stadium s = club.getStadium();
             s.setCapacity((int) Math.round(s.getCapacity() * (1 - k.num("lossShare", 0.1))));
-            club.setClubBalance(balance(club).subtract(BigDecimal.valueOf(k.num("fine", 30))));
+            club.setClubBalance(balance(club).subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, BigDecimal.valueOf(k.num("fine", 30)))));
             Match derby = k.num("abandonMinute", 0) > 0 ? riotMatch(game, club, today, k) : null;
             if (derby != null) {
                 int last = 0;
@@ -575,7 +575,7 @@ public final class Hazards {
                 || Leagues.of(game, club) == null) {
             return false;
         }
-        return balance(club).compareTo(BigDecimal.valueOf(-depth)) < 0;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(BigDecimal.valueOf(-depth)) < 0;
     }
 
     /** True when the club folded (a hazard of the log marks it); a folded club does not apply for a place. */
