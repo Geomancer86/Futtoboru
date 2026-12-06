@@ -34,6 +34,9 @@ public final class NewGameClubs {
                 if (comp == null || foundedLater(game, comp)) {
                     continue; // SCO-1890: a league founded during the game joins the lists on its founding day
                 }
+                if (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(comp)) {
+                    continue; // SCO-CUP: a cup on its country's calendar joins with that country's clubs (NationalCups)
+                }
                 if (cupOfAnotherCountry(comp, selectedCountries)) {
                     continue; // FIX-ARG-WORLD: no FA Cup (its clubs, draws and letters) in an Argentine career
                 }

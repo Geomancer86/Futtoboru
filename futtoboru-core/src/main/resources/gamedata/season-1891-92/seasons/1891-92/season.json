@@ -142,6 +142,67 @@
         "https://www.rsssf.org/tabless/scot1892.html"
       ],
       "notes": "R-860: 12 clubs (the league was enlarged from 10 for 1891-92; Clyde and Leith Athletic applied and were elected, Cowlairs failed re-election). Final order as the page prints it: Dumbarton, Celtic, Hearts, Leith Athletic, Rangers, Renton and Third Lanark (6th equal), Clyde, Abercorn, St Mirren, Cambuslang, Vale of Leven. Season 15 Aug 1891 - 24 May 1892. All 132 results, Clyde's and Leith's 42 included, are in docs/data/scottish_results_1891-92.csv with dates."
+    },
+    {
+      "id": "scottish-cup-1891-92",
+      "competition": "scottish-cup",
+      "name": "1891-92 Scottish Cup",
+      "participants": [
+        "abercorn",
+        "alloa-athletic",
+        "arbroath",
+        "ayr",
+        "cambuslang",
+        "celtic",
+        "clyde",
+        "cowlairs",
+        "dumbarton",
+        "dykebar",
+        "east-stirlingshire",
+        "greenock-morton",
+        "heart-of-midlothian",
+        "hurlford",
+        "kilbirnie",
+        "kilmarnock",
+        "leith-athletic",
+        "linthouse",
+        "moffat",
+        "montrose",
+        "mossend-swifts",
+        "motherwell",
+        "newmilns",
+        "partick-thistle",
+        "queen-of-the-south-wanderers",
+        "queens-park",
+        "raith-rovers",
+        "rangers",
+        "renton",
+        "royal-albert",
+        "st-bernards",
+        "st-mirren",
+        "third-lanark",
+        "vale-of-leven",
+        "wishaw-thistle"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "count": 0,
+          "confidence": "placeholder",
+          "notes": "Sourced shape, placeholder count (D30): 15 of the 32 clubs of the first round proper played no preliminary round (Abercorn, Cambuslang, Celtic, Clyde, Dumbarton, Hearts, Kilmarnock, Leith Athletic, Northern, Queen's Park, Rangers, Renton, St Mirren, Third Lanark, Vale of Leven). The rule that exempted them is not sourced, so the game exempts none: its entry (about thirty Scottish clubs) fits the first round proper."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Cup"
+        ],
+        "notes": "SCO-CUP, sourced (docs/data/scottishcup_1891-92.csv, Wikipedia 1891-92 Scottish Cup): four preliminary rounds (P1 81 ties, P2 40, P3 23, P4 8) then a first round proper of 32 clubs (16 ties), R2, quarter-finals, semi-finals, final. An entry of 32 or fewer plays no preliminary round."
+      },
+      "notes": "Participants: the Scottish clubs of the game's data that played in the real 1891-92 Scottish Cup (reference, D17; the real entry was about 180 clubs). Hibernian did not enter (dormant from 1891). A running career enters its own Scottish clubs by rule."
     }
   ],
   "calendar": {
@@ -235,8 +296,42 @@
         ],
         "notes": "PACK-91 (D58 rails, as SCO-1890): Scotland's 1891-92 calendar read off the real dates (132 results; off-Saturday days: 3 Mondays, 2 Tuesdays, 1 Wednesday, 2 Thursdays). Turns and rolls over on 1 June as in 1890-91 (placeholder, D30); `midweek` Wednesday is a placeholder. The 1890-91 rules (16 Aug, 9 May) would open it a week late. R-859 (research fold): opening 15 Aug 1891 confirmed on Wikipedia; Wikipedia's text puts Dumbarton's title-winning last match on Sat 7 May 1892 and its infobox ends the season 24 May, but the dated results (scottish_results_1891-92.csv) show League Saturdays up to 21 May, so the results-derived 21 May close is kept. No rollover/midweek day printed (placeholders, D30); the League AGM was on 3 June 1892 (not a rule)."
       },
-      "cups": [],
-      "notes": "PACK-91: no Scottish cup is played in the game yet, so no cup dates block League Saturdays. Ireland keeps its 1890-91 calendar (docs/data/irish_results_1891-92.csv prints no dates)."
+      "cups": [
+        {
+          "competition": "scottish-cup",
+          "opens": {
+            "onOrAfter": "08-01",
+            "weekday": "saturday",
+            "confidence": "placeholder",
+            "notes": "Not found: the day entries closed. The first Saturday of August, after the 1 June rollover and before the first round; the real 1891-92 first preliminary round was on 12 Sep 1891 (docs/data/scottishcup_1891-92.csv)."
+          },
+          "firstDraw": {
+            "onOrAfter": "11-09",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "Not found: the day the round of the last 32 was drawn. The game's entry starts at the last 32, the real first round proper (28 Nov 1891), drawn after the fourth preliminary round of 7 Nov 1891: the first Monday on or after 9 November (placeholder, D30)."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "final": {
+            "onOrBefore": "03-12",
+            "weekday": "saturday",
+            "confidence": "unverified",
+            "source": "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
+            "notes": "The 1892 final was on Saturday 12 Mar 1892 (Celtic 1-0 Queen's Park, declared void for crowd encroachment; replayed 9 Apr 1892, Celtic 5-1). A void final is not modelled."
+          },
+          "properFrom": "09-12",
+          "daysBetweenRounds": 21,
+          "earlyRoundsOn": "wednesday",
+          "maxEarlyRounds": 0,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scottish_Cup",
+            "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final"
+          ],
+          "notes": "SCO-CUP: rounds on Saturdays three weeks apart back from the final (real 1891-92 rounds: P1 12 Sep, P2 26 Sep, P3 17 Oct, P4 7 Nov, R1 28 Nov, R2 19 Dec, QF 23-30 Jan, SF 6-13 Feb, final 12 Mar); the game's entry (Scotland's clubs in the world, about thirty) plays the last five rounds, the stage the real last 32 reached. No midweek early rounds (`maxEarlyRounds` 0): Scotland's cup was played on Saturdays. Each round is drawn after the round before (open draw), two days after it at the earliest (placeholder). The dates come from these rules, never from the real fixture list (D17)."
+        }
+      ],
+      "notes": "PACK-91: Scotland's 1891-92 calendar. SCO-CUP: the Scottish Cup's Saturdays and the four days after them are kept free of Scottish League fixtures. Ireland keeps its 1890-91 calendar (docs/data/irish_results_1891-92.csv prints no dates)."
     },
     {
       "country": "ireland",

@@ -46,7 +46,28 @@ public final class CupEntry {
     public static final int MAX_QUALIFYING_ROUNDS = 4;
 
     /** Why the player's club is (not) in, for its letter */
-    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT }
+    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT, NOT_MEMBER }
+
+    /**
+     * SCO-CUP: why a club is (not) in a cup's edition, for the "why" line of the cup's page: not a member of the
+     * cup's association (an English club and the Scottish Cup), else in, else no eleven or ground, else cut.
+     */
+    public static Reason reasonFor(com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition edition,
+            Club club) {
+        if (club == null || club.getId() == null) {
+            return Reason.NO_SIDE;
+        }
+        if (!NationalCups.member(cup, club)) {
+            return Reason.NOT_MEMBER;
+        }
+        if (edition == null || !edition.getParticipantClubsIds().contains(club.getId())) {
+            return eligible(club) ? Reason.CUT : Reason.NO_SIDE;
+        }
+        if (edition.getExemptClubsIds().contains(club.getId())) {
+            return edition.getQualifyingRounds() > 0 ? Reason.EXEMPT : Reason.DIRECT;
+        }
+        return edition.getQualifyingRounds() > 0 ? Reason.QUALIFYING : Reason.DIRECT;
+    }
 
     /**
      * The entry of one edition.
@@ -101,15 +122,26 @@ public final class CupEntry {
      */
     public static Entry next(SaveGame game, CompetitionEdition last, Collection<Match> lastMatches,
             int calendarRounds, CupFormat format) {
+        return next(game, null, last, lastMatches, calendarRounds, format);
+    }
+
+    /**
+     * SCO-CUP: as above for one cup. A cup on its own country's calendar ({@link NationalCups#ownCalendar}: the
+     * Scottish Cup) takes its own country's clubs only, its exempt clubs topped up by that country's top league; any
+     * other cup (the FA Cup, {@code cup} null) is entered exactly as before.
+     */
+    public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
+            Collection<Match> lastMatches, int calendarRounds, CupFormat format) {
+        boolean national = NationalCups.ownCalendar(cup);
         int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
         int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
-        League league = Leagues.footballLeague(game);
-        Set<Long> countries = countries(game, last, league);
+        League league = national ? NationalCups.leagueOf(game, cup) : Leagues.footballLeague(game);
+        Set<Long> countries = national ? Set.of() : countries(game, last, league);
         List<Club> eligible = new ArrayList<>();
         Set<Long> seen = new HashSet<>();
         for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && inCountries(c, countries)) {
+            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c) : inCountries(c, countries))) {
                 eligible.add(c);
             }
         }

@@ -95,6 +95,36 @@ public class CupDetailScreenTable extends VisTable {
         currentEdition = selectedCup.getEditions().get(selectedCup.getEditions().size() - 1);
     }
     
+    /**
+     * SCO-CUP: the "why" line of a club that is not in the cup's edition: the Scottish Cup is for Scottish FA members
+     * only; else no eleven or ground; else cut from a full entry. Null when the club is in (or there is no edition).
+     */
+    static String whyNotEntered(Competition cup, CompetitionEdition edition, Club club) {
+        if (cup == null || club == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.cup.CupEntry.Reason reason =
+                com.rndmodgames.futtoboru.engine.cup.CupEntry.reasonFor(cup, edition, club);
+        if (reason == com.rndmodgames.futtoboru.engine.cup.CupEntry.Reason.NOT_MEMBER) {
+            com.rndmodgames.futtoboru.data.Country country = cup.getCountryId() != null
+                    ? com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryById(cup.getCountryId())
+                    : null;
+            return LanguageModLoader.format("cup_why_not_member", club.getName(), cup.getName(),
+                    country != null ? country.getCommonName() : "");
+        }
+        if (edition == null) {
+            return null;
+        }
+        switch (reason) {
+        case NO_SIDE:
+            return LanguageModLoader.format("cup_why_no_side", club.getName());
+        case CUT:
+            return LanguageModLoader.format("cup_why_cut", club.getName());
+        default:
+            return null;
+        }
+    }
+
     public void updateDynamicComponents() {
         if (game != null) {
             this.currentGame = game.getSession().getGame();
@@ -127,6 +157,13 @@ public class CupDetailScreenTable extends VisTable {
                     currentEdition.getQualifyingRounds())))
                     .padLeft(pad).padTop(tight).row();
             }
+        }
+        // SCO-CUP: why the player's club is not in this cup (not a member of its association, no side, cut)
+        String why = whyNotEntered(selectedCup, currentEdition, currentGame != null ? currentGame.getCurrentClub() : null);
+        if (why != null) {
+            VisLabel whyLine = CompetitionUi.dim(why);
+            whyLine.setName("cupWhyLine");
+            contentTable.add(whyLine).padLeft(pad).padTop(tight).row();
         }
 
         // View Bracket Button
