@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,liverpool-montevideo,progreso-montevideo,3,1,,SRC:https://www.rsssf.org/tablesu/uru38.html;promotion/relegation first leg; no date printed
+,progreso-montevideo,liverpool-montevideo,3,2,,SRC:https://www.rsssf.org/tablesu/uru38.html;promotion/relegation second leg; no date printed
+,liverpool-montevideo,progreso-montevideo,2,1,,"SRC:https://www.rsssf.org/tablesu/uru38.html;promotion/relegation playoff; printed outcome: Liverpool remained in the first division, Progreso remained in Intermedia; no date printed"

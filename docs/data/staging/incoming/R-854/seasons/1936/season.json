@@ -1,0 +1,65 @@
+{
+  "id": "1936",
+  "name": "1936 Season",
+  "description": "Staged pack for the 1936 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1936-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru36.html"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru36.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1936, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1936",
+      "competition": "uruguayan-primera-division",
+      "name": "1936 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "ca-river-plate-montevideo",
+        "montevideo-wanderers-uruguay",
+        "central-football-club-montevideo",
+        "sud-america-montevideo",
+        "bella-vista-montevideo",
+        "defensor-montevideo",
+        "racing-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru36.html"
+      ],
+      "notes": "Ten clubs, 18 rounds (90 matches, 287 goals), Penarol champions, no promotion or relegation printed. All 90 matches staged, undated (RSSSF uru36); the table is reproduced exactly."
+    }
+  ]
+}

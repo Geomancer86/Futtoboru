@@ -1,0 +1,66 @@
+{
+  "id": "1938",
+  "name": "1938 Season",
+  "description": "Staged pack for the 1938 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1938-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru38.html"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru38.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru38.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru38.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1938, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1938",
+      "competition": "uruguayan-primera-division",
+      "name": "1938 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "central-football-club-montevideo",
+        "montevideo-wanderers-uruguay",
+        "bella-vista-montevideo",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "racing-club-montevideo",
+        "sud-america-montevideo",
+        "rampla-juniors-montevideo",
+        "liverpool-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru38.html"
+      ],
+      "notes": "Eleven clubs (Liverpool promoted), 22 rounds with a bye each round (110 matches, 380 goals), Penarol champions, Liverpool last and kept their place after beating Progreso (Intermedia) in a promotion/relegation tie (_playoff file). All 110 matches staged, undated (RSSSF uru38); the table is reproduced exactly."
+    }
+  ]
+}
