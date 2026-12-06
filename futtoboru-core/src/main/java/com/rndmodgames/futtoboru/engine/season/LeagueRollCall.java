@@ -74,7 +74,12 @@ public final class LeagueRollCall {
      */
     public static boolean playersLeague(SaveGame save, League league, List<String> ids) {
         Club own = save != null ? save.getCurrentClub() : null;
-        return own != null && (Leagues.lists(league, own) || ids.contains(own.getDataId()));
+        if (own == null) {
+            return false;
+        }
+        // FIX-LEAGUE-ENTRY: a club the edition keeps where it is does not stop the roll call (a career manager of a
+        // Southern League club: the newcomers still join); a club it would move in or out is left to the game's votes
+        return Leagues.lists(league, own) != ids.contains(own.getDataId());
     }
 
     /**

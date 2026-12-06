@@ -2644,13 +2644,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
-            // PROMO-91: an AI-only founded league takes the season's sourced members (Clyde, Leith Athletic in 1891-92)
-            com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
-                    league, startYear, currentDate, Futtoboru.randomOf(game));
         } else {
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
         }
+        // PROMO-91 / FIX-LEAGUE-ENTRY: an AI-only data-founded league (Scottish, Irish, Southern) takes the season's sourced
+        // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
+        com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
+                league, startYear, currentDate, Futtoboru.randomOf(game));
         // LD-10: a club promoted or relegated into a level of other detail changes with it (all Full: nothing)
         com.rndmodgames.futtoboru.engine.foreign.DetailCrossing.atRollover(currentGame, league, startYear,
                 Futtoboru.randomOf(game), currentDate.toLocalDate());
