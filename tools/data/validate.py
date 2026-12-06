@@ -366,7 +366,9 @@ SPECS = {
                     "format": ("list:competition_format", False), "table": ("list:table_block", False),
                     "stages": ("list:stage_block", False),
                     # C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
-                    "ties": ("list:tie_block", False)},
+                    "ties": ("list:tie_block", False),
+                    # C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
+                    "structure": ("list:cup_structure", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -833,7 +835,7 @@ ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
-              "qualification_fallback": QUALIFICATION_FALLBACKS})
+              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"}})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
 SPECS.update({
@@ -876,6 +878,15 @@ SPECS.update({
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},
+    # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
+    # whether a club may decline the cup
+    "cup_structure": {**_DATED, "pyramid": ("ref:pyramid", False), "qualifyingRounds": ("int", False),
+                      "stages": ("list:structure_stage", False), "exemptRound": ("list:structure_exempt", False),
+                      "optIn": ("obj:structure_opt_in", False), **_GRADE},
+    "structure_stage": {"rounds": ("str", True), "draw": ("enum:draw_kind", True), "notes": ("str", False)},
+    "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
+                         "who": ("enum:structure_who", False), "notes": ("str", False)},
+    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
@@ -1337,7 +1348,8 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
               "assign": [("by",)], "closed": [], "expand": [("targetSize",)]}
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
-                         "entry_exempt", "tie_block"}
+                         "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
+                         "structure_opt_in"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
                    "properClubs")
@@ -1402,6 +1414,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.rounds", f"`{rounds}` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)")
         if rec.get("awayGoalsFrom") is not None and "AWAY_GOALS" not in tie:
             rep.error(f"{where}.awayGoalsFrom", "`awayGoalsFrom` without `AWAY_GOALS` in `tie`")
+    elif spec_name in ("structure_stage", "structure_exempt"):  # C2-11
+        key = "rounds" if spec_name == "structure_stage" else "round"
+        r = rec.get(key)
+        if isinstance(r, str) and not ROUNDS_RE.match(r):
+            rep.error(f"{where}.{key}", f"`{r}` is not a round or range (Q1.., 1.., QF, SF, F)")
+        if spec_name == "structure_exempt":
+            named = [k for k in ("level", "league", "who") if rec.get(k) is not None]
+            if len(named) != 1:
+                rep.error(where, "an `exemptRound` rule names exactly one of `level` / `league` / `who`")
     elif spec_name == "entry_exempt":
         r = rec.get("round")
         if isinstance(r, str) and not ROUNDS_RE.match(r):

@@ -362,7 +362,9 @@ public class GameData {
                 // C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads them yet
                 "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block",
                 // C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
-                "ties", "list:tie_block");
+                "ties", "list:tie_block",
+                // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
+                "structure", "list:cup_structure");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
         spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
                 "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -415,6 +417,15 @@ public class GameData {
         spec("tie_block", "from", "seasonkey!", "until", "seasonkey", "rounds", "str", "legs", "int",
                 "tie", "enums:tie_rule!", "awayGoalsFrom", "seasonkey",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        // C2-11: a dated cup structure block (engine/cup/CupStructure), same fields as validate.py
+        spec("cup_structure", "from", "seasonkey!", "until", "seasonkey", "pyramid", "ref:pyramid",
+                "qualifyingRounds", "int", "stages", "list:structure_stage", "exemptRound", "list:structure_exempt",
+                "optIn", "obj:structure_opt_in", "sources", "strs", "confidence", "enum:data_confidence",
+                "notes", "str");
+        spec("structure_stage", "rounds", "str!", "draw", "enum:draw_kind!", "notes", "str");
+        spec("structure_exempt", "round", "str!", "level", "int", "league", "ref:competition",
+                "who", "enum:structure_who", "notes", "str");
+        spec("structure_opt_in", "levels", "nums", "decline", "int", "notes", "str");
         spec("qualification", "to", "ref:competition!", "from", "seasonkey!", "until", "seasonkey",
                 "qualificationDay", "monthday", "edges", "list:qualification_edge!",
                 "constraints", "enums:qualification_constraint", "excludeIfIn", "refs:competition",

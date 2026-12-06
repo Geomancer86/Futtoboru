@@ -439,7 +439,16 @@ public class CupBracketManager {
                 lastRound = Math.max(lastRound, m.getRound());
             }
         }
-        return TieRules.roundToken(match.getRound(), lastRound);
+        // C2-11: an edition with qualifying rounds names them Q1.. and counts the rounds proper after them
+        int qualifying = 0;
+        com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(match.getCompetitionEditionId());
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup != null && cup.getEditions() != null
+                ? cup.getEditions() : java.util.List.<com.rndmodgames.futtoboru.data.CompetitionEdition>of()) {
+            if (e != null && match.getCompetitionEditionId().equals(e.getId())) {
+                qualifying = e.getQualifyingRounds();
+            }
+        }
+        return CupStructure.token(match.getRound(), lastRound, qualifying);
     }
 
     /** The matches of the tie {@code last} belongs to, first match first. */

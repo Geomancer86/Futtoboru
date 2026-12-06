@@ -152,6 +152,57 @@
         "confidence": "medium",
         "notes": "C2-11: replays abolished from the first round proper in 2024-25: the end of the replay era."
       }
+    ],
+    "structure": [
+      {
+        "from": "1927-28",
+        "pyramid": "england-fl",
+        "qualifyingRounds": 4,
+        "stages": [
+          {
+            "rounds": "Q1-Q4",
+            "draw": "regional",
+            "notes": "the qualifying rounds were drawn within geographical divisions; the game splits north and south by the town's latitude"
+          },
+          {
+            "rounds": "1-F",
+            "draw": "open"
+          }
+        ],
+        "exemptRound": [
+          {
+            "level": 1,
+            "round": "3",
+            "notes": "First Division clubs enter at the third round proper"
+          },
+          {
+            "level": 2,
+            "round": "3",
+            "notes": "Second Division clubs enter at the third round proper"
+          },
+          {
+            "level": 3,
+            "round": "1",
+            "notes": "the Third Division (North and South sections, later the Third Division) enters at the first round proper"
+          },
+          {
+            "level": 4,
+            "round": "1",
+            "notes": "the Fourth Division (from 1958-59) enters at the first round proper"
+          },
+          {
+            "who": "holder",
+            "round": "3",
+            "notes": "the holders are never drawn before the third round proper (verify for a non-League holder)"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Format",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11 (CupStructure): League clubs exempt by level, every other entrant in the qualifying rounds (at most four, fewer when the save's non-League clubs would not fill them; the real cup also had extra preliminary and preliminary rounds). The exemptions by division date from 1925-26; the block starts with the 1927-28 tie rules so 1888-1926 careers keep today's entry and draw (CupEntry). Seasons before have no block."
+      }
     ]
   },
   {
