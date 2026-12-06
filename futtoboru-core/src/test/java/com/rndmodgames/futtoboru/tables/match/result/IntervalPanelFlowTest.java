@@ -462,6 +462,113 @@ class IntervalPanelFlowTest extends BaseTest {
         }
     }
 
+    /** FIX-SUBORDER: 3 Sep 1966 under one substitute for any reason, the clock set for the match */
+    private void anyRuleDay() {
+        java.time.LocalDateTime day = java.time.LocalDateTime.of(1966, 9, 3, 15, 0);
+        world.game.setGameDate(day);
+        match.setMatchDateTime(day);
+    }
+
+    /**
+     * FIX-SUBORDER: one substitute allowed and him sent on for the hurt man: the tactical row is disabled and says why
+     * (no change, the secretary's or the trainer's); another call opens it again.
+     */
+    @Test
+    void theSubstituteForTheHurtManClosesTheTacticalRow() {
+        com.rndmodgames.futtoboru.engine.era.EraTestOverride.load(
+                com.rndmodgames.futtoboru.engine.era.EraTestOverride.withSubstitutes(1, "ANY"));
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                world();
+                anyRuleDay();
+                Stage stage = stage(size[0], size[1]);
+                try {
+                    Player back = onSheet(2);
+                    MatchResultScreenTable screen = playToIntervalWithHurtBack(stage);
+                    screen.advanceTicker(MinuteTicker.SECONDS);
+                    settle(stage);
+                    assertTrue(screen.atInterval());
+                    assertTrue(screen.tactical().open(), "a tactical change is open");
+                    screen.chooseHurtCall(HurtCall.SUBSTITUTE);
+                    settle(stage);
+                    Actor panel = screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME);
+                    String shown = text(panel);
+                    assertTrue(screen.tacticalBlocked(), shown);
+                    String line = LanguageModLoader.format("interval_sub_used_line", MatchVoices.surname(back));
+                    assertTrue(shown.contains(line), "the why line: " + shown);
+                    assertNotNull(screen.findActor(MatchResultScreenTable.TACTICAL_WHY_NAME));
+                    com.kotcrab.vis.ui.widget.VisSelectBox<?> off =
+                            screen.findActor(MatchResultScreenTable.TACTICAL_OFF_NAME);
+                    assertTrue(off.isDisabled(), "the tactical row is disabled");
+                    assertFalse(shown.contains("interval_sub_used"), "no raw key: " + shown);
+                    inside(stage, panel);
+                    off.setSelectedIndex(2);
+                    assertNull(screen.tacticalOrder(), "no order while the substitute goes on for the hurt man");
+
+                    // play short instead: the substitute is free again
+                    screen.chooseHurtCall(HurtCall.SHORT);
+                    settle(stage);
+                    assertFalse(screen.tacticalBlocked());
+                    assertFalse(off.isDisabled());
+                    assertNull(screen.findActor(MatchResultScreenTable.TACTICAL_WHY_NAME));
+                    assertFalse(text(panel).contains(line));
+
+                    // back to the substitute, then the word: he comes on, no tactical change and nothing dropped
+                    screen.chooseHurtCall(HurtCall.SUBSTITUTE);
+                    settle(stage);
+                    VisTextButton silent = screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT");
+                    silent.setChecked(true);
+                    settle(stage);
+                    assertTrue(home.getPlayedMatches().contains(match), "recorded");
+                    assertFalse(match.getSubstitutions().stream().anyMatch(s -> s.getClubId().equals(home.getId())
+                            && s.getReason() == com.rndmodgames.futtoboru.data.Substitution.Reason.TACTICAL),
+                            "no tactical change: " + match.getSubstitutions());
+                    assertTrue(match.getSubOrdersDropped().isEmpty(), "nothing ordered, nothing dropped");
+                } finally {
+                    stage.dispose();
+                    GameOptions.reset();
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.engine.era.EraTestOverride.clear();
+        }
+    }
+
+    /** FIX-SUBORDER: an order that reaches the engine with the one substitute used for the hurt man is reported */
+    @Test
+    void aTacticalOrderDroppedForTheHurtManIsReported() {
+        com.rndmodgames.futtoboru.engine.era.EraTestOverride.load(
+                com.rndmodgames.futtoboru.engine.era.EraTestOverride.withSubstitutes(1, "ANY"));
+        try {
+            anyRuleDay();
+            Player back = onSheet(2);
+            back.setCondition(70.0);
+            FuttoboruGameEngine engine = world.engine;
+            FuttoboruGameEngine.PlayerMatch pm = engine.startMatchResult();
+            match.getHomeInjuries().clear();
+            match.getHomeInjuries().add(new MatchInjury(back.getPerson().getId(), InjuryKind.PASSENGER, 20, null, 10));
+            match.getAwayInjuries().clear();
+            assertTrue(engine.playToInterval(pm));
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt at = engine.intervalTactical(0);
+            assertTrue(at.open());
+            Long offId = at.field().stream().filter(id -> !id.equals(back.getId())).findFirst().orElseThrow();
+            Long onId = at.bench().get(0);
+            engine.giveIntervalOrders(IntervalWord.SILENT, java.util.Map.of(back.getPerson().getId(),
+                    HurtCall.SUBSTITUTE),
+                    new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order(offId, onId));
+            assertTrue(home.getPlayedMatches().contains(match));
+            assertEquals(1, match.getSubOrdersDropped().size(), "the order was not carried out: "
+                    + match.getSubstitutions());
+            assertEquals(offId, match.getSubOrdersDropped().get(0).getOffId());
+            List<String> lines = com.rndmodgames.futtoboru.engine.report.SubstituteWords.reportLines(world.game,
+                    match, LanguageModLoader::getValue);
+            assertTrue(lines.stream().anyMatch(l -> l.startsWith(home.getName() + " meant to send")
+                    && l.contains("already gone on for the injured man")), lines.toString());
+        } finally {
+            com.rndmodgames.futtoboru.engine.era.EraTestOverride.clear();
+        }
+    }
+
     /** SUB-07: under the 1965-66 injury rule there is no tactical choice */
     @Test
     void noTacticalChoiceUnderTheInjuryRule() {
