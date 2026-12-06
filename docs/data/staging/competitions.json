@@ -4,6 +4,8 @@
     "name": "Football League Second Division",
     "longName": "The Football League, Second Division",
     "type": "LEAGUE",
+    "country": "england",
+    "family": "football-league",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
       "https://en.wikipedia.org/wiki/Football_League_Second_Division"

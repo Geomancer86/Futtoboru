@@ -11,7 +11,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -124,7 +124,7 @@ public final class MatchOfficials {
         Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
         Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
         boolean linesmen = match.getMatchDateTime() != null
-                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate());
+                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match));
         return recorded(new Crew(referee, homeUmpire, awayUmpire, linesmen), match.getOfficials());
     }
 
