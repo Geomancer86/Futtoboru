@@ -29,7 +29,8 @@ final class CompetitionsV2Checks {
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
             "pyramid_move", "competition_format", "competition_entry", "table_block", "stage_block", "qualification",
-            "qualification_edge", "entry_exempt", "tie_block"));
+            "qualification_edge", "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
+            "structure_opt_in"));
 
     private static final String[] POSITIVE = { "count", "perGroup", "pairs", "groupSize", "qualify", "seasons",
             "minSeasons", "chairs", "targetSize", "level", "lower", "upper", "groups", "perAssociation",
@@ -74,6 +75,7 @@ final class CompetitionsV2Checks {
                 "INVITATION", "NOMINEE", "PYRAMID", "STAGE"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
+        enums.put("structure_who", set("holder")); // C2-11
     }
 
     private static Set<String> set(String... values) {
@@ -225,6 +227,24 @@ final class CompetitionsV2Checks {
                     if (!has(v, k)) {
                         report.error(where, "a `groups` stage needs `" + k + "`");
                     }
+                }
+            }
+            break;
+        }
+        case "structure_stage": // C2-11
+        case "structure_exempt": {
+            String key = "structure_stage".equals(spec) ? "rounds" : "round";
+            JsonValue r = v.get(key);
+            if (r != null && r.isString() && !ROUNDS_RE.matcher(r.asString()).matches()) {
+                report.error(where + "." + key, "`" + r.asString() + "` is not a round or range (Q1.., 1.., QF, SF, F)");
+            }
+            if ("structure_exempt".equals(spec)) {
+                int named = 0;
+                for (String k : new String[] { "level", "league", "who" }) {
+                    named += has(v, k) ? 1 : 0;
+                }
+                if (named != 1) {
+                    report.error(where, "an `exemptRound` rule names exactly one of `level` / `league` / `who`");
                 }
             }
             break;

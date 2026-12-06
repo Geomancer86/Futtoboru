@@ -132,23 +132,11 @@ public final class CupEntry {
      */
     public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
             Collection<Match> lastMatches, int calendarRounds, CupFormat format) {
-        boolean national = NationalCups.ownCalendar(cup);
         int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
         int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
-        League league = national ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.ENGLAND_FL);
-        Set<Long> countries = national ? Set.of() : countries(game, last, league);
-        // SCO-CUP: a club whose country plays its own cup (a Scot) enters that cup only, never the FA Cup
-        Set<Long> ownCup = national ? Set.of() : NationalCups.countriesWithOwnCup(game);
-        List<Club> eligible = new ArrayList<>();
-        Set<Long> seen = new HashSet<>();
-        for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
-                    : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
-                eligible.add(c);
-            }
-        }
-        eligible.sort(Comparator.comparing(Club::getId));
+        League league = leagueOf(game, cup);
+        List<Club> eligible = eligibleClubs(game, cup, last);
         Set<Long> eligibleIds = new LinkedHashSet<>();
         for (Club c : eligible) {
             eligibleIds.add(c.getId());
@@ -177,6 +165,35 @@ public final class CupEntry {
         entrants.addAll(others);
         entrants.sort(Comparator.naturalOrder());
         return new Entry(entrants, exempt, rounds, rounds > 0 ? places : 0);
+    }
+
+    /** SCO-CUP: the league that tops up a cup's exempt clubs (the cup's own country's, else the top of England's) */
+    private static League leagueOf(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup) {
+        return NationalCups.ownCalendar(cup) ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.ENGLAND_FL);
+    }
+
+    /**
+     * C2-11: the clubs that may enter the next edition, by id: every club with an XI and a ground, a cup on its own
+     * country's calendar its members only, any other cup the countries of its last edition and of the top league
+     * (a club whose country plays its own cup never enters it).
+     */
+    public static List<Club> eligibleClubs(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup,
+            CompetitionEdition last) {
+        boolean national = NationalCups.ownCalendar(cup);
+        League league = leagueOf(game, cup);
+        Set<Long> countries = national ? Set.of() : countries(game, last, league);
+        // SCO-CUP: a club whose country plays its own cup (a Scot) enters that cup only, never the FA Cup
+        Set<Long> ownCup = national ? Set.of() : NationalCups.countriesWithOwnCup(game);
+        List<Club> eligible = new ArrayList<>();
+        Set<Long> seen = new HashSet<>();
+        for (Club c : game.getAllClubs()) {
+            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
+                    : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
+                eligible.add(c);
+            }
+        }
+        eligible.sort(Comparator.comparing(Club::getId));
+        return eligible;
     }
 
     /**

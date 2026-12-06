@@ -242,3 +242,32 @@ def test_malformed_tie_blocks_are_rejected(pack):
     assert "`awayGoalsFrom` without `AWAY_GOALS`" in out
     assert "ties[3].tie" in out and "PENALTY" in out
     assert "ties[4]" not in out
+
+
+def test_shipped_fa_cup_structure_keeps_1888_1926_on_the_legacy_path():
+    """C2-11: the FA Cup `structure` block (League clubs exempt by level) starts after 1926-27."""
+    comps = {c["id"]: c for c in json.loads((ROOT / "core" / "competitions.json").read_text(encoding="utf-8"))}
+    blocks = comps["fa-cup"]["structure"]
+    assert blocks and min(validate.season_start(b["from"]) for b in blocks) > 1926
+    rounds = {e.get("level"): e["round"] for e in blocks[0]["exemptRound"] if "level" in e}
+    assert rounds[1] == "3" and rounds[2] == "3" and rounds[3] == "1"
+
+
+def test_malformed_structure_blocks_are_rejected(pack):
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["structure"] = [{"from": "1965-66", "stages": [{"rounds": "Q1-Q4", "draw": "lucky"}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "Third", "level": 1}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "3", "level": 1, "who": "holder"}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "3"}]},
+                        {"from": "1965-66", "optIn": {"levels": [1], "decline": 5, "colour": "red"}},
+                        {"from": "1965-66", "qualifyingRounds": 4, "stages": [{"rounds": "1-F", "draw": "regional"}],
+                         "exemptRound": [{"level": 1, "round": "3"}, {"who": "holder", "round": "3"}],
+                         "optIn": {"levels": [1], "decline": 5}, "confidence": "placeholder"}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "structure[0].stages[0].draw" in out and "lucky" in out
+    assert "`Third` is not a round" in out
+    assert "structure[2].exemptRound[0]: an `exemptRound` rule names exactly one" in out
+    assert "structure[3].exemptRound[0]: an `exemptRound` rule names exactly one" in out
+    assert "structure[4].optIn" in out and "colour" in out
+    assert "structure[5]" not in out
