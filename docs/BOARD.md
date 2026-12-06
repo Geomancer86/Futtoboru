@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-SCOTPIN (D31): ScotlandStartEnglandUnchangedTest digest stale on develop (60e438c1/125 vs pinned d9a7ef70/126) | WORKSTATION | `ws/FIX-SCOTPIN` | 2026-12-06 |
 | SUB-07 (D73, SUBSTITUTES): tactical substitutes from 1966-67 | WORKSTATION | `ws/SUB-07` | 2026-12-06 |
 | C2-08 (D73, COMPETITIONS_V2): test matches + playoff links | WORKSTATION | `ws/C2-08` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
 | FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
-| TRF-13 (D73, TRANSFERS_ABROAD): Argentina professional era | WORKSTATION | `ws/TRF-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
