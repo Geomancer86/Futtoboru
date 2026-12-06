@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1966-67,1,deportivo-toluca,30,17,7,6,48,24,41,champion (printed),SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,2,club-america-mexico-city,30,14,11,5,46,29,39,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,3,cd-guadalajara,30,13,9,8,36,28,35,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,4,necaxa-mexico-city,30,11,12,7,48,36,34,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,5,club-leon,30,14,6,10,43,38,34,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,6,nuevo-leon-mexico,30,11,10,9,36,30,32,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,7,atlas-guadalajara,30,9,13,8,41,37,31,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,8,monterrey-mexico-1956,30,10,10,10,35,34,30,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,9,deportivo-irapuato,30,10,10,10,28,35,30,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,10,cruz-azul,30,10,9,11,45,42,29,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,11,cd-oro-guadalajara,30,9,9,12,38,44,27,"the page summary printed 13 losses, which does not fit 30 played and 27 points; staged 12 (equals the rows)",SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,12,atlante-mexico-city,30,11,4,15,34,36,26,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,13,pumas-unam,30,7,12,11,45,53,26,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,14,cd-veracruz,30,7,10,13,45,55,24,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,15,atletico-morelia,30,8,8,14,32,51,24,,SRC:https://www.rsssf.org/tablesm/mex67.html
+1966-67,16,ciudad-madero-mexico,30,5,8,17,33,61,18,relegated (printed),SRC:https://www.rsssf.org/tablesm/mex67.html

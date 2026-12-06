@@ -1,0 +1,6 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1966-01-09,guarani-asuncion,olimpia-asuncion,2,1,,"SRC:https://www.rsssf.org/tablesp/para65.html;championship playoff, first leg; printed date [Jan 9, 1966]; at LPF"
+1966-01-16,olimpia-asuncion,guarani-asuncion,4,1,,"SRC:https://www.rsssf.org/tablesp/para65.html;championship playoff, second leg; printed date [Jan 16, 1966]; at LPF"
+1966-01-23,olimpia-asuncion,guarani-asuncion,2,1,,"SRC:https://www.rsssf.org/tablesp/para65.html;championship playoff, deciding match; printed date [Jan 23, 1966]; at LPF"
+1965-12-23,san-lorenzo-paraguay,presidente-hayes-asuncion,5,1,,"SRC:https://www.rsssf.org/tablesp/para65.html;relegation playoff, first leg; printed date [Dec 23]; year not printed (derived from the season); at Olimpia"
+1965-12-30,san-lorenzo-paraguay,presidente-hayes-asuncion,2,1,,"SRC:https://www.rsssf.org/tablesp/para65.html;relegation playoff, second leg; printed date [Dec 30]; year not printed (derived from the season); at Olimpia"

@@ -1,0 +1,41 @@
+{
+  "id": "1966-67",
+  "name": "1966-67 Season",
+  "description": "Staged pack for the 1966-67 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1966-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex67.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1966-67",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1966-67 Liga Mayor",
+      "participants": [
+        "deportivo-toluca",
+        "club-america-mexico-city",
+        "cd-guadalajara",
+        "necaxa-mexico-city",
+        "club-leon",
+        "nuevo-leon-mexico",
+        "atlas-guadalajara",
+        "monterrey-mexico-1956",
+        "deportivo-irapuato",
+        "cruz-azul",
+        "cd-oro-guadalajara",
+        "atlante-mexico-city",
+        "pumas-unam",
+        "cd-veracruz",
+        "atletico-morelia",
+        "ciudad-madero-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex67.html"
+      ],
+      "notes": "R-897: Liga Mayor 1966-67: 16 clubs (Nuevo Leon new, Zacatepec relegated in 1965-66), 30 rounds, 240 matches staged (21 Jul 1966 to 19 Feb 1967); match dates blank except the four matches dated by their own printed line (Veracruz v Toluca postponed, played 31 Aug; Ciudad Madero v Atlante suspended by tropical storm Ines on 15 Oct, played 16 Oct; Necaxa v Veracruz and Atlas v UNAM postponed by rain on 12 Jan, played 14 and 17 Jan). Toluca champions, Ciudad Madero relegated, Pachuca promoted (printed, not a participant). Table equals the rows for every club."
+    }
+  ]
+}
