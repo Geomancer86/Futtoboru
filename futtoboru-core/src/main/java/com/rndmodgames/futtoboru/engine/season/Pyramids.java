@@ -22,7 +22,8 @@ public final class Pyramids {
 
     /** One pyramid's divisions by level, and its feeders. */
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
-            List<PyramidSeason.Link> links) {
+            List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
+            List<PyramidSeason.Lapse> lapses) {
     }
 
     private static GameData cachedFor;
@@ -57,13 +58,18 @@ public final class Pyramids {
                 continue;
             }
             Map<String, Integer> levels = new HashMap<>();
+            Map<String, PyramidSeason.Formation> formations = new HashMap<>();
             List<String> tops = new ArrayList<>();
             JsonValue list = r.raw("levels");
             for (JsonValue lv = list != null ? list.child : null; lv != null; lv = lv.next) {
                 int level = lv.getInt("level", 0);
+                PyramidSeason.Formation formedBy = PyramidSeason.Formation.parse(lv.get("formedBy")); // C2-09
                 JsonValue divisions = lv.get("divisions");
                 for (JsonValue d = divisions != null ? divisions.child : null; d != null; d = d.next) {
                     String id = d.asString();
+                    if (id != null && formedBy != null && !formations.containsKey(id)) {
+                        formations.put(id, formedBy);
+                    }
                     if (id != null && !levels.containsKey(id)) {
                         levels.put(id, level);
                         if (level == 1) {
@@ -72,6 +78,11 @@ public final class Pyramids {
                     }
                 }
             }
+            List<PyramidSeason.Lapse> lapses = new ArrayList<>();
+            JsonValue lp = r.raw("lapses");
+            for (JsonValue x = lp != null ? lp.child : null; x != null; x = x.next) {
+                lapses.add(PyramidSeason.Lapse.parse(x)); // C2-09
+            }
             List<String> feeders = r.strs("feeders");
             List<PyramidSeason.Link> links = new ArrayList<>();
             JsonValue ls = r.raw("links");
@@ -79,9 +90,38 @@ public final class Pyramids {
                 links.add(PyramidSeason.Link.parse(ln)); // C2-07
             }
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
-                    List.copyOf(links)));
+                    List.copyOf(links), formations, List.copyOf(lapses)));
         }
         return out;
+    }
+
+    /** C2-09: the {@code formedBy} of the level record that lists this division, or null */
+    public static PyramidSeason.Formation formation(String divisionId) {
+        if (divisionId == null) {
+            return null;
+        }
+        for (Pyramid p : all().values()) {
+            PyramidSeason.Formation f = p.formations().get(divisionId);
+            if (f != null) {
+                return f;
+            }
+        }
+        return null;
+    }
+
+    /** C2-09: the {@code lapses} entry of any pyramid for this league in the season starting in {@code year}, or null */
+    public static PyramidSeason.Lapse lapse(String leagueId, int year) {
+        if (leagueId == null) {
+            return null;
+        }
+        for (Pyramid p : all().values()) {
+            for (PyramidSeason.Lapse l : p.lapses()) {
+                if (leagueId.equals(l.division()) && l.holdsIn(year)) {
+                    return l;
+                }
+            }
+        }
+        return null;
     }
 
     /** @return the id of the pyramid that lists this division (a competition data id), or null */

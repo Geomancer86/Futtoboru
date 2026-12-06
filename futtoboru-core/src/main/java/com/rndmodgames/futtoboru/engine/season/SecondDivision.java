@@ -46,6 +46,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  * letter ("absorbed by the League's Second Division"), its leftovers play friendlies and the cup and may apply next
  * spring; else it goes on as the third level and holds its own meeting (ALL-01c). The same path for every club, the
  * player's and the AI's (D31): the player's club elected to the Second plays there and gets the letters.
+ * <p>
+ * C2-09 (D73): an adapter over {@link PyramidSeason}'s vote kinds read from {@code pyramids.json}: the level record's
+ * {@code formedBy: vote} (its minimum), the level-2 exit's {@code election} (ballot two's winners, then
+ * {@code fillFrom: reElection}) and the pyramid's {@code lapses} entry for the Alliance; the rule file's values are the
+ * fallback.
  */
 public final class SecondDivision {
 
@@ -81,13 +86,27 @@ public final class SecondDivision {
     }
 
     static int minimumClubs() {
-        Integer n = RuleFile.integer(RuleFile.of(DATA_ID), "minimumClubs");
-        return n != null ? n : MIN_CLUBS;
+        // C2-09: the level record's `formedBy: vote` minimum wins; else the rule file's; else 8
+        return PyramidSeason.minimumClubs(Pyramids.formation(DATA_ID),
+                RuleFile.integer(RuleFile.of(DATA_ID), "minimumClubs"), MIN_CLUBS);
     }
 
     static int allianceMinimumClubs() {
-        Integer n = RuleFile.integer(RuleFile.of(DATA_ID), "allianceMinimumClubs");
-        return n != null ? n : ALLIANCE_MIN_CLUBS;
+        return allianceMinimumClubs(Integer.MAX_VALUE);
+    }
+
+    /** C2-09: the pyramid's `lapses` entry for the Alliance in this season wins; else the rule file's; else 6. */
+    static int allianceMinimumClubs(int year) {
+        return PyramidSeason.lapseMinimum(Pyramids.lapse(FoundingRule.ALLIANCE, year),
+                RuleFile.integer(RuleFile.of(DATA_ID), "allianceMinimumClubs"), ALLIANCE_MIN_CLUBS);
+    }
+
+    /** C2-09: the {@code election} that fills the Second Division's chairs in the season starting in year, or null. */
+    static PyramidSeason.Mechanism election(int year) {
+        String pyramid = Leagues.pyramidOfDivision(DATA_ID);
+        Integer level = Pyramids.levelOf(pyramid, DATA_ID);
+        PyramidSeason.Link link = level != null ? PyramidSeason.exitLink(pyramid, level, year, "election") : null;
+        return link != null ? link.exit("election") : null;
     }
 
     private static String name() {
@@ -115,15 +134,11 @@ public final class SecondDivision {
      * ballot took (table order, worst last), up to the chairs; only clubs of the game that are not in the League now.
      */
     static List<Long> members(SaveGame game, League fl, CompetitionEdition season) {
-        List<Long> out = new ArrayList<>();
         ReElection vote = season != null ? season.getReElection() : null;
         if (vote == null || !vote.hasSecondBallot()) {
-            return out;
+            return new ArrayList<>();
         }
         int chairs = vote.getSecondPlaces() != null ? vote.getSecondPlaces() : 0;
-        for (Long id : vote.getSecondElectedIds()) {
-            addMember(game, fl, out, id);
-        }
         List<Long> failed = new ArrayList<>();
         for (LeagueStandingRow row : season.getFinalStandings()) { // table order when the table is kept
             if (row != null && vote.getRetiringIds().contains(row.getClubId())) {
@@ -135,22 +150,13 @@ public final class SecondDivision {
                 failed.add(id);
             }
         }
-        for (Long id : failed) {
-            if (out.size() >= chairs) {
-                break;
-            }
-            if (!vote.getElectedIds().contains(id)) {
-                addMember(game, fl, out, id);
-            }
-        }
-        return out;
-    }
-
-    private static void addMember(SaveGame game, League fl, List<Long> out, Long id) {
-        Club c = id != null ? game.getClubById(id) : null;
-        if (c != null && !out.contains(id) && !Leagues.lists(fl, c)) {
-            out.add(id);
-        }
+        failed.removeIf(id -> vote.getElectedIds().contains(id)); // ballot one kept them in the First
+        int year = season.getStartDate() != null ? season.getStartDate().getYear() + 1 : Integer.MAX_VALUE;
+        // C2-09: the pyramid's `election` (ballot two's winners, then fillFrom reElection), the generic step
+        return PyramidSeason.electionMembers(election(year), vote.getSecondElectedIds(), failed, chairs, id -> {
+            Club c = game.getClubById(id);
+            return c != null && !Leagues.lists(fl, c);
+        });
     }
 
     /**
@@ -170,7 +176,7 @@ public final class SecondDivision {
         MessageManager messages = app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
         List<Long> members = members(game, fl, season);
         int year = now.getYear();
-        if (members.size() < minimumClubs()) {
+        if (!PyramidSeason.forms(members.size(), minimumClubs())) { // C2-09: formedBy vote
             Log.info(Log.ENGINE_AUTHORITY, "SecondDivision", "Only " + members.size() + " clubs: no Second Division in "
                     + Season.label(year));
             if (messages != null) {
@@ -248,7 +254,7 @@ public final class SecondDivision {
      */
     static boolean afterTheMeeting(SaveGame game, League alliance, League second, int year) {
         int left = alliance.getLeagueClubs() != null ? alliance.getLeagueClubs().size() : 0;
-        if (left >= allianceMinimumClubs()) {
+        if (!PyramidSeason.lapses(left, allianceMinimumClubs(year))) { // C2-09: the pyramid's `lapses`
             alliance.setLevel(Leagues.levelOf(game, second) + 1);
             Log.info(Log.ENGINE_AUTHORITY, "SecondDivision", alliance.getName() + " goes on with " + left
                     + " clubs at level " + alliance.getLevel());
@@ -296,7 +302,8 @@ public final class SecondDivision {
         boolean ownWasIn = own != null && own.getCurrentLeague() == null && Leagues.of(game, own) == null
                 && wasMember(alliance, own);
         StringBuilder text = new StringBuilder(LanguageModLoader.format("second_division_alliance_absorbed_text",
-                alliance.getName(), allianceMinimumClubs()));
+                alliance.getName(), allianceMinimumClubs(alliance.getLapsedYear() != null ? alliance.getLapsedYear()
+                        : Integer.MAX_VALUE)));
         if (ownWasIn) {
             text.append("\n\n").append(LanguageModLoader.format("second_division_alliance_absorbed_own", own.getName()));
         }

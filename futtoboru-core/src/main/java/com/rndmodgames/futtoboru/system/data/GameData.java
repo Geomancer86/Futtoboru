@@ -384,10 +384,16 @@ public class GameData {
         spec("ladder_label", "of", "str!", "label", "str!", "native", "str", "from", "date", "notes", "str");
         // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
-                "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs", "sources", "strs!",
+                "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs",
+                "lapses", "list:division_lapse", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
-                "divisions", "refs:competition!", "notes", "str");
+                "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");
+        // C2-09: a division's formation (`vote`: the body's election fills it) and a league's lapse below a club count
+        spec("division_formation", "kind", "enum:formed_by!", "minimumClubs", "int", "replaces", "str",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("division_lapse", "division", "str!", "minimumClubs", "int!", "from", "seasonkey", "until", "seasonkey",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("pyramid_link", "from", "seasonkey!", "until", "seasonkey", "upper", "int", "lower", "int!",
                 "up", "list:pyramid_move", "down", "list:pyramid_move", "exit", "list:pyramid_move", "eraKey", "str",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");

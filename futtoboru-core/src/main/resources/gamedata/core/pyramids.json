@@ -19,7 +19,13 @@
         "divisions": [
           "football-league-second"
         ],
-        "notes": "Formed by the 1892 annual meeting's second ballot (SecondDivision, F6: minimum 8 clubs, else it waits a year; an Alliance left with fewer than 6 lapses into it; rules/football-league-second.json). C2-09 turns this into `formedBy: vote`."
+        "formedBy": {
+          "kind": "vote",
+          "minimumClubs": 8,
+          "confidence": "placeholder",
+          "notes": "C2-09: the 1892 annual meeting's second ballot fills its chairs (the level-2 exit link's `election`); with fewer than 8 members it waits a year with a letter (LEAGUE_1892 §3.3, D30)."
+        },
+        "notes": "Formed by the 1892 annual meeting's second ballot (SecondDivision, F6; an Alliance left with fewer than 6 lapses into it: the pyramid's `lapses`)."
       },
       {
         "from": "1920-21",
@@ -157,6 +163,17 @@
             "confidence": "placeholder"
           },
           {
+            "kind": "election",
+            "body": "football-league",
+            "chairs": 12,
+            "fillFrom": [
+              "reElection"
+            ],
+            "eraKey": "league.secondDivisionClubs",
+            "confidence": "placeholder",
+            "notes": "C2-09: the annual meeting's second ballot elects the Second Division's members; chairs still empty go to the First Division's retiring clubs no ballot took, in table order (LEAGUE_1892 §5: never out without a vote). Chairs: the era's league.secondDivisionClubs, else 12."
+          },
+          {
             "kind": "expand",
             "targetSize": 12,
             "fillFrom": [
@@ -221,6 +238,15 @@
     "feeders": [
       "football-alliance",
       "southern-league"
+    ],
+    "lapses": [
+      {
+        "division": "football-alliance",
+        "minimumClubs": 6,
+        "from": "1892-93",
+        "confidence": "placeholder",
+        "notes": "C2-09 (F6, LEAGUE_1892 §3.5): an Alliance left with fewer than 6 clubs after the meeting that forms the Second Division lapses, absorbed by it (D30); else it goes on as the third level."
+      }
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
