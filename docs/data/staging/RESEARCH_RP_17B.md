@@ -13,3 +13,8 @@ Source for every row: the club's English Wikipedia "List of <Club> managers" pag
 ## Suspicious as printed (not corrected)
 - Bradford Park Avenue lists Jack Rowley 1964-1967 (the page notes its list is incomplete).
 - Notts County: table says Coleman 1965-1965 while the page's sidebar says 1965-66.
+
+## Fold (RP-17b, 2026-12-06)
+- `incoming/RP-17b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/managers_RP-17b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
