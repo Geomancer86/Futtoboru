@@ -75,6 +75,8 @@ public final class Signings {
     public static final String VOTED_DOWN = "voted_down";
     /** RULE-WAGE: a wage above the League's maximum wage; nothing sent */
     public static final String OVER_CAP = "over_cap";
+    /** TRF-08: more on signing than the club's market allows; nothing sent */
+    public static final String SIGNING_ON_OVER_CAP = "signing_on_over_cap";
 
     // refusal reasons (bundle keys signing_reason_<id>)
     public static final String REASON_WAGE = "wage";
@@ -85,6 +87,8 @@ public final class Signings {
     public static final String REASON_WANTS_WAGE = "wants_wage";
     public static final String REASON_SFA_BAN = "sfa_ban";
     public static final String REASON_ENGAGED = "engaged";
+    /** TRF-08: less money on signing than he expects ({@link Offer#getSigningOnWantedPence()} names it) */
+    public static final String REASON_SIGNING_ON = "signing_on";
 
     /** Jobs a club can find a man (bundle keys signing_job_<id>) and their weekly wage in pence (placeholders). */
     public static final List<String> JOBS = List.of("mill", "works", "pub", "shop");
@@ -227,6 +231,14 @@ public final class Signings {
             o.setJob(last.getJob());
             o.setJobPence(last.getJobPence());
             o.setSigningOnPence(last.getSigningOnPence());
+        } else if (last != null && REASON_SIGNING_ON.equals(last.getReason()) && last.getSigningOnWantedPence() != null) {
+            // TRF-08: refused for the money on signing: the same terms with the sum he named
+            o.setKind(last.getKind());
+            o.setWeeklyPence(last.getWeeklyPence());
+            o.setSummerPence(last.getSummerPence());
+            o.setJob(last.getJob());
+            o.setJobPence(last.getJobPence());
+            o.setSigningOnPence(TransferTerms.clamp(club, now.toLocalDate(), last.getSigningOnWantedPence()));
         }
         return o;
     }
@@ -255,6 +267,12 @@ public final class Signings {
 
     public static void stepSigningOn(Offer o, int shillings) {
         o.setSigningOnPence(Math.max(0, o.getSigningOnPence() + shillings * 12));
+    }
+
+    /** TRF-08: the same, never past the limit binding the club on {@code day} (none: as above). */
+    public static void stepSigningOn(Offer o, int shillings, Club club, LocalDate day) {
+        stepSigningOn(o, shillings);
+        o.setSigningOnPence(TransferTerms.clamp(club, day, o.getSigningOnPence()));
     }
 
     public static void toggleSummer(Offer o) {
@@ -347,6 +365,9 @@ public final class Signings {
         }
         if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
             return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
+        }
+        if (offer.isPaid() && TransferTerms.overCap(club, day, offer.getSigningOnPence())) {
+            return SIGNING_ON_OVER_CAP; // TRF-08: the signing-on limit, before any vote; nothing is stored
         }
         Offer last = lastOffer(game, club.getId(), p.getId());
         offer.setClub(club.getId());
@@ -445,7 +466,10 @@ public final class Signings {
     }
 
     /** His answer to an offer (status, reason, the wage he asks). */
-    public record Answer(String status, String reason, Integer askedPence) {
+    public record Answer(String status, String reason, Integer askedPence, Integer signingOnWantedPence) {
+        public Answer(String status, String reason, Integer askedPence) {
+            this(status, reason, askedPence, null);
+        }
     }
 
     /**
@@ -499,6 +523,12 @@ public final class Signings {
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
         double r = worth / wanted * talks;
         if (r >= 1 - 0.1 * u) {
+            // TRF-08: terms that suit him otherwise, but less on signing than he expects: he says so (no term before
+            // the club's market names a signing-on limit: nothing changes)
+            int signOn = TransferTerms.expectedPence(club, p, day, want, root);
+            if (signOn > 0 && o.getSigningOnPence() < signOn) {
+                return new Answer(Offer.REFUSED, REASON_SIGNING_ON, null, signOn);
+            }
             return new Answer(Offer.ACCEPTED, null, null);
         }
         if (r >= ASK_FLOOR && o.getRound() <= w.patience()) {
@@ -560,6 +590,7 @@ public final class Signings {
             o.setStatus(a.status());
             o.setReason(a.reason());
             o.setAskedPence(a.askedPence());
+            o.setSigningOnWantedPence(a.signingOnWantedPence());
             Registration reg = null;
             if (Offer.ACCEPTED.equals(a.status())) {
                 reg = sign(game, club, o, p, now, root);
@@ -756,6 +787,12 @@ public final class Signings {
                     int j = rng.nextInt(JOBS.size());
                     o.setJob(JOBS.get(j));
                     o.setJobPence(JOB_PENCE[j]);
+                }
+                // TRF-08 (D31): the money on signing he expects, within the limit, when the club has it in hand
+                int signOn = TransferTerms.expectedPence(club, best, day, s, root);
+                if (signOn > 0 && com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
+                        .subtract(Shortlists.pounds(signOn)).compareTo(needed(club, Shortlists.pounds(s * 12))) >= 0) {
+                    o.setSigningOnPence(signOn);
                 }
             } else {
                 o.setExpensesPence(pence(band.getAmateurExpenses()));
@@ -980,8 +1017,7 @@ public final class Signings {
         } else if (Offer.ASKED.equals(o.getStatus())) {
             body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getAskedPence()), terms(o));
         } else {
-            body = LanguageModLoader.format("signing_answer_refused_body", name,
-                    LanguageModLoader.getValue(reasonKey(o.getReason())));
+            body = LanguageModLoader.format("signing_answer_refused_body", name, reasonText(o));
         }
         post(game, club, now, MSG_OFFER, title, body);
     }
@@ -1021,8 +1057,7 @@ public final class Signings {
             case Offer.WITHDRAWN:
                 return LanguageModLoader.getValue("offer_withdraw_status");
             case Offer.REFUSED:
-                return LanguageModLoader.format("signing_status_refused",
-                        LanguageModLoader.getValue(reasonKey(o.getReason())));
+                return LanguageModLoader.format("signing_status_refused", reasonText(o));
             default:
                 return LanguageModLoader.getValue("signing_status_accepted");
         }
@@ -1032,6 +1067,14 @@ public final class Signings {
     static final String REASON_KEY = "signing_reason_";
     static final String JOB_KEY = "signing_job_";
     static final String RESULT_KEY = "signing_result_";
+
+    /** The refusal's reason line; TRF-08: a refusal for the money on signing names the sum ("he wants £10 to sign"). */
+    public static String reasonText(Offer o) {
+        if (REASON_SIGNING_ON.equals(o.getReason()) && o.getSigningOnWantedPence() != null) {
+            return LanguageModLoader.format("trf08_reason_signing_on_sum", money(o.getSigningOnWantedPence()));
+        }
+        return LanguageModLoader.getValue(reasonKey(o.getReason()));
+    }
 
     public static String reasonKey(String reason) {
         return REASON_KEY + (reason != null ? reason : REASON_ENGAGED); // WHY-AUDIT: never a missing key

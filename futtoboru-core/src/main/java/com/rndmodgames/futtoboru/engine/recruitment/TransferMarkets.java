@@ -33,6 +33,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <p>
  * TRF-04: {@code contractYears} is the longest engagement a club may sign (absent = 1, the one-season engagement of
  * every row before the multi-season era).
+ * <p>
+ * TRF-08: {@code signingOnMax} (pounds; absent = offers carry no signing-on term, 0 = no limit) and
+ * {@code playerShare} (0-1, absent = 0: the man's share of a transfer fee), read by {@link TransferTerms}.
  */
 public final class TransferMarkets {
 
@@ -45,11 +48,21 @@ public final class TransferMarkets {
     public record Market(String id, String country, LocalDate from, String system, String amateur,
             String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
-            List<String> foreignCounts, String confidence, int contractYears) {
+            List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
             return Math.max(1, contractYears);
+        }
+
+        /** @return TRF-08: true when an offer under this row carries a signing-on term (the row names a limit) */
+        public boolean signingOnTerm() {
+            return signingOnMax != null;
+        }
+
+        /** @return TRF-08: the most a club may pay a man to sign, in pence; 0 = no limit (or no term) */
+        public int signingOnCapPence() {
+            return signingOnMax == null || signingOnMax <= 0 ? 0 : (int) Math.round(signingOnMax * 240);
         }
 
         /** @return true when the system lets a club hold a man (not FREE, not strictly amateur) */
@@ -162,7 +175,8 @@ public final class TransferMarkets {
                 num(f, "feeSpan"), str(f, "deadline"),
                 str(f, "foreignImport") != null ? str(f, "foreignImport") : "OPEN", integer(f, "foreignYears"),
                 integer(f, "foreignQuota"), strs(f, "foreignCounts"), str(f, "confidence"),
-                integer(f, "contractYears") != null ? integer(f, "contractYears") : 1);
+                integer(f, "contractYears") != null ? integer(f, "contractYears") : 1,
+                f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"));
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

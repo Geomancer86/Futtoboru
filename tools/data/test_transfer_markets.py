@@ -50,6 +50,11 @@ def test_shipped_file_is_listed_and_clean():
     assert (england["feeWeeks"], england["feeSpan"]) == (20, 0.5)
     assert rows["market-argentina-1888"]["amateur"] == "STRICT"
     assert rows["market-argentina-1931"]["system"] == "PASE"
+    # TRF-08: no signing-on term before the 1901 cap; £10 to 1961, then no limit; the man's share from 1963
+    assert "signingOnMax" not in england and "playerShare" not in england
+    assert rows["market-england-1901"]["signingOnMax"] == 10
+    assert rows["market-england-1961"]["signingOnMax"] == 0
+    assert rows["market-england-1963"]["playerShare"] == 0.05
 
 
 def test_malformed_rows_are_rejected():
@@ -73,7 +78,7 @@ def test_malformed_rows_are_rejected():
     cases.append((bad, "needs the competition"))
 
     bad = copy.deepcopy(rows)
-    del bad[1]["foreignYears"]
+    del by_id(bad)["market-england-1931"]["foreignYears"]
     cases.append((bad, "is given with RESIDENCY"))
 
     bad = copy.deepcopy(rows)
@@ -95,6 +100,14 @@ def test_malformed_rows_are_rejected():
     bad = copy.deepcopy(rows)
     by_id(bad)["market-england-1963"]["contractYears"] = 9  # TRF-04: 1 to 5 seasons
     cases.append((bad, "must be from 1 to 5"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-england-1901"]["signingOnMax"] = -1  # TRF-08
+    cases.append((bad, "must not be negative"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-england-1963"]["playerShare"] = 1.5  # TRF-08: a share, 0-1
+    cases.append((bad, "must be from 0 to 1"))
 
     bad = copy.deepcopy(rows)
     bad[0]["foreignImport"] = "SOMETIMES"

@@ -671,6 +671,9 @@ SPECS = {
                         "foreignImport": ("enum:foreign_import", True), "foreignYears": ("int", False),
                         "foreignQuota": ("int", False), "contractYears": ("int", False),
                         "foreignCounts": ("enums:foreign_count", False),
+                        # TRF-08: the signing-on limit in pounds (absent = no such term, 0 = no limit) and the
+                        # man's share of a transfer fee (0-1)
+                        "signingOnMax": ("num", False), "playerShare": ("num", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -2015,6 +2018,10 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         years = r.get("contractYears")  # TRF-04: the longest engagement a club may sign, in seasons
         if isinstance(years, int) and not 1 <= years <= 5:
             rep.error(f"{w}.contractYears", "must be from 1 to 5")
+        if is_num(r.get("signingOnMax")) and r["signingOnMax"] < 0:  # TRF-08
+            rep.error(f"{w}.signingOnMax", "must not be negative")
+        if is_num(r.get("playerShare")) and not 0 <= r["playerShare"] <= 1:
+            rep.error(f"{w}.playerShare", "must be from 0 to 1")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
