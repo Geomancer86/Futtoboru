@@ -10,7 +10,33 @@
     "mexico",
     "england",
     "wales",
-    "scotland"
+    "scotland",
+    "norway",
+    "germany",
+    "turkey",
+    "hungary",
+    "ireland",
+    "switzerland",
+    "albania",
+    "bulgaria",
+    "serbia",
+    "cyprus",
+    "czech-republic",
+    "malta",
+    "romania",
+    "poland",
+    "austria",
+    "italy",
+    "monaco",
+    "greece",
+    "finland",
+    "luxembourg",
+    "denmark",
+    "netherlands",
+    "spain",
+    "portugal",
+    "belgium",
+    "sweden"
   ],
   "editions": [
     {
@@ -225,6 +251,47 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+      ]
+    },
+    {
+      "id": "european-cup-1963-64",
+      "competition": "european-cup",
+      "name": "1963-64 European Cup",
+      "participants": [
+        "lyn-fotball",
+        "borussia-dortmund",
+        "galatasaray-sk",
+        "ferencvarosi-tc",
+        "dundalk-gnr",
+        "fc-zuerich",
+        "fk-partizani-tirana",
+        "spartak-plovdiv-1963",
+        "partizan-belgrade",
+        "anorthosis-famagusta",
+        "dukla-prague",
+        "valletta-fc",
+        "dinamo-bucuresti",
+        "carl-zeiss-jena",
+        "gornik-zabrze",
+        "fk-austria-wien",
+        "everton",
+        "internazionale-milano",
+        "as-monaco-fc",
+        "aek-athens",
+        "fc-haka",
+        "jeunesse-esch",
+        "esbjerg-fb",
+        "psv-eindhoven",
+        "rangers",
+        "madrid-fc",
+        "distillery",
+        "sport-lisboa-e-benfica",
+        "standard-liege",
+        "ifk-norrkoping",
+        "ac-milan"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
       ]
     }
   ]
