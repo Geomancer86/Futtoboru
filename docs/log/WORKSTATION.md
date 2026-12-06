@@ -1647,3 +1647,5 @@
 - 2026-12-05 · NOTE · Jenkins: DEV #472-476 green (5 in a row), Windows Soak #179 green after #174-178 red · CLAIM · DEPTH-PRESS
 - 2026-12-05 · DONE · DEPTH-TICKETS · merged f67c196c (bands + perks, weekly summer sale, charity holders + expected gate, AI; new 2s step moves a 3s club's poor-season proposal to 2s; follow-ups: stand split, derbies from fixtures, league sales column, stop/late discount, club-screen headless test) · CLAIM · DEPTH-INDIV
 - 2026-12-05 · DONE · ARG-PLAY-1 · merged 532db2da (design note + calendar-year contracts; 1893 start already offered by PACK-AR93) · next: ARG-PLAY-2 (~18 engine season windows on the English year), ARG-PLAY-3 (AAFL body + amateur rules), ARG-PLAY-4 (pesos or £: producer), ARG-PLAY-5 (New Game card + es_la text), ARG-PLAY-6 (manifest/gates to L2) · CLAIM · ARG-PLAY-2
+
+- 2026-12-05 · CLAIM · ES-LEVERS, ELECT-92 (producer go), S1 Toshiba soaks, Season 4 release notes (PM docs); 1891-92 gaps sent to research PM
