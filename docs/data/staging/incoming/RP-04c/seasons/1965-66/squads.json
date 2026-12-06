@@ -113,5 +113,37 @@
    "bob-appleby-1940"
   ],
   "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "cardiff-city",
+  "players": [
+   "colin-baker-1934",
+   "graham-coldrick-1945",
+   "greg-farrell-1944",
+   "alan-harrington-1933",
+   "dilwyn-john-1944",
+   "peter-king-1943",
+   "bernie-lewis-1945",
+   "don-murray-1946",
+   "john-toshack-1949"
+  ],
+  "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "plymouth-argyle",
+  "players": [
+   "johnny-williams-1935",
+   "johnny-newman-1933",
+   "mike-reeves-1943",
+   "doug-baird-1935",
+   "duncan-neale-1939",
+   "nicky-jennings-1946",
+   "barrie-jones-1941",
+   "mike-bickle-1944",
+   "johnny-hore-1947",
+   "norman-piper-1948",
+   "richie-reynolds-1948"
+  ],
+  "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
  }
 ]

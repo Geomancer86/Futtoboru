@@ -538,5 +538,197 @@
    "https://en.wikipedia.org/wiki/Bob_Appleby_(footballer)"
   ],
   "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at middlesbrough in 1965-66 by the club years printed on List_of_Middlesbrough_F.C._players (1959-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "graham-coldrick-1945",
+  "firstName": "Graham",
+  "lastName": "Coldrick",
+  "born": "1945-11-06",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graham_Coldrick"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1963-1970). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "greg-farrell-1944",
+  "firstName": "Greg",
+  "lastName": "Farrell",
+  "born": "1944-03-19",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greg_Farrell"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1964-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "dilwyn-john-1944",
+  "firstName": "Dilwyn",
+  "lastName": "John",
+  "born": "1944-06-03",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dilwyn_John"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1961-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "peter-king-1943",
+  "firstName": "Peter",
+  "lastName": "King",
+  "born": "1943-04-03",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_King_(footballer,_born_1943)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1960-1974). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bernie-lewis-1945",
+  "firstName": "Bernie",
+  "lastName": "Lewis",
+  "born": "1945-03-12",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernie_Lewis"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1963-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "don-murray-1946",
+  "firstName": "Don",
+  "lastName": "Murray",
+  "born": "1946-01-18",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Don_Murray_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at cardiff-city in 1965-66 by the club years printed on List_of_Cardiff_City_F.C._players (1962-1975). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "johnny-williams-1935",
+  "firstName": "Johnny",
+  "lastName": "Williams",
+  "born": "1935-08-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Williams_(footballer,_born_1935)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1955-1966). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mike-reeves-1943",
+  "firstName": "Mike",
+  "lastName": "Reeves",
+  "born": "1943-01-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mike_Reeves_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1962-1970). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "doug-baird-1935",
+  "firstName": "Doug",
+  "lastName": "Baird",
+  "born": "1935-11-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doug_Baird_(footballer,_born_1935)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1963-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "duncan-neale-1939",
+  "firstName": "Duncan",
+  "lastName": "Neale",
+  "born": "1939-10-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Duncan_Neale"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1963-1970). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "nicky-jennings-1946",
+  "firstName": "Nicky",
+  "lastName": "Jennings",
+  "born": "1946-01-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicky_Jennings"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1964-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "barrie-jones-1941",
+  "firstName": "Barrie",
+  "lastName": "Jones",
+  "born": "1941-10-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrie_Jones_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1964-1967). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mike-bickle-1944",
+  "firstName": "Mike",
+  "lastName": "Bickle",
+  "born": "1944-01-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mike_Bickle_(footballer)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1971). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "johnny-hore-1947",
+  "firstName": "Johnny",
+  "lastName": "Hore",
+  "born": "1947-02-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Hore"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1975). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "norman-piper-1948",
+  "firstName": "Norman",
+  "lastName": "Piper",
+  "born": "1948-01-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norman_Piper"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1970). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "richie-reynolds-1948",
+  "firstName": "Richie",
+  "lastName": "Reynolds",
+  "born": "1948-02-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Richie_Reynolds"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1971). Country is the nation of his club (nationality not read)."
  }
 ]

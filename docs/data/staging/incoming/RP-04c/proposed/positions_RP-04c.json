@@ -168,6 +168,102 @@
    "confidence": "medium",
    "idMatch": "exact",
    "note": "Club list page prints the position next to his club years 1958-1973"
+  },
+  {
+   "person": "colin-baker-1934",
+   "nameAsPrinted": "Colin Baker",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "halfback",
+   "printedAs": "HB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1953-1966"
+  },
+  {
+   "person": "graham-coldrick-1945",
+   "nameAsPrinted": "Graham Coldrick",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "fullback",
+   "printedAs": "FB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1963-1970"
+  },
+  {
+   "person": "greg-farrell-1944",
+   "nameAsPrinted": "Greg Farrell",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1964-1967"
+  },
+  {
+   "person": "alan-harrington-1933",
+   "nameAsPrinted": "Alan Harrington",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "fullback",
+   "printedAs": "FB",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1952-1966"
+  },
+  {
+   "person": "dilwyn-john-1944",
+   "nameAsPrinted": "Dilwyn John",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "goalkeeper",
+   "printedAs": "GK",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1961-1967"
+  },
+  {
+   "person": "peter-king-1943",
+   "nameAsPrinted": "Peter King",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1960-1974"
+  },
+  {
+   "person": "bernie-lewis-1945",
+   "nameAsPrinted": "Bernie Lewis",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1963-1967"
+  },
+  {
+   "person": "john-toshack-1949",
+   "nameAsPrinted": "John Toshack",
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players",
+   "confidence": "medium",
+   "idMatch": "exact",
+   "note": "Club list page prints the position next to his club years 1965-1970"
   }
  ]
 }
