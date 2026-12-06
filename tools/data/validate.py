@@ -351,6 +351,8 @@ SPECS = {
                     # SCO-CUP2: a cup not played in the seasons starting suspendedFrom..suspendedUntil (a war), sourced
                     "suspendedFrom": ("int", False), "suspendedUntil": ("int", False),
                     "suspendedSources": ("strs", False),
+                    # C2-18a: the first season (start year) the cup engine opens an edition; pyramidStage: never
+                    "openFrom": ("int", False), "pyramidStage": ("bool", False),
                     # MC-01 (D58): the country and the authority (authorities.json id) that run it
                     "country": ("ref:country", False), "authority": ("str", False),
                     # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then

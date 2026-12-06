@@ -554,5 +554,266 @@
         "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
       }
     ]
+  },
+  {
+    "id": "football-league-fourth",
+    "name": "Football League Fourth Division",
+    "longName": "The Football League, Fourth Division",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 4,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "reElectionPlaces": 4,
+    "reElectionFrom": 1958,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "PM 2026-12-05 for R-808: formed 1958-59 when the regional Third Divisions were merged into national Third and Fourth Divisions (24 clubs each); the bottom four applied for re-election, the top four were promoted (Wikipedia Football League Fourth Division). C2-18a (D68): moved from staging into core with the 1965-66 pack; level 4 of england-fl from 1958-59 (pyramids.json), the top four promoted, the bottom four seek re-election (C2-09).",
+    "family": "football-league",
+    "table": [
+      {
+        "from": "1958-59",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: 2 points a win, 1 a draw, goal average on equal points (as the other divisions; the era's league.tieBreak may switch to goal difference)."
+      }
+    ]
+  },
+  {
+    "id": "football-league-cup",
+    "name": "League Cup",
+    "longName": "The Football League Cup",
+    "type": "CUP",
+    "country": "england",
+    "authority": "football-league",
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "Founded 1960-61; entry optional for League clubs until it was made compulsory after Everton's 1970-71 non-entry (RP-18). C2-18a (D68): moved into core with the 1965-66 pack. `openFrom` 1965: the game opens an edition only from 1965-66, the first season whose format is in the data (the 1960-61 to 1964-65 formats are not staged; placeholder, D30). 1965-66: 83 of 92 League clubs entered (nine First Division clubs stayed out), the Third Division's 11th-24th of 1964-65 and the whole Fourth Division in round 1, the rest a bye to round 2; single matches with replays, two-legged semi-finals and a two-legged final (formats_C2-18R, rules_RP-18).",
+    "ties": [
+      {
+        "from": "1960-61",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/EFL_Cup#History"
+        ],
+        "confidence": "placeholder",
+        "notes": "Rounds before the semi-finals: one match, a draw replayed at the other ground with extra time, then neutral replays."
+      },
+      {
+        "from": "1960-61",
+        "rounds": "SF",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged semi-finals decided on aggregate; level: a replay (venue placeholder: neutral)."
+      },
+      {
+        "from": "1960-61",
+        "until": "1965-66",
+        "rounds": "F",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "The final was two-legged, home and away, up to 1966 (West Bromwich Albion 5-3 West Ham United on aggregate in 1965-66). Level on aggregate: a replay (placeholder)."
+      },
+      {
+        "from": "1966-67",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final",
+          "https://en.wikipedia.org/wiki/1977_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "One final at Wembley from 1967; a draw after extra time replayed on neutral grounds (1977: two replays)."
+      }
+    ],
+    "openFrom": 1965,
+    "format": [
+      {
+        "from": "1965-66",
+        "entry": {
+          "optIn": true,
+          "pyramid": "england-fl",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "notes": "Football League clubs only; a club may decline (nine did in 1965-66)."
+        },
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: entry by the qualification record (closed: the four divisions' last tables) and the structure (byes by level)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "1-5",
+        "legs": 1,
+        "draw": "open",
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Rounds 1 to 5: single matches, replays where needed (the ties block)."
+      },
+      {
+        "from": "1965-66",
+        "until": "1965-66",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 2,
+        "draw": "open",
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged semi-finals and a two-legged final (the last two-legged final)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1965-66",
+        "pyramid": "england-fl",
+        "stages": [
+          {
+            "rounds": "1-F",
+            "draw": "open",
+            "notes": "draw rule not printed (formats_C2-18R gap); open draw placeholder"
+          }
+        ],
+        "exemptRound": [
+          {
+            "level": 1,
+            "round": "2",
+            "notes": "First Division entrants: a bye to round 2"
+          },
+          {
+            "level": 2,
+            "round": "2",
+            "notes": "Second Division clubs: a bye to round 2"
+          }
+        ],
+        "optIn": {
+          "levels": [
+            1
+          ],
+          "decline": 9,
+          "notes": "1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18a: byes by level; the Third Division's first ten of last season also get the bye (qualification.json edge round 2); 38 clubs in round 1 in 1965-66."
+      }
+    ]
+  },
+  {
+    "id": "fa-charity-shield",
+    "name": "FA Charity Shield",
+    "longName": "The Football Association Charity Shield",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/FA_Community_Shield"
+    ],
+    "notes": "RP-16a: one-match season opener between the League champions and the FA Cup winners; the 1965 edition (Manchester United 2-2 Liverpool) was a shared shield. C2-18a (D68): moved into core with the 1965-66 pack; `openFrom` 1965: the game opens an edition only from 1965-66 (the earlier shields, from 1908, are not staged; placeholder, D30).",
+    "authority": "football-association",
+    "openFrom": 1965,
+    "stages": [
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "draw": "open",
+        "venue": "home",
+        "tie": [
+          "SHARED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "medium",
+        "notes": "One match, 90 minutes, no extra time; a draw shares the shield (1965: 2-2 at Old Trafford, the champions' ground). A general share rule is not printed (single source)."
+      }
+    ],
+    "ties": [
+      {
+        "from": "1965-66",
+        "tie": [
+          "SHARED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: drawn = shared (each side holds the shield six months)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1965-66",
+        "stages": [
+          {
+            "rounds": "F",
+            "draw": "open"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18a: two clubs, one match; who plays is the qualification record (closed)."
+      }
+    ]
   }
 ]

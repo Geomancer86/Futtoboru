@@ -1,0 +1,1540 @@
+[
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "blackpool",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-24",
+    "home": "ardwick",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "chester",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "afc-bournemouth",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-25",
+    "home": "burnley",
+    "away": "afc-bournemouth",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "liverpool",
+    "away": "chelsea",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "reading",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "folkestone-town-1965",
+    "away": "crewe-alexandra",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "blackburn-rovers",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "aston-villa",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "grimsby-town",
+    "away": "portsmouth",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-26",
+    "home": "portsmouth",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "wolverhampton-wanderers",
+    "away": "altrincham",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "derby-county",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "everton",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "swindon-town",
+    "away": "coventry-city",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "sheffield-united",
+    "away": "fulham",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "tottenham-hotspur",
+    "away": "middlesbrough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "queens-park-rangers",
+    "away": "shrewsbury-town",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-26",
+    "home": "shrewsbury-town",
+    "away": "queens-park-rangers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "northampton-town",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "plymouth-argyle",
+    "away": "corby-town-1965",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "hull-city",
+    "away": "southampton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "carlisle-united",
+    "away": "crystal-palace",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "oldham-athletic",
+    "away": "west-ham-united",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-24",
+    "home": "west-ham-united",
+    "away": "oldham-athletic",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-24",
+    "home": "huddersfield-town",
+    "away": "hartlepools-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "bedford-town",
+    "away": "hereford-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-26",
+    "home": "cardiff-city",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "charlton-athletic",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "southport-central",
+    "away": "ipswich-town",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-25",
+    "home": "ipswich-town",
+    "away": "southport-central",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "leeds-united",
+    "away": "bury",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "stoke",
+    "away": "walsall",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "rotherham-united",
+    "away": "southend-united",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "small-heath",
+    "away": "bristol-city",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R3",
+    "date": "1966-01-22",
+    "home": "clapton-orient",
+    "away": "norwich-city",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-14",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "crewe-alexandra",
+    "away": "coventry-city",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-14",
+    "home": "coventry-city",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "shrewsbury-town",
+    "away": "carlisle-united",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-15",
+    "home": "carlisle-united",
+    "away": "shrewsbury-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-21",
+    "home": "shrewsbury-town",
+    "away": "carlisle-united",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "venue": "Deepdale",
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;second replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "newcastle-united",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "tottenham-hotspur",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "ardwick",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "west-ham-united",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-16",
+    "home": "blackburn-rovers",
+    "away": "west-ham-united",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "newton-heath",
+    "away": "rotherham-united",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-15",
+    "home": "rotherham-united",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "norwich-city",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "plymouth-argyle",
+    "away": "huddersfield-town",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "hull-city",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "chelsea",
+    "away": "leeds-united",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "bedford-town",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "southport-central",
+    "away": "cardiff-city",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R4",
+    "date": "1966-02-12",
+    "home": "small-heath",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "preston-north-end",
+    "away": "tottenham-hotspur",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "wolverhampton-wanderers",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "everton",
+    "away": "coventry-city",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "ardwick",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-09",
+    "home": "leicester-fosse",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "norwich-city",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-09",
+    "home": "blackburn-rovers",
+    "away": "norwich-city",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "hull-city",
+    "away": "southport-central",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "chelsea",
+    "away": "shrewsbury-town",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R5",
+    "date": "1966-03-05",
+    "home": "huddersfield-town",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-26",
+    "home": "preston-north-end",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-30",
+    "home": "newton-heath",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-26",
+    "home": "blackburn-rovers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-26",
+    "home": "ardwick",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-29",
+    "home": "everton",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-04-05",
+    "home": "everton",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;second replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-26",
+    "home": "chelsea",
+    "away": "hull-city",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R6",
+    "date": "1966-03-31",
+    "home": "hull-city",
+    "away": "chelsea",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "SF",
+    "date": "1966-04-23",
+    "home": "everton",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "venue": "Burnden Park, Bolton",
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "SF",
+    "date": "1966-04-23",
+    "home": "sheffield-wednesday",
+    "away": "chelsea",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 62000,
+    "venue": "Villa Park, Birmingham",
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "F",
+    "date": "1966-05-14",
+    "home": "everton",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 100000,
+    "venue": "Wembley",
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "chesterfield-fc",
+    "away": "chester",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "darlington",
+    "away": "bradford-city",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "afc-bournemouth",
+    "away": "weymouth-1965",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-17",
+    "home": "weymouth-1965",
+    "away": "afc-bournemouth",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "barnet-1965",
+    "away": "dartford-1965",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "barrow",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "bath-city-1965",
+    "away": "newport-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "grantham-1965",
+    "away": "hendon-1965",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "reading",
+    "away": "bristol-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "walsall",
+    "away": "swansea-town",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "fleetwood-1965",
+    "away": "rochdale",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-17",
+    "home": "rochdale",
+    "away": "fleetwood-1965",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "new-brompton",
+    "away": "folkestone-town-1965",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "crewe-alexandra",
+    "away": "scunthorpe-united",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "lincoln-city",
+    "away": "barnsley",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "swindon-town",
+    "away": "merthyr-tydfil-1965",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "shrewsbury-town",
+    "away": "torquay-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "doncaster-rovers",
+    "away": "wigan-athletic",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-17",
+    "home": "wigan-athletic",
+    "away": "doncaster-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "wrexham",
+    "away": "south-liverpool-1965",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "tranmere-rovers",
+    "away": "stockport-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "leytonstone-1965",
+    "away": "hereford-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "brentford",
+    "away": "yeovil-town-1965",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "brighton-and-hove-albion",
+    "away": "wisbech-town-1965",
+    "homeGoals": 10,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "millwall-athletic",
+    "away": "wealdstone-1965",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "wimbledon-1965",
+    "away": "gravesend-and-northfleet-1965",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "altrincham",
+    "away": "scarborough-1965",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "southend-united",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "bradford-park-avenue",
+    "away": "hull-city",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "exeter-city",
+    "away": "bedford-town",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "hartlepools-united",
+    "away": "workington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "mansfield-town",
+    "away": "oldham-athletic",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "southport-central",
+    "away": "halifax-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "aldershot",
+    "away": "wellingborough-town-1965",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "guildford-city-1965",
+    "away": "wycombe-wanderers-1965",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-17",
+    "home": "wycombe-wanderers-1965",
+    "away": "guildford-city-1965",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "romford-1965",
+    "away": "luton-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-18",
+    "home": "luton-town",
+    "away": "romford-1965",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "gateshead-1965",
+    "away": "crook-town-1965",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "peterborough-united",
+    "away": "kidderminster-harriers-1965",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "south-shields-1965",
+    "away": "york-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "colchester-united",
+    "away": "queens-park-rangers",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-17",
+    "home": "queens-park-rangers",
+    "away": "colchester-united",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "corby-town-1965",
+    "away": "burton-albion-1965",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "oxford-united",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-15",
+    "home": "burslem-port-vale",
+    "away": "oxford-united",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R1",
+    "date": "1965-11-13",
+    "home": "corinthian-casuals-1965",
+    "away": "watford",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "chester",
+    "away": "wigan-athletic",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "darlington",
+    "away": "oldham-athletic",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "afc-bournemouth",
+    "away": "bath-city-1965",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "grantham-1965",
+    "away": "swindon-town",
+    "homeGoals": 1,
+    "awayGoals": 6,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-08",
+    "home": "rochdale",
+    "away": "altrincham",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "reading",
+    "away": "brentford",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "crewe-alexandra",
+    "away": "south-shields-1965",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "shrewsbury-town",
+    "away": "peterborough-united",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "queens-park-rangers",
+    "away": "guildford-city-1965",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "barnsley",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-08",
+    "home": "grimsby-town",
+    "away": "barnsley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "brighton-and-hove-albion",
+    "away": "bedford-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-06",
+    "home": "bedford-town",
+    "away": "brighton-and-hove-albion",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "wimbledon-1965",
+    "away": "folkestone-town-1965",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "southend-united",
+    "away": "watford",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "hartlepools-united",
+    "away": "wrexham",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "burslem-port-vale",
+    "away": "dartford-1965",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "southport-central",
+    "away": "stockport-county",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-13",
+    "home": "stockport-county",
+    "away": "southport-central",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "hereford-united",
+    "away": "millwall-athletic",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "aldershot",
+    "away": "walsall",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "gateshead-1965",
+    "away": "hull-city",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-04",
+    "home": "corby-town-1965",
+    "away": "luton-town",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1965-66",
+    "round": "R2",
+    "date": "1965-12-07",
+    "home": "luton-town",
+    "away": "corby-town-1965",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup;replay"
+  },
+  {
+    "edition": "fa-charity-shield-1965-66",
+    "round": "F",
+    "date": "1965-08-14",
+    "home": "newton-heath",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 48502,
+    "venue": "Old Trafford, Manchester",
+    "source": "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield;2-2 after 90 minutes; shield shared as printed"
+  }
+]

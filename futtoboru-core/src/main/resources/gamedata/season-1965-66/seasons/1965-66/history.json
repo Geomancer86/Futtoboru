@@ -1,0 +1,224 @@
+[
+  {
+    "id": "history-league-table-1965-66-first",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "liverpool",
+      "leeds-united",
+      "burnley",
+      "newton-heath",
+      "chelsea",
+      "west-bromwich-albion",
+      "leicester-fosse",
+      "tottenham-hotspur",
+      "sheffield-united",
+      "stoke",
+      "everton",
+      "west-ham-united",
+      "blackpool",
+      "royal-arsenal",
+      "newcastle-united",
+      "aston-villa",
+      "sheffield-wednesday",
+      "nottingham-forest",
+      "sunderland",
+      "fulham",
+      "northampton-town",
+      "blackburn-rovers"
+    ],
+    "summary": "Final 1965-66 First Division table (position, club, points): 1 liverpool 61; 2 leeds-united 55; 3 burnley 55; 4 newton-heath 51; 5 chelsea 51; 6 west-bromwich-albion 50; 7 leicester-fosse 49; 8 tottenham-hotspur 44; 9 sheffield-united 43; 10 stoke 42; 11 everton 41; 12 west-ham-united 39; 13 blackpool 37; 14 royal-arsenal 37; 15 newcastle-united 37; 16 aston-villa 36; 17 sheffield-wednesday 36; 18 nottingham-forest 36; 19 sunderland 36; 20 fulham 35; 21 northampton-town 33; 22 blackburn-rovers 20.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_first.csv."
+  },
+  {
+    "id": "history-league-table-1965-66-second",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "ardwick",
+      "southampton",
+      "coventry-city",
+      "huddersfield-town",
+      "bristol-city",
+      "wolverhampton-wanderers",
+      "rotherham-united",
+      "derby-county",
+      "bolton-wanderers",
+      "small-heath",
+      "crystal-palace",
+      "portsmouth",
+      "norwich-city",
+      "carlisle-united",
+      "ipswich-town",
+      "charlton-athletic",
+      "preston-north-end",
+      "plymouth-argyle",
+      "bury",
+      "cardiff-city",
+      "middlesbrough",
+      "clapton-orient"
+    ],
+    "summary": "Final 1965-66 Second Division table (position, club, points): 1 ardwick 59; 2 southampton 54; 3 coventry-city 53; 4 huddersfield-town 51; 5 bristol-city 51; 6 wolverhampton-wanderers 50; 7 rotherham-united 46; 8 derby-county 43; 9 bolton-wanderers 41; 10 small-heath 41; 11 crystal-palace 41; 12 portsmouth 40; 13 norwich-city 39; 14 carlisle-united 39; 15 ipswich-town 39; 16 charlton-athletic 38; 17 preston-north-end 37; 18 plymouth-argyle 37; 19 bury 35; 20 cardiff-city 34; 21 middlesbrough 33; 22 clapton-orient 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_second.csv."
+  },
+  {
+    "id": "history-league-table-1965-66-third",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "hull-city",
+      "millwall-athletic",
+      "queens-park-rangers",
+      "scunthorpe-united",
+      "workington",
+      "new-brompton",
+      "swindon-town",
+      "reading",
+      "walsall",
+      "shrewsbury-town",
+      "grimsby-town",
+      "watford",
+      "peterborough-united",
+      "oxford-united",
+      "brighton-and-hove-albion",
+      "bristol-rovers",
+      "swansea-town",
+      "afc-bournemouth",
+      "mansfield-town",
+      "oldham-athletic",
+      "southend-united",
+      "exeter-city",
+      "brentford",
+      "york-city"
+    ],
+    "summary": "Final 1965-66 Third Division table (position, club, points): 1 hull-city 69; 2 millwall-athletic 65; 3 queens-park-rangers 57; 4 scunthorpe-united 53; 5 workington 52; 6 new-brompton 52; 7 swindon-town 51; 8 reading 51; 9 walsall 50; 10 shrewsbury-town 49; 11 grimsby-town 47; 12 watford 47; 13 peterborough-united 46; 14 oxford-united 46; 15 brighton-and-hove-albion 43; 16 bristol-rovers 42; 17 swansea-town 41; 18 afc-bournemouth 38; 19 mansfield-town 38; 20 oldham-athletic 37; 21 southend-united 36; 22 exeter-city 35; 23 brentford 32; 24 york-city 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_third.csv."
+  },
+  {
+    "id": "history-league-table-1965-66-fourth",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "doncaster-rovers",
+      "darlington",
+      "torquay-united",
+      "colchester-united",
+      "tranmere-rovers",
+      "luton-town",
+      "chester",
+      "notts-county",
+      "newport-county",
+      "southport-central",
+      "bradford-park-avenue",
+      "barrow",
+      "stockport-county",
+      "crewe-alexandra",
+      "halifax-town",
+      "barnsley",
+      "aldershot",
+      "hartlepools-united",
+      "burslem-port-vale",
+      "chesterfield-fc",
+      "rochdale",
+      "lincoln-city",
+      "bradford-city",
+      "wrexham"
+    ],
+    "summary": "Final 1965-66 Fourth Division table (position, club, points): 1 doncaster-rovers 59; 2 darlington 59; 3 torquay-united 58; 4 colchester-united 56; 5 tranmere-rovers 56; 6 luton-town 56; 7 chester 52; 8 notts-county 50; 9 newport-county 48; 10 southport-central 48; 11 bradford-park-avenue 47; 12 barrow 47; 13 stockport-county 42; 14 crewe-alexandra 41; 15 halifax-town 41; 16 barnsley 40; 17 aldershot 40; 18 hartlepools-united 40; 19 burslem-port-vale 39; 20 chesterfield-fc 39; 21 rochdale 37; 22 lincoln-city 37; 23 bradford-city 37; 24 wrexham 35.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed (2 for a win); goals and records in docs/data/league_table_1965-66_fourth.csv."
+  },
+  {
+    "id": "history-promotion-relegation-1966",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "liverpool",
+      "northampton-town",
+      "blackburn-rovers",
+      "ardwick",
+      "southampton",
+      "middlesbrough",
+      "clapton-orient",
+      "hull-city",
+      "millwall-athletic",
+      "southend-united",
+      "exeter-city",
+      "brentford",
+      "york-city",
+      "doncaster-rovers",
+      "darlington",
+      "torquay-united",
+      "colchester-united",
+      "lincoln-city",
+      "bradford-city",
+      "wrexham"
+    ],
+    "summary": "End of 1965-66 (as marked on the printed tables): First Division 1 Liverpool (champions); First Division 21 Northampton Town (relegated); First Division 22 Blackburn Rovers (relegated); Second Division 1 Ardwick (champions; promoted); Second Division 2 Southampton (promoted); Second Division 21 Middlesbrough (relegated); Second Division 22 Clapton Orient (relegated); Third Division 1 Hull City (champions; promoted); Third Division 2 Millwall Athletic (promoted); Third Division 21 Southend United (relegated); Third Division 22 Exeter City (relegated); Third Division 23 Brentford (relegated); Third Division 24 York City (relegated); Fourth Division 1 Doncaster Rovers (champions; promoted); Fourth Division 2 Darlington (promoted); Fourth Division 3 Torquay United (promoted); Fourth Division 4 Colchester United (promoted); Fourth Division 22 Lincoln City (re-election; re-elected); Fourth Division 23 Bradford City (re-election; re-elected); Fourth Division 24 Wrexham (re-election; re-elected).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers as staged; RP-18: four promoted from the Fourth Division (the infobox lists three), the bottom four applied for re-election and all were re-elected."
+  },
+  {
+    "id": "history-fa-cup-final-1965-66",
+    "kind": "other",
+    "date": "1966-05-14",
+    "clubs": [
+      "everton",
+      "sheffield-wednesday"
+    ],
+    "summary": "1965-66 FA Cup final: Everton 3-2 Sheffield Wednesday, Wembley, Sat 14 May 1966, attendance 100,000 as printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1965-66.csv."
+  },
+  {
+    "id": "history-league-cup-final-1965-66",
+    "kind": "other",
+    "date": "1966-03-23",
+    "clubs": [
+      "west-bromwich-albion",
+      "west-ham-united"
+    ],
+    "summary": "1965-66 League Cup final, two legs: West Ham United 2-1 West Bromwich Albion (Boleyn Ground, 9 March 1966, 28,341), West Bromwich Albion 4-1 West Ham United (The Hawthorns, 23 March 1966, 31,925); West Bromwich Albion win 5-3 on aggregate.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "Reference only (D17). The ties are in docs/data/englishleaguecup_1965-66.csv; rounds 1, 3, 4 and the first round-5 matches print no date, so the cup's results stay out of results.json."
+  },
+  {
+    "id": "history-charity-shield-1965",
+    "kind": "other",
+    "date": "1965-08-14",
+    "clubs": [
+      "newton-heath",
+      "liverpool"
+    ],
+    "summary": "1965 FA Charity Shield: Manchester United 2-2 Liverpool, Old Trafford, 14 August 1965, attendance 48,502; the shield was shared.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+    ],
+    "notes": "Reference only (D17)."
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "club": {
+    "hereford-united": {
+      "hook": "The Bulls of Edgar Street, a League club from 1972 to 2012, wound up in 2014.",
+      "history": [
+        "Hereford United was formed in 1924 by the merger of St Martins and RAOC (Rotherwas) and always played at Edgar Street. It was elected to the Football League in 1972 after a famous FA Cup run and won the Third Division in 1975-76.",
+        "Relegated from League Two in 2012, it was expelled from the Conference on 10 June 2014 for financial irregularities and wound up in the High Court in December 2014, with debts of about 1.3 million pounds. A successor club, Hereford F.C., was formed."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+      ]
+    },
+    "ipswich-town": {
+      "hook": "An amateur club that has played at Portman Road since 1884.",
+      "history": [
+        "Ipswich AFC began in 1878 and played at Broomhill and Brook's Hall before settling at Portman Road in 1884. In 1888 the club joined the Ipswich Rugby Club to become Ipswich Town.",
+        "In 1890 they were among the first clubs to use goal nets at Portman Road. They stayed amateur and won local Suffolk cups, and did not turn professional until 1936."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+      ]
+    },
+    "peterborough-united": {
+      "hook": "The Posh, formed in 1934 to replace the bankrupt Peterborough & Fletton United.",
+      "history": [
+        "Peterborough United was formed in 1934 at the Angel Hotel to take the place of Peterborough & Fletton United, which had gone bankrupt in 1932. It plays at London Road, capacity 13,512, where 30,096 watched an FA Cup tie with Swansea Town in 1965.",
+        "After a run of Midland League titles it was elected to the Football League for 1960-61 and won the Fourth Division in its first season. It has since won the Fourth Division again (1973-74), three promotion play-off finals and the EFL Trophy in 2014, 2023-24 and 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+      ]
+    },
+    "york-city": {
+      "hook": "The Minstermen of York, a League club from 1929 to 2004 and again 2012 to 2016.",
+      "history": [
+        "York City was formed in May 1922 and elected to the Football League in June 1929. Bootham Crescent was the home for 88 years, from its opening on 31 August 1932 to 2021, when the club moved to the York Community Stadium, capacity 8,500.",
+        "The club left the Football League in 2004 after 75 years, returned through the Conference Premier play-off in 2012, won the FA Trophy in 2012 and 2017, and dropped out again in 2016. The page lists it as National League champions in 2025-26 and promoted back."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/York_City_F.C."
+      ]
+    }
+  }
+}
