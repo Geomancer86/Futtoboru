@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1959,
+  "next": 1974,
   "ids": {
     "continent": {
       "africa": 38,
@@ -2031,7 +2031,24 @@
       "official-walter-sugg--1889-90--umpire": 1623,
       "official-widdoson-notts-forest--1890-91--referee": 1624
     },
-    "pyramid": {}
+    "pyramid": {},
+    "currency": {
+      "gbp": 1959,
+      "usd": 1960,
+      "ars-mn": 1961,
+      "ars-ley": 1962,
+      "frf-old": 1963,
+      "frf": 1964,
+      "brl-reis": 1965,
+      "brl-cruzeiro": 1966,
+      "brl-cruzeiro-novo": 1967,
+      "itl": 1968,
+      "esp": 1969,
+      "dem": 1970,
+      "nlg": 1971,
+      "pte": 1972,
+      "bef": 1973
+    }
   },
   "retired": {
     "person": [
