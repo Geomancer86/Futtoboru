@@ -890,10 +890,10 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RP-04c | 1965 era: England Div 2 1965-66 squads, the 13 clubs RP-04b did not reach (same membership method) | merged (research) | England Div 2 1965-66 squads by membership: 11 clubs, 96 men (Crawford dropped per his article), births from own articles; Portsmouth, Carlisle, Orient have no usable list page — Div 2 squads now 17/22 clubs |
 | RP-09 | 1965 era: Argentina Primera 1965 + 1966 squads + evidence (18-20 clubs) | merged (research, part) | Argentina 1966 squads: Boca Juniors 22 men + 22 evidence rows (historiadeboca.com.ar Plantel + player pages); StatsCrew empty for Argentina, es Wikipedia has no squads; 19 clubs 1966 + all 1965 left (births cost one fetch per man) |
 | RP-07 | 1965 era: Scotland 1965-66 squads + evidence (37 clubs) | merged (research, part) | Scotland 1965-66 squads: 7 Div One clubs, 70 men, 9 evidence rows (StatsCrew rosters for 5 clubs, Wikipedia season tables Aberdeen/Dundee); 11 Div One + 19 Div Two left -> RP-07b |
-| RP-07b | 1965 era: Scotland 1965-66 squads, the 11 Div One clubs RP-07 did not reach (List of X F.C. players membership, RP-04b method) | running | `ws/R-RP-07b` 2026-12-06 |
+| RP-07b | 1965 era: Scotland 1965-66 squads, the 11 Div One clubs RP-07 did not reach (List of X F.C. players membership, RP-04b method) | closed, not folded | list pages print no births; matches were name-alone, so rejected; 11 Div One clubs -> generated fill (D65/D67); leads in RESEARCH_RP_07B.md |
 | RP-19a | 1965 era (T2): Italy Serie A + Spain Primera 1965-66 tables + results | running | `ws/R-RP-19a` 2026-12-06 |
 | RP-10 | 1965 era: Argentina Primera B 1965 + 1966 clubs, tables, results | running | `ws/R-RP-10` 2026-12-06 |
-| RP-19b | 1965 era (T2): France D1 + D2 1965-66 tables/results + D2 club pool (W65-09 swap) | todo (next; dev loop 6 Dec) | |
+| RP-19b | 1965 era (T2): France D1 + D2 1965-66 tables/results + D2 club pool (W65-09 swap) | running | `ws/R-RP-19b` 2026-12-06 |
 | RP-19c | 1965 era (T2): Netherlands Eredivisie + Eerste Divisie, Portugal I + II Divisao 1965-66 tables/results + second-tier club pools (W65-09) | todo (after RP-19b) | |
 | POOL-LATAM | 1965-66 second-tier club pools for LATAM AI leagues (Uruguay, Chile, Peru, Colombia, Paraguay, Ecuador, Bolivia, Venezuela; not Brazil: no national league), W65-09 | todo (after RP-19c) | |
 | POOL-FRG | West Germany Regionalliga 1965-66 (5 regions + promotion round) | waits: needs a regional-pool card (dev loop) | |
