@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| PARITY-IDS (D31 follow-up of FIX-PARITY): seeded draws independent of runtime-id order | WORKSTATION | `ws/PARITY-IDS` | 2026-12-06 |
 | TRF-05 (D73, TRANSFERS_ABROAD): Eastham 1963 retain-and-transfer reform | WORKSTATION | `ws/TRF-05` | 2026-12-06 |
 | ECO-07 (D73, ECONOMY_1965): price_index.json + TodayValue | WORKSTATION | `ws/ECO-07` | 2026-12-06 |
 | ECO-06 (D73, ECONOMY_1965): ledgers in book currency end to end (Argentine clubs, AI too) | WORKSTATION | `ws/ECO-06` | 2026-12-06 |
@@ -26,7 +27,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| PARITY-IDS | seeded draws keyed by stable data ids, not runtime-id order (a new authority/early record reseeds every career and the parity baselines; FIX-PARITY finding) | Opus | FIX-PARITY note in log |
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
 **Fix first (red):**
