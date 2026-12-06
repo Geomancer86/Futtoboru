@@ -730,5 +730,29 @@
    "https://en.wikipedia.org/wiki/Richie_Reynolds"
   ],
   "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1971). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bobby-owen-1947",
+  "firstName": "Bobby",
+  "lastName": "Owen",
+  "born": "1947-10-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Owen"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at bury in 1965-66 by the club years printed on List_of_Bury_F.C._players (1965-1968). Country is the nation of his club (nationality not read)."
+ },
+ {
+  "id": "jimmy-kerr-1949",
+  "firstName": "Jimmy",
+  "lastName": "Kerr",
+  "born": "1949-09-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Kerr_(footballer,_born_1949)"
+  ],
+  "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at bury in 1965-66 by the club years printed on List_of_Bury_F.C._players (1965-1970). Country is the nation of his club (nationality not read)."
  }
 ]

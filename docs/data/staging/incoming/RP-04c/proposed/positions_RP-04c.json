@@ -264,6 +264,18 @@
    "confidence": "medium",
    "idMatch": "exact",
    "note": "Club list page prints the position next to his club years 1965-1970"
+  },
+  {
+   "person": "bobby-owen-1947",
+   "nameAsPrinted": "Bobby Owen",
+   "club": "bury",
+   "season": "1965-66",
+   "position": "forward",
+   "printedAs": "FW",
+   "source": "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players",
+   "confidence": "medium",
+   "idMatch": "new",
+   "note": "Club list page prints the position next to his club years 1965-1968"
   }
  ]
 }
