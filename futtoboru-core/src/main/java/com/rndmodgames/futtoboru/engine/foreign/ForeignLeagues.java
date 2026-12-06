@@ -36,16 +36,18 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  */
 public final class ForeignLeagues {
 
-    /** The data id of the Argentine league's competition (season-1893 pack). */
+    /** The data id of the Argentine league's competition (season-1893 pack); its entry in {@code foreign/leagues.json}. */
     public static final String ARGENTINA = "argentine-primera-division";
+    /** Argentina's manifest entry (W65-05): country, resource, first year and name key come from it. */
+    private static final ForeignLeagueManifest.Entry ENTRY = manifestEntry();
     /** The country of the league (its data id). */
-    public static final String ARGENTINA_COUNTRY = "argentina";
+    public static final String ARGENTINA_COUNTRY = ENTRY.country();
     /** The first season the league runs in the background of another country's career. */
-    public static final int FIRST_YEAR = 1893;
+    public static final int FIRST_YEAR = ENTRY.firstYear();
     /** The last season shown (a career cannot run past it; a bound for the loops). */
     public static final int LAST_YEAR = 2100;
 
-    private static final String RESOURCE = "/foreign/argentina.csv";
+    private static final String RESOURCE = "/" + ENTRY.resource();
     private static final Map<String, String> NAMES = new LinkedHashMap<>();
     private static final Map<String, List<NameSpan>> SPANS = new LinkedHashMap<>();
     private static final Map<Integer, List<Result>> REAL = new TreeMap<>();
@@ -55,6 +57,14 @@ public final class ForeignLeagues {
     private static final Map<String, Season> CACHE = new ConcurrentHashMap<>();
 
     private ForeignLeagues() {
+    }
+
+    private static ForeignLeagueManifest.Entry manifestEntry() {
+        ForeignLeagueManifest.Entry e = ForeignLeagueManifest.entry(ARGENTINA);
+        if (e == null) {
+            throw new IllegalStateException("no " + ARGENTINA + " in " + ForeignLeagueManifest.RESOURCE);
+        }
+        return e;
     }
 
     /** One played match. */
@@ -242,7 +252,7 @@ public final class ForeignLeagues {
      */
     public static List<String> weekLines(long seed, LocalDate from, LocalDate to, java.util.function.Function<String, String> text) {
         List<String> lines = new ArrayList<>();
-        String league = fill(text.apply("foreign_argentina_name"));
+        String league = fill(text.apply(ENTRY.textKey()));
         for (Result r : between(seed, from, to)) {
             if (lines.size() >= PAPER_LINES) {
                 break;

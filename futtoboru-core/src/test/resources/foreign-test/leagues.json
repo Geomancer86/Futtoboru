@@ -1,0 +1,19 @@
+[
+  {
+    "id": "argentine-primera-division",
+    "country": "argentina",
+    "resource": "foreign/argentina.csv",
+    "calendar": "CY",
+    "firstYear": 1893,
+    "detail": "scores",
+    "textKey": "foreign_argentina_name"
+  },
+  {
+    "id": "dummy-primera",
+    "country": "uruguay",
+    "resource": "foreign-test/dummy.csv",
+    "calendar": "AM",
+    "firstYear": 1900,
+    "detail": "L1"
+  }
+]

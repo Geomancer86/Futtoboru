@@ -1,0 +1,12 @@
+[
+  {
+    "id": "argentine-primera-division",
+    "country": "argentina",
+    "resource": "foreign/argentina.csv",
+    "calendar": "CY",
+    "firstYear": 1893,
+    "detail": "scores",
+    "textKey": "foreign_argentina_name",
+    "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest"
+  }
+]
