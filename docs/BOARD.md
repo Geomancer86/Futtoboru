@@ -17,7 +17,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
-| SAVE-ENCODE (producer pick 6 Dec; found by FIX-SAVESIZE): SaveCodec.encode parses the whole compact save back into a JsonValue tree only to pretty-print it (memory spike of a 59 MB save); write the text directly, both forms still load | BOOK3PRO | `b3/SAVE-ENCODE` | 2026-12-06 |
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
 | FIX-LINDEBT2 (D31, follows producer pick 'AI plans on real gates'): AiSigningRateTest Linfield slides (92/140/227) from rent, ground, admin, not wages; AI committee budgets on total costs vs real income | BOOK3PRO | `b3/FIX-LINDEBT2` | 2026-12-06 |
 
