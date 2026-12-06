@@ -171,7 +171,9 @@ public class ExpenseCalculator {
         
         // Player wages (v1.0: from PlayerContract system)
         expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
-                calculatePlayerWages(club, gameDate), level)); // CRAM-POLISH: wages follow the price level
+                calculatePlayerWages(club, gameDate).add(com.rndmodgames.futtoboru.engine.recruitment.Loans
+                        .wageAdjustment(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())),
+                level)); // CRAM-POLISH: wages follow the price level; TRF-07: a loan's wage share
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match

@@ -1033,6 +1033,9 @@ public class FuttoboruGameEngine {
                     gameInstance.getCurrentGame(), newDate.toLocalDate()));
         }
 
+        // TRF-07: loans end at the season's end (before the retained lists open); on Mondays AI clubs lend and borrow
+        step("loans", () -> com.rndmodgames.futtoboru.engine.recruitment.Loans.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
         step("contracts", () -> contractManager.afterDay(newDate));
 

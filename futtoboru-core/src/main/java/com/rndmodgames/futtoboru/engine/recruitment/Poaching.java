@@ -194,7 +194,7 @@ public final class Poaching {
     /** @return true when a rival may approach him: a professional, not pending a registration, not already approached */
     private static boolean approachable(SaveGame game, Club own, Player p) {
         PlayerContract c = p != null && p.getId() != null ? own.getContractForPlayer(p.getId()) : null;
-        if (c == null || c.isAmateur() || p.getRegistrationDue() != null
+        if (c == null || c.isAmateur() || c.isOnLoan() || p.getRegistrationDue() != null // TRF-07: not a lent man
                 || Registrations.pendingOf(game, p.getId()) != null) {
             return false;
         }

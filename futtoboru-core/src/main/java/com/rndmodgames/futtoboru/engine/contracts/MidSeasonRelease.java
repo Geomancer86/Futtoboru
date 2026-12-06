@@ -66,6 +66,9 @@ public final class MidSeasonRelease {
         if (club.getContractForPlayer(ContractManager.idOf(p)) == null) {
             return "release_no_contract";
         }
+        if (club.getContractForPlayer(ContractManager.idOf(p)).isOnLoan()) {
+            return "trf07_release_on_loan"; // TRF-07: a lent man goes back to his club at the season's end
+        }
         if (club.getPlayers().size() <= MIN_MEN) {
             return "release_short_squad";
         }
