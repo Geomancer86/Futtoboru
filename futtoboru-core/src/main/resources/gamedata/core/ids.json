@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1994,
+  "next": 1956,
   "ids": {
     "continent": {
       "africa": 38,
@@ -213,13 +213,7 @@
       "wales": 240,
       "yemen": 241,
       "zambia": 242,
-      "zimbabwe": 243,
-      "czechoslovakia": 1974,
-      "east-germany": 1975,
-      "republic-of-ireland": 1976,
-      "soviet-union": 1977,
-      "west-germany": 1978,
-      "yugoslavia": 1979
+      "zimbabwe": 243
     },
     "profession": {
       "player": 900,
@@ -322,8 +316,7 @@
       "scottish-league": 1245,
       "football-league-third": 1764,
       "football-league-third-north": 1765,
-      "football-league-third-south": 1766,
-      "scottish-cup": 1958
+      "football-league-third-south": 1766
     },
     "club": {
       "preston-north-end": 1,
@@ -1407,20 +1400,7 @@
       "band-leading-1893": 992,
       "band-middling-1893": 993,
       "band-small-1893": 994,
-      "band-capped-1901": 995,
-      "band-capped-1946": 1981,
-      "band-capped-1958": 1982,
-      "haynes-fulham-1961": 1983,
-      "band-leading-1961": 1984,
-      "band-middling-1961": 1985,
-      "band-small-1961": 1986,
-      "band-argentina-leading-1946": 1987,
-      "band-argentina-middling-1946": 1988,
-      "band-argentina-small-1946": 1989,
-      "band-argentina-leading-1956": 1990,
-      "band-argentina-middling-1956": 1991,
-      "band-argentina-small-1956": 1992,
-      "cap-bundesliga-1963": 1993
+      "band-capped-1901": 995
     },
     "origin": {
       "mill": 967,
@@ -1703,9 +1683,7 @@
       "mill-towns-pioneer": 1164,
       "mersey-sporting-herald": 1165,
       "midland-football-argus": 1166,
-      "metropolitan-football-review": 1167,
-      "the-standard-buenos-aires": 1956,
-      "buenos-aires-herald": 1957
+      "metropolitan-football-review": 1167
     },
     "training-activity": {
       "walking": 1036,
@@ -2049,26 +2027,6 @@
       "official-w-sugg--1889-90--umpire": 1622,
       "official-walter-sugg--1889-90--umpire": 1623,
       "official-widdoson-notts-forest--1890-91--referee": 1624
-    },
-    "pyramid": {
-      "england-fl": 1980
-    },
-    "currency": {
-      "gbp": 1959,
-      "usd": 1960,
-      "ars-mn": 1961,
-      "ars-ley": 1962,
-      "frf-old": 1963,
-      "frf": 1964,
-      "brl-reis": 1965,
-      "brl-cruzeiro": 1966,
-      "brl-cruzeiro-novo": 1967,
-      "itl": 1968,
-      "esp": 1969,
-      "dem": 1970,
-      "nlg": 1971,
-      "pte": 1972,
-      "bef": 1973
     }
   },
   "retired": {
@@ -2380,12 +2338,6 @@
       "william-sellar-1864": {
         "number": 800362,
         "from": "season-1889-90"
-      }
-    },
-    "competition": {
-      "football-league-second": {
-        "number": 700026,
-        "from": "season-1892-93"
       }
     }
   }
