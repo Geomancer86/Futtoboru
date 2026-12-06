@@ -160,4 +160,24 @@ public final class Pyramids {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null ? p.links() : List.of();
     }
+
+    private static Map<String, Pyramid> defaultPyramids;
+
+    /**
+     * C2-18d: the pyramid's links for a pure question (the digest of a background league): the loaded database's when it
+     * is built, else the shipped data's, read once; never builds the database. Empty for an unknown pyramid.
+     */
+    public static synchronized List<PyramidSeason.Link> linksWithoutLoading(String pyramidId) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db != null ? db.getGameData() : null;
+        if (data != null) {
+            Pyramid p = of(data).get(pyramidId);
+            return p != null ? p.links() : List.of();
+        }
+        if (defaultPyramids == null) {
+            defaultPyramids = read(GameData.loadDefault().all(GameData.PYRAMID));
+        }
+        Pyramid p = defaultPyramids.get(pyramidId);
+        return p != null ? p.links() : List.of();
+    }
 }

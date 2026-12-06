@@ -39,7 +39,7 @@ public final class PyramidRollover {
         return next(Pyramids.links(pyramidId), year, tables);
     }
 
-    static <T> Map<Integer, List<T>> next(List<PyramidSeason.Link> links, int year, Map<Integer, List<T>> tables) {
+    public static <T> Map<Integer, List<T>> next(List<PyramidSeason.Link> links, int year, Map<Integer, List<T>> tables) {
         Map<Integer, List<T>> out = new LinkedHashMap<>();
         Map<Integer, List<T>> arrivals = new LinkedHashMap<>();
         Map<Integer, List<T>> leaving = new LinkedHashMap<>();

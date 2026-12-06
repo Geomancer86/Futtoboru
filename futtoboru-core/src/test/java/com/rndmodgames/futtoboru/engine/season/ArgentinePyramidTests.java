@@ -13,6 +13,7 @@ import java.util.Map;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.engine.temporal.CalendarRulesTestAccess;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
@@ -113,8 +114,22 @@ class ArgentinePyramidTests {
 
     @Test
     void argentinaRollsOverOnItsCalendarYear() {
-        assertEquals("1966", PyramidRollover.nextSeasonLabel(1965, "argentina"));
-        assertEquals("1967", PyramidRollover.nextSeasonLabel(1966, "argentina"));
-        assertEquals("1966-67", PyramidRollover.nextSeasonLabel(1965, "england"));
+        // the country calendar is installed by the database load; a pure test installs Argentina's own (C2-18d)
+        Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules> before = CalendarRulesTestAccess.installed();
+        Map<String, Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules>> beforeCountries =
+                CalendarRulesTestAccess.installedCountries();
+        try {
+            com.rndmodgames.futtoboru.engine.temporal.CalendarRules argentina = com.rndmodgames.futtoboru.engine.temporal.CalendarRules
+                    .read(new com.badlogic.gdx.utils.JsonReader().parse("{\"country\":\"argentina\",\"inverted\":true,"
+                            + "\"rollover\":\"01-01\",\"league\":{\"opens\":{\"onOrAfter\":\"04-23\",\"weekday\":\"sunday\"},"
+                            + "\"closes\":{\"onOrBefore\":\"08-20\",\"weekday\":\"sunday\"},\"founding\":\"02-21\",\"sources\":[]}}"),
+                            i -> null);
+            com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(Map.of(), Map.of("argentina", Map.of(1893, argentina)));
+            assertEquals("1966", PyramidRollover.nextSeasonLabel(1965, "argentina"));
+            assertEquals("1967", PyramidRollover.nextSeasonLabel(1966, "argentina"));
+            assertEquals("1966-67", PyramidRollover.nextSeasonLabel(1965, "england"));
+        } finally {
+            com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(before, beforeCountries);
+        }
     }
 }
