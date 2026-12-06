@@ -41,7 +41,7 @@ class LeagueDetailTests {
         assertTrue(england.playable());
         Value scotland = historical("england", "scottish-league", "scotland", 1);
         assertEquals(Detail.FULL, scotland.detail());
-        assertFalse(scotland.playable(), "Scotland stays AI only");
+        assertTrue(scotland.playable(), "Scotland is playable, as before LD-05 (FIX-LDSTART)");
         assertEquals(Source.COUNTRY, scotland.source());
         assertTrue(scotland.builds());
         Value argentina = historical("england", ForeignLeagues.ARGENTINA, "argentina", 1);

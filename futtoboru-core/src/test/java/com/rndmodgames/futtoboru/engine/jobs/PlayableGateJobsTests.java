@@ -6,13 +6,16 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.DetailPresets;
@@ -76,21 +79,49 @@ class PlayableGateJobsTests extends JobGameTestBase {
     }
 
     @Test
-    void scotlandIsAiOnlyInAnEnglishCareerWithAWhyLine() {
+    void scotlandIsPlayableInAnEnglishCareerUnlessMadeAiOnly() {
         Club scottish = new Club();
         scottish.setName("Test Thistle");
         scottish.setCountry(DatabaseLoader.getInstance().getCountryByDataId("scotland"));
-        assertFalse(LeagueDetail.playable(game, scottish));
-        assertFalse(jobs.playerMayHold(scottish));
-        String why = LeagueDetail.whyNotPlayable(game, scottish);
-        assertTrue(why.contains("AI only") && why.contains("Scotland"), why);
+        // FIX-LDSTART: the Historical world reproduces today: Scottish posts are open to an English career
+        assertTrue(LeagueDetail.playable(game, scottish));
+        assertTrue(jobs.playerMayHold(scottish));
+        assertEquals("", LeagueDetail.whyNotPlayable(game, scottish));
         Club english = new Club();
         english.setCountry(DatabaseLoader.getInstance().getCountryByDataId("england"));
         assertTrue(LeagueDetail.playable(game, english));
-        assertEquals("", LeagueDetail.whyNotPlayable(game, english));
-        // a career started in Scotland (SCOT-PLAY-1): its own country is playable, the recorded start wins
+        // a hand change makes Scotland AI only: the why line says so
+        WorldOptions.recordLeagueDetail(game, DetailPresets.TIERS, Map.of("scotland", Detail.SQUADS));
+        assertFalse(jobs.playerMayHold(scottish));
+        String why = LeagueDetail.whyNotPlayable(game, scottish);
+        assertTrue(why.contains("AI only") && why.contains("Scotland"), why);
+        // a career started in Scotland (SCOT-PLAY-1): the recorded start wins over the preset row
+        WorldOptions.recordLeagueDetail(game, DetailPresets.TIERS, Map.of());
         WorldOptions.recordStartCountry(game, "scotland");
         assertTrue(LeagueDetail.playable(game, scottish), "a Scottish career keeps its Scottish clubs");
         assertTrue(LeagueDetail.playable(game, english), "England stays playable by its row");
+    }
+
+    @Test
+    void anEnglishCareersBoardListsAScottishOpening() {
+        // the English career reaches 1890-91: the Scottish League is founded on 30 April 1890 and its clubs enter
+        LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(game, DatabaseLoader.getInstance(),
+                application.random(), null);
+        game.setGameDate(LocalDateTime.of(1890, 4, 30, 0, 0));
+        League sl = null;
+        for (League l : LeagueFoundingDay.daily(ctx, game.getGameDate())) {
+            sl = "scottish-league".equals(l.getDataId()) ? l : sl;
+        }
+        assertNotNull(sl, "the Scottish League is founded");
+        for (Club club : sl.getLeagueClubs()) {
+            staff.leavePost(club, manager); // a Scottish secretary's post falls vacant
+        }
+        becomeJobSeeker();
+        boolean scottish = false;
+        for (JobOpening job : jobs.getAvailableJobs()) {
+            Club club = game.getClubById(job.getClubId());
+            scottish |= club.getCountry() != null && "scotland".equals(club.getCountry().getDataId());
+        }
+        assertTrue(scottish, "FIX-LDSTART: a Scottish post is on an English career's board, as before LD-05");
     }
 }

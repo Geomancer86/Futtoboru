@@ -50,13 +50,13 @@ class LeagueDetailPlanTests {
         assertTrue(england.value().playable());
         LeagueDetailPlan.Row scotland = plan.row("scotland:1");
         assertEquals(Detail.FULL, scotland.value().detail());
-        assertFalse(scotland.value().playable(), "Scotland stays AI only");
+        assertTrue(scotland.value().playable(), "Scotland is playable, as before LD-05 (FIX-LDSTART)");
         assertTrue(scotland.playableAllowed());
         LeagueDetailPlan.Row argentina = plan.row("argentina:1");
         assertEquals(Detail.SCORES, argentina.value().detail());
         assertFalse(argentina.playableAllowed(), "no playable toggle below Quick");
         assertTrue(plan.problems().isEmpty());
-        assertEquals(12, plan.playableClubs());
+        assertEquals(12 + 11, plan.playableClubs());
     }
 
     @Test
@@ -85,10 +85,10 @@ class LeagueDetailPlanTests {
         plan.setPlayable("argentina:1", true);
         assertTrue(plan.row("argentina:1").value().playable());
         assertEquals(Boolean.TRUE, choices.leagueDetailPlayable().get("argentina:1"));
-        plan.setPlayable("scotland:1", true);
+        plan.setPlayable("scotland:1", false);
         String text = WorldOptions.encodeOverrides(choices.leagueDetailOverrides(), choices.leagueDetailPlayable());
         assertTrue(text.contains("argentina:1=full/play"), text);
-        assertTrue(text.contains("scotland:1=full/play"), text);
+        assertTrue(text.contains("scotland:1=full/ai"), text);
         plan.setDetail("argentina:1", Detail.SQUADS);
         assertFalse(plan.row("argentina:1").value().playable(), "playable needs Quick or Full");
         plan.setPlayable("argentina:1", true);
@@ -99,6 +99,7 @@ class LeagueDetailPlanTests {
     void theChecksSayWhatIsWrong() {
         NewCareerChoices choices = new NewCareerChoices();
         LeagueDetailPlan plan = plan(choices);
+        plan.setPlayable("scotland:1", false); // FIX-LDSTART: Scotland is playable in the Historical world
         plan.setPlayable("england:1", false);
         assertEquals(List.of(LeagueDetailPlan.Problem.CLUB_NOT_PLAYABLE, LeagueDetailPlan.Problem.NONE_PLAYABLE),
                 plan.problems());

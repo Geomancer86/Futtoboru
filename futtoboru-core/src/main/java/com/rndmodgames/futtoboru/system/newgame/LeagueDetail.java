@@ -30,7 +30,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * allows it.</li>
  * </ol>
  * Keyed by league data id until C2-05 brings pyramid levels. The Historical-world preset ({@link DetailPresets#TIERS},
- * the default and every older save's) reproduces today's world: England Full playable, Scotland Full AI only,
+ * the default and every older save's) reproduces today's world: England and Scotland Full playable (FIX-LDSTART),
  * Argentina (outside an Argentine career) and every other manifest league Scores.
  */
 public final class LeagueDetail {
