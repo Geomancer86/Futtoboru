@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -112,6 +113,31 @@
           "https://www.rsssf.org/tablesc/chile57.html"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957"
+        ],
+        "notes": "No round or date per match on the page."
       },
       "notes": "Calendar-year season: label 1957, every month in the start year (inverted)."
     }
@@ -243,6 +269,27 @@
         "https://www.rsssf.org/tablesc/chile57.html"
       ],
       "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; audax-italiano champions; San Luis lost 13 points (ineligible player) and was relegated instead of Universidad Catolica; the three relegation-group matches (Univ. Catolica, Ferrobadminton, O'Higgins) are in the _playoff file; exception filed for San Luis points."
+    },
+    {
+      "id": "peruvian-primera-division-1957",
+      "competition": "peruvian-primera-division",
+      "name": "1957 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "atletico-chalaco",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "ciclista-lima",
+        "sport-boys",
+        "mariscal-sucre-fc",
+        "porvenir-miraflores-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957"
+      ],
+      "notes": "R-885: 10 clubs, 90 first-stage matches from the results grid (no round or date); the first-stage table equals the rows; the printed points fit 2-1-0. Two liguillas followed (title: Alianza Lima, Atletico Chalaco, Sporting Cristal, Centro Iqueno, Universitario; relegation: the other five), cumulative tables of 22 games; Centro Iqueno champions; Porvenir Miraflores last and relegated. The page prints the liguilla scores only as unlabelled cells with no opponent, so the liguilla matches are not staged; the first-stage table is the staged table (liguilla totals in the row notes). Porvenir Miraflores new club."
     }
   ]
 }

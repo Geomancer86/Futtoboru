@@ -85609,5 +85609,40 @@
       "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
     ],
     "notes": "R-881: Deportivo Vasco, Venezuelan champion 1954 (amateur era); city not printed on the page, id suffix is a label."
+  },
+  {
+    "id": "porvenir-miraflores-lima",
+    "name": "Porvenir Miraflores",
+    "fullName": "Porvenir Miraflores",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957"
+    ],
+    "notes": "R-885: printed \"Porvenir Miraflores\" in the 1957 Peruvian Primera Division (10th in the first stage, last in the relegation liguilla, relegated to the Segunda Division 1958); promoted from the Segunda Division 1956 per the page. Founding date, city and ground not printed on the page; the Lima district of Miraflores is the name's place only. Not merged with miraflores-sporting-lima or club-el-porvenir on name alone."
+  },
+  {
+    "id": "mariscal-castilla",
+    "name": "Mariscal Castilla",
+    "fullName": "Mariscal Castilla",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+    ],
+    "notes": "R-885: printed \"Mariscal Castilla\" (grid code CMC) in the Peruvian Primera Division 1958 (5th in the first stage), 1959 (8th in the first stage) and 1960 (last, relegated to the Segunda Division 1961). Founding date, city and ground not printed. Not merged with mariscal-sucre-fc."
+  },
+  {
+    "id": "union-america-lima",
+    "name": "Union America",
+    "fullName": "Union America",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
+    ],
+    "notes": "R-885: printed \"Union America\" in the 1959 Peruvian Primera Division (10th in the first stage, last in the relegation liguilla, relegated to the Segunda Division 1960); the page says it was promoted from the Segunda Division 1958. City and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Not merged with any other Union club on name alone."
   }
 ]

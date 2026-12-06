@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -112,6 +113,31 @@
           "https://www.rsssf.org/tablesc/chile58.html"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+        ],
+        "notes": "No round or date per match on the page."
       },
       "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
     }
@@ -243,6 +269,27 @@
         "https://www.rsssf.org/tablesc/chile58.html"
       ],
       "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; santiago-wanderers champions on 34 points (Colo Colo and La Serena 33); Green Cross relegated on the 1956-58 average; Ferrobadminton not relegated (the page's rule: it competed in the first championship, 1933). La Serena = existing deportes-la-serena."
+    },
+    {
+      "id": "peruvian-primera-division-1958",
+      "competition": "peruvian-primera-division",
+      "name": "1958 Peruvian Primera Division",
+      "participants": [
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "universitario-de-deportes",
+        "mariscal-castilla",
+        "centro-iqueno-lima",
+        "alianza-lima",
+        "sporting-cristal",
+        "ciclista-lima",
+        "mariscal-sucre-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+      ],
+      "notes": "R-885: 10 clubs, 90 first-stage matches from the results grid; first-stage table staged; 2-1-0 fits; Sport Boys, Deportivo Municipal and Alianza Lima goals differ from the rows (exception). Two liguillas of 22-game cumulative tables, not staged (matches not printed): Sport Boys champions (26 points); Mariscal Sucre last in the relegation liguilla and relegated. Mariscal Castilla new club."
     }
   ]
 }

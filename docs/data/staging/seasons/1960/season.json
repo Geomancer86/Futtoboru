@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -87,6 +89,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1960, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile60.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile60.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile60.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -189,6 +241,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1960.htm"
       ],
       "notes": "R-882: 18 clubs, 306 rows (1960-06-11 to 1960-12-18); santos-futebol-clube champions; Ponte Preta, America and Corinthians (PP) relegated; table equals the rows for all 18 clubs. pt Wikipedia (same table, organiser FPF) says America, Juventus and Corinthians (PP) then played a Rebolo mini-tournament for the last two relegation places (Juventus stayed up); RSSSF prints no such matches, so they are not staged. New club corinthians-presidente-prudente."
+    },
+    {
+      "id": "chilean-primera-division-1960",
+      "competition": "chilean-primera-division",
+      "name": "1960 Primera Division (Chile)",
+      "participants": [
+        "colo-colo",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "everton-vina-del-mar",
+        "palestino",
+        "union-espanola",
+        "santiago-morning",
+        "cd-ohiggins",
+        "magallanes",
+        "audax-italiano",
+        "rangers-talca",
+        "san-luis-quillota",
+        "club-deportivo-ferrobadminton",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile60.html"
+      ],
+      "notes": "R-885: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; points 2-1-0. Colo Colo champions on 35 points. The page prints Magallanes relegated and Green Cross promoted (Universidad Catolica and Ferrobadminton also on 18 points; the page's three-season average table puts Magallanes last). Copa Chile and Second Division not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1960",
+      "competition": "peruvian-primera-division",
+      "name": "1960 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "sport-boys",
+        "sporting-cristal",
+        "deportivo-municipal-lima",
+        "centro-iqueno-lima",
+        "alianza-lima",
+        "atletico-chalaco",
+        "mariscal-sucre-fc",
+        "ciclista-lima",
+        "mariscal-castilla"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+      ],
+      "notes": "R-885: 10 clubs, 90 matches from the results grid, a single round robin of 18 games; 2-1-0 fits; Universitario, Deportivo Municipal, Centro Iqueno, Alianza Lima, Atletico Chalaco and Ciclista Lima goals differ from the rows (exception). Universitario champions; Mariscal Castilla last and relegated to the Segunda Division."
     }
   ]
 }

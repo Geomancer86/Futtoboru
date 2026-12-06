@@ -22,3 +22,8 @@ Source: es Wikipedia season pages, results grid with no round or date. The print
 
 ## Files
 `results_<Y>_peru.csv`, `league_table_<Y>_peru.csv` for 1956 to 1960; `results_<Y>_chile-pro.csv`, `league_table_<Y>_chile-pro.csv` and `results_1959_chile-pro_playoff.csv` for Chile; `seasons/1956..1960/season.json` (all existing editions, countries and calendars kept; Peru added to each, Chile added to 1959 and 1960); `table_exceptions_R-885.json` (1958, 1959, 1960 Peru).
+
+## Fold (R-885, 2026-12-06)
+- `incoming/R-885/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
