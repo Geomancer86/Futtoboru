@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TRF-02 (D73, TRANSFERS_ABROAD): market params by country/league | WORKSTATION | `ws/TRF-02` | 2026-12-06 |
 | ER65-01b (D73): goal-nets scope + remaining unscoped era reads | WORKSTATION | `ws/ER65-01b` | 2026-12-06 |
 | W65-03 (D73, WORLD_1965): FIFA + confederations as bodies | WORKSTATION | `ws/W65-03` | 2026-12-06 |
 | C2-02 (D73, COMPETITIONS_V2): parity harness | WORKSTATION | `ws/C2-02` | 2026-12-06 |
@@ -26,7 +27,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| TRF-02, TRF-04 | market params by country/league; multi-season engagements | Sonnet | TRANSFERS_ABROAD |
+| TRF-04 | multi-season engagements | Sonnet | TRANSFERS_ABROAD |
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
 **Fix first (red):**
