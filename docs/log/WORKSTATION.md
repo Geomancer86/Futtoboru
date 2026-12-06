@@ -1696,3 +1696,5 @@
 - 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.
 
 - 2026-12-06 · MERGE (develop) · RES-MERGE (research: Argentina real 1893-1950 via build_foreign, foreign tests 1950/1951/1952; Rio/SP to 1950 + Chile/Peru/Paraguay/Mexico to 1945 staging only; pack_ready Peru 3-1-0)
+
+- 2026-12-06 · CLAIM · FIX-RED486 · DEV #486/#487 red since PACK-89 (B3, 145fd213): 19 league-less Scottish clubs lack 1888-89 kits and ground places/descriptors (GroundHistory, VenueDisplay, GroundPitches, CastShadow, GroundStandsAll). B3 asleep; WS lands the fix instead of reverting (D57 owner-landing-fix hold)
