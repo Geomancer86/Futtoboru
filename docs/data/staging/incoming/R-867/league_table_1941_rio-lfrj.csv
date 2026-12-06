@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1941,1,fluminense-football-club,28,22,1,5,106,48,45,"champions; RSSSF prints only P and points, W D L GF GA from pt Wikipedia Campeonato Carioca de Futebol de 1941 (all equal the rows; Wikipedia names the Federacao Metropolitana de Futebol as organiser)",SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,2,clube-de-regatas-do-flamengo,28,20,4,4,85,32,44,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,3,botafogo-football-club,28,18,3,7,91,65,39,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,4,vasco-da-gama,28,15,7,6,69,39,37,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,5,madureira-esporte-clube,28,8,1,19,59,84,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,6,bangu-athletic-club,28,7,2,19,57,99,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,7,america-football-club-rio,18,3,6,9,30,44,12,level with Canto do Rio,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,7,canto-do-rio-niteroi,18,5,2,11,39,58,12,level with America,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,9,sao-cristovao-rio,18,4,2,12,28,72,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
+1941,10,bonsucesso-rio,18,2,4,12,28,51,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1941.htm
