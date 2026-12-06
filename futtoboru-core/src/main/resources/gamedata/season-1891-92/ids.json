@@ -3,7 +3,7 @@
     820000,
     829999
   ],
-  "next": 820095,
+  "next": 820098,
   "ids": {
     "continent": {},
     "country": {},
@@ -13,7 +13,8 @@
     "club": {
       "lancashire-fusiliers": 820085,
       "ligoniel": 820086,
-      "milltown": 820087
+      "milltown": 820087,
+      "broxburn-shamrock": 820095
     },
     "ground": {},
     "person": {
@@ -105,7 +106,9 @@
       "alex-sawers-1865": 820088,
       "james-maxwell-1865": 820089,
       "john-fortune-1865": 820090,
-      "thomas-mcinnes-1865": 820091
+      "thomas-mcinnes-1865": 820091,
+      "john-mccabe-1865": 820096,
+      "james-mccabe-1865": 820097
     },
     "region": {},
     "season": {},
@@ -141,7 +144,9 @@
     "club-link": {},
     "place": {},
     "match-official": {},
-    "official-season": {}
+    "official-season": {},
+    "pyramid": {},
+    "currency": {}
   },
   "retired": {}
 }

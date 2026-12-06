@@ -343,7 +343,7 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12,
-                     "scottish-cup": 35}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
+                     "scottish-cup": 37}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
     ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
     assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
     assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"
