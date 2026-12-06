@@ -179,8 +179,11 @@ public final class TeamSheets {
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
         CommitteeChange change = committeeChange(match, club, frozen, game, root);
         CommitteeNight.apply(frozen, change);
+        // TRF-06: a man signed after the competition's transfer deadline may not play in it this season (every club)
+        com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforce(frozen, match, club, game);
         // SUB-01: the bench the era names (rules.substitutesNamed; none before 1965), frozen with the eleven
         Bench.freeze(frozen, match, club, game);
+        com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforceBench(frozen, match, club, game);
         // MATCH-05: under the 1891 laws the sheet names its penalty man: the one chosen when he plays, else the best
         // by attributes (every club by the same rule, D31); nothing is named before the laws have the kick
         LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -354,6 +357,11 @@ public final class TeamSheets {
      * before the match's own injuries are applied (the recorder), so the reasons are those of kick-off.
      */
     public static List<Swap> swaps(Match match, Club club) {
+        return swaps(match, club, null);
+    }
+
+    /** TRF-06: {@link #swaps(Match, Club)}, also naming the men the transfer deadline barred from the match. */
+    public static List<Swap> swaps(Match match, Club club, SaveGame game) {
         List<Swap> out = new ArrayList<>();
         if (match == null || club == null || club.getId() == null || club.getTeamSheet() == null) {
             return out;
@@ -368,13 +376,17 @@ public final class TeamSheets {
             return out;
         }
         Map<Long, Player> squad = squadById(club);
+        java.util.Set<Long> barred = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player was = standing.getPlayerId(s) != null ? squad.get(standing.getPlayerId(s)) : null;
-            if (was == null || isAvailable(was) || was.getId().equals(frozen.getPlayerId(s))) {
+            boolean deadline = was != null && isAvailable(was) && barred.contains(was.getId());
+            if (was == null || (isAvailable(was) && !deadline) || was.getId().equals(frozen.getPlayerId(s))) {
                 continue;
             }
             Player in = frozen.getPlayerId(s) != null ? squad.get(frozen.getPlayerId(s)) : null;
-            out.add(new Swap(s, was, reasonOut(was), in));
+            out.add(new Swap(s, was, deadline ? Availability.Reason.DEADLINE : reasonOut(was), in));
         }
         return out;
     }
@@ -390,7 +402,7 @@ public final class TeamSheets {
         if (game == null || !isManaged(club, game)) {
             return null;
         }
-        List<Swap> swaps = swaps(match, club);
+        List<Swap> swaps = swaps(match, club, game);
         if (swaps.isEmpty()) {
             return null;
         }
@@ -499,6 +511,17 @@ public final class TeamSheets {
 
     /** Checks {@code sheet} against the club's squad. */
     public static Check check(TeamSheet sheet, Club club) {
+        return check(sheet, club, null, null);
+    }
+
+    /**
+     * TRF-06: {@link #check(TeamSheet, Club)} for {@code match} (the club's next match; null: no match read): a man
+     * signed after its competition's transfer deadline is named as one who cannot play, and is not counted fit.
+     */
+    public static Check check(TeamSheet sheet, Club club, SaveGame game, Match match) {
+        java.util.Set<Long> barred = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
         Map<Long, Player> squad = squadById(club);
         List<Integer> out = new ArrayList<>();
         List<Unavailable> unavailable = new ArrayList<>();
@@ -511,13 +534,21 @@ public final class TeamSheets {
             filled++;
             if (!isAvailable(p)) {
                 unavailable.add(new Unavailable(s, p, reasonOut(p)));
+            } else if (barred.contains(p.getId())) {
+                unavailable.add(new Unavailable(s, p, Availability.Reason.DEADLINE));
             }
             if (TeamRatings.outOfPosition(p, sheet.position(s))) {
                 out.add(s);
             }
         }
         boolean noCaptain = sheet.getCaptainId() == null || !sheet.isSelected(sheet.getCaptainId());
-        return new Check(filled, available(club).size(), Collections.unmodifiableList(out), noCaptain,
+        int fit = 0;
+        for (Player p : available(club)) {
+            if (!barred.contains(p.getId())) {
+                fit++;
+            }
+        }
+        return new Check(filled, fit, Collections.unmodifiableList(out), noCaptain,
                 Collections.unmodifiableList(unavailable));
     }
 

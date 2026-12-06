@@ -689,6 +689,9 @@ public final class Signings {
             if (club.getId() == null || Shortlists.isHuman(game, club)) {
                 continue;
             }
+            if (TransferDeadline.passed(game, club, day)) {
+                continue; // TRF-06: past its league's transfer deadline a man signed could not play: it stops buying
+            }
             ContractBand band = ContractManager.bandOf(game, club, season);
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
             int size = club.getPlayers().size();

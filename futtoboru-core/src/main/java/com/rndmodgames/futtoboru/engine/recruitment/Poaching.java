@@ -105,6 +105,9 @@ public final class Poaching {
             if (rival.getId() == null || Shortlists.isHuman(game, rival) || rivalBusy(game, rival)) {
                 continue;
             }
+            if (TransferDeadline.passed(game, rival, day)) {
+                continue; // TRF-06: past its league's transfer deadline the club stops buying for the run-in
+            }
             RandomSource rng = root.fork("recruit:poach:ai:" + CandidateSources.clubKey(rival) + ":" + day);
             if (rng.nextDouble() >= AI_APPROACH_A_WEEK) {
                 continue;
