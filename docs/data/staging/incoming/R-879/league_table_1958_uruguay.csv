@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1958,1,curcc,18,10,4,4,33,16,24,champions,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,2,nacional-uruguay,18,8,7,3,37,15,23,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,3,rampla-juniors-montevideo,18,10,3,5,29,18,23,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,4,sud-america-montevideo,18,7,7,4,20,16,21,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,5,montevideo-wanderers-uruguay,18,5,8,5,26,28,18,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,6,liverpool-montevideo,18,7,3,8,26,40,17,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,7,defensor-montevideo,18,5,6,7,32,32,16,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,8,cerro-montevideo,18,3,8,7,20,26,14,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,9,danubio-montevideo,18,2,9,7,24,35,13,,SRC:https://www.rsssf.org/tablesu/uru58.html
+1958,10,centro-atletico-fenix,18,3,5,10,24,45,11,relegated,SRC:https://www.rsssf.org/tablesu/uru58.html
