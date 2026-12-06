@@ -178,6 +178,8 @@ BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBund
 # FOUND-DIV3, a founder only a later pack holds, in a core-only tree), enum:<name>, enums:<name> (a list), list:<record spec
 # name>, map:<record spec name> (an object: id -> record), obj:<record spec name> (one nested object),
 # shares:<kind> (an object: id of that kind -> a share 0..1)
+# W65-01: AM Aug-May, SJ Sep-Jun, CY calendar year (WORLD_1965 calendar codes)
+COUNTRY_CALENDARS = {"AM", "SJ", "CY"}
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
          "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_category": ERA_CATEGORIES,
@@ -193,7 +195,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
-         "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
+         "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
+         "country_calendar": COUNTRY_CALENDARS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -261,7 +264,13 @@ SPECS = {
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
-                "currencyPerPound": ("num", False), "goldPerPound": ("num", False)},
+                "currencyPerPound": ("num", False), "goldPerPound": ("num", False),
+                # W65-01 (WORLD_1965 §5.4): a dated state (1965 USSR, GDR...): its first and last day, the states
+                # that took its place, its names by date, and the default calendar of its AI leagues
+                "from": ("date", False), "until": ("date", False), "successors": ("refs:country", False),
+                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False)},
+    # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
+    "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -920,6 +929,57 @@ def check_ground_history(rec: dict, where: str, rep: Report):
             rep.error(f"{where}.closed.successor", "a ground can't succeed itself")
 
 
+def _dated(v) -> bool:
+    return isinstance(v, str) and bool(DATE_RE.match(v))
+
+
+def check_country_dates(rec: dict, where: str, rep: Report):
+    """W65-01: a dated state runs forwards (`from` <= `until`), never succeeds itself, and its names by date are
+    in order (each `from` after the one before, inside the state's own dates, `until` not before `from`).
+    Partial dates compare as text: `1949` sorts before `1949-05-23`."""
+    start, end = rec.get("from"), rec.get("until")
+    if _dated(start) and _dated(end) and start > end:
+        rep.error(where, f"`from` {start} is after `until` {end}")
+    succ = rec.get("successors")
+    if isinstance(succ, list) and isinstance(rec.get("id"), str):
+        if rec["id"].lower() in [str(x).lower() for x in succ]:
+            rep.error(f"{where}.successors", "a country can't succeed itself")
+        dup = sorted({x for x in succ if succ.count(x) > 1})
+        if dup:
+            rep.error(f"{where}.successors", f"named twice: {', '.join(map(str, dup))}")
+    last = None
+    for i, n in enumerate(rec.get("nameHistory") or []):
+        if not isinstance(n, dict):
+            continue
+        f, u, w = n.get("from"), n.get("until"), f"{where}.nameHistory[{i}]"
+        if not _dated(f):
+            continue
+        if last is not None and f <= last:
+            rep.error(f"{w}.from", f"{f} is not after the name before ({last}): names run oldest first")
+        last = f
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if _dated(start) and f < start:
+            rep.error(f"{w}.from", f"{f} is before the country's `from` {start}")
+        if _dated(end) and f > end:
+            rep.error(f"{w}.from", f"{f} is after the country's `until` {end}")
+        if isinstance(n.get("name"), str) and not n["name"].strip():
+            rep.error(f"{w}.name", "empty")
+
+
+def country_name_on(rec: dict, day: str) -> str:
+    """W65-01: the name a country bore on `day` (yyyy, yyyy-mm or yyyy-mm-dd): the latest `nameHistory` entry whose
+    `from` is on or before it and whose `until` (when given) is not before it; else the record's `name`.
+    A partial `day` is compared as text, so `1949` is before an entry from `1949-05-23`."""
+    best = None
+    for n in rec.get("nameHistory") or []:
+        f, u = n.get("from"), n.get("until")
+        if isinstance(f, str) and f <= day and (not isinstance(u, str) or day <= u or day.startswith(u)):
+            if best is None or f >= best["from"]:
+                best = n
+    return best["name"] if best else rec.get("name", "")
+
+
 def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
     """P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in GameData)."""
     if spec_name in GROUND_FACTS:
@@ -932,6 +992,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
     elif spec_name == "place":
         check_place(rec, where, rep)
+    elif spec_name == "country":
+        check_country_dates(rec, where, rep)
     elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
     elif spec_name == "official_season":

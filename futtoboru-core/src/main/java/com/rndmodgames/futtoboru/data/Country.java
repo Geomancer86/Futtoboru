@@ -24,6 +24,9 @@ public class Country implements Serializable {
     // ARG-PLAY-4 (D71 Q3): the country's own money; null = pounds sterling
     private Currency currency;
 
+    // W65-01: names by date (West Germany 1949-1990...); null or empty = commonName always
+    private java.util.List<com.rndmodgames.futtoboru.system.data.CountryName> nameHistory;
+
     private League lowestActiveLeague;
     private League lowestAvailableLeague;
     
@@ -101,6 +104,20 @@ public class Country implements Serializable {
 
     public void setCurrency(Currency currency) {
         this.currency = currency;
+    }
+
+    public void setNameHistory(java.util.List<com.rndmodgames.futtoboru.system.data.CountryName> nameHistory) {
+        this.nameHistory = nameHistory;
+    }
+
+    /** W65-01: the name the country bore on a day (yyyy[-mm[-dd]]), else its common name */
+    public String getNameOn(String day) {
+        return com.rndmodgames.futtoboru.system.data.CountryName.nameOn(nameHistory, day, commonName);
+    }
+
+    /** W65-01: the name the country bore on a day, else its common name */
+    public String getNameOn(java.time.LocalDate day) {
+        return day == null ? commonName : getNameOn(day.toString());
     }
 
     public String getDataId() {

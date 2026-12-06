@@ -560,6 +560,7 @@ public class DatabaseLoader {
             country.setDataId(r.id());
             country.setCommonName(r.str("name"));
             country.setFormalName(r.str("formalName", ""));
+            country.setNameHistory(data.countryNames(r)); // W65-01: names by date (Country#getNameOn)
             country.setContinent(continentsById.get(data.get(GameData.CONTINENT, r.ref("continent")).runtimeId()));
             country.setDefaultCountry(r.bool("selectableByDefault", false));
             // ARG-PLAY-4 (D71 Q3): the country's own money, when it has one
