@@ -768,6 +768,13 @@ public class MatchResultScreenTable extends VisTable {
             this.add(MenCountTable.of(game, match, homeClub, awayClub, men)).width(column).padTop(UiTheme.space("xs")).row();
         }
 
+        // SUB-06: the substitutes of both sides (who came on, for whom, the minute; a named man who did not), only
+        // when either side named one (1965-66 on)
+        if (com.rndmodgames.futtoboru.engine.report.SubstituteWords.hasBench(match)) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_sub_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(substitutesTable(match)).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
         // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
         // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_stats_heading"))).width(column).padTop(UiTheme.space("md")).row();
@@ -1058,6 +1065,38 @@ public class MatchResultScreenTable extends VisTable {
             table.add(note).colspan(3).padTop(UiTheme.space("xs")).row();
         }
         return table;
+    }
+
+    /** SUB-06: the Substitutes block's name (tests) */
+    static final String SUBSTITUTES_NAME = "result-substitutes";
+
+    /** SUB-06: the home side's substitutes left, the away side's right ("Peacock for Charlton 43'", "Sub: Bailey (12)"). */
+    private VisTable substitutesTable(Match match) {
+        VisTable table = new VisTable(true);
+        table.setName(SUBSTITUTES_NAME);
+        SaveGame save = game.getSession().getGame();
+        List<String> home = com.rndmodgames.futtoboru.engine.report.SubstituteWords.lineUp(save, match, true,
+                LanguageModLoader::getValue);
+        List<String> away = com.rndmodgames.futtoboru.engine.report.SubstituteWords.lineUp(save, match, false,
+                LanguageModLoader::getValue);
+        float half = (cardInner() - UiTheme.space("md")) / 2f;
+        int rows = Math.max(Math.max(home.size(), away.size()), 1);
+        for (int i = 0; i < rows; i++) {
+            table.add(subCell(home, i)).width(half).left().top();
+            table.add(subCell(away, i)).width(half).left().top().row();
+        }
+        return table;
+    }
+
+    private static VisLabel subCell(List<String> lines, int i) {
+        if (lines.isEmpty() && i == 0) {
+            VisLabel none = CompetitionUi.dim(LanguageModLoader.getValue("match_sub_none"));
+            none.setWrap(true);
+            return none;
+        }
+        VisLabel label = new WrapLabel(i < lines.size() ? lines.get(i) : "");
+        label.setWrap(true);
+        return label;
     }
 
     /** F-06: one line per place, the home XI left and the away XI right, each "Name (7.4)"; the best man in gold. */
