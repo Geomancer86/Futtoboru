@@ -28,3 +28,8 @@ Sources: es Wikipedia "Campeonato colombiano 1956..1960"; "Competiciones oficial
 
 ## Left
 Ecuador (Guayaquil professional championship and any national Campeonato Ecuatoriano) 1956-1960: not started.
+
+## Fold (R-888, 2026-12-06)
+- `incoming/R-888/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
