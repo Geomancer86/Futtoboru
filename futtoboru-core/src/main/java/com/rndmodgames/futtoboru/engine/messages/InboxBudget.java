@@ -103,7 +103,8 @@ public final class InboxBudget {
     /** True for the budget's own letters and the weekly paper: neither counted nor folded. */
     static boolean isOwnOrPaper(Message m) {
         String type = m.getMessageType();
-        return MSG_DIGEST.equals(type) || MSG_QUIET.equals(type) || WeeklyPaper.MSG_TYPE.equals(type);
+        return MSG_DIGEST.equals(type) || MSG_QUIET.equals(type) || WeeklyPaper.MSG_TYPE.equals(type)
+                || ResultsDigest.MSG_TYPE.equals(type); // QOL-INBOX: the week's results digest
     }
 
     /** True when the letter counts against the week's cap (an informational letter in the tray or filed by hand). */
