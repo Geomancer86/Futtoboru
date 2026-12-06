@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1954,1,universidad-catolica,33,18,7,8,67,55,43,champions; aggregate of first stage and championship group,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,2,colo-colo,33,19,4,10,76,50,42,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,3,audax-italiano,33,13,14,6,68,53,40,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,4,club-deportivo-ferrobadminton,33,13,12,8,80,60,38,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,5,santiago-wanderers,33,14,9,10,67,52,37,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,6,green-cross-santiago,33,11,11,11,53,55,33,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,7,magallanes,33,10,11,12,53,59,31,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,8,palestino,33,9,10,14,67,75,28,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,9,santiago-morning,31,12,7,12,67,64,31,aggregate of first stage and relegation group,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,10,rangers-talca,31,9,10,12,55,58,28,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,11,universidad-de-chile,31,10,8,13,48,64,28,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,12,union-espanola,31,10,8,13,49,64,28,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,13,everton-vina-del-mar,31,9,5,17,45,59,23,,SRC:https://www.rsssf.org/tablesc/chile54.html
+1954,14,iberia-santiago,31,7,6,18,54,81,20,"relegated (RSSSF ""Relegated"")",SRC:https://www.rsssf.org/tablesc/chile54.html
