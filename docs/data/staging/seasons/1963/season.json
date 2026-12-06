@@ -481,6 +481,28 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
       ],
       "notes": "R-893: 11 clubs in two groups (group 1 of 5: 10 rows; group 2 of 6: 15 rows; table positions run on from group 1 to group 2, group in the note), then a final quadrangular of 12 matches (playoff csv). Barcelona champions (second title), Emelec runners-up; Defending champion Everest absent. Table equals the rows."
+    },
+    {
+      "id": "paraguayan-primera-division-1963",
+      "competition": "paraguayan-primera-division",
+      "name": "1963 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "san-lorenzo-paraguay",
+        "sportivo-luqueno",
+        "atletico-tembetary-paraguay"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para63.html"
+      ],
+      "notes": "R-897: 11 clubs, 22 rounds with a bye each (110 rows, RSSSF; dates printed as bracketed lists not assigned; the Sol de America v River Plate match abandoned at 0-0 in round 3 is staged once, as the replay of 28 Aug). Cerro Porteno champions. The playoff against 11th place Sportivo Luqueno v Tembetary (4-4, 2-2, 3-1; Tembetary relegated) is in the playoff file; the promotion/relegation playoff Rubio Nu v Sportivo Luqueno (2-1, 1-1; Rubio Nu promoted) is not staged (Rubio Nu is not a participant). Table equals the rows for all 11 clubs."
     }
   ]
 }

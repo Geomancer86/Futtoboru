@@ -9,7 +9,8 @@
     "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -216,6 +217,33 @@
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
       ],
       "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1965-66",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1965-66 Liga Mayor",
+      "participants": [
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "cd-guadalajara",
+        "monterrey-mexico-1956",
+        "atlante-mexico-city",
+        "pumas-unam",
+        "necaxa-mexico-city",
+        "atletico-morelia",
+        "club-leon",
+        "deportivo-irapuato",
+        "cd-veracruz",
+        "deportivo-toluca",
+        "cruz-azul",
+        "ciudad-madero-mexico",
+        "cd-oro-guadalajara",
+        "club-atletico-zacatepec"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex66.html"
+      ],
+      "notes": "R-897: Liga Mayor 1965-66: 16 clubs, 30 rounds, 240 matches staged (27 May to 19 Dec 1965); every round prints two or three dates, so match dates are blank except the four matches dated by their own printed line (suspended by rain or storm and played on the next day: America v Ciudad Madero 27 Aug, UNAM v Oro 10 Sep, Atlante v Irapuato 24 Sep; Monterrey v Zacatepec suspended at 1-1 in 65 minutes by electric failure and finished on 26 Sep, staged once with the final 2-1). America champions, Zacatepec relegated, Nuevo Leon promoted (printed, not a participant). Table equals the rows for 14 of 16 clubs; Guadalajara GA and Necaxa GA differ (exception)."
     }
   ],
   "calendar": {
@@ -274,5 +302,6 @@
       }
     ],
     "notes": "League Cup not staged: no participants or dates fetched in R-808."
-  }
+  },
+  "countryCalendars": []
 }

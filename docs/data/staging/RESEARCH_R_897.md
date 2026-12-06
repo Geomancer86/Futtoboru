@@ -29,3 +29,9 @@ Existing ids: Paraguay `olimpia-asuncion`, `nacional-asuncion`, `river-plate-asu
 
 ## Left
 - es Wikipedia cross-check of the five tables (not done), Segunda divisions and cups not staged.
+
+## Fold (R-897, 2026-12-06)
+- `incoming/R-897/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1966-67/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

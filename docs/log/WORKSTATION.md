@@ -1699,3 +1699,4 @@
 - 2026-12-06 · MERGE (research) · R-883 (Arg+Uru 1961-65; argentina.csv to 1965), R-885 (Chile 1959-60, Peru 1956-60), R-886 (Mexico to 1959-60, Paraguay to 1960). CLAIM R-887..R-889.
 - 2026-12-06 · MERGE (research) · R-887 (Rio 1961-65, SP 1961-62), R-888 (Colombia/BOL/VEN 1956-60), R-889 (Chile/Peru 1961-65; 10 missing editions restored, edition audit added to fold checklist). CLAIM R-890..R-892.
 - 2026-12-06 · MERGE (research) · R-890 (SP 1963-65, Mexico to 1961-62), R-891 (Ecuador 1956-60 + national championship), R-892 (Colombia/BOL/VEN 1961-65), R-894 (Mexico to 1964-65). CLAIM R-895, R-896.
+- 2026-12-06 · MERGE (research) · R-893 (Ecuador 1961-65, Paraguay 1961-62), R-895 (Chile 1966-70, Peru 1966), R-896 (Rio 1966-70, SP 1966-67), R-897 (Paraguay 1963-65, Mexico to 1966-67). CLAIM R-898..R-900.

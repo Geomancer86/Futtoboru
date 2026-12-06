@@ -478,6 +478,26 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1965"
       ],
       "notes": "R-893: 8 clubs, 8 rounds of 4 (32 rows from RSSSF: the es Wikipedia fecha tables are empty; the table is the es Wikipedia table). Four Aucas matches (rounds 2, 3, 4, 7) are awards without goals (Aucas lost them for an ineligible player). Emelec champions (unbeaten); 9 de Octubre runners-up after an extra match v Barcelona 1-1 (playoff csv; Patria declined). Printed table disagrees with the rows for 4 clubs because of the awards (exception filed)."
+    },
+    {
+      "id": "paraguayan-primera-division-1965",
+      "competition": "paraguayan-primera-division",
+      "name": "1965 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "san-lorenzo-paraguay",
+        "club-rubio-nu"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para65.html"
+      ],
+      "notes": "R-897: 9 clubs, 18 rounds with a bye each (72 rows). Olimpia and Guarani tied on 23 points: the championship playoff (Jan 1966, three matches) is in the playoff file, Olimpia champions. San Lorenzo and Presidente Hayes tied on promedio: relegation playoff (5-1, 2-1; Presidente Hayes relegated) in the playoff file. The Rubio Nu v Nacional match abandoned at 1-2 (Nov 26) is staged once as the Dec 9 continuation, an award to Rubio Nu without goals; the printed table keeps its goals (exception for Rubio Nu and Nacional)."
     }
   ]
 }

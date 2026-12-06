@@ -481,6 +481,27 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
       ],
       "notes": "R-893: 8 clubs, single round-robin of 28 grid rows (no dates printed), then a final triangular of 3 matches dated 14, 17 and 20 Jan 1965 (playoff csv; its printed table row for Dep.Quito, GF 0 GC 2, contradicts its two 1-0 wins and is not staged). Dep.Quito champions (first title), El Nacional runners-up; the Guayas clubs did not take part. Table equals the rows."
+    },
+    {
+      "id": "paraguayan-primera-division-1964",
+      "competition": "paraguayan-primera-division",
+      "name": "1964 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "san-lorenzo-paraguay",
+        "club-rubio-nu"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para64.html"
+      ],
+      "notes": "R-897: 10 clubs, 18 rounds (90 rows, RSSSF; dates printed as bracketed lists, not assigned to single matches). Guarani champions; Sol de America relegated. The Libertad v Sportivo Luqueno relegation playoff is not staged (Sportivo Luqueno is not a participant). Table equals the rows for all 10 clubs."
     }
   ]
 }
