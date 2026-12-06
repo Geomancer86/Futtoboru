@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-SUBORDER (D31): tactical order silently dropped when the one substitute goes to a hurt man | WORKSTATION | `ws/FIX-SUBORDER` | 2026-12-06 |
 | FIX-SCOTPIN (D31): ScotlandStartEnglandUnchangedTest digest stale on develop (60e438c1/125 vs pinned d9a7ef70/126) | WORKSTATION | `ws/FIX-SCOTPIN` | 2026-12-06 |
-| SUB-07 (D73, SUBSTITUTES): tactical substitutes from 1966-67 | WORKSTATION | `ws/SUB-07` | 2026-12-06 |
 | C2-08 (D73, COMPETITIONS_V2): test matches + playoff links | WORKSTATION | `ws/C2-08` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
 | FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
