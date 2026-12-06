@@ -28,3 +28,9 @@ Sources: RSSSF `tablesm/mex71.html` and `mex72.html` (read through the fetch too
 
 ## Files
 - Seasons: `seasons/1970-71`, `seasons/1971-72` (new, minimal, edition each); `seasons/1972/season.json` (all existing content kept; countries colombia and ecuador added with placeholder countryCalendars; two editions added). No new clubs, so no `clubs.json`. `table_exceptions_R-908.json`: 1 entry, kind conflict.
+
+## Fold (R-908, 2026-12-06)
+- `incoming/R-908/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1970-71/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971-72/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

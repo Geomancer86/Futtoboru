@@ -856,6 +856,9 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-905 | Peru + Uruguay 1971-1972 | merged (research) | Uruguay 1971-72 (rows equal bar Penarol 1972 printed points and a walkover award; stage 2 / relegation in _playoff), Peru 1971-72 tables only (no free source prints results; 1972 Liguilla in _playoff); FBC Melgar = foot-ball-club-melgar (melgar-1966-peru: duplicate review) |
 | R-906 | Colombia + Ecuador 1971-1972, Mexico 1970-71..1971-72 | merged (research, part) | Colombia 1971 (Apertura rows only; table = sum of both printed tables; cuadrangular + desempate in _playoff, PM blanked two inferred years), Ecuador national 1971 (tables only); PM added missing 1971 calendars; Colombia/Ecuador 1972 + Mexico 1970-72 left |
 | R-907 | Chile 1973-1974, Rio + Sao Paulo 1973 | merged (research) | Chile 1973 (9-club goal page-own conflict) + 1974 (equal; Liguilla in _playoff), Rio 1973 (all stages, equal), Sao Paulo 1973 (both turns equal; table = sum of turns; final in _playoff) |
-| R-908 | Mexico 1970-71..1971-72, Colombia + Ecuador national 1972 | running | `ws/R-R-908` 2026-12-06 |
+| R-908 | Mexico 1970-71..1971-72, Colombia + Ecuador national 1972 | merged (research) | Mexico 1970-71 + 1971-72 (two groups as one table, all equal; liguillas/relegation in _playoff), Colombia 1972 (grid rows home=row; both tournament tables equal; table = sum), Ecuador national 1972 (grid rows; one LDU-El Nacional cell conflict) |
 | R-909 | Peru + Uruguay 1973-1974 | merged (research) | Uruguay 1973-74 (equal first pass; 1974 Liguilla in _playoff), Peru 1973-74 first-stage tables only (no results printed; 2-1-0) |
 | R-910 | Rio + Sao Paulo 1974, Chile 1975 | merged (research) | Rio 1974 (all stages equal), Sao Paulo 1974 (turn tables; 7-club page-own exception; finals in _playoff), Chile 1975 (equal; Liguilla + relegation in _playoff) |
+| R-911 | Mexico 1972-73..1973-74, Colombia + Ecuador national 1973 | running | `ws/R-R-911` 2026-12-06 |
+| R-912 | Peru + Uruguay 1975-1976 | running | `ws/R-R-912` 2026-12-06 |
+| R-913 | Rio + Sao Paulo 1975, Chile 1976 | running | `ws/R-R-913` 2026-12-06 |
