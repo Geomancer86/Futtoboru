@@ -1,0 +1,48 @@
+[
+  {
+    "id": "selkirk-1965",
+    "name": "Selkirk",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Selkirk, printed in the 1965-66 Scottish Cup first preliminary round (Gala Fairydean 6-1 Selkirk). Not merged with the staged `selkirk` (printed on 1891-92 pages) on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
+    "id": "peebles-rovers-1965",
+    "name": "Peebles Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Peebles Rovers, printed in the 1965-66 Scottish Cup first preliminary round (Dumbarton 2-2 Peebles Rovers, replay Peebles Rovers 2-3 Dumbarton). Not merged with the staged `peebles-rovers` (a 1923-26 Division Three table record) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "glasgow-university-1965",
+    "name": "Glasgow University",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Glasgow University, printed in the 1965-66 Scottish Cup second preliminary round (Glasgow University 1-2 Dumbarton). Not merged with the staged `glasgow-university` (1888-89 pages) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fraserburgh-1965",
+    "name": "Fraserburgh",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Fraserburgh, printed in the 1965-66 Scottish Cup second preliminary round (Ayr United 1-0 Fraserburgh). Not merged with the staged `fraserburgh` (a 1921-22 placeholder) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gala-fairydean-rovers",
+    "name": "Gala Fairydean Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "https://www.londonhearts.com/scores/a1960/montrose1966.htm"
+    ],
+    "notes": "RP-06: printed `Gala Fairydean` on Wikipedia and `Gala Fairydean Rovers` on londonhearts.com in the 1965-66 Scottish Cup preliminary rounds (Gala Fairydean 6-1 Selkirk; Gala Fairydean 4-5 Montrose). Not merged with the staged `gala-fairydean` (printed in 1919-20 and 1921-22 cup ties) on the name alone; no founding year read. confidence placeholder."
+  }
+]
