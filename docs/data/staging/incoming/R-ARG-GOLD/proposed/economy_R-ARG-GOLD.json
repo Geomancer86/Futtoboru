@@ -1,0 +1,376 @@
+[
+  {
+    "season": "1885",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "the 1885 premium was '37 per cent' (Ch. X p.164-165)",
+    "value": 37,
+    "unit": "percent above gold par",
+    "printed": "the 1885 premium was '37 per cent' (Ch. X p.164-165)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Ch. I of the same book prints 'ranged from 35 per cent in 1885'; the two statements conflict inside the book, both kept here."
+  },
+  {
+    "season": "1885",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "premium 'ranged from 35 per cent in 1885' (Ch. I)",
+    "value": 35,
+    "unit": "percent above gold par",
+    "printed": "premium 'ranged from 35 per cent in 1885' (Ch. I)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Conflicts with Ch. X (37); lower bound of the range, not necessarily the annual average."
+  },
+  {
+    "season": "1886",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "'39 per cent' for 1886 (Ch. XIII footnote p.196)",
+    "value": 39,
+    "unit": "percent above gold par",
+    "printed": "'39 per cent' for 1886 (Ch. XIII footnote p.196)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1887",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "the 1887 premium '35 per cent' (Ch. X)",
+    "value": 35,
+    "unit": "percent above gold par",
+    "printed": "the 1887 premium '35 per cent' (Ch. X)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1888",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "'48 per cent, the average for 1888' (p.114)",
+    "value": 48,
+    "unit": "percent above gold par",
+    "printed": "'48 per cent, the average for 1888' (p.114)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1889",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "'From 91 per cent in 1889' (footnote)",
+    "value": 91,
+    "unit": "percent above gold par",
+    "printed": "'From 91 per cent in 1889' (footnote)",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Printed in a footnote as the 1889 figure; the same page gives only monthly averages (Feb 1889 = 55)."
+  },
+  {
+    "season": "1890",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "Yearly Averages of Gold Premium 1890-95, p.138: 1890 151",
+    "value": 151,
+    "unit": "percent above gold par",
+    "printed": "Yearly Averages of Gold Premium 1890-95, p.138: 1890 151",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Table built from monthly averages of the national department of statistics."
+  },
+  {
+    "season": "1891",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "Yearly Averages, p.138: 1891 287",
+    "value": 287,
+    "unit": "percent above gold par",
+    "printed": "Yearly Averages, p.138: 1891 287",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Corroborated by '287 per cent, the average for 1891' (p.114); Wikipedia prints 3.87 paper per gold in 1891 (consistent with premium 287)."
+  },
+  {
+    "season": "1892",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "Yearly Averages, p.138: 1892 232",
+    "value": 232,
+    "unit": "percent above gold par",
+    "printed": "Yearly Averages, p.138: 1892 232",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1893",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "Yearly Averages, p.138: 1893 224",
+    "value": 224,
+    "unit": "percent above gold par",
+    "printed": "Yearly Averages, p.138: 1893 224",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1894",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "Yearly Averages p.138 and table 'Balance of Payments, Gold Premium...1894-1900' p.155: 1894 257",
+    "value": 257,
+    "unit": "percent above gold par",
+    "printed": "Yearly Averages p.138 and table 'Balance of Payments, Gold Premium...1894-1900' p.155: 1894 257",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1895",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.138 and p.155: 1895 244",
+    "value": 244,
+    "unit": "percent above gold par",
+    "printed": "p.138 and p.155: 1895 244",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1896",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.155 table: 1896 196; also '196 per cent' footnote p.196",
+    "value": 196,
+    "unit": "percent above gold par",
+    "printed": "p.155 table: 1896 196; also '196 per cent' footnote p.196",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1897",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.155 table: 1897 191",
+    "value": 191,
+    "unit": "percent above gold par",
+    "printed": "p.155 table: 1897 191",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. "
+  },
+  {
+    "season": "1898",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.155 table: 1898 158",
+    "value": 158,
+    "unit": "percent above gold par",
+    "printed": "p.155 table: 1898 158",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Same book prints monthly Aug 1898 176 and Dec 1898 112."
+  },
+  {
+    "season": "1899",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.155 table: 1899 125",
+    "value": 125,
+    "unit": "percent above gold par",
+    "printed": "p.155 table: 1899 125",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Conversion rate fixed in 1899 at a premium of 127.27 per cent (footnote p.160)."
+  },
+  {
+    "season": "1900",
+    "club": null,
+    "item": "gold-premium-pct",
+    "amount": "p.155 table: 1900 131",
+    "value": 131,
+    "unit": "percent above gold par",
+    "printed": "p.155 table: 1900 131",
+    "source": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "sources": [
+      "https://archive.org/stream/argentineinterna00willuoft/argentineinterna00willuoft_djvu.txt"
+    ],
+    "confidence": "unverified",
+    "notes": "Williams (Harvard UP 1920, archive.org scan, OCR text read via fetch tool); premium = per cent of paper above gold par, as printed; not interpolated. Last year of Williams' period."
+  },
+  {
+    "season": "1884",
+    "club": null,
+    "item": "gold-paper-parity",
+    "amount": "paper peso at par with the gold unit in 1884",
+    "value": 1,
+    "unit": "paper peso per gold peso",
+    "printed": "paper peso at par with the gold unit in 1884",
+    "source": [
+      "https://en.wikipedia.org/wiki/Argentine_peso_moneda_nacional"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_peso_moneda_nacional"
+    ],
+    "confidence": "unverified",
+    "notes": "en Wikipedia; es Wikipedia Caja de Conversion prints '1884: 1 a 1'. Williams: '1883-84 gold at par'. Single point, not an annual series."
+  },
+  {
+    "season": "1891",
+    "club": null,
+    "item": "gold-paper-ratio",
+    "amount": "3.87 per peso in gold",
+    "value": 3.87,
+    "unit": "paper pesos per gold peso",
+    "printed": "3.87 per peso in gold",
+    "source": [
+      "https://en.wikipedia.org/wiki/Argentine_peso_moneda_nacional"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_peso_moneda_nacional"
+    ],
+    "confidence": "unverified",
+    "notes": "Cross-check of Williams 287 percent premium."
+  },
+  {
+    "season": "1899",
+    "club": null,
+    "item": "official-parity",
+    "amount": "2,27 pesos papel por cada peso oro (nueva relacion cambiaria 1899)",
+    "value": 2.27,
+    "unit": "paper pesos per gold peso",
+    "printed": "2,27 pesos papel por cada peso oro (nueva relacion cambiaria 1899)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Caja_de_Conversi%C3%B3n_(Argentina)"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Caja_de_Conversi%C3%B3n_(Argentina)"
+    ],
+    "confidence": "unverified",
+    "notes": "en Wikipedia prints 2.25; Williams p.160 prints 127.27 per cent premium (= 2.2727). The printed forms differ; 2.2727 is not printed on Wikipedia."
+  },
+  {
+    "season": "1914-1927",
+    "club": null,
+    "item": "float-average",
+    "amount": "flotando ... en un promedio de 2,70 pesos papel por peso oro",
+    "value": 2.7,
+    "unit": "paper pesos per gold peso (period average)",
+    "printed": "flotando ... en un promedio de 2,70 pesos papel por peso oro",
+    "source": [
+      "https://es.wikipedia.org/wiki/Caja_de_Conversi%C3%B3n_(Argentina)"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Caja_de_Conversi%C3%B3n_(Argentina)"
+    ],
+    "confidence": "unverified",
+    "notes": "Caja closed 1914 (WWI), reopened 1927; period average only, no annual values found."
+  },
+  {
+    "season": "1927",
+    "club": null,
+    "item": "official-parity",
+    "amount": "2,27 pesos papel por 1 peso oro (parity restored Aug 1927)",
+    "value": 2.27,
+    "unit": "paper pesos per gold peso",
+    "printed": "2,27 pesos papel por 1 peso oro (parity restored Aug 1927)",
+    "source": [
+      "https://www.teseopress.com/cajadeconversion/chapter/v-los-anos-veinte-1919-1928/"
+    ],
+    "sources": [
+      "https://www.teseopress.com/cajadeconversion/chapter/v-los-anos-veinte-1919-1928/"
+    ],
+    "confidence": "unverified",
+    "notes": "Caja closed again Dec 1929 (es Wikipedia); Banco Central 1935."
+  }
+]
