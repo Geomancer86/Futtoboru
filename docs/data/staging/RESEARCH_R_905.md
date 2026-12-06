@@ -27,3 +27,8 @@ Sources: es Wikipedia "Campeonato Descentralizado 1971" and "1972", "Campeonato 
 
 ## Left over
 Peru 1971 and 1972 match results (the es Wikipedia pages print none; the Preliminar zone tables of 1972 are in the edition note only), a second source for both Peru seasons (RSSSF 404), RSSSF `uru71`/`uru72` as a second source for Uruguay.
+
+## Fold (R-905, 2026-12-06)
+- `incoming/R-905/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

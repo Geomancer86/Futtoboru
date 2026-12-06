@@ -5958,5 +5958,29 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc"
+    ],
+    "reason": "The printed table has Penarol 22 played, 10 W, 8 D, 4 L, 26 GF, 13 GA, +13 and 29 points (re-read verbatim once); 10 W and 8 D give 28, the staged rows (22 lines, round 22 the W.O. loss at Huracan Buceo, re-read verbatim once) give 10-8-4, 26-13 and 28, and the cumulative 1971+1972 table on the same page prints 28 for 1972. Rows kept as printed, table points kept as printed (29). Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "club-atletico-grau"
+    ],
+    "reason": "The Torneo Descentralizado row of Atletico Grau prints 30 played, 11 W, 7 D, 12 L, 38 GF, 47 GA, -9 and 31 points (re-read verbatim once); 11 W and 7 D give 29 under the 2-1-0 system that fits every other row. The page prints no result of the round, so there are no rows to check it against. Printed value kept (31).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ]
   }
 ]
