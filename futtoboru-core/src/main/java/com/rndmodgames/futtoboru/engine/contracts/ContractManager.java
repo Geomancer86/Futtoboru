@@ -1548,10 +1548,10 @@ public class ContractManager {
         }
         // CARRY-92: a Second Division club (from 1892) is a Football League member: the League's band, money and
         // retain and transfer, not the Alliance's (every club alike, D31)
-        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeagueDivision(g, club)) {
+        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inPyramid(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL)) {
             return ContractBand.LEAGUE;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
+        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL) != null ? ContractBand.ALLIANCE
                 : ContractBand.OTHER;
     }
 
@@ -1567,7 +1567,7 @@ public class ContractManager {
 
     /** ALL-01a: true once the Football League (by id, not any league) has its clubs. */
     static boolean hasLeagueClubs(SaveGame g) {
-        return com.rndmodgames.futtoboru.engine.season.Leagues.footballLeagueFormed(g);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.formed(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
     }
 
     /** ALL-01a: a League club is a member of the Football League (by id); another league's club is not. */
@@ -1575,7 +1575,7 @@ public class ContractManager {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }
-        return com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeague(g, club);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.lists(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), club);
     }
 
     /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order */
