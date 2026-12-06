@@ -196,6 +196,11 @@ public class DatabaseLoader {
      */
     private static DatabaseLoader current;
 
+    /** LD-03: the database when it is built, else null (never loads: a pure question may ask without building it). */
+    public static synchronized DatabaseLoader loadedOrNull() {
+        return current != null && current.loaded ? current : null;
+    }
+
     /** The database object, built or not (never loads). */
     private static synchronized DatabaseLoader holder() {
         if (current == null) {
@@ -463,7 +468,7 @@ public class DatabaseLoader {
         loadCompetitions(data);
         loadPeople(data, rng);
         loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
-        foundedLeagues.removeIf(f -> !foundsInThisCareer(f)); // ARG-PLAY-7: after the career's calendar is known
+        foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
         loadSeasons(data, dataIds, rng);
         loadGrounds(data);
         numberAuthorities(data, dataIds);
@@ -934,15 +939,15 @@ public class DatabaseLoader {
     }
 
     /**
-     * ARG-PLAY-7: true when a league founded during the game is founded in this career. A league of a calendar-year
-     * country (the Argentine Association Football League of 21 February 1893) is founded only in a career on that
-     * country's calendar (an Argentina 1891 start): elsewhere the country is followed by its AI digest
-     * ({@code engine/foreign/ForeignLeagues}), so an England career never builds it. Every other founded league (the
-     * Scottish and Irish Leagues, England's Third Division) is kept as before.
+     * ARG-PLAY-7, LD-03: true when a league founded during the game is founded in this career: when the league
+     * detail resolver ({@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail#atBuild}) gives it Quick or Full.
+     * In the Historical-world preset that is today's rule: the Argentine Association Football League of 21 February
+     * 1893 is Scores outside an Argentine career (its AI digest, {@code engine/foreign/ForeignLeagues}) and Full in
+     * one (the start country); the Scottish and Irish Leagues and England's Third Division are Full.
      */
-    static boolean foundsInThisCareer(com.rndmodgames.futtoboru.system.data.FoundedLeague f) {
-        return !calendarYearCountry(f)
-                || f.countryDataId().equals(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.country());
+    static boolean foundsInThisCareer(GameData data, com.rndmodgames.futtoboru.system.data.FoundedLeague f) {
+        return com.rndmodgames.futtoboru.system.newgame.LeagueDetail.atBuild(data, f.competitionDataId(),
+                f.countryDataId(), data.competitionLevel(f.competitionDataId())).builds();
     }
 
     /** ARG-PLAY-7: true when the founded league's country plays calendar-year seasons (Argentina) */
