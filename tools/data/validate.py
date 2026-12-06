@@ -903,7 +903,10 @@ SPECS.update({
                     "notes": ("str", False)},
     "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
                        "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
-                       "notes": ("str", False)},
+                       "clubs": ("list:ladder_club", False), "notes": ("str", False)},
+    # MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
+    "ladder_club": {"club": ("ref:club", True), "rungs": ("list:ladder_step", True),
+                    "select": ("enum:power_holder", False), "notes": ("str", False)},
     "ladder_step": {"of": ("str", True), "from": ("date", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     "ladder_label": {"of": ("str", True), "label": ("str", True), "native": ("str", False), "from": ("date", False),
@@ -980,6 +983,34 @@ def check_role_ladder(rec: dict, spec_name: str, where: str, rep: Report):
         for r in held:
             if not any(of == r and frm is None for of, frm in labelled):
                 rep.error(f"{where}.labels", f"rung `{r}` has no undated label")
+        seen_clubs = set()
+        for i, c in items("clubs"):
+            w = f"{where}.clubs[{i}]"
+            if c.get("club") in seen_clubs:
+                rep.error(w, f"club `{c.get('club')}` listed twice")
+            seen_clubs.add(c.get("club"))
+            if c.get("select") not in (None, "committee", "top-post"):
+                rep.error(f"{w}.select", f"`{c.get('select')}` is not `committee` or `top-post`")
+            mine = {}
+            for j, s in ((j, s) for j, s in enumerate(c.get("rungs") or []) if isinstance(s, dict)):
+                of = s.get("of")
+                if of not in set(LADDER_RUNGS):
+                    rep.error(f"{w}.rungs[{j}].of", f"`{of}` is not one of {list(LADDER_RUNGS)}")
+                    continue
+                if of in mine:
+                    rep.error(f"{w}.rungs[{j}].of", f"`{of}` listed twice")
+                    continue
+                mine[of] = s.get("from")
+                if of not in steps:
+                    rep.error(f"{w}.rungs[{j}].of", f"the country has no `{of}` rung")
+                elif date_key(s.get("from")) < date_key(steps[of]):
+                    rep.error(f"{w}.rungs[{j}].from", f"{s.get('from')} is before the country's `{of}` ({steps[of]})")
+                if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                    rep.error(f"{w}.rungs[{j}].sources", "empty (only an `estimate` or `placeholder` may have no source)")
+            own = [r for r in LADDER_RUNGS if r in mine]
+            for lower, upper in zip(own, own[1:]):
+                if date_key(mine[upper]) < date_key(mine[lower]):
+                    rep.error(f"{w}.rungs", f"`{upper}` ({mine[upper]}) comes before `{lower}` ({mine[lower]})")
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),

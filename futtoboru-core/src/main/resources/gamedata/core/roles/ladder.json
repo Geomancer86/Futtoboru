@@ -313,6 +313,37 @@
             "of": "youth-coach",
             "label": "Youth coach"
           }
+        ],
+        "clubs": [
+          {
+            "club": "stoke",
+            "rungs": [
+              {
+                "of": "secretary-manager",
+                "from": "1884",
+                "confidence": "medium",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Harry_Lockett",
+                  "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C."
+                ],
+                "notes": "Harry Lockett, secretary-manager from 1884 (docs/data/history/clubs/stoke.md)"
+              }
+            ]
+          },
+          {
+            "club": "wolverhampton-wanderers",
+            "rungs": [
+              {
+                "of": "secretary-manager",
+                "from": "1885-08",
+                "confidence": "medium",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Jack_Addenbrooke"
+                ],
+                "notes": "Jack Addenbrooke, the first paid secretary-manager from Aug 1885 (docs/data/history/clubs/wolverhampton-wanderers.md)"
+              }
+            ]
+          }
         ]
       },
       {
