@@ -589,6 +589,7 @@ public class DatabaseLoader {
             leaguesByCountry.put(country.getId(), new ArrayList<>());
             clubsByCountry.put(country.getId(), new ArrayList<>());
         }
+        com.rndmodgames.futtoboru.system.data.StatesByDate.linkPredecessors(countries); // W65-15: a club's state by date
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
         com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
@@ -1523,6 +1524,7 @@ public class DatabaseLoader {
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
         club.setCountry(countriesByDataId.get(record.ref("country")));
+        club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
         club.setClubBalance(startingBalance(season, club.getDataId(), true));
         DataRecord ground = groundOf(data, record.id(), season);
@@ -1585,6 +1587,7 @@ public class DatabaseLoader {
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
         club.setCountry(countriesByDataId.get(record.ref("country")));
+        club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
         club.setClubBalance(startingBalance(year, club.getDataId(), false));
         DataRecord ground = null;
@@ -1754,6 +1757,7 @@ public class DatabaseLoader {
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
             club.setCountry(countriesByDataId.get(clubRecord.ref("country")));
+            club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(clubRecord)); // W65-15
             club.setPlace(placesByDataId.get(clubRecord.ref("place")));
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
