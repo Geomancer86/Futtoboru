@@ -5,6 +5,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
@@ -103,9 +104,9 @@ public final class LeagueDetail {
     }
 
     private static Value resolve(SaveGame game, GameData data, Place place) {
-        String start = startCountry(data);
-        if (start == null && game != null && game.getOwner() != null && game.getOwner().getCurrentCountry() != null) {
-            start = game.getOwner().getCurrentCountry().getDataId();
+        String start = careerCountry(game); // FIX-LDSTART: the country the career started in, not the season's first
+        if (start == null) {
+            start = startCountry(data);
         }
         return resolve(presets(data), WorldOptions.leagueDetail(game), WorldOptions.leagueDetailOverrides(game),
                 WorldOptions.leagueDetailPlayable(game), start, tiers(data), place,
@@ -119,9 +120,19 @@ public final class LeagueDetail {
      *         before a save's world is known; LD-06/LD-11 pass the save's world in)
      */
     public static Value atBuild(GameData data, String leagueDataId, String country, Integer level) {
+        return atBuild(data, leagueDataId, country, level, null);
+    }
+
+    /**
+     * FIX-LDSTART: as {@link #atBuild(GameData, String, String, Integer)} for a career whose starting country is known
+     * (null: the start season's own, {@link #startCountry(GameData)}).
+     */
+    public static Value atBuild(GameData data, String leagueDataId, String country, Integer level,
+            String startingCountry) {
         DetailPresets presets = presets(data);
         DetailPresets.Preset def = presets == null ? null : presets.defaultPreset();
-        return resolve(presets, def == null ? DetailPresets.TIERS : def.id(), Map.of(), startCountry(data), tiers(data),
+        String start = startingCountry != null ? startingCountry : startCountry(data);
+        return resolve(presets, def == null ? DetailPresets.TIERS : def.id(), Map.of(), start, tiers(data),
                 new Place(leagueDataId, country, level == null ? 1 : level), baseline(leagueDataId, country));
     }
 
@@ -281,11 +292,34 @@ public final class LeagueDetail {
         return cachedPresets;
     }
 
-    /** @return the start season's first country (the country a career is built around), or null */
+    /**
+     * @return the start season's own start country (the country a career is built around): the first of its
+     *         {@code startCountries} when it names some (Scotland on the 1890-91 card, FIX-LDSTART), else its first
+     *         country; null without a start season
+     */
     public static String startCountry(GameData data) {
         DataRecord season = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
-        List<String> ids = season == null ? List.of() : season.refs("countries");
+        if (season == null) {
+            return null;
+        }
+        List<String> only = season.has("startCountries") ? season.refs("startCountries") : List.of();
+        List<String> ids = only.isEmpty() ? season.refs("countries") : only;
         return ids.isEmpty() ? null : ids.get(0);
+    }
+
+    /**
+     * FIX-LDSTART: the country a running career started in: the owner's current country (set to the chosen starting
+     * country when the career begins; a job move does not change it), else his club's country; null without either
+     */
+    static String careerCountry(SaveGame game) {
+        if (game == null || game.getOwner() == null) {
+            return null;
+        }
+        if (game.getOwner().getCurrentCountry() != null && game.getOwner().getCurrentCountry().getDataId() != null) {
+            return game.getOwner().getCurrentCountry().getDataId();
+        }
+        Club club = game.getClubById(game.getOwner().getCurrentClubId());
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
     }
 
     /** @return the start season's country tiers ({@code tiers} object of its season record); empty when none */

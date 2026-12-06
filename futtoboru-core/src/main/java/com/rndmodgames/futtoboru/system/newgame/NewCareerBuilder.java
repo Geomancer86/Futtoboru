@@ -359,16 +359,15 @@ public final class NewCareerBuilder {
 
     /**
      * LD-06: the league detail of the World step for these choices: the data's presets and tiers, the start country
-     * the resolver uses (the start season's first, else the chosen one), the chosen countries' loaded levels and the
-     * start club's level.
+     * the resolver uses (FIX-LDSTART: the chosen starting country, else the start season's own), the chosen countries'
+     * loaded levels and the start club's level.
      */
     public LeagueDetailPlan leagueDetailPlan(NewCareerChoices choices,
             java.util.function.Function<Country, String> names) {
         GameData data = database().getGameData();
-        String start = LeagueDetail.startCountry(data);
-        if (start == null && choices.startingCountry() != null) {
-            start = choices.startingCountry().getDataId();
-        }
+        Country chosen = choices.startingCountry();
+        String start = chosen != null && chosen.getDataId() != null ? chosen.getDataId()
+                : LeagueDetail.startCountry(data);
         String clubKey = hasClub(choices.profession()) ? detailLevelOf(choices.club()) : null;
         return new LeagueDetailPlan(LeagueDetail.presets(data), choices, start, LeagueDetail.tiers(data),
                 detailLevels(choices.countries(), names), clubKey);
