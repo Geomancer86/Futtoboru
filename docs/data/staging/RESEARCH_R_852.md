@@ -21,3 +21,8 @@ Sources: RSSSF `tablesm/mex31..mex35.html`, `tablesp/peruhist.html`, `tablesb/bo
 | Ecuador 1931-1935 | 4 each | placings | none | none | no matches or tables printed |
 
 Notes: Peru uses `peruvian-primera-division` (the amateur seasons as es Wikipedia names them, win 3 / draw 2 / loss 1 points, so points are staged as printed and not checked). Federacion Universitaria = `universitario-de-deportes` (RSSSF peruhist: renamed 1933). Walkovers/awards are rows without goals whose note says "decided on points", with the credited side only where printed. Not merged on name alone (new ids, possible identity in the club notes): Bolivian Nimbles Railway v Nimbles Sport(s), Huracan de Viacha v Huracan, Ayacucho v Deportivo Ayacucho; Club Mexico (`club-mexico-city-1910`, printed "Mexico FC" 1932-35 as the page says it "rejoined") is not `mexico-fc-mexico-city` (1907-08). 22 new clubs. Cups (Copa Mexico, Copa Alcalde Zamora, Copa Venezuela, Copa Ford, Copa Relampago) are not staged. RSSSF peruhist was read only to character 100000 (1931-35 are in that part). The Peru reserves and promotion tables, Peru 1934 full-page scorers and Mexican scorers are not staged.
+
+## Fold (R-852, 2026-12-05)
+- `incoming/R-852/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -3342,5 +3342,103 @@
     "sources": [
       "https://www.rsssf.org/tablesc/chile35.html"
     ]
+  },
+  {
+    "season": "1933-34",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "atlante-mexico-city",
+      "real-club-espana-mexico-city"
+    ],
+    "reason": "The Atlante v Espana match of 12 Nov 1933 was awarded to Atlante (page prints 'awarded 1-0'; the original 4-1 for Espana was replaced after Atlante's protest about a 18-minute late arrival). results_1933-34_mexico.csv keeps it without goals (decided on points), so Atlante's GF is 29 (printed 30) and Espana's GA 21 (printed 22); W/D/L as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex34.html"
+    ]
+  },
+  {
+    "season": "1931",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-frigorifico-callao",
+      "ciclista-lima"
+    ],
+    "reason": "The matchday-11 Alianza Frigorifico v Ciclista Lima match is printed only as 'W.O.' (credited side not printed), so it is staged without goals and unresolved; the printed table gives Frigorifico 7-0-4 (11 played) and Ciclista 2-1-8, the rows 6 wins/10 played and 7 losses/10 played. All other columns match.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931"
+    ]
+  },
+  {
+    "season": "1932",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-lima",
+      "sporting-tabaco-lima",
+      "ciclista-lima",
+      "sportivo-tarapaca-ferrocarril-lima"
+    ],
+    "reason": "The page's 28 scores sum to 117 goals against 116 in its table; the rows differ from the printed GF/GA: Alianza Lima GF 31 v 26, Sporting Tabaco GF 18 v 20 and GA 7 v 9, Ciclista Lima GF 16 v 18 and GA 15 v 17, Sportivo Tarapaca Ferrocarril GA 22 v 17. W/D/L match for all eight clubs (the page itself notes the discrepancy; a Federacion Universitaria v Ciclista Lima match is also said to have been replayed on 9 October).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932"
+    ]
+  },
+  {
+    "season": "1933",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "circolo-sportivo-italiano-lima",
+      "sport-progreso-lima",
+      "sportivo-tarapaca-ferrocarril-lima",
+      "sportivo-union-lima"
+    ],
+    "reason": "The printed table differs from the rows: Circolo Sportivo Italiano printed 3-1-5 GF 11 GA 14 (rows 2-3-4 counting the W.O. v Sport Progreso as a win, GF 10 GA 13), Sport Progreso GF 13 GA 21 (rows 12 and 20), Sportivo Tarapaca Ferrocarril GF 17 (rows 14), Sportivo Union GA 40 (rows 37). The W.O. is staged without goals (decided on points).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "universitario-de-deportes",
+      "sporting-tabaco-lima",
+      "ciclista-lima"
+    ],
+    "reason": "The printed table differs from the rows: Universitario printed 8-6-1-1 GF 14 GA 8 (rows: 7 scored/awarded matches, 4-2-1, GF 13 GA 7; the Universitario v Ciclista W.O. credited side is not printed), Ciclista Lima GF 6 GA 20 (rows 5 and 19), Sporting Tabaco printed 3-2-3 (rows 3-3-2: the printed 2-2 with Universitario would be a draw for both, the table gives Universitario one draw and Tabaco two). W.O. matches are staged without goals.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "alianza-lima",
+      "universitario-de-deportes"
+    ],
+    "reason": "Alianza Lima and Universitario finished level on 21; Alianza was first in the table (reserves bonus 0.25), the playoff of 7 July 1935 was won 2-1 by Universitario, recognised by the FPF as champions while Alianza disputes it (RSSSF peruhist: Universitario champions, Alianza runner-up). The table is staged in the printed order, Alianza first.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1932",
+    "competition": "venezuelan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "deportivo-venezuela-caracas",
+      "dos-caminos-sport-club-caracas"
+    ],
+    "reason": "The page's infobox names Dos Caminos Sport Club as runner-up, its participant list marks Deportivo Venezuela as subcampeon; the list order (staged as the placings) puts Deportivo Venezuela second and Dos Caminos third.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+    ]
   }
 ]

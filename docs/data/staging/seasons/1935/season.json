@@ -11,7 +11,8 @@
     "uruguay",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -117,6 +118,31 @@
         "notes": "Half championship only."
       },
       "notes": "Calendar-year season: label 1935, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -274,6 +300,21 @@
         "https://www.rsssf.org/tablesc/chilevalparaiso.html"
       ],
       "notes": "R-851: 10 clubs, table as printed (P W D L Pts, no headers; every row equals 2 points a win), no results. Santiago Wanderers champions, Societa Sportiva Italiana runner-up."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1935",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1935 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "italia-guayaquil",
+        "patria-guayaquil",
+        "lde-g-guayaquil",
+        "panama-guayaquil-amateur"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-852: 7 teams; Italia champions, then Patria, LDE(G), Panama; first season with home-and-away matches. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ]
 }
