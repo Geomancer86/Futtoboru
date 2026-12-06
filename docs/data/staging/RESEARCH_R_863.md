@@ -37,3 +37,8 @@ Checked: 52 Wikipedia articles (one request at a time) plus 3 other pages. Writt
 - Joseph Lindsay and Archie Bastock: position only from the stub notice "a forward".
 - Walter Bruce: Wikipedia infobox starts 1891, a cited source says c.1893.
 - David Ellis: one row under Mossend Swifts; the Hearts squad holds the same id.
+
+## Fold (R-863, 2026-12-05)
+- `incoming/R-863/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-863.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
