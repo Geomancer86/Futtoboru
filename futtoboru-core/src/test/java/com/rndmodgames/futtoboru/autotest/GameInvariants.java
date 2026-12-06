@@ -798,10 +798,13 @@ public final class GameInvariants {
                 int expected = vote != null && vote.getGrowsTo() != null ? vote.getGrowsTo() : before;
                 // PROMO-91: an AI-only founded league takes its season's sourced members (Scotland 1891-92: 12)
                 if (eds.get(i).getStartDate() != null) {
-                    int rollCall = com.rndmodgames.futtoboru.engine.season.LeagueRollCall.members(
+                    java.util.List<String> members = com.rndmodgames.futtoboru.engine.season.LeagueRollCall.members(
                             com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(), league,
-                            eds.get(i).getStartDate().getYear()).size();
-                    expected = rollCall > 0 ? rollCall : expected;
+                            eds.get(i).getStartDate().getYear());
+                    // FIX-LINDEBT: the roll call leaves a league the player's club plays in to the game's own votes
+                    boolean players = com.rndmodgames.futtoboru.engine.season.LeagueRollCall.playersLeague(game, league,
+                            members);
+                    expected = !members.isEmpty() && !players ? members.size() : expected;
                 }
                 check(chairs != null ? now <= chairs : now == expected, where + " " + league.getName(),
                         eds.get(i).getName() + " has " + now + " clubs, the season before " + before

@@ -69,6 +69,15 @@ public final class LeagueRollCall {
     }
 
     /**
+     * FIX-LINDEBT: true when the roll call leaves the league alone: the player's club plays in it or is one of the
+     * season's members ({@code ids}, {@link #members}). {@link #apply} and the game invariants share this rule.
+     */
+    public static boolean playersLeague(SaveGame save, League league, List<String> ids) {
+        Club own = save != null ? save.getCurrentClub() : null;
+        return own != null && (Leagues.lists(league, own) || ids.contains(own.getDataId()));
+    }
+
+    /**
      * Sets the league's members to the season's edition before its next season is made: clubs not in it leave (they
      * stay in the world, in no league), clubs in it join (a club not in the world yet is made from its record and
      * signs men as a founder does). Skipped when the player's club is in the league or would be moved by it.
@@ -82,8 +91,7 @@ public final class LeagueRollCall {
         if (save == null || ids.isEmpty()) {
             return joined;
         }
-        Club own = save.getCurrentClub();
-        if (own != null && (Leagues.lists(league, own) || ids.contains(own.getDataId()))) {
+        if (playersLeague(save, league, ids)) {
             return joined; // the player's league follows the game's own votes
         }
         List<Club> target = new ArrayList<>();
