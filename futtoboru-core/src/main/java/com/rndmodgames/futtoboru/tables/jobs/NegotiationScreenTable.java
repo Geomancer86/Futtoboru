@@ -104,7 +104,8 @@ public class NegotiationScreenTable extends VisTable {
         VisTable card = Cards.card();
         // QOL2-U6: the title is the breadcrumb's word; the club and the post are the line under it
         card.add(Cards.heading(LanguageModLoader.getValue("jobs_negotiate_offer"), "heading")).colspan(2).left().row();
-        String post = club != null && profession != null ? club.getName() + " - " + profession.getName()
+        String post = club != null && profession != null ? club.getName() + " - "
+                + com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession)
                 : club != null ? club.getName() : profession != null ? profession.getName() : null;
         if (post != null) {
             card.add(Cards.tinted(post, "text.secondary")).colspan(2).left().padBottom(UiTheme.space("xs")).row();

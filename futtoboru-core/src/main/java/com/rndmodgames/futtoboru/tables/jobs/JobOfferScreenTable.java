@@ -119,7 +119,8 @@ public class JobOfferScreenTable extends VisTable {
 
             VisTable card = Cards.card();
             card.add(Cards.heading(club.getName(), "heading")).colspan(2).left().row();
-            card.add(Cards.tinted(profession.getName(), "text.secondary")).colspan(2).left()
+            card.add(Cards.tinted(com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club,
+                    profession), "text.secondary")).colspan(2).left()
                     .padBottom(UiTheme.space("xs")).row();
             Cards.fact(card, LanguageModLoader.getValue("jobs_salary"),
                     LanguageModLoader.format("jobs_per_month", Money.format(offer.getSalary())));
@@ -182,7 +183,9 @@ public class JobOfferScreenTable extends VisTable {
         if (jobManager.acceptOffer(offer)) {
             // the message first: this table leaves the stage when Home opens
             showMessage(LanguageModLoader.getValue("jobs_accepted_title"),
-                    LanguageModLoader.format("jobs_accepted_text", profession.getName(), club.getName()));
+                    LanguageModLoader.format("jobs_accepted_text",
+                            com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession),
+                            club.getName()));
             if (menuManager != null) {
                 menuManager.setDynamicButtonsMenu();
                 menuManager.openMenuEntry(GameScreenId.HOME);

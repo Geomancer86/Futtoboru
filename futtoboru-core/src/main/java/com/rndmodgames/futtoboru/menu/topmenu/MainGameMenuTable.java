@@ -378,12 +378,36 @@ public class MainGameMenuTable extends VisTable {
         Label titleLabel = new WrapLabel(title, skin.headingTextStyle);
         titleLabel.setEllipsis(true);
         names.add(titleLabel).minWidth(UiTheme.size("col.short")).growX().row();
+        ownerLabel = null;
         if (club != null && owner != null) {
-            Label ownerLabel = new WrapLabel(owner, skin.smallDimStyle);
+            ownerLabel = new WrapLabel(ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save,
+                    club)), skin.smallDimStyle);
+            ownerLabel.setName("topbar-owner");
             ownerLabel.setEllipsis(true);
             names.add(ownerLabel).minWidth(UiTheme.size("col.short")).growX().row();
         }
         identity.add(names).left().growX();
+    }
+
+    /** MGR-03: the owner's line under the club, his name and his post by the club's rung today */
+    private Label ownerLabel;
+
+    /** MGR-03 (D73): "Test Manager, Secretary-manager": the owner and the title of his club's rung */
+    public static String ownerLine(String owner, String title) {
+        return title == null || title.isEmpty() ? owner : LanguageModLoader.format("topbar_owner_title", owner, title);
+    }
+
+    /** MGR-03: the owner line again after a day (his club may have reached a new rung) */
+    private void refreshOwnerLine() {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        String owner = save != null ? fullName(save.getOwner()) : null;
+        if (ownerLabel != null && club != null && owner != null) {
+            String line = ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save, club));
+            if (!line.contentEquals(ownerLabel.getText())) {
+                ownerLabel.setText(line);
+            }
+        }
     }
 
     /** DESK-02: the balance and the next fixture, the two facts looked up most often */
@@ -633,6 +657,7 @@ public class MainGameMenuTable extends VisTable {
 
         // get next action from game engine
         refreshFacts(); // DESK-02: a day, a match or a draw may change the balance or the next fixture
+        refreshOwnerLine(); // MGR-03: a day may bring his club to a new rung
         int nextGameAction = ((Futtoboru)(game)).getGameEngine().getNextGameAction();
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);
