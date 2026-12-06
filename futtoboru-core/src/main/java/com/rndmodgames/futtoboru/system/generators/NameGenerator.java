@@ -31,10 +31,21 @@ public class NameGenerator {
         //
         java.util.List<String> names = DatabaseLoader.getInstance().getFirstNames(country);
         java.util.List<String> lastnames = DatabaseLoader.getInstance().getLastNames(country);
+        if (names.size() < 2 || lastnames.size() < 2) {
+            throw new IllegalArgumentException("No names to generate a person from " + country);
+        }
+        return generateName(names, lastnames, rng);
+    }
+
+    /**
+     * W65-10: a first name and a last name drawn from the given lists, the same draws as
+     * {@link #generateName(Country, RandomSource)}, for callers that already hold the lists (an AI-only club's squad).
+     */
+    public static String [] generateName(java.util.List<String> names, java.util.List<String> lastnames, RandomSource rng) {
         int numberOfNames = names.size();
         int numberOfLastnames = lastnames.size();
         if (numberOfNames < 2 || numberOfLastnames < 2) {
-            throw new IllegalArgumentException("No names to generate a person from " + country);
+            throw new IllegalArgumentException("No names to generate a person from");
         }
         
         /**
