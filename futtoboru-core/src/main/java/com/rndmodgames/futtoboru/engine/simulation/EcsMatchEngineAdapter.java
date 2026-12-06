@@ -36,7 +36,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
-import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -153,7 +153,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             date = java.time.LocalDate.of(1888, 7, 1);
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().at(date);
+        // ER65-01: the Laws, ball and kit for the fixture's country and competition (scoped read)
+        String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(fixture.competition());
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().scoped(date, scope[0],
+                fixture.competition(), scope[1]);
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,

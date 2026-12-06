@@ -4,8 +4,12 @@ import java.time.LocalDate;
 import java.util.Map;
 import java.util.Objects;
 
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
@@ -93,16 +97,77 @@ public final class EraRules {
         return p;
     }
 
-    /** Every parameter on {@code date} (all scoped events apply); a null date is the baseline (1888-89). */
+    /**
+     * Every parameter on {@code date} with every scoped event applied; a null date is the baseline (1888-89).
+     * ER65-01: never for a match or competition read (an Italy-only rule would reach an English match): those use
+     * {@link #at(LocalDate, String)} or {@link #at(LocalDate, String, String)}.
+     */
     public static EraProfile.Resolved at(LocalDate date) {
         EraProfile p = profile();
         return date == null ? p.baseline() : p.at(date);
     }
 
-    /** Every parameter on {@code date} for a competition data id (null: every scoped event applies). */
+    /**
+     * ER65-01: every parameter on {@code date} for a competition data id, the country taken from the competition's
+     * own record ({@code competitions.json} {@code country}); see {@link #at(LocalDate, String, String)}.
+     */
     public static EraProfile.Resolved at(LocalDate date, String competition) {
+        return at(date, null, competition);
+    }
+
+    /**
+     * ER65-01 (D73 Q4): every parameter on {@code date} for a match or competition read. A null {@code country} is
+     * the competition's own ({@code competitions.json}); still null (a friendly, an unknown id), no country-scoped
+     * event applies. An event scoped to competitions reaches {@code competition} and the competitions of its
+     * {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     */
+    public static EraProfile.Resolved at(LocalDate date, String country, String competition) {
         EraProfile p = profile();
-        return p.at(date == null ? p.baselineDate() : date, null, competition);
+        String[] scope = competitionScope(competition);
+        return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
+                scope[1]);
+    }
+
+    /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
+    public static String[] competitionScope(String competition) {
+        if (competition == null) {
+            return new String[2];
+        }
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        if (data != null) {
+            DataRecord c = data.get(GameData.COMPETITION, competition);
+            if (c != null) {
+                return new String[] { c.str("country", null), c.str("family", null) };
+            }
+        }
+        String[] shippedScope = shippedCompetitions().get(competition);
+        return shippedScope != null ? shippedScope.clone() : new String[2];
+    }
+
+    private static volatile Map<String, String[]> shippedCompetitions;
+
+    /** The shipped core {@code competitions.json}: id to {country, family} (unit tests, tools: no database). */
+    private static Map<String, String[]> shippedCompetitions() {
+        Map<String, String[]> m = shippedCompetitions;
+        if (m != null) {
+            return m;
+        }
+        m = new java.util.HashMap<>();
+        try (java.io.InputStream in = EraRules.class.getClassLoader()
+                .getResourceAsStream("gamedata/core/competitions.json")) {
+            if (in != null) {
+                JsonValue root = new JsonReader().parse(new String(in.readAllBytes(),
+                        java.nio.charset.StandardCharsets.UTF_8));
+                for (JsonValue c = root.child; c != null; c = c.next) {
+                    m.put(c.getString("id"),
+                            new String[] { c.getString("country", null), c.getString("family", null) });
+                }
+            }
+        } catch (java.io.IOException e) {
+            m = new java.util.HashMap<>();
+        }
+        shippedCompetitions = m;
+        return m;
     }
 
     /** True when goal nets are fitted on {@code date} ({@code rules.goalNets}, League clubs from 1891-92). */

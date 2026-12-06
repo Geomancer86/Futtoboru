@@ -103,6 +103,7 @@
     "type": "LEAGUE",
     "country": "england",
     "authority": "football-league",
+    "family": "football-league",
     "level": 3,
     "sources": [
       "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
@@ -147,6 +148,7 @@
     "type": "LEAGUE",
     "country": "england",
     "authority": "football-league",
+    "family": "football-league",
     "level": 3,
     "sources": [
       "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
@@ -188,6 +190,7 @@
     "type": "LEAGUE",
     "country": "england",
     "authority": "football-league",
+    "family": "football-league",
     "level": 3,
     "sources": [
       "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
