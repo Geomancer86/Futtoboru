@@ -86049,5 +86049,15 @@
       "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969"
     ],
     "notes": "R-902: printed \"INECEL\", last of 14 in the 1969 Ecuadorian national championship (2 points won, 17-67) and relegated; promoted from a regional second division that year. Founding date, city and ground not printed."
+  },
+  {
+    "id": "paulista-jun-1971",
+    "name": "Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1971.htm"
+    ],
+    "notes": "R-904: printed \"Paulista (JUN)\" in the 1971 Campeonato Paulista (11th of 12, 11 points); the page does not spell out the city. Not merged with paulista-futebol-clube-1969, paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone (pt Wikipedia places the 1971 Paulista in Jundiai through a match summary); no founding date or ground printed. Candidate for a later duplicate review."
   }
 ]

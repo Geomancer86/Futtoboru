@@ -18,3 +18,10 @@ Sources: RSSSF Brasil `tablesr/rj1971.htm`, `rj1972.htm`, `tablessz/sp1971.htm`,
 - `clubs.json`: 1 new record (`paulista-jun-1971`).
 - `table_exceptions_R-904.json`: empty (no differences between printed tables and rows).
 - Left over: none. pt Wikipedia was used for the tables only (not for every score).
+
+## Fold (R-904, 2026-12-06)
+- `incoming/R-904/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

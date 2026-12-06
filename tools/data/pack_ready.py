@@ -208,7 +208,7 @@ def _void_row(r: dict) -> bool:
                             "decided on points", "lost points",
                             "won the points", "lost the points")):
         return False  # abandoned / not played but awarded: counts
-    return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized"))
+    return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized", "not counted"))
 
 
 def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[str, int] | None = None) -> dict:

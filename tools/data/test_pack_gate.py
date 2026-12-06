@@ -424,5 +424,12 @@ def test_peru_three_one_zero():
 def test_lp_wp_award_counts():
     """RSSSF prints an unplayed match credited on points as "lp:wp" (Argentina 1958): an award, it counts."""
     import pack_ready
-    r = {"home_goals": "", "away_goals": "", "note": "SRC:x;not played (printed lp:wp); River Plate 2 points deducted"}
+    r = {"home_goals": "", "away_goals": "", "source": "SRC:x;not played (printed lp:wp); River Plate 2 points deducted"}
     assert pack_ready._void_row(r) is False
+
+
+def test_not_counted_row_is_void():
+    """A scoreless row the note says the printed table does not count is not a match (Rio 1971 double forfeit)."""
+    import pack_ready
+    r = {"home_goals": "", "away_goals": "", "source": "SRC:x; final phase; both teams forfeited; not counted in the printed table"}
+    assert pack_ready._void_row(r) is True

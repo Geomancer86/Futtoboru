@@ -5855,5 +5855,20 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "bonsucesso-rio",
+      "sao-cristovao-rio"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: fluminense-football-club, america-football-club-rio, bonsucesso-rio, sao-cristovao-rio.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
   }
 ]
