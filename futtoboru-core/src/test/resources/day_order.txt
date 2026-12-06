@@ -40,6 +40,7 @@ authority.schedule
 matches.postpone
 alliance.founding
 leagues.founding
+clubs.arrivals
 committee
 preseason
 jobs.openings?

@@ -998,6 +998,7 @@
     "fullName": "Sheffield United Football Club",
     "country": "england",
     "founded": 1889,
+    "foundedOn": "1889-03-22",
     "origin": "cricket",
     "sources": [
       "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
@@ -2323,6 +2324,7 @@
     "name": "Liverpool",
     "fullName": "Liverpool Football Club",
     "founded": 1892,
+    "foundedOn": "1892-03-15",
     "country": "england",
     "origin": "other",
     "sources": [

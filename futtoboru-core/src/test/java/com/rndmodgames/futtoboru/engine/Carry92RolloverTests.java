@@ -176,9 +176,15 @@ class Carry92RolloverTests extends BaseTest {
         assertEquals("1888-89", db.getStartSeason(), "built for the season the career started in");
         assertNull(db.getSeasonByDataId("1892-93"), "the 1892-93 start state is not built");
         assertNull(db.getClubByDataId("liverpool"), "nor its clubs");
-        assertTrue(back.getAllClubs().stream().noneMatch(c -> "liverpool".equals(c.getDataId())),
-                "no 1892-93 start-pack club in the save");
-        assertEquals(clubs, back.getAllClubs().size(), "the save's own world");
+        // CLUB-ARRIVALS re-pin: the save jumped to April 1892 without its days, so at load it takes in the clubs formed
+        // since (Liverpool on 15 March 1892 among them) as non-league clubs of its own; none comes as start state
+        Club liverpool = com.rndmodgames.futtoboru.engine.season.ClubArrivals.inGame(back, "liverpool");
+        assertNotNull(liverpool, "Liverpool arrived (15 March 1892) as the save's own club");
+        assertNull(com.rndmodgames.futtoboru.engine.season.Leagues.of(back, liverpool), "outside the League");
+        int arrived = (int) back.getAllClubs().stream().filter(c -> g.getAllClubs().stream()
+                .noneMatch(o -> o.getId().equals(c.getId()))).count();
+        assertTrue(arrived > 0, "the clubs formed since 1888");
+        assertEquals(clubs + arrived, back.getAllClubs().size(), "the save's own world plus its arrivals");
 
         Club loaded = back.getCurrentClub();
         assertEquals(clubData, loaded.getDataId(), "the club after load");

@@ -993,6 +993,11 @@ public class FuttoboruGameEngine {
                 com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context.of(gameInstance.getSession(),
                         gameInstance.random(), messageManager), newDate));
 
+        // CLUB-ARRIVALS: a club a later pack lists enters as a non-league club on its founding day (or the handover)
+        step("clubs.arrivals", () -> com.rndmodgames.futtoboru.engine.season.ClubArrivals.daily(
+                com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context.of(gameInstance.getSession(),
+                        gameInstance.random(), messageManager), newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(

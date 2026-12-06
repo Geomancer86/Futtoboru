@@ -33,6 +33,7 @@
     "name": "Liverpool",
     "fullName": "Liverpool Football Club",
     "founded": 1892,
+    "foundedOn": "1892-03-15",
     "country": "england",
     "origin": "other",
     "sources": [
