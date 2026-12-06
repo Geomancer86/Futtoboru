@@ -44,6 +44,7 @@ leagues.founding
 clubs.arrivals
 committee
 preseason
+money.redenominate
 jobs.openings?
 money.monthReset?
 loans
