@@ -27,6 +27,8 @@ public final class NewGameFixture {
 
     /** Builds a fresh database and a new game, made the application's current game with fresh managers. */
     public static SaveGame newGame(Futtoboru application) {
+        // FIX-FIXTURELEAK: the shipped 1888-89 data, whatever start season a class before (a loaded save) chose
+        DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         DatabaseLoader.getInstance();
         return setUp(application);
