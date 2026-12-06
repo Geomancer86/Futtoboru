@@ -368,7 +368,9 @@ SPECS = {
                     # C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
                     "ties": ("list:tie_block", False),
                     # C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
-                    "structure": ("list:cup_structure", False)},
+                    "structure": ("list:cup_structure", False),
+                    # C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
+                    "depth": ("list:depth_block", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -829,13 +831,15 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          "PYRAMID", "STAGE"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
+LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
-              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"}})
+              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"},
+              "league_depth": LEAGUE_DEPTHS})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
 SPECS.update({
@@ -876,6 +880,8 @@ SPECS.update({
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     **_GRADE},
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
+    # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
+    "depth_block": {**_DATED, "depth": ("enum:league_depth", True), **_GRADE},
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},
     # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
@@ -1353,7 +1359,7 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
                          "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
-                         "structure_opt_in"}
+                         "structure_opt_in", "depth_block"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
                    "properClubs")
@@ -4596,7 +4602,8 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
     return rep
 
 
-FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes"}
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth"}
+DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
 def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
@@ -4636,6 +4643,14 @@ def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
             rep.error(w, f"unknown detail `{e['detail']}`")
         if not is_int(e.get("firstYear")):
             rep.error(w, "`firstYear` must be a whole year")
+        depth = e.get("depth")  # C2-16: dated depth blocks (LeagueDepth), as on a competition record
+        if depth is not None and not isinstance(depth, list):
+            rep.error(w, "`depth` must be a list of dated blocks")
+        for j, b in enumerate(depth if isinstance(depth, list) else []):
+            if not isinstance(b, dict) or not isinstance(b.get("from"), str) or b.get("depth") not in LEAGUE_DEPTHS:
+                rep.error(f"{w}.depth[{j}]", f"needs `from` (a season key) and `depth` one of {sorted(LEAGUE_DEPTHS)}")
+            elif set(b) - DEPTH_FIELDS:
+                rep.error(f"{w}.depth[{j}]", f"unknown fields {sorted(set(b) - DEPTH_FIELDS)}")
         data = e.get("data")
         if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
             rep.error(w, "`data` must be a non-empty list of file names")

@@ -7,6 +7,14 @@
     "firstYear": 1893,
     "detail": "scores",
     "textKey": "foreign_argentina_name",
+    "depth": [
+      {
+        "from": "1893",
+        "depth": "digest",
+        "confidence": "placeholder",
+        "notes": "C2-16: a digest of this resource in every career that does not hold the league; C2-15/C2-18 make it full (D72 T1)"
+      }
+    ],
     "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest"
   },
   {
