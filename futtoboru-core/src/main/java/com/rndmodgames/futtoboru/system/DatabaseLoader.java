@@ -472,6 +472,13 @@ public class DatabaseLoader {
         loadSeasons(data, dataIds, rng);
         loadGrounds(data);
         numberAuthorities(data, dataIds);
+        // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
+        // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
+        if (dataIds.peek() > IdAllocator.LATER_START) {
+            Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
+                    + ", the band of later clubs starts at " + IdAllocator.LATER_START);
+        }
+        dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
         loadLaterClubs(data, dataIds, rng); // SCO-1890: after every start id, so the start world's ids never move
 
         if (dataIds.peek() >= IdAllocator.GAME_START) {
