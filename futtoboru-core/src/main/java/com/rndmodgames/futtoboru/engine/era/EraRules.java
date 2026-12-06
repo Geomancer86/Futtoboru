@@ -125,7 +125,7 @@ public final class EraRules {
         EraProfile p = profile();
         String[] scope = competitionScope(competition);
         return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
-                scope[1]);
+                scope[1], id -> competitionScope(id)[0]);
     }
 
     /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
