@@ -1,0 +1,14 @@
+[
+  {
+    "id": "coppa-italia",
+    "name": "Coppa Italia",
+    "longName": "Coppa Italia",
+    "type": "CUP",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia",
+      "https://it.wikipedia.org/wiki/Coppa_Italia"
+    ],
+    "notes": "RP-22a: Italian knockout cup; in 1965-66 single matches (extra time, then drawing of lots in the early rounds), Serie A clubs from the first round except Milan, Torino, Internazionale and Juventus who enter at the quarter-finals."
+  }
+]
