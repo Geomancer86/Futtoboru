@@ -1,0 +1,14 @@
+[
+  {
+    "id": "saad-sao-paulo-lpf",
+    "name": "Saad",
+    "fullName": "Saad",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
+    ],
+    "notes": "R-910: printed \"Saad\" (14th and last of the 1974 Campeonato Paulista; 14 clubs in the main phase, 3rd of the preliminary phase on 32 points). Neither RSSSF nor pt Wikipedia prints a city, a founding date or a ground on these pages; id from what the page prints, not merged with any other club on the name."
+  }
+]
