@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1943,1,sao-paulo-futebol-clube,20,15,3,2,63,22,33,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,2,sport-club-corinthians-paulista,20,15,2,3,71,28,32,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,3,palestra-italia-sao-paulo,20,14,3,3,53,20,31,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,4,juventus-sao-paulo,20,9,5,6,49,31,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,4,club-athletico-ypiranga-sao-paulo,20,11,1,8,41,40,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,6,santos-futebol-clube,20,10,1,9,45,39,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,6,portuguesa-sao-paulo,20,9,3,8,39,34,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,8,comercial-fc-sao-paulo,20,5,2,13,37,53,12,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,9,portuguesa-santista-santos,20,4,2,14,32,81,10,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,10,sao-paulo-railway-fc-sao-paulo,20,4,1,15,38,77,9,,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm
+1943,11,hespanha-sao-paulo,20,2,1,17,30,73,5,printed as Jabaquara; the page states Hespanha was renamed Jabaquara,SRC:http://www.rsssfbrasil.com/tablessz/sp1943.htm

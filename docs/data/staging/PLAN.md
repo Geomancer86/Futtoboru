@@ -815,6 +815,10 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-864 | Argentina + Uruguay 1941-1945 | merged (research) | Argentina 1941-45 (all tables equal; Banfield 1941 bribery deduction), Uruguay 1941-45 (2 same-name rows as conflicts; 1944 playoff); gate honours noted deductions |
 | R-865 | 1891-92 positions, remaining English League men (club-history player pages; G2 48.5%) | merged (research) | 1891-92 positions: 18 more League men (own articles; no heritage site usable, evertoncollection TLS dead); G2 positions 48.5% -> 56.2%; the rest are mostly placeholders without articles |
 | R-866 | 1891-92 evidence (apps/goals) for League clubs without a Wikipedia season table (G2 ratings 23.6%) | merged (research) | 1891-92 evidence: 25 League men (Everton season page, own-article season tables; 5 name+club ties with differing staged birth years flagged); G2 ratings 23.6% -> 33.9%; Preston, Wolves, Bolton have no free source |
-| R-867 | Rio + Sao Paulo 1941-1945 | running | `ws/R-R-867` 2026-12-05 |
-| R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | running | `ws/R-R-868` 2026-12-05 |
-| R-869 | Argentina + Uruguay 1946-1950 | running | `ws/R-R-869` 2026-12-05 |
+| R-867 | Rio + Sao Paulo 1941-1945 | merged (research) | Rio LFRJ 1941-45 (tables equal; 1945 award counted as a win in points as printed), Sao Paulo LPF 1941-45 (6 exceptions; SP 1944-45 printed goals unbalanced); pt Wikipedia read only for Rio 1941 and 1945 |
+| R-868 | Chile, Paraguay, Peru, Bolivia, Ecuador, Venezuela 1941-1945, Mexico 1940-41..1944-45 | merged (research, part) | Chile 1941-45 (2 same-name rows unstaged), Peru 1941-45 (3-2-1, 2-1-0, 3-1-0 as printed; gate knows 3-1-0), Paraguay 1941-45 (points tables, no rows), Mexico 1940-41..1944-45 (1942-43 later matches carry the printed round date); Bolivia/Ecuador/Venezuela 1941-45 -> R-871 |
+| R-869 | Argentina + Uruguay 1946-1950 | merged (research) | Argentina 1946-50 (all tables equal; 1948 Racing deduction + 2 awards as exception; 1949-50 playoffs), Uruguay 1946-50 (1948 abandoned in the strike, no title; 1947 and 1950 playoffs) |
+| R-870 | Rio + Sao Paulo 1946-1950 (pt Wikipedia cross-check every season) | merged (research) | Rio LFRJ 1946-50 (tables equal bar 2 awards; PM moved the 1946 tie-break tournament to _playoff), Sao Paulo LPF 1946-50 (10 exceptions; pt/en Wikipedia tables equal RSSSF every season) |
+| R-871 | Bolivia, Ecuador, Venezuela 1941-1945 | running | `ws/R-R-871` 2026-12-05 |
+| R-872 | Chile, Peru, Paraguay 1946-1950, Mexico 1945-46..1949-50 | running | `ws/R-R-872` 2026-12-05 |
+| R-873 | Argentina + Uruguay 1951-1955 | running | `ws/R-R-873` 2026-12-05 |

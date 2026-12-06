@@ -9,7 +9,11 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -59,6 +63,107 @@
           "https://www.rsssf.org/tablesa/arg41.html"
         ],
         "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1941.htm",
+          "notes": "First match printed 1941-03-09 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "notes": "Last match printed 1941-11-23 within the year (latest of the editions; some matches may fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile41.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile41.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile41.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941",
+          "notes": "First match printed 1941-08-24 (within 1941). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941",
+          "notes": "Last match printed 1941-11-09 (within 1941). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
     }
@@ -112,6 +217,111 @@
         "https://www.rsssf.org/tablesa/arg41.html"
       ],
       "notes": "R-864: 241 rows (240 scheduled + one replay of the abandoned Rosario Central v Boca Juniors match), champions River Plate, 16 clubs, 30 rounds; Banfield was suspended 60 days for bribery after round 10 and had 2 points deducted per match (printed footnote), Rosario Central relegated. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1941",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1941 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "canto-do-rio-niteroi",
+        "sao-cristovao-rio",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1941.htm"
+      ],
+      "notes": "R-867: 10 clubs in the printed table, 120 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1941",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1941 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "portuguesa-santista-santos",
+        "club-athletico-ypiranga-sao-paulo",
+        "juventus-sao-paulo",
+        "comercial-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+      ],
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1941",
+      "competition": "chilean-primera-division",
+      "name": "1941 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "colo-colo",
+        "santiago-morning",
+        "audax-italiano",
+        "magallanes",
+        "union-espanola",
+        "universidad-catolica",
+        "santiago-national-juventus",
+        "green-cross-santiago",
+        "universidad-de-chile",
+        "badminton-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile41.html"
+      ],
+      "notes": "R-868: 10 clubs, 18 rounds, 88 rows from RSSSF (no dates). Colo Colo champions (13-4-0, 17 played). The two round-18 matches Green Cross v Union Espanola and Badminton v Colo Colo were never played (no result awarded), so those clubs show 17 played; the table equals the rows for every club. Campeonato de Apertura (Audax Italiano 2-1 Magallanes in the final) and Serie B not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1941",
+      "competition": "peruvian-primera-division",
+      "name": "1941 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "alianza-lima",
+        "sporting-tabaco-lima",
+        "sport-boys",
+        "sucre-fbc-lima",
+        "atletico-chalaco",
+        "telmo-carbajo-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941"
+      ],
+      "notes": "R-868: 8 clubs, 14 rounds, 56 rows (es Wikipedia). Universitario champions on 34 points (printed points are 3-2-1: win 3, draw 2, loss 1, as printed). Suspended after round 12 for the South American Championship, resumed April 1942; round 11 (1-2 Nov) and round 13 (16 and 23 Nov 1941, 12 Apr 1942) carry only date ranges, so those rows have no date. Telmo Carbajo (8th) went to a promotion liguilla that was annulled: Centro Iqueno and Santiago Barranco were invited and the league grew to 10 (liguilla table and 6 matches, 1942 dates, not staged). The page's goal columns differ from its own round lists for 6 clubs (table_exceptions)."
+    },
+    {
+      "id": "paraguayan-primera-division-1941",
+      "competition": "paraguayan-primera-division",
+      "name": "1941 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "presidente-hayes-asuncion",
+        "river-plate-asuncion",
+        "sol-de-america-asuncion",
+        "atlantida-sport-club-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "atletico-corrales-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: 11 clubs, points table only as printed (20 played each, no W/D/L/goals, no champion label: Cerro Porteno first on 34, Olimpia 33). Atletico Corrales relegated. No results printed except the two Cerro Porteno v Olimpia matches (1-2, 2-1; no dates, not staged)."
     }
   ]
 }

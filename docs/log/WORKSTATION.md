@@ -1693,3 +1693,4 @@
 - 2026-12-05 · DONE · ARG-PLAY-4 (merged 8f83bda5: pesos m$n, £ line, gold premium placeholder series) + ARG-PLAY-3 (merged bf34e711: AAFL body, amateurism by body, amateurismo marron lever, AI too) · merged together on develop e767f51d8 (PACK-89 landed meanwhile), register regenerated (2490), combined tests + guards + id/authority data tests green · next: playtest jar + PM plays one Lomas season (D71 Q6) · follow-ups: AAFL ban reads as FA ban field, £ line not in letters, premium on trainer fee/tours, R-ARG-GOLD
 - 2026-12-06 · DONE · ARG-PLAYTOUR · merged 1e1f00f7 (playthrough season mode; VM run next: 1893 Lomas to 1894-01-05)
 - 2026-12-06 · CLAIM · ARG-PLAY-5 + ARG-PLAY-7 (lanes launched; ARG-PLAYTEST VM run on f0e0df6ba in progress)
+- 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.

@@ -137,8 +137,13 @@ def divisions_of(season: str, sj) -> list[tuple[str, str]]:
 
 
 # points per win / draw / loss where a league printed another system than 2-1-0 (both are accepted for it):
-# Peru scored 3 a win, 2 a draw, 1 a loss (RSSSF peruhist; 1931-35 tables reproduce it)
-POINTS = {"peruvian-primera-division": (3, 2, 1)}
+# Peru scored 3 a win, 2 a draw, 1 a loss (RSSSF peruhist; 1931-42 tables reproduce it); its 1944 table fits 3-1-0
+POINTS = {"peruvian-primera-division": ((3, 2, 1), (3, 1, 0))}
+
+
+def _alt_points(comp: str, w: int, d: int, l: int) -> set[int]:
+    """The points a W-D-L record gives under each printed system of the league (POINTS)."""
+    return {a * w + b * d + c * l for a, b, c in POINTS.get(comp, ())}
 
 
 def _deducted(note: str) -> bool:
@@ -151,14 +156,14 @@ def table_problems(rows: list[dict], comp: str = "") -> list[str]:
     """Internal checks of a reference table: P = W+D+L, points = 2W+D (or the league's POINTS system),
     goals for = goals against in total."""
     out = []
-    alt = POINTS.get(comp)
     for r in rows:
         v = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
         if None in v:
             out.append(f"{r.get('club_id')} has a missing figure")
         elif v[0] != v[1] + v[2] + v[3]:
             out.append(f"{r.get('club_id')} played {v[0]} != W+D+L {v[1] + v[2] + v[3]}")
-        elif v[6] != 2 * v[1] + v[2] and not (alt and v[6] == alt[0] * v[1] + alt[1] * v[2] + alt[2] * v[3])                 and not _deducted(r.get("note") or ""):
+        elif v[6] != 2 * v[1] + v[2] and v[6] not in _alt_points(comp, v[1], v[2], v[3]) \
+                and not _deducted(r.get("note") or ""):
             out.append(f"{r.get('club_id')} points {v[6]} != 2W+D {2 * v[1] + v[2]}")
     if rows and all(_int(r.get(k)) is not None for r in rows for k in ("gf", "ga"))             and not any("goals do not balance" in (r.get("note") or "") for r in rows)             and sum(_int(r["gf"]) for r in rows) != sum(_int(r["ga"]) for r in rows):
         out.append("goals for and against do not total the same")
@@ -234,8 +239,8 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
             want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
             got = list(calc.get(r["club_id"], [0] * 7))
             got[6] += (adj or {}).get(r["club_id"], 0)  # sourced points deduction (history.json `adjustment`)
-            alt = POINTS.get(label)
-            if alt and want[6] is not None and want[6] != got[6] and want[:6] == got[:6]                     and want[6] == alt[0] * got[1] + alt[1] * got[2] + alt[2] * got[3]:
+            if want[6] is not None and want[6] != got[6] and want[:6] == got[:6] \
+                    and want[6] in _alt_points(label, got[1], got[2], got[3]):
                 got[6] = want[6]  # the league's printed points system (POINTS)
             if want[6] is not None and want[:6] == got[:6] and want[6] < got[6] and _deducted(r.get("note") or ""):
                 got[6] = want[6]  # a printed deduction noted on the table row (Banfield 1941: 2 points a match)
