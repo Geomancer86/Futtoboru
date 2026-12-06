@@ -34,7 +34,8 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * R-05 (docs/design/RECRUITMENT_AND_TRIALS.md §3.3, slice R-05): how a candidate reaches a club, every club (D31: the
@@ -627,7 +628,7 @@ public final class CandidateSources {
     private static void notRetained(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
         int season = ContractCalendar.seasonOf(day);
-        if (day.getMonthValue() != 5 || day.getDayOfMonth() < NOT_RETAINED_DAY
+        if (!SeasonWindow.isTurnMonth(day) || day.getDayOfMonth() < NOT_RETAINED_DAY // ARG-PLAY-2: May; January
                 || Integer.valueOf(season).equals(game.getNotRetainedListSeason())) {
             return;
         }

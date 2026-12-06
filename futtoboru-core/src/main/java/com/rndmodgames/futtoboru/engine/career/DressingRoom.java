@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
-import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * CAREER-08 (SECRETARY_CAREER.md 3.1): his men's view of the secretary, {@link Person#getDressingRoom()}, -100..+100
@@ -92,7 +93,7 @@ public final class DressingRoom {
 
     /** @return the football year of a day (the season's first year, from 1 August) */
     public static int yearOf(LocalDate day) {
-        return day.getMonthValue() >= 8 ? day.getYear() : day.getYear() - 1;
+        return SeasonWindow.yearOf(day, java.time.Month.AUGUST); // ARG-PLAY-2
     }
 
     /** Moves his dressing room by {@code delta} (kept within the range) and says why; a move of nothing says nothing. */

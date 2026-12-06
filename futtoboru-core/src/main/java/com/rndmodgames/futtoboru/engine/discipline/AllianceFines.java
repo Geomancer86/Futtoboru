@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * ALL-01e (DIS-02 path): the Alliance's fixture-clash fine. A member that books a friendly on the day of one of its
@@ -175,8 +176,7 @@ public final class AllianceFines {
                 }
             }
         }
-        int year = from.getMonthValue() >= 8 ? from.getYear() + 1 : from.getYear();
-        return LocalDate.of(year, 4, 30);
+        return SeasonWindow.leagueMonthsEnd(from); // ARG-PLAY-2
     }
 
     private static Message letter(Club member, Club opponent, Club rival, LocalDate from, LocalDate to,

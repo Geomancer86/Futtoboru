@@ -45,7 +45,8 @@ import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.GroundCalls;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * CAREER-04a (docs/design/DIFFICULTY.md sections 2.1, 2.2, 2.5; SECRETARY_CAREER.md section 3.3; D66 Q6, D67): the
@@ -245,7 +246,7 @@ public final class CraftLearning {
 
     /** the season a day counts in for the cap: from 1 July */
     static int seasonOf(LocalDate day) {
-        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        return SeasonWindow.yearOf(day, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     // ------------------------------------------------------------------------------------------------ deeds

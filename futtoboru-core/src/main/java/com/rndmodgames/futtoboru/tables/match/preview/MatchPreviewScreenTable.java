@@ -60,7 +60,8 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * Match Preview Screen Table v1
@@ -444,7 +445,7 @@ public class MatchPreviewScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
         TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
-        int season = day == null ? 1888 : (day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1);
+        int season = day == null ? 1888 : SeasonWindow.yearOf(day, java.time.Month.JULY);
         Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,
                 home.getStadium() != null ? home.getStadium().getDataId() : null, season);
         TravelPlan inForce = Travel.planFor(rules, match, mine, journey);

@@ -2,7 +2,8 @@ package com.rndmodgames.futtoboru.engine.tactics;
 
 import java.time.LocalDateTime;
 
-import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * TAC-02: what the {@link TacticCompiler} needs besides the tactic: the season (era gates) and the three hooks the later
@@ -86,7 +87,7 @@ public record TacticContext(int season, Familiarity familiarity, Cohesion cohesi
         if (date == null) {
             return 1888;
         }
-        return date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
+        return SeasonWindow.yearOf(date, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     /** The same context with the TAC-06 hook. */

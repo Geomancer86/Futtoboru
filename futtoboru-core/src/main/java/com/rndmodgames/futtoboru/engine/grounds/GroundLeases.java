@@ -139,7 +139,7 @@ public final class GroundLeases {
         }
         if (!GroundLease.CLUB.equals(lease.getLandlordKind()) && lease.getRenewalOn() == null) {
             int day = 1 + (hash(club) / 100) % 28;
-            LocalDateTime first = LocalDateTime.of(now.getYear(), 6, day, 4, 0);
+            LocalDateTime first = LocalDateTime.of(now.getYear(), 6, day, 4, 0); // SEASON-WINDOW-OK: English midsummer leases
             lease.setRenewalOn(first.isBefore(now) ? first.plusYears(1) : first);
         }
         return lease;

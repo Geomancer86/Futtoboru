@@ -64,6 +64,18 @@ public final class ContractCalendar {
         calendarYear = new CalendarYear(leagueFrom, leagueTo);
     }
 
+    /** ARG-PLAY-2: the first month of the league (September on England's year; the league's first month) */
+    static Month leagueFrom() {
+        CalendarYear y = calendarYear;
+        return y != null ? y.leagueFrom() : CLOSE_SEASON_TO.plus(1);
+    }
+
+    /** ARG-PLAY-2: the last month of the league (April on England's year; the league's last month) */
+    static Month leagueTo() {
+        CalendarYear y = calendarYear;
+        return y != null ? y.leagueTo() : CLOSE_SEASON_FROM.minus(1);
+    }
+
     /** ARG-PLAY-1: true when engagements run on the calendar year */
     public static boolean isCalendarYear() {
         return calendarYear != null;

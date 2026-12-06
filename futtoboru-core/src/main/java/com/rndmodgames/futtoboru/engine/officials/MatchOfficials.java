@@ -11,7 +11,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * REF-01: the three officials of a fixture in 1888-89 (one umpire named by each club, a referee off the pitch; no
@@ -274,8 +275,7 @@ public final class MatchOfficials {
         if (match.getMatchDateTime() == null) {
             return 0;
         }
-        int y = match.getMatchDateTime().getYear();
-        return match.getMatchDateTime().getMonthValue() >= 7 ? y : y - 1;
+        return SeasonWindow.yearOf(match.getMatchDateTime(), java.time.Month.JULY); // ARG-PLAY-2
     }
 
     /** "J. Holden" from a committee man */

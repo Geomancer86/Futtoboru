@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * W-04 (WORLD_SETTINGS 4.3): the pressure ledger. Once a month, in Living History only, six readers measure the world
@@ -286,7 +287,7 @@ public final class PressureLedger {
 
     /** wage bill over income this season so far (median and top 10% of the clubs averaged), over baseline */
     static Double wages(SaveGame game, LocalDate today) {
-        LocalDate seasonStart = LocalDate.of(today.getMonthValue() >= 9 ? today.getYear() : today.getYear() - 1, 9, 1);
+        LocalDate seasonStart = SeasonWindow.leagueMonthsStart(today); // ARG-PLAY-2
         long weeks = ChronoUnit.WEEKS.between(seasonStart, today);
         if (weeks < MIN_WEEKS_OF_INCOME) {
             return null;

@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
-import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * MOR-01a: a man's spirits, one value 0..100 on {@link Player#getSpirits()} (null reads as level), for every man of
@@ -319,7 +320,7 @@ public final class Spirits {
 
     private static ContractBand bandOf(SaveGame game, Club club, LocalDate day) {
         int season = game.getContractsSeason() != null ? game.getContractsSeason()
-                : day.getMonthValue() >= 8 ? day.getYear() : day.getYear() - 1;
+                : SeasonWindow.yearOf(day, java.time.Month.AUGUST); // ARG-PLAY-2
         return ContractManager.bandOf(game, club, season);
     }
 }

@@ -834,7 +834,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         // Default: September 1st of current year (typical season start)
         LocalDateTime now = LocalDateTime.now();
-        return LocalDateTime.of(now.getYear(), 9, 1, 15, 0); // September 1st, 3 PM
+        return LocalDateTime.of(now.getYear(), 9, 1, 15, 0); // September 1st, 3 PM (SEASON-WINDOW-OK: no game, real clock)
     }
     
     /**
@@ -2417,7 +2417,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (com.rndmodgames.futtoboru.engine.temporal.CalendarRules.declares(startYear)) {
             return SeasonCalendar.forSeason(startYear).leagueOpening().atStartOfDay();
         }
-        return LocalDateTime.of(startYear, 9, 1, 0, 0);
+        return LocalDateTime.of(startYear, 9, 1, 0, 0); // SEASON-WINDOW-OK: the England League before season packs
     }
 
     private boolean needsNextSeasonGeneration(League league, LocalDateTime currentDate) {
