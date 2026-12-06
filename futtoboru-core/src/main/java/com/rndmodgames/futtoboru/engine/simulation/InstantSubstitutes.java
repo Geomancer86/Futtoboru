@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeSet;
+import java.util.function.Predicate;
 import java.util.function.Supplier;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 
 /**
@@ -68,7 +70,36 @@ public final class InstantSubstitutes {
         }
     }
 
+    /**
+     * FIX-QUOTA (TRF-12): the foreigners-per-sheet limit of one side ({@code ForeignSheet}): a foreign substitute
+     * comes on only while the eleven stays within {@code limit} foreigners. {@link #NONE} (no limit) changes no pick.
+     */
+    public record Quota(int limit, Predicate<Player> foreigner) {
+        public static final Quota NONE = new Quota(0, p -> false);
+
+        boolean bites() {
+            return limit > 0 && foreigner != null;
+        }
+
+        boolean foreign(Player p) {
+            return bites() && p != null && foreigner.test(p);
+        }
+
+        /** @return true when {@code on} may replace {@code off} with {@code held} foreigners on the field */
+        boolean allows(Player on, Player off, int held) {
+            return !foreign(on) || held - (foreign(off) ? 1 : 0) + 1 <= limit;
+        }
+    }
+
     private InstantSubstitutes() {
+    }
+
+    /** FIX-QUOTA: the side's foreigners-per-sheet limit for the fixture (every club alike, D31). */
+    static Quota quota(MatchFixture fixture, boolean home) {
+        Club club = home ? fixture.home() : fixture.away();
+        java.time.LocalDate day = fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null;
+        int limit = ForeignSheet.limit(club, day, fixture.competition());
+        return limit > 0 ? new Quota(limit, ForeignSheet.foreignerTest(club, day)) : Quota.NONE;
     }
 
     /** The fixture's scoped era read (its date and competition, ER65-01). */
@@ -103,7 +134,7 @@ public final class InstantSubstitutes {
         String stream = "subs:" + (home ? "home" : "away");
         List<MatchInjury> injuries = home ? fixture.homeInjuries() : fixture.awayInjuries();
         return decide(rule, sheet, home ? fixture.home() : fixture.away(), injuries, () -> random.fork(stream),
-                deferred(injuries), atHalf);
+                deferred(injuries), atHalf, quota(fixture, home));
     }
 
     /** SUB-04: the men whose fate the interval decides (passengers hurt in the first half), by person id. */
@@ -127,8 +158,14 @@ public final class InstantSubstitutes {
      * @param replaced   the men hurt in the first half already replaced by then (person ids)
      * @param keeperOnly true when the rule allows one only for the goalkeeper (the "why" line)
      */
-    public record AtInterval(Rule rule, int left, Set<Long> offered, Set<Long> replaced, boolean keeperOnly) {
-        public static final AtInterval NONE = new AtInterval(Rule.NONE, 0, Set.of(), Set.of(), false);
+    public record AtInterval(Rule rule, int left, Set<Long> offered, Set<Long> replaced, boolean keeperOnly,
+            Set<Long> overQuota) {
+        public static final AtInterval NONE = new AtInterval(Rule.NONE, 0, Set.of(), Set.of(), false, Set.of());
+
+        /** As before FIX-QUOTA: nobody kept back by the foreigners-per-sheet limit. */
+        public AtInterval(Rule rule, int left, Set<Long> offered, Set<Long> replaced, boolean keeperOnly) {
+            this(rule, left, offered, replaced, keeperOnly, Set.of());
+        }
 
         /** @return true when the substitute may come on for this man (person id) */
         public boolean offers(Long personId) {
@@ -145,6 +182,9 @@ public final class InstantSubstitutes {
             }
             if (left <= 0) {
                 return "interval_sub_none_left";
+            }
+            if (overQuota != null && overQuota.contains(personId)) {
+                return "interval_sub_quota";
             }
             return keeperOnly ? "interval_sub_keeper_only" : null;
         }
@@ -169,11 +209,20 @@ public final class InstantSubstitutes {
             return AtInterval.NONE;
         }
         return atInterval(rule, sheet, home ? fixture.home() : fixture.away(),
-                home ? fixture.homeInjuries() : fixture.awayInjuries());
+                home ? fixture.homeInjuries() : fixture.awayInjuries(), quota(fixture, home));
     }
 
     /** SUB-04: {@link #atInterval(MatchFixture, boolean)} for a rule, a sheet and the side's injuries. */
     public static AtInterval atInterval(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries) {
+        return atInterval(rule, sheet, club, injuries, Quota.NONE);
+    }
+
+    /**
+     * FIX-QUOTA: as {@link #atInterval(Rule, TeamSheet, Club, List)} under the side's foreigners-per-sheet limit: a
+     * man only foreigners left on the bench could replace (one more would break the limit) is not offered.
+     */
+    public static AtInterval atInterval(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            Quota quota) {
         if (rule == null || !rule.allows() || sheet == null || club == null) {
             return AtInterval.NONE;
         }
@@ -191,27 +240,44 @@ public final class InstantSubstitutes {
                 firstHalf.add(i);
             }
         }
+        Quota q = quota != null ? quota : Quota.NONE;
         List<Substitution> made = decide(rule, sheet, club, firstHalf, () -> RandomSource.seeded(0),
-                deferred(injuries), Set.of());
+                deferred(injuries), Set.of(), q);
         int left = Math.max(0, Math.min(rule.max(), bench) - made.size());
         Set<Long> replaced = new LinkedHashSet<>();
+        Set<Long> cameOn = new LinkedHashSet<>();
         for (Substitution s : made) {
             Player p = squad.get(s.getOffId());
             if (p != null && p.getPerson() != null) {
                 replaced.add(p.getPerson().getId());
             }
+            cameOn.add(s.getOnId());
+        }
+        // FIX-QUOTA: the foreigners on the field as decide() counts them (every foreigner brought on by then)
+        int held = 0;
+        if (q.bites()) {
+            held = foreignersOn(sheet, squad, q);
+            for (Long id : cameOn) {
+                held += q.foreign(squad.get(id)) ? 1 : 0;
+            }
         }
         Set<Long> offered = new LinkedHashSet<>();
+        Set<Long> overQuota = new LinkedHashSet<>();
         if (left > 0) {
             for (MatchInjury i : HurtMen.standingAtInterval(injuries)) {
                 int slot = slotOf(sheet, squad, i.getPersonId());
                 if (!replaced.contains(i.getPersonId()) && replaceable(i) && slot >= 0
                         && (!keeperOnly || slot == 0)) {
-                    offered.add(i.getPersonId());
+                    Player off = squad.get(sheet.getPlayerId(slot));
+                    if (q.bites() && !anyAllowed(sheet, squad, cameOn, off, held, q)) {
+                        overQuota.add(i.getPersonId());
+                    } else {
+                        offered.add(i.getPersonId());
+                    }
                 }
             }
         }
-        return new AtInterval(rule, left, offered, replaced, keeperOnly);
+        return new AtInterval(rule, left, offered, replaced, keeperOnly, overQuota);
     }
 
     /**
@@ -261,7 +327,17 @@ public final class InstantSubstitutes {
      */
     public static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             Supplier<RandomSource> stream) {
-        return decide(rule, sheet, club, injuries, stream, Set.of(), Set.of());
+        return decide(rule, sheet, club, injuries, stream, Set.of(), Set.of(), Quota.NONE);
+    }
+
+    /**
+     * FIX-QUOTA: as {@link #decide(Rule, TeamSheet, Club, List, Supplier)} under the side's foreigners-per-sheet limit:
+     * a foreign substitute who would take the eleven past it is passed over for a home man on the bench, and with none
+     * the substitution is not made (every club alike, D31).
+     */
+    public static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            Supplier<RandomSource> stream, Quota quota) {
+        return decide(rule, sheet, club, injuries, stream, Set.of(), Set.of(), quota);
     }
 
     /**
@@ -270,7 +346,8 @@ public final class InstantSubstitutes {
      * draw).
      */
     static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
-            Supplier<RandomSource> stream, Set<Long> deferred, Set<Long> atHalf) {
+            Supplier<RandomSource> stream, Set<Long> deferred, Set<Long> atHalf, Quota quota) {
+        Quota q = quota != null ? quota : Quota.NONE;
         if (rule == null || !rule.allows() || sheet == null || club == null || sheet.getBench().isEmpty()) {
             return List.of();
         }
@@ -294,6 +371,9 @@ public final class InstantSubstitutes {
                 : 2 * (i.getMinute() != null ? i.getMinute() : 0))
                 .thenComparing(i -> i.getPersonId() != null ? i.getPersonId() : 0L));
         boolean keeperOnly = rule.reason() == SubstituteReason.GOALKEEPER_INJURY;
+        // FIX-QUOTA: the foreigners on the field, counting every foreigner brought on and none taken off by another
+        // change, so the eleven stays within the limit whatever the minutes' order
+        int held = q.bites() ? foreignersOn(sheet, squad, q) : 0;
         for (MatchInjury i : hurt) {
             boolean half = atHalf.contains(i.getPersonId());
             if (!half && deferred.contains(i.getPersonId())) {
@@ -310,7 +390,10 @@ public final class InstantSubstitutes {
             if (off.contains(offId)) {
                 continue;
             }
-            Player on = pick(bench, slot == 0, keeperOnly);
+            Player on = pick(allowed(bench, squad.get(offId), held, q), slot == 0, keeperOnly);
+            if (on == null) {
+                continue; // FIX-QUOTA: only foreigners left, and one more would break the limit
+            }
             int minute = half ? HurtMen.HALF : Math.min(InstantMatchEngine.FULL_TIME,
                     i.getMinute() + rng.get().nextInt(0, STOPPAGE_DELAY_MAX + 1));
             if (minute >= InstantMatchEngine.FULL_TIME) {
@@ -318,13 +401,14 @@ public final class InstantSubstitutes {
             }
             bench.remove(on);
             off.add(offId);
+            held += q.foreign(on) ? 1 : 0;
             out.add(new Substitution(club.getId(), minute, offId, on.getId(),
                     keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY));
         }
         if (rule.reason() == SubstituteReason.ANY && out.size() < rule.max() && !bench.isEmpty()) {
             Player tired = tiredest(sheet, squad, off, hurt);
-            if (tired != null) {
-                Player on = pick(bench, false, false);
+            Player on = tired != null ? pick(allowed(bench, tired, held, q), false, false) : null;
+            if (on != null) {
                 int minute = TACTICAL_FROM + rng.get().nextInt(TACTICAL_SPAN);
                 out.add(new Substitution(club.getId(), minute, tired.getId(), on.getId(),
                         Substitution.Reason.TACTICAL));
@@ -345,6 +429,9 @@ public final class InstantSubstitutes {
 
     /** The bench man for a slot: a keeper for the keeper's place (required under GOALKEEPER_INJURY when there is one), an outfield man for an outfield place, else the first named. */
     private static Player pick(List<Player> bench, boolean keeperSlot, boolean keeperOnly) {
+        if (bench.isEmpty()) {
+            return null;
+        }
         for (Player p : bench) {
             boolean keeper = p.getPosition() == Position.GOALKEEPER;
             if (keeper == (keeperSlot || keeperOnly)) {
@@ -352,6 +439,44 @@ public final class InstantSubstitutes {
             }
         }
         return bench.get(0);
+    }
+
+    /** FIX-QUOTA: the bench men who may replace {@code off} within the limit, in bench order (all with no limit). */
+    private static List<Player> allowed(List<Player> bench, Player off, int held, Quota q) {
+        if (!q.bites()) {
+            return bench;
+        }
+        List<Player> out = new ArrayList<>();
+        for (Player p : bench) {
+            if (q.allows(p, off, held)) {
+                out.add(p);
+            }
+        }
+        return out;
+    }
+
+    /** FIX-QUOTA: true when an unused bench man (not in {@code cameOn}) may replace {@code off} within the limit. */
+    private static boolean anyAllowed(TeamSheet sheet, Map<Long, Player> squad, Set<Long> cameOn, Player off,
+            int held, Quota q) {
+        for (Long id : sheet.getBench()) {
+            Player p = squad.get(id);
+            if (p != null && !sheet.isSelected(id) && !cameOn.contains(id) && q.allows(p, off, held)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** FIX-QUOTA: the foreigners in {@code sheet}'s eleven. */
+    private static int foreignersOn(TeamSheet sheet, Map<Long, Player> squad, Quota q) {
+        int n = 0;
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            if (id != null && q.foreign(squad.get(id))) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** ANY: the fit outfield man of the eleven with the lowest condition (slot order on a tie), not already off. */

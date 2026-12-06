@@ -150,6 +150,29 @@ public final class TeamSheets {
     }
 
     /**
+     * FIX-QUOTA: the editor's Auto-pick for {@code match} (null: as {@link #autoPick(Club)}): never more foreigners
+     * than the match's rule allows, nor a man its residency rule keeps out ({@code ForeignSheet}).
+     */
+    public static void autoPick(Club club, SaveGame game, Match match) {
+        autoPick(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #applyMode(Club, com.rndmodgames.futtoboru.data.SelectionMode)} within the match's foreign rules. */
+    public static void applyMode(Club club, com.rndmodgames.futtoboru.data.SelectionMode mode, SaveGame game,
+            Match match) {
+        applyMode(club, mode);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #bestSuggestion(Club)} within the foreign rules of {@code match} (null: no rule read). */
+    public static TeamSheet bestSuggestion(Club club, SaveGame game, Match match) {
+        TeamSheet suggestion = bestSuggestion(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(suggestion, club, game, match);
+        return suggestion;
+    }
+
+    /**
      * The sheet a side will play {@code match} with, as it stands now (the Match Preview): the frozen one once
      * played; for the player's club its standing sheet as it is (still editable); for an AI club the pick it makes
      * at kick-off (same seed, same pick while the squad does not change).

@@ -279,7 +279,7 @@ public class TeamSheetEditor extends VisTable {
             auto.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    TeamSheets.autoPick(club);
+                    TeamSheets.autoPick(club, game, benchMatch);
                     sheet = TeamSheets.standing(club);
                     TeamSheetEditor.this.changed();
                 }
@@ -465,7 +465,7 @@ public class TeamSheetEditor extends VisTable {
 
     /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
     private void askBest() {
-        TeamSheet suggestion = TeamSheets.bestSuggestion(club);
+        TeamSheet suggestion = TeamSheets.bestSuggestion(club, game, benchMatch);
         TeamSheets.Change change = TeamSheets.change(sheet, suggestion, club);
         if (change.none()) {
             info(LanguageModLoader.getValue("team_sheet_best_title"), LanguageModLoader.getValue("team_sheet_best_none"));
@@ -747,7 +747,7 @@ public class TeamSheetEditor extends VisTable {
         box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                TeamSheets.applyMode(club, box.getSelected());
+                TeamSheets.applyMode(club, box.getSelected(), game, benchMatch);
                 sheet = TeamSheets.standing(club);
                 TeamSheetEditor.this.changed();
             }
