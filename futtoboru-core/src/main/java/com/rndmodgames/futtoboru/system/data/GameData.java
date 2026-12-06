@@ -274,7 +274,9 @@ public class GameData {
     static {
         spec("continent", "id", "str!", "name", "str!");
         spec("country", "id", "str!", "name", "str!", "formalName", "str", "continent", "ref:continent!",
-                "selectableByDefault", "bool", "southernHemisphere", "bool");
+                "selectableByDefault", "bool", "southernHemisphere", "bool",
+                // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
+                "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
@@ -533,6 +535,9 @@ public class GameData {
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (GoldPremium)
+        spec("gold_premium", "id", "str!", "country", "ref:country!", "date", "date!", "premium", "num!", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -602,6 +607,7 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
+        PACK_FILES.put("finances/gold_premium.json", new String[] { "gold_premium", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
@@ -2446,6 +2452,12 @@ public class GameData {
             checkSourced(v, where);
             if (v.has("rate") && (v.getDouble("rate", 0) < 0 || v.getDouble("rate", 0) > 20)) {
                 report.error(where, "a bank rate is from 0 to 20 per cent");
+            }
+            return;
+        case "gold_premium":
+            checkSourced(v, where);
+            if (v.has("premium") && (v.getDouble("premium", 0) < 1 || v.getDouble("premium", 0) > 10)) {
+                report.error(where, "a gold premium is from 1 to 10 paper units per gold unit");
             }
             return;
         case "committee_rule":

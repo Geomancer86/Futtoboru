@@ -233,6 +233,23 @@ public class FinancesScreenTable extends VisTable {
         return label;
     }
 
+    /**
+     * ARG-PLAY-4 (D71 Q3): under {@code money}, a faint "(about £98)" at the era rate in a non-£ career with the option
+     * on; nothing in a £ career
+     */
+    private void poundLine(VisTable t, String name, BigDecimal money) {
+        String line = currentGame == null || currentGame.getGameDate() == null ? null
+                : com.rndmodgames.futtoboru.engine.finances.CareerCurrency.poundLine(money,
+                        currentGame.getGameDate().toLocalDate());
+        if (line != null) {
+            VisLabel l = new VisLabel(line); // short, never wraps: a WrapLabel in a bare cell widened the column
+            l.setColor(UiTheme.color("text.secondary"));
+            l.setName(name);
+            t.row();
+            t.add(l).left();
+        }
+    }
+
     /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
     private com.rndmodgames.futtoboru.system.data.GameData gameData() {
         return game.getSession().database() == null ? null : game.getSession().database().getGameData();
@@ -289,6 +306,18 @@ public class FinancesScreenTable extends VisTable {
         balanceLabel.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
         left.add(balanceLabel).left();
+        poundLine(left, "finance-pound-line", balance);
+        // ARG-PLAY-4 (D71 Q3): a paper-money country's gold premium of the day, "Gold at 3.2"
+        java.time.LocalDate today = currentGame == null || currentGame.getGameDate() == null ? null
+                : currentGame.getGameDate().toLocalDate();
+        String gold = com.rndmodgames.futtoboru.engine.finances.GoldPremium.note(today == null ? null
+                : com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(club.getCountry(), today));
+        if (gold != null) {
+            VisLabel goldLine = Cards.tinted(gold, "text.secondary");
+            goldLine.setName("finance-gold-line");
+            left.row();
+            left.add(goldLine).left();
+        }
         card.add(left).left().top().expandX().padRight(UiTheme.space("xl"));
 
         BigDecimal month = club.getMonthIncome().subtract(club.getMonthExpenditure());
@@ -587,7 +616,10 @@ public class FinancesScreenTable extends VisTable {
         t.add().minWidth(UiTheme.size("col.xwide"));
         t.add().minWidth(UiTheme.size("col.long"));
         t.row();
-        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), ContractTerms.wageBill(club, false));
+        BigDecimal seasonBill = ContractTerms.wageBill(club, false);
+        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), seasonBill);
+        poundLine(t, "finance-wage-pound-line", seasonBill);
+        t.row();
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"), ContractTerms.wageBill(club, true));
         VisLabel men = Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs),
                 "text.secondary");

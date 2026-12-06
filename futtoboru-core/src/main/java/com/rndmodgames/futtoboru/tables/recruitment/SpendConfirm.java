@@ -36,7 +36,8 @@ public final class SpendConfirm {
     public static void spend(Stage stage, Club club, int pence, Runnable action) {
         BigDecimal after = CandidateSources.balanceAfter(club, pence);
         ask(stage, LanguageModLoader.getValue("confirm_spend_title"),
-                LanguageModLoader.format("confirm_spend_text", Money.format(Shortlists.pounds(pence)),
+                LanguageModLoader.format("confirm_spend_text", // ARG-PLAY-4: "(about £X)" in a peso career
+                        com.rndmodgames.futtoboru.engine.finances.CareerCurrency.withPoundLine(Shortlists.pounds(pence)),
                         Money.format(after)),
                 LanguageModLoader.getValue("confirm_spend_yes"), action);
     }

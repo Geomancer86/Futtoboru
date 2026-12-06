@@ -1,0 +1,129 @@
+package com.rndmodgames.futtoboru.engine.finances;
+
+import java.math.BigDecimal;
+import java.math.RoundingMode;
+import java.text.DecimalFormat;
+import java.text.DecimalFormatSymbols;
+import java.time.LocalDate;
+import java.util.Locale;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Currency;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * ARG-PLAY-4 (D71 Q3): the money of the career's country. The engine keeps every sum in pounds; a career at a club of
+ * a country with its own money ({@code countries.json} {@code currencyCode}, {@link Currency}) shows them in that money
+ * at the fixed era rate: "$1,250.50 m$n" in English, "$ 1.250,50 m$n" in Spanish. A £ career (England, Scotland) has
+ * no currency and keeps the £sd text byte for byte ({@link GameFormat#money}). Display only: no amount changes.
+ * <p>
+ * The {@linkplain #poundLine £ comparison line} gives a sum in sterling at the dated era rate: the peso amount over
+ * {@code goldPerPound x} the day's {@linkplain GoldPremium gold premium}.
+ */
+public final class CareerCurrency {
+
+    private static volatile SaveGame game;
+    private static volatile SaveGame lastGame;
+    private static volatile Club lastClub;
+
+    private CareerCurrency() {
+    }
+
+    /** {@code Futtoboru.setCurrentGame}: the game whose career club decides the money */
+    public static void useGame(SaveGame current) {
+        game = current;
+    }
+
+    /** @return the country of the career's club (also while the committee runs it), or null */
+    public static Country country() {
+        SaveGame g = game;
+        if (g == null || g.getOwner() == null || g.getOwner().getCurrentClubId() == null) {
+            return null;
+        }
+        Long id = g.getOwner().getCurrentClubId();
+        Club club = lastClub;
+        if (club == null || lastGame != g || !id.equals(club.getId())) { // every money label asks: skip the club scan
+            club = g.getClubById(id);
+            lastClub = club;
+            lastGame = g;
+        }
+        return club == null ? null : club.getCountry();
+    }
+
+    /** @return the career's own money, or null for pounds sterling */
+    public static Currency active() {
+        Country c = country();
+        return c == null ? null : c.getCurrency();
+    }
+
+    /** @return {@code pounds} (engine pounds) in {@code currency} at its era rate, to the centavo, half up */
+    public static BigDecimal toLocal(BigDecimal pounds, Currency currency) {
+        BigDecimal value = pounds != null ? pounds : BigDecimal.ZERO;
+        return value.multiply(currency.perPound()).setScale(2, RoundingMode.HALF_UP);
+    }
+
+    /** {@link #format(BigDecimal, Currency, Locale)} in the game language */
+    public static String format(BigDecimal pounds, Currency currency) {
+        return format(pounds, currency, GameFormat.locale());
+    }
+
+    /**
+     * "$1,250.50 m$n" (English) or "$ 1.250,50 m$n" (Spanish, Argentina's own marks); "-" first when negative.
+     */
+    public static String format(BigDecimal pounds, Currency currency, Locale in) {
+        BigDecimal local = toLocal(pounds, currency);
+        boolean spanish = in != null && "es".equals(in.getLanguage());
+        Locale marks = spanish ? new Locale("es", "ES") : Locale.UK;
+        String digits = new DecimalFormat("#,##0.00", DecimalFormatSymbols.getInstance(marks)).format(local.abs());
+        String symbol = currency.symbol() == null || currency.symbol().isEmpty() ? ""
+                : currency.symbol() + (spanish ? " " : "");
+        String code = currency.code() == null || currency.code().isEmpty() ? "" : " " + currency.code();
+        return (local.signum() < 0 ? "-" : "") + symbol + digits + code;
+    }
+
+    /**
+     * @return {@code pounds} (engine pounds) in pounds sterling on {@code day}: the local sum over {@code goldPerPound
+     *         x premium} (the paper money's gold value that day); the engine pounds themselves when the money has no
+     *         gold rate or the country no series
+     */
+    public static BigDecimal sterling(BigDecimal pounds, Currency currency, BigDecimal premium) {
+        BigDecimal value = pounds != null ? pounds : BigDecimal.ZERO;
+        if (currency == null || currency.goldPerPound() == null || premium == null || premium.signum() <= 0) {
+            return value;
+        }
+        return toLocal(value, currency).divide(currency.goldPerPound().multiply(premium), 4, RoundingMode.HALF_UP);
+    }
+
+    /**
+     * @return the faint "(about £98)" under a sum in a non-£ career on {@code day}, or null in a £ career, with the
+     *         option off ({@link GameOptions#poundLine()}) or no amount; whole pounds from a pound up, £sd below
+     */
+    public static String poundLine(BigDecimal pounds, LocalDate day) {
+        Currency currency = active();
+        if (currency == null || !GameOptions.poundLine() || pounds == null) {
+            return null;
+        }
+        return poundLine(pounds, currency, GoldPremium.on(country(), day));
+    }
+
+    /**
+     * @return {@code pounds} as money text followed, in a non-£ career with the option on, by " (about £98)" at the
+     *         game's date: for sums in a sentence (a letter, a spend dialog); just the money text otherwise
+     */
+    public static String withPoundLine(BigDecimal pounds) {
+        SaveGame g = game;
+        String line = g == null || g.getGameDate() == null ? null : poundLine(pounds, g.getGameDate().toLocalDate());
+        return line == null ? GameFormat.money(pounds) : GameFormat.money(pounds) + " " + line;
+    }
+
+    /** {@link #poundLine(BigDecimal, LocalDate)} with the currency and premium given (always a line) */
+    public static String poundLine(BigDecimal pounds, Currency currency, BigDecimal premium) {
+        BigDecimal st = sterling(pounds, currency, premium);
+        BigDecimal shown = st.abs().compareTo(BigDecimal.ONE) >= 0 ? st.setScale(0, RoundingMode.HALF_UP) : st;
+        return LanguageModLoader.format("money_pound_line", Money.formatSd(shown));
+    }
+}

@@ -227,6 +227,9 @@ public final class GameOptions {
     /** FIN-WORDS: "Today's value" on hover over money, marked as an anachronism; off by default */
     public static final boolean DEFAULT_TODAY_VALUE = false;
     private static volatile boolean todayValue = DEFAULT_TODAY_VALUE;
+    /** ARG-PLAY-4 (D71 Q3): a faint "(about £X)" under sums that matter in a non-£ career; on by default */
+    public static final boolean DEFAULT_POUND_LINE = true;
+    private static volatile boolean poundLine = DEFAULT_POUND_LINE;
     /** QOL-INBOX: other clubs' results go into one weekly "Back numbers" digest (on) or arrive one letter each (off) */
     public static final boolean DEFAULT_RESULTS_DIGEST = true;
     private static volatile boolean resultsDigest = DEFAULT_RESULTS_DIGEST;
@@ -413,6 +416,15 @@ public final class GameOptions {
         todayValue = on;
     }
 
+    /** ARG-PLAY-4: true when sums in a non-£ career show "(about £X)" at the era rate */
+    public static boolean poundLine() {
+        return poundLine;
+    }
+
+    public static void setPoundLine(boolean on) {
+        poundLine = on;
+    }
+
     /** QOL-INBOX: true when other clubs' results are filed into the weekly digest instead of one letter each */
     public static boolean resultsDigest() {
         return resultsDigest;
@@ -532,6 +544,7 @@ public final class GameOptions {
         moneyFormat = preferences.getMoneyFormat();
         lsdStyle = preferences.getLsdStyle();
         todayValue = preferences.getTodayValue();
+        poundLine = preferences.getPoundLine();
         resultsDigest = preferences.getResultsDigest();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
@@ -551,6 +564,7 @@ public final class GameOptions {
         moneyFormat = DEFAULT_MONEY_FORMAT;
         lsdStyle = DEFAULT_LSD_STYLE;
         todayValue = DEFAULT_TODAY_VALUE;
+        poundLine = DEFAULT_POUND_LINE;
         resultsDigest = DEFAULT_RESULTS_DIGEST;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;

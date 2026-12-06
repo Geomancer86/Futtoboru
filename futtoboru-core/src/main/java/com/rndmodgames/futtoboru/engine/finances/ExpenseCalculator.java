@@ -126,7 +126,9 @@ public class ExpenseCalculator {
         BigDecimal stadiumUpkeep = calculateStadiumMaintenance(rules, stadiumValue, monthlyRandom);
         BigDecimal pitchUpkeep = calculatePitchMaintenance(rules, stadiumValue, gameDate, monthlyRandom,
                 com.rndmodgames.futtoboru.engine.temporal.Climate.countryOf(club));
-        BigDecimal equipment = calculateMaterialsEquipment(rules, rosterSize, monthlyRandom);
+        // ARG-PLAY-4 (D71 Q3): balls and kit are imported; a paper-money country pays the gold premium on them
+        BigDecimal equipment = GoldPremium.importCost(calculateMaterialsEquipment(rules, rosterSize, monthlyRandom),
+                club.getCountry(), gameDate.toLocalDate());
         BigDecimal[] staff = calculateStaffWages(rules, stadiumCapacity, monthlyRandom);
         // TRN-01: a trainer the committee engaged is paid the wage it agreed (the draw above is still made)
         Integer agreedPence = game != null && game.getCurrentGame() != null

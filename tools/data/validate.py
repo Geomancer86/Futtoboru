@@ -251,7 +251,11 @@ SPECS = {
     "continent": {"id": ("str", True), "name": ("str", True)},
     "country": {"id": ("str", True), "name": ("str", True), "formalName": ("str", False),
                 "continent": ("ref:continent", True), "selectableByDefault": ("bool", False),
-                "southernHemisphere": ("bool", False)},
+                "southernHemisphere": ("bool", False),
+                # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
+                # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
+                "currencySymbol": ("str", False), "currencyCode": ("str", False),
+                "currencyPerPound": ("num", False), "goldPerPound": ("num", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -557,6 +561,10 @@ SPECS = {
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ARG-PLAY-4 (D71 Q3): paper money per gold unit in a country from a day (imports cost premium x gold price)
+    "gold_premium": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                     "premium": ("num", True), "confidence": ("enum:data_confidence", True),
+                     "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -639,6 +647,7 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
+    "finances/gold_premium.json": ("gold_premium", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
@@ -1450,6 +1459,24 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
+def check_gold_premium(data, where: str, rep: Report):
+    """ARG-PLAY-4: ids once; each country's days in order, each once; a premium from 1 to 10; a source or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"gold premium `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        day, country = r.get("date"), r.get("country")
+        if isinstance(day, str):
+            before = last.get(country)
+            if before is not None and day <= before:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+            last[country] = day
+        if is_num(r.get("premium")) and not 1 <= r["premium"] <= 10:
+            rep.error(f"{w}.premium", "must be from 1 to 10 paper units per gold unit")
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -1676,6 +1703,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
+               "finances/gold_premium.json": check_gold_premium,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
