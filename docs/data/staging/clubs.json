@@ -87456,5 +87456,248 @@
       "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1966"
     ],
     "notes": "POOL-LATAM: Segunda Division 1966 (RSSSF), second; city not printed (name only). Nothing else read."
+  },
+  {
+    "id": "weymouth-1965",
+    "name": "Weymouth",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Weymouth, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as weymouth (founded 1890), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "barnet-1965",
+    "name": "Barnet",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Barnet, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as barnet-fc (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "dartford-1965",
+    "name": "Dartford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Dartford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as dartford (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "bath-city-1965",
+    "name": "Bath City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Bath City, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as bath-city, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "grantham-1965",
+    "name": "Grantham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Grantham, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as grantham-town (founded 1874), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "hendon-1965",
+    "name": "Hendon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Hendon, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as hendon (founded 1876), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "fleetwood-1965",
+    "name": "Fleetwood",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Fleetwood, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as fleetwood-rangers / fleetwood-town (founded 1997), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "merthyr-tydfil-1965",
+    "name": "Merthyr Tydfil",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Merthyr Tydfil, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as merthyr-town, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "south-liverpool-1965",
+    "name": "South Liverpool",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: South Liverpool, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as south-liverpool (founded 1935), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "leytonstone-1965",
+    "name": "Leytonstone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Leytonstone, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as leytonstone (founded 1886), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "yeovil-town-1965",
+    "name": "Yeovil Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Yeovil Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as yeovil-town (founded 1895), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wisbech-town-1965",
+    "name": "Wisbech Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wisbech Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone. City not read. confidence placeholder."
+  },
+  {
+    "id": "wealdstone-1965",
+    "name": "Wealdstone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wealdstone, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone. City not read. confidence placeholder."
+  },
+  {
+    "id": "wimbledon-1965",
+    "name": "Wimbledon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wimbledon, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wimbledon-old-centrals (founded 1889), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "gravesend-and-northfleet-1965",
+    "name": "Gravesend & Northfleet",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gravesend & Northfleet, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as gravesend / gravesend-united, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "scarborough-1965",
+    "name": "Scarborough",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Scarborough, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as scarborough (founded 1879), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wellingborough-town-1965",
+    "name": "Wellingborough Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wellingborough Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wellingborough-town (founded 1867), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "guildford-city-1965",
+    "name": "Guildford City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Guildford City, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as guildford-city (founded 1921), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wycombe-wanderers-1965",
+    "name": "Wycombe Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wycombe Wanderers, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wycombe-wanderers (founded 1887), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "romford-1965",
+    "name": "Romford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Romford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as romford / romford-1932, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "gateshead-1965",
+    "name": "Gateshead",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gateshead, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as gateshead-ner (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "crook-town-1965",
+    "name": "Crook Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Crook Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as crook-town (founded 1889), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "kidderminster-harriers-1965",
+    "name": "Kidderminster Harriers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Kidderminster Harriers, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as kidderminster-harriers, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "south-shields-1965",
+    "name": "South Shields",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: South Shields, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as south-shields (founded unknown), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "burton-albion-1965",
+    "name": "Burton Albion",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Burton Albion, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as burton-albion (founded 1950), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "corinthian-casuals-1965",
+    "name": "Corinthian-Casuals",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Corinthian-Casuals, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as corinthians (founded 1882) is the amateur side, Casuals merged 1939; not merged, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "gillingham",
+    "name": "Gillingham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gillingham, printed in the 1965-66 FA Cup first round proper (Gillingham 1-2 Folkestone Town); no staged club of the name exists. City and founding year not read. confidence placeholder."
   }
 ]
